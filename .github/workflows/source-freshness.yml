@@ -28,14 +28,20 @@ jobs:
           path: reports/source-freshness.json
           retention-days: 30
 
-      - name: Persist changed source fingerprints
-        if: steps.freshness.outputs.changed_count != '0' || steps.freshness.outputs.broken_count != '0'
+      - name: Persist source fingerprint baseline when needed
+        env:
+          CHANGED_COUNT: ${{ steps.freshness.outputs.changed_count }}
+          BROKEN_COUNT: ${{ steps.freshness.outputs.broken_count }}
         run: |
-          git config user.name "bay-evidence-bot"
-          git config user.email "bay-evidence-bot@users.noreply.github.com"
-          git add data/source-fingerprints.json
-          git commit -m "data: refresh source fingerprints" || exit 0
-          git push
+          if ! git ls-files --error-unmatch data/source-fingerprints.json >/dev/null 2>&1 || [ "$CHANGED_COUNT" != "0" ] || [ "$BROKEN_COUNT" != "0" ]; then
+            git config user.name "bay-evidence-bot"
+            git config user.email "bay-evidence-bot@users.noreply.github.com"
+            git add data/source-fingerprints.json
+            git commit -m "data: refresh source fingerprints" || exit 0
+            git push
+          else
+            echo "No source fingerprint baseline changes to persist."
+          fi
 
       - name: Open review issue for changed source content
         if: steps.freshness.outputs.changed_count != '0'
