@@ -134,7 +134,7 @@ function HomePage() {
             eyebrow="Recent reporting"
             title="Indexed news coverage"
             action={
-              <Link to="/sources" search={{ q: "", county: "", topic: "", medium: "news", year: "", sort: "newest" }} className="text-sm font-semibold text-brick hover:underline">
+              <Link to="/sources" search={{ q: "", county: "", topic: "", medium: "news", year: "", cls: "", publisher: "", access: "", tier: "", sort: "newest" }} className="text-sm font-semibold text-brick hover:underline">
                 All indexed news →
               </Link>
             }
