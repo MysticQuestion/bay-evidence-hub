@@ -9,56 +9,12 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as WatchListenRouteImport } from './routes/watch-listen'
 import { Route as TimelineRouteImport } from './routes/timeline'
-import { Route as ResearchRouteImport } from './routes/research'
-import { Route as MethodologyRouteImport } from './routes/methodology'
-import { Route as LibraryRouteImport } from './routes/library'
-import { Route as JournalismRouteImport } from './routes/journalism'
-import { Route as DataRouteImport } from './routes/data'
-import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as CollectionsIndexRouteImport } from './routes/collections.index'
-import { Route as CollectionsSlugRouteImport } from './routes/collections.$slug'
 
-const WatchListenRoute = WatchListenRouteImport.update({
-  id: '/watch-listen',
-  path: '/watch-listen',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const TimelineRoute = TimelineRouteImport.update({
   id: '/timeline',
   path: '/timeline',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ResearchRoute = ResearchRouteImport.update({
-  id: '/research',
-  path: '/research',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MethodologyRoute = MethodologyRouteImport.update({
-  id: '/methodology',
-  path: '/methodology',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LibraryRoute = LibraryRouteImport.update({
-  id: '/library',
-  path: '/library',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const JournalismRoute = JournalismRouteImport.update({
-  id: '/journalism',
-  path: '/journalism',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DataRoute = DataRouteImport.update({
-  id: '/data',
-  path: '/data',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AboutRoute = AboutRouteImport.update({
-  id: '/about',
-  path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IndexRoute = IndexRouteImport.update({
@@ -66,169 +22,40 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const CollectionsIndexRoute = CollectionsIndexRouteImport.update({
-  id: '/collections/',
-  path: '/collections/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CollectionsSlugRoute = CollectionsSlugRouteImport.update({
-  id: '/collections/$slug',
-  path: '/collections/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/data': typeof DataRoute
-  '/journalism': typeof JournalismRoute
-  '/library': typeof LibraryRoute
-  '/methodology': typeof MethodologyRoute
-  '/research': typeof ResearchRoute
   '/timeline': typeof TimelineRoute
-  '/watch-listen': typeof WatchListenRoute
-  '/collections/$slug': typeof CollectionsSlugRoute
-  '/collections/': typeof CollectionsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/data': typeof DataRoute
-  '/journalism': typeof JournalismRoute
-  '/library': typeof LibraryRoute
-  '/methodology': typeof MethodologyRoute
-  '/research': typeof ResearchRoute
   '/timeline': typeof TimelineRoute
-  '/watch-listen': typeof WatchListenRoute
-  '/collections/$slug': typeof CollectionsSlugRoute
-  '/collections': typeof CollectionsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/data': typeof DataRoute
-  '/journalism': typeof JournalismRoute
-  '/library': typeof LibraryRoute
-  '/methodology': typeof MethodologyRoute
-  '/research': typeof ResearchRoute
   '/timeline': typeof TimelineRoute
-  '/watch-listen': typeof WatchListenRoute
-  '/collections/$slug': typeof CollectionsSlugRoute
-  '/collections/': typeof CollectionsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths:
-    | '/'
-    | '/about'
-    | '/data'
-    | '/journalism'
-    | '/library'
-    | '/methodology'
-    | '/research'
-    | '/timeline'
-    | '/watch-listen'
-    | '/collections/$slug'
-    | '/collections/'
+  fullPaths: '/' | '/timeline'
   fileRoutesByTo: FileRoutesByTo
-  to:
-    | '/'
-    | '/about'
-    | '/data'
-    | '/journalism'
-    | '/library'
-    | '/methodology'
-    | '/research'
-    | '/timeline'
-    | '/watch-listen'
-    | '/collections/$slug'
-    | '/collections'
-  id:
-    | '__root__'
-    | '/'
-    | '/about'
-    | '/data'
-    | '/journalism'
-    | '/library'
-    | '/methodology'
-    | '/research'
-    | '/timeline'
-    | '/watch-listen'
-    | '/collections/$slug'
-    | '/collections/'
+  to: '/' | '/timeline'
+  id: '__root__' | '/' | '/timeline'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  AboutRoute: typeof AboutRoute
-  DataRoute: typeof DataRoute
-  JournalismRoute: typeof JournalismRoute
-  LibraryRoute: typeof LibraryRoute
-  MethodologyRoute: typeof MethodologyRoute
-  ResearchRoute: typeof ResearchRoute
   TimelineRoute: typeof TimelineRoute
-  WatchListenRoute: typeof WatchListenRoute
-  CollectionsSlugRoute: typeof CollectionsSlugRoute
-  CollectionsIndexRoute: typeof CollectionsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/watch-listen': {
-      id: '/watch-listen'
-      path: '/watch-listen'
-      fullPath: '/watch-listen'
-      preLoaderRoute: typeof WatchListenRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/timeline': {
       id: '/timeline'
       path: '/timeline'
       fullPath: '/timeline'
       preLoaderRoute: typeof TimelineRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/research': {
-      id: '/research'
-      path: '/research'
-      fullPath: '/research'
-      preLoaderRoute: typeof ResearchRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/methodology': {
-      id: '/methodology'
-      path: '/methodology'
-      fullPath: '/methodology'
-      preLoaderRoute: typeof MethodologyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/library': {
-      id: '/library'
-      path: '/library'
-      fullPath: '/library'
-      preLoaderRoute: typeof LibraryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/journalism': {
-      id: '/journalism'
-      path: '/journalism'
-      fullPath: '/journalism'
-      preLoaderRoute: typeof JournalismRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/data': {
-      id: '/data'
-      path: '/data'
-      fullPath: '/data'
-      preLoaderRoute: typeof DataRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about': {
-      id: '/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/': {
@@ -238,35 +65,12 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/collections/': {
-      id: '/collections/'
-      path: '/collections'
-      fullPath: '/collections/'
-      preLoaderRoute: typeof CollectionsIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/collections/$slug': {
-      id: '/collections/$slug'
-      path: '/collections/$slug'
-      fullPath: '/collections/$slug'
-      preLoaderRoute: typeof CollectionsSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  AboutRoute: AboutRoute,
-  DataRoute: DataRoute,
-  JournalismRoute: JournalismRoute,
-  LibraryRoute: LibraryRoute,
-  MethodologyRoute: MethodologyRoute,
-  ResearchRoute: ResearchRoute,
   TimelineRoute: TimelineRoute,
-  WatchListenRoute: WatchListenRoute,
-  CollectionsSlugRoute: CollectionsSlugRoute,
-  CollectionsIndexRoute: CollectionsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
