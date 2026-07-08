@@ -1,29 +1,5 @@
-import type {
-  EvidenceTier,
-  InstitutionalPosition,
-  LinkStatus,
-  Source,
-} from "@/lib/sources";
-import { POSITION_LABEL, TIER_DESCRIPTION, TOPIC_LABEL } from "@/lib/sources";
-
-const TIER_STYLE: Record<EvidenceTier, string> = {
-  A: "bg-brick text-primary-foreground",
-  B: "bg-slate-blue text-primary-foreground",
-  C: "bg-brick-soft text-ink",
-  D: "bg-slate-blue-soft text-ink",
-  E: "bg-muted text-muted-foreground",
-};
-
-export function TierBadge({ tier }: { tier: EvidenceTier }) {
-  return (
-    <span
-      title={`Tier ${tier}: ${TIER_DESCRIPTION[tier]}`}
-      className={`inline-flex items-center rounded-sm px-1.5 py-0.5 text-[10px] font-bold tracking-wide ${TIER_STYLE[tier]}`}
-    >
-      TIER {tier}
-    </span>
-  );
-}
+import type { LinkStatus, Source } from "@/lib/sources";
+import { TOPIC_LABEL } from "@/lib/sources";
 
 const LINK_STYLE: Record<LinkStatus, string> = {
   verified: "border-green-800/30 text-green-900 bg-green-50",
@@ -42,25 +18,14 @@ export function LinkStatusChip({ status }: { status: LinkStatus }) {
   );
 }
 
-export function PositionLabel({ position }: { position: InstitutionalPosition }) {
-  return (
-    <span className="small-caps text-[10px] text-slate-blue">
-      {POSITION_LABEL[position]}
-    </span>
-  );
-}
-
 export function SourceCard({ source }: { source: Source }) {
   return (
     <article className="catalog-card group hover:catalog-card-hover flex flex-col">
       <header className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-muted-foreground">
         <span className="font-mono">{source.year}</span>
         <span aria-hidden>·</span>
-        <PositionLabel position={source.position} />
-        <span aria-hidden>·</span>
         <span className="uppercase tracking-wider">{source.medium.replace("-", " ")}</span>
-        <span className="ml-auto flex items-center gap-2">
-          <TierBadge tier={source.tier} />
+        <span className="ml-auto">
           <LinkStatusChip status={source.linkStatus} />
         </span>
       </header>
@@ -78,23 +43,6 @@ export function SourceCard({ source }: { source: Source }) {
       <p className="mt-3 text-sm leading-relaxed text-foreground/85">
         {source.annotation}
       </p>
-
-      {(source.whyItMatters || source.bestUsedFor) && (
-        <dl className="mt-3 space-y-1.5 text-xs">
-          {source.whyItMatters && (
-            <div>
-              <dt className="small-caps inline text-brick">Why this matters ·</dt>{" "}
-              <dd className="inline text-foreground/80">{source.whyItMatters}</dd>
-            </div>
-          )}
-          {source.bestUsedFor && (
-            <div>
-              <dt className="small-caps inline text-brick">Best used for ·</dt>{" "}
-              <dd className="inline text-foreground/80">{source.bestUsedFor}</dd>
-            </div>
-          )}
-        </dl>
-      )}
 
       <footer className="mt-4 flex flex-wrap items-center gap-2 border-t border-border pt-3 text-[11px]">
         <div className="flex flex-wrap gap-1">
