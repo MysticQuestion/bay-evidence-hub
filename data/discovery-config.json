@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastReviewed": "2026-07-08",
+  "geographies": [
+    "San Francisco Bay Area",
+    "Alameda County",
+    "Contra Costa County",
+    "Marin County",
+    "Napa County",
+    "San Francisco",
+    "San Mateo County",
+    "Santa Clara County",
+    "Solano County",
+    "Sonoma County"
+  ],
+  "topics": [
+    "housing instability",
+    "displacement",
+    "homelessness policy",
+    "shelter systems",
+    "permanent supportive housing",
+    "coordinated entry",
+    "housing vouchers",
+    "encampment policy",
+    "behavioral health housing",
+    "public spending housing",
+    "homelessness contracts",
+    "housing production affordable housing"
+  ],
+  "scholarlyQueries": [
+    "San Francisco Bay Area housing instability displacement homelessness",
+    "Bay Area permanent supportive housing shelter systems",
+    "California homelessness coordinated entry housing voucher outcomes",
+    "Bay Area behavioral health housing homelessness",
+    "Bay Area affordable housing displacement eviction"
+  ],
+  "newsLeadQueries": [
+    "Bay Area housing displacement public systems",
+    "Bay Area shelter housing homelessness contract audit",
+    "Alameda County housing shelter displacement",
+    "Contra Costa County housing shelter displacement",
+    "Marin Napa Solano Sonoma housing shelter displacement",
+    "San Francisco housing shelter displacement public spending",
+    "San Mateo County housing shelter displacement",
+    "Santa Clara County housing shelter displacement",
+    "Bay Area encampment policy court budget contract",
+    "Bay Area permanent supportive housing voucher behavioral health"
+  ],
+  "editorialRules": {
+    "institutional": "Candidate may be prioritized for authoritative review but remains PENDING_REVIEW until extraction and methodology are checked.",
+    "scholarly": "Candidate metadata may be ingested automatically. Findings and causal claims require human reading and review before public synthesis.",
+    "journalism": "Store metadata, canonical URL, publication date, publisher/author, original short summary, tags, and corroboration notes. Do not mirror full article text.",
+    "publicPosts": "Lead-only by default. Never classify a public/social post as VERIFIED evidence without corroboration from stronger sources."
+  }
+}
