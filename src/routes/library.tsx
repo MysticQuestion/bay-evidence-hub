@@ -47,7 +47,7 @@ const MEDIA: Medium[] = [
 
 function LibraryPage() {
   const { q, county, tier, topic, medium, year, sort } = Route.useSearch();
-  const navigate = Route.useNavigate();
+  const navigate = useNavigate({ from: "/library" });
 
   const filtered = useMemo(() => {
     let list: Source[] = SOURCES;
