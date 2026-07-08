@@ -1,15 +1,13 @@
 import { Link } from "@tanstack/react-router";
 
 const NAV = [
-  { to: "/library", label: "Library" },
+  { to: "/counts", label: "Counts" },
+  { to: "/housing-gap", label: "Housing gap" },
+  { to: "/spending", label: "Spending" },
+  { to: "/sweeps", label: "Sweeps" },
+  { to: "/programs", label: "Programs" },
+  { to: "/sources", label: "Sources" },
   { to: "/timeline", label: "Timeline" },
-  { to: "/data", label: "Data" },
-  { to: "/research", label: "Research" },
-  { to: "/journalism", label: "Journalism" },
-  { to: "/watch-listen", label: "Watch / Listen" },
-  { to: "/collections", label: "Collections" },
-  { to: "/methodology", label: "Methodology" },
-  { to: "/about", label: "About" },
 ] as const;
 
 export function SiteHeader() {
@@ -45,33 +43,25 @@ export function SiteFooter() {
   return (
     <footer className="rule-top mt-24 bg-background">
       <div className="mx-auto max-w-7xl px-6 py-10 text-sm text-muted-foreground">
-        <div className="grid gap-8 md:grid-cols-3">
+        <div className="grid gap-8 md:grid-cols-2">
           <div>
             <div className="small-caps mb-2 text-xs text-brick">BAHEC</div>
             <p className="max-w-sm">
-              Research infrastructure for understanding homelessness across the
-              nine-county Bay Area, 2016–present.
+              Homelessness data, programs, and reporting for the nine Bay Area
+              counties, 2016–present. Every claim on this site links to its
+              primary source.
             </p>
           </div>
           <div>
-            <div className="small-caps mb-2 text-xs">Disclosure</div>
-            <p className="max-w-sm">
-              Link status means the publisher or institutional URL responded
-              during verification; it does not imply endorsement of every claim.
-            </p>
-          </div>
-          <div>
-            <div className="small-caps mb-2 text-xs">Method note</div>
-            <p className="max-w-sm">
-              PIT counts are single-night estimates. They must not be treated as
-              the total number of people experiencing homelessness over a year.
-              Distinguish PIT, HIC, HMIS, and longitudinal studies.
+            <div className="small-caps mb-2 text-xs text-brick">Counties covered</div>
+            <p className="max-w-md">
+              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo ·
+              Santa Clara · Solano · Sonoma.
             </p>
           </div>
         </div>
         <div className="rule-top mt-8 pt-4 text-xs">
           © {new Date().getFullYear()} Bay Area Homelessness Evidence Center.
-          A public research project. Not affiliated with any government agency.
         </div>
       </div>
     </footer>

@@ -9,56 +9,44 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as WatchListenRouteImport } from './routes/watch-listen'
 import { Route as TimelineRouteImport } from './routes/timeline'
-import { Route as ResearchRouteImport } from './routes/research'
-import { Route as MethodologyRouteImport } from './routes/methodology'
-import { Route as LibraryRouteImport } from './routes/library'
-import { Route as JournalismRouteImport } from './routes/journalism'
-import { Route as DataRouteImport } from './routes/data'
-import { Route as AboutRouteImport } from './routes/about'
+import { Route as SweepsRouteImport } from './routes/sweeps'
+import { Route as SpendingRouteImport } from './routes/spending'
+import { Route as SourcesRouteImport } from './routes/sources'
+import { Route as HousingGapRouteImport } from './routes/housing-gap'
+import { Route as CountsRouteImport } from './routes/counts'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as CollectionsIndexRouteImport } from './routes/collections.index'
-import { Route as CollectionsSlugRouteImport } from './routes/collections.$slug'
+import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
+import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
 
-const WatchListenRoute = WatchListenRouteImport.update({
-  id: '/watch-listen',
-  path: '/watch-listen',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const TimelineRoute = TimelineRouteImport.update({
   id: '/timeline',
   path: '/timeline',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ResearchRoute = ResearchRouteImport.update({
-  id: '/research',
-  path: '/research',
+const SweepsRoute = SweepsRouteImport.update({
+  id: '/sweeps',
+  path: '/sweeps',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MethodologyRoute = MethodologyRouteImport.update({
-  id: '/methodology',
-  path: '/methodology',
+const SpendingRoute = SpendingRouteImport.update({
+  id: '/spending',
+  path: '/spending',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LibraryRoute = LibraryRouteImport.update({
-  id: '/library',
-  path: '/library',
+const SourcesRoute = SourcesRouteImport.update({
+  id: '/sources',
+  path: '/sources',
   getParentRoute: () => rootRouteImport,
 } as any)
-const JournalismRoute = JournalismRouteImport.update({
-  id: '/journalism',
-  path: '/journalism',
+const HousingGapRoute = HousingGapRouteImport.update({
+  id: '/housing-gap',
+  path: '/housing-gap',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DataRoute = DataRouteImport.update({
-  id: '/data',
-  path: '/data',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AboutRoute = AboutRouteImport.update({
-  id: '/about',
-  path: '/about',
+const CountsRoute = CountsRouteImport.update({
+  id: '/counts',
+  path: '/counts',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IndexRoute = IndexRouteImport.update({
@@ -66,122 +54,101 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const CollectionsIndexRoute = CollectionsIndexRouteImport.update({
-  id: '/collections/',
-  path: '/collections/',
+const ProgramsIndexRoute = ProgramsIndexRouteImport.update({
+  id: '/programs/',
+  path: '/programs/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const CollectionsSlugRoute = CollectionsSlugRouteImport.update({
-  id: '/collections/$slug',
-  path: '/collections/$slug',
+const ProgramsSlugRoute = ProgramsSlugRouteImport.update({
+  id: '/programs/$slug',
+  path: '/programs/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/data': typeof DataRoute
-  '/journalism': typeof JournalismRoute
-  '/library': typeof LibraryRoute
-  '/methodology': typeof MethodologyRoute
-  '/research': typeof ResearchRoute
+  '/counts': typeof CountsRoute
+  '/housing-gap': typeof HousingGapRoute
+  '/sources': typeof SourcesRoute
+  '/spending': typeof SpendingRoute
+  '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
-  '/watch-listen': typeof WatchListenRoute
-  '/collections/$slug': typeof CollectionsSlugRoute
-  '/collections/': typeof CollectionsIndexRoute
+  '/programs/$slug': typeof ProgramsSlugRoute
+  '/programs/': typeof ProgramsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/data': typeof DataRoute
-  '/journalism': typeof JournalismRoute
-  '/library': typeof LibraryRoute
-  '/methodology': typeof MethodologyRoute
-  '/research': typeof ResearchRoute
+  '/counts': typeof CountsRoute
+  '/housing-gap': typeof HousingGapRoute
+  '/sources': typeof SourcesRoute
+  '/spending': typeof SpendingRoute
+  '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
-  '/watch-listen': typeof WatchListenRoute
-  '/collections/$slug': typeof CollectionsSlugRoute
-  '/collections': typeof CollectionsIndexRoute
+  '/programs/$slug': typeof ProgramsSlugRoute
+  '/programs': typeof ProgramsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/data': typeof DataRoute
-  '/journalism': typeof JournalismRoute
-  '/library': typeof LibraryRoute
-  '/methodology': typeof MethodologyRoute
-  '/research': typeof ResearchRoute
+  '/counts': typeof CountsRoute
+  '/housing-gap': typeof HousingGapRoute
+  '/sources': typeof SourcesRoute
+  '/spending': typeof SpendingRoute
+  '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
-  '/watch-listen': typeof WatchListenRoute
-  '/collections/$slug': typeof CollectionsSlugRoute
-  '/collections/': typeof CollectionsIndexRoute
+  '/programs/$slug': typeof ProgramsSlugRoute
+  '/programs/': typeof ProgramsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
-    | '/about'
-    | '/data'
-    | '/journalism'
-    | '/library'
-    | '/methodology'
-    | '/research'
+    | '/counts'
+    | '/housing-gap'
+    | '/sources'
+    | '/spending'
+    | '/sweeps'
     | '/timeline'
-    | '/watch-listen'
-    | '/collections/$slug'
-    | '/collections/'
+    | '/programs/$slug'
+    | '/programs/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
-    | '/about'
-    | '/data'
-    | '/journalism'
-    | '/library'
-    | '/methodology'
-    | '/research'
+    | '/counts'
+    | '/housing-gap'
+    | '/sources'
+    | '/spending'
+    | '/sweeps'
     | '/timeline'
-    | '/watch-listen'
-    | '/collections/$slug'
-    | '/collections'
+    | '/programs/$slug'
+    | '/programs'
   id:
     | '__root__'
     | '/'
-    | '/about'
-    | '/data'
-    | '/journalism'
-    | '/library'
-    | '/methodology'
-    | '/research'
+    | '/counts'
+    | '/housing-gap'
+    | '/sources'
+    | '/spending'
+    | '/sweeps'
     | '/timeline'
-    | '/watch-listen'
-    | '/collections/$slug'
-    | '/collections/'
+    | '/programs/$slug'
+    | '/programs/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  AboutRoute: typeof AboutRoute
-  DataRoute: typeof DataRoute
-  JournalismRoute: typeof JournalismRoute
-  LibraryRoute: typeof LibraryRoute
-  MethodologyRoute: typeof MethodologyRoute
-  ResearchRoute: typeof ResearchRoute
+  CountsRoute: typeof CountsRoute
+  HousingGapRoute: typeof HousingGapRoute
+  SourcesRoute: typeof SourcesRoute
+  SpendingRoute: typeof SpendingRoute
+  SweepsRoute: typeof SweepsRoute
   TimelineRoute: typeof TimelineRoute
-  WatchListenRoute: typeof WatchListenRoute
-  CollectionsSlugRoute: typeof CollectionsSlugRoute
-  CollectionsIndexRoute: typeof CollectionsIndexRoute
+  ProgramsSlugRoute: typeof ProgramsSlugRoute
+  ProgramsIndexRoute: typeof ProgramsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/watch-listen': {
-      id: '/watch-listen'
-      path: '/watch-listen'
-      fullPath: '/watch-listen'
-      preLoaderRoute: typeof WatchListenRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/timeline': {
       id: '/timeline'
       path: '/timeline'
@@ -189,46 +156,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TimelineRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/research': {
-      id: '/research'
-      path: '/research'
-      fullPath: '/research'
-      preLoaderRoute: typeof ResearchRouteImport
+    '/sweeps': {
+      id: '/sweeps'
+      path: '/sweeps'
+      fullPath: '/sweeps'
+      preLoaderRoute: typeof SweepsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/methodology': {
-      id: '/methodology'
-      path: '/methodology'
-      fullPath: '/methodology'
-      preLoaderRoute: typeof MethodologyRouteImport
+    '/spending': {
+      id: '/spending'
+      path: '/spending'
+      fullPath: '/spending'
+      preLoaderRoute: typeof SpendingRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/library': {
-      id: '/library'
-      path: '/library'
-      fullPath: '/library'
-      preLoaderRoute: typeof LibraryRouteImport
+    '/sources': {
+      id: '/sources'
+      path: '/sources'
+      fullPath: '/sources'
+      preLoaderRoute: typeof SourcesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/journalism': {
-      id: '/journalism'
-      path: '/journalism'
-      fullPath: '/journalism'
-      preLoaderRoute: typeof JournalismRouteImport
+    '/housing-gap': {
+      id: '/housing-gap'
+      path: '/housing-gap'
+      fullPath: '/housing-gap'
+      preLoaderRoute: typeof HousingGapRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/data': {
-      id: '/data'
-      path: '/data'
-      fullPath: '/data'
-      preLoaderRoute: typeof DataRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about': {
-      id: '/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof AboutRouteImport
+    '/counts': {
+      id: '/counts'
+      path: '/counts'
+      fullPath: '/counts'
+      preLoaderRoute: typeof CountsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/': {
@@ -238,18 +198,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/collections/': {
-      id: '/collections/'
-      path: '/collections'
-      fullPath: '/collections/'
-      preLoaderRoute: typeof CollectionsIndexRouteImport
+    '/programs/': {
+      id: '/programs/'
+      path: '/programs'
+      fullPath: '/programs/'
+      preLoaderRoute: typeof ProgramsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/collections/$slug': {
-      id: '/collections/$slug'
-      path: '/collections/$slug'
-      fullPath: '/collections/$slug'
-      preLoaderRoute: typeof CollectionsSlugRouteImport
+    '/programs/$slug': {
+      id: '/programs/$slug'
+      path: '/programs/$slug'
+      fullPath: '/programs/$slug'
+      preLoaderRoute: typeof ProgramsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -257,16 +217,14 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  AboutRoute: AboutRoute,
-  DataRoute: DataRoute,
-  JournalismRoute: JournalismRoute,
-  LibraryRoute: LibraryRoute,
-  MethodologyRoute: MethodologyRoute,
-  ResearchRoute: ResearchRoute,
+  CountsRoute: CountsRoute,
+  HousingGapRoute: HousingGapRoute,
+  SourcesRoute: SourcesRoute,
+  SpendingRoute: SpendingRoute,
+  SweepsRoute: SweepsRoute,
   TimelineRoute: TimelineRoute,
-  WatchListenRoute: WatchListenRoute,
-  CollectionsSlugRoute: CollectionsSlugRoute,
-  CollectionsIndexRoute: CollectionsIndexRoute,
+  ProgramsSlugRoute: ProgramsSlugRoute,
+  ProgramsIndexRoute: ProgramsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

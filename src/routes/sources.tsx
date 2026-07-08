@@ -7,37 +7,33 @@ import {
   COUNTIES,
   TOPIC_LABEL,
   searchSources,
-  type EvidenceTier,
   type Medium,
   type Source,
   type Topic,
 } from "@/lib/sources";
 import { SourceCard } from "@/components/source-card";
-import { PageHeader, MethodCallout } from "@/components/editorial";
+import { PageHeader } from "@/components/editorial";
 
 const searchSchema = z.object({
   q: fallback(z.string(), "").default(""),
   county: fallback(z.string(), "").default(""),
-  tier: fallback(z.string(), "").default(""),
   topic: fallback(z.string(), "").default(""),
   medium: fallback(z.string(), "").default(""),
   year: fallback(z.string(), "").default(""),
   sort: fallback(z.string(), "newest").default("newest"),
 });
 
-export const Route = createFileRoute("/library")({
+export const Route = createFileRoute("/sources")({
   validateSearch: zodValidator(searchSchema),
   head: () => ({
     meta: [
-      { title: "Library · BAHEC" },
-      {
-        name: "description",
-        content:
-          "Searchable, filterable evidence library on Bay Area homelessness. Filter by county, year, source class, evidence tier, and topic.",
-      },
+      { title: "Sources · BAHEC" },
+      { name: "description", content: "Searchable index of reports, audits, datasets, and journalism on Bay Area homelessness — filter by county, topic, medium, and year." },
+      { property: "og:title", content: "Sources · BAHEC" },
+      { property: "og:description", content: "Every report, audit, dataset, and article indexed by BAHEC — filter and search." },
     ],
   }),
-  component: LibraryPage,
+  component: SourcesPage,
 });
 
 const MEDIA: Medium[] = [
@@ -45,14 +41,13 @@ const MEDIA: Medium[] = [
   "documentary", "podcast", "video", "radio", "government-page", "grand-jury",
 ];
 
-function LibraryPage() {
-  const { q, county, tier, topic, medium, year, sort } = Route.useSearch();
-  const navigate = useNavigate({ from: "/library" });
+function SourcesPage() {
+  const { q, county, topic, medium, year, sort } = Route.useSearch();
+  const navigate = useNavigate({ from: "/sources" });
 
   const filtered = useMemo(() => {
     let list: Source[] = SOURCES;
     if (county) list = list.filter((s) => s.jurisdictions.includes(county as never));
-    if (tier) list = list.filter((s) => s.tier === (tier as EvidenceTier));
     if (topic) list = list.filter((s) => s.topics.includes(topic as Topic));
     if (medium) list = list.filter((s) => s.medium === (medium as Medium));
     if (year) list = list.filter((s) => String(s.year) === year);
@@ -60,28 +55,25 @@ function LibraryPage() {
     if (sort === "oldest") list = [...list].sort((a, b) => a.year - b.year);
     else list = [...list].sort((a, b) => b.year - a.year);
     return list;
-  }, [q, county, tier, topic, medium, year, sort]);
+  }, [q, county, topic, medium, year, sort]);
 
   const years = Array.from({ length: 2026 - 2016 + 1 }, (_, i) => 2016 + i);
 
-  type LibrarySearch = z.infer<typeof searchSchema>;
-  const update = (patch: Partial<LibrarySearch>) => {
-    navigate({ to: ".", search: (prev: LibrarySearch) => ({ ...prev, ...patch }) });
+  type S = z.infer<typeof searchSchema>;
+  const update = (patch: Partial<S>) => {
+    navigate({ to: ".", search: (prev: S) => ({ ...prev, ...patch }) });
   };
 
   return (
     <>
       <PageHeader
-        eyebrow="Evidence library"
-        title="Search the full BAHEC catalog"
-        lede="Every record includes publisher, evidence tier, jurisdiction, topics, and a verified external URL. Filters combine (AND)."
+        eyebrow="Sources"
+        title="Everything indexed"
+        lede="Every report, audit, dataset, and article this site cites, in one filterable index. Each record links directly to its publisher."
       />
       <div className="mx-auto max-w-7xl px-6 py-10">
-        {/* Search + filters */}
         <div className="catalog-card mb-8">
-          <label className="small-caps text-xs text-brick" htmlFor="q">
-            Search title, publisher, jurisdiction, topics, notes
-          </label>
+          <label className="small-caps text-xs text-brick" htmlFor="q">Search</label>
           <input
             id="q"
             type="search"
@@ -90,9 +82,8 @@ function LibraryPage() {
             placeholder="e.g. Oakland audit, PIT, permanent supportive housing"
             className="mt-2 w-full rounded-sm border border-border bg-background px-3 py-2 text-base focus:border-brick focus:outline-none"
           />
-          <div className="mt-4 grid gap-3 md:grid-cols-3 lg:grid-cols-6">
+          <div className="mt-4 grid gap-3 md:grid-cols-3 lg:grid-cols-5">
             <Select label="County" value={county} onChange={(v) => update({ county: v })} options={["", ...COUNTIES]} />
-            <Select label="Tier" value={tier} onChange={(v) => update({ tier: v })} options={["", "A", "B", "C", "D", "E"]} />
             <Select
               label="Topic"
               value={topic}
@@ -107,23 +98,16 @@ function LibraryPage() {
           <div className="mt-3 flex items-center justify-between text-xs text-muted-foreground">
             <div>
               <span className="font-mono text-foreground">{filtered.length}</span> of{" "}
-              <span className="font-mono">{SOURCES.length}</span> records
+              <span className="font-mono">{SOURCES.length}</span>
             </div>
             <button
-              onClick={() =>
-                navigate({ to: ".", search: { q: "", county: "", tier: "", topic: "", medium: "", year: "", sort: "newest" } })
-              }
+              onClick={() => navigate({ to: ".", search: { q: "", county: "", topic: "", medium: "", year: "", sort: "newest" } })}
               className="text-brick hover:underline"
             >
-              Reset filters
+              Reset
             </button>
           </div>
         </div>
-
-        <MethodCallout title="Disclosure">
-          Link status means the publisher or institutional URL responded during
-          verification; it does not imply endorsement of every claim.
-        </MethodCallout>
 
         <div className="grid gap-4 md:grid-cols-2">
           {filtered.map((s) => (
@@ -131,7 +115,7 @@ function LibraryPage() {
           ))}
           {filtered.length === 0 && (
             <div className="col-span-full rounded-sm border border-dashed border-border p-10 text-center text-muted-foreground">
-              No records match these filters.
+              No records match.
             </div>
           )}
         </div>
