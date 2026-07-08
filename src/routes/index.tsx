@@ -123,11 +123,12 @@ function HomePage() {
       <section>
         <div className="mx-auto max-w-7xl px-6 py-14">
           <SectionHeading eyebrow="Data" title="Start with the numbers" />
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             <DataCard to="/counts" label="Counts" description="Point-in-Time counts for each of the nine counties, 2017–2024, with a toggleable line chart." />
             <DataCard to="/housing-gap" label="Housing gap" description="RHNA allocation vs permits issued, 6th cycle (2023–2031)." />
             <DataCard to="/spending" label="Spending" description="HHAP rounds, Homekey rounds, and county budgets with outcomes where published." />
             <DataCard to="/sweeps" label="Sweeps" description="Dated log of major SF, Oakland, and San Jose encampment resolutions." />
+            <DataCard to="/oak-311" label="311 live · Oakland" description="Live and recent Oakland OAK 311 encampment-related reports, pulled from the SeeClickFix API." />
           </div>
         </div>
       </section>
@@ -307,7 +308,7 @@ function Stat({ label, value, sub, cite }: { label: string; value: string; sub?:
   );
 }
 
-function DataCard({ to, label, description }: { to: "/counts" | "/housing-gap" | "/spending" | "/sweeps"; label: string; description: string }) {
+function DataCard({ to, label, description }: { to: "/counts" | "/housing-gap" | "/spending" | "/sweeps" | "/oak-311"; label: string; description: string }) {
   return (
     <Link to={to} className="catalog-card hover:catalog-card-hover block">
       <div className="small-caps text-xs text-brick">{label}</div>
