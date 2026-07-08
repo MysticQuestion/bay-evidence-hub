@@ -286,7 +286,7 @@ export const SOURCES: Source[] = [
     year: 2024,
     medium: "audit",
     tier: "A",
-    jurisdictions: ["California", "San Jose", "San Diego"] as County[],
+    jurisdictions: ["California"],
     topics: ["money-contracts-accountability", "public-funding"],
     url: "https://www.auditor.ca.gov/reports/2023-102-2/",
     access: "open",
