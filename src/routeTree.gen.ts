@@ -10,11 +10,43 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as TimelineRouteImport } from './routes/timeline'
+import { Route as SweepsRouteImport } from './routes/sweeps'
+import { Route as SpendingRouteImport } from './routes/spending'
+import { Route as SourcesRouteImport } from './routes/sources'
+import { Route as HousingGapRouteImport } from './routes/housing-gap'
+import { Route as CountsRouteImport } from './routes/counts'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
+import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
 
 const TimelineRoute = TimelineRouteImport.update({
   id: '/timeline',
   path: '/timeline',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SweepsRoute = SweepsRouteImport.update({
+  id: '/sweeps',
+  path: '/sweeps',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SpendingRoute = SpendingRouteImport.update({
+  id: '/spending',
+  path: '/spending',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SourcesRoute = SourcesRouteImport.update({
+  id: '/sources',
+  path: '/sources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HousingGapRoute = HousingGapRouteImport.update({
+  id: '/housing-gap',
+  path: '/housing-gap',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CountsRoute = CountsRouteImport.update({
+  id: '/counts',
+  path: '/counts',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IndexRoute = IndexRouteImport.update({
@@ -22,31 +54,97 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProgramsIndexRoute = ProgramsIndexRouteImport.update({
+  id: '/programs/',
+  path: '/programs/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProgramsSlugRoute = ProgramsSlugRouteImport.update({
+  id: '/programs/$slug',
+  path: '/programs/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/counts': typeof CountsRoute
+  '/housing-gap': typeof HousingGapRoute
+  '/sources': typeof SourcesRoute
+  '/spending': typeof SpendingRoute
+  '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/programs/$slug': typeof ProgramsSlugRoute
+  '/programs/': typeof ProgramsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/counts': typeof CountsRoute
+  '/housing-gap': typeof HousingGapRoute
+  '/sources': typeof SourcesRoute
+  '/spending': typeof SpendingRoute
+  '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/programs/$slug': typeof ProgramsSlugRoute
+  '/programs': typeof ProgramsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/counts': typeof CountsRoute
+  '/housing-gap': typeof HousingGapRoute
+  '/sources': typeof SourcesRoute
+  '/spending': typeof SpendingRoute
+  '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/programs/$slug': typeof ProgramsSlugRoute
+  '/programs/': typeof ProgramsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/timeline'
+  fullPaths:
+    | '/'
+    | '/counts'
+    | '/housing-gap'
+    | '/sources'
+    | '/spending'
+    | '/sweeps'
+    | '/timeline'
+    | '/programs/$slug'
+    | '/programs/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/timeline'
-  id: '__root__' | '/' | '/timeline'
+  to:
+    | '/'
+    | '/counts'
+    | '/housing-gap'
+    | '/sources'
+    | '/spending'
+    | '/sweeps'
+    | '/timeline'
+    | '/programs/$slug'
+    | '/programs'
+  id:
+    | '__root__'
+    | '/'
+    | '/counts'
+    | '/housing-gap'
+    | '/sources'
+    | '/spending'
+    | '/sweeps'
+    | '/timeline'
+    | '/programs/$slug'
+    | '/programs/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CountsRoute: typeof CountsRoute
+  HousingGapRoute: typeof HousingGapRoute
+  SourcesRoute: typeof SourcesRoute
+  SpendingRoute: typeof SpendingRoute
+  SweepsRoute: typeof SweepsRoute
   TimelineRoute: typeof TimelineRoute
+  ProgramsSlugRoute: typeof ProgramsSlugRoute
+  ProgramsIndexRoute: typeof ProgramsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -58,6 +156,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TimelineRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sweeps': {
+      id: '/sweeps'
+      path: '/sweeps'
+      fullPath: '/sweeps'
+      preLoaderRoute: typeof SweepsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/spending': {
+      id: '/spending'
+      path: '/spending'
+      fullPath: '/spending'
+      preLoaderRoute: typeof SpendingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sources': {
+      id: '/sources'
+      path: '/sources'
+      fullPath: '/sources'
+      preLoaderRoute: typeof SourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/housing-gap': {
+      id: '/housing-gap'
+      path: '/housing-gap'
+      fullPath: '/housing-gap'
+      preLoaderRoute: typeof HousingGapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/counts': {
+      id: '/counts'
+      path: '/counts'
+      fullPath: '/counts'
+      preLoaderRoute: typeof CountsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -65,12 +198,33 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/programs/': {
+      id: '/programs/'
+      path: '/programs'
+      fullPath: '/programs/'
+      preLoaderRoute: typeof ProgramsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/programs/$slug': {
+      id: '/programs/$slug'
+      path: '/programs/$slug'
+      fullPath: '/programs/$slug'
+      preLoaderRoute: typeof ProgramsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CountsRoute: CountsRoute,
+  HousingGapRoute: HousingGapRoute,
+  SourcesRoute: SourcesRoute,
+  SpendingRoute: SpendingRoute,
+  SweepsRoute: SweepsRoute,
   TimelineRoute: TimelineRoute,
+  ProgramsSlugRoute: ProgramsSlugRoute,
+  ProgramsIndexRoute: ProgramsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

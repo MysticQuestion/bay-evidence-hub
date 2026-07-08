@@ -29,7 +29,7 @@ function SpendingPage() {
   const countyBudgetIds = ["sf-hsh-2425", "alameda-2425", "sccc-osh-2425", "smc-2425", "cc-h3-2425"];
   const latestByCounty = new Map(pitLatestByCounty().map((r) => [r.county, r.total]));
   const perPeh = SPEND_ROWS.filter((r) => countyBudgetIds.includes(r.id)).map((r) => {
-    const pit = latestByCounty.get(r.jurisdiction) ?? 0;
+    const pit = (latestByCounty as Map<string, number>).get(r.jurisdiction) ?? 0;
     return {
       county: r.jurisdiction,
       "$ per person counted": pit ? Math.round(r.allocated / pit) : 0,

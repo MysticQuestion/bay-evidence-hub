@@ -1,7 +1,7 @@
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
 import { Cite, SourcesList } from "@/components/cite";
-import { findProgram, PROGRAMS } from "@/lib/data/program-profiles";
+import { findProgram, PROGRAMS, type Article, type KeyNumber, type PrimaryDoc } from "@/lib/data/program-profiles";
 
 export const Route = createFileRoute("/programs/$slug")({
   loader: ({ params }) => {
@@ -80,7 +80,7 @@ function ProgramPage() {
         <section>
           <h2 className="small-caps text-xs text-brick mb-3">Key numbers</h2>
           <div className="grid gap-3 sm:grid-cols-2">
-            {program.keyNumbers.map((k) => (
+            {program.keyNumbers.map((k: KeyNumber) => (
               <div key={k.label} className="catalog-card">
                 <div className="text-xs text-muted-foreground">{k.label}</div>
                 <div className="mt-1 font-serif text-2xl font-semibold">
@@ -100,7 +100,7 @@ function ProgramPage() {
             scoring.
           </p>
           <ol className="space-y-4">
-            {program.coverage.slice().sort((a, b) => b.date.localeCompare(a.date)).map((a) => (
+            {program.coverage.slice().sort((a: Article, b: Article) => b.date.localeCompare(a.date)).map((a: Article) => (
               <li key={a.url} className="border-l-2 border-border pl-4">
                 <div className="flex flex-wrap items-baseline gap-2 text-xs text-muted-foreground">
                   <span className="font-mono text-brick">{a.date}</span>
@@ -124,7 +124,7 @@ function ProgramPage() {
         <section>
           <h2 className="small-caps text-xs text-brick mb-3">Primary documents</h2>
           <ul className="space-y-2 text-sm">
-            {program.primaryDocs.map((d) => (
+            {program.primaryDocs.map((d: PrimaryDoc) => (
               <li key={d.url}>
                 <a href={d.url} target="_blank" rel="noopener noreferrer" className="text-brick underline decoration-brick/40 underline-offset-2 hover:decoration-brick">
                   {d.label}
