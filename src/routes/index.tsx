@@ -1,11 +1,48 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { SOURCES, COUNTIES } from "@/lib/sources";
+import { SOURCES, COUNTIES, TOPIC_LABEL, type Topic } from "@/lib/sources";
 import { SectionHeading } from "@/components/editorial";
 import { Cite, SourcesList } from "@/components/cite";
 import { pitRegionalTotal, PIT_YEARS } from "@/lib/data/pit-counts";
 import { RHNA_REGIONAL } from "@/lib/data/rhna";
 import { HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
 import { PROGRAMS } from "@/lib/data/program-profiles";
+
+const FEATURED_INVESTIGATIONS: {
+  sourceId: string;
+  collection: Topic;
+  why: string;
+}[] = [
+  {
+    sourceId: "csa-2023-102-1",
+    collection: "money-contracts-accountability",
+    why: "The state auditor's finding that California can't track outcomes on billions in homelessness spending — the primary document behind most accountability reporting since 2024.",
+  },
+  {
+    sourceId: "sf-cgj-2026",
+    collection: "data-methodology",
+    why: "A 2026 Civil Grand Jury report on the data and oversight gaps inside San Francisco's homelessness system, with specific findings on HSH's own systems.",
+  },
+  {
+    sourceId: "oak-audit-2022",
+    collection: "money-contracts-accountability",
+    why: "Oakland's own auditor on how the city delivers homelessness services and manages encampments — read alongside the 2024 follow-up on which recommendations were implemented.",
+  },
+  {
+    sourceId: "sf-controller-shelter-2024",
+    collection: "shelter-system",
+    why: "The SF Controller's structural assessment of the shelter portfolio and its utilization — the source for most claims about shelter capacity in San Francisco.",
+  },
+  {
+    sourceId: "ucsf-caspeh",
+    collection: "causes-pathways",
+    why: "The largest representative study of California adults experiencing homelessness in decades. Underpins nearly every population-level claim on causes, income, and health.",
+  },
+  {
+    sourceId: "terner-edge",
+    collection: "prevention-inflow",
+    why: "Quantifies extremely-low-income Bay Area renters' cost burden and eviction risk — the pipeline into homelessness that inflow-prevention arguments turn on.",
+  },
+];
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -159,6 +196,65 @@ function HomePage() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* Featured investigations */}
+      <section className="rule-top">
+        <div className="mx-auto max-w-7xl px-6 py-14">
+          <SectionHeading
+            eyebrow="Featured investigations"
+            title="What to read first"
+          />
+          <p className="mb-6 max-w-2xl text-sm text-muted-foreground">
+            A curated set of primary documents that most other reporting builds on.
+            Each entry links to the original and to the collection where it lives
+            alongside related evidence.
+          </p>
+          <ol className="grid gap-4 md:grid-cols-2">
+            {FEATURED_INVESTIGATIONS.map((f, i) => {
+              const s = SOURCES.find((x) => x.id === f.sourceId);
+              if (!s) return null;
+              return (
+                <li key={f.sourceId} className="catalog-card flex flex-col">
+                  <div className="flex items-baseline gap-3 text-xs text-muted-foreground">
+                    <span className="font-mono text-brick">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="font-mono">{s.year}</span>
+                    <span aria-hidden>·</span>
+                    <span className="uppercase tracking-wider">{s.publisher}</span>
+                  </div>
+                  <h3 className="mt-2 font-serif text-lg leading-snug text-foreground">
+                    {s.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-foreground/85">{f.why}</p>
+                  <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border pt-3 text-xs">
+                    <a
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-brick hover:underline"
+                    >
+                      Open source ↗
+                    </a>
+                    <Link
+                      to="/sources"
+                      search={{ q: "", county: "", topic: f.collection, medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "newest" }}
+                      className="text-muted-foreground hover:text-brick"
+                    >
+                      Collection: {TOPIC_LABEL[f.collection]} →
+                    </Link>
+                    <Link
+                      to="/sources"
+                      search={{ q: s.title, county: "", topic: "", medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "relevance" }}
+                      className="ml-auto text-muted-foreground hover:text-brick"
+                    >
+                      Library record →
+                    </Link>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
         </div>
       </section>
 
