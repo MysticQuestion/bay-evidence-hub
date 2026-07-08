@@ -199,6 +199,65 @@ function HomePage() {
         </div>
       </section>
 
+      {/* Featured investigations */}
+      <section className="rule-top">
+        <div className="mx-auto max-w-7xl px-6 py-14">
+          <SectionHeading
+            eyebrow="Featured investigations"
+            title="What to read first"
+          />
+          <p className="mb-6 max-w-2xl text-sm text-muted-foreground">
+            A curated set of primary documents that most other reporting builds on.
+            Each entry links to the original and to the collection where it lives
+            alongside related evidence.
+          </p>
+          <ol className="grid gap-4 md:grid-cols-2">
+            {FEATURED_INVESTIGATIONS.map((f, i) => {
+              const s = SOURCES.find((x) => x.id === f.sourceId);
+              if (!s) return null;
+              return (
+                <li key={f.sourceId} className="catalog-card flex flex-col">
+                  <div className="flex items-baseline gap-3 text-xs text-muted-foreground">
+                    <span className="font-mono text-brick">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="font-mono">{s.year}</span>
+                    <span aria-hidden>·</span>
+                    <span className="uppercase tracking-wider">{s.publisher}</span>
+                  </div>
+                  <h3 className="mt-2 font-serif text-lg leading-snug text-foreground">
+                    {s.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-foreground/85">{f.why}</p>
+                  <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border pt-3 text-xs">
+                    <a
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-brick hover:underline"
+                    >
+                      Open source ↗
+                    </a>
+                    <Link
+                      to="/sources"
+                      search={{ q: "", county: "", topic: f.collection, medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "newest" }}
+                      className="text-muted-foreground hover:text-brick"
+                    >
+                      Collection: {TOPIC_LABEL[f.collection]} →
+                    </Link>
+                    <Link
+                      to="/sources"
+                      search={{ q: s.title, county: "", topic: "", medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "relevance" }}
+                      className="ml-auto text-muted-foreground hover:text-brick"
+                    >
+                      Library record →
+                    </Link>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      </section>
+
       {/* Nine-county navigator */}
       <section className="rule-top bg-muted/30">
         <div className="mx-auto max-w-7xl px-6 py-14">
