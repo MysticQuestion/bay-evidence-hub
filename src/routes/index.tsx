@@ -12,9 +12,9 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Bay Area Homelessness Evidence Center" },
-      { name: "description", content: "Homelessness data, program profiles, and reporting for the nine Bay Area counties, 2016–present. Every claim links to its primary source." },
+      { name: "description", content: "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism." },
       { property: "og:title", content: "Bay Area Homelessness Evidence Center" },
-      { property: "og:description", content: "Charts, program profiles, and source-linked reporting on homelessness across the nine Bay Area counties." },
+      { property: "og:description", content: "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism." },
     ],
   }),
   component: HomePage,

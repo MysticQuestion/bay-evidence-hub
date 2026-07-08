@@ -89,10 +89,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         property: "og:description",
         content:
-          "A verified, tiered evidence library on Bay Area homelessness: audits, peer-reviewed studies, county data, and accountability journalism.",
+          "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Bay Area Homelessness Evidence Center" },
+      { name: "twitter:description", content: "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
