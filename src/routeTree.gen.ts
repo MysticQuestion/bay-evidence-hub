@@ -9,6 +9,7 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as WatchListenRouteImport } from './routes/watch-listen'
 import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as SweepsRouteImport } from './routes/sweeps'
 import { Route as SpendingRouteImport } from './routes/spending'
@@ -20,6 +21,11 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
 
+const WatchListenRoute = WatchListenRouteImport.update({
+  id: '/watch-listen',
+  path: '/watch-listen',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TimelineRoute = TimelineRouteImport.update({
   id: '/timeline',
   path: '/timeline',
@@ -80,6 +86,7 @@ export interface FileRoutesByFullPath {
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/watch-listen': typeof WatchListenRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs/': typeof ProgramsIndexRoute
 }
@@ -92,6 +99,7 @@ export interface FileRoutesByTo {
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/watch-listen': typeof WatchListenRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs': typeof ProgramsIndexRoute
 }
@@ -105,6 +113,7 @@ export interface FileRoutesById {
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/watch-listen': typeof WatchListenRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs/': typeof ProgramsIndexRoute
 }
@@ -119,6 +128,7 @@ export interface FileRouteTypes {
     | '/spending'
     | '/sweeps'
     | '/timeline'
+    | '/watch-listen'
     | '/programs/$slug'
     | '/programs/'
   fileRoutesByTo: FileRoutesByTo
@@ -131,6 +141,7 @@ export interface FileRouteTypes {
     | '/spending'
     | '/sweeps'
     | '/timeline'
+    | '/watch-listen'
     | '/programs/$slug'
     | '/programs'
   id:
@@ -143,6 +154,7 @@ export interface FileRouteTypes {
     | '/spending'
     | '/sweeps'
     | '/timeline'
+    | '/watch-listen'
     | '/programs/$slug'
     | '/programs/'
   fileRoutesById: FileRoutesById
@@ -156,12 +168,20 @@ export interface RootRouteChildren {
   SpendingRoute: typeof SpendingRoute
   SweepsRoute: typeof SweepsRoute
   TimelineRoute: typeof TimelineRoute
+  WatchListenRoute: typeof WatchListenRoute
   ProgramsSlugRoute: typeof ProgramsSlugRoute
   ProgramsIndexRoute: typeof ProgramsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/watch-listen': {
+      id: '/watch-listen'
+      path: '/watch-listen'
+      fullPath: '/watch-listen'
+      preLoaderRoute: typeof WatchListenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/timeline': {
       id: '/timeline'
       path: '/timeline'
@@ -244,6 +264,7 @@ const rootRouteChildren: RootRouteChildren = {
   SpendingRoute: SpendingRoute,
   SweepsRoute: SweepsRoute,
   TimelineRoute: TimelineRoute,
+  WatchListenRoute: WatchListenRoute,
   ProgramsSlugRoute: ProgramsSlugRoute,
   ProgramsIndexRoute: ProgramsIndexRoute,
 }

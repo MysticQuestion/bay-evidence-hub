@@ -46,8 +46,9 @@ function JournalismPage() {
     return [...list].sort((a, b) => b.year - a.year);
   }, [outlet, year]);
 
-  const update = (patch: Partial<z.infer<typeof searchSchema>>) => {
-    navigate({ to: ".", search: (prev) => ({ ...prev, ...patch }) });
+  type SearchState = z.infer<typeof searchSchema>;
+  const update = (patch: Partial<SearchState>) => {
+    navigate({ to: ".", search: (prev: SearchState) => ({ ...prev, ...patch }) });
   };
 
   return (
