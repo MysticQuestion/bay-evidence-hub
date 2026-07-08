@@ -1,48 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { SOURCES, COUNTIES, TOPIC_LABEL, type Topic } from "@/lib/sources";
+import { SOURCES, COUNTIES, TOPIC_LABEL } from "@/lib/sources";
 import { SectionHeading } from "@/components/editorial";
 import { Cite, SourcesList } from "@/components/cite";
 import { pitRegionalTotal, PIT_YEARS } from "@/lib/data/pit-counts";
 import { RHNA_REGIONAL } from "@/lib/data/rhna";
 import { HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
 import { PROGRAMS } from "@/lib/data/program-profiles";
-
-const FEATURED_INVESTIGATIONS: {
-  sourceId: string;
-  collection: Topic;
-  why: string;
-}[] = [
-  {
-    sourceId: "csa-2023-102-1",
-    collection: "money-contracts-accountability",
-    why: "The state auditor's finding that California can't track outcomes on billions in homelessness spending — the primary document behind most accountability reporting since 2024.",
-  },
-  {
-    sourceId: "sf-cgj-2026",
-    collection: "data-methodology",
-    why: "A 2026 Civil Grand Jury report on the data and oversight gaps inside San Francisco's homelessness system, with specific findings on HSH's own systems.",
-  },
-  {
-    sourceId: "oak-audit-2022",
-    collection: "money-contracts-accountability",
-    why: "Oakland's own auditor on how the city delivers homelessness services and manages encampments — read alongside the 2024 follow-up on which recommendations were implemented.",
-  },
-  {
-    sourceId: "sf-controller-shelter-2024",
-    collection: "shelter-system",
-    why: "The SF Controller's structural assessment of the shelter portfolio and its utilization — the source for most claims about shelter capacity in San Francisco.",
-  },
-  {
-    sourceId: "ucsf-caspeh",
-    collection: "causes-pathways",
-    why: "The largest representative study of California adults experiencing homelessness in decades. Underpins nearly every population-level claim on causes, income, and health.",
-  },
-  {
-    sourceId: "terner-edge",
-    collection: "prevention-inflow",
-    why: "Quantifies extremely-low-income Bay Area renters' cost burden and eviction risk — the pipeline into homelessness that inflow-prevention arguments turn on.",
-  },
-];
+import { FEATURED_INVESTIGATIONS } from "@/lib/data/featured-investigations";
 
 export const Route = createFileRoute("/")({
   head: () => ({
