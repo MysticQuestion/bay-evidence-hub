@@ -165,55 +165,79 @@ function HomePage() {
       </section>
 
       {/* Featured investigations */}
-      <section className="rule-top">
+      <section className="rule-top" aria-labelledby="featured-investigations-heading">
         <div className="mx-auto max-w-7xl px-6 py-14">
           <SectionHeading
             eyebrow="Featured investigations"
             title="What to read first"
           />
-          <p className="mb-6 max-w-2xl text-sm text-muted-foreground">
+          <p id="featured-investigations-desc" className="mb-6 max-w-2xl text-sm text-muted-foreground">
             A curated set of primary documents that most other reporting builds on.
             Each entry links to the original and to the collection where it lives
             alongside related evidence.
           </p>
-          <ol className="grid gap-4 md:grid-cols-2">
+          {/* Visually-hidden heading target for aria-labelledby */}
+          <h2 id="featured-investigations-heading" className="sr-only">Featured investigations</h2>
+          <ol className="grid gap-4 md:grid-cols-2" aria-describedby="featured-investigations-desc">
             {FEATURED_INVESTIGATIONS.map((f, i) => {
               const s = SOURCES.find((x) => x.id === f.sourceId);
               if (!s) return null;
+              const titleId = `featured-${f.sourceId}-title`;
+              const whyId = `featured-${f.sourceId}-why`;
+              const collectionLabel = TOPIC_LABEL[f.collection];
               return (
                 <li key={f.sourceId} className="catalog-card flex flex-col">
                   <div className="flex items-baseline gap-3 text-xs text-muted-foreground">
-                    <span className="font-mono text-brick">{String(i + 1).padStart(2, "0")}</span>
-                    <span className="font-mono">{s.year}</span>
-                    <span aria-hidden>·</span>
-                    <span className="uppercase tracking-wider">{s.publisher}</span>
+                    <span aria-hidden="true" className="font-mono text-brick">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                    <span className="sr-only">Item {i + 1} of {FEATURED_INVESTIGATIONS.length}.</span>
+                    <span className="font-mono">
+                      <span className="sr-only">Published </span>
+                      {s.year}
+                    </span>
+                    <span aria-hidden="true">·</span>
+                    <span className="uppercase tracking-wider">
+                      <span className="sr-only">Publisher: </span>
+                      {s.publisher}
+                    </span>
                   </div>
-                  <h3 className="mt-2 font-serif text-lg leading-snug text-foreground">
+                  <h3 id={titleId} className="mt-2 font-serif text-lg leading-snug text-foreground">
                     {s.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-foreground/85">{f.why}</p>
+                  <p id={whyId} className="mt-2 text-sm leading-relaxed text-foreground/85">
+                    {f.why}
+                  </p>
                   <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border pt-3 text-xs">
                     <a
                       href={s.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-semibold text-brick hover:underline"
+                      aria-labelledby={`${titleId} open-source-suffix-${f.sourceId}`}
+                      aria-describedby={whyId}
+                      className="inline-flex items-center gap-1 rounded-sm font-semibold text-brick hover:underline focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
                     >
-                      Open source ↗
+                      Open source
+                      <span aria-hidden="true">↗</span>
+                      <span id={`open-source-suffix-${f.sourceId}`} className="sr-only">
+                        , {s.publisher}, opens in a new tab
+                      </span>
                     </a>
                     <Link
                       to="/sources"
                       search={{ q: "", county: "", topic: f.collection, medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "newest" }}
-                      className="text-muted-foreground hover:text-brick"
+                      aria-label={`Browse the ${collectionLabel} collection, related to ${s.title}`}
+                      className="rounded-sm text-muted-foreground hover:text-brick focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
                     >
-                      Collection: {TOPIC_LABEL[f.collection]} →
+                      Collection: {collectionLabel} <span aria-hidden="true">→</span>
                     </Link>
                     <Link
                       to="/sources"
                       search={{ q: s.title, county: "", topic: "", medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "relevance" }}
-                      className="ml-auto text-muted-foreground hover:text-brick"
+                      aria-label={`Open library record for ${s.title}`}
+                      className="ml-auto rounded-sm text-muted-foreground hover:text-brick focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
                     >
-                      Library record →
+                      Library record <span aria-hidden="true">→</span>
                     </Link>
                   </div>
                 </li>
@@ -222,6 +246,7 @@ function HomePage() {
           </ol>
         </div>
       </section>
+
 
       {/* Nine-county navigator */}
       <section className="rule-top bg-muted/30">
