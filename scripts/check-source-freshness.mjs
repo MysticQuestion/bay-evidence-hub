@@ -113,14 +113,17 @@ const changedSources = results.filter((item) => item.changed).map((item) => item
 const brokenSources = results
   .filter((item) => item.status === null || item.status >= 400)
   .map((item) => item.sourceId);
+const newlyBrokenSources = results
+  .filter((item) => item.newlyBroken)
+  .map((item) => item.sourceId);
 
 if (process.env.GITHUB_OUTPUT) {
   await writeFile(
     process.env.GITHUB_OUTPUT,
-    `changed_count=${changedSources.length}\nbroken_count=${brokenSources.length}\nchanged_sources=${changedSources.join(",")}\nbroken_sources=${brokenSources.join(",")}\n`,
+    `changed_count=${changedSources.length}\nbroken_count=${brokenSources.length}\nnewly_broken_count=${newlyBrokenSources.length}\nchanged_sources=${changedSources.join(",")}\nbroken_sources=${brokenSources.join(",")}\nnewly_broken_sources=${newlyBrokenSources.join(",")}\n`,
     { flag: "a" },
   );
 }
 
 console.log(`Checked ${results.length} authoritative sources.`);
-console.log(`Changed: ${changedSources.length}; broken: ${brokenSources.length}.`);
+console.log(`Changed: ${changedSources.length}; broken: ${brokenSources.length}; newly broken: ${newlyBrokenSources.length}.`);
