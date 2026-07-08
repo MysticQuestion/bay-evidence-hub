@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastReviewed": "2026-07-08",
+  "sources": [
+    {
+      "id": "SRC-HUD-AHAR",
+      "name": "HUD Annual Homelessness Assessment Report data and reports",
+      "publisher": "U.S. Department of Housing and Urban Development",
+      "canonicalUrl": "https://www.huduser.gov/portal/datasets/ahar.html",
+      "sourceTier": "A",
+      "scope": ["national", "state", "continuum-of-care"],
+      "recordClasses": ["PIT", "HIC", "AHAR", "system-performance"],
+      "expectedCadence": "annual",
+      "checkCadence": "monthly",
+      "freshnessState": "CURRENT",
+      "evidenceQualityState": "VERIFIED",
+      "notes": "Track publication date separately from January PIT/HIC reference period. Preserve methodology and comparability notes by year."
+    },
+    {
+      "id": "SRC-CA-HDIS",
+      "name": "California Homeless Data Integration System",
+      "publisher": "California Interagency Council on Homelessness",
+      "canonicalUrl": "https://www.bcsh.ca.gov/calich/hdis.html",
+      "sourceTier": "A",
+      "scope": ["california", "continuum-of-care"],
+      "recordClasses": ["HMIS-derived service use", "demographics", "cross-jurisdictional analysis"],
+      "expectedCadence": "quarterly collection; publication schedule varies",
+      "checkCadence": "monthly",
+      "freshnessState": "CURRENT",
+      "evidenceQualityState": "VERIFIED",
+      "notes": "HDIS covers HMIS-participating services and does not represent every person or service interaction. Preserve coverage limitations in every downstream display."
+    }
+  ]
+}
