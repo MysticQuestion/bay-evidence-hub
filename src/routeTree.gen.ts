@@ -14,6 +14,7 @@ import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as SweepsRouteImport } from './routes/sweeps'
 import { Route as SpendingRouteImport } from './routes/spending'
 import { Route as SourcesRouteImport } from './routes/sources'
+import { Route as Oak311RouteImport } from './routes/oak-311'
 import { Route as JournalismRouteImport } from './routes/journalism'
 import { Route as HousingGapRouteImport } from './routes/housing-gap'
 import { Route as CountsRouteImport } from './routes/counts'
@@ -44,6 +45,11 @@ const SpendingRoute = SpendingRouteImport.update({
 const SourcesRoute = SourcesRouteImport.update({
   id: '/sources',
   path: '/sources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Oak311Route = Oak311RouteImport.update({
+  id: '/oak-311',
+  path: '/oak-311',
   getParentRoute: () => rootRouteImport,
 } as any)
 const JournalismRoute = JournalismRouteImport.update({
@@ -82,6 +88,7 @@ export interface FileRoutesByFullPath {
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
+  '/oak-311': typeof Oak311Route
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -95,6 +102,7 @@ export interface FileRoutesByTo {
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
+  '/oak-311': typeof Oak311Route
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -109,6 +117,7 @@ export interface FileRoutesById {
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
+  '/oak-311': typeof Oak311Route
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -124,6 +133,7 @@ export interface FileRouteTypes {
     | '/counts'
     | '/housing-gap'
     | '/journalism'
+    | '/oak-311'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -137,6 +147,7 @@ export interface FileRouteTypes {
     | '/counts'
     | '/housing-gap'
     | '/journalism'
+    | '/oak-311'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -150,6 +161,7 @@ export interface FileRouteTypes {
     | '/counts'
     | '/housing-gap'
     | '/journalism'
+    | '/oak-311'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -164,6 +176,7 @@ export interface RootRouteChildren {
   CountsRoute: typeof CountsRoute
   HousingGapRoute: typeof HousingGapRoute
   JournalismRoute: typeof JournalismRoute
+  Oak311Route: typeof Oak311Route
   SourcesRoute: typeof SourcesRoute
   SpendingRoute: typeof SpendingRoute
   SweepsRoute: typeof SweepsRoute
@@ -208,6 +221,13 @@ declare module '@tanstack/react-router' {
       path: '/sources'
       fullPath: '/sources'
       preLoaderRoute: typeof SourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/oak-311': {
+      id: '/oak-311'
+      path: '/oak-311'
+      fullPath: '/oak-311'
+      preLoaderRoute: typeof Oak311RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/journalism': {
@@ -260,6 +280,7 @@ const rootRouteChildren: RootRouteChildren = {
   CountsRoute: CountsRoute,
   HousingGapRoute: HousingGapRoute,
   JournalismRoute: JournalismRoute,
+  Oak311Route: Oak311Route,
   SourcesRoute: SourcesRoute,
   SpendingRoute: SpendingRoute,
   SweepsRoute: SweepsRoute,
