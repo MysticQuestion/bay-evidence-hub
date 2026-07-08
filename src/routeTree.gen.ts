@@ -9,16 +9,23 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as WatchListenRouteImport } from './routes/watch-listen'
 import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as SweepsRouteImport } from './routes/sweeps'
 import { Route as SpendingRouteImport } from './routes/spending'
 import { Route as SourcesRouteImport } from './routes/sources'
+import { Route as JournalismRouteImport } from './routes/journalism'
 import { Route as HousingGapRouteImport } from './routes/housing-gap'
 import { Route as CountsRouteImport } from './routes/counts'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
 
+const WatchListenRoute = WatchListenRouteImport.update({
+  id: '/watch-listen',
+  path: '/watch-listen',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TimelineRoute = TimelineRouteImport.update({
   id: '/timeline',
   path: '/timeline',
@@ -37,6 +44,11 @@ const SpendingRoute = SpendingRouteImport.update({
 const SourcesRoute = SourcesRouteImport.update({
   id: '/sources',
   path: '/sources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JournalismRoute = JournalismRouteImport.update({
+  id: '/journalism',
+  path: '/journalism',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HousingGapRoute = HousingGapRouteImport.update({
@@ -69,10 +81,12 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
+  '/journalism': typeof JournalismRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/watch-listen': typeof WatchListenRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs/': typeof ProgramsIndexRoute
 }
@@ -80,10 +94,12 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
+  '/journalism': typeof JournalismRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/watch-listen': typeof WatchListenRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs': typeof ProgramsIndexRoute
 }
@@ -92,10 +108,12 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
+  '/journalism': typeof JournalismRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/watch-listen': typeof WatchListenRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs/': typeof ProgramsIndexRoute
 }
@@ -105,10 +123,12 @@ export interface FileRouteTypes {
     | '/'
     | '/counts'
     | '/housing-gap'
+    | '/journalism'
     | '/sources'
     | '/spending'
     | '/sweeps'
     | '/timeline'
+    | '/watch-listen'
     | '/programs/$slug'
     | '/programs/'
   fileRoutesByTo: FileRoutesByTo
@@ -116,10 +136,12 @@ export interface FileRouteTypes {
     | '/'
     | '/counts'
     | '/housing-gap'
+    | '/journalism'
     | '/sources'
     | '/spending'
     | '/sweeps'
     | '/timeline'
+    | '/watch-listen'
     | '/programs/$slug'
     | '/programs'
   id:
@@ -127,10 +149,12 @@ export interface FileRouteTypes {
     | '/'
     | '/counts'
     | '/housing-gap'
+    | '/journalism'
     | '/sources'
     | '/spending'
     | '/sweeps'
     | '/timeline'
+    | '/watch-listen'
     | '/programs/$slug'
     | '/programs/'
   fileRoutesById: FileRoutesById
@@ -139,16 +163,25 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CountsRoute: typeof CountsRoute
   HousingGapRoute: typeof HousingGapRoute
+  JournalismRoute: typeof JournalismRoute
   SourcesRoute: typeof SourcesRoute
   SpendingRoute: typeof SpendingRoute
   SweepsRoute: typeof SweepsRoute
   TimelineRoute: typeof TimelineRoute
+  WatchListenRoute: typeof WatchListenRoute
   ProgramsSlugRoute: typeof ProgramsSlugRoute
   ProgramsIndexRoute: typeof ProgramsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/watch-listen': {
+      id: '/watch-listen'
+      path: '/watch-listen'
+      fullPath: '/watch-listen'
+      preLoaderRoute: typeof WatchListenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/timeline': {
       id: '/timeline'
       path: '/timeline'
@@ -175,6 +208,13 @@ declare module '@tanstack/react-router' {
       path: '/sources'
       fullPath: '/sources'
       preLoaderRoute: typeof SourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/journalism': {
+      id: '/journalism'
+      path: '/journalism'
+      fullPath: '/journalism'
+      preLoaderRoute: typeof JournalismRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/housing-gap': {
@@ -219,10 +259,12 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CountsRoute: CountsRoute,
   HousingGapRoute: HousingGapRoute,
+  JournalismRoute: JournalismRoute,
   SourcesRoute: SourcesRoute,
   SpendingRoute: SpendingRoute,
   SweepsRoute: SweepsRoute,
   TimelineRoute: TimelineRoute,
+  WatchListenRoute: WatchListenRoute,
   ProgramsSlugRoute: ProgramsSlugRoute,
   ProgramsIndexRoute: ProgramsIndexRoute,
 }
