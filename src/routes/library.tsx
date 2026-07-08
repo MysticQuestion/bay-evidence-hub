@@ -64,8 +64,8 @@ function LibraryPage() {
 
   const years = Array.from({ length: 2026 - 2016 + 1 }, (_, i) => 2016 + i);
 
-  const update = (patch: Record<string, string>) => {
-    navigate({ to: ".", search: (prev) => ({ ...prev, ...patch }) });
+  const update = (patch: Partial<z.infer<typeof searchSchema>>) => {
+    navigate({ to: "/library", search: (prev) => ({ ...prev, ...patch }) });
   };
 
   return (
