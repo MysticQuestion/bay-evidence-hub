@@ -173,7 +173,7 @@ function HomePage() {
                 <Link
                   key={c}
                   to="/sources"
-                  search={{ q: "", county: c, topic: "", medium: "", year: "", sort: "newest" }}
+                  search={{ q: "", county: c, topic: "", medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "newest" }}
                   className="catalog-card hover:catalog-card-hover flex items-baseline justify-between"
                 >
                   <span className="font-serif text-lg text-foreground">{c}</span>
