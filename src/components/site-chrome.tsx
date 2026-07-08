@@ -5,11 +5,25 @@ const NAV = [
   { to: "/housing-gap", label: "Housing gap" },
   { to: "/spending", label: "Spending" },
   { to: "/sweeps", label: "Sweeps" },
+  { to: "/oak-311", label: "311 live" },
   { to: "/programs", label: "Programs" },
   { to: "/sources", label: "Sources" },
   { to: "/journalism", label: "Journalism" },
   { to: "/watch-listen", label: "Watch & Listen" },
   { to: "/timeline", label: "Timeline" },
+] as const;
+
+const PARTNER_SITES = [
+  {
+    href: "https://oaklandstreets.live",
+    name: "oaklandstreets.live",
+    role: "Operational civic-intelligence platform for Oakland streets (STREETS ESN, Pure Street).",
+  },
+  {
+    href: "https://www.oaklandca.gov/services/oak-311",
+    name: "OAK 311",
+    role: "City of Oakland service-request system — file an encampment report.",
+  },
 ] as const;
 
 export function SiteHeader() {
@@ -45,7 +59,7 @@ export function SiteFooter() {
   return (
     <footer className="rule-top mt-24 bg-background">
       <div className="mx-auto max-w-7xl px-6 py-10 text-sm text-muted-foreground">
-        <div className="grid gap-8 md:grid-cols-2">
+        <div className="grid gap-8 md:grid-cols-3">
           <div>
             <div className="small-caps mb-2 text-xs text-brick">BAHEC</div>
             <p className="max-w-sm">
@@ -60,6 +74,24 @@ export function SiteFooter() {
               Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo ·
               Santa Clara · Solano · Sonoma.
             </p>
+          </div>
+          <div>
+            <div className="small-caps mb-2 text-xs text-brick">Partner sites</div>
+            <ul className="space-y-2">
+              {PARTNER_SITES.map((p) => (
+                <li key={p.href}>
+                  <a
+                    href={p.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-brick hover:underline"
+                  >
+                    {p.name} ↗
+                  </a>
+                  <div className="text-xs">{p.role}</div>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
         <div className="rule-top mt-8 pt-4 text-xs">

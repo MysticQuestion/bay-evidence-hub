@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { PageHeader } from "@/components/editorial";
 import { SWEEPS } from "@/lib/data/sweeps";
@@ -38,6 +38,27 @@ function SweepsPage() {
         lede="Each entry lists date, location, agencies involved, reported displaced count, and at least one primary news or court source. Displaced counts reflect what the linked source published."
       />
       <div className="mx-auto max-w-7xl px-6 py-10 space-y-10">
+        <aside className="border-l-4 border-brick bg-brick-soft/40 p-4 text-sm">
+          <div className="small-caps mb-1 text-xs text-brick">Live 311 context · Oakland</div>
+          <p className="max-w-3xl leading-relaxed text-foreground/90">
+            Oakland residents file encampment reports through OAK 311 (SeeClickFix). BAHEC
+            indexes those reports live alongside this sweeps log so the enforcement record
+            and the complaint record can be read together.
+          </p>
+          <div className="mt-3 flex flex-wrap gap-3 text-xs">
+            <Link to="/oak-311" className="rounded-sm border border-border bg-background px-2 py-1 font-semibold text-brick hover:border-brick">
+              Open live 311 feed →
+            </Link>
+            <a
+              href="https://oaklandstreets.live"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-sm border border-border bg-background px-2 py-1 text-brick hover:border-brick"
+            >
+              oaklandstreets.live ↗
+            </a>
+          </div>
+        </aside>
         <section className="grid gap-4 sm:grid-cols-3">
           <div className="catalog-card">
             <div className="small-caps text-xs text-brick">Entries shown</div>
