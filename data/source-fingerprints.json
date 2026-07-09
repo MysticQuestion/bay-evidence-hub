@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "checkedAt": "2026-07-09T16:10:21.540Z",
+  "sources": {
+    "SRC-HUD-AHAR": {
+      "status": 202,
+      "finalUrl": "https://www.huduser.gov/portal/datasets/ahar.html",
+      "etag": null,
+      "lastModified": null,
+      "contentLength": 2407,
+      "sha256": "69a997d8a10a260cd5a679536a86f3841bf3dd69ae03054b637bd6189aa90e6f",
+      "checkedAt": "2026-07-09T16:10:21.540Z"
+    },
+    "SRC-CA-HDIS": {
+      "status": null,
+      "finalUrl": "https://www.bcsh.ca.gov/calich/hdis.html",
+      "etag": null,
+      "lastModified": null,
+      "contentLength": null,
+      "sha256": null,
+      "checkedAt": "2026-07-09T16:10:21.540Z"
+    }
+  }
+}
