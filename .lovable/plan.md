@@ -1,83 +1,71 @@
-## Goal
+# Plan: Civic Editorial Modernism + Evidence/Freshness Architecture
 
-Make BAHEC the evidence layer that sits under the STREETS / oaklandstreets.live civic-intelligence site, and pull live Oakland 311 encampment reports in as first-class data alongside the audits, PIT counts, and journalism already indexed.
+Permission-test plan — no code changes made. Scoped against the current tree (`src/styles.css`, `src/lib/sources.ts`, `src/components/{source-card,cite,editorial}.tsx`, `DATA_GOVERNANCE.md`, `data/source-registry.json`, all `src/routes/*`).
 
-## The three things being linked
+## Assumptions
+- "Civic Editorial Modernism" = the aesthetic already latent in the project (serif display, hairline rules, brick/slate palette, small-caps eyebrows, catalog cards). Goal is to codify it as a *constitution* and apply it consistently, not to redesign.
+- "Evidence/freshness architecture" = operationalizing `DATA_GOVERNANCE.md` sections 1–4 (provenance, freshness state, quality state, tier) as first-class typed fields surfaced on every metric and source card.
+- No backend migration in this pass — everything stays typed TS modules, shaped so a later Supabase move is a lift-and-shift.
 
-1. **BAHEC** (this project) — the evidence hub: sources, counts, spending, sweeps, programs.
-2. **STREETS ESN / oaklandstreets.live** — [STREETS (Environmental Sentinel Network by Pure Street)](/projects/872ed083-87d1-474e-8326-0b4afac2e9d9), published at `https://oaklandstreets.lovable.app` (custom domain `oaklandstreets.live`). The operational / civic-intelligence surface.
-3. **Oakland OAK 311** — the real city service-request system (powered by SeeClickFix). Category "Illegal Encampment" is the encampment-report feed.
+## Part A — Design constitution
 
-The link between them should be one-way *and* bidirectional at the UI level, but the data flow is one direction only: 311 → BAHEC (indexed as evidence) and BAHEC ↔ STREETS (cross-linking, shared framing).
+1. **Author `DESIGN_CONSTITUTION.md`** at repo root. One page: principles (evidence over ornament, hairline rules over shadows, serif for claims / sans for chrome / mono for provenance), palette rules (brick = accent only, slate-blue = secondary data, no gradients, no purple), typography scale, spacing rhythm, motion budget (≤150ms, no parallax), accessibility floor (WCAG 2.2 AA, visible focus rings on brick).
+2. **Harden `src/styles.css` tokens** — add semantic aliases the constitution names: `--evidence-tier-a/b/c/d/e`, `--freshness-current/due/overdue/superseded`, `--quality-verified/partial/contested/incomplete`. Register them in `@theme inline` so Tailwind classes (`bg-freshness-overdue`, `text-tier-a`) resolve. Extend `.dark` with the same set.
+3. **Add editorial utilities** to `styles.css`: `@utility eyebrow`, `@utility byline`, `@utility provenance-line` (mono, 11px), `@utility metric-figure` (serif, tabular-nums), `@utility rule-both`. Keep existing `catalog-card` / `small-caps`.
+4. **Component primitives** in `src/components/editorial.tsx` (extend existing): `Figure`, `Byline`, `Dateline`, `PullQuote`, `DataCallout`. All consume tokens; none accept raw color props.
+5. **Lint rail** — add an eslint rule (or a lightweight `scripts/check-design-tokens.mjs` in CI) that flags hardcoded color utilities (`text-white`, `bg-black`, `bg-[#…]`, `text-red-500`, etc.) in `src/**/*.tsx`.
 
-## Part 1 — Link BAHEC ↔ oaklandstreets.live
+## Part B — Evidence & freshness architecture
 
-Two lightweight surfaces, no backend needed:
+1. **Extend `src/lib/sources.ts` `Source` type** with the governance fields (all optional at first, required on new records):
+   - `referencePeriod: { start: string; end: string }`
+   - `publishedAt: string` (ISO)
+   - `retrievedAt: string`
+   - `lastReviewedAt: string`
+   - `expectedCadence: 'daily'|'weekly'|'monthly'|'quarterly'|'annual'|'event-driven'|'irregular'`
+   - `freshness: 'CURRENT'|'DUE_SOON'|'OVERDUE'|'SUPERSEDED'|'HISTORICAL'|'UNKNOWN_CADENCE'`
+   - `quality: 'VERIFIED'|'PARTIALLY_SUBSTANTIATED'|'CONTESTED'|'INCOMPLETE'|'RETRACTED'|'PENDING_REVIEW'`
+   - `methodologyNote?: string`, `limitations?: string`, `supersedes?: string[]`, `supersededBy?: string`
+2. **New `src/lib/evidence/freshness.ts`** — pure functions: `computeFreshness(publishedAt, cadence, now)`, `freshnessRatio(...)`, `isStale(source)`. Deterministic; unit-testable.
+3. **New `src/lib/evidence/registry.ts`** — typed loader that reads `data/source-registry.json` (already exists) and joins by `sourceId` to `Source` records, so registry + records share one truth.
+4. **UI surfaces**:
+   - `SourceCard` gains a provenance strip (Tier badge · Freshness pill · Quality pill · "Reviewed {date}") using new tokens. Existing `LinkStatusChip` stays but moves next to Freshness.
+   - New `<EvidenceBadge tier freshness quality />` primitive in `src/components/evidence-badge.tsx`, reused by `SourceCard`, featured-investigations cards, and any homepage stat tile.
+   - New `<ProvenanceFooter source={...} />` for detail contexts (sources page rows, program pages) exposing the 12 public-trust fields from governance §12.
+5. **Cite integration** — `Cite`/`SourcesList` in `src/components/cite.tsx` render inline Freshness/Quality dots so a `[1]` visibly flags OVERDUE or CONTESTED.
+6. **Homepage & routes** — thread `EvidenceBadge` into: `index.tsx` featured investigations, `counts.tsx` PIT metrics, `spending.tsx` figures, `oak-311.tsx` live tile, `journalism.tsx` / `watch-listen.tsx` cards. Purely additive rendering — no data shape breaks.
 
-- Add a **"Partner sites" strip** in the footer of BAHEC (`src/components/site-chrome.tsx`) with:
-  - `oaklandstreets.live` — described as "operational civic-intelligence platform for Oakland streets"
-  - (room for future siblings: STREETS Berkeley, STREETS Emeryville)
-- On BAHEC's `/sweeps` and Oakland-scoped `/programs/community-cabins` pages, add a "See live conditions" callout linking to the matching STREETS view (city-level report map).
-- On the STREETS side (separate future task in that project), add a reciprocal "Evidence & sources" link into BAHEC's `/sources?county=Alameda` and `/counts`.
+## Part C — CI & governance loop
+1. Extend `scripts/check-source-freshness.mjs` to also compute freshness state for every record (not just registry entries) and write per-record status into `reports/source-freshness.json`.
+2. Add `scripts/validate-evidence-schema.mjs` (new): fails CI if a `Source` record is missing the new required governance fields *after* a grace flag date.
+3. Wire into `.github/workflows/data-integrity.yml`.
 
-No cross-project code sharing. Each project stays independently deployable; the link is content-level.
+## Non-goals (this pass)
+- No Supabase migration.
+- No visual redesign of existing routes beyond token/badge additions.
+- No new content or new curated records.
+- No changes to `oak311` live-data pipeline.
 
-## Part 2 — Pull Oakland 311 encampment reports into BAHEC
-
-Oakland 311 runs on **SeeClickFix**, which has a documented public JSON API (no key needed for public read). Endpoint pattern:
-
-```
-https://seeclickfix.com/api/v2/issues?place_url=oakland&request_types=<ILLEGAL_ENCAMPMENT_ID>&status=open,acknowledged,closed&page=1&per_page=100
-```
-
-There is also `data.oaklandca.gov` (Socrata) which mirrors OAK 311 as a dataset; useful as a fallback / for historical bulk pulls.
-
-Add a new **`/311`** route to BAHEC: "Live 311 reports — Illegal encampments (Oakland)".
-
-Data flow:
+## Files touched (preview)
 
 ```text
-SeeClickFix API  ──► TanStack server fn (cached)  ──► /311 page + /sweeps sidebar
-       │
-       └── Socrata (data.oaklandca.gov) as historical backfill
+new   DESIGN_CONSTITUTION.md
+new   src/lib/evidence/freshness.ts
+new   src/lib/evidence/registry.ts
+new   src/components/evidence-badge.tsx
+new   src/components/provenance-footer.tsx
+new   scripts/validate-evidence-schema.mjs
+edit  src/styles.css                        (tokens + utilities)
+edit  src/lib/sources.ts                    (Source type extension)
+edit  src/components/source-card.tsx        (provenance strip)
+edit  src/components/editorial.tsx          (new primitives)
+edit  src/components/cite.tsx               (inline freshness/quality)
+edit  src/routes/{index,counts,spending,sources,oak-311,journalism,watch-listen}.tsx
+edit  scripts/check-source-freshness.mjs
+edit  .github/workflows/data-integrity.yml
 ```
 
-- **Server function** `src/lib/oak311.functions.ts` — `getOak311Encampments({ days, status })`, fetches SeeClickFix JSON, normalizes to a typed `Oak311Report` (id, opened_at, closed_at, status, lat/lng, address, description, url), returns `{ reports, fetchedAt, source }`.
-- **Caching** — in-memory per-request; add a `stale-while-revalidate` header on the server route so Lovable's edge caches for ~15 min. No DB required at first.
-- **Types & module** `src/lib/data/oak311.ts` — `Oak311Report`, `Oak311Status`, plus a small aggregator (`countsByWeek`, `openBacklog`).
-- **/311 page** (`src/routes/311.tsx`):
-  - Headline stats: open reports right now, opened in last 7 days, median age of open reports.
-  - Bar chart of new reports per week for the last 26 weeks (recharts, matches existing pages).
-  - Table of the 50 most recent reports with address, opened date, status, and "Open on SeeClickFix ↗".
-  - Filter chips: status (open / acknowledged / closed), timeframe (7 / 30 / 90 days).
-  - Sources block: SeeClickFix API + OAK 311 landing page + `data.oaklandca.gov` dataset.
-- **/sweeps integration** — small "Live 311 context" panel showing open-encampment count for Oakland with a link to `/311`.
-- **Homepage** — one extra stat tile: "Open Oakland 311 encampment reports" with `[Cite]` to `/311`.
-- **Nav** — add "311 live" between "Sweeps" and "Programs".
-
-## Part 3 — Cross-links back into the ecosystem
-
-- Every `/311` report row shows a small "View on oaklandstreets.live" link when the lat/lng falls inside Oakland — deep-links into the STREETS map if that side supports URL params (or falls back to the site root).
-- The BAHEC footer gains a "Related projects" block listing oaklandstreets.live and the sibling STREETS deployments; the STREETS project can mirror with a "Research & evidence: BAHEC" block on its own footer.
-
-## Deliberate non-goals for this first pass
-
-- **No auth, no submit-a-report**. BAHEC stays read-only; report submission lives on OAK 311 / STREETS.
-- **No shared database.** If we later want joined analytics we can migrate to Supabase without redesigning the UI (the data modules already follow that pattern).
-- **No scraping.** SeeClickFix's documented JSON API + Socrata only.
-- **No editorial framing changes** to STREETS from inside BAHEC — that's a separate task in that project.
-
-## Files that will change (Part 2, the substantive work)
-
-- new `src/lib/data/oak311.ts` — types + aggregators
-- new `src/lib/oak311.functions.ts` — `getOak311Encampments` server fn
-- new `src/routes/311.tsx` — live page with chart, table, filters, cite block
-- edit `src/components/site-chrome.tsx` — add "311 live" nav link + partner-sites footer
-- edit `src/routes/sweeps.tsx` — live-context panel
-- edit `src/routes/index.tsx` — one extra homepage stat tile + partner-site mention
-
-## Open questions before I build
-
-1. **Scope of the 311 pull** — start with Oakland only (single city, single request-type), or scaffold multi-city (Oakland + Berkeley + Emeryville) from day one so it mirrors the STREETS deployments?
-2. **STREETS deep-link contract** — do you want me to just link to `https://oaklandstreets.live/` for now, or should I look at that project first to see if it accepts `?lat=&lng=` params for map deep-links?
-3. **Historical depth** — SeeClickFix API is fine for the last few months; for a multi-year encampment trend chart we'd need Socrata (`data.oaklandca.gov`). Include the Socrata backfill in the first build, or ship "live + last 6 months" first and add historical later?
+## Open questions
+1. Should the new governance fields be **required immediately** (breaking build until every existing `Source` is backfilled) or **optional with a CI warning + hard-fail date**? Recommend the latter.
+2. Freshness/Quality pills on **every** card, or only on detail views and sources page (keeping catalog cards quieter)? Recommend everywhere, muted styling.
+3. Do you want the design constitution as a Markdown doc only, or also surfaced as a `/about/design` route on the site?
