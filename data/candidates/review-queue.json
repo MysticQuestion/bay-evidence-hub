@@ -1,5 +1,179 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": null,
-  "candidates": []
+  "updatedAt": "2026-07-09T15:02:25Z",
+  "candidates": [
+    {
+      "provisionalId": "BE-CAND-20260709-001",
+      "title": "SF-LIFE: A Large-Scale Simulated Movement Dataset for the San Francisco Bay Area",
+      "publisher": "arXiv",
+      "authors": [
+        "Chanuka Algama",
+        "Taylor Anderson",
+        "Henrique Ferraz de Arruda",
+        "Andrew Crooks",
+        "Nathan Holt",
+        "Erfan Hosseini Sereshgi",
+        "John Hunter",
+        "Hamdi Kavak",
+        "Lance Kennedy",
+        "Yueyang Liu",
+        "Dieter Pfoser",
+        "Sandro Martinelli Reia",
+        "Doug Taylor",
+        "Mauryan Uppalapati",
+        "Boyu Wang",
+        "Carola Wenk",
+        "Andreas Züfle"
+      ],
+      "url": "https://arxiv.org/abs/2606.00430",
+      "publicationDate": "2026-05-29",
+      "retrievalDate": "2026-07-09",
+      "referencePeriod": "70-day simulated movement period; not an observed homelessness dataset",
+      "geography": [
+        "San Francisco Bay Area",
+        "Nine-county Bay Area"
+      ],
+      "topicTags": [
+        "mobility",
+        "transportation systems",
+        "urban computing",
+        "regional infrastructure",
+        "methodology"
+      ],
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "freshnessState": "CURRENT",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "reviewPriority": "MEDIUM",
+      "summary": "New scholarly dataset paper describing a large-scale simulated Bay Area movement dataset across 40+ transit agencies and nine counties. Potentially useful for Bay Evidence spatial methodology, transit-access analysis, service reachability, evacuation/heat/smoke planning, and STREETS logistics modeling, but it is simulated movement data and cannot be treated as observed human mobility or homelessness evidence.",
+      "methodologicalLimitations": [
+        "Synthetic/simulated dataset rather than observed individual movement data.",
+        "Privacy advantages are material, but model assumptions require review before policy interpretation.",
+        "Not homelessness-specific; any use for shelter/housing systems would require separate operational datasets and careful framing."
+      ],
+      "suggestedRelatedRecords": [
+        "Bay Area transit access",
+        "shelter reachability",
+        "cooling center access",
+        "STREETS field logistics"
+      ]
+    },
+    {
+      "provisionalId": "BE-CAND-20260709-002",
+      "title": "Lurie touts big drop in S.F. homelessness. But change to the count complicates the picture",
+      "publisher": "San Francisco Chronicle",
+      "authors": [],
+      "url": "https://www.sfchronicle.com/sf/article/lurie-touts-progress-in-sf-homeless-pit-count-22254079.php",
+      "publicationDate": "2026-06",
+      "retrievalDate": "2026-07-09",
+      "referencePeriod": "January 2026 San Francisco Point-in-Time count",
+      "geography": [
+        "San Francisco"
+      ],
+      "topicTags": [
+        "PIT count",
+        "homelessness methodology",
+        "unsheltered homelessness",
+        "shelter policy",
+        "vehicle residency"
+      ],
+      "sourceClass": "ACCOUNTABILITY_JOURNALISM",
+      "evidenceTier": "C",
+      "freshnessState": "CURRENT",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "reviewPriority": "HIGH",
+      "summary": "Journalism flags a critical methodological comparability problem in San Francisco's 2026 PIT count: reported decreases are politically significant, but the count method changed from prior night visual methods to morning direct survey methods. This should trigger a Bay Evidence methodology note before any 2024-to-2026 trend visualization is published.",
+      "methodologicalLimitations": [
+        "Article summarizes official count and critiques; original PIT technical report must be retrieved and reviewed.",
+        "Trend comparisons require method-adjustment notes because count procedure changed.",
+        "Political claims by city officials should be separated from validated count data."
+      ],
+      "suggestedRelatedRecords": [
+        "San Francisco PIT 2024",
+        "San Francisco PIT 2026",
+        "PIT methodology ledger",
+        "homeless families and vehicle residency"
+      ]
+    },
+    {
+      "provisionalId": "BE-CAND-20260709-003",
+      "title": "These Bay Area suburbs are the furthest behind on their housing goals",
+      "publisher": "San Francisco Chronicle",
+      "authors": [],
+      "url": "https://www.sfchronicle.com/bayarea/article/housing-goal-bay-area-city-22331059.php",
+      "publicationDate": "2026-07-05",
+      "retrievalDate": "2026-07-09",
+      "referencePeriod": "2025 housing-permit progress toward 2031 RHNA targets",
+      "geography": [
+        "San Francisco Bay Area",
+        "Contra Costa County",
+        "San Francisco",
+        "Oakland",
+        "San Jose",
+        "San Mateo County"
+      ],
+      "topicTags": [
+        "housing production",
+        "RHNA",
+        "housing element enforcement",
+        "builder's remedy",
+        "local compliance"
+      ],
+      "sourceClass": "ACCOUNTABILITY_JOURNALISM",
+      "evidenceTier": "C",
+      "freshnessState": "CURRENT",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "reviewPriority": "MEDIUM",
+      "summary": "Regional housing production story reports many Bay Area jurisdictions remain far behind 2031 RHNA targets, with statewide enforcement tools such as certified housing plans, funding restrictions, and builder's remedy pressure shaping local behavior. Useful for Bay Evidence as a housing-supply and displacement-risk context item after verification against HCD/APR data.",
+      "methodologicalLimitations": [
+        "Must be cross-checked against HCD housing element/APR data before numerical reuse.",
+        "Permit progress is not equivalent to completed housing units or affordable occupancy.",
+        "Jurisdiction-level rankings need careful denominator and cycle-year treatment."
+      ],
+      "suggestedRelatedRecords": [
+        "Bay Area RHNA cycle 6",
+        "housing element compliance",
+        "affordable housing production",
+        "local zoning enforcement"
+      ]
+    },
+    {
+      "provisionalId": "BE-CAND-20260709-004",
+      "title": "Historic venue on edge of San Francisco could get a data center",
+      "publisher": "San Francisco Chronicle",
+      "authors": [],
+      "url": "https://www.sfchronicle.com/california/article/cow-palace-data-center-22337505.php",
+      "publicationDate": "2026-07-09",
+      "retrievalDate": "2026-07-09",
+      "referencePeriod": "Preliminary development proposal; no approved project identified in source summary",
+      "geography": [
+        "Daly City",
+        "San Mateo County",
+        "San Francisco border"
+      ],
+      "topicTags": [
+        "public land",
+        "data centers",
+        "fairgrounds",
+        "AI infrastructure",
+        "community facilities"
+      ],
+      "sourceClass": "ACCOUNTABILITY_JOURNALISM",
+      "evidenceTier": "C",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "reviewPriority": "MEDIUM",
+      "summary": "Preliminary proposal would use part of the Cow Palace site for an edge data center, parking garage, and helicopter landing pad. Not directly homelessness evidence, but relevant to Bay Evidence's public-land, infrastructure, regional planning, and AI-economy displacement lens.",
+      "methodologicalLimitations": [
+        "Preliminary discussions only; verify with Cow Palace board materials, CEQA filings, lease documents, and San Mateo/Daly City planning records.",
+        "Need environmental, energy, noise, water, land-use, and community-benefit documentation before policy interpretation."
+      ],
+      "suggestedRelatedRecords": [
+        "public land redevelopment",
+        "AI infrastructure siting",
+        "Daly City/San Mateo County planning",
+        "regional data center proposals"
+      ]
+    }
+  ]
 }
