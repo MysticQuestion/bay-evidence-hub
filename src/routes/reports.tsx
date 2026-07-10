@@ -23,7 +23,7 @@ const REPORTS = [
     subtitle:
       "A Literature Review of Poverty, Housing Insecurity, and Homelessness in the United States",
     description:
-      "A national synthesis using California as a microcosm and magnifier of the American homelessness crisis, with an audited bibliography and a California-informed policy framework.",
+      "A national synthesis using California as a concentrated case of the American homelessness crisis, with an audited bibliography and a California-informed policy framework.",
     route: "/reports/california-at-edge-of-the-american-housing-crisis",
     pdf: "/reports/california-poverty-homelessness-literature-review-2026.pdf",
   },
@@ -33,32 +33,19 @@ function ReportsArchivePage() {
   return (
     <>
       <PageHeader
-        eyebrow="Citizens Transparency Institute · Publication series"
+        eyebrow="Citizens Transparency Institute"
         title="Research Reports"
-        lede="Long-form public-interest research designed to reduce the distance between a difficult civic question and a defensible answer. Each report preserves source provenance, methodology, bibliographic integrity, and durable public access."
+        lede="Long-form public-interest research on housing, homelessness, poverty, displacement, and the performance of public systems."
       />
 
       <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
-        <section className="mb-10 grid gap-6 border-y border-border py-6 md:grid-cols-[1fr_18rem] md:items-start">
-          <div>
-            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Publication standard</div>
-            <p className="mt-3 max-w-3xl font-serif text-xl leading-relaxed text-foreground/90">
-              Reports in this series distinguish description from causation, prevalence from explanation, intervention activity from durable outcomes, and verified citations from provisional leads.
-            </p>
-          </div>
-          <div className="text-sm leading-relaxed text-muted-foreground">
-            <div className="font-mono text-[10px] uppercase tracking-wider text-foreground">Institutional credit</div>
-            <p className="mt-2">Citizens Transparency Institute of the California San Francisco Bay Area</p>
-          </div>
-        </section>
-
         <section aria-labelledby="published-reports-title">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
             <div>
-              <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Series catalogue</div>
+              <div className="small-caps text-xs text-[var(--stone-olive-dark)]">2026</div>
               <h2 id="published-reports-title" className="mt-2 font-serif text-4xl">Published reports</h2>
             </div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Volume I · 2026</div>
+            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Citizens Transparency Institute</div>
           </div>
 
           <div className="divide-y divide-border">
@@ -79,7 +66,7 @@ function ReportsArchivePage() {
                     to={report.route}
                     className="border border-primary bg-primary px-4 py-2 text-center text-sm font-semibold text-primary-foreground hover:opacity-90"
                   >
-                    Read report page
+                    Read report
                   </Link>
                   <a
                     href={report.pdf}
@@ -94,13 +81,10 @@ function ReportsArchivePage() {
           </div>
         </section>
 
-        <section className="mt-14 border-t border-border pt-8">
-          <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Research infrastructure</div>
-          <div className="mt-4 grid gap-5 md:grid-cols-3">
-            <ArchiveLink to="/corpus" title="Research Corpus" text="Read the wider 2016–2026 evidence synthesis and competing explanatory models." />
-            <ArchiveLink to="/methodology" title="Methodology" text="Review evidence tiers, interpretive rules, data cautions, and source-handling standards." />
-            <ArchiveLink to="/documents" title="Document Room" text="Inspect primary reports, audits, count materials, and public records as evidence objects." />
-          </div>
+        <section className="mt-14 grid gap-5 border-t border-border pt-8 md:grid-cols-3">
+          <ArchiveLink to="/corpus" title="Literature Review" text="Read the wider 2016–2026 synthesis of Bay Area research and major debates." />
+          <ArchiveLink to="/library" title="Evidence Library" text="Search research, official records, audits, public data, and reporting." />
+          <ArchiveLink to="/documents" title="Primary Documents" text="Open audits, count reports, court decisions, and government records." />
         </section>
       </main>
     </>
