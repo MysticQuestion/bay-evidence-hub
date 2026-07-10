@@ -51,11 +51,36 @@
   /* Editorial palette */
   --paper: oklch(0.972 0.012 85);        /* warm off-white */
   --ink: oklch(0.24 0.015 60);           /* charcoal */
+  --graphite: oklch(0.42 0.012 60);
   --rule: oklch(0.86 0.012 75);          /* hairline rule */
   --brick: oklch(0.48 0.13 35);          /* rust / brick accent */
   --brick-soft: oklch(0.92 0.04 40);
   --slate-blue: oklch(0.48 0.035 245);   /* muted blue-gray */
   --slate-blue-soft: oklch(0.93 0.015 245);
+
+  /* Evidence tiers (subtle chroma; muted-by-default) */
+  --tier-a: oklch(0.42 0.10 155);
+  --tier-b: oklch(0.44 0.09 235);
+  --tier-c: oklch(0.46 0.09 45);
+  --tier-d: oklch(0.48 0.08 65);
+  --tier-e: oklch(0.50 0.04 60);
+
+  /* Freshness states */
+  --freshness-current: oklch(0.44 0.10 155);
+  --freshness-due: oklch(0.55 0.13 80);
+  --freshness-overdue: oklch(0.50 0.16 30);
+  --freshness-superseded: oklch(0.50 0.05 260);
+  --freshness-historical: oklch(0.48 0.02 60);
+  --freshness-unknown: oklch(0.55 0.01 60);
+
+  /* Quality states */
+  --quality-verified: oklch(0.44 0.10 155);
+  --quality-partial: oklch(0.55 0.13 80);
+  --quality-contested: oklch(0.50 0.16 30);
+  --quality-incomplete: oklch(0.55 0.01 60);
+  --quality-retracted: oklch(0.45 0.18 25);
+  --quality-pending: oklch(0.55 0.01 60);
+
 
   --background: var(--paper);
   --foreground: var(--ink);
