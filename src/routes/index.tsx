@@ -71,6 +71,25 @@ const CORE_PRODUCTS = [
   ],
 ] as const;
 
+const HOME_IMAGES = {
+  landscape: {
+    src: "https://images.unsplash.com/photo-1534050359320-02900022671e?auto=format&fit=crop&w=1400&q=85",
+    alt: "Golden Gate Bridge rising above the Bay Area landscape",
+    caption: "Bay Area landscape",
+  },
+  bay: {
+    src: "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1000&q=85",
+    alt: "Golden Gate Bridge above San Francisco Bay",
+  },
+} as const;
+
+const LINK_STATUS_LABELS: Record<string, string> = {
+  live: "Link available",
+  "platform-unverified": "Availability unconfirmed",
+  "fetch-limited": "Access check limited",
+  "moved-or-unconfirmed": "Link needs review",
+};
+
 function HomePage() {
   const integrity = corpusIntegrity();
   const latest = CORPUS_RECORDS.filter((record) => record.year === 2026)
@@ -114,13 +133,13 @@ function HomePage() {
           </div>
           <figure className="overflow-hidden border border-border bg-muted/25">
             <img
-              src="https://images.unsplash.com/photo-1534050359320-02900022671e?auto=format&fit=crop&w=1400&q=85"
-              alt="Golden Gate Bridge rising above the Bay Area landscape"
+              src={HOME_IMAGES.landscape.src}
+              alt={HOME_IMAGES.landscape.alt}
               className="aspect-[4/3] w-full object-cover"
               fetchPriority="high"
             />
             <figcaption className="px-3 py-2 text-xs text-muted-foreground">
-              Bay Area landscape
+              {HOME_IMAGES.landscape.caption}
             </figcaption>
           </figure>
         </div>
@@ -202,8 +221,8 @@ function HomePage() {
         <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1fr_.8fr_1fr] lg:items-center">
           <div className="hidden overflow-hidden border border-border bg-muted/25 lg:block">
             <img
-              src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1000&q=85"
-              alt="Golden Gate Bridge above San Francisco Bay"
+              src={HOME_IMAGES.bay.src}
+              alt={HOME_IMAGES.bay.alt}
               className="aspect-[3/4] w-full object-cover"
               loading="lazy"
             />
@@ -303,10 +322,5 @@ function Metric({ label, value, note }: { label: string; value: string; note: st
 }
 
 function linkStatusLabel(status: (typeof CORPUS_RECORDS)[number]["auditStatus"]) {
-  return {
-    live: "Link available",
-    "platform-unverified": "Availability unconfirmed",
-    "fetch-limited": "Access check limited",
-    "moved-or-unconfirmed": "Link needs review",
-  }[status];
+  return LINK_STATUS_LABELS[status] ?? "Link status unavailable";
 }
