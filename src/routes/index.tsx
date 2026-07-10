@@ -1,315 +1,141 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { SOURCES, COUNTIES, TOPIC_LABEL } from "@/lib/sources";
-import { SectionHeading } from "@/components/editorial";
-import { Cite, SourcesList } from "@/components/cite";
-import { EvidenceBadge, EvidenceBadgeExplicit } from "@/components/evidence-badge";
-import { pitRegionalTotal, PIT_YEARS } from "@/lib/data/pit-counts";
-import { RHNA_REGIONAL } from "@/lib/data/rhna";
-import { HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
-import { PROGRAMS } from "@/lib/data/program-profiles";
-import { FEATURED_INVESTIGATIONS } from "@/lib/data/featured-investigations";
+import { CORPUS_RECORDS, CORPUS_RECORD_COUNT, corpusIntegrity } from "@/lib/corpus-ledger";
+import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
+import { COUNTY_ROOMS } from "@/lib/county-rooms";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Bay Area Homelessness Evidence Center" },
-      { name: "description", content: "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism." },
-      { property: "og:title", content: "Bay Area Homelessness Evidence Center" },
-      { property: "og:description", content: "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism." },
+      { title: "Bay Evidence" },
+      { name: "description", content: "The Bay Area observatory for housing, homelessness, displacement, public systems, research evidence, data quality, accountability, and primary documents." },
+      { property: "og:title", content: "Bay Evidence" },
+      { property: "og:description", content: "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area." },
     ],
   }),
   component: HomePage,
 });
 
+const CORE_PRODUCTS = [
+  ["Evidence Library", "/library", "The audited 127-record historical source ledger with direct source URLs, evidence tiers, jurisdictions, years, publishers, and link-audit status."],
+  ["Research Corpus", "/corpus", "The critical 2016–2026 literature review: methodology, scholarly clusters, competing explanations, accountability findings, research gaps, and central synthesis."],
+  ["Bay Data Observatory", "/data", "Indicator definitions, comparisons, geographic architecture, data explorer, downloads, dashboard roadmap, and data-quality controls."],
+  ["County Data Rooms", "/counties", "Nine geographic evidence rooms connecting official count sources, county-tagged corpus records, methodology cautions, coverage gaps, and records targets."],
+  ["Follow the Money", "/follow-the-money", "The fiscal chain from appropriation and obligation through contracts, capacity, utilization, durable outcomes, and cost per durable result."],
+  ["Document Room", "/documents", "Audits, count materials, methodology documents, court records, official reports, and primary PDFs as searchable evidence objects."],
+  ["What Changed?", "/changes", "A monitoring ledger for changes in data, methodology, law, oversight, funding, institutions, and policy."],
+  ["Unknowns Registry", "/unknowns", "What the Bay Area still does not know, why each gap matters, likely record holders, methodological obstacles, and what would resolve the question."],
+  ["Latest Intake", "/latest-intake", "Continuous discovery with an editorial firewall: candidates remain PENDING_REVIEW until relevance, methodology, and authority are assessed."],
+] as const;
+
 function HomePage() {
-  const latestYear = Math.max(...PIT_YEARS);
-  const firstYear = Math.min(...PIT_YEARS);
-  const latest = pitRegionalTotal(latestYear);
-  const first = pitRegionalTotal(firstYear);
-  const pctChange = (((latest.total - first.total) / first.total) * 100).toFixed(0);
-  const shortfallPct = (
-    ((RHNA_REGIONAL.allocated - RHNA_REGIONAL.permitted) / RHNA_REGIONAL.allocated) *
-    100
-  ).toFixed(0);
-  const news = [...SOURCES]
-    .filter((s) => s.medium === "news")
-    .sort((a, b) => b.year - a.year)
-    .slice(0, 6);
+  const integrity = corpusIntegrity();
+  const latest = CORPUS_RECORDS.filter((record) => record.year === 2026).sort((a, b) => b.legacyId - a.legacyId).slice(0, 6);
 
   return (
     <>
-      {/* Hero */}
       <section className="rule-bottom">
-        <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-          <div className="small-caps mb-4 text-xs text-brick">
-            Bay Area · nine counties · 2016–present
-          </div>
-          <h1 className="max-w-4xl font-serif text-4xl leading-[1.05] tracking-tight text-foreground md:text-5xl">
-            Homelessness data, programs, and reporting for the Bay Area.
-          </h1>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            Every number on this site links to the government dashboard, audit,
-            or news article it came from.
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
+          <div className="small-caps text-xs text-brick">Nine counties · 2016–present · public-interest evidence infrastructure</div>
+          <h1 className="mt-4 max-w-5xl font-serif text-5xl leading-[1.02] tracking-tight md:text-7xl">The distance between a question and a defensible answer should be shorter.</h1>
+          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground">
+            Bay Evidence is a regional research library, data observatory, document archive, accountability newsroom infrastructure, public-records system, chronology engine, geographic explorer, and continuously updated intelligence desk for housing instability, homelessness, displacement, and public systems.
           </p>
-        </div>
-      </section>
-
-      {/* Headline stats */}
-      <section className="rule-bottom bg-muted/30">
-        <div className="mx-auto max-w-7xl px-6 py-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <Stat
-            label={`People counted (${latestYear})`}
-            value={latest.total.toLocaleString()}
-            sub={`across all nine counties, single-night PIT`}
-            cite={1}
-          />
-          <Stat
-            label={`Change since ${firstYear}`}
-            value={`${Number(pctChange) >= 0 ? "+" : ""}${pctChange}%`}
-            sub={`regional total, ${firstYear} → ${latestYear}`}
-            cite={1}
-          />
-          <Stat
-            label="RHNA shortfall (6th cycle)"
-            value={`${shortfallPct}%`}
-            sub={`permits issued vs. state target`}
-            cite={2}
-          />
-          <Stat
-            label="State $ awarded (HHAP + Homekey)"
-            value={`$${(HHAP_HOMEKEY_TOTAL / 1_000_000_000).toFixed(2)}B`}
-            sub={`Bay Area share, all rounds`}
-            cite={3}
-          />
-        </div>
-      </section>
-
-      {/* Data pages */}
-      <section>
-        <div className="mx-auto max-w-7xl px-6 py-14">
-          <SectionHeading eyebrow="Data" title="Start with the numbers" />
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            <DataCard to="/counts" label="Counts" description="Point-in-Time counts for each of the nine counties, 2017–2024, with a toggleable line chart." />
-            <DataCard to="/housing-gap" label="Housing gap" description="RHNA allocation vs permits issued, 6th cycle (2023–2031)." />
-            <DataCard to="/spending" label="Spending" description="HHAP rounds, Homekey rounds, and county budgets with outcomes where published." />
-            <DataCard to="/sweeps" label="Sweeps" description="Dated log of major SF, Oakland, and San Jose encampment resolutions." />
-            <DataCard to="/oak-311" label="311 live · Oakland" description="Live and recent Oakland OAK 311 encampment-related reports, pulled from the SeeClickFix API." />
+          <div className="mt-8 flex flex-wrap gap-3 text-sm">
+            <Link to="/questions" className="border border-brick px-4 py-2 font-semibold text-brick hover:bg-brick hover:text-white">Start with a question</Link>
+            <Link to="/library" className="border border-border px-4 py-2 font-semibold text-foreground hover:border-brick hover:text-brick">Open the evidence library</Link>
+            <Link to="/corpus" className="border border-border px-4 py-2 font-semibold text-foreground hover:border-brick hover:text-brick">Read the research corpus</Link>
           </div>
         </div>
       </section>
 
-      {/* Programs */}
-      <section className="rule-top bg-muted/30">
+      <section className="rule-bottom bg-muted/25">
+        <div className="mx-auto grid max-w-7xl gap-px px-6 py-8 sm:grid-cols-2 lg:grid-cols-4">
+          <Metric label="Audited historical sources" value={String(CORPUS_RECORD_COUNT)} note="direct source destinations" />
+          <Metric label="Unique legacy IDs" value={String(integrity.uniqueCount)} note={integrity.valid ? "integrity gate passed" : "integrity issue detected"} />
+          <Metric label="Counties" value={String(COUNTY_ROOMS.length)} note="regional geographic frame" />
+          <Metric label="Evidence tiers" value="5" note="primary through lived-experience media" />
+        </div>
+      </section>
+
+      <section className="rule-bottom">
         <div className="mx-auto max-w-7xl px-6 py-14">
-          <SectionHeading
-            eyebrow="Programs"
-            title="Highlighted programs"
-            action={
-              <Link to="/programs" className="text-sm font-semibold text-brick hover:underline">
-                All programs →
-              </Link>
-            }
-          />
-          <div className="grid gap-4 md:grid-cols-2">
-            {PROGRAMS.map((p) => (
-              <Link
-                key={p.slug}
-                to="/programs/$slug"
-                params={{ slug: p.slug }}
-                className="catalog-card hover:catalog-card-hover"
-              >
-                <div className="small-caps text-xs text-brick">{p.jurisdiction}</div>
-                <h3 className="mt-1 font-serif text-xl">{p.name}</h3>
-                <p className="mt-2 text-sm text-foreground/80">{p.summary}</p>
-                <div className="mt-3 text-xs text-muted-foreground">
-                  {p.coverage.length} articles · {p.primaryDocs.length} primary documents
-                </div>
-              </Link>
+          <div className="small-caps text-xs text-brick">Begin with the question</div>
+          <h2 className="mt-2 font-serif text-4xl">Four ways into the evidence</h2>
+          <div className="mt-7 grid gap-px border border-border bg-border md:grid-cols-2">
+            {QUESTION_PATHWAYS.map((item) => (
+              <article key={item.slug} className="bg-background p-6">
+                <h3 className="font-serif text-2xl leading-snug">{item.question}</h3>
+                <div className="mt-4 flex flex-wrap gap-1 text-[11px] text-muted-foreground">{item.path.slice(0, 6).map((step) => <span key={step} className="border border-border px-2 py-1">{step}</span>)}</div>
+                <Link to="/questions" className="mt-5 inline-block text-sm font-semibold text-brick hover:underline">Follow the question pathway →</Link>
+              </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Recent reporting */}
-      <section>
+      <section className="rule-bottom bg-muted/25">
         <div className="mx-auto max-w-7xl px-6 py-14">
-          <SectionHeading
-            eyebrow="Recent reporting"
-            title="Indexed news coverage"
-            action={
-              <Link to="/sources" search={{ q: "", county: "", topic: "", medium: "news", year: "", cls: "", publisher: "", access: "", tier: "", sort: "newest" }} className="text-sm font-semibold text-brick hover:underline">
-                All indexed news →
-              </Link>
-            }
-          />
-          <ul className="divide-y divide-border rule-top rule-bottom">
-            {news.map((s) => (
-              <li key={s.id} className="py-4">
-                <div className="flex flex-wrap items-baseline gap-2 text-xs text-muted-foreground">
-                  <span className="font-mono text-brick">{s.year}</span>
-                  <span>·</span>
-                  <span className="uppercase tracking-wider">{s.publisher}</span>
-                </div>
-                <a
-                  href={s.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-1 block font-serif text-lg text-foreground hover:text-brick"
-                >
-                  {s.title} ↗
-                </a>
-                <p className="mt-1 text-sm text-foreground/80">{s.annotation}</p>
-              </li>
+          <div className="small-caps text-xs text-brick">Institutional architecture</div>
+          <h2 className="mt-2 font-serif text-4xl">One evidence system, multiple public products</h2>
+          <div className="mt-7 divide-y divide-border border-y border-border">
+            {CORE_PRODUCTS.map(([name, to, description], index) => (
+              <article key={name} className="grid gap-4 py-6 md:grid-cols-[4rem_16rem_1fr_8rem] md:items-start">
+                <div className="font-mono text-xs text-muted-foreground">{String(index + 1).padStart(2, "0")}</div>
+                <h3 className="font-serif text-xl leading-snug">{name}</h3>
+                <p className="text-sm leading-relaxed text-foreground/80">{description}</p>
+                <Link to={to} className="text-sm font-semibold text-brick hover:underline">Open →</Link>
+              </article>
             ))}
-          </ul>
-        </div>
-      </section>
-
-      {/* Featured investigations */}
-      <section className="rule-top" aria-labelledby="featured-investigations-heading">
-        <div className="mx-auto max-w-7xl px-6 py-14">
-          <SectionHeading
-            eyebrow="Featured investigations"
-            title="What to read first"
-          />
-          <p id="featured-investigations-desc" className="mb-6 max-w-2xl text-sm text-muted-foreground">
-            A curated set of primary documents that most other reporting builds on.
-            Each entry links to the original and to the collection where it lives
-            alongside related evidence.
-          </p>
-          {/* Visually-hidden heading target for aria-labelledby */}
-          <h2 id="featured-investigations-heading" className="sr-only">Featured investigations</h2>
-          <ol className="grid gap-4 md:grid-cols-2" aria-describedby="featured-investigations-desc">
-            {FEATURED_INVESTIGATIONS.map((f, i) => {
-              const s = SOURCES.find((x) => x.id === f.sourceId);
-              if (!s) return null;
-              const titleId = `featured-${f.sourceId}-title`;
-              const whyId = `featured-${f.sourceId}-why`;
-              const collectionLabel = TOPIC_LABEL[f.collection];
-              return (
-                <li key={f.sourceId} className="catalog-card flex flex-col">
-                  <div className="flex items-baseline gap-3 text-xs text-muted-foreground">
-                    <span aria-hidden="true" className="font-mono text-brick">
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
-                    <span className="sr-only">Item {i + 1} of {FEATURED_INVESTIGATIONS.length}.</span>
-                    <span className="font-mono">
-                      <span className="sr-only">Published </span>
-                      {s.year}
-                    </span>
-                    <span aria-hidden="true">·</span>
-                    <span className="uppercase tracking-wider">
-                      <span className="sr-only">Publisher: </span>
-                      {s.publisher}
-                    </span>
-                  </div>
-                  <h3 id={titleId} className="mt-2 font-serif text-lg leading-snug text-foreground">
-                    {s.title}
-                  </h3>
-                  <div className="mt-2">
-                    <EvidenceBadge source={s} />
-                  </div>
-                  <p id={whyId} className="mt-2 text-sm leading-relaxed text-foreground/85">
-                    {f.why}
-                  </p>
-                  <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border pt-3 text-xs">
-                    <a
-                      href={s.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-labelledby={`${titleId} open-source-suffix-${f.sourceId}`}
-                      aria-describedby={whyId}
-                      className="inline-flex items-center gap-1 rounded-sm font-semibold text-brick hover:underline focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-                    >
-                      Open source
-                      <span aria-hidden="true">↗</span>
-                      <span id={`open-source-suffix-${f.sourceId}`} className="sr-only">
-                        , {s.publisher}, opens in a new tab
-                      </span>
-                    </a>
-                    <Link
-                      to="/sources"
-                      search={{ q: "", county: "", topic: f.collection, medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "newest" }}
-                      aria-label={`Browse the ${collectionLabel} collection, related to ${s.title}`}
-                      className="rounded-sm text-muted-foreground hover:text-brick focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-                    >
-                      Collection: {collectionLabel} <span aria-hidden="true">→</span>
-                    </Link>
-                    <Link
-                      to="/sources"
-                      search={{ q: s.title, county: "", topic: "", medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "relevance" }}
-                      aria-label={`Open library record for ${s.title}`}
-                      className="ml-auto rounded-sm text-muted-foreground hover:text-brick focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-                    >
-                      Library record <span aria-hidden="true">→</span>
-                    </Link>
-                  </div>
-                </li>
-              );
-            })}
-          </ol>
-        </div>
-      </section>
-
-
-      {/* Nine-county navigator */}
-      <section className="rule-top bg-muted/30">
-        <div className="mx-auto max-w-7xl px-6 py-14">
-          <SectionHeading eyebrow="Jurisdictions" title="Browse by county" />
-          <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
-            {COUNTIES.map((c) => {
-              const count = SOURCES.filter((s) => s.jurisdictions.includes(c)).length;
-              return (
-                <Link
-                  key={c}
-                  to="/sources"
-                  search={{ q: "", county: c, topic: "", medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "newest" }}
-                  className="catalog-card hover:catalog-card-hover flex items-baseline justify-between"
-                >
-                  <span className="font-serif text-lg text-foreground">{c}</span>
-                  <span className="font-mono text-xs text-muted-foreground">{count} sources</span>
-                </Link>
-              );
-            })}
           </div>
         </div>
       </section>
 
-      <div className="mx-auto max-w-7xl px-6">
-        <SourcesList
-          sources={[
-            { n: 1, label: "HUD CoC Point-in-Time and Housing Inventory Count data", url: "https://www.huduser.gov/portal/datasets/ahar.html", publisher: "HUD USER" },
-            { n: 2, label: "RHNA and Housing Element APR data", url: "https://www.hcd.ca.gov/planning-and-community-development/annual-progress-reports", publisher: "California HCD" },
-            { n: 3, label: "Homekey Program awards and HHAP allocations", url: "https://www.hcd.ca.gov/grants-and-funding/homekey", publisher: "California HCD / BCSH" },
-          ]}
-        />
-      </div>
+      <section className="rule-bottom">
+        <div className="mx-auto max-w-7xl px-6 py-14">
+          <div className="grid gap-10 lg:grid-cols-[1fr_1fr]">
+            <div>
+              <div className="small-caps text-xs text-brick">Central analytical distinction</div>
+              <h2 className="mt-2 font-serif text-4xl">Producing homelessness is not the same as managing homelessness.</h2>
+              <p className="mt-5 text-sm leading-relaxed text-foreground/85">Housing affordability, income inadequacy, eviction, institutional discharge, violence, benefit interruption, and family-network exhaustion concern pathways into housing loss. Shelter, outreach, coordinated entry, encampment operations, enforcement, treatment, interim housing, permanent supportive housing, and contracting concern the systems that respond afterward. Evidence about one domain cannot automatically answer questions about the other.</p>
+            </div>
+            <div>
+              <div className="small-caps text-xs text-brick">Four competing stories</div>
+              <ol className="mt-4 divide-y divide-border border-y border-border">
+                {[
+                  "Housing affordability and displacement",
+                  "Behavioral health and addiction",
+                  "Government capacity and institutional accountability",
+                  "Regional political geography and burden shifting",
+                ].map((story, index) => <li key={story} className="grid grid-cols-[3rem_1fr] py-4"><span className="font-mono text-xs text-muted-foreground">0{index + 1}</span><span className="font-serif text-lg">{story}</span></li>)}
+              </ol>
+              <Link to="/corpus" className="mt-5 inline-block text-sm font-semibold text-brick hover:underline">Read the critical synthesis →</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div className="mx-auto max-w-7xl px-6 py-14">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div><div className="small-caps text-xs text-brick">2026 corpus frontier</div><h2 className="mt-2 font-serif text-4xl">Recent audited records</h2></div>
+            <Link to="/timeline" className="text-sm font-semibold text-brick hover:underline">Open the full chronology →</Link>
+          </div>
+          <div className="mt-7 divide-y divide-border border-y border-border">
+            {latest.map((record) => (
+              <article key={record.legacyId} className="grid gap-4 py-5 md:grid-cols-[8rem_1fr_14rem_9rem]">
+                <div className="font-mono text-xs text-brick">Tier {record.tier} · ID {record.legacyId}</div>
+                <a href={record.url} target="_blank" rel="noopener noreferrer" className="font-serif text-lg leading-snug hover:text-brick hover:underline">{record.title} ↗</a>
+                <div className="text-sm text-muted-foreground">{record.publisher}</div>
+                <div className="font-mono text-[10px] text-muted-foreground">{record.auditStatus}</div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
     </>
   );
 }
 
-function Stat({ label, value, sub, cite }: { label: string; value: string; sub?: string; cite: number }) {
-  return (
-    <div className="catalog-card">
-      <div className="eyebrow">{label}</div>
-      <div className="mt-2 metric-figure text-3xl text-foreground">
-        {value}
-        <Cite n={cite} />
-      </div>
-      {sub && <div className="mt-1 text-xs text-muted-foreground">{sub}</div>}
-      <div className="mt-3">
-        <EvidenceBadgeExplicit tier="A" freshness="CURRENT" quality="VERIFIED" />
-      </div>
-    </div>
-  );
-}
-
-function DataCard({ to, label, description }: { to: "/counts" | "/housing-gap" | "/spending" | "/sweeps" | "/oak-311"; label: string; description: string }) {
-  return (
-    <Link to={to} className="catalog-card hover:catalog-card-hover block">
-      <div className="small-caps text-xs text-brick">{label}</div>
-      <p className="mt-2 text-sm text-foreground/85">{description}</p>
-      <div className="mt-3 text-xs font-semibold text-brick">Open →</div>
-    </Link>
-  );
+function Metric({ label, value, note }: { label: string; value: string; note: string }) {
+  return <div className="p-4"><div className="small-caps text-xs text-muted-foreground">{label}</div><div className="metric-figure mt-1 text-4xl">{value}</div><div className="mt-1 text-xs text-muted-foreground">{note}</div></div>;
 }
