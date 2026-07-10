@@ -53,14 +53,20 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
         shell: bash
         run: |
+          gh pr view "$PR_NUMBER" --json body --jq .body > /tmp/pr-body.md
+          sed -i '/<!-- TSC_DIAGNOSTICS_START -->/,/<!-- TSC_DIAGNOSTICS_END -->/d' /tmp/pr-body.md
           {
-            echo '## TypeScript diagnostics'
+            cat /tmp/pr-body.md
+            echo
+            echo '<!-- TSC_DIAGNOSTICS_START -->'
+            echo '## Temporary TypeScript diagnostics'
             echo
             echo '```text'
             cat /tmp/tsc-output.txt
             echo '```'
-          } > /tmp/tsc-comment.md
-          gh pr comment "$PR_NUMBER" --body-file /tmp/tsc-comment.md
+            echo '<!-- TSC_DIAGNOSTICS_END -->'
+          } > /tmp/pr-body-with-tsc.md
+          gh pr edit "$PR_NUMBER" --body-file /tmp/pr-body-with-tsc.md
 
       - name: Fail quality gate when TypeScript fails
         if: steps.typecheck.outputs.status != '0'
