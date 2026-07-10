@@ -52,9 +52,10 @@ export function FreshnessPill({
   state: FreshnessState;
   size?: Size;
 }) {
+  const cls = `freshness-${state.toLowerCase().replace(/_/g, "-")}`;
   return (
     <span
-      className={`${base(size)} freshness-${state.toLowerCase()}`}
+      className={`${base(size)} ${cls}`}
       title={`Freshness: ${FRESHNESS_LABEL[state]} — ${FRESHNESS_DESCRIPTION[state]}`}
     >
       <span aria-hidden="true">{FRESHNESS_GLYPH[state]}</span>
@@ -70,9 +71,10 @@ export function QualityPill({
   state: QualityState;
   size?: Size;
 }) {
+  const cls = `quality-${state.toLowerCase().replace(/_/g, "-")}`;
   return (
     <span
-      className={`${base(size)} quality-${state.toLowerCase()}`}
+      className={`${base(size)} ${cls}`}
       title={`Evidence quality: ${QUALITY_LABEL[state]} — ${QUALITY_DESCRIPTION[state]}`}
     >
       <span aria-hidden="true">{QUALITY_GLYPH[state]}</span>
