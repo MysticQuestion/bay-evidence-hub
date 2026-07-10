@@ -10,7 +10,6 @@ export const Route = createFileRoute("/data")({
 
 const PRODUCTS = [
   ["Indicators", "/data/indicators", "Definitions, units, source systems, update frequency, and limits for the measures used across Bay Evidence."],
-  ["Dashboards", "/dashboards", "Published and developing views of homelessness, housing pressure, spending, service systems, and change over time."],
   ["Maps", "/data/maps", "Geographic views across region, county, city, district, neighborhood, corridor, and facility."],
   ["Comparisons", "/data/comparisons", "Cross-county and cross-jurisdiction comparisons with clear warnings when measures are not directly comparable."],
   ["Source Explorer", "/data/explorer", "See how verified sources are distributed by year, publisher, geography, and broad source type."],
