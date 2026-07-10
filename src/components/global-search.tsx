@@ -1,14 +1,4 @@
-/**
- * Bay Evidence — Global Search Dialog
- *
- * Accessible command palette powered by cmdk.
- * Keyboard shortcut: "/" (in page body) or Cmd/Ctrl+K (global).
- *
- * Search results clearly label evidence status per the problem statement.
- * No mouse input required.
- */
-
-import { useEffect, useState, useCallback, useRef } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useNavigate } from "@tanstack/react-router";
 import { Command } from "cmdk";
 import {
@@ -18,18 +8,22 @@ import {
   type SearchResultType,
 } from "@/lib/search-index";
 
-// Type color map — maps result type to a visual indicator class.
 const TYPE_COLORS: Record<SearchResultType, string> = {
-  VERIFIED_HISTORICAL_CORPUS: "text-tier-a",
-  PRIMARY_EVIDENCE: "text-tier-b",
-  RESEARCH: "text-tier-c",
+  EVIDENCE: "text-tier-a",
   JOURNALISM: "text-tier-d",
-  DOCUMENTARY_AUDIO: "text-tier-e",
-  COUNTY_ROOM: "text-slate-blue",
-  RESEARCH_DOMAIN: "text-muted-foreground",
-  QUESTION_PATHWAY: "text-brick",
-  HELP_RESOURCE: "text-green-700",
-  PENDING_REVIEW: "text-muted-foreground",
+  MEDIA: "text-tier-e",
+  PLACE: "text-slate-blue",
+  QUESTION: "text-brick",
+  HELP: "text-green-700",
+};
+
+const TYPE_CODES: Record<SearchResultType, string> = {
+  EVIDENCE: "SRC",
+  JOURNALISM: "NEWS",
+  MEDIA: "AV",
+  PLACE: "LOC",
+  QUESTION: "Q",
+  HELP: "HELP",
 };
 
 export function GlobalSearch() {
@@ -37,42 +31,36 @@ export function GlobalSearch() {
   const [query, setQuery] = useState("");
   const navigate = useNavigate();
   const inputRef = useRef<HTMLInputElement>(null);
-
   const results = searchIndex(query);
 
-  // Group results by type
-  const grouped = results.reduce<Record<string, SearchResult[]>>((acc, r) => {
-    const key = TYPE_LABELS[r.type];
+  const grouped = results.reduce<Record<string, SearchResult[]>>((acc, result) => {
+    const key = TYPE_LABELS[result.type];
     if (!acc[key]) acc[key] = [];
-    acc[key].push(r);
+    acc[key].push(result);
     return acc;
   }, {});
 
-  // Keyboard shortcut handlers
   const handleKeyDown = useCallback(
-    (e: KeyboardEvent) => {
-      // Cmd/Ctrl+K — global shortcut
-      if ((e.metaKey || e.ctrlKey) && e.key === "k") {
-        e.preventDefault();
-        setOpen((v) => !v);
+    (event: KeyboardEvent) => {
+      if ((event.metaKey || event.ctrlKey) && event.key === "k") {
+        event.preventDefault();
+        setOpen((value) => !value);
         return;
       }
-      // "/" — shortcut when focus is not in an input/textarea/select
+
       if (
-        e.key === "/" &&
+        event.key === "/" &&
         !open &&
-        !(e.target instanceof HTMLInputElement) &&
-        !(e.target instanceof HTMLTextAreaElement) &&
-        !(e.target instanceof HTMLSelectElement)
+        !(event.target instanceof HTMLInputElement) &&
+        !(event.target instanceof HTMLTextAreaElement) &&
+        !(event.target instanceof HTMLSelectElement)
       ) {
-        e.preventDefault();
+        event.preventDefault();
         setOpen(true);
         return;
       }
-      // Escape — close
-      if (e.key === "Escape" && open) {
-        setOpen(false);
-      }
+
+      if (event.key === "Escape" && open) setOpen(false);
     },
     [open],
   );
@@ -82,7 +70,6 @@ export function GlobalSearch() {
     return () => document.removeEventListener("keydown", handleKeyDown);
   }, [handleKeyDown]);
 
-  // Focus input when dialog opens
   useEffect(() => {
     if (open) {
       setTimeout(() => inputRef.current?.focus(), 10);
@@ -94,7 +81,6 @@ export function GlobalSearch() {
   function handleSelect(href: string) {
     setOpen(false);
     setQuery("");
-    // Use relative navigation for internal links
     if (href.startsWith("/")) {
       void navigate({ to: href });
     } else {
@@ -111,9 +97,7 @@ export function GlobalSearch() {
       >
         <SearchIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
         <span>Search</span>
-        <kbd className="hidden rounded border border-border bg-background px-1 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-block">
-          /
-        </kbd>
+        <kbd className="hidden rounded border border-border bg-background px-1 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-block">/</kbd>
       </button>
     );
   }
@@ -125,18 +109,12 @@ export function GlobalSearch() {
       aria-modal="true"
       className="fixed inset-0 z-50 flex items-start justify-center pt-[10vh]"
     >
-      {/* Backdrop */}
-      <div
-        className="absolute inset-0 bg-ink/40"
-        onClick={() => setOpen(false)}
-        aria-hidden="true"
-      />
+      <div className="absolute inset-0 bg-ink/40" onClick={() => setOpen(false)} aria-hidden="true" />
 
-      {/* Command palette */}
       <Command
         className="relative z-10 w-full max-w-2xl bg-background shadow-2xl"
         shouldFilter={false}
-        aria-label="Global search"
+        aria-label="Search"
       >
         <div className="flex items-center border-b border-border px-4">
           <SearchIcon className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
@@ -144,7 +122,7 @@ export function GlobalSearch() {
             ref={inputRef}
             value={query}
             onValueChange={setQuery}
-            placeholder="Search evidence, counties, research, help resources…"
+            placeholder="Search research, records, reporting, places, questions, or help…"
             className="flex-1 bg-transparent py-4 pl-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none"
             aria-label="Search query"
           />
@@ -168,11 +146,13 @@ export function GlobalSearch() {
               Type at least 2 characters to search…
             </Command.Empty>
           )}
+
           {query.length >= 2 && results.length === 0 && (
             <Command.Empty className="py-8 text-center text-sm text-muted-foreground">
-              No results for "{query}"
+              No results for “{query}”
             </Command.Empty>
           )}
+
           {query.length >= 2 && results.length > 0 && (
             <>
               <p className="px-2 pb-1 text-[11px] text-muted-foreground" aria-live="polite">
@@ -195,22 +175,16 @@ export function GlobalSearch() {
                         className={`mt-0.5 shrink-0 font-mono text-[10px] font-semibold ${TYPE_COLORS[result.type]}`}
                         aria-label={`Type: ${TYPE_LABELS[result.type]}`}
                       >
-                        {result.type.slice(0, 3)}
+                        {TYPE_CODES[result.type]}
                       </span>
                       <div className="min-w-0 flex-1">
                         <div className="truncate font-medium">{result.title}</div>
-                        {result.subtitle && (
-                          <div className="truncate text-[11px] text-muted-foreground">
-                            {result.subtitle}
-                          </div>
-                        )}
+                        {result.subtitle && <div className="truncate text-[11px] text-muted-foreground">{result.subtitle}</div>}
                       </div>
                       {(result.year || result.jurisdiction) && (
                         <div className="shrink-0 text-right font-mono text-[10px] text-muted-foreground">
                           {result.year && <div>{result.year}</div>}
-                          {result.jurisdiction && (
-                            <div className="max-w-[8rem] truncate">{result.jurisdiction}</div>
-                          )}
+                          {result.jurisdiction && <div className="max-w-[8rem] truncate">{result.jurisdiction}</div>}
                         </div>
                       )}
                     </Command.Item>
