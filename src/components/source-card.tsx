@@ -58,7 +58,8 @@ export function SourceCard({ source }: { source: Source }) {
         <span className="font-mono">{source.year}</span>
         <span aria-hidden>·</span>
         <span className="uppercase tracking-wider">{source.medium.replace("-", " ")}</span>
-        <span className="ml-auto">
+        <span className="ml-auto flex flex-wrap items-center gap-1">
+          {source.auditStatus && <AuditStatusChip status={source.auditStatus} />}
           <LinkStatusChip status={source.linkStatus} />
         </span>
       </header>
