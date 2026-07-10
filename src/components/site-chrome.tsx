@@ -11,6 +11,7 @@ const NAV = [
   { to: "/journalism", label: "Journalism" },
   { to: "/watch-listen", label: "Watch & Listen" },
   { to: "/timeline", label: "Timeline" },
+  { to: "/about/design", label: "Design" },
 ] as const;
 
 const PARTNER_SITES = [
