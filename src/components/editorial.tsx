@@ -102,7 +102,7 @@ export function PullQuote({
   children,
   cite,
 }: {
-  children: React.ReactNode;
+  children: ReactNode;
   cite?: string;
 }) {
   return (
@@ -124,7 +124,7 @@ export function DataCallout({
   label: string;
   value: string;
   sub?: string;
-  children?: React.ReactNode;
+  children?: ReactNode;
 }) {
   return (
     <aside className="catalog-card">
@@ -143,7 +143,7 @@ export function Figure({
 }: {
   caption?: string;
   credit?: string;
-  children: React.ReactNode;
+  children: ReactNode;
 }) {
   return (
     <figure className="my-8">
