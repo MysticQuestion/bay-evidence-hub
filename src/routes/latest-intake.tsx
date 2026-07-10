@@ -82,13 +82,24 @@ export const Route = createFileRoute("/latest-intake")({
 });
 
 function IntakePage() {
-  const rows = QUEUE.candidates;
+  const [relevanceFilter, setRelevanceFilter] = useState<"all" | "likely-relevant" | "possibly-relevant" | "likely-false-positive">("all");
+  const allRows = QUEUE.candidates.map((c) => ({
+    c,
+    ...scoreRelevance(`${c.title} ${c.summary ?? ""} ${c.discoveryQuery}`, c.topics),
+  }));
+  const rows = allRows.filter((r) => relevanceFilter === "all" || r.flag === relevanceFilter);
+  const counts = {
+    "likely-relevant": allRows.filter((r) => r.flag === "likely-relevant").length,
+    "possibly-relevant": allRows.filter((r) => r.flag === "possibly-relevant").length,
+    "likely-false-positive": allRows.filter((r) => r.flag === "likely-false-positive").length,
+  };
+
   return (
     <>
       <PageHeader
         eyebrow="Latest intake"
         title="Automated discovery queue"
-        lede={`${rows.length} candidate records pulled by daily automated discovery. Every entry is PENDING_REVIEW until a human clears methodology, sample, geography, outcome definitions, and limitations.`}
+        lede={`${allRows.length} candidate records pulled by daily automated discovery. Every entry is PENDING_REVIEW until a human clears methodology, sample, geography, outcome definitions, and limitations.`}
       >
         <div className="text-xs text-muted-foreground">
           Queue updated: <span className="font-mono">{QUEUE.updatedAt}</span>
@@ -98,28 +109,47 @@ function IntakePage() {
       <div className="mx-auto max-w-7xl px-6 py-8">
         <MethodCallout title="What this page is (and is not)">
           Discovery is automated. Publication as authoritative Bay Evidence
-          evidence is not. Candidates here have been ingested from Crossref,
-          agency RSS feeds, and comparable public sources; they carry a
+          evidence is not. Candidates carry a
           <span className="font-mono"> PENDING_REVIEW</span> quality state and
-          are never auto-promoted to VERIFIED. Read a candidate's full text
-          before treating it as evidence.
+          are never auto-promoted to VERIFIED. The <em>relevance</em> flag
+          below is a UI-only heuristic to help a reviewer spot false-positive
+          matches from loose discovery queries — the raw record is never
+          modified.
         </MethodCallout>
 
-        <div className="rule-top rule-bottom mt-6 overflow-x-auto">
+        <div className="mt-6 flex flex-wrap gap-2 text-xs" role="tablist" aria-label="Relevance filter">
+          {(["all", "likely-relevant", "possibly-relevant", "likely-false-positive"] as const).map((f) => (
+            <button
+              key={f}
+              onClick={() => setRelevanceFilter(f)}
+              role="tab"
+              aria-selected={relevanceFilter === f}
+              className={`rounded-sm border px-2 py-1 font-mono ${
+                relevanceFilter === f
+                  ? "border-brick bg-brick-soft/40 text-brick"
+                  : "border-border text-muted-foreground hover:text-brick"
+              }`}
+            >
+              {f === "all" ? `All (${allRows.length})` : `${f} (${counts[f]})`}
+            </button>
+          ))}
+        </div>
+
+        <div className="rule-top rule-bottom mt-4 overflow-x-auto">
           <table className="w-full min-w-[900px] text-sm">
             <thead>
               <tr className="border-b border-border text-left">
                 <th scope="col" className="py-2 pr-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Discovered</th>
                 <th scope="col" className="py-2 pr-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Title / query</th>
+                <th scope="col" className="py-2 pr-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Relevance</th>
                 <th scope="col" className="py-2 pr-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Publisher</th>
                 <th scope="col" className="py-2 pr-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Source class</th>
-                <th scope="col" className="py-2 pr-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Geography</th>
                 <th scope="col" className="py-2 pr-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Topics</th>
                 <th scope="col" className="py-2 pr-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">State</th>
               </tr>
             </thead>
             <tbody>
-              {rows.map((c) => (
+              {rows.map(({ c, flag, score }) => (
                 <tr key={c.provisionalId} className="border-b border-border/60 align-top">
                   <td className="py-3 pr-3 font-mono text-xs text-muted-foreground">
                     {(c.retrievalDate ?? "").slice(0, 10)}
@@ -143,17 +173,22 @@ function IntakePage() {
                       </ul>
                     )}
                   </td>
+                  <td className="py-3 pr-3 text-xs">
+                    <span
+                      className={`inline-flex items-center gap-1 rounded-sm border px-1.5 py-0.5 font-mono text-[10px] ${
+                        flag === "likely-relevant" ? "border-emerald-700 text-emerald-800" :
+                        flag === "possibly-relevant" ? "border-amber-700 text-amber-800" :
+                        "border-brick text-brick"
+                      }`}
+                      title={`Housing-topic keyword hits: ${score}. UI-only heuristic; record not modified.`}
+                    >
+                      {flag}
+                    </span>
+                  </td>
                   <td className="py-3 pr-3 text-xs text-foreground">{c.publisher ?? "—"}</td>
                   <td className="py-3 pr-3 text-xs">
                     <div>{c.sourceClass}</div>
                     <div className="text-[10px] text-muted-foreground">tier {c.evidenceTier}</div>
-                  </td>
-                  <td className="py-3 pr-3 text-xs">
-                    <div className="flex flex-wrap gap-1">
-                      {(c.geographies ?? []).map((g) => (
-                        <span key={g} className="rounded bg-secondary px-1.5 py-0.5 text-secondary-foreground">{g}</span>
-                      ))}
-                    </div>
                   </td>
                   <td className="py-3 pr-3 text-xs">
                     <div className="flex flex-wrap gap-1">
@@ -172,7 +207,7 @@ function IntakePage() {
               {rows.length === 0 && (
                 <tr>
                   <td colSpan={7} className="py-10 text-center text-muted-foreground">
-                    No candidates in queue. Automated discovery runs daily.
+                    No candidates match this filter.
                   </td>
                 </tr>
               )}
