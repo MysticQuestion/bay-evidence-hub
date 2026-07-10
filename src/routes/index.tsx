@@ -206,6 +206,9 @@ function HomePage() {
                   <h3 id={titleId} className="mt-2 font-serif text-lg leading-snug text-foreground">
                     {s.title}
                   </h3>
+                  <div className="mt-2">
+                    <EvidenceBadge source={s} />
+                  </div>
                   <p id={whyId} className="mt-2 text-sm leading-relaxed text-foreground/85">
                     {f.why}
                   </p>
