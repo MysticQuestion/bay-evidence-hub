@@ -12,43 +12,25 @@ const PRIMARY_NAV = [
 ] as const;
 
 const RESEARCH_NAV = [
-  { to: "/corpus", label: "Research Corpus" },
   { to: "/reports", label: "Research Reports" },
+  { to: "/corpus", label: "Research Review" },
   { to: "/collections", label: "Collections" },
-  { to: "/research-domains", label: "Research Universe" },
   { to: "/dashboards", label: "Dashboards" },
-  { to: "/changes", label: "What Changed?" },
-  { to: "/evidence-brief", label: "Evidence Brief" },
-  { to: "/systems-review", label: "Systems Review" },
-  { to: "/week-in-evidence", label: "Week in Evidence" },
-  { to: "/resources", label: "Resources" },
-  { to: "/data-quality", label: "Data Quality" },
-  { to: "/methodology", label: "Methodology" },
-  { to: "/corrections", label: "Corrections" },
-  { to: "/unknowns", label: "Unknowns" },
-  { to: "/claims-evidence", label: "Claims vs Evidence" },
-  { to: "/latest-intake", label: "Latest Intake" },
-  { to: "/organizations", label: "Organizations" },
-  { to: "/people", label: "People" },
-  { to: "/providers", label: "Providers" },
-  { to: "/properties", label: "Properties" },
-  { to: "/graph", label: "Evidence Graph" },
-  { to: "/publishers", label: "Institutions" },
-  { to: "/journalism", label: "Journalism" },
+  { to: "/changes", label: "Updates" },
   { to: "/watch-listen", label: "Watch & Listen" },
-  { to: "/contribute", label: "Community Input" },
+  { to: "/resources", label: "Resources" },
 ] as const;
 
 const PARTNER_SITES = [
   {
     href: "https://oaklandstreets.live",
     name: "oaklandstreets.live",
-    role: "Operational civic-intelligence platform for Oakland streets (STREETS ESN, Pure Street).",
+    role: "Street conditions, environmental hazards, and civic response in Oakland.",
   },
   {
     href: "https://www.oaklandca.gov/services/oak-311",
     name: "OAK 311",
-    role: "City of Oakland service-request system.",
+    role: "City of Oakland service requests.",
   },
 ] as const;
 
@@ -57,8 +39,8 @@ export function SiteHeader() {
     <header>
       <div className="stone-topline">
         <div className="stone-topline-inner mx-auto max-w-7xl px-6">
-          <div className="font-mono text-[10px] uppercase tracking-wider">Vol. I · 2016–Present</div>
-          <div className="stone-topline-center">Independent Bay Area evidence observatory</div>
+          <div className="font-mono text-[10px] uppercase tracking-wider">Bay Area · 2016–Present</div>
+          <div className="stone-topline-center">Housing · homelessness · displacement · public systems</div>
           <nav aria-label="Public utility" className="flex items-center justify-end gap-4 text-xs">
             <GlobalSearch />
             <Link to="/contribute" className="hidden hover:text-foreground sm:inline">Contribute</Link>
@@ -100,8 +82,7 @@ export function SiteHeader() {
 
       <div className="stone-research-band">
         <div className="mx-auto max-w-7xl px-6 py-2">
-          <nav aria-label="Research index" className="flex gap-x-4 overflow-x-auto whitespace-nowrap pb-1 text-[11px] [scrollbar-width:thin]">
-            <span className="sticky left-0 z-10 bg-[var(--stone-olive-soft)] pr-3 font-mono text-[10px] font-semibold uppercase tracking-wider text-[var(--stone-olive-dark)]">Research Index</span>
+          <nav aria-label="More from Bay Evidence" className="flex gap-x-4 overflow-x-auto whitespace-nowrap pb-1 text-[11px] [scrollbar-width:thin]">
             {RESEARCH_NAV.map((item) => (
               <Link
                 key={item.to}
@@ -125,14 +106,14 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-6 py-12 text-sm text-[rgb(250_247_239_/_0.74)]">
         <div className="border-b border-[rgb(250_247_239_/_0.28)] pb-7 text-center">
           <div className="font-serif text-4xl font-semibold tracking-[-0.05em] text-[var(--stone-paper-light)]">BAY EVIDENCE</div>
-          <p className="mt-2 font-serif italic">The Bay Area observatory for housing, displacement, public systems, and evidence.</p>
+          <p className="mt-2 font-serif italic">Independent research and public information about housing, homelessness, displacement, and public systems in the Bay Area.</p>
         </div>
 
         <div className="grid gap-10 py-10 md:grid-cols-2 xl:grid-cols-4">
           <div>
-            <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">The Publication</div>
+            <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">About</div>
             <p className="max-w-sm leading-relaxed">
-              A research library, data observatory, document archive, chronology, accountability desk, and public-interest intelligence system across the nine-county Bay Area.
+              Bay Evidence brings together research, public data, audits, official records, and accountability reporting across the nine-county San Francisco Bay Area.
             </p>
             <p className="mt-3 font-mono text-[10px] uppercase tracking-wide">Citizens Transparency Institute</p>
           </div>
@@ -143,17 +124,17 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Public Access</div>
+            <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Explore</div>
             <ul className="space-y-3">
               <li><Link to="/reports" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Research Reports →</Link></li>
+              <li><Link to="/library" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Evidence Library →</Link></li>
               <li><Link to="/get-help" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Get Help →</Link></li>
-              <li><Link to="/contribute" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Community Input →</Link></li>
-              <li><Link to="/methodology" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Methodology →</Link></li>
+              <li><Link to="/contribute" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Contribute Information →</Link></li>
             </ul>
           </div>
 
           <div>
-            <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Related Systems</div>
+            <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Related Sites</div>
             <ul className="space-y-3">
               {PARTNER_SITES.map((partner) => (
                 <li key={partner.href}>
@@ -167,7 +148,7 @@ export function SiteFooter() {
 
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[rgb(250_247_239_/_0.22)] pt-5 font-mono text-[10px] uppercase tracking-wide text-[rgb(250_247_239_/_0.52)]">
           <span>© {new Date().getFullYear()} Bay Evidence</span>
-          <span>Evidence is not decoration. Evidence is the product.</span>
+          <span>Citizens Transparency Institute</span>
         </div>
       </div>
     </footer>
