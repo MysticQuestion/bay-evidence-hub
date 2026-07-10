@@ -1,17 +1,32 @@
 import { Link } from "@tanstack/react-router";
 
-const NAV = [
+const PRIMARY_NAV = [
+  { to: "/questions", label: "Questions" },
   { to: "/library", label: "Evidence Library" },
-  { to: "/counts", label: "Counts" },
-  { to: "/housing-gap", label: "Housing gap" },
-  { to: "/spending", label: "Follow the money" },
-  { to: "/sweeps", label: "Sweeps" },
-  { to: "/oak-311", label: "311 live" },
-  { to: "/programs", label: "Programs" },
+  { to: "/counts", label: "Data" },
+  { to: "/counties", label: "Places" },
+  { to: "/follow-the-money", label: "Follow the Money" },
+  { to: "/documents", label: "Documents" },
+  { to: "/timeline", label: "Timeline" },
+] as const;
+
+const RESEARCH_NAV = [
+  { to: "/corpus", label: "Research Corpus" },
+  { to: "/collections", label: "Collections" },
+  { to: "/research-domains", label: "Research Universe" },
+  { to: "/dashboards", label: "Dashboards" },
+  { to: "/data-quality", label: "Data Quality" },
+  { to: "/methodology", label: "Methodology" },
+  { to: "/corrections", label: "Corrections" },
+  { to: "/unknowns", label: "Unknowns" },
+  { to: "/claims-evidence", label: "Claims vs Evidence" },
+  { to: "/latest-intake", label: "Latest Intake" },
+  { to: "/providers", label: "Providers" },
+  { to: "/properties", label: "Properties" },
+  { to: "/graph", label: "Evidence Graph" },
+  { to: "/publishers", label: "Institutions" },
   { to: "/journalism", label: "Journalism" },
   { to: "/watch-listen", label: "Watch & Listen" },
-  { to: "/timeline", label: "Timeline" },
-  { to: "/about/design", label: "Design" },
 ] as const;
 
 const PARTNER_SITES = [
@@ -42,7 +57,23 @@ export function SiteHeader() {
             </span>
           </Link>
           <nav aria-label="Primary" className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
-            {NAV.map((n) => (
+            {PRIMARY_NAV.map((n) => (
+              <Link
+                key={n.to}
+                to={n.to}
+                className="text-muted-foreground hover:text-brick focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
+                activeProps={{ className: "text-brick font-semibold" }}
+              >
+                {n.label}
+              </Link>
+            ))}
+          </nav>
+        </div>
+      </div>
+      <div className="border-t border-border bg-muted/20">
+        <div className="mx-auto max-w-7xl px-6 py-2">
+          <nav aria-label="Research index" className="flex gap-x-4 gap-y-2 overflow-x-auto whitespace-nowrap text-xs">
+            {RESEARCH_NAV.map((n) => (
               <Link
                 key={n.to}
                 to={n.to}
@@ -70,9 +101,7 @@ export function SiteFooter() {
               A regional evidence observatory for housing instability, homelessness,
               displacement, and public systems across the nine-county Bay Area.
             </p>
-            <p className="mt-2 text-xs">
-              A program of the Citizens Transparency Institute.
-            </p>
+            <p className="mt-2 text-xs">A program of the Citizens Transparency Institute.</p>
           </div>
           <div>
             <div className="small-caps mb-2 text-xs text-brick">Counties covered</div>
