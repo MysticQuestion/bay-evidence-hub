@@ -68,6 +68,24 @@ export function SourcesList({
                 {s.date && (
                   <span className="text-muted-foreground"> · {s.date}</span>
                 )}
+                {s.freshness && (
+                  <span
+                    className={`ml-2 inline-flex items-center gap-1 font-mono text-[10px] freshness-${s.freshness.toLowerCase().replace(/_/g, "-")}`}
+                    title={`Freshness: ${FRESHNESS_LABEL[s.freshness]}`}
+                  >
+                    <span aria-hidden="true">{FRESHNESS_GLYPH[s.freshness]}</span>
+                    {FRESHNESS_LABEL[s.freshness]}
+                  </span>
+                )}
+                {s.quality && (
+                  <span
+                    className={`ml-2 inline-flex items-center gap-1 font-mono text-[10px] quality-${s.quality.toLowerCase().replace(/_/g, "-")}`}
+                    title={`Quality: ${QUALITY_LABEL[s.quality]}`}
+                  >
+                    <span aria-hidden="true">{QUALITY_GLYPH[s.quality]}</span>
+                    {QUALITY_LABEL[s.quality]}
+                  </span>
+                )}
               </span>
             </li>
           ))}
