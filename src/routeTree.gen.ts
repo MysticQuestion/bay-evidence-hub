@@ -14,6 +14,7 @@ import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as SweepsRouteImport } from './routes/sweeps'
 import { Route as SpendingRouteImport } from './routes/spending'
 import { Route as SourcesRouteImport } from './routes/sources'
+import { Route as ResearchGapsRouteImport } from './routes/research-gaps'
 import { Route as PublishersRouteImport } from './routes/publishers'
 import { Route as Oak311RouteImport } from './routes/oak-311'
 import { Route as MethodologyRouteImport } from './routes/methodology'
@@ -55,6 +56,11 @@ const SpendingRoute = SpendingRouteImport.update({
 const SourcesRoute = SourcesRouteImport.update({
   id: '/sources',
   path: '/sources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResearchGapsRoute = ResearchGapsRouteImport.update({
+  id: '/research-gaps',
+  path: '/research-gaps',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PublishersRoute = PublishersRouteImport.update({
@@ -156,6 +162,7 @@ export interface FileRoutesByFullPath {
   '/methodology': typeof MethodologyRoute
   '/oak-311': typeof Oak311Route
   '/publishers': typeof PublishersRoute
+  '/research-gaps': typeof ResearchGapsRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -180,6 +187,7 @@ export interface FileRoutesByTo {
   '/methodology': typeof MethodologyRoute
   '/oak-311': typeof Oak311Route
   '/publishers': typeof PublishersRoute
+  '/research-gaps': typeof ResearchGapsRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -205,6 +213,7 @@ export interface FileRoutesById {
   '/methodology': typeof MethodologyRoute
   '/oak-311': typeof Oak311Route
   '/publishers': typeof PublishersRoute
+  '/research-gaps': typeof ResearchGapsRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -231,6 +240,7 @@ export interface FileRouteTypes {
     | '/methodology'
     | '/oak-311'
     | '/publishers'
+    | '/research-gaps'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -255,6 +265,7 @@ export interface FileRouteTypes {
     | '/methodology'
     | '/oak-311'
     | '/publishers'
+    | '/research-gaps'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -279,6 +290,7 @@ export interface FileRouteTypes {
     | '/methodology'
     | '/oak-311'
     | '/publishers'
+    | '/research-gaps'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -304,6 +316,7 @@ export interface RootRouteChildren {
   MethodologyRoute: typeof MethodologyRoute
   Oak311Route: typeof Oak311Route
   PublishersRoute: typeof PublishersRoute
+  ResearchGapsRoute: typeof ResearchGapsRoute
   SourcesRoute: typeof SourcesRoute
   SpendingRoute: typeof SpendingRoute
   SweepsRoute: typeof SweepsRoute
@@ -349,6 +362,13 @@ declare module '@tanstack/react-router' {
       path: '/sources'
       fullPath: '/sources'
       preLoaderRoute: typeof SourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/research-gaps': {
+      id: '/research-gaps'
+      path: '/research-gaps'
+      fullPath: '/research-gaps'
+      preLoaderRoute: typeof ResearchGapsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/publishers': {
@@ -510,6 +530,7 @@ const rootRouteChildren: RootRouteChildren = {
   MethodologyRoute: MethodologyRoute,
   Oak311Route: Oak311Route,
   PublishersRoute: PublishersRoute,
+  ResearchGapsRoute: ResearchGapsRoute,
   SourcesRoute: SourcesRoute,
   SpendingRoute: SpendingRoute,
   SweepsRoute: SweepsRoute,
