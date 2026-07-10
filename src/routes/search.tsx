@@ -98,11 +98,14 @@ function SearchPage() {
                   {item.status && <div className="mt-2 font-mono text-[10px] leading-relaxed text-muted-foreground">{item.status}</div>}
                 </div>
                 <div>
-                  {item.external ? (
-                    <a href={item.href} target="_blank" rel="noopener noreferrer" className="font-serif text-xl leading-snug text-foreground hover:text-brick hover:underline">{item.title} ↗</a>
-                  ) : (
-                    <Link to={item.href} className="font-serif text-xl leading-snug text-foreground hover:text-brick hover:underline">{item.title} →</Link>
-                  )}
+                  <a
+                    href={item.href}
+                    target={item.external ? "_blank" : undefined}
+                    rel={item.external ? "noopener noreferrer" : undefined}
+                    className="font-serif text-xl leading-snug text-foreground hover:text-brick hover:underline"
+                  >
+                    {item.title} {item.external ? "↗" : "→"}
+                  </a>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.description}</p>
                 </div>
                 <div className="font-mono text-[10px] uppercase tracking-wide text-muted-foreground">{item.id}</div>
