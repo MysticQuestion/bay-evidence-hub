@@ -1,5 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CORPUS_RECORDS, CORPUS_RECORD_COUNT, corpusIntegrity } from "@/lib/corpus-ledger";
+import {
+  CORPUS_RECORDS,
+  CORPUS_RECORD_COUNT,
+  corpusIntegrity,
+  type CorpusAuditStatus,
+} from "@/lib/corpus-ledger";
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
 
@@ -83,7 +88,7 @@ const HOME_IMAGES = {
   },
 } as const;
 
-const LINK_STATUS_LABELS: Record<string, string> = {
+const LINK_STATUS_LABELS: Record<CorpusAuditStatus, string> = {
   live: "Link available",
   "platform-unverified": "Availability unconfirmed",
   "fetch-limited": "Access check limited",
@@ -321,6 +326,6 @@ function Metric({ label, value, note }: { label: string; value: string; note: st
   );
 }
 
-function linkStatusLabel(status: (typeof CORPUS_RECORDS)[number]["auditStatus"]) {
-  return LINK_STATUS_LABELS[status] ?? "Link status unavailable";
+function linkStatusLabel(status: CorpusAuditStatus) {
+  return LINK_STATUS_LABELS[status];
 }
