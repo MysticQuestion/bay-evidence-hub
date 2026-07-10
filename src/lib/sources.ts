@@ -26,6 +26,35 @@ export type InstitutionalPosition =
   | "court-legal";
 export type AccessStatus = "open" | "paywalled" | "registration" | "pdf";
 export type LinkStatus = "verified" | "unverified" | "archived";
+/**
+ * Governance audit state of the record / destination link.
+ * Distinct from evidence quality:
+ *  - live: destination retrieved and confirmed reachable.
+ *  - platform-unverified: platform blocks automated verification (paywall,
+ *    robots, JS shell) but record is human-catalogued.
+ *  - fetch-limited: retrieval intermittently rate-limited or geo-limited.
+ *  - moved-or-unconfirmed: URL uncertain / moved; retained pending review.
+ */
+export type AuditStatus =
+  | "live"
+  | "platform-unverified"
+  | "fetch-limited"
+  | "moved-or-unconfirmed";
+/** Broad institutional class — coarser than `position`, drives filter facets. */
+export type SourceClass =
+  | "government-data"
+  | "government-audit"
+  | "peer-reviewed"
+  | "university-research"
+  | "policy-institute"
+  | "business-policy"
+  | "grand-jury"
+  | "court-legal"
+  | "newsroom"
+  | "documentary"
+  | "podcast-radio"
+  | "advocacy"
+  | "candidate";
 
 export type County =
   | "San Francisco"
@@ -76,6 +105,41 @@ export interface Source {
   annotation: string;
   whyItMatters?: string;
   bestUsedFor?: string;
+
+  // ------------------------------------------------------------------
+  // Corpus governance extensions (Bay Evidence public research observatory).
+  // Optional through the 2027-01-01 cutover.
+  // ------------------------------------------------------------------
+  /** Numeric legacy corpus ID (from the pre-Bay-Evidence 127-record ledger). */
+  legacyId?: number;
+  /** Broad institutional class (coarser than `position`). */
+  sourceClass?: SourceClass;
+  /** Governance-level audit state of the record / destination link. */
+  auditStatus?: AuditStatus;
+  /** ISO date the record was last verified by a human. */
+  verifiedDate?: string;
+  /** Authors, when identifiable. */
+  authors?: string[];
+  /** Population studied (peer-reviewed and mixed-methods only). */
+  populationStudied?: string;
+  /** Study method (e.g. cross-sectional, longitudinal, ethnographic). */
+  studyMethod?: string;
+  /** Sample size, when reported. */
+  sampleSize?: string;
+  /** Single-sentence major claim, verbatim-adjacent where possible. */
+  majorClaim?: string;
+  /** Known counterevidence or competing findings. */
+  counterevidence?: string;
+  /** Data source(s) the record draws on (e.g. HMIS, CoC PIT). */
+  dataSource?: string;
+  /** Funding source or sponsor. */
+  fundingSource?: string;
+  /** Follow-up required from the editor / researcher. */
+  followUpRequired?: string;
+  /** Public-record request target (PRA/CPRA/FOIA), when applicable. */
+  publicRecordTarget?: string;
+
+
 
   // ------------------------------------------------------------------
   // Evidence / freshness governance (DATA_GOVERNANCE.md §1–3).
@@ -179,7 +243,7 @@ export const COUNTIES: County[] = [
   "Solano",
 ];
 
-export const SOURCES: Source[] = [
+const CORE_SOURCES: Source[] = [
   // === PRIMARY / INSTITUTIONAL ===
   {
     id: "hud-ahar-2024",
@@ -866,6 +930,15 @@ export const SOURCES: Source[] = [
     annotation: "Peer-reviewed research on NIMBY resistance and its effect on supportive housing siting.",
   },
 ];
+
+import { CORPUS_EXPANSION } from "@/lib/data/sources-corpus";
+
+/**
+ * The full audited source ledger. Bay Evidence's public research
+ * observatory renders every route off this list. Do not silently drop
+ * records; use `auditStatus` to surface uncertainty instead.
+ */
+export const SOURCES: Source[] = [...CORE_SOURCES, ...CORPUS_EXPANSION];
 
 export const COLLECTIONS: {
   slug: Topic;

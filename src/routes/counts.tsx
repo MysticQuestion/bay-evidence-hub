@@ -26,9 +26,9 @@ import {
 export const Route = createFileRoute("/counts")({
   head: () => ({
     meta: [
-      { title: "PIT Counts by County · BAHEC" },
+      { title: "PIT Counts by County · Bay Evidence" },
       { name: "description", content: "Point-in-Time homeless counts for the nine Bay Area counties, 2017–2024, with sheltered/unsheltered breakdowns and links to every source." },
-      { property: "og:title", content: "PIT Counts by County · BAHEC" },
+      { property: "og:title", content: "PIT Counts by County · Bay Evidence" },
       { property: "og:description", content: "Nine-county Bay Area Point-in-Time homeless counts, 2017–2024, sourced to HUD CoC data." },
     ],
   }),

@@ -17,10 +17,10 @@ export const Route = createFileRoute("/watch-listen")({
   validateSearch: zodValidator(searchSchema),
   head: () => ({
     meta: [
-      { title: "Watch & Listen · BAHEC" },
-      { name: "description", content: "Documentaries, podcasts, video, and radio on Bay Area homelessness — filter by outlet, medium, and year." },
-      { property: "og:title", content: "Watch & Listen · BAHEC" },
-      { property: "og:description", content: "Documentaries, podcasts, video, and radio on Bay Area homelessness." },
+      { title: "Watch & Listen — documentary, video, audio, radio · Bay Evidence" },
+      { name: "description", content: "Documentaries, podcasts, video, radio, and first-person reporting on Bay Area homelessness." },
+      { property: "og:title", content: "Watch & Listen · Bay Evidence" },
+      { property: "og:description", content: "Documentary, podcast, video, and radio canon." },
     ],
   }),
   component: WatchListenPage,

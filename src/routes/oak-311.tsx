@@ -22,13 +22,13 @@ const oak311QueryOptions = queryOptions({
 export const Route = createFileRoute("/oak-311")({
   head: () => ({
     meta: [
-      { title: "Live 311 — Oakland encampment reports · BAHEC" },
+      { title: "Live 311 — Oakland encampment reports · Bay Evidence" },
       {
         name: "description",
         content:
           "Live and recent Oakland OAK 311 illegal-encampment service requests, pulled from the SeeClickFix public API. Counts, backlog, and a table of the latest reports.",
       },
-      { property: "og:title", content: "Live 311 — Oakland encampment reports · BAHEC" },
+      { property: "og:title", content: "Live 311 — Oakland encampment reports · Bay Evidence" },
       {
         property: "og:description",
         content:
@@ -213,7 +213,7 @@ function Oak311Page() {
           <p className="max-w-3xl text-sm text-foreground/85">
             Report submission, live map, and operational routing for Oakland's streets and
             encampments happens on <strong>oaklandstreets.live</strong> (STREETS ESN by Pure
-            Street), a companion project. BAHEC indexes what the underlying data shows;
+            Street), a companion project. Bay Evidence indexes what the underlying data shows;
             oaklandstreets.live is where residents and field teams act on it.
           </p>
           <div className="mt-4 flex flex-wrap gap-3 text-sm">

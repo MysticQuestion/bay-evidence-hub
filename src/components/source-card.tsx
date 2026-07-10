@@ -1,4 +1,4 @@
-import type { LinkStatus, Source } from "@/lib/sources";
+import type { AuditStatus, LinkStatus, Source } from "@/lib/sources";
 import { TOPIC_LABEL } from "@/lib/sources";
 import { EvidenceBadge } from "./evidence-badge";
 
@@ -14,6 +14,19 @@ const LINK_GLYPH: Record<LinkStatus, string> = {
   archived: "◇",
 };
 
+const AUDIT_LABEL: Record<AuditStatus, string> = {
+  "live": "Live",
+  "platform-unverified": "Platform-unverified",
+  "fetch-limited": "Fetch-limited",
+  "moved-or-unconfirmed": "Moved / unconfirmed",
+};
+const AUDIT_GLYPH: Record<AuditStatus, string> = {
+  "live": "●",
+  "platform-unverified": "⚑",
+  "fetch-limited": "⌛",
+  "moved-or-unconfirmed": "?",
+};
+
 export function LinkStatusChip({ status }: { status: LinkStatus }) {
   return (
     <span
@@ -26,6 +39,18 @@ export function LinkStatusChip({ status }: { status: LinkStatus }) {
   );
 }
 
+export function AuditStatusChip({ status }: { status: AuditStatus }) {
+  return (
+    <span
+      className="inline-flex items-center gap-1 rounded-sm border border-border/70 bg-muted/40 px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground"
+      title={`Audit status: ${AUDIT_LABEL[status]}. Automated retrieval failure does not prove a source is dead.`}
+    >
+      <span aria-hidden="true">{AUDIT_GLYPH[status]}</span>
+      {AUDIT_LABEL[status]}
+    </span>
+  );
+}
+
 export function SourceCard({ source }: { source: Source }) {
   return (
     <article className="catalog-card group hover:catalog-card-hover flex flex-col">
@@ -33,7 +58,8 @@ export function SourceCard({ source }: { source: Source }) {
         <span className="font-mono">{source.year}</span>
         <span aria-hidden>·</span>
         <span className="uppercase tracking-wider">{source.medium.replace("-", " ")}</span>
-        <span className="ml-auto">
+        <span className="ml-auto flex flex-wrap items-center gap-1">
+          {source.auditStatus && <AuditStatusChip status={source.auditStatus} />}
           <LinkStatusChip status={source.linkStatus} />
         </span>
       </header>

@@ -78,23 +78,23 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Bay Area Homelessness Evidence Center" },
+      { title: "Bay Evidence — Housing · Displacement · Public Systems · Evidence" },
       {
         name: "description",
         content:
-          "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism.",
+          "Bay Evidence: a public research observatory for housing, displacement, public systems, and evidence across the nine-county Bay Area, 2016–present. 127-record audited source ledger. A program of the Citizens Transparency Institute.",
       },
-      { name: "author", content: "Bay Area Homelessness Evidence Center" },
-      { property: "og:title", content: "Bay Area Homelessness Evidence Center" },
+      { name: "author", content: "Bay Evidence · Citizens Transparency Institute" },
+      { property: "og:title", content: "Bay Evidence" },
       {
         property: "og:description",
         content:
-          "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism.",
+          "Public research observatory for housing, displacement, public systems, and evidence — nine-county Bay Area, 2016–present.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Bay Area Homelessness Evidence Center" },
-      { name: "twitter:description", content: "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism." },
+      { name: "twitter:title", content: "Bay Evidence" },
+      { name: "twitter:description", content: "Public research observatory for housing, displacement, and public systems — nine-county Bay Area, 2016–present." },
       { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
       { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
     ],

@@ -10,17 +10,17 @@ import {
 export const Route = createFileRoute("/about/design")({
   head: () => ({
     meta: [
-      { title: "Design constitution · BAHEC" },
+      { title: "Design constitution · Bay Evidence" },
       {
         name: "description",
         content:
-          "Civic Editorial Modernism — the design constitution governing BAHEC. Principles, palette, typography, evidence badges, and the governance rollout schedule.",
+          "Civic Editorial Modernism — the design constitution governing Bay Evidence. Principles, palette, typography, evidence badges, and the governance rollout schedule.",
       },
-      { property: "og:title", content: "Design constitution · BAHEC" },
+      { property: "og:title", content: "Design constitution · Bay Evidence" },
       {
         property: "og:description",
         content:
-          "How BAHEC is designed: newsroom rules, research-institute restraint, and public-records legibility.",
+          "How Bay Evidence is designed: newsroom rules, research-institute restraint, and public-records legibility.",
       },
     ],
   }),
