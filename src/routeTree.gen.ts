@@ -14,6 +14,7 @@ import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as SweepsRouteImport } from './routes/sweeps'
 import { Route as SpendingRouteImport } from './routes/spending'
 import { Route as SourcesRouteImport } from './routes/sources'
+import { Route as PublishersRouteImport } from './routes/publishers'
 import { Route as Oak311RouteImport } from './routes/oak-311'
 import { Route as LibraryRouteImport } from './routes/library'
 import { Route as JournalismRouteImport } from './routes/journalism'
@@ -52,6 +53,11 @@ const SpendingRoute = SpendingRouteImport.update({
 const SourcesRoute = SourcesRouteImport.update({
   id: '/sources',
   path: '/sources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PublishersRoute = PublishersRouteImport.update({
+  id: '/publishers',
+  path: '/publishers',
   getParentRoute: () => rootRouteImport,
 } as any)
 const Oak311Route = Oak311RouteImport.update({
@@ -135,6 +141,7 @@ export interface FileRoutesByFullPath {
   '/journalism': typeof JournalismRoute
   '/library': typeof LibraryRoute
   '/oak-311': typeof Oak311Route
+  '/publishers': typeof PublishersRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -156,6 +163,7 @@ export interface FileRoutesByTo {
   '/journalism': typeof JournalismRoute
   '/library': typeof LibraryRoute
   '/oak-311': typeof Oak311Route
+  '/publishers': typeof PublishersRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -178,6 +186,7 @@ export interface FileRoutesById {
   '/journalism': typeof JournalismRoute
   '/library': typeof LibraryRoute
   '/oak-311': typeof Oak311Route
+  '/publishers': typeof PublishersRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -201,6 +210,7 @@ export interface FileRouteTypes {
     | '/journalism'
     | '/library'
     | '/oak-311'
+    | '/publishers'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -222,6 +232,7 @@ export interface FileRouteTypes {
     | '/journalism'
     | '/library'
     | '/oak-311'
+    | '/publishers'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -243,6 +254,7 @@ export interface FileRouteTypes {
     | '/journalism'
     | '/library'
     | '/oak-311'
+    | '/publishers'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -265,6 +277,7 @@ export interface RootRouteChildren {
   JournalismRoute: typeof JournalismRoute
   LibraryRoute: typeof LibraryRoute
   Oak311Route: typeof Oak311Route
+  PublishersRoute: typeof PublishersRoute
   SourcesRoute: typeof SourcesRoute
   SpendingRoute: typeof SpendingRoute
   SweepsRoute: typeof SweepsRoute
@@ -310,6 +323,13 @@ declare module '@tanstack/react-router' {
       path: '/sources'
       fullPath: '/sources'
       preLoaderRoute: typeof SourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/publishers': {
+      id: '/publishers'
+      path: '/publishers'
+      fullPath: '/publishers'
+      preLoaderRoute: typeof PublishersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/oak-311': {
@@ -447,6 +467,7 @@ const rootRouteChildren: RootRouteChildren = {
   JournalismRoute: JournalismRoute,
   LibraryRoute: LibraryRoute,
   Oak311Route: Oak311Route,
+  PublishersRoute: PublishersRoute,
   SourcesRoute: SourcesRoute,
   SpendingRoute: SpendingRoute,
   SweepsRoute: SweepsRoute,
