@@ -15,7 +15,6 @@ const RESEARCH_NAV = [
   { to: "/reports", label: "Research Reports" },
   { to: "/corpus", label: "Research Review" },
   { to: "/collections", label: "Collections" },
-  { to: "/dashboards", label: "Dashboards" },
   { to: "/changes", label: "Updates" },
   { to: "/watch-listen", label: "Watch & Listen" },
   { to: "/resources", label: "Resources" },
