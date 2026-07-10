@@ -57,7 +57,6 @@ import { Route as DataDownloadsRouteImport } from './routes/data.downloads'
 import { Route as DataComparisonsRouteImport } from './routes/data.comparisons'
 import { Route as CountiesSlugRouteImport } from './routes/counties.$slug'
 import { Route as CollectionsSlugRouteImport } from './routes/collections.$slug'
-import { Route as AboutDesignRouteImport } from './routes/about.design'
 
 const WeekInEvidenceRoute = WeekInEvidenceRouteImport.update({
   id: '/week-in-evidence',
@@ -299,11 +298,6 @@ const CollectionsSlugRoute = CollectionsSlugRouteImport.update({
   path: '/$slug',
   getParentRoute: () => CollectionsRoute,
 } as any)
-const AboutDesignRoute = AboutDesignRouteImport.update({
-  id: '/about/design',
-  path: '/about/design',
-  getParentRoute: () => rootRouteImport,
-} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -345,7 +339,6 @@ export interface FileRoutesByFullPath {
   '/unknowns': typeof UnknownsRoute
   '/watch-listen': typeof WatchListenRoute
   '/week-in-evidence': typeof WeekInEvidenceRoute
-  '/about/design': typeof AboutDesignRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/counties/$slug': typeof CountiesSlugRoute
   '/data/comparisons': typeof DataComparisonsRoute
@@ -396,7 +389,6 @@ export interface FileRoutesByTo {
   '/unknowns': typeof UnknownsRoute
   '/watch-listen': typeof WatchListenRoute
   '/week-in-evidence': typeof WeekInEvidenceRoute
-  '/about/design': typeof AboutDesignRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/counties/$slug': typeof CountiesSlugRoute
   '/data/comparisons': typeof DataComparisonsRoute
@@ -448,7 +440,6 @@ export interface FileRoutesById {
   '/unknowns': typeof UnknownsRoute
   '/watch-listen': typeof WatchListenRoute
   '/week-in-evidence': typeof WeekInEvidenceRoute
-  '/about/design': typeof AboutDesignRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/counties/$slug': typeof CountiesSlugRoute
   '/data/comparisons': typeof DataComparisonsRoute
@@ -501,7 +492,6 @@ export interface FileRouteTypes {
     | '/unknowns'
     | '/watch-listen'
     | '/week-in-evidence'
-    | '/about/design'
     | '/collections/$slug'
     | '/counties/$slug'
     | '/data/comparisons'
@@ -552,7 +542,6 @@ export interface FileRouteTypes {
     | '/unknowns'
     | '/watch-listen'
     | '/week-in-evidence'
-    | '/about/design'
     | '/collections/$slug'
     | '/counties/$slug'
     | '/data/comparisons'
@@ -603,7 +592,6 @@ export interface FileRouteTypes {
     | '/unknowns'
     | '/watch-listen'
     | '/week-in-evidence'
-    | '/about/design'
     | '/collections/$slug'
     | '/counties/$slug'
     | '/data/comparisons'
@@ -655,7 +643,6 @@ export interface RootRouteChildren {
   UnknownsRoute: typeof UnknownsRoute
   WatchListenRoute: typeof WatchListenRoute
   WeekInEvidenceRoute: typeof WeekInEvidenceRoute
-  AboutDesignRoute: typeof AboutDesignRoute
   ProgramsSlugRoute: typeof ProgramsSlugRoute
   ProgramsIndexRoute: typeof ProgramsIndexRoute
 }
@@ -998,13 +985,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CollectionsSlugRouteImport
       parentRoute: typeof CollectionsRoute
     }
-    '/about/design': {
-      id: '/about/design'
-      path: '/about/design'
-      fullPath: '/about/design'
-      preLoaderRoute: typeof AboutDesignRouteImport
-      parentRoute: typeof rootRouteImport
-    }
   }
 }
 
@@ -1090,7 +1070,6 @@ const rootRouteChildren: RootRouteChildren = {
   UnknownsRoute: UnknownsRoute,
   WatchListenRoute: WatchListenRoute,
   WeekInEvidenceRoute: WeekInEvidenceRoute,
-  AboutDesignRoute: AboutDesignRoute,
   ProgramsSlugRoute: ProgramsSlugRoute,
   ProgramsIndexRoute: ProgramsIndexRoute,
 }
