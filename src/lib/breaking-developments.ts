@@ -1,0 +1,103 @@
+export type DevelopmentStatus = "NEW" | "WATCH" | "IMPLEMENTATION";
+
+export type BreakingDevelopment = {
+  id: string;
+  rank: number;
+  status: DevelopmentStatus;
+  title: string;
+  summary: string;
+  whyItMatters: string;
+  watch: string;
+  geography: string;
+  sourceClass: string;
+  publishedAt: string;
+  updatedAt: string;
+  sourceUrl?: string;
+};
+
+/**
+ * Editorial feed for the front-page Breaking Developments module.
+ * Append new vetted items here; do not mutate historical IDs.
+ * Items are ordered newest editorial update first by the UI.
+ */
+export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
+  {
+    id: "BE-2026-07-10-005",
+    rank: 5,
+    status: "NEW",
+    title: "Major federal housing bill advances through an unusual presidential standoff",
+    summary:
+      "The 21st Century ROAD to Housing Act cleared Congress. President Trump declined to sign it while protesting Congress's failure to enact his preferred voter-identification legislation; the measure is expected to become law through the constitutional presentment process.",
+    whyItMatters:
+      "Housing policy is being entangled with election-administration demands. Implementation, rulemaking, appropriations, and executive compliance now deserve close scrutiny.",
+    watch: "Final effective date, HUD rulemaking, appropriations, implementation guidance, and any administrative delay.",
+    geography: "United States · California implications",
+    sourceClass: "National journalism · legislative development",
+    publishedAt: "2026-07-10",
+    updatedAt: "2026-07-10T12:00:00-07:00",
+    sourceUrl: "https://apnews.com/article/e31c6ff72583f4e810d6d6750eb603d2",
+  },
+  {
+    id: "BE-2026-07-10-004",
+    rank: 4,
+    status: "NEW",
+    title: "Federal executive power expands into election administration",
+    summary:
+      "President Trump dismissed the remaining members of the bipartisan Election Assistance Commission on July 9, leaving the commission without its Senate-confirmed leadership months before the 2026 midterms.",
+    whyItMatters:
+      "The EAC supports state and local election administrators, certifies voting systems, and administers election-security resources. Leadership disruption may affect certification, grant administration, and election preparation.",
+    watch: "Replacement nominations, litigation, voter-registration form changes, grant disbursement, and state contingency planning.",
+    geography: "United States · all Bay Area counties",
+    sourceClass: "National journalism · federal governance",
+    publishedAt: "2026-07-10",
+    updatedAt: "2026-07-10T11:30:00-07:00",
+    sourceUrl: "https://www.reuters.com/legal/government/trump-terminates-election-assistance-commission-members-2026-07-10/",
+  },
+  {
+    id: "BE-2026-07-10-003",
+    rank: 3,
+    status: "WATCH",
+    title: "San Francisco turns to private capital for supportive-housing repairs",
+    summary:
+      "$7 million in privately raised funds will support repairs across 63 nonprofit-operated supportive-housing buildings. Reporting identified a roughly 9% vacancy rate in May 2026 and a 163-day median placement process.",
+    whyItMatters:
+      "Vacant supportive-housing units during a homelessness crisis can reveal capital deterioration, inspection delays, contracting friction, staffing shortages, or referral-system failures.",
+    watch: "Property-level awards, repair completion dates, vacancy definitions, unit-return-to-service metrics, and referral-to-move-in times.",
+    geography: "San Francisco",
+    sourceClass: "Local journalism · corroboration targets identified",
+    publishedAt: "2026-06-26",
+    updatedAt: "2026-07-10T11:00:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/sf/article/supportive-housing-private-funding-22311924.php",
+  },
+  {
+    id: "BE-2026-07-10-002",
+    rank: 2,
+    status: "IMPLEMENTATION",
+    title: "Transit-oriented zoning rules materially change across much of the Bay Area",
+    summary:
+      "SB 79 took effect July 1, expanding housing capacity near qualifying transit stations in designated urban transit counties, including Alameda, San Francisco, San Mateo, and Santa Clara.",
+    whyItMatters:
+      "The law changes development capacity near major transit, with potential effects on land values, displacement pressure, affordable-housing negotiations, infrastructure demand, and construction geography.",
+    watch: "Local implementing ordinances, alternative plans, exemption maps, demolition applications, transit-agency land dispositions, and early development filings.",
+    geography: "Alameda · San Francisco · San Mateo · Santa Clara",
+    sourceClass: "State law · implementation watch",
+    publishedAt: "2025-10-10",
+    updatedAt: "2026-07-10T10:30:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB79",
+  },
+  {
+    id: "BE-2026-07-10-001",
+    rank: 1,
+    status: "IMPLEMENTATION",
+    title: "California housing, homelessness, and behavioral-health governance enters a new implementation phase",
+    summary:
+      "California's cabinet-level housing and homelessness reorganization is now in its implementation period while Behavioral Health Services Act requirements reshape county spending priorities for housing and intensive treatment.",
+    whyItMatters:
+      "Agency reorganization and county behavioral-health financing now create a connected accountability question: who controls funds, what is purchased, what capacity comes online, and what outcomes are reported.",
+    watch: "Nine-county BHSA plans, housing allocations, contracts, enforcement notices, implementation benchmarks, and the distinction between permanent housing, temporary placements, and institutional capacity.",
+    geography: "California · nine Bay Area counties",
+    sourceClass: "State policy · county implementation watch",
+    publishedAt: "2026-07-01",
+    updatedAt: "2026-07-10T10:00:00-07:00",
+  },
+];
