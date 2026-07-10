@@ -13,6 +13,7 @@ import appCss from "../styles.css?url";
 import stonePaperCss from "../stone-paper.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader, SiteFooter } from "../components/site-chrome";
+import { BreakingDevelopments } from "../components/breaking-developments";
 
 function NotFoundComponent() {
   return (
@@ -128,6 +129,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <div className="flex min-h-screen flex-col">
         <SiteHeader />
+        <BreakingDevelopments />
         <main className="flex-1">
           <Outlet />
         </main>
