@@ -107,6 +107,41 @@ export interface Source {
   bestUsedFor?: string;
 
   // ------------------------------------------------------------------
+  // Corpus governance extensions (Bay Evidence public research observatory).
+  // Optional through the 2027-01-01 cutover.
+  // ------------------------------------------------------------------
+  /** Numeric legacy corpus ID (from the pre-Bay-Evidence 127-record ledger). */
+  legacyId?: number;
+  /** Broad institutional class (coarser than `position`). */
+  sourceClass?: SourceClass;
+  /** Governance-level audit state of the record / destination link. */
+  auditStatus?: AuditStatus;
+  /** ISO date the record was last verified by a human. */
+  verifiedDate?: string;
+  /** Authors, when identifiable. */
+  authors?: string[];
+  /** Population studied (peer-reviewed and mixed-methods only). */
+  populationStudied?: string;
+  /** Study method (e.g. cross-sectional, longitudinal, ethnographic). */
+  studyMethod?: string;
+  /** Sample size, when reported. */
+  sampleSize?: string;
+  /** Single-sentence major claim, verbatim-adjacent where possible. */
+  majorClaim?: string;
+  /** Known counterevidence or competing findings. */
+  counterevidence?: string;
+  /** Data source(s) the record draws on (e.g. HMIS, CoC PIT). */
+  dataSource?: string;
+  /** Funding source or sponsor. */
+  fundingSource?: string;
+  /** Follow-up required from the editor / researcher. */
+  followUpRequired?: string;
+  /** Public-record request target (PRA/CPRA/FOIA), when applicable. */
+  publicRecordTarget?: string;
+
+
+
+  // ------------------------------------------------------------------
   // Evidence / freshness governance (DATA_GOVERNANCE.md §1–3).
   // All optional through the 2027-01-01 cutover; see
   // scripts/validate-evidence-schema.mjs and DESIGN_CONSTITUTION.md.
