@@ -164,3 +164,102 @@
   letter-spacing: 0.08em;
   font-weight: 600;
 }
+@utility eyebrow {
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  color: var(--brick);
+  font-size: 0.75rem;
+}
+@utility metric-figure {
+  font-family: var(--font-serif);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+@utility provenance-line {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted-foreground);
+}
+
+/* Evidence tier text colors. */
+@utility text-tier-a { color: var(--tier-a); }
+@utility text-tier-b { color: var(--tier-b); }
+@utility text-tier-c { color: var(--tier-c); }
+@utility text-tier-d { color: var(--tier-d); }
+@utility text-tier-e { color: var(--tier-e); }
+
+/* Freshness pill variants: colored border + text, subtle background. */
+@utility freshness-current {
+  color: var(--freshness-current);
+  border-color: color-mix(in oklab, var(--freshness-current) 40%, var(--rule));
+  background: color-mix(in oklab, var(--freshness-current) 6%, var(--card));
+}
+@utility freshness-due_soon {
+  color: var(--freshness-due);
+  border-color: color-mix(in oklab, var(--freshness-due) 40%, var(--rule));
+  background: color-mix(in oklab, var(--freshness-due) 6%, var(--card));
+}
+@utility freshness-overdue {
+  color: var(--freshness-overdue);
+  border-color: color-mix(in oklab, var(--freshness-overdue) 45%, var(--rule));
+  background: color-mix(in oklab, var(--freshness-overdue) 7%, var(--card));
+}
+@utility freshness-superseded {
+  color: var(--freshness-superseded);
+  border-color: color-mix(in oklab, var(--freshness-superseded) 40%, var(--rule));
+  background: color-mix(in oklab, var(--freshness-superseded) 6%, var(--card));
+}
+@utility freshness-historical {
+  color: var(--freshness-historical);
+  border-color: var(--rule);
+  background: var(--muted);
+}
+@utility freshness-unknown_cadence {
+  color: var(--freshness-unknown);
+  border-color: var(--rule);
+  background: var(--muted);
+}
+
+/* Quality pill variants. */
+@utility quality-verified {
+  color: var(--quality-verified);
+  border-color: color-mix(in oklab, var(--quality-verified) 40%, var(--rule));
+  background: color-mix(in oklab, var(--quality-verified) 6%, var(--card));
+}
+@utility quality-partially_substantiated {
+  color: var(--quality-partial);
+  border-color: color-mix(in oklab, var(--quality-partial) 40%, var(--rule));
+  background: color-mix(in oklab, var(--quality-partial) 6%, var(--card));
+}
+@utility quality-contested {
+  color: var(--quality-contested);
+  border-color: color-mix(in oklab, var(--quality-contested) 45%, var(--rule));
+  background: color-mix(in oklab, var(--quality-contested) 7%, var(--card));
+}
+@utility quality-incomplete {
+  color: var(--quality-incomplete);
+  border-color: var(--rule);
+  background: var(--muted);
+}
+@utility quality-retracted {
+  color: var(--quality-retracted);
+  border-color: color-mix(in oklab, var(--quality-retracted) 50%, var(--rule));
+  background: color-mix(in oklab, var(--quality-retracted) 8%, var(--card));
+}
+@utility quality-pending_review {
+  color: var(--quality-pending);
+  border-color: var(--rule);
+  background: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
