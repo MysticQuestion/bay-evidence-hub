@@ -1,16 +1,28 @@
 import { Link } from "@tanstack/react-router";
 
-const NAV = [
+const PRIMARY_NAV = [
+  { to: "/library", label: "Library" },
+  { to: "/corpus", label: "Corpus" },
+  { to: "/counties", label: "Counties" },
+  { to: "/collections", label: "Collections" },
   { to: "/counts", label: "Counts" },
+  { to: "/spending", label: "Money" },
+  { to: "/timeline", label: "Timeline" },
+  { to: "/methodology", label: "Methods" },
+] as const;
+
+const SECONDARY_NAV = [
+  { to: "/journalism", label: "Journalism" },
+  { to: "/watch-listen", label: "Watch & Listen" },
+  { to: "/publishers", label: "Publishers" },
   { to: "/housing-gap", label: "Housing gap" },
-  { to: "/spending", label: "Spending" },
   { to: "/sweeps", label: "Sweeps" },
   { to: "/oak-311", label: "311 live" },
   { to: "/programs", label: "Programs" },
-  { to: "/sources", label: "Sources" },
-  { to: "/journalism", label: "Journalism" },
-  { to: "/watch-listen", label: "Watch & Listen" },
-  { to: "/timeline", label: "Timeline" },
+  { to: "/sources", label: "Sources index" },
+  { to: "/corrections", label: "Corrections" },
+  { to: "/research-gaps", label: "Gaps" },
+  { to: "/latest-intake", label: "Latest intake" },
   { to: "/about/design", label: "Design" },
 ] as const;
 
@@ -32,14 +44,14 @@ export function SiteHeader() {
     <header className="rule-bottom bg-background">
       <div className="mx-auto max-w-7xl px-6 py-5">
         <div className="flex flex-col gap-4 md:flex-row md:items-baseline md:justify-between">
-          <Link to="/" className="group flex items-baseline gap-3">
-            <span className="small-caps text-xs text-brick">BAHEC</span>
-            <span className="font-serif text-lg leading-tight text-foreground">
-              Bay Area Homelessness Evidence Center
+          <Link to="/" className="group flex flex-col leading-tight md:flex-row md:items-baseline md:gap-3">
+            <span className="small-caps text-xs text-brick">Bay Evidence</span>
+            <span className="font-serif text-lg text-foreground">
+              Housing · Displacement · Public Systems · Evidence
             </span>
           </Link>
           <nav aria-label="Primary" className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
-            {NAV.map((n) => (
+            {PRIMARY_NAV.map((n) => (
               <Link
                 key={n.to}
                 to={n.to}
@@ -51,6 +63,18 @@ export function SiteHeader() {
             ))}
           </nav>
         </div>
+        <nav aria-label="Secondary" className="mt-3 flex flex-wrap gap-x-4 gap-y-1 border-t border-border/60 pt-3 text-xs text-muted-foreground">
+          {SECONDARY_NAV.map((n) => (
+            <Link
+              key={n.to}
+              to={n.to}
+              className="hover:text-brick"
+              activeProps={{ className: "text-brick font-semibold" }}
+            >
+              {n.label}
+            </Link>
+          ))}
+        </nav>
       </div>
     </header>
   );
@@ -62,11 +86,12 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-6 py-10 text-sm text-muted-foreground">
         <div className="grid gap-8 md:grid-cols-3">
           <div>
-            <div className="small-caps mb-2 text-xs text-brick">BAHEC</div>
+            <div className="small-caps mb-2 text-xs text-brick">Bay Evidence</div>
             <p className="max-w-sm">
-              Homelessness data, programs, and reporting for the nine Bay Area
-              counties, 2016–present. Every claim on this site links to its
-              primary source.
+              A public research observatory for housing, displacement, public
+              systems, and evidence across the nine-county Bay Area, 2016–present.
+              A program of the Citizens Transparency Institute. Every claim on
+              this site links to its primary source.
             </p>
           </div>
           <div>
@@ -96,7 +121,8 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="rule-top mt-8 pt-4 text-xs">
-          © {new Date().getFullYear()} Bay Area Homelessness Evidence Center.
+          © {new Date().getFullYear()} Bay Evidence · a program of the Citizens
+          Transparency Institute.
         </div>
       </div>
     </footer>
