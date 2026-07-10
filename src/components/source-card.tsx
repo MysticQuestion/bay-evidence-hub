@@ -1,4 +1,4 @@
-import type { LinkStatus, Source } from "@/lib/sources";
+import type { AuditStatus, LinkStatus, Source } from "@/lib/sources";
 import { TOPIC_LABEL } from "@/lib/sources";
 import { EvidenceBadge } from "./evidence-badge";
 
@@ -14,6 +14,19 @@ const LINK_GLYPH: Record<LinkStatus, string> = {
   archived: "◇",
 };
 
+const AUDIT_LABEL: Record<AuditStatus, string> = {
+  "live": "Live",
+  "platform-unverified": "Platform-unverified",
+  "fetch-limited": "Fetch-limited",
+  "moved-or-unconfirmed": "Moved / unconfirmed",
+};
+const AUDIT_GLYPH: Record<AuditStatus, string> = {
+  "live": "●",
+  "platform-unverified": "⚑",
+  "fetch-limited": "⌛",
+  "moved-or-unconfirmed": "?",
+};
+
 export function LinkStatusChip({ status }: { status: LinkStatus }) {
   return (
     <span
@@ -22,6 +35,18 @@ export function LinkStatusChip({ status }: { status: LinkStatus }) {
     >
       <span aria-hidden="true">{LINK_GLYPH[status]}</span>
       {status}
+    </span>
+  );
+}
+
+export function AuditStatusChip({ status }: { status: AuditStatus }) {
+  return (
+    <span
+      className="inline-flex items-center gap-1 rounded-sm border border-border/70 bg-muted/40 px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground"
+      title={`Audit status: ${AUDIT_LABEL[status]}. Automated retrieval failure does not prove a source is dead.`}
+    >
+      <span aria-hidden="true">{AUDIT_GLYPH[status]}</span>
+      {AUDIT_LABEL[status]}
     </span>
   );
 }
