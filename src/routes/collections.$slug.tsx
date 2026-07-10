@@ -62,7 +62,8 @@ export const Route = createFileRoute("/collections/$slug")({
 });
 
 function CollectionPage() {
-  const { slug, records } = Route.useLoaderData();
+  const data = Route.useLoaderData() as { slug: Topic; records: typeof SOURCES };
+  const { slug, records } = data;
   const label = TOPIC_LABEL[slug];
 
   return (

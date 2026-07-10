@@ -24,6 +24,7 @@ import { Route as CollectionsRouteImport } from './routes/collections'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
+import { Route as CollectionsSlugRouteImport } from './routes/collections.$slug'
 import { Route as AboutDesignRouteImport } from './routes/about.design'
 
 const WatchListenRoute = WatchListenRouteImport.update({
@@ -101,6 +102,11 @@ const ProgramsSlugRoute = ProgramsSlugRouteImport.update({
   path: '/programs/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CollectionsSlugRoute = CollectionsSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => CollectionsRoute,
+} as any)
 const AboutDesignRoute = AboutDesignRouteImport.update({
   id: '/about/design',
   path: '/about/design',
@@ -109,7 +115,7 @@ const AboutDesignRoute = AboutDesignRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/collections': typeof CollectionsRoute
+  '/collections': typeof CollectionsRouteWithChildren
   '/corpus': typeof CorpusRoute
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
@@ -122,12 +128,13 @@ export interface FileRoutesByFullPath {
   '/timeline': typeof TimelineRoute
   '/watch-listen': typeof WatchListenRoute
   '/about/design': typeof AboutDesignRoute
+  '/collections/$slug': typeof CollectionsSlugRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs/': typeof ProgramsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/collections': typeof CollectionsRoute
+  '/collections': typeof CollectionsRouteWithChildren
   '/corpus': typeof CorpusRoute
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
@@ -140,13 +147,14 @@ export interface FileRoutesByTo {
   '/timeline': typeof TimelineRoute
   '/watch-listen': typeof WatchListenRoute
   '/about/design': typeof AboutDesignRoute
+  '/collections/$slug': typeof CollectionsSlugRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs': typeof ProgramsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/collections': typeof CollectionsRoute
+  '/collections': typeof CollectionsRouteWithChildren
   '/corpus': typeof CorpusRoute
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
@@ -159,6 +167,7 @@ export interface FileRoutesById {
   '/timeline': typeof TimelineRoute
   '/watch-listen': typeof WatchListenRoute
   '/about/design': typeof AboutDesignRoute
+  '/collections/$slug': typeof CollectionsSlugRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs/': typeof ProgramsIndexRoute
 }
@@ -179,6 +188,7 @@ export interface FileRouteTypes {
     | '/timeline'
     | '/watch-listen'
     | '/about/design'
+    | '/collections/$slug'
     | '/programs/$slug'
     | '/programs/'
   fileRoutesByTo: FileRoutesByTo
@@ -197,6 +207,7 @@ export interface FileRouteTypes {
     | '/timeline'
     | '/watch-listen'
     | '/about/design'
+    | '/collections/$slug'
     | '/programs/$slug'
     | '/programs'
   id:
@@ -215,13 +226,14 @@ export interface FileRouteTypes {
     | '/timeline'
     | '/watch-listen'
     | '/about/design'
+    | '/collections/$slug'
     | '/programs/$slug'
     | '/programs/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  CollectionsRoute: typeof CollectionsRoute
+  CollectionsRoute: typeof CollectionsRouteWithChildren
   CorpusRoute: typeof CorpusRoute
   CountsRoute: typeof CountsRoute
   HousingGapRoute: typeof HousingGapRoute
@@ -345,6 +357,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProgramsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/collections/$slug': {
+      id: '/collections/$slug'
+      path: '/$slug'
+      fullPath: '/collections/$slug'
+      preLoaderRoute: typeof CollectionsSlugRouteImport
+      parentRoute: typeof CollectionsRoute
+    }
     '/about/design': {
       id: '/about/design'
       path: '/about/design'
@@ -355,9 +374,21 @@ declare module '@tanstack/react-router' {
   }
 }
 
+interface CollectionsRouteChildren {
+  CollectionsSlugRoute: typeof CollectionsSlugRoute
+}
+
+const CollectionsRouteChildren: CollectionsRouteChildren = {
+  CollectionsSlugRoute: CollectionsSlugRoute,
+}
+
+const CollectionsRouteWithChildren = CollectionsRoute._addFileChildren(
+  CollectionsRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  CollectionsRoute: CollectionsRoute,
+  CollectionsRoute: CollectionsRouteWithChildren,
   CorpusRoute: CorpusRoute,
   CountsRoute: CountsRoute,
   HousingGapRoute: HousingGapRoute,
