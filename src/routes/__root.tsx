@@ -78,23 +78,23 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Bay Area Homelessness Evidence Center" },
+      { title: "Bay Evidence" },
       {
         name: "description",
         content:
-          "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism.",
+          "The Bay Area observatory for housing instability, homelessness, displacement, public systems, research evidence, data quality, accountability, and primary documents.",
       },
-      { name: "author", content: "Bay Area Homelessness Evidence Center" },
-      { property: "og:title", content: "Bay Area Homelessness Evidence Center" },
+      { name: "author", content: "Bay Evidence · Citizens Transparency Institute" },
+      { property: "og:title", content: "Bay Evidence" },
       {
         property: "og:description",
         content:
-          "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism.",
+          "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Bay Area Homelessness Evidence Center" },
-      { name: "twitter:description", content: "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism." },
+      { name: "twitter:title", content: "Bay Evidence" },
+      { name: "twitter:description", content: "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area." },
       { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
       { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
     ],
