@@ -10,21 +10,22 @@ const searchSchema = z.object({
   outlet: fallback(z.string(), "").default(""),
   year: fallback(z.string(), "").default(""),
 });
+type SearchState = z.infer<typeof searchSchema>;
 
 export const Route = createFileRoute("/journalism")({
   validateSearch: zodValidator(searchSchema),
   head: () => ({
     meta: [
-      { title: "Journalism · BAHEC" },
-      { name: "description", content: "Investigative and accountability reporting on Bay Area homelessness, filterable by outlet and year." },
-      { property: "og:title", content: "Journalism · BAHEC" },
-      { property: "og:description", content: "Indexed news reporting on Bay Area homelessness — filter by outlet and year." },
+      { title: "Journalism — 2016 to 2026 canon · Bay Evidence" },
+      { name: "description", content: "Chronological Bay Area homelessness journalism canon, 2016–2026, grouped by year and linked to source records." },
+      { property: "og:title", content: "Journalism · Bay Evidence" },
+      { property: "og:description", content: "Indexed news reporting on Bay Area homelessness — grouped by year." },
     ],
   }),
   component: JournalismPage,
 });
 
-const CORPUS: Source[] = SOURCES.filter((s) => s.medium === "news");
+const CORPUS: Source[] = SOURCES.filter((s: Source) => s.medium === "news");
 
 function JournalismPage() {
   const { outlet, year } = Route.useSearch();
@@ -46,7 +47,15 @@ function JournalismPage() {
     return [...list].sort((a, b) => b.year - a.year);
   }, [outlet, year]);
 
-  type SearchState = z.infer<typeof searchSchema>;
+  const grouped = useMemo(() => {
+    const map = new Map<number, Source[]>();
+    for (const s of filtered) {
+      if (!map.has(s.year)) map.set(s.year, []);
+      map.get(s.year)!.push(s);
+    }
+    return Array.from(map.entries()).sort((a, b) => b[0] - a[0]);
+  }, [filtered]);
+
   const update = (patch: Partial<SearchState>) => {
     navigate({ to: ".", search: (prev: SearchState) => ({ ...prev, ...patch }) });
   };
@@ -55,8 +64,8 @@ function JournalismPage() {
     <>
       <PageHeader
         eyebrow="Journalism"
-        title="Reporting"
-        lede="Accountability and investigative journalism on Bay Area homelessness. Every entry links directly to the outlet."
+        title="Reporting canon, 2016 – 2026"
+        lede="Accountability, explanatory, and narrative journalism on Bay Area homelessness. Grouped by year; every entry links directly to the outlet."
       />
       <div className="mx-auto max-w-7xl px-6 py-10">
         <div className="catalog-card mb-8">
@@ -77,14 +86,20 @@ function JournalismPage() {
             </div>
           </div>
         </div>
-        <div className="grid gap-4 md:grid-cols-2">
-          {filtered.map((s) => <SourceCard key={s.id} source={s} />)}
-          {filtered.length === 0 && (
-            <div className="col-span-full rounded-sm border border-dashed border-border p-10 text-center text-muted-foreground">
-              No reporting matches.
+
+        {grouped.map(([y, rows]) => (
+          <section key={y} className="rule-top py-6" aria-labelledby={`j-${y}`}>
+            <h2 id={`j-${y}`} className="mb-4 font-serif text-3xl font-semibold text-brick">{y}</h2>
+            <div className="grid gap-4 md:grid-cols-2">
+              {rows.map((s) => <SourceCard key={s.id} source={s} />)}
             </div>
-          )}
-        </div>
+          </section>
+        ))}
+        {grouped.length === 0 && (
+          <div className="rounded-sm border border-dashed border-border p-10 text-center text-muted-foreground">
+            No reporting matches.
+          </div>
+        )}
       </div>
     </>
   );
@@ -110,3 +125,4 @@ function Select({
     </label>
   );
 }
+
