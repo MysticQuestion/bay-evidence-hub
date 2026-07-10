@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
 import { countyRoomBySlug } from "@/lib/county-rooms";
 import { CORPUS_RECORDS } from "@/lib/corpus-ledger";
+import { helpDirectoryForCounty } from "@/lib/help-resources";
 
 export const Route = createFileRoute("/counties/$slug")({
   loader: ({ params }) => {
@@ -17,6 +18,7 @@ export const Route = createFileRoute("/counties/$slug")({
 
 function CountyRoomPage() {
   const { room } = Route.useLoaderData();
+  const help = helpDirectoryForCounty(room.slug);
   const needle = room.name.replace(" County", "").toLowerCase();
   const records = CORPUS_RECORDS.filter((record) =>
     record.jurisdiction.toLowerCase().includes(needle),
@@ -30,10 +32,10 @@ function CountyRoomPage() {
         lede={room.geographyNote}
       />
       <main className="mx-auto max-w-6xl px-6 py-10 space-y-12">
-        <section className="grid gap-8 lg:grid-cols-[1fr_1fr]">
-          <div className="border border-border p-6">
-            <div className="small-caps text-xs text-brick">Official data destination</div>
-            <h2 className="mt-2 font-serif text-2xl">{room.officialDataLabel}</h2>
+        <section className="grid gap-px border border-border bg-border lg:grid-cols-3">
+          <div className="bg-background p-6">
+            <div className="evidence-stamp">OFFICIAL SOURCE</div>
+            <h2 className="mt-3 font-serif text-2xl">{room.officialDataLabel}</h2>
             <a
               href={room.officialDataUrl}
               target="_blank"
@@ -43,9 +45,19 @@ function CountyRoomPage() {
               Open official source ↗
             </a>
           </div>
-          <div className="border border-border p-6">
-            <div className="small-caps text-xs text-brick">Methodology caution</div>
+          <div className="bg-background p-6">
+            <div className="evidence-stamp">METHOD NOTE</div>
             <p className="mt-3 text-sm leading-relaxed text-foreground/85">{room.methodologyNote}</p>
+          </div>
+          <div className="help-ribbon p-6">
+            <div className={`evidence-stamp ${help?.status === "VERIFIED" ? "evidence-stamp-help" : ""}`}>
+              HELP DIRECTORY · {help?.status.replaceAll("_", " ") ?? "UNDER REVIEW"}
+            </div>
+            <h2 className="mt-3 font-serif text-2xl">Need assistance now?</h2>
+            <p className="mt-3 text-sm leading-relaxed text-foreground/85">
+              {help?.primaryAction ?? "Use the regional Get Help directory for current verified starting points."}
+            </p>
+            <Link to="/get-help" className="mt-4 inline-block text-sm font-semibold text-brick hover:underline">Open Get Help →</Link>
           </div>
         </section>
 
@@ -89,6 +101,17 @@ function CountyRoomPage() {
               {room.publicRecordTargets.map((target) => <li key={target} className="py-3 text-sm text-foreground/85">{target}</li>)}
             </ul>
           </div>
+        </section>
+
+        <section className="civic-signal-panel grid gap-6 md:grid-cols-[1fr_auto] md:items-center">
+          <div>
+            <div className="evidence-stamp evidence-stamp-community">COMMUNITY CONTEXT · MODERATED</div>
+            <h2 className="mt-3 font-serif text-2xl">What is this county room missing?</h2>
+            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+              Suggest a local source, report a changed program or policy, identify a gap, or add context. Community input stays separate from authoritative evidence until it is reviewed.
+            </p>
+          </div>
+          <Link to="/community-input" className="signal-button-secondary">Contribute context</Link>
         </section>
 
         <section className="rule-top pt-6 text-sm">
