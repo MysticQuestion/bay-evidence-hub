@@ -22,6 +22,7 @@ import { Route as JournalismRouteImport } from './routes/journalism'
 import { Route as HousingGapRouteImport } from './routes/housing-gap'
 import { Route as CountsRouteImport } from './routes/counts'
 import { Route as CountiesRouteImport } from './routes/counties'
+import { Route as CorrectionsRouteImport } from './routes/corrections'
 import { Route as CorpusRouteImport } from './routes/corpus'
 import { Route as CollectionsRouteImport } from './routes/collections'
 import { Route as IndexRouteImport } from './routes/index'
@@ -96,6 +97,11 @@ const CountiesRoute = CountiesRouteImport.update({
   path: '/counties',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CorrectionsRoute = CorrectionsRouteImport.update({
+  id: '/corrections',
+  path: '/corrections',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CorpusRoute = CorpusRouteImport.update({
   id: '/corpus',
   path: '/corpus',
@@ -141,6 +147,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/collections': typeof CollectionsRouteWithChildren
   '/corpus': typeof CorpusRoute
+  '/corrections': typeof CorrectionsRoute
   '/counties': typeof CountiesRouteWithChildren
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
@@ -164,6 +171,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/collections': typeof CollectionsRouteWithChildren
   '/corpus': typeof CorpusRoute
+  '/corrections': typeof CorrectionsRoute
   '/counties': typeof CountiesRouteWithChildren
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
@@ -188,6 +196,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/collections': typeof CollectionsRouteWithChildren
   '/corpus': typeof CorpusRoute
+  '/corrections': typeof CorrectionsRoute
   '/counties': typeof CountiesRouteWithChildren
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
@@ -213,6 +222,7 @@ export interface FileRouteTypes {
     | '/'
     | '/collections'
     | '/corpus'
+    | '/corrections'
     | '/counties'
     | '/counts'
     | '/housing-gap'
@@ -236,6 +246,7 @@ export interface FileRouteTypes {
     | '/'
     | '/collections'
     | '/corpus'
+    | '/corrections'
     | '/counties'
     | '/counts'
     | '/housing-gap'
@@ -259,6 +270,7 @@ export interface FileRouteTypes {
     | '/'
     | '/collections'
     | '/corpus'
+    | '/corrections'
     | '/counties'
     | '/counts'
     | '/housing-gap'
@@ -283,6 +295,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CollectionsRoute: typeof CollectionsRouteWithChildren
   CorpusRoute: typeof CorpusRoute
+  CorrectionsRoute: typeof CorrectionsRoute
   CountiesRoute: typeof CountiesRouteWithChildren
   CountsRoute: typeof CountsRoute
   HousingGapRoute: typeof HousingGapRoute
@@ -394,6 +407,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CountiesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/corrections': {
+      id: '/corrections'
+      path: '/corrections'
+      fullPath: '/corrections'
+      preLoaderRoute: typeof CorrectionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/corpus': {
       id: '/corpus'
       path: '/corpus'
@@ -481,6 +501,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CollectionsRoute: CollectionsRouteWithChildren,
   CorpusRoute: CorpusRoute,
+  CorrectionsRoute: CorrectionsRoute,
   CountiesRoute: CountiesRouteWithChildren,
   CountsRoute: CountsRoute,
   HousingGapRoute: HousingGapRoute,
