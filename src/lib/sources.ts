@@ -26,6 +26,35 @@ export type InstitutionalPosition =
   | "court-legal";
 export type AccessStatus = "open" | "paywalled" | "registration" | "pdf";
 export type LinkStatus = "verified" | "unverified" | "archived";
+/**
+ * Governance audit state of the record / destination link.
+ * Distinct from evidence quality:
+ *  - live: destination retrieved and confirmed reachable.
+ *  - platform-unverified: platform blocks automated verification (paywall,
+ *    robots, JS shell) but record is human-catalogued.
+ *  - fetch-limited: retrieval intermittently rate-limited or geo-limited.
+ *  - moved-or-unconfirmed: URL uncertain / moved; retained pending review.
+ */
+export type AuditStatus =
+  | "live"
+  | "platform-unverified"
+  | "fetch-limited"
+  | "moved-or-unconfirmed";
+/** Broad institutional class — coarser than `position`, drives filter facets. */
+export type SourceClass =
+  | "government-data"
+  | "government-audit"
+  | "peer-reviewed"
+  | "university-research"
+  | "policy-institute"
+  | "business-policy"
+  | "grand-jury"
+  | "court-legal"
+  | "newsroom"
+  | "documentary"
+  | "podcast-radio"
+  | "advocacy"
+  | "candidate";
 
 export type County =
   | "San Francisco"
