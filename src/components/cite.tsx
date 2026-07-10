@@ -1,4 +1,6 @@
 import type { ReactNode } from "react";
+import type { FreshnessState, QualityState } from "@/lib/evidence/freshness";
+import { FRESHNESS_GLYPH, FRESHNESS_LABEL, QUALITY_GLYPH, QUALITY_LABEL } from "@/lib/evidence/freshness";
 
 export interface SourceRef {
   n: number;
@@ -6,6 +8,8 @@ export interface SourceRef {
   url: string;
   publisher?: string;
   date?: string;
+  freshness?: FreshnessState;
+  quality?: QualityState;
 }
 
 /** Inline superscript citation. Numbers map to the accompanying SourcesList. */
