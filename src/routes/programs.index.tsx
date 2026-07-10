@@ -5,9 +5,9 @@ import { PROGRAMS } from "@/lib/data/program-profiles";
 export const Route = createFileRoute("/programs/")({
   head: () => ({
     meta: [
-      { title: "Programs · BAHEC" },
+      { title: "Programs · Bay Evidence" },
       { name: "description", content: "Profiles of major Bay Area homelessness programs: funding, outcomes, primary documents, and every article we could find — favorable or critical." },
-      { property: "og:title", content: "Programs · BAHEC" },
+      { property: "og:title", content: "Programs · Bay Evidence" },
       { property: "og:description", content: "Profiles of Homekey, Destination: Home, Oakland Community Cabins, and SF HRT / SIP hotels." },
     ],
   }),

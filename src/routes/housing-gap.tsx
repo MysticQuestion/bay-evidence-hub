@@ -7,9 +7,9 @@ import { RHNA_ROWS, RHNA_REGIONAL } from "@/lib/data/rhna";
 export const Route = createFileRoute("/housing-gap")({
   head: () => ({
     meta: [
-      { title: "Housing Production vs Need · BAHEC" },
+      { title: "Housing Production vs Need · Bay Evidence" },
       { name: "description", content: "RHNA 6th cycle allocations (2023–2031) versus permits issued to date in the nine Bay Area counties." },
-      { property: "og:title", content: "Housing Production vs Need · BAHEC" },
+      { property: "og:title", content: "Housing Production vs Need · Bay Evidence" },
       { property: "og:description", content: "How Bay Area counties compare to their state-mandated housing targets." },
     ],
   }),

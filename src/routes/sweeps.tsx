@@ -6,9 +6,9 @@ import { SWEEPS } from "@/lib/data/sweeps";
 export const Route = createFileRoute("/sweeps")({
   head: () => ({
     meta: [
-      { title: "Encampment Sweeps Tracker · BAHEC" },
+      { title: "Encampment Sweeps Tracker · Bay Evidence" },
       { name: "description", content: "Chronological record of major Bay Area encampment resolutions, with dates, agencies involved, displaced counts, and news links." },
-      { property: "og:title", content: "Encampment Sweeps Tracker · BAHEC" },
+      { property: "og:title", content: "Encampment Sweeps Tracker · Bay Evidence" },
       { property: "og:description", content: "A dated, source-linked record of major SF, Oakland, and San Jose encampment resolutions." },
     ],
   }),

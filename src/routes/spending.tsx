@@ -8,9 +8,9 @@ import { pitLatestByCounty } from "@/lib/data/pit-counts";
 export const Route = createFileRoute("/spending")({
   head: () => ({
     meta: [
-      { title: "Program Spending & Outcomes · BAHEC" },
+      { title: "Program Spending & Outcomes · Bay Evidence" },
       { name: "description", content: "State and local homelessness spending in the Bay Area: HHAP rounds, Homekey rounds, and county budgets with reported outcomes." },
-      { property: "og:title", content: "Program Spending & Outcomes · BAHEC" },
+      { property: "og:title", content: "Program Spending & Outcomes · Bay Evidence" },
       { property: "og:description", content: "How much the state and Bay Area counties spend on homelessness, and what they publicly report producing." },
     ],
   }),
