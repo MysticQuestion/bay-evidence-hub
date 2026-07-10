@@ -1,6 +1,37 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
 import queueJson from "../../data/candidates/review-queue.json";
 import { PageHeader, MethodCallout } from "@/components/editorial";
+
+// Relevance heuristic. Applied in the UI only — we NEVER change the raw
+// candidate record. The purpose is to help human reviewers spot false-positive
+// matches from loose discovery queries (e.g. Bay Area engineering papers,
+// unrelated bibliographic frontmatter) so they can be filtered while
+// preserving raw provenance.
+const HOUSING_TERMS = [
+  "homeless", "homelessness", "housing", "shelter", "eviction", "rent",
+  "affordability", "displacement", "psh", "supportive housing", "hmis",
+  "coordinated entry", "encampment", "unhoused", "unsheltered", "voucher",
+  "coc ", "continuum of care", "point-in-time", "pit count", "rrh",
+  "rapid rehousing", "rental assistance", "homekey", "hhap", "tenancy",
+  "landlord", "tenant", "poverty", "displacement", "gentrification",
+  "sro ", "single-room occupancy", "public housing", "section 8",
+];
+
+function scoreRelevance(text: string, topics: string[] | undefined): {
+  score: number;
+  flag: "likely-relevant" | "possibly-relevant" | "likely-false-positive";
+} {
+  const hay = text.toLowerCase();
+  const hits = HOUSING_TERMS.filter((t) => hay.includes(t)).length;
+  const topicHousing = (topics ?? []).some((t) =>
+    /(hous|homeless|shelter|evict|rent|displac|encampment|coc)/i.test(t)
+  );
+  const score = hits + (topicHousing ? 2 : 0);
+  if (score >= 3) return { score, flag: "likely-relevant" };
+  if (score >= 1) return { score, flag: "possibly-relevant" };
+  return { score, flag: "likely-false-positive" };
+}
 
 interface Candidate {
   provisionalId: string;
