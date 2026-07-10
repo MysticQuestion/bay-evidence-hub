@@ -3,12 +3,12 @@ import { GlobalSearch } from "@/components/global-search";
 
 const PRIMARY_NAV = [
   { to: "/questions", label: "Questions" },
-  { to: "/library", label: "Evidence Library" },
+  { to: "/library", label: "Evidence" },
   { to: "/data", label: "Data" },
   { to: "/counties", label: "Places" },
-  { to: "/follow-the-money", label: "Follow the Money" },
+  { to: "/follow-the-money", label: "Money" },
   { to: "/documents", label: "Documents" },
-  { to: "/timeline", label: "Timeline" },
+  { to: "/timeline", label: "Chronology" },
 ] as const;
 
 const RESEARCH_NAV = [
@@ -53,62 +53,62 @@ const PARTNER_SITES = [
 
 export function SiteHeader() {
   return (
-    <header className="rule-bottom bg-background">
-      {/* Utility bar — Get Help prominent at top */}
-      <div className="border-b border-border bg-brick px-6 py-1.5">
-        <div className="mx-auto flex max-w-7xl items-center justify-between text-xs">
-          <span className="text-primary-foreground/80">
-            Bay Evidence · Nine-county housing instability observatory
-          </span>
-          <Link
-            to="/get-help"
-            className="font-semibold text-primary-foreground underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-foreground"
-            aria-label="Get help with housing, shelter, food, and crisis resources"
-          >
-            Get Help ↗
-          </Link>
-        </div>
-      </div>
-      <div className="mx-auto max-w-7xl px-6 py-5">
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
-          <Link to="/" className="group flex max-w-xl flex-col gap-1">
-            <span className="small-caps text-xs text-brick">Bay Evidence</span>
-            <span className="font-serif text-lg leading-tight text-foreground">
-              Housing · Displacement · Public Systems · Evidence
-            </span>
-            <span className="text-xs text-muted-foreground">
-              A program of the Citizens Transparency Institute
-            </span>
-          </Link>
-          <nav aria-label="Primary" className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
-            {PRIMARY_NAV.map((n) => (
-              <Link
-                key={n.to}
-                to={n.to}
-                className="text-muted-foreground hover:text-brick focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
-                activeProps={{ className: "text-brick font-semibold" }}
-              >
-                {n.label}
-              </Link>
-            ))}
+    <header>
+      <div className="stone-topline">
+        <div className="stone-topline-inner mx-auto max-w-7xl px-6">
+          <div className="font-mono text-[10px] uppercase tracking-wider">Vol. I · 2016–Present</div>
+          <div className="stone-topline-center">Independent Bay Area evidence observatory</div>
+          <nav aria-label="Public utility" className="flex items-center justify-end gap-4 text-xs">
             <GlobalSearch />
+            <Link to="/contribute" className="hidden hover:text-foreground sm:inline">Contribute</Link>
+            <Link
+              to="/get-help"
+              className="border border-[var(--stone-olive-dark)] px-2.5 py-1 font-semibold text-[var(--stone-olive-dark)] hover:bg-[var(--stone-olive-dark)] hover:text-[var(--stone-paper-light)]"
+            >
+              Get Help
+            </Link>
           </nav>
         </div>
       </div>
-      <div className="border-t border-border bg-muted/20">
-        <div className="mx-auto max-w-7xl px-6 py-2">
-          <nav
-            aria-label="Research index"
-            className="flex gap-x-4 gap-y-2 overflow-x-auto whitespace-nowrap text-xs"
-          >
-            {RESEARCH_NAV.map((n) => (
+
+      <div className="stone-masthead">
+        <div className="mx-auto max-w-7xl px-6">
+          <Link to="/" className="block">
+            <div className="stone-masthead-title">BAY EVIDENCE</div>
+            <div className="stone-masthead-subtitle">Housing · Displacement · Public Systems · Evidence</div>
+          </Link>
+        </div>
+      </div>
+
+      <div className="stone-primary-nav">
+        <div className="mx-auto max-w-7xl px-6">
+          <nav aria-label="Primary" className="flex items-center justify-center gap-x-6 gap-y-2 overflow-x-auto py-3 text-xs font-semibold uppercase tracking-[0.08em] [scrollbar-width:none]">
+            {PRIMARY_NAV.map((item) => (
               <Link
-                key={n.to}
-                to={n.to}
-                className="text-muted-foreground hover:text-brick focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
-                activeProps={{ className: "text-brick font-semibold" }}
+                key={item.to}
+                to={item.to}
+                className="whitespace-nowrap hover:text-[var(--stone-olive-dark)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-olive-dark)]"
+                activeProps={{ className: "text-[var(--stone-olive-dark)] underline decoration-2 underline-offset-4" }}
               >
-                {n.label}
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+        </div>
+      </div>
+
+      <div className="stone-research-band">
+        <div className="mx-auto max-w-7xl px-6 py-2">
+          <nav aria-label="Research index" className="flex gap-x-4 overflow-x-auto whitespace-nowrap pb-1 text-[11px] [scrollbar-width:thin]">
+            <span className="sticky left-0 z-10 bg-[var(--stone-olive-soft)] pr-3 font-mono text-[10px] font-semibold uppercase tracking-wider text-[var(--stone-olive-dark)]">Research Index</span>
+            {RESEARCH_NAV.map((item) => (
+              <Link
+                key={item.to}
+                to={item.to}
+                className="text-muted-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-olive-dark)]"
+                activeProps={{ className: "font-semibold text-foreground" }}
+              >
+                {item.label}
               </Link>
             ))}
           </nav>
@@ -120,68 +120,52 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   return (
-    <footer className="rule-top mt-24 bg-background">
-      <div className="mx-auto max-w-7xl px-6 py-10 text-sm text-muted-foreground">
-        <div className="grid gap-8 md:grid-cols-4">
+    <footer className="mt-24 border-t-4 border-[var(--stone-ink)] bg-[var(--stone-olive-dark)] text-[var(--stone-paper-light)]">
+      <div className="mx-auto max-w-7xl px-6 py-12 text-sm text-[rgb(250_247_239_/_0.74)]">
+        <div className="border-b border-[rgb(250_247_239_/_0.28)] pb-7 text-center">
+          <div className="font-serif text-4xl font-semibold tracking-[-0.05em] text-[var(--stone-paper-light)]">BAY EVIDENCE</div>
+          <p className="mt-2 font-serif italic">The Bay Area observatory for housing, displacement, public systems, and evidence.</p>
+        </div>
+
+        <div className="grid gap-10 py-10 md:grid-cols-2 xl:grid-cols-4">
           <div>
-            <div className="small-caps mb-2 text-xs text-brick">Bay Evidence</div>
-            <p className="max-w-sm">
-              A regional evidence observatory for housing instability, homelessness, displacement,
-              and public systems across the nine-county Bay Area.
+            <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">The Publication</div>
+            <p className="max-w-sm leading-relaxed">
+              A research library, data observatory, document archive, chronology, accountability desk, and public-interest intelligence system across the nine-county Bay Area.
             </p>
-            <p className="mt-2 text-xs">A program of the Citizens Transparency Institute.</p>
+            <p className="mt-3 font-mono text-[10px] uppercase tracking-wide">Citizens Transparency Institute</p>
           </div>
+
           <div>
-            <div className="small-caps mb-2 text-xs text-brick">Counties covered</div>
-            <p className="max-w-md">
-              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo · Santa Clara ·
-              Solano · Sonoma.
-            </p>
+            <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Counties Covered</div>
+            <p>Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo · Santa Clara · Solano · Sonoma.</p>
           </div>
+
           <div>
-            <div className="small-caps mb-2 text-xs text-brick">Participate</div>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <Link
-                  to="/get-help"
-                  className="font-semibold text-brick hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
-                >
-                  Get Help
-                </Link>
-                <div className="text-xs">Housing, food, health, and crisis resources.</div>
-              </li>
-              <li>
-                <Link
-                  to="/contribute"
-                  className="font-semibold text-brick hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
-                >
-                  Community Input
-                </Link>
-                <div className="text-xs">Suggest sources, report changes, add context.</div>
-              </li>
+            <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Public Access</div>
+            <ul className="space-y-3">
+              <li><Link to="/get-help" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Get Help →</Link></li>
+              <li><Link to="/contribute" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Community Input →</Link></li>
+              <li><Link to="/methodology" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Methodology →</Link></li>
             </ul>
           </div>
+
           <div>
-            <div className="small-caps mb-2 text-xs text-brick">Related public systems</div>
-            <ul className="space-y-2">
-              {PARTNER_SITES.map((p) => (
-                <li key={p.href}>
-                  <a
-                    href={p.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-brick hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
-                  >
-                    {p.name} ↗
-                  </a>
-                  <div className="text-xs">{p.role}</div>
+            <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Related Systems</div>
+            <ul className="space-y-3">
+              {PARTNER_SITES.map((partner) => (
+                <li key={partner.href}>
+                  <a href={partner.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-[var(--stone-paper-light)] hover:underline">{partner.name} ↗</a>
+                  <div className="mt-1 text-xs">{partner.role}</div>
                 </li>
               ))}
             </ul>
           </div>
         </div>
-        <div className="rule-top mt-8 pt-4 text-xs">
-          © {new Date().getFullYear()} Bay Evidence · Citizens Transparency Institute.
+
+        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[rgb(250_247_239_/_0.22)] pt-5 font-mono text-[10px] uppercase tracking-wide text-[rgb(250_247_239_/_0.52)]">
+          <span>© {new Date().getFullYear()} Bay Evidence</span>
+          <span>Evidence is not decoration. Evidence is the product.</span>
         </div>
       </div>
     </footer>
