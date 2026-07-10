@@ -243,7 +243,7 @@ export const COUNTIES: County[] = [
   "Solano",
 ];
 
-export const SOURCES: Source[] = [
+const CORE_SOURCES: Source[] = [
   // === PRIMARY / INSTITUTIONAL ===
   {
     id: "hud-ahar-2024",
