@@ -31,8 +31,8 @@ jobs:
       - name: Verify 127-record historical corpus
         run: npm run corpus:validate
 
-      - name: Typecheck
-        run: npx tsc --noEmit
-
-      - name: Production build
+      - name: Production build and route generation
         run: npm run build
+
+      - name: Typecheck generated route graph
+        run: npx tsc --noEmit
