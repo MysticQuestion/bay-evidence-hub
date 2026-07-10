@@ -291,12 +291,15 @@ function HomePage() {
 function Stat({ label, value, sub, cite }: { label: string; value: string; sub?: string; cite: number }) {
   return (
     <div className="catalog-card">
-      <div className="small-caps text-xs text-brick">{label}</div>
-      <div className="mt-2 font-serif text-3xl font-semibold text-foreground">
+      <div className="eyebrow">{label}</div>
+      <div className="mt-2 metric-figure text-3xl text-foreground">
         {value}
         <Cite n={cite} />
       </div>
       {sub && <div className="mt-1 text-xs text-muted-foreground">{sub}</div>}
+      <div className="mt-3">
+        <EvidenceBadgeExplicit tier="A" freshness="CURRENT" quality="VERIFIED" />
+      </div>
     </div>
   );
 }
