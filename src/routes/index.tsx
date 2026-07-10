@@ -7,6 +7,7 @@ import { pitRegionalTotal, PIT_YEARS } from "@/lib/data/pit-counts";
 import { RHNA_REGIONAL } from "@/lib/data/rhna";
 import { HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
 import { FEATURED_INVESTIGATIONS } from "@/lib/data/featured-investigations";
+import { QUESTION_PATHS } from "@/lib/data/questions";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -57,10 +58,33 @@ function HomePage() {
             it came from.
           </p>
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
-            <Link to="/corpus" className="font-semibold text-brick hover:underline">Read the research corpus →</Link>
+            <Link to="/questions" className="font-semibold text-brick hover:underline">Enter by question →</Link>
+            <Link to="/corpus" className="text-muted-foreground hover:text-brick">Read the research corpus →</Link>
             <Link to="/library" className="text-muted-foreground hover:text-brick">Open the evidence library →</Link>
-            <Link to="/counties" className="text-muted-foreground hover:text-brick">Browse the nine county rooms →</Link>
+            <Link to="/data" className="text-muted-foreground hover:text-brick">Data observatory →</Link>
+            <Link to="/counties" className="text-muted-foreground hover:text-brick">Nine county rooms →</Link>
           </div>
+        </div>
+      </section>
+
+      {/* Question-based entry points */}
+      <section className="rule-bottom bg-brick-soft/20" aria-labelledby="question-entry-heading">
+        <div className="mx-auto max-w-7xl px-6 py-10">
+          <SectionHeading eyebrow="Enter by question" title="What are you trying to find out?" action={
+            <Link to="/questions" className="text-sm font-semibold text-brick hover:underline">All questions →</Link>
+          } />
+          <h2 id="question-entry-heading" className="sr-only">Question pathways</h2>
+          <ul className="grid gap-3 md:grid-cols-2 lg:grid-cols-4">
+            {QUESTION_PATHS.map((q) => (
+              <li key={q.slug}>
+                <Link to="/questions/$slug" params={{ slug: q.slug }} className="catalog-card hover:catalog-card-hover block h-full">
+                  <div className="small-caps text-xs text-brick">Question</div>
+                  <div className="mt-2 font-serif text-base leading-snug text-foreground">{q.question}</div>
+                  <div className="mt-3 text-xs font-semibold text-brick">Open pathway →</div>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -111,9 +135,16 @@ function HomePage() {
             <OrientCard to="/latest-intake" label="Latest evidence" description="Automated daily discovery queue — PENDING_REVIEW candidates, never auto-published." />
             <OrientCard to="/corpus" label="Research corpus" description="The long-form canonical reading of the audited literature, 2016 – July 7 2026." />
             <OrientCard to="/library" label="Evidence library" description={`Master audited ledger — search and filter every one of the ${totalRecords} records.`} />
+            <OrientCard to="/data" label="Data observatory" description="Indicators, dashboards roadmap, maps, comparisons, explorer, and data quality." />
             <OrientCard to="/counties" label="Nine county data rooms" description="Alameda, Contra Costa, Marin, Napa, SF, San Mateo, Santa Clara, Solano, Sonoma." />
             <OrientCard to="/collections" label="Collections" description="Twelve specialized research collections organized by substantive question." />
-            <OrientCard to="/spending" label="Money & contracts" description="HHAP rounds, Homekey rounds, audits, and where outcomes are missing." />
+            <OrientCard to="/money" label="Follow the money" description="Appropriation → agency → program → contract → contractor → deliverable → outcome." />
+            <OrientCard to="/documents" label="Document room" description="Every audit, grand-jury report, and primary government document in the corpus." />
+            <OrientCard to="/entities" label="Entities" description="Organizations, people, places, properties, programs — the public knowledge graph." />
+            <OrientCard to="/claims-evidence" label="Claims vs evidence" description="What would establish the claim, what would undermine it, and what the record shows." />
+            <OrientCard to="/unknowns" label="Unknowns registry" description="Explicit registry of what Bay Area data does not yet answer." />
+            <OrientCard to="/changes" label="What changed" description="Verified structural, fiscal, methodological, and legal changes with primary sources." />
+            <OrientCard to="/editorial" label="Editorial" description="Evidence Brief, Bay Systems Review, Week in Evidence — publishing formats." />
             <OrientCard to="/counts" label="Counts & methods" description="PIT counts by county with methodology notes and the primary PIT warning." />
             <OrientCard to="/timeline" label="Timeline" description="2016 – 2026 chronology — research, policy, audits, journalism, documentary." />
             <OrientCard to="/journalism" label="Journalism" description="Chronological journalism canon, grouped by year." />
@@ -301,12 +332,20 @@ function OrientCard({
     | "/counties"
     | "/collections"
     | "/spending"
+    | "/money"
     | "/counts"
     | "/timeline"
     | "/journalism"
     | "/watch-listen"
     | "/methodology"
-    | "/corrections";
+    | "/corrections"
+    | "/data"
+    | "/documents"
+    | "/entities"
+    | "/claims-evidence"
+    | "/unknowns"
+    | "/changes"
+    | "/editorial";
   label: string;
   description: string;
 }) {

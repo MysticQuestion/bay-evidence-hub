@@ -10,26 +10,50 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as WatchListenRouteImport } from './routes/watch-listen'
+import { Route as UnknownsRouteImport } from './routes/unknowns'
 import { Route as TimelineRouteImport } from './routes/timeline'
 import { Route as SweepsRouteImport } from './routes/sweeps'
 import { Route as SpendingRouteImport } from './routes/spending'
 import { Route as SourcesRouteImport } from './routes/sources'
 import { Route as ResearchGapsRouteImport } from './routes/research-gaps'
+import { Route as QuestionsRouteImport } from './routes/questions'
 import { Route as PublishersRouteImport } from './routes/publishers'
+import { Route as ProvidersRouteImport } from './routes/providers'
+import { Route as PropertiesRouteImport } from './routes/properties'
+import { Route as PlacesRouteImport } from './routes/places'
+import { Route as PeopleRouteImport } from './routes/people'
+import { Route as OrganizationsRouteImport } from './routes/organizations'
 import { Route as Oak311RouteImport } from './routes/oak-311'
+import { Route as MoneyRouteImport } from './routes/money'
 import { Route as MethodologyRouteImport } from './routes/methodology'
 import { Route as LibraryRouteImport } from './routes/library'
 import { Route as LatestIntakeRouteImport } from './routes/latest-intake'
 import { Route as JournalismRouteImport } from './routes/journalism'
 import { Route as HousingGapRouteImport } from './routes/housing-gap'
+import { Route as EntitiesRouteImport } from './routes/entities'
+import { Route as EditorialRouteImport } from './routes/editorial'
+import { Route as DocumentsRouteImport } from './routes/documents'
+import { Route as DataRouteImport } from './routes/data'
 import { Route as CountsRouteImport } from './routes/counts'
 import { Route as CountiesRouteImport } from './routes/counties'
 import { Route as CorrectionsRouteImport } from './routes/corrections'
 import { Route as CorpusRouteImport } from './routes/corpus'
+import { Route as ContractsRouteImport } from './routes/contracts'
 import { Route as CollectionsRouteImport } from './routes/collections'
+import { Route as ClaimsEvidenceRouteImport } from './routes/claims-evidence'
+import { Route as ChangesRouteImport } from './routes/changes'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
+import { Route as DataIndexRouteImport } from './routes/data.index'
+import { Route as QuestionsSlugRouteImport } from './routes/questions.$slug'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
+import { Route as DataQualityRouteImport } from './routes/data.quality'
+import { Route as DataMapsRouteImport } from './routes/data.maps'
+import { Route as DataIndicatorsRouteImport } from './routes/data.indicators'
+import { Route as DataExplorerRouteImport } from './routes/data.explorer'
+import { Route as DataDownloadsRouteImport } from './routes/data.downloads'
+import { Route as DataDashboardsRouteImport } from './routes/data.dashboards'
+import { Route as DataComparisonsRouteImport } from './routes/data.comparisons'
 import { Route as CountiesSlugRouteImport } from './routes/counties.$slug'
 import { Route as CollectionsSlugRouteImport } from './routes/collections.$slug'
 import { Route as AboutDesignRouteImport } from './routes/about.design'
@@ -37,6 +61,11 @@ import { Route as AboutDesignRouteImport } from './routes/about.design'
 const WatchListenRoute = WatchListenRouteImport.update({
   id: '/watch-listen',
   path: '/watch-listen',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UnknownsRoute = UnknownsRouteImport.update({
+  id: '/unknowns',
+  path: '/unknowns',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TimelineRoute = TimelineRouteImport.update({
@@ -64,14 +93,49 @@ const ResearchGapsRoute = ResearchGapsRouteImport.update({
   path: '/research-gaps',
   getParentRoute: () => rootRouteImport,
 } as any)
+const QuestionsRoute = QuestionsRouteImport.update({
+  id: '/questions',
+  path: '/questions',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PublishersRoute = PublishersRouteImport.update({
   id: '/publishers',
   path: '/publishers',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProvidersRoute = ProvidersRouteImport.update({
+  id: '/providers',
+  path: '/providers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PropertiesRoute = PropertiesRouteImport.update({
+  id: '/properties',
+  path: '/properties',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlacesRoute = PlacesRouteImport.update({
+  id: '/places',
+  path: '/places',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PeopleRoute = PeopleRouteImport.update({
+  id: '/people',
+  path: '/people',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrganizationsRoute = OrganizationsRouteImport.update({
+  id: '/organizations',
+  path: '/organizations',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const Oak311Route = Oak311RouteImport.update({
   id: '/oak-311',
   path: '/oak-311',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MoneyRoute = MoneyRouteImport.update({
+  id: '/money',
+  path: '/money',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MethodologyRoute = MethodologyRouteImport.update({
@@ -99,6 +163,26 @@ const HousingGapRoute = HousingGapRouteImport.update({
   path: '/housing-gap',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EntitiesRoute = EntitiesRouteImport.update({
+  id: '/entities',
+  path: '/entities',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EditorialRoute = EditorialRouteImport.update({
+  id: '/editorial',
+  path: '/editorial',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DocumentsRoute = DocumentsRouteImport.update({
+  id: '/documents',
+  path: '/documents',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DataRoute = DataRouteImport.update({
+  id: '/data',
+  path: '/data',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CountsRoute = CountsRouteImport.update({
   id: '/counts',
   path: '/counts',
@@ -119,9 +203,24 @@ const CorpusRoute = CorpusRouteImport.update({
   path: '/corpus',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ContractsRoute = ContractsRouteImport.update({
+  id: '/contracts',
+  path: '/contracts',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CollectionsRoute = CollectionsRouteImport.update({
   id: '/collections',
   path: '/collections',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClaimsEvidenceRoute = ClaimsEvidenceRouteImport.update({
+  id: '/claims-evidence',
+  path: '/claims-evidence',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ChangesRoute = ChangesRouteImport.update({
+  id: '/changes',
+  path: '/changes',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IndexRoute = IndexRouteImport.update({
@@ -134,10 +233,55 @@ const ProgramsIndexRoute = ProgramsIndexRouteImport.update({
   path: '/programs/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DataIndexRoute = DataIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => DataRoute,
+} as any)
+const QuestionsSlugRoute = QuestionsSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => QuestionsRoute,
+} as any)
 const ProgramsSlugRoute = ProgramsSlugRouteImport.update({
   id: '/programs/$slug',
   path: '/programs/$slug',
   getParentRoute: () => rootRouteImport,
+} as any)
+const DataQualityRoute = DataQualityRouteImport.update({
+  id: '/quality',
+  path: '/quality',
+  getParentRoute: () => DataRoute,
+} as any)
+const DataMapsRoute = DataMapsRouteImport.update({
+  id: '/maps',
+  path: '/maps',
+  getParentRoute: () => DataRoute,
+} as any)
+const DataIndicatorsRoute = DataIndicatorsRouteImport.update({
+  id: '/indicators',
+  path: '/indicators',
+  getParentRoute: () => DataRoute,
+} as any)
+const DataExplorerRoute = DataExplorerRouteImport.update({
+  id: '/explorer',
+  path: '/explorer',
+  getParentRoute: () => DataRoute,
+} as any)
+const DataDownloadsRoute = DataDownloadsRouteImport.update({
+  id: '/downloads',
+  path: '/downloads',
+  getParentRoute: () => DataRoute,
+} as any)
+const DataDashboardsRoute = DataDashboardsRouteImport.update({
+  id: '/dashboards',
+  path: '/dashboards',
+  getParentRoute: () => DataRoute,
+} as any)
+const DataComparisonsRoute = DataComparisonsRouteImport.update({
+  id: '/comparisons',
+  path: '/comparisons',
+  getParentRoute: () => DataRoute,
 } as any)
 const CountiesSlugRoute = CountiesSlugRouteImport.update({
   id: '/$slug',
@@ -157,183 +301,340 @@ const AboutDesignRoute = AboutDesignRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/changes': typeof ChangesRoute
+  '/claims-evidence': typeof ClaimsEvidenceRoute
   '/collections': typeof CollectionsRouteWithChildren
+  '/contracts': typeof ContractsRoute
   '/corpus': typeof CorpusRoute
   '/corrections': typeof CorrectionsRoute
   '/counties': typeof CountiesRouteWithChildren
   '/counts': typeof CountsRoute
+  '/data': typeof DataRouteWithChildren
+  '/documents': typeof DocumentsRoute
+  '/editorial': typeof EditorialRoute
+  '/entities': typeof EntitiesRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
+  '/money': typeof MoneyRoute
   '/oak-311': typeof Oak311Route
+  '/organizations': typeof OrganizationsRoute
+  '/people': typeof PeopleRoute
+  '/places': typeof PlacesRoute
+  '/properties': typeof PropertiesRoute
+  '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
+  '/questions': typeof QuestionsRouteWithChildren
   '/research-gaps': typeof ResearchGapsRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/unknowns': typeof UnknownsRoute
   '/watch-listen': typeof WatchListenRoute
   '/about/design': typeof AboutDesignRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/counties/$slug': typeof CountiesSlugRoute
+  '/data/comparisons': typeof DataComparisonsRoute
+  '/data/dashboards': typeof DataDashboardsRoute
+  '/data/downloads': typeof DataDownloadsRoute
+  '/data/explorer': typeof DataExplorerRoute
+  '/data/indicators': typeof DataIndicatorsRoute
+  '/data/maps': typeof DataMapsRoute
+  '/data/quality': typeof DataQualityRoute
   '/programs/$slug': typeof ProgramsSlugRoute
+  '/questions/$slug': typeof QuestionsSlugRoute
+  '/data/': typeof DataIndexRoute
   '/programs/': typeof ProgramsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/changes': typeof ChangesRoute
+  '/claims-evidence': typeof ClaimsEvidenceRoute
   '/collections': typeof CollectionsRouteWithChildren
+  '/contracts': typeof ContractsRoute
   '/corpus': typeof CorpusRoute
   '/corrections': typeof CorrectionsRoute
   '/counties': typeof CountiesRouteWithChildren
   '/counts': typeof CountsRoute
+  '/documents': typeof DocumentsRoute
+  '/editorial': typeof EditorialRoute
+  '/entities': typeof EntitiesRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
+  '/money': typeof MoneyRoute
   '/oak-311': typeof Oak311Route
+  '/organizations': typeof OrganizationsRoute
+  '/people': typeof PeopleRoute
+  '/places': typeof PlacesRoute
+  '/properties': typeof PropertiesRoute
+  '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
+  '/questions': typeof QuestionsRouteWithChildren
   '/research-gaps': typeof ResearchGapsRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/unknowns': typeof UnknownsRoute
   '/watch-listen': typeof WatchListenRoute
   '/about/design': typeof AboutDesignRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/counties/$slug': typeof CountiesSlugRoute
+  '/data/comparisons': typeof DataComparisonsRoute
+  '/data/dashboards': typeof DataDashboardsRoute
+  '/data/downloads': typeof DataDownloadsRoute
+  '/data/explorer': typeof DataExplorerRoute
+  '/data/indicators': typeof DataIndicatorsRoute
+  '/data/maps': typeof DataMapsRoute
+  '/data/quality': typeof DataQualityRoute
   '/programs/$slug': typeof ProgramsSlugRoute
+  '/questions/$slug': typeof QuestionsSlugRoute
+  '/data': typeof DataIndexRoute
   '/programs': typeof ProgramsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/changes': typeof ChangesRoute
+  '/claims-evidence': typeof ClaimsEvidenceRoute
   '/collections': typeof CollectionsRouteWithChildren
+  '/contracts': typeof ContractsRoute
   '/corpus': typeof CorpusRoute
   '/corrections': typeof CorrectionsRoute
   '/counties': typeof CountiesRouteWithChildren
   '/counts': typeof CountsRoute
+  '/data': typeof DataRouteWithChildren
+  '/documents': typeof DocumentsRoute
+  '/editorial': typeof EditorialRoute
+  '/entities': typeof EntitiesRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
+  '/money': typeof MoneyRoute
   '/oak-311': typeof Oak311Route
+  '/organizations': typeof OrganizationsRoute
+  '/people': typeof PeopleRoute
+  '/places': typeof PlacesRoute
+  '/properties': typeof PropertiesRoute
+  '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
+  '/questions': typeof QuestionsRouteWithChildren
   '/research-gaps': typeof ResearchGapsRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
+  '/unknowns': typeof UnknownsRoute
   '/watch-listen': typeof WatchListenRoute
   '/about/design': typeof AboutDesignRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/counties/$slug': typeof CountiesSlugRoute
+  '/data/comparisons': typeof DataComparisonsRoute
+  '/data/dashboards': typeof DataDashboardsRoute
+  '/data/downloads': typeof DataDownloadsRoute
+  '/data/explorer': typeof DataExplorerRoute
+  '/data/indicators': typeof DataIndicatorsRoute
+  '/data/maps': typeof DataMapsRoute
+  '/data/quality': typeof DataQualityRoute
   '/programs/$slug': typeof ProgramsSlugRoute
+  '/questions/$slug': typeof QuestionsSlugRoute
+  '/data/': typeof DataIndexRoute
   '/programs/': typeof ProgramsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/changes'
+    | '/claims-evidence'
     | '/collections'
+    | '/contracts'
     | '/corpus'
     | '/corrections'
     | '/counties'
     | '/counts'
+    | '/data'
+    | '/documents'
+    | '/editorial'
+    | '/entities'
     | '/housing-gap'
     | '/journalism'
     | '/latest-intake'
     | '/library'
     | '/methodology'
+    | '/money'
     | '/oak-311'
+    | '/organizations'
+    | '/people'
+    | '/places'
+    | '/properties'
+    | '/providers'
     | '/publishers'
+    | '/questions'
     | '/research-gaps'
     | '/sources'
     | '/spending'
     | '/sweeps'
     | '/timeline'
+    | '/unknowns'
     | '/watch-listen'
     | '/about/design'
     | '/collections/$slug'
     | '/counties/$slug'
+    | '/data/comparisons'
+    | '/data/dashboards'
+    | '/data/downloads'
+    | '/data/explorer'
+    | '/data/indicators'
+    | '/data/maps'
+    | '/data/quality'
     | '/programs/$slug'
+    | '/questions/$slug'
+    | '/data/'
     | '/programs/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/changes'
+    | '/claims-evidence'
     | '/collections'
+    | '/contracts'
     | '/corpus'
     | '/corrections'
     | '/counties'
     | '/counts'
+    | '/documents'
+    | '/editorial'
+    | '/entities'
     | '/housing-gap'
     | '/journalism'
     | '/latest-intake'
     | '/library'
     | '/methodology'
+    | '/money'
     | '/oak-311'
+    | '/organizations'
+    | '/people'
+    | '/places'
+    | '/properties'
+    | '/providers'
     | '/publishers'
+    | '/questions'
     | '/research-gaps'
     | '/sources'
     | '/spending'
     | '/sweeps'
     | '/timeline'
+    | '/unknowns'
     | '/watch-listen'
     | '/about/design'
     | '/collections/$slug'
     | '/counties/$slug'
+    | '/data/comparisons'
+    | '/data/dashboards'
+    | '/data/downloads'
+    | '/data/explorer'
+    | '/data/indicators'
+    | '/data/maps'
+    | '/data/quality'
     | '/programs/$slug'
+    | '/questions/$slug'
+    | '/data'
     | '/programs'
   id:
     | '__root__'
     | '/'
+    | '/changes'
+    | '/claims-evidence'
     | '/collections'
+    | '/contracts'
     | '/corpus'
     | '/corrections'
     | '/counties'
     | '/counts'
+    | '/data'
+    | '/documents'
+    | '/editorial'
+    | '/entities'
     | '/housing-gap'
     | '/journalism'
     | '/latest-intake'
     | '/library'
     | '/methodology'
+    | '/money'
     | '/oak-311'
+    | '/organizations'
+    | '/people'
+    | '/places'
+    | '/properties'
+    | '/providers'
     | '/publishers'
+    | '/questions'
     | '/research-gaps'
     | '/sources'
     | '/spending'
     | '/sweeps'
     | '/timeline'
+    | '/unknowns'
     | '/watch-listen'
     | '/about/design'
     | '/collections/$slug'
     | '/counties/$slug'
+    | '/data/comparisons'
+    | '/data/dashboards'
+    | '/data/downloads'
+    | '/data/explorer'
+    | '/data/indicators'
+    | '/data/maps'
+    | '/data/quality'
     | '/programs/$slug'
+    | '/questions/$slug'
+    | '/data/'
     | '/programs/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ChangesRoute: typeof ChangesRoute
+  ClaimsEvidenceRoute: typeof ClaimsEvidenceRoute
   CollectionsRoute: typeof CollectionsRouteWithChildren
+  ContractsRoute: typeof ContractsRoute
   CorpusRoute: typeof CorpusRoute
   CorrectionsRoute: typeof CorrectionsRoute
   CountiesRoute: typeof CountiesRouteWithChildren
   CountsRoute: typeof CountsRoute
+  DataRoute: typeof DataRouteWithChildren
+  DocumentsRoute: typeof DocumentsRoute
+  EditorialRoute: typeof EditorialRoute
+  EntitiesRoute: typeof EntitiesRoute
   HousingGapRoute: typeof HousingGapRoute
   JournalismRoute: typeof JournalismRoute
   LatestIntakeRoute: typeof LatestIntakeRoute
   LibraryRoute: typeof LibraryRoute
   MethodologyRoute: typeof MethodologyRoute
+  MoneyRoute: typeof MoneyRoute
   Oak311Route: typeof Oak311Route
+  OrganizationsRoute: typeof OrganizationsRoute
+  PeopleRoute: typeof PeopleRoute
+  PlacesRoute: typeof PlacesRoute
+  PropertiesRoute: typeof PropertiesRoute
+  ProvidersRoute: typeof ProvidersRoute
   PublishersRoute: typeof PublishersRoute
+  QuestionsRoute: typeof QuestionsRouteWithChildren
   ResearchGapsRoute: typeof ResearchGapsRoute
   SourcesRoute: typeof SourcesRoute
   SpendingRoute: typeof SpendingRoute
   SweepsRoute: typeof SweepsRoute
   TimelineRoute: typeof TimelineRoute
+  UnknownsRoute: typeof UnknownsRoute
   WatchListenRoute: typeof WatchListenRoute
   AboutDesignRoute: typeof AboutDesignRoute
   ProgramsSlugRoute: typeof ProgramsSlugRoute
@@ -347,6 +648,13 @@ declare module '@tanstack/react-router' {
       path: '/watch-listen'
       fullPath: '/watch-listen'
       preLoaderRoute: typeof WatchListenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/unknowns': {
+      id: '/unknowns'
+      path: '/unknowns'
+      fullPath: '/unknowns'
+      preLoaderRoute: typeof UnknownsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/timeline': {
@@ -384,6 +692,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResearchGapsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/questions': {
+      id: '/questions'
+      path: '/questions'
+      fullPath: '/questions'
+      preLoaderRoute: typeof QuestionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/publishers': {
       id: '/publishers'
       path: '/publishers'
@@ -391,11 +706,53 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PublishersRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/providers': {
+      id: '/providers'
+      path: '/providers'
+      fullPath: '/providers'
+      preLoaderRoute: typeof ProvidersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/properties': {
+      id: '/properties'
+      path: '/properties'
+      fullPath: '/properties'
+      preLoaderRoute: typeof PropertiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/places': {
+      id: '/places'
+      path: '/places'
+      fullPath: '/places'
+      preLoaderRoute: typeof PlacesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/people': {
+      id: '/people'
+      path: '/people'
+      fullPath: '/people'
+      preLoaderRoute: typeof PeopleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/organizations': {
+      id: '/organizations'
+      path: '/organizations'
+      fullPath: '/organizations'
+      preLoaderRoute: typeof OrganizationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/oak-311': {
       id: '/oak-311'
       path: '/oak-311'
       fullPath: '/oak-311'
       preLoaderRoute: typeof Oak311RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/money': {
+      id: '/money'
+      path: '/money'
+      fullPath: '/money'
+      preLoaderRoute: typeof MoneyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/methodology': {
@@ -433,6 +790,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HousingGapRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/entities': {
+      id: '/entities'
+      path: '/entities'
+      fullPath: '/entities'
+      preLoaderRoute: typeof EntitiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/editorial': {
+      id: '/editorial'
+      path: '/editorial'
+      fullPath: '/editorial'
+      preLoaderRoute: typeof EditorialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/documents': {
+      id: '/documents'
+      path: '/documents'
+      fullPath: '/documents'
+      preLoaderRoute: typeof DocumentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/data': {
+      id: '/data'
+      path: '/data'
+      fullPath: '/data'
+      preLoaderRoute: typeof DataRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/counts': {
       id: '/counts'
       path: '/counts'
@@ -461,11 +846,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CorpusRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/contracts': {
+      id: '/contracts'
+      path: '/contracts'
+      fullPath: '/contracts'
+      preLoaderRoute: typeof ContractsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/collections': {
       id: '/collections'
       path: '/collections'
       fullPath: '/collections'
       preLoaderRoute: typeof CollectionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/claims-evidence': {
+      id: '/claims-evidence'
+      path: '/claims-evidence'
+      fullPath: '/claims-evidence'
+      preLoaderRoute: typeof ClaimsEvidenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/changes': {
+      id: '/changes'
+      path: '/changes'
+      fullPath: '/changes'
+      preLoaderRoute: typeof ChangesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/': {
@@ -482,12 +888,75 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProgramsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/data/': {
+      id: '/data/'
+      path: '/'
+      fullPath: '/data/'
+      preLoaderRoute: typeof DataIndexRouteImport
+      parentRoute: typeof DataRoute
+    }
+    '/questions/$slug': {
+      id: '/questions/$slug'
+      path: '/$slug'
+      fullPath: '/questions/$slug'
+      preLoaderRoute: typeof QuestionsSlugRouteImport
+      parentRoute: typeof QuestionsRoute
+    }
     '/programs/$slug': {
       id: '/programs/$slug'
       path: '/programs/$slug'
       fullPath: '/programs/$slug'
       preLoaderRoute: typeof ProgramsSlugRouteImport
       parentRoute: typeof rootRouteImport
+    }
+    '/data/quality': {
+      id: '/data/quality'
+      path: '/quality'
+      fullPath: '/data/quality'
+      preLoaderRoute: typeof DataQualityRouteImport
+      parentRoute: typeof DataRoute
+    }
+    '/data/maps': {
+      id: '/data/maps'
+      path: '/maps'
+      fullPath: '/data/maps'
+      preLoaderRoute: typeof DataMapsRouteImport
+      parentRoute: typeof DataRoute
+    }
+    '/data/indicators': {
+      id: '/data/indicators'
+      path: '/indicators'
+      fullPath: '/data/indicators'
+      preLoaderRoute: typeof DataIndicatorsRouteImport
+      parentRoute: typeof DataRoute
+    }
+    '/data/explorer': {
+      id: '/data/explorer'
+      path: '/explorer'
+      fullPath: '/data/explorer'
+      preLoaderRoute: typeof DataExplorerRouteImport
+      parentRoute: typeof DataRoute
+    }
+    '/data/downloads': {
+      id: '/data/downloads'
+      path: '/downloads'
+      fullPath: '/data/downloads'
+      preLoaderRoute: typeof DataDownloadsRouteImport
+      parentRoute: typeof DataRoute
+    }
+    '/data/dashboards': {
+      id: '/data/dashboards'
+      path: '/dashboards'
+      fullPath: '/data/dashboards'
+      preLoaderRoute: typeof DataDashboardsRouteImport
+      parentRoute: typeof DataRoute
+    }
+    '/data/comparisons': {
+      id: '/data/comparisons'
+      path: '/comparisons'
+      fullPath: '/data/comparisons'
+      preLoaderRoute: typeof DataComparisonsRouteImport
+      parentRoute: typeof DataRoute
     }
     '/counties/$slug': {
       id: '/counties/$slug'
@@ -537,25 +1006,76 @@ const CountiesRouteWithChildren = CountiesRoute._addFileChildren(
   CountiesRouteChildren,
 )
 
+interface DataRouteChildren {
+  DataComparisonsRoute: typeof DataComparisonsRoute
+  DataDashboardsRoute: typeof DataDashboardsRoute
+  DataDownloadsRoute: typeof DataDownloadsRoute
+  DataExplorerRoute: typeof DataExplorerRoute
+  DataIndicatorsRoute: typeof DataIndicatorsRoute
+  DataMapsRoute: typeof DataMapsRoute
+  DataQualityRoute: typeof DataQualityRoute
+  DataIndexRoute: typeof DataIndexRoute
+}
+
+const DataRouteChildren: DataRouteChildren = {
+  DataComparisonsRoute: DataComparisonsRoute,
+  DataDashboardsRoute: DataDashboardsRoute,
+  DataDownloadsRoute: DataDownloadsRoute,
+  DataExplorerRoute: DataExplorerRoute,
+  DataIndicatorsRoute: DataIndicatorsRoute,
+  DataMapsRoute: DataMapsRoute,
+  DataQualityRoute: DataQualityRoute,
+  DataIndexRoute: DataIndexRoute,
+}
+
+const DataRouteWithChildren = DataRoute._addFileChildren(DataRouteChildren)
+
+interface QuestionsRouteChildren {
+  QuestionsSlugRoute: typeof QuestionsSlugRoute
+}
+
+const QuestionsRouteChildren: QuestionsRouteChildren = {
+  QuestionsSlugRoute: QuestionsSlugRoute,
+}
+
+const QuestionsRouteWithChildren = QuestionsRoute._addFileChildren(
+  QuestionsRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ChangesRoute: ChangesRoute,
+  ClaimsEvidenceRoute: ClaimsEvidenceRoute,
   CollectionsRoute: CollectionsRouteWithChildren,
+  ContractsRoute: ContractsRoute,
   CorpusRoute: CorpusRoute,
   CorrectionsRoute: CorrectionsRoute,
   CountiesRoute: CountiesRouteWithChildren,
   CountsRoute: CountsRoute,
+  DataRoute: DataRouteWithChildren,
+  DocumentsRoute: DocumentsRoute,
+  EditorialRoute: EditorialRoute,
+  EntitiesRoute: EntitiesRoute,
   HousingGapRoute: HousingGapRoute,
   JournalismRoute: JournalismRoute,
   LatestIntakeRoute: LatestIntakeRoute,
   LibraryRoute: LibraryRoute,
   MethodologyRoute: MethodologyRoute,
+  MoneyRoute: MoneyRoute,
   Oak311Route: Oak311Route,
+  OrganizationsRoute: OrganizationsRoute,
+  PeopleRoute: PeopleRoute,
+  PlacesRoute: PlacesRoute,
+  PropertiesRoute: PropertiesRoute,
+  ProvidersRoute: ProvidersRoute,
   PublishersRoute: PublishersRoute,
+  QuestionsRoute: QuestionsRouteWithChildren,
   ResearchGapsRoute: ResearchGapsRoute,
   SourcesRoute: SourcesRoute,
   SpendingRoute: SpendingRoute,
   SweepsRoute: SweepsRoute,
   TimelineRoute: TimelineRoute,
+  UnknownsRoute: UnknownsRoute,
   WatchListenRoute: WatchListenRoute,
   AboutDesignRoute: AboutDesignRoute,
   ProgramsSlugRoute: ProgramsSlugRoute,
