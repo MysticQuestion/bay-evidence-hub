@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useMemo, useState } from "react";
+import { useMemo, useState, type FormEvent, type ReactNode } from "react";
 import { PageHeader } from "@/components/editorial";
 import {
   COMMUNITY_FIREWALL_STEPS,
@@ -78,7 +78,7 @@ function CommunityInputPage() {
     setPreparedPacket(null);
   }
 
-  function prepareForReview(event: React.FormEvent<HTMLFormElement>) {
+  function prepareForReview(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const validation = validateCommunityDraft(draft);
     setErrors(validation);
@@ -168,35 +168,13 @@ function CommunityInputPage() {
             <section className="space-y-5">
               <div className="small-caps text-xs text-brick">02 · Describe it</div>
               <Field label="Short descriptive title" required>
-                <input
-                  value={draft.title}
-                  onChange={(event) => update("title", event.target.value.slice(0, 180))}
-                  maxLength={180}
-                  className="evidence-input"
-                  placeholder="Example: 2026 shelter closure notice not reflected in county profile"
-                />
+                <input value={draft.title} onChange={(event) => update("title", event.target.value.slice(0, 180))} maxLength={180} className="evidence-input" placeholder="Example: 2026 shelter closure notice not reflected in county profile" />
               </Field>
-
               <Field label="Source URL, when relevant">
-                <input
-                  type="url"
-                  value={draft.url}
-                  onChange={(event) => update("url", event.target.value.slice(0, 1200))}
-                  maxLength={1200}
-                  className="evidence-input"
-                  placeholder="https://"
-                />
+                <input type="url" value={draft.url} onChange={(event) => update("url", event.target.value.slice(0, 1200))} maxLength={1200} className="evidence-input" placeholder="https://" />
               </Field>
-
               <Field label="What should Bay Evidence know?" required note="Do not include Social Security numbers, medical record numbers, precise private sleeping locations, or identifying information about another person without consent.">
-                <textarea
-                  value={draft.description}
-                  onChange={(event) => update("description", event.target.value.slice(0, 6000))}
-                  maxLength={6000}
-                  rows={8}
-                  className="evidence-input min-h-48 resize-y"
-                  placeholder="Describe the evidence, change, context, disagreement, or missing question. Explain how you know what you know and what could corroborate it."
-                />
+                <textarea value={draft.description} onChange={(event) => update("description", event.target.value.slice(0, 6000))} maxLength={6000} rows={8} className="evidence-input min-h-48 resize-y" placeholder="Describe the evidence, change, context, disagreement, or missing question. Explain how you know what you know and what could corroborate it." />
                 <div className="mt-1 text-right font-mono text-[10px] text-muted-foreground">{draft.description.length}/6000</div>
               </Field>
             </section>
@@ -262,9 +240,7 @@ function CommunityInputPage() {
                   <div>
                     <div className="evidence-stamp">PENDING_REVIEW · NOT VERIFIED EVIDENCE</div>
                     <h2 className="mt-3 font-serif text-2xl">Submission packet prepared</h2>
-                    <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-                      The packet is ready for the persistence and moderation pipeline. Downloading it does not publish it or add it to the authoritative corpus.
-                    </p>
+                    <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">The packet is ready for the persistence and moderation pipeline. Downloading it does not publish it or add it to the authoritative corpus.</p>
                   </div>
                   <button type="button" onClick={downloadPacket} className="signal-button-secondary">Download JSON packet</button>
                 </div>
@@ -288,17 +264,13 @@ function CommunityInputPage() {
             <section>
               <div className="small-caps text-xs text-brick">Community input principles</div>
               <ul className="mt-3 divide-y divide-border border-y border-border">
-                {COMMUNITY_INPUT_PRINCIPLES.map((principle) => (
-                  <li key={principle} className="py-3 text-xs leading-relaxed text-muted-foreground">{principle}</li>
-                ))}
+                {COMMUNITY_INPUT_PRINCIPLES.map((principle) => <li key={principle} className="py-3 text-xs leading-relaxed text-muted-foreground">{principle}</li>)}
               </ul>
             </section>
 
             <section className="border border-border p-5">
               <div className="small-caps text-xs text-brick">Need immediate assistance?</div>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Community Input is not an emergency response channel and is not monitored as a crisis line.
-              </p>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Community Input is not an emergency response channel and is not monitored as a crisis line.</p>
               <Link to="/get-help" className="mt-4 inline-block font-semibold text-brick hover:underline">Open Get Help →</Link>
             </section>
           </aside>
@@ -308,12 +280,10 @@ function CommunityInputPage() {
   );
 }
 
-function Field({ label, required, note, children }: { label: string; required?: boolean; note?: string; children: React.ReactNode }) {
+function Field({ label, required, note, children }: { label: string; required?: boolean; note?: string; children: ReactNode }) {
   return (
     <label className="block">
-      <span className="small-caps text-xs text-foreground">
-        {label}{required ? " *" : ""}
-      </span>
+      <span className="small-caps text-xs text-foreground">{label}{required ? " *" : ""}</span>
       {note && <span className="mt-1 block text-xs leading-relaxed text-muted-foreground">{note}</span>}
       <div className="mt-2">{children}</div>
     </label>
