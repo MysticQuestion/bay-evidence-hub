@@ -61,7 +61,7 @@ function QuestionDetail() {
       <div className="mx-auto max-w-7xl px-6 py-6">
         <SectionHeading title="Where the primary evidence lives" />
         <ul className="divide-y divide-border rule-top rule-bottom">
-          {q.evidenceRoutes.map((r) => (
+          {q.evidenceRoutes.map((r: QuestionPath["evidenceRoutes"][number]) => (
             <li key={r.to} className="py-3">
               <Link to={r.to} className="font-semibold text-brick hover:underline">{r.label} →</Link>
               {r.note && <p className="mt-1 text-xs text-muted-foreground">{r.note}</p>}
@@ -74,7 +74,7 @@ function QuestionDetail() {
         <section>
           <SectionHeading title="Related research domains" />
           <ul className="flex flex-wrap gap-2 text-xs">
-            {q.relatedDomains.map((d) => {
+            {q.relatedDomains.map((d: string) => {
               const dom = RESEARCH_DOMAINS.find((x) => x.slug === d);
               return (
                 <li key={d} className="rounded border border-border px-2 py-1 text-muted-foreground">
@@ -87,7 +87,7 @@ function QuestionDetail() {
         <section>
           <SectionHeading title="Related topics" />
           <ul className="flex flex-wrap gap-2 text-xs">
-            {q.relatedTopics.map((t) => (
+            {q.relatedTopics.map((t: Topic) => (
               <li key={t} className="rounded border border-border px-2 py-1 text-muted-foreground">
                 {TOPIC_LABEL[t]}
               </li>
