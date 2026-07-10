@@ -135,9 +135,16 @@ function HomePage() {
             <OrientCard to="/latest-intake" label="Latest evidence" description="Automated daily discovery queue — PENDING_REVIEW candidates, never auto-published." />
             <OrientCard to="/corpus" label="Research corpus" description="The long-form canonical reading of the audited literature, 2016 – July 7 2026." />
             <OrientCard to="/library" label="Evidence library" description={`Master audited ledger — search and filter every one of the ${totalRecords} records.`} />
+            <OrientCard to="/data" label="Data observatory" description="Indicators, dashboards roadmap, maps, comparisons, explorer, and data quality." />
             <OrientCard to="/counties" label="Nine county data rooms" description="Alameda, Contra Costa, Marin, Napa, SF, San Mateo, Santa Clara, Solano, Sonoma." />
             <OrientCard to="/collections" label="Collections" description="Twelve specialized research collections organized by substantive question." />
-            <OrientCard to="/spending" label="Money & contracts" description="HHAP rounds, Homekey rounds, audits, and where outcomes are missing." />
+            <OrientCard to="/money" label="Follow the money" description="Appropriation → agency → program → contract → contractor → deliverable → outcome." />
+            <OrientCard to="/documents" label="Document room" description="Every audit, grand-jury report, and primary government document in the corpus." />
+            <OrientCard to="/entities" label="Entities" description="Organizations, people, places, properties, programs — the public knowledge graph." />
+            <OrientCard to="/claims-evidence" label="Claims vs evidence" description="What would establish the claim, what would undermine it, and what the record shows." />
+            <OrientCard to="/unknowns" label="Unknowns registry" description="Explicit registry of what Bay Area data does not yet answer." />
+            <OrientCard to="/changes" label="What changed" description="Verified structural, fiscal, methodological, and legal changes with primary sources." />
+            <OrientCard to="/editorial" label="Editorial" description="Evidence Brief, Bay Systems Review, Week in Evidence — publishing formats." />
             <OrientCard to="/counts" label="Counts & methods" description="PIT counts by county with methodology notes and the primary PIT warning." />
             <OrientCard to="/timeline" label="Timeline" description="2016 – 2026 chronology — research, policy, audits, journalism, documentary." />
             <OrientCard to="/journalism" label="Journalism" description="Chronological journalism canon, grouped by year." />
