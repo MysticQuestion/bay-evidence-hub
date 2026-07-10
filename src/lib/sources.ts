@@ -931,6 +931,15 @@ const CORE_SOURCES: Source[] = [
   },
 ];
 
+import { CORPUS_EXPANSION } from "@/lib/data/sources-corpus";
+
+/**
+ * The full audited source ledger. Bay Evidence's public research
+ * observatory renders every route off this list. Do not silently drop
+ * records; use `auditStatus` to surface uncertainty instead.
+ */
+export const SOURCES: Source[] = [...CORE_SOURCES, ...CORPUS_EXPANSION];
+
 export const COLLECTIONS: {
   slug: Topic;
   title: string;
