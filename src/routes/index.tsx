@@ -16,40 +16,93 @@ export const Route = createFileRoute("/")({
 });
 
 const CORE_PRODUCTS = [
-  ["Evidence Library", "/library", "The audited 127-record historical source ledger with direct source URLs, evidence tiers, jurisdictions, years, publishers, and link-audit status."],
-  ["Research Corpus", "/corpus", "The critical 2016–2026 literature review: methodology, scholarly clusters, competing explanations, accountability findings, research gaps, and central synthesis."],
-  ["Bay Data Observatory", "/data", "Indicator definitions, comparisons, geographic architecture, data explorer, downloads, dashboard roadmap, and data-quality controls."],
-  ["County Data Rooms", "/counties", "Nine geographic evidence rooms connecting official count sources, county-tagged corpus records, methodology cautions, coverage gaps, and records targets."],
-  ["Follow the Money", "/follow-the-money", "The fiscal chain from appropriation and obligation through contracts, capacity, utilization, durable outcomes, and cost per durable result."],
-  ["Document Room", "/documents", "Audits, count materials, methodology documents, court records, official reports, and primary PDFs as searchable evidence objects."],
+  ["Evidence Library", "/library", "The audited 127-record historical source ledger with direct source destinations, evidence tiers, jurisdictions, years, publishers, and audit states."],
+  ["Research Corpus", "/corpus", "The critical 2016–2026 literature review: methods, scholarly clusters, competing explanations, accountability findings, research gaps, and synthesis."],
+  ["Bay Data Observatory", "/data", "Indicator definitions, comparisons, geographic architecture, explorer, downloads, dashboard roadmap, and quality controls."],
+  ["County Data Rooms", "/counties", "Nine geographic evidence rooms joining official sources, county-tagged records, method cautions, gaps, and public-record targets."],
+  ["Follow the Money", "/follow-the-money", "The fiscal chain from appropriation through contracts, capacity, utilization, durable outcomes, and cost per durable result."],
+  ["Document Room", "/documents", "Audits, count materials, methodology documents, court records, official reports, and primary PDFs as evidence objects."],
   ["What Changed?", "/changes", "A monitoring ledger for changes in data, methodology, law, oversight, funding, institutions, and policy."],
-  ["Unknowns Registry", "/unknowns", "What the Bay Area still does not know, why each gap matters, likely record holders, methodological obstacles, and what would resolve the question."],
+  ["Unknowns Registry", "/unknowns", "What the Bay Area still does not know, why each gap matters, who may hold the records, and what would resolve the question."],
   ["Latest Intake", "/latest-intake", "Continuous discovery with an editorial firewall: candidates remain PENDING_REVIEW until relevance, methodology, and authority are assessed."],
+] as const;
+
+const DESK_LINKS = [
+  ["Evidence Brief", "/evidence-brief", "New research, interpreted carefully."],
+  ["Bay Systems Review", "/systems-review", "Institutions, contracts, and performance."],
+  ["Week in Evidence", "/week-in-evidence", "The current evidence frontier."],
+  ["What Changed?", "/changes", "Material changes, not noise."],
+  ["Unknowns", "/unknowns", "The questions the public record cannot yet answer."],
 ] as const;
 
 function HomePage() {
   const integrity = corpusIntegrity();
-  const latest = CORPUS_RECORDS.filter((record) => record.year === 2026).sort((a, b) => b.legacyId - a.legacyId).slice(0, 6);
+  const latest = CORPUS_RECORDS
+    .filter((record) => record.year === 2026)
+    .sort((a, b) => b.legacyId - a.legacyId)
+    .slice(0, 6);
 
   return (
     <>
-      <section className="rule-bottom">
-        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
-          <div className="small-caps text-xs text-brick">Nine counties · 2016–present · public-interest evidence infrastructure</div>
-          <h1 className="mt-4 max-w-5xl font-serif text-5xl leading-[1.02] tracking-tight md:text-7xl">The distance between a question and a defensible answer should be shorter.</h1>
-          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-            Bay Evidence is a regional research library, data observatory, document archive, accountability newsroom infrastructure, public-records system, chronology engine, geographic explorer, and continuously updated intelligence desk for housing instability, homelessness, displacement, and public systems.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3 text-sm">
-            <Link to="/questions" className="border border-brick px-4 py-2 font-semibold text-brick hover:bg-brick hover:text-white">Start with a question</Link>
-            <Link to="/library" className="border border-border px-4 py-2 font-semibold text-foreground hover:border-brick hover:text-brick">Open the evidence library</Link>
-            <Link to="/corpus" className="border border-border px-4 py-2 font-semibold text-foreground hover:border-brick hover:text-brick">Read the research corpus</Link>
-          </div>
+      <section className="mx-auto max-w-7xl px-6 pt-8 md:pt-12">
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-3 border-b border-border pb-2">
+          <div className="stone-category-label">The Front Page</div>
+          <div className="stone-dateline">Nine counties · 2016–present · continuously maintained</div>
+        </div>
+
+        <div className="stone-editorial-grid">
+          <article className="stone-feature-lead">
+            <div>
+              <div className="stone-section-kicker">Cover story</div>
+              <h1 className="stone-headline mt-5">The distance between a question and a defensible answer should be shorter.</h1>
+              <p className="stone-subhead mt-6 max-w-3xl">
+                Bay Evidence is building a regional public-interest evidence infrastructure for housing instability, homelessness, displacement, and the public systems that produce or respond to them.
+              </p>
+            </div>
+
+            <div className="mt-10">
+              <p className="stone-deck">
+                Research library. Data observatory. Document archive. Accountability desk. Public-records system. Chronology engine. Geographic explorer. Continuously updated intelligence desk. One system, built around provenance rather than volume.
+              </p>
+              <div className="mt-7 flex flex-wrap gap-3">
+                <Link to="/questions" className="signal-button">Start with a question</Link>
+                <Link to="/library" className="signal-button-secondary">Open the evidence library</Link>
+              </div>
+            </div>
+          </article>
+
+          <aside className="stone-side-column">
+            <div className="stone-category-label">Evidence Desk · 2026</div>
+            <div className="mt-3">
+              {latest.slice(0, 3).map((record) => (
+                <article key={record.legacyId} className="stone-mini-story">
+                  <div className="stone-dateline">Tier {record.tier} · ID {record.legacyId}</div>
+                  <a href={record.url} target="_blank" rel="noopener noreferrer" className="mt-2 block font-serif text-lg leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">
+                    {record.title} ↗
+                  </a>
+                  <div className="mt-2 text-xs text-muted-foreground">{record.publisher}</div>
+                </article>
+              ))}
+            </div>
+            <Link to="/timeline" className="mt-5 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Open full chronology →</Link>
+          </aside>
+
+          <aside>
+            <div className="stone-category-label">Inside this edition</div>
+            <div className="mt-3 divide-y divide-border border-t border-border">
+              {DESK_LINKS.map(([name, to, description]) => (
+                <article key={name} className="py-4">
+                  <Link to={to} className="font-serif text-lg leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">{name}</Link>
+                  <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{description}</p>
+                </article>
+              ))}
+            </div>
+          </aside>
         </div>
       </section>
 
-      <section className="rule-bottom bg-muted/25">
-        <div className="mx-auto grid max-w-7xl gap-px px-6 py-8 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="mx-auto max-w-7xl px-6">
+        <div className="stone-metric-strip">
           <Metric label="Audited historical sources" value={String(CORPUS_RECORD_COUNT)} note="direct source destinations" />
           <Metric label="Unique legacy IDs" value={String(integrity.uniqueCount)} note={integrity.valid ? "integrity gate passed" : "integrity issue detected"} />
           <Metric label="Counties" value={String(COUNTY_ROOMS.length)} note="regional geographic frame" />
@@ -57,78 +110,111 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="rule-bottom">
-        <div className="mx-auto max-w-7xl px-6 py-14">
-          <div className="small-caps text-xs text-brick">Begin with the question</div>
-          <h2 className="mt-2 font-serif text-4xl">Four ways into the evidence</h2>
-          <div className="mt-7 grid gap-px border border-border bg-border md:grid-cols-2">
-            {QUESTION_PATHWAYS.map((item) => (
-              <article key={item.slug} className="bg-background p-6">
-                <h3 className="font-serif text-2xl leading-snug">{item.question}</h3>
-                <div className="mt-4 flex flex-wrap gap-1 text-[11px] text-muted-foreground">{item.path.slice(0, 6).map((step) => <span key={step} className="border border-border px-2 py-1">{step}</span>)}</div>
-                <Link to="/questions" className="mt-5 inline-block text-sm font-semibold text-brick hover:underline">Follow the question pathway →</Link>
-              </article>
-            ))}
+      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
+        <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <div className="stone-section-kicker">Reader's guide</div>
+            <h2 className="mt-3 font-serif text-4xl md:text-5xl">Begin with the question.</h2>
           </div>
+          <p className="max-w-md font-serif text-base italic leading-relaxed text-muted-foreground">
+            A public evidence system should not require users to know agency acronyms before they can understand what happened.
+          </p>
+        </div>
+
+        <div className="stone-question-grid">
+          {QUESTION_PATHWAYS.map((item, index) => (
+            <article key={item.slug} className="stone-question-card">
+              <div className="stone-dateline">Question {String(index + 1).padStart(2, "0")}</div>
+              <h3 className="mt-4 max-w-xl font-serif text-3xl leading-[1.06]">{item.question}</h3>
+              <p className="mt-5 text-xs leading-relaxed text-muted-foreground">{item.path.slice(0, 6).join(" → ")}</p>
+              <Link to="/questions" className="mt-6 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Follow the pathway →</Link>
+            </article>
+          ))}
         </div>
       </section>
 
-      <section className="rule-bottom bg-muted/25">
-        <div className="mx-auto max-w-7xl px-6 py-14">
-          <div className="small-caps text-xs text-brick">Institutional architecture</div>
-          <h2 className="mt-2 font-serif text-4xl">One evidence system, multiple public products</h2>
-          <div className="mt-7 divide-y divide-border border-y border-border">
+      <section className="border-y border-border bg-[var(--stone-paper-light)]">
+        <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
+          <div className="stone-section-kicker">Departments</div>
+          <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
+            <h2 className="font-serif text-4xl md:text-5xl">One evidence system. Multiple public products.</h2>
+            <p className="max-w-md text-sm leading-relaxed text-muted-foreground">Each product answers a different question while preserving shared source provenance and version history.</p>
+          </div>
+
+          <div className="stone-department-grid mt-8">
             {CORE_PRODUCTS.map(([name, to, description], index) => (
-              <article key={name} className="grid gap-4 py-6 md:grid-cols-[4rem_16rem_1fr_8rem] md:items-start">
-                <div className="font-mono text-xs text-muted-foreground">{String(index + 1).padStart(2, "0")}</div>
-                <h3 className="font-serif text-xl leading-snug">{name}</h3>
-                <p className="text-sm leading-relaxed text-foreground/80">{description}</p>
-                <Link to={to} className="text-sm font-semibold text-brick hover:underline">Open →</Link>
+              <article key={name} className="stone-department">
+                <div className="stone-number">{String(index + 1).padStart(2, "0")}</div>
+                <h3 className="mt-4 font-serif text-2xl leading-tight">{name}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{description}</p>
+                <Link to={to} className="mt-5 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Open department →</Link>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="rule-bottom">
-        <div className="mx-auto max-w-7xl px-6 py-14">
-          <div className="grid gap-10 lg:grid-cols-[1fr_1fr]">
-            <div>
-              <div className="small-caps text-xs text-brick">Central analytical distinction</div>
-              <h2 className="mt-2 font-serif text-4xl">Producing homelessness is not the same as managing homelessness.</h2>
-              <p className="mt-5 text-sm leading-relaxed text-foreground/85">Housing affordability, income inadequacy, eviction, institutional discharge, violence, benefit interruption, and family-network exhaustion concern pathways into housing loss. Shelter, outreach, coordinated entry, encampment operations, enforcement, treatment, interim housing, permanent supportive housing, and contracting concern the systems that respond afterward. Evidence about one domain cannot automatically answer questions about the other.</p>
-            </div>
-            <div>
-              <div className="small-caps text-xs text-brick">Four competing stories</div>
-              <ol className="mt-4 divide-y divide-border border-y border-border">
-                {[
-                  "Housing affordability and displacement",
-                  "Behavioral health and addiction",
-                  "Government capacity and institutional accountability",
-                  "Regional political geography and burden shifting",
-                ].map((story, index) => <li key={story} className="grid grid-cols-[3rem_1fr] py-4"><span className="font-mono text-xs text-muted-foreground">0{index + 1}</span><span className="font-serif text-lg">{story}</span></li>)}
-              </ol>
-              <Link to="/corpus" className="mt-5 inline-block text-sm font-semibold text-brick hover:underline">Read the critical synthesis →</Link>
-            </div>
-          </div>
+      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
+        <div className="stone-thesis-spread">
+          <article>
+            <div className="stone-section-kicker">Central analytical distinction</div>
+            <h2 className="mt-5 max-w-4xl font-serif text-4xl leading-[1.02] md:text-6xl">Producing homelessness is not the same as managing homelessness.</h2>
+            <p className="mt-7 max-w-3xl font-serif text-lg leading-relaxed text-muted-foreground">
+              Housing affordability, income inadequacy, eviction, institutional discharge, violence, benefit interruption, and family-network exhaustion concern pathways into housing loss. Shelter, outreach, coordinated entry, encampment operations, enforcement, treatment, interim housing, permanent supportive housing, and contracting concern the systems that respond afterward. Evidence about one domain cannot automatically answer questions about the other.
+            </p>
+          </article>
+
+          <aside className="bg-[var(--stone-olive-soft)]">
+            <div className="stone-category-label">Four competing stories</div>
+            <ol className="mt-4 divide-y divide-[var(--stone-rule)] border-y border-[var(--stone-rule)]">
+              {[
+                "Housing affordability and displacement",
+                "Behavioral health and addiction",
+                "Government capacity and institutional accountability",
+                "Regional political geography and burden shifting",
+              ].map((story, index) => (
+                <li key={story} className="grid grid-cols-[2.75rem_1fr] gap-3 py-4">
+                  <span className="font-mono text-xs text-[var(--stone-olive-dark)]">0{index + 1}</span>
+                  <span className="font-serif text-lg leading-snug">{story}</span>
+                </li>
+              ))}
+            </ol>
+            <Link to="/corpus" className="mt-6 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Read the critical synthesis →</Link>
+          </aside>
         </div>
       </section>
 
-      <section>
-        <div className="mx-auto max-w-7xl px-6 py-14">
+      <section className="border-y border-border bg-[var(--stone-paper-light)]">
+        <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <div><div className="small-caps text-xs text-brick">2026 corpus frontier</div><h2 className="mt-2 font-serif text-4xl">Recent audited records</h2></div>
-            <Link to="/timeline" className="text-sm font-semibold text-brick hover:underline">Open the full chronology →</Link>
+            <div>
+              <div className="stone-section-kicker">Research frontier</div>
+              <h2 className="mt-3 font-serif text-4xl md:text-5xl">Recent audited records</h2>
+            </div>
+            <Link to="/timeline" className="text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Open the full chronology →</Link>
           </div>
-          <div className="mt-7 divide-y divide-border border-y border-border">
+
+          <div className="mt-7">
             {latest.map((record) => (
-              <article key={record.legacyId} className="grid gap-4 py-5 md:grid-cols-[8rem_1fr_14rem_9rem]">
-                <div className="font-mono text-xs text-brick">Tier {record.tier} · ID {record.legacyId}</div>
-                <a href={record.url} target="_blank" rel="noopener noreferrer" className="font-serif text-lg leading-snug hover:text-brick hover:underline">{record.title} ↗</a>
+              <article key={record.legacyId} className="stone-record-row">
+                <div className="font-mono text-xs text-[var(--stone-olive-dark)]">Tier {record.tier}<br />ID {record.legacyId}</div>
+                <a href={record.url} target="_blank" rel="noopener noreferrer" className="font-serif text-xl leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">{record.title} ↗</a>
                 <div className="text-sm text-muted-foreground">{record.publisher}</div>
-                <div className="font-mono text-[10px] text-muted-foreground">{record.auditStatus}</div>
+                <div className="font-mono text-[10px] uppercase text-muted-foreground">{record.auditStatus}</div>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
+        <div className="border-y-2 border-[var(--stone-ink)] py-8 text-center">
+          <div className="stone-category-label">Public service</div>
+          <h2 className="mx-auto mt-4 max-w-4xl font-serif text-4xl leading-tight md:text-5xl">Need assistance, or know something the record is missing?</h2>
+          <div className="mt-7 flex flex-wrap justify-center gap-3">
+            <Link to="/get-help" className="signal-button">Get Help</Link>
+            <Link to="/community-input" className="signal-button-secondary">Contribute context</Link>
+            <Link to="/search" className="signal-button-secondary">Search Bay Evidence</Link>
           </div>
         </div>
       </section>
@@ -137,5 +223,11 @@ function HomePage() {
 }
 
 function Metric({ label, value, note }: { label: string; value: string; note: string }) {
-  return <div className="p-4"><div className="small-caps text-xs text-muted-foreground">{label}</div><div className="metric-figure mt-1 text-4xl">{value}</div><div className="mt-1 text-xs text-muted-foreground">{note}</div></div>;
+  return (
+    <div>
+      <div className="small-caps text-xs">{label}</div>
+      <div className="metric-figure mt-1 text-4xl">{value}</div>
+      <div className="mt-1 text-xs text-muted-foreground">{note}</div>
+    </div>
+  );
 }
