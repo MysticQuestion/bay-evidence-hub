@@ -35,10 +35,10 @@ export const Route = createFileRoute("/sources")({
   validateSearch: zodValidator(searchSchema),
   head: () => ({
     meta: [
-      { title: "Sources · BAHEC" },
-      { name: "description", content: "Searchable index of reports, audits, datasets, and journalism on Bay Area homelessness — filter by county, topic, medium, publisher, source class, access, tier, and year." },
-      { property: "og:title", content: "Sources · BAHEC" },
-      { property: "og:description", content: "Every report, audit, dataset, and article indexed by BAHEC — filter and search." },
+      { title: "Sources index · Bay Evidence" },
+      { name: "description", content: "Legacy compact sources index — filter by county, topic, medium, publisher, source class, access, tier, and year. See /library for the dense editorial ledger." },
+      { property: "og:title", content: "Sources index · Bay Evidence" },
+      { property: "og:description", content: "Every report, audit, dataset, and article indexed by Bay Evidence." },
     ],
   }),
   component: SourcesPage,
