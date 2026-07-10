@@ -1,4 +1,5 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useNavigate } from "@tanstack/react-router";
+import { useEffect } from "react";
 
 const PRIMARY_NAV = [
   { to: "/questions", label: "Questions" },
@@ -49,6 +50,32 @@ const PARTNER_SITES = [
   },
 ] as const;
 
+function SearchShortcut() {
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      const target = event.target as HTMLElement | null;
+      const typing = target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement || target instanceof HTMLSelectElement || target?.isContentEditable;
+      const commandK = (event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k";
+      const slash = event.key === "/" && !event.metaKey && !event.ctrlKey && !event.altKey;
+
+      if (typing || (!commandK && !slash)) return;
+      event.preventDefault();
+      void navigate({ to: "/search" });
+    }
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [navigate]);
+
+  return (
+    <Link to="/search" className="inline-flex items-center gap-2 font-semibold text-paper hover:text-brick-soft">
+      Search <kbd className="border border-paper/30 px-1.5 py-0.5 font-mono text-[9px] font-normal text-paper/65">/</kbd>
+    </Link>
+  );
+}
+
 export function SiteHeader() {
   return (
     <header className="rule-bottom bg-background/95 backdrop-blur-sm">
@@ -59,6 +86,7 @@ export function SiteHeader() {
             <span className="hidden sm:inline">127 historical records · integrity protected</span>
           </div>
           <nav aria-label="Public utility" className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <SearchShortcut />
             <Link to="/community-input" className="font-semibold text-paper hover:text-brick-soft">Contribute context</Link>
             <Link to="/get-help" className="border border-paper/45 px-3 py-1 font-semibold text-paper hover:border-paper hover:bg-paper hover:text-ink">Get Help</Link>
           </nav>
@@ -77,14 +105,14 @@ export function SiteHeader() {
             </span>
           </Link>
           <nav aria-label="Primary" className="flex flex-wrap gap-x-5 gap-y-3 text-sm">
-            {PRIMARY_NAV.map((n) => (
+            {PRIMARY_NAV.map((navItem) => (
               <Link
-                key={n.to}
-                to={n.to}
+                key={navItem.to}
+                to={navItem.to}
                 className="border-b border-transparent pb-1 text-muted-foreground hover:border-brick hover:text-brick focus-visible:outline-none"
                 activeProps={{ className: "border-brick text-brick font-semibold" }}
               >
-                {n.label}
+                {navItem.label}
               </Link>
             ))}
           </nav>
@@ -95,14 +123,14 @@ export function SiteHeader() {
         <div className="mx-auto max-w-7xl px-6 py-2">
           <nav aria-label="Research index" className="flex gap-x-4 gap-y-2 overflow-x-auto whitespace-nowrap pb-1 text-xs [scrollbar-width:thin]">
             <span className="sticky left-0 z-10 bg-muted/95 pr-3 font-mono text-[10px] font-semibold uppercase tracking-wide text-brick">Research index</span>
-            {RESEARCH_NAV.map((n) => (
+            {RESEARCH_NAV.map((navItem) => (
               <Link
-                key={n.to}
-                to={n.to}
+                key={navItem.to}
+                to={navItem.to}
                 className="text-muted-foreground hover:text-brick focus-visible:outline-none"
                 activeProps={{ className: "text-brick font-semibold" }}
               >
-                {n.label}
+                {navItem.label}
               </Link>
             ))}
           </nav>
@@ -129,6 +157,7 @@ export function SiteFooter() {
           <div>
             <div className="small-caps mb-3 text-xs text-brick-soft">Public access</div>
             <ul className="space-y-3">
+              <li><Link to="/search" className="font-semibold text-paper hover:text-brick-soft">Search Bay Evidence →</Link><div className="mt-1 text-xs">Search records, places, collections, unknowns, claims, and help resources.</div></li>
               <li><Link to="/get-help" className="font-semibold text-paper hover:text-brick-soft">Get Help →</Link><div className="mt-1 text-xs">Verified and clearly dated starting points for direct assistance.</div></li>
               <li><Link to="/community-input" className="font-semibold text-paper hover:text-brick-soft">Contribute Context →</Link><div className="mt-1 text-xs">Suggest sources, report changes, or identify evidence gaps.</div></li>
             </ul>
@@ -147,17 +176,17 @@ export function SiteFooter() {
           <div>
             <div className="small-caps mb-3 text-xs text-brick-soft">Related public systems</div>
             <ul className="space-y-3">
-              {PARTNER_SITES.map((p) => (
-                <li key={p.href}>
+              {PARTNER_SITES.map((partner) => (
+                <li key={partner.href}>
                   <a
-                    href={p.href}
+                    href={partner.href}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="font-semibold text-paper hover:text-brick-soft"
                   >
-                    {p.name} ↗
+                    {partner.name} ↗
                   </a>
-                  <div className="mt-1 text-xs">{p.role}</div>
+                  <div className="mt-1 text-xs">{partner.role}</div>
                 </li>
               ))}
             </ul>
