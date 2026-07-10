@@ -1,21 +1,20 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { SOURCES, COUNTIES, TOPIC_LABEL } from "@/lib/sources";
+import { SOURCES, COUNTIES, TOPIC_LABEL, type Source } from "@/lib/sources";
 import { SectionHeading } from "@/components/editorial";
 import { Cite, SourcesList } from "@/components/cite";
 import { EvidenceBadge, EvidenceBadgeExplicit } from "@/components/evidence-badge";
 import { pitRegionalTotal, PIT_YEARS } from "@/lib/data/pit-counts";
 import { RHNA_REGIONAL } from "@/lib/data/rhna";
 import { HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
-import { PROGRAMS } from "@/lib/data/program-profiles";
 import { FEATURED_INVESTIGATIONS } from "@/lib/data/featured-investigations";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Bay Area Homelessness Evidence Center" },
-      { name: "description", content: "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism." },
-      { property: "og:title", content: "Bay Area Homelessness Evidence Center" },
-      { property: "og:description", content: "Research infrastructure for understanding homelessness across the nine-county Bay Area, 2016–present. Verified sources, audits, peer-reviewed research, and accountability journalism." },
+      { title: "Bay Evidence — Housing · Displacement · Public Systems · Evidence" },
+      { name: "description", content: "Public research observatory for housing, displacement, public systems, and evidence across the nine-county Bay Area, 2016–present. 127-record audited source ledger. A program of the Citizens Transparency Institute." },
+      { property: "og:title", content: "Bay Evidence" },
+      { property: "og:description", content: "Public research observatory for housing, displacement, public systems, and evidence — nine-county Bay Area, 2016–present." },
     ],
   }),
   component: HomePage,
@@ -31,8 +30,12 @@ function HomePage() {
     ((RHNA_REGIONAL.allocated - RHNA_REGIONAL.permitted) / RHNA_REGIONAL.allocated) *
     100
   ).toFixed(0);
+
+  const totalRecords = SOURCES.length;
+  const audits = SOURCES.filter((s: Source) => s.medium === "audit" || s.medium === "grand-jury").length;
+  const peerReviewed = SOURCES.filter((s: Source) => s.medium === "peer-reviewed").length;
   const news = [...SOURCES]
-    .filter((s) => s.medium === "news")
+    .filter((s: Source) => s.medium === "news")
     .sort((a, b) => b.year - a.year)
     .slice(0, 6);
 
@@ -42,15 +45,22 @@ function HomePage() {
       <section className="rule-bottom">
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
           <div className="small-caps mb-4 text-xs text-brick">
-            Bay Area · nine counties · 2016–present
+            Bay Evidence · a program of the Citizens Transparency Institute
           </div>
           <h1 className="max-w-4xl font-serif text-4xl leading-[1.05] tracking-tight text-foreground md:text-5xl">
-            Homelessness data, programs, and reporting for the Bay Area.
+            Housing. Displacement. Public systems. Evidence.
           </h1>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            Every number on this site links to the government dashboard, audit,
-            or news article it came from.
+          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted-foreground">
+            A public research observatory for the nine-county Bay Area,
+            2016–present. Every number on this site links to the government
+            dashboard, audit, peer-reviewed study, or newsroom investigation
+            it came from.
           </p>
+          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            <Link to="/corpus" className="font-semibold text-brick hover:underline">Read the research corpus →</Link>
+            <Link to="/library" className="text-muted-foreground hover:text-brick">Open the evidence library →</Link>
+            <Link to="/counties" className="text-muted-foreground hover:text-brick">Browse the nine county rooms →</Link>
+          </div>
         </div>
       </section>
 
@@ -84,61 +94,45 @@ function HomePage() {
         </div>
       </section>
 
-      {/* Data pages */}
-      <section>
-        <div className="mx-auto max-w-7xl px-6 py-14">
-          <SectionHeading eyebrow="Data" title="Start with the numbers" />
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            <DataCard to="/counts" label="Counts" description="Point-in-Time counts for each of the nine counties, 2017–2024, with a toggleable line chart." />
-            <DataCard to="/housing-gap" label="Housing gap" description="RHNA allocation vs permits issued, 6th cycle (2023–2031)." />
-            <DataCard to="/spending" label="Spending" description="HHAP rounds, Homekey rounds, and county budgets with outcomes where published." />
-            <DataCard to="/sweeps" label="Sweeps" description="Dated log of major SF, Oakland, and San Jose encampment resolutions." />
-            <DataCard to="/oak-311" label="311 live · Oakland" description="Live and recent Oakland OAK 311 encampment-related reports, pulled from the SeeClickFix API." />
-          </div>
+      {/* Corpus size + intake */}
+      <section className="rule-bottom">
+        <div className="mx-auto max-w-7xl px-6 py-10 grid gap-4 sm:grid-cols-3">
+          <MiniStat label="Audited records" value={totalRecords.toString()} sub="in the historical ledger" />
+          <MiniStat label="Government audits & grand-jury" value={audits.toString()} sub="oversight artifacts indexed" />
+          <MiniStat label="Peer-reviewed research" value={peerReviewed.toString()} sub="Tier-A university studies" />
         </div>
       </section>
 
-      {/* Programs */}
-      <section className="rule-top bg-muted/30">
+      {/* Orientation — the mandated mega-index */}
+      <section>
         <div className="mx-auto max-w-7xl px-6 py-14">
-          <SectionHeading
-            eyebrow="Programs"
-            title="Highlighted programs"
-            action={
-              <Link to="/programs" className="text-sm font-semibold text-brick hover:underline">
-                All programs →
-              </Link>
-            }
-          />
-          <div className="grid gap-4 md:grid-cols-2">
-            {PROGRAMS.map((p) => (
-              <Link
-                key={p.slug}
-                to="/programs/$slug"
-                params={{ slug: p.slug }}
-                className="catalog-card hover:catalog-card-hover"
-              >
-                <div className="small-caps text-xs text-brick">{p.jurisdiction}</div>
-                <h3 className="mt-1 font-serif text-xl">{p.name}</h3>
-                <p className="mt-2 text-sm text-foreground/80">{p.summary}</p>
-                <div className="mt-3 text-xs text-muted-foreground">
-                  {p.coverage.length} articles · {p.primaryDocs.length} primary documents
-                </div>
-              </Link>
-            ))}
+          <SectionHeading eyebrow="Orient yourself" title="Start anywhere" />
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            <OrientCard to="/latest-intake" label="Latest evidence" description="Automated daily discovery queue — PENDING_REVIEW candidates, never auto-published." />
+            <OrientCard to="/corpus" label="Research corpus" description="The long-form canonical reading of the audited literature, 2016 – July 7 2026." />
+            <OrientCard to="/library" label="Evidence library" description={`Master audited ledger — search and filter every one of the ${totalRecords} records.`} />
+            <OrientCard to="/counties" label="Nine county data rooms" description="Alameda, Contra Costa, Marin, Napa, SF, San Mateo, Santa Clara, Solano, Sonoma." />
+            <OrientCard to="/collections" label="Collections" description="Twelve specialized research collections organized by substantive question." />
+            <OrientCard to="/spending" label="Money & contracts" description="HHAP rounds, Homekey rounds, audits, and where outcomes are missing." />
+            <OrientCard to="/counts" label="Counts & methods" description="PIT counts by county with methodology notes and the primary PIT warning." />
+            <OrientCard to="/timeline" label="Timeline" description="2016 – 2026 chronology — research, policy, audits, journalism, documentary." />
+            <OrientCard to="/journalism" label="Journalism" description="Chronological journalism canon, grouped by year." />
+            <OrientCard to="/watch-listen" label="Watch & Listen" description="Documentary, video, audio, radio, and first-person reporting." />
+            <OrientCard to="/methodology" label="Methodology" description="Evidence hierarchy, PIT/HIC/HMIS, cross-sectional vs longitudinal, audit-status policy." />
+            <OrientCard to="/corrections" label="Corrections" description="Grants Pass, Prop C, CASPEH duration bias, PIT cycles, tent-count fallacy." />
           </div>
         </div>
       </section>
 
       {/* Recent reporting */}
-      <section>
+      <section className="rule-top bg-muted/30">
         <div className="mx-auto max-w-7xl px-6 py-14">
           <SectionHeading
             eyebrow="Recent reporting"
-            title="Indexed news coverage"
+            title="Latest indexed news"
             action={
-              <Link to="/sources" search={{ q: "", county: "", topic: "", medium: "news", year: "", cls: "", publisher: "", access: "", tier: "", sort: "newest" }} className="text-sm font-semibold text-brick hover:underline">
-                All indexed news →
+              <Link to="/journalism" className="text-sm font-semibold text-brick hover:underline">
+                Full journalism canon →
               </Link>
             }
           />
@@ -168,20 +162,16 @@ function HomePage() {
       {/* Featured investigations */}
       <section className="rule-top" aria-labelledby="featured-investigations-heading">
         <div className="mx-auto max-w-7xl px-6 py-14">
-          <SectionHeading
-            eyebrow="Featured investigations"
-            title="What to read first"
-          />
+          <SectionHeading eyebrow="Featured investigations" title="What to read first" />
           <p id="featured-investigations-desc" className="mb-6 max-w-2xl text-sm text-muted-foreground">
             A curated set of primary documents that most other reporting builds on.
             Each entry links to the original and to the collection where it lives
             alongside related evidence.
           </p>
-          {/* Visually-hidden heading target for aria-labelledby */}
           <h2 id="featured-investigations-heading" className="sr-only">Featured investigations</h2>
           <ol className="grid gap-4 md:grid-cols-2" aria-describedby="featured-investigations-desc">
             {FEATURED_INVESTIGATIONS.map((f, i) => {
-              const s = SOURCES.find((x) => x.id === f.sourceId);
+              const s = SOURCES.find((x: Source) => x.id === f.sourceId);
               if (!s) return null;
               const titleId = `featured-${f.sourceId}-title`;
               const whyId = `featured-${f.sourceId}-why`;
@@ -192,16 +182,9 @@ function HomePage() {
                     <span aria-hidden="true" className="font-mono text-brick">
                       {String(i + 1).padStart(2, "0")}
                     </span>
-                    <span className="sr-only">Item {i + 1} of {FEATURED_INVESTIGATIONS.length}.</span>
-                    <span className="font-mono">
-                      <span className="sr-only">Published </span>
-                      {s.year}
-                    </span>
+                    <span className="font-mono">{s.year}</span>
                     <span aria-hidden="true">·</span>
-                    <span className="uppercase tracking-wider">
-                      <span className="sr-only">Publisher: </span>
-                      {s.publisher}
-                    </span>
+                    <span className="uppercase tracking-wider">{s.publisher}</span>
                   </div>
                   <h3 id={titleId} className="mt-2 font-serif text-lg leading-snug text-foreground">
                     {s.title}
@@ -219,7 +202,7 @@ function HomePage() {
                       rel="noopener noreferrer"
                       aria-labelledby={`${titleId} open-source-suffix-${f.sourceId}`}
                       aria-describedby={whyId}
-                      className="inline-flex items-center gap-1 rounded-sm font-semibold text-brick hover:underline focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+                      className="inline-flex items-center gap-1 rounded-sm font-semibold text-brick hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
                     >
                       Open source
                       <span aria-hidden="true">↗</span>
@@ -228,20 +211,12 @@ function HomePage() {
                       </span>
                     </a>
                     <Link
-                      to="/sources"
-                      search={{ q: "", county: "", topic: f.collection, medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "newest" }}
-                      aria-label={`Browse the ${collectionLabel} collection, related to ${s.title}`}
-                      className="rounded-sm text-muted-foreground hover:text-brick focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+                      to="/collections/$slug"
+                      params={{ slug: f.collection }}
+                      aria-label={`Open the ${collectionLabel} collection`}
+                      className="rounded-sm text-muted-foreground hover:text-brick focus:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
                     >
                       Collection: {collectionLabel} <span aria-hidden="true">→</span>
-                    </Link>
-                    <Link
-                      to="/sources"
-                      search={{ q: s.title, county: "", topic: "", medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "relevance" }}
-                      aria-label={`Open library record for ${s.title}`}
-                      className="ml-auto rounded-sm text-muted-foreground hover:text-brick focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-                    >
-                      Library record <span aria-hidden="true">→</span>
                     </Link>
                   </div>
                 </li>
@@ -251,23 +226,23 @@ function HomePage() {
         </div>
       </section>
 
-
-      {/* Nine-county navigator */}
+      {/* County navigator */}
       <section className="rule-top bg-muted/30">
         <div className="mx-auto max-w-7xl px-6 py-14">
-          <SectionHeading eyebrow="Jurisdictions" title="Browse by county" />
+          <SectionHeading eyebrow="Jurisdictions" title="Nine county data rooms" />
           <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
             {COUNTIES.map((c) => {
-              const count = SOURCES.filter((s) => s.jurisdictions.includes(c)).length;
+              const count = SOURCES.filter((s: Source) => s.jurisdictions.includes(c)).length;
+              const slug = c.toLowerCase().replace(/\s+/g, "-");
               return (
                 <Link
                   key={c}
-                  to="/sources"
-                  search={{ q: "", county: c, topic: "", medium: "", year: "", cls: "", publisher: "", access: "", tier: "", sort: "newest" }}
+                  to="/counties/$slug"
+                  params={{ slug }}
                   className="catalog-card hover:catalog-card-hover flex items-baseline justify-between"
                 >
                   <span className="font-serif text-lg text-foreground">{c}</span>
-                  <span className="font-mono text-xs text-muted-foreground">{count} sources</span>
+                  <span className="font-mono text-xs text-muted-foreground">{count} records</span>
                 </Link>
               );
             })}
@@ -304,7 +279,37 @@ function Stat({ label, value, sub, cite }: { label: string; value: string; sub?:
   );
 }
 
-function DataCard({ to, label, description }: { to: "/counts" | "/housing-gap" | "/spending" | "/sweeps" | "/oak-311"; label: string; description: string }) {
+function MiniStat({ label, value, sub }: { label: string; value: string; sub?: string }) {
+  return (
+    <div className="catalog-card">
+      <div className="eyebrow">{label}</div>
+      <div className="mt-2 metric-figure text-2xl text-foreground">{value}</div>
+      {sub && <div className="mt-1 text-xs text-muted-foreground">{sub}</div>}
+    </div>
+  );
+}
+
+function OrientCard({
+  to,
+  label,
+  description,
+}: {
+  to:
+    | "/latest-intake"
+    | "/corpus"
+    | "/library"
+    | "/counties"
+    | "/collections"
+    | "/spending"
+    | "/counts"
+    | "/timeline"
+    | "/journalism"
+    | "/watch-listen"
+    | "/methodology"
+    | "/corrections";
+  label: string;
+  description: string;
+}) {
   return (
     <Link to={to} className="catalog-card hover:catalog-card-hover block">
       <div className="small-caps text-xs text-brick">{label}</div>
