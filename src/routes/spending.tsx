@@ -4,6 +4,7 @@ import { PageHeader } from "@/components/editorial";
 import { Cite, SourcesList } from "@/components/cite";
 import { SPEND_ROWS, SPEND_TOTAL, HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
 import { pitLatestByCounty } from "@/lib/data/pit-counts";
+import { EvidenceBadgeExplicit } from "@/components/evidence-badge";
 
 export const Route = createFileRoute("/spending")({
   head: () => ({
@@ -48,6 +49,10 @@ function SpendingPage() {
           <Stat label="State $ awarded (HHAP + Homekey, Bay Area)" value={usd(HHAP_HOMEKEY_TOTAL)} cite={[1, 2]} />
           <Stat label="Programs tracked here" value={SPEND_ROWS.length.toString()} cite={0} />
           <Stat label="Combined tracked $" value={usd(SPEND_TOTAL)} cite={[1, 2, 3]} />
+          <div className="sm:col-span-3 flex items-center gap-2 text-[11px] text-muted-foreground">
+            <EvidenceBadgeExplicit tier="A" freshness="HISTORICAL" quality="PARTIALLY_SUBSTANTIATED" />
+            <span>Allocation records from state agency award announcements and county adopted budgets · outcomes figures are self-reported</span>
+          </div>
         </section>
 
         <section>

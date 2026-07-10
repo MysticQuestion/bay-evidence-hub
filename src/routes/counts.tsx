@@ -22,6 +22,7 @@ import {
   pitLatestByCounty,
   pitRegionalTotal,
 } from "@/lib/data/pit-counts";
+import { EvidenceBadgeExplicit } from "@/components/evidence-badge";
 
 export const Route = createFileRoute("/counts")({
   head: () => ({
@@ -89,6 +90,10 @@ function CountsPage() {
             value={`${((regionalLatest.unsheltered / regionalLatest.total) * 100).toFixed(0)}%`}
             cite={1}
           />
+          <div className="sm:col-span-3 flex items-center gap-2 text-[11px] text-muted-foreground">
+            <EvidenceBadgeExplicit tier="A" freshness="HISTORICAL" quality="VERIFIED" />
+            <span>Source: HUD CoC PIT/HIC · reference year {latestYear} · annual official count</span>
+          </div>
         </section>
 
         {/* Line chart */}

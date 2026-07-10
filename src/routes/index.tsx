@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { CORPUS_RECORDS, CORPUS_RECORD_COUNT, corpusIntegrity } from "@/lib/corpus-ledger";
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
+import { TierPill } from "@/components/evidence-badge";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -123,7 +124,10 @@ function HomePage() {
           <div className="mt-7 divide-y divide-border border-y border-border">
             {latest.map((record) => (
               <article key={record.legacyId} className="grid gap-4 py-5 md:grid-cols-[8rem_1fr_14rem_9rem]">
-                <div className="font-mono text-xs text-brick">Tier {record.tier} · ID {record.legacyId}</div>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <TierPill tier={record.tier} />
+                  <span className="font-mono text-[10px] text-muted-foreground">ID {record.legacyId}</span>
+                </div>
                 <a href={record.url} target="_blank" rel="noopener noreferrer" className="font-serif text-lg leading-snug hover:text-brick hover:underline">{record.title} ↗</a>
                 <div className="text-sm text-muted-foreground">{record.publisher}</div>
                 <div className="font-mono text-[10px] text-muted-foreground">{record.auditStatus}</div>
