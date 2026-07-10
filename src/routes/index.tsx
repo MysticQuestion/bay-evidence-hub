@@ -7,6 +7,7 @@ import { pitRegionalTotal, PIT_YEARS } from "@/lib/data/pit-counts";
 import { RHNA_REGIONAL } from "@/lib/data/rhna";
 import { HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
 import { FEATURED_INVESTIGATIONS } from "@/lib/data/featured-investigations";
+import { QUESTION_PATHS } from "@/lib/data/questions";
 
 export const Route = createFileRoute("/")({
   head: () => ({
