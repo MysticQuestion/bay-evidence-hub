@@ -13,6 +13,7 @@ const PRIMARY_NAV = [
 
 const RESEARCH_NAV = [
   { to: "/corpus", label: "Research Corpus" },
+  { to: "/reports", label: "Research Reports" },
   { to: "/collections", label: "Collections" },
   { to: "/research-domains", label: "Research Universe" },
   { to: "/dashboards", label: "Dashboards" },
@@ -144,6 +145,7 @@ export function SiteFooter() {
           <div>
             <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Public Access</div>
             <ul className="space-y-3">
+              <li><Link to="/reports" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Research Reports →</Link></li>
               <li><Link to="/get-help" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Get Help →</Link></li>
               <li><Link to="/contribute" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Community Input →</Link></li>
               <li><Link to="/methodology" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Methodology →</Link></li>
