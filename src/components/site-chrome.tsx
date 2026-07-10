@@ -1,13 +1,13 @@
 import { Link } from "@tanstack/react-router";
 
 const NAV = [
+  { to: "/library", label: "Evidence Library" },
   { to: "/counts", label: "Counts" },
   { to: "/housing-gap", label: "Housing gap" },
-  { to: "/spending", label: "Spending" },
+  { to: "/spending", label: "Follow the money" },
   { to: "/sweeps", label: "Sweeps" },
   { to: "/oak-311", label: "311 live" },
   { to: "/programs", label: "Programs" },
-  { to: "/sources", label: "Sources" },
   { to: "/journalism", label: "Journalism" },
   { to: "/watch-listen", label: "Watch & Listen" },
   { to: "/timeline", label: "Timeline" },
@@ -23,7 +23,7 @@ const PARTNER_SITES = [
   {
     href: "https://www.oaklandca.gov/services/oak-311",
     name: "OAK 311",
-    role: "City of Oakland service-request system — file an encampment report.",
+    role: "City of Oakland service-request system.",
   },
 ] as const;
 
@@ -31,11 +31,14 @@ export function SiteHeader() {
   return (
     <header className="rule-bottom bg-background">
       <div className="mx-auto max-w-7xl px-6 py-5">
-        <div className="flex flex-col gap-4 md:flex-row md:items-baseline md:justify-between">
-          <Link to="/" className="group flex items-baseline gap-3">
-            <span className="small-caps text-xs text-brick">BAHEC</span>
+        <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+          <Link to="/" className="group flex max-w-xl flex-col gap-1">
+            <span className="small-caps text-xs text-brick">Bay Evidence</span>
             <span className="font-serif text-lg leading-tight text-foreground">
-              Bay Area Homelessness Evidence Center
+              Housing · Displacement · Public Systems · Evidence
+            </span>
+            <span className="text-xs text-muted-foreground">
+              A program of the Citizens Transparency Institute
             </span>
           </Link>
           <nav aria-label="Primary" className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
@@ -43,7 +46,7 @@ export function SiteHeader() {
               <Link
                 key={n.to}
                 to={n.to}
-                className="text-muted-foreground hover:text-brick"
+                className="text-muted-foreground hover:text-brick focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
                 activeProps={{ className: "text-brick font-semibold" }}
               >
                 {n.label}
@@ -62,11 +65,13 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-6 py-10 text-sm text-muted-foreground">
         <div className="grid gap-8 md:grid-cols-3">
           <div>
-            <div className="small-caps mb-2 text-xs text-brick">BAHEC</div>
+            <div className="small-caps mb-2 text-xs text-brick">Bay Evidence</div>
             <p className="max-w-sm">
-              Homelessness data, programs, and reporting for the nine Bay Area
-              counties, 2016–present. Every claim on this site links to its
-              primary source.
+              A regional evidence observatory for housing instability, homelessness,
+              displacement, and public systems across the nine-county Bay Area.
+            </p>
+            <p className="mt-2 text-xs">
+              A program of the Citizens Transparency Institute.
             </p>
           </div>
           <div>
@@ -77,7 +82,7 @@ export function SiteFooter() {
             </p>
           </div>
           <div>
-            <div className="small-caps mb-2 text-xs text-brick">Partner sites</div>
+            <div className="small-caps mb-2 text-xs text-brick">Related public systems</div>
             <ul className="space-y-2">
               {PARTNER_SITES.map((p) => (
                 <li key={p.href}>
@@ -85,7 +90,7 @@ export function SiteFooter() {
                     href={p.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-semibold text-brick hover:underline"
+                    className="font-semibold text-brick hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
                   >
                     {p.name} ↗
                   </a>
@@ -96,7 +101,7 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="rule-top mt-8 pt-4 text-xs">
-          © {new Date().getFullYear()} Bay Area Homelessness Evidence Center.
+          © {new Date().getFullYear()} Bay Evidence · Citizens Transparency Institute.
         </div>
       </div>
     </footer>
