@@ -52,16 +52,43 @@ export function parseCorpusLedger(markdown: string): CorpusRecord[] {
   return records.sort((a, b) => a.legacyId - b.legacyId);
 }
 
-/**
- * Full internal ledger, including records whose destinations need review.
- * Public pages should normally use PUBLIC_CORPUS_RECORDS instead.
- */
+function normalizedDestination(url: string) {
+  try {
+    const parsed = new URL(url);
+    parsed.hash = "";
+    parsed.search = "";
+    parsed.pathname = parsed.pathname.replace(/\/+$/, "") || "/";
+    return parsed.toString().toLowerCase();
+  } catch {
+    return url.trim().toLowerCase().replace(/[?#].*$/, "").replace(/\/+$/, "");
+  }
+}
+
+function deduplicateByDestination(records: CorpusRecord[]) {
+  const seen = new Set<string>();
+  const unique: CorpusRecord[] = [];
+
+  for (const record of records) {
+    const key = normalizedDestination(record.url);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    unique.push(record);
+  }
+
+  return unique;
+}
+
+/** Full internal ledger, including records whose destinations need review. */
 export const CORPUS_RECORDS = parseCorpusLedger(ledgerMarkdown);
 export const CORPUS_RECORD_COUNT = CORPUS_RECORDS.length;
 
-/** Reader-facing corpus: only records whose destination was verified as live. */
-export const PUBLIC_CORPUS_RECORDS = CORPUS_RECORDS.filter(
-  (record) => record.auditStatus === "live",
+/**
+ * Reader-facing source set: only live destinations, with identical destinations
+ * collapsed to one work so the same publication cannot appear twice merely
+ * because it entered the ledger through more than one record.
+ */
+export const PUBLIC_CORPUS_RECORDS = deduplicateByDestination(
+  CORPUS_RECORDS.filter((record) => record.auditStatus === "live"),
 );
 export const PUBLIC_CORPUS_RECORD_COUNT = PUBLIC_CORPUS_RECORDS.length;
 
