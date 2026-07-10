@@ -196,7 +196,7 @@
   border-color: color-mix(in oklab, var(--freshness-current) 40%, var(--rule));
   background: color-mix(in oklab, var(--freshness-current) 6%, var(--card));
 }
-@utility freshness-due_soon {
+@utility freshness-due-soon {
   color: var(--freshness-due);
   border-color: color-mix(in oklab, var(--freshness-due) 40%, var(--rule));
   background: color-mix(in oklab, var(--freshness-due) 6%, var(--card));
@@ -216,7 +216,7 @@
   border-color: var(--rule);
   background: var(--muted);
 }
-@utility freshness-unknown_cadence {
+@utility freshness-unknown-cadence {
   color: var(--freshness-unknown);
   border-color: var(--rule);
   background: var(--muted);
@@ -228,7 +228,7 @@
   border-color: color-mix(in oklab, var(--quality-verified) 40%, var(--rule));
   background: color-mix(in oklab, var(--quality-verified) 6%, var(--card));
 }
-@utility quality-partially_substantiated {
+@utility quality-partially-substantiated {
   color: var(--quality-partial);
   border-color: color-mix(in oklab, var(--quality-partial) 40%, var(--rule));
   background: color-mix(in oklab, var(--quality-partial) 6%, var(--card));
@@ -248,7 +248,7 @@
   border-color: color-mix(in oklab, var(--quality-retracted) 50%, var(--rule));
   background: color-mix(in oklab, var(--quality-retracted) 8%, var(--card));
 }
-@utility quality-pending_review {
+@utility quality-pending-review {
   color: var(--quality-pending);
   border-color: var(--rule);
   background: var(--muted);
