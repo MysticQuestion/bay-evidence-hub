@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SOURCES, COUNTIES, TOPIC_LABEL } from "@/lib/sources";
 import { SectionHeading } from "@/components/editorial";
 import { Cite, SourcesList } from "@/components/cite";
+import { EvidenceBadge, EvidenceBadgeExplicit } from "@/components/evidence-badge";
 import { pitRegionalTotal, PIT_YEARS } from "@/lib/data/pit-counts";
 import { RHNA_REGIONAL } from "@/lib/data/rhna";
 import { HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
