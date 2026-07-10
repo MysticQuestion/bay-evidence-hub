@@ -52,8 +52,18 @@ export function parseCorpusLedger(markdown: string): CorpusRecord[] {
   return records.sort((a, b) => a.legacyId - b.legacyId);
 }
 
+/**
+ * Full internal ledger, including records whose destinations need review.
+ * Public pages should normally use PUBLIC_CORPUS_RECORDS instead.
+ */
 export const CORPUS_RECORDS = parseCorpusLedger(ledgerMarkdown);
 export const CORPUS_RECORD_COUNT = CORPUS_RECORDS.length;
+
+/** Reader-facing corpus: only records whose destination was verified as live. */
+export const PUBLIC_CORPUS_RECORDS = CORPUS_RECORDS.filter(
+  (record) => record.auditStatus === "live",
+);
+export const PUBLIC_CORPUS_RECORD_COUNT = PUBLIC_CORPUS_RECORDS.length;
 
 export function corpusIntegrity() {
   const ids = CORPUS_RECORDS.map((record) => record.legacyId);
