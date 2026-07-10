@@ -76,6 +76,58 @@ export interface Source {
   annotation: string;
   whyItMatters?: string;
   bestUsedFor?: string;
+
+  // ------------------------------------------------------------------
+  // Evidence / freshness governance (DATA_GOVERNANCE.md §1–3).
+  // All optional through the 2027-01-01 cutover; see
+  // scripts/validate-evidence-schema.mjs and DESIGN_CONSTITUTION.md.
+  // ------------------------------------------------------------------
+  /** ID linking to data/source-registry.json (fills in gaps). */
+  registryId?: string;
+  /** ISO date the source was published. */
+  publishedAt?: string;
+  /** ISO date BAHEC last retrieved the source. */
+  retrievedAt?: string;
+  /** ISO date a human last reviewed this record. */
+  lastReviewedAt?: string;
+  /** Time window the underlying data describes. */
+  referencePeriod?: { start: string; end: string };
+  /** Expected publication cadence. */
+  expectedCadence?:
+    | "daily"
+    | "weekly"
+    | "monthly"
+    | "quarterly"
+    | "annual"
+    | "biennial"
+    | "event-driven"
+    | "irregular";
+  /** Explicit freshness override (else derived from publishedAt + cadence). */
+  freshness?:
+    | "CURRENT"
+    | "DUE_SOON"
+    | "OVERDUE"
+    | "SUPERSEDED"
+    | "HISTORICAL"
+    | "UNKNOWN_CADENCE";
+  /** Evidence quality state. */
+  quality?:
+    | "VERIFIED"
+    | "PARTIALLY_SUBSTANTIATED"
+    | "CONTESTED"
+    | "INCOMPLETE"
+    | "RETRACTED"
+    | "PENDING_REVIEW";
+  /** Free-text methodology notes / version. */
+  methodologyNote?: string;
+  /** Known limitations that must be preserved downstream. */
+  limitations?: string;
+  /** Record IDs this source supersedes. */
+  supersedes?: string[];
+  /** Record ID that supersedes this one, if any. */
+  supersededBy?: string;
+  /** Intentionally retained for longitudinal analysis. */
+  isHistorical?: boolean;
 }
 
 export const TOPIC_LABEL: Record<Topic, string> = {
