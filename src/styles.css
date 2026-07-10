@@ -263,3 +263,26 @@
   }
 }
 
+/* Form input base style used in community input, contribute, and other forms. */
+@utility form-input {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--color-border);
+  background: var(--color-background);
+  color: var(--color-foreground);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  font-family: var(--font-sans);
+  border-radius: var(--radius-sm);
+  transition: border-color 100ms ease;
+  &:focus {
+    outline: 2px solid var(--color-brick);
+    outline-offset: 1px;
+    border-color: var(--color-brick);
+  }
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
