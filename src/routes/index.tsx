@@ -332,12 +332,20 @@ function OrientCard({
     | "/counties"
     | "/collections"
     | "/spending"
+    | "/money"
     | "/counts"
     | "/timeline"
     | "/journalism"
     | "/watch-listen"
     | "/methodology"
-    | "/corrections";
+    | "/corrections"
+    | "/data"
+    | "/documents"
+    | "/entities"
+    | "/claims-evidence"
+    | "/unknowns"
+    | "/changes"
+    | "/editorial";
   label: string;
   description: string;
 }) {
