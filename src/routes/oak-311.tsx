@@ -12,6 +12,7 @@ import {
   openedSince,
   type Oak311Status,
 } from "@/lib/data/oak311";
+import { EvidenceBadgeExplicit } from "@/components/evidence-badge";
 
 const oak311QueryOptions = queryOptions({
   queryKey: ["oak311", "encampments"],
@@ -101,6 +102,10 @@ function Oak311Page() {
             value={reports.length.toLocaleString()}
             sub={`fetched ${fetchedAt.toLocaleString()}`}
           />
+          <div className="sm:col-span-2 lg:col-span-4 flex items-center gap-2 text-[11px] text-muted-foreground">
+            <EvidenceBadgeExplicit tier="B" freshness="CURRENT" quality="PARTIALLY_SUBSTANTIATED" />
+            <span>Live Oakland OAK 311 via SeeClickFix public API · 311 reports are self-filed; encampment classification is reporter-assigned, not field-verified</span>
+          </div>
         </section>
 
         <section>

@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { PageHeader } from "@/components/editorial";
 import { CORPUS_RECORDS } from "@/lib/corpus-ledger";
+import { TierPill } from "@/components/evidence-badge";
 
 export const Route = createFileRoute("/journalism")({
   head: () => ({
@@ -51,7 +52,10 @@ function JournalismPage() {
                     <article key={record.legacyId} className="grid gap-3 py-5 lg:grid-cols-[1fr_14rem_10rem]">
                       <div>
                         <a href={record.url} target="_blank" rel="noopener noreferrer" className="font-serif text-xl leading-snug hover:text-brick hover:underline">{record.title} ↗</a>
-                        <div className="mt-2 text-xs text-muted-foreground">{record.jurisdiction}</div>
+                        <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+                          <TierPill tier={record.tier} />
+                          <span>{record.jurisdiction}</span>
+                        </div>
                       </div>
                       <div className="text-sm text-muted-foreground">{record.publisher}</div>
                       <div className="font-mono text-[10px] text-muted-foreground">{record.auditStatus}<br />Corpus ID {record.legacyId}</div>
