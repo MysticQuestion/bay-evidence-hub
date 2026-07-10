@@ -47,7 +47,7 @@ const HOME_IMAGES = {
   landscape: {
     src: "https://images.unsplash.com/photo-1534050359320-02900022671e?auto=format&fit=crop&w=1400&q=85",
     alt: "Golden Gate Bridge rising above the Bay Area landscape",
-    caption: "The Bay Area is one housing and labor market governed through fragmented local systems.",
+    caption: "The Bay Area is one housing and labor market governed through divided local systems.",
   },
   bay: {
     src: "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1000&q=85",
@@ -135,6 +135,31 @@ function HomePage() {
             </div>
           </aside>
         </div>
+      </section>
+
+      <section aria-labelledby="featured-report-title" className="mx-auto max-w-7xl px-6 pt-8">
+        <article className="border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-6 py-7 md:grid md:grid-cols-[1fr_auto] md:items-end md:gap-10 md:px-8 md:py-9">
+          <div>
+            <div className="stone-section-kicker">New research report · July 2026</div>
+            <h2 id="featured-report-title" className="mt-4 max-w-4xl font-serif text-3xl leading-tight md:text-5xl">
+              California at the Edge of the American Housing Crisis
+            </h2>
+            <p className="mt-4 max-w-3xl font-serif text-lg leading-relaxed text-muted-foreground">
+              A 2026 literature review of poverty, housing insecurity, and homelessness in the United States, with California as a microcosm and magnifier.
+            </p>
+            <p className="stone-dateline mt-4">Citizens Transparency Institute of the California San Francisco Bay Area</p>
+          </div>
+          <div className="mt-6 md:mt-0 md:text-right">
+            <a
+              href="/reports/california-poverty-homelessness-literature-review-2026.pdf"
+              download
+              className="inline-flex border border-primary bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              Download the literature review (PDF)
+            </a>
+            <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Research Report No. 1 · PDF</div>
+          </div>
+        </article>
       </section>
 
       <section className="mx-auto max-w-7xl px-6">
