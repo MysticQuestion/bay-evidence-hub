@@ -1,112 +1,68 @@
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
-import { zodValidator, fallback } from "@tanstack/zod-adapter";
-import { z } from "zod";
-import { useMemo } from "react";
-import { SOURCES, type Source } from "@/lib/sources";
-import { SourceCard } from "@/components/source-card";
+import { createFileRoute } from "@tanstack/react-router";
+import { useMemo, useState } from "react";
 import { PageHeader } from "@/components/editorial";
-
-const searchSchema = z.object({
-  outlet: fallback(z.string(), "").default(""),
-  year: fallback(z.string(), "").default(""),
-});
+import { CORPUS_RECORDS } from "@/lib/corpus-ledger";
 
 export const Route = createFileRoute("/journalism")({
-  validateSearch: zodValidator(searchSchema),
   head: () => ({
     meta: [
-      { title: "Journalism · BAHEC" },
-      { name: "description", content: "Investigative and accountability reporting on Bay Area homelessness, filterable by outlet and year." },
-      { property: "og:title", content: "Journalism · BAHEC" },
-      { property: "og:description", content: "Indexed news reporting on Bay Area homelessness — filter by outlet and year." },
+      { title: "Journalism Canon · Bay Evidence" },
+      { name: "description", content: "Chronological accountability and explanatory journalism canon on Bay Area homelessness, 2016–2026." },
     ],
   }),
   component: JournalismPage,
 });
 
-const CORPUS: Source[] = SOURCES.filter((s) => s.medium === "news");
+const JOURNALISM = CORPUS_RECORDS.filter((record) => record.tier === "D");
 
 function JournalismPage() {
-  const { outlet, year } = Route.useSearch();
-  const navigate = useNavigate({ from: "/journalism" });
-
-  const outlets = useMemo(
-    () => Array.from(new Set(CORPUS.map((s) => s.publisher))).sort((a, b) => a.localeCompare(b)),
-    [],
-  );
-  const years = useMemo(
-    () => Array.from(new Set(CORPUS.map((s) => s.year))).sort((a, b) => b - a),
-    [],
-  );
-
-  const filtered = useMemo(() => {
-    let list = CORPUS;
-    if (outlet) list = list.filter((s) => s.publisher === outlet);
-    if (year) list = list.filter((s) => String(s.year) === year);
-    return [...list].sort((a, b) => b.year - a.year);
-  }, [outlet, year]);
-
-  type SearchState = z.infer<typeof searchSchema>;
-  const update = (patch: Partial<SearchState>) => {
-    navigate({ to: ".", search: (prev: SearchState) => ({ ...prev, ...patch }) });
-  };
+  const [outlet, setOutlet] = useState("");
+  const [year, setYear] = useState("");
+  const outlets = useMemo(() => [...new Set(JOURNALISM.map((record) => record.publisher))].sort(), []);
+  const years = useMemo(() => [...new Set(JOURNALISM.map((record) => record.year))].sort((a, b) => b - a), []);
+  const filtered = JOURNALISM.filter((record) => (!outlet || record.publisher === outlet) && (!year || String(record.year) === year));
+  const grouped = years
+    .map((value) => ({ year: value, records: filtered.filter((record) => record.year === value).sort((a, b) => a.legacyId - b.legacyId) }))
+    .filter((group) => group.records.length > 0);
 
   return (
     <>
       <PageHeader
-        eyebrow="Journalism"
-        title="Reporting"
-        lede="Accountability and investigative journalism on Bay Area homelessness. Every entry links directly to the outlet."
+        eyebrow="Chronological journalism canon · 2016–2026"
+        title="How the crisis—and the public understanding of it—changed"
+        lede="Accountability reporting, explanatory journalism, legal coverage, fiscal scrutiny, encampment reporting, and regional trend analysis drawn from the canonical audited corpus."
       />
-      <div className="mx-auto max-w-7xl px-6 py-10">
-        <div className="catalog-card mb-8">
-          <div className="grid gap-3 md:grid-cols-3">
-            <Select label="Outlet" value={outlet} onChange={(v) => update({ outlet: v })} options={["", ...outlets]} />
-            <Select label="Year" value={year} onChange={(v) => update({ year: v })} options={["", ...years.map(String)]} />
-            <div className="flex items-end justify-between text-xs text-muted-foreground">
-              <span>
-                <span className="font-mono text-foreground">{filtered.length}</span> of{" "}
-                <span className="font-mono">{CORPUS.length}</span>
-              </span>
-              <button
-                onClick={() => navigate({ to: ".", search: { outlet: "", year: "" } })}
-                className="text-brick hover:underline"
-              >
-                Reset
-              </button>
-            </div>
+      <main className="mx-auto max-w-6xl px-6 py-10">
+        <section className="rule-bottom pb-6">
+          <div className="grid gap-3 md:grid-cols-2">
+            <label className="text-xs"><span className="small-caps text-muted-foreground">Outlet</span><select value={outlet} onChange={(e) => setOutlet(e.target.value)} className="mt-1 w-full border border-border bg-background px-3 py-2 text-sm"><option value="">All outlets</option>{outlets.map((value) => <option key={value} value={value}>{value}</option>)}</select></label>
+            <label className="text-xs"><span className="small-caps text-muted-foreground">Year</span><select value={year} onChange={(e) => setYear(e.target.value)} className="mt-1 w-full border border-border bg-background px-3 py-2 text-sm"><option value="">All years</option>{years.map((value) => <option key={value} value={value}>{value}</option>)}</select></label>
           </div>
-        </div>
-        <div className="grid gap-4 md:grid-cols-2">
-          {filtered.map((s) => <SourceCard key={s.id} source={s} />)}
-          {filtered.length === 0 && (
-            <div className="col-span-full rounded-sm border border-dashed border-border p-10 text-center text-muted-foreground">
-              No reporting matches.
-            </div>
-          )}
-        </div>
-      </div>
-    </>
-  );
-}
+          <div className="mt-3 font-mono text-xs text-muted-foreground">{filtered.length} of {JOURNALISM.length} Tier D records</div>
+        </section>
 
-function Select({
-  label, value, onChange, options,
-}: {
-  label: string; value: string; onChange: (v: string) => void; options: string[];
-}) {
-  return (
-    <label className="block text-xs">
-      <span className="small-caps text-muted-foreground">{label}</span>
-      <select
-        value={value}
-        onChange={(e) => onChange(e.target.value)}
-        className="mt-1 w-full rounded-sm border border-border bg-background px-2 py-1.5 text-sm focus:border-brick focus:outline-none"
-      >
-        {options.map((o) => (
-          <option key={o || "__all"} value={o}>{o === "" ? "All" : o}</option>
-        ))}
-      </select>
-    </label>
+        <div className="mt-10 space-y-12">
+          {grouped.map((group) => (
+            <section key={group.year}>
+              <div className="grid gap-4 md:grid-cols-[8rem_1fr]">
+                <h2 className="font-mono text-3xl text-brick">{group.year}</h2>
+                <div className="divide-y divide-border border-y border-border">
+                  {group.records.map((record) => (
+                    <article key={record.legacyId} className="grid gap-3 py-5 lg:grid-cols-[1fr_14rem_10rem]">
+                      <div>
+                        <a href={record.url} target="_blank" rel="noopener noreferrer" className="font-serif text-xl leading-snug hover:text-brick hover:underline">{record.title} ↗</a>
+                        <div className="mt-2 text-xs text-muted-foreground">{record.jurisdiction}</div>
+                      </div>
+                      <div className="text-sm text-muted-foreground">{record.publisher}</div>
+                      <div className="font-mono text-[10px] text-muted-foreground">{record.auditStatus}<br />Corpus ID {record.legacyId}</div>
+                    </article>
+                  ))}
+                </div>
+              </div>
+            </section>
+          ))}
+        </div>
+      </main>
+    </>
   );
 }
