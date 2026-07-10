@@ -58,10 +58,33 @@ function HomePage() {
             it came from.
           </p>
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
-            <Link to="/corpus" className="font-semibold text-brick hover:underline">Read the research corpus →</Link>
+            <Link to="/questions" className="font-semibold text-brick hover:underline">Enter by question →</Link>
+            <Link to="/corpus" className="text-muted-foreground hover:text-brick">Read the research corpus →</Link>
             <Link to="/library" className="text-muted-foreground hover:text-brick">Open the evidence library →</Link>
-            <Link to="/counties" className="text-muted-foreground hover:text-brick">Browse the nine county rooms →</Link>
+            <Link to="/data" className="text-muted-foreground hover:text-brick">Data observatory →</Link>
+            <Link to="/counties" className="text-muted-foreground hover:text-brick">Nine county rooms →</Link>
           </div>
+        </div>
+      </section>
+
+      {/* Question-based entry points */}
+      <section className="rule-bottom bg-brick-soft/20" aria-labelledby="question-entry-heading">
+        <div className="mx-auto max-w-7xl px-6 py-10">
+          <SectionHeading eyebrow="Enter by question" title="What are you trying to find out?" action={
+            <Link to="/questions" className="text-sm font-semibold text-brick hover:underline">All questions →</Link>
+          } />
+          <h2 id="question-entry-heading" className="sr-only">Question pathways</h2>
+          <ul className="grid gap-3 md:grid-cols-2 lg:grid-cols-4">
+            {QUESTION_PATHS.map((q) => (
+              <li key={q.slug}>
+                <Link to="/questions/$slug" params={{ slug: q.slug }} className="catalog-card hover:catalog-card-hover block h-full">
+                  <div className="small-caps text-xs text-brick">Question</div>
+                  <div className="mt-2 font-serif text-base leading-snug text-foreground">{q.question}</div>
+                  <div className="mt-3 text-xs font-semibold text-brick">Open pathway →</div>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
