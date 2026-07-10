@@ -1,11 +1,11 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { PageHeader, SectionHeading } from "@/components/editorial";
-import { QUESTION_PATHS } from "@/lib/data/questions";
+import { QUESTION_PATHS, type QuestionPath } from "@/lib/data/questions";
 import { RESEARCH_DOMAINS } from "@/lib/data/domains";
-import { TOPIC_LABEL, SOURCES, type Source } from "@/lib/sources";
+import { TOPIC_LABEL, SOURCES, type Source, type Topic } from "@/lib/sources";
 
 export const Route = createFileRoute("/questions/$slug")({
-  loader: ({ params }) => {
+  loader: ({ params }): { q: QuestionPath } => {
     const q = QUESTION_PATHS.find((x) => x.slug === params.slug);
     if (!q) throw notFound();
     return { q };
