@@ -65,3 +65,96 @@ export function SectionHeading({
     </div>
   );
 }
+
+export function Byline({
+  authors,
+  role,
+}: {
+  authors: string[];
+  role?: string;
+}) {
+  return (
+    <div className="provenance-line">
+      <span className="small-caps text-brick">By</span>{" "}
+      <span className="text-foreground">{authors.join(", ")}</span>
+      {role && <span className="text-muted-foreground"> · {role}</span>}
+    </div>
+  );
+}
+
+export function Dateline({
+  place,
+  date,
+}: {
+  place?: string;
+  date: string;
+}) {
+  return (
+    <div className="provenance-line">
+      {place && <span className="uppercase tracking-wider text-foreground">{place}</span>}
+      {place && <span aria-hidden="true"> — </span>}
+      <time dateTime={date}>{date}</time>
+    </div>
+  );
+}
+
+export function PullQuote({
+  children,
+  cite,
+}: {
+  children: ReactNode;
+  cite?: string;
+}) {
+  return (
+    <blockquote className="my-8 border-l-4 border-brick pl-5 font-serif text-xl leading-snug text-foreground">
+      {children}
+      {cite && (
+        <footer className="mt-2 provenance-line not-italic">— {cite}</footer>
+      )}
+    </blockquote>
+  );
+}
+
+export function DataCallout({
+  label,
+  value,
+  sub,
+  children,
+}: {
+  label: string;
+  value: string;
+  sub?: string;
+  children?: ReactNode;
+}) {
+  return (
+    <aside className="catalog-card">
+      <div className="eyebrow">{label}</div>
+      <div className="mt-2 metric-figure text-3xl text-foreground">{value}</div>
+      {sub && <div className="mt-1 text-xs text-muted-foreground">{sub}</div>}
+      {children && <div className="mt-3">{children}</div>}
+    </aside>
+  );
+}
+
+export function Figure({
+  caption,
+  credit,
+  children,
+}: {
+  caption?: string;
+  credit?: string;
+  children: ReactNode;
+}) {
+  return (
+    <figure className="my-8">
+      <div className="rule-top rule-bottom py-4">{children}</div>
+      {(caption || credit) && (
+        <figcaption className="mt-2 text-xs text-muted-foreground">
+          {caption && <span className="text-foreground/80">{caption}</span>}
+          {caption && credit && <span aria-hidden="true"> · </span>}
+          {credit && <span className="font-mono">{credit}</span>}
+        </figcaption>
+      )}
+    </figure>
+  );
+}

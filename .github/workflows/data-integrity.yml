@@ -5,14 +5,18 @@ on:
   push:
     paths:
       - "src/lib/data/**"
+      - "src/lib/sources.ts"
       - "data/**"
       - "scripts/validate-pit-counts.mjs"
+      - "scripts/validate-evidence-schema.mjs"
       - ".github/workflows/data-integrity.yml"
   pull_request:
     paths:
       - "src/lib/data/**"
+      - "src/lib/sources.ts"
       - "data/**"
       - "scripts/validate-pit-counts.mjs"
+      - "scripts/validate-evidence-schema.mjs"
 
 permissions:
   contents: read
@@ -26,3 +30,6 @@ jobs:
 
       - name: Validate PIT arithmetic and record integrity
         run: node scripts/validate-pit-counts.mjs
+
+      - name: Validate evidence / freshness schema coverage
+        run: node scripts/validate-evidence-schema.mjs

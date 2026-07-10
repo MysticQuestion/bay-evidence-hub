@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SOURCES, COUNTIES, TOPIC_LABEL } from "@/lib/sources";
 import { SectionHeading } from "@/components/editorial";
 import { Cite, SourcesList } from "@/components/cite";
+import { EvidenceBadge, EvidenceBadgeExplicit } from "@/components/evidence-badge";
 import { pitRegionalTotal, PIT_YEARS } from "@/lib/data/pit-counts";
 import { RHNA_REGIONAL } from "@/lib/data/rhna";
 import { HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
@@ -205,6 +206,9 @@ function HomePage() {
                   <h3 id={titleId} className="mt-2 font-serif text-lg leading-snug text-foreground">
                     {s.title}
                   </h3>
+                  <div className="mt-2">
+                    <EvidenceBadge source={s} />
+                  </div>
                   <p id={whyId} className="mt-2 text-sm leading-relaxed text-foreground/85">
                     {f.why}
                   </p>
@@ -287,12 +291,15 @@ function HomePage() {
 function Stat({ label, value, sub, cite }: { label: string; value: string; sub?: string; cite: number }) {
   return (
     <div className="catalog-card">
-      <div className="small-caps text-xs text-brick">{label}</div>
-      <div className="mt-2 font-serif text-3xl font-semibold text-foreground">
+      <div className="eyebrow">{label}</div>
+      <div className="mt-2 metric-figure text-3xl text-foreground">
         {value}
         <Cite n={cite} />
       </div>
       {sub && <div className="mt-1 text-xs text-muted-foreground">{sub}</div>}
+      <div className="mt-3">
+        <EvidenceBadgeExplicit tier="A" freshness="CURRENT" quality="VERIFIED" />
+      </div>
     </div>
   );
 }

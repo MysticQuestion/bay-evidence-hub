@@ -1,5 +1,6 @@
 import type { LinkStatus, Source } from "@/lib/sources";
 import { TOPIC_LABEL } from "@/lib/sources";
+import { EvidenceBadge } from "./evidence-badge";
 
 const LINK_STYLE: Record<LinkStatus, string> = {
   verified: "border-green-800/30 text-green-900 bg-green-50",
@@ -7,12 +8,19 @@ const LINK_STYLE: Record<LinkStatus, string> = {
   archived: "border-slate-500/30 text-slate-700 bg-slate-100",
 };
 
+const LINK_GLYPH: Record<LinkStatus, string> = {
+  verified: "✓",
+  unverified: "?",
+  archived: "◇",
+};
+
 export function LinkStatusChip({ status }: { status: LinkStatus }) {
   return (
     <span
       className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-medium ${LINK_STYLE[status]}`}
+      title={`Link status: ${status}`}
     >
-      <span className="inline-block h-1.5 w-1.5 rounded-full bg-current" />
+      <span aria-hidden="true">{LINK_GLYPH[status]}</span>
       {status}
     </span>
   );
@@ -44,6 +52,10 @@ export function SourceCard({ source }: { source: Source }) {
         {source.annotation}
       </p>
 
+      <div className="mt-3">
+        <EvidenceBadge source={source} />
+      </div>
+
       <footer className="mt-4 flex flex-wrap items-center gap-2 border-t border-border pt-3 text-[11px]">
         <div className="flex flex-wrap gap-1">
           {source.jurisdictions.map((j) => (
@@ -63,9 +75,10 @@ export function SourceCard({ source }: { source: Source }) {
           href={source.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="ml-auto inline-flex items-center gap-1 font-semibold text-brick hover:underline"
+          className="ml-auto inline-flex items-center gap-1 rounded-sm font-semibold text-brick hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brick focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+          aria-label={`Open ${source.title} at ${source.publisher} (new tab)`}
         >
-          Open source ↗
+          Open source <span aria-hidden="true">↗</span>
         </a>
       </footer>
     </article>

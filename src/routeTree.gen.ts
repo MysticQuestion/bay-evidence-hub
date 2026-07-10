@@ -21,6 +21,7 @@ import { Route as CountsRouteImport } from './routes/counts'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
+import { Route as AboutDesignRouteImport } from './routes/about.design'
 
 const WatchListenRoute = WatchListenRouteImport.update({
   id: '/watch-listen',
@@ -82,6 +83,11 @@ const ProgramsSlugRoute = ProgramsSlugRouteImport.update({
   path: '/programs/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutDesignRoute = AboutDesignRouteImport.update({
+  id: '/about/design',
+  path: '/about/design',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -94,6 +100,7 @@ export interface FileRoutesByFullPath {
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
   '/watch-listen': typeof WatchListenRoute
+  '/about/design': typeof AboutDesignRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs/': typeof ProgramsIndexRoute
 }
@@ -108,6 +115,7 @@ export interface FileRoutesByTo {
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
   '/watch-listen': typeof WatchListenRoute
+  '/about/design': typeof AboutDesignRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs': typeof ProgramsIndexRoute
 }
@@ -123,6 +131,7 @@ export interface FileRoutesById {
   '/sweeps': typeof SweepsRoute
   '/timeline': typeof TimelineRoute
   '/watch-listen': typeof WatchListenRoute
+  '/about/design': typeof AboutDesignRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs/': typeof ProgramsIndexRoute
 }
@@ -139,6 +148,7 @@ export interface FileRouteTypes {
     | '/sweeps'
     | '/timeline'
     | '/watch-listen'
+    | '/about/design'
     | '/programs/$slug'
     | '/programs/'
   fileRoutesByTo: FileRoutesByTo
@@ -153,6 +163,7 @@ export interface FileRouteTypes {
     | '/sweeps'
     | '/timeline'
     | '/watch-listen'
+    | '/about/design'
     | '/programs/$slug'
     | '/programs'
   id:
@@ -167,6 +178,7 @@ export interface FileRouteTypes {
     | '/sweeps'
     | '/timeline'
     | '/watch-listen'
+    | '/about/design'
     | '/programs/$slug'
     | '/programs/'
   fileRoutesById: FileRoutesById
@@ -182,6 +194,7 @@ export interface RootRouteChildren {
   SweepsRoute: typeof SweepsRoute
   TimelineRoute: typeof TimelineRoute
   WatchListenRoute: typeof WatchListenRoute
+  AboutDesignRoute: typeof AboutDesignRoute
   ProgramsSlugRoute: typeof ProgramsSlugRoute
   ProgramsIndexRoute: typeof ProgramsIndexRoute
 }
@@ -272,6 +285,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProgramsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about/design': {
+      id: '/about/design'
+      path: '/about/design'
+      fullPath: '/about/design'
+      preLoaderRoute: typeof AboutDesignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -286,6 +306,7 @@ const rootRouteChildren: RootRouteChildren = {
   SweepsRoute: SweepsRoute,
   TimelineRoute: TimelineRoute,
   WatchListenRoute: WatchListenRoute,
+  AboutDesignRoute: AboutDesignRoute,
   ProgramsSlugRoute: ProgramsSlugRoute,
   ProgramsIndexRoute: ProgramsIndexRoute,
 }
