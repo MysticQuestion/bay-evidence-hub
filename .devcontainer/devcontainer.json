@@ -1,0 +1,33 @@
+{
+  "name": "Bay Evidence",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24-bookworm",
+  "forwardPorts": [5173],
+  "portsAttributes": {
+    "5173": {
+      "label": "Bay Evidence dev server",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "postCreateCommand": "npm install --legacy-peer-deps --no-audit --no-fund",
+  "postAttachCommand": "printf '\nBay Evidence Codespace ready. Start with: npm run dev -- --host 0.0.0.0\nValidation: npm run corpus:validate && npm run build && npx tsc --noEmit\n\n'",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss",
+        "eamodio.gitlens"
+      ],
+      "settings": {
+        "editor.formatOnSave": false,
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "typescript.tsdk": "node_modules/typescript/lib",
+        "files.exclude": {
+          ".output": true,
+          ".vinxi": true
+        }
+      }
+    }
+  },
+  "remoteUser": "node"
+}
