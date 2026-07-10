@@ -25,6 +25,7 @@ import { Route as CollectionsRouteImport } from './routes/collections'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
+import { Route as CountiesSlugRouteImport } from './routes/counties.$slug'
 import { Route as CollectionsSlugRouteImport } from './routes/collections.$slug'
 import { Route as AboutDesignRouteImport } from './routes/about.design'
 
@@ -108,6 +109,11 @@ const ProgramsSlugRoute = ProgramsSlugRouteImport.update({
   path: '/programs/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CountiesSlugRoute = CountiesSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => CountiesRoute,
+} as any)
 const CollectionsSlugRoute = CollectionsSlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
@@ -123,7 +129,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/collections': typeof CollectionsRouteWithChildren
   '/corpus': typeof CorpusRoute
-  '/counties': typeof CountiesRoute
+  '/counties': typeof CountiesRouteWithChildren
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
@@ -136,6 +142,7 @@ export interface FileRoutesByFullPath {
   '/watch-listen': typeof WatchListenRoute
   '/about/design': typeof AboutDesignRoute
   '/collections/$slug': typeof CollectionsSlugRoute
+  '/counties/$slug': typeof CountiesSlugRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs/': typeof ProgramsIndexRoute
 }
@@ -143,7 +150,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/collections': typeof CollectionsRouteWithChildren
   '/corpus': typeof CorpusRoute
-  '/counties': typeof CountiesRoute
+  '/counties': typeof CountiesRouteWithChildren
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
@@ -156,6 +163,7 @@ export interface FileRoutesByTo {
   '/watch-listen': typeof WatchListenRoute
   '/about/design': typeof AboutDesignRoute
   '/collections/$slug': typeof CollectionsSlugRoute
+  '/counties/$slug': typeof CountiesSlugRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs': typeof ProgramsIndexRoute
 }
@@ -164,7 +172,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/collections': typeof CollectionsRouteWithChildren
   '/corpus': typeof CorpusRoute
-  '/counties': typeof CountiesRoute
+  '/counties': typeof CountiesRouteWithChildren
   '/counts': typeof CountsRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
@@ -177,6 +185,7 @@ export interface FileRoutesById {
   '/watch-listen': typeof WatchListenRoute
   '/about/design': typeof AboutDesignRoute
   '/collections/$slug': typeof CollectionsSlugRoute
+  '/counties/$slug': typeof CountiesSlugRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/programs/': typeof ProgramsIndexRoute
 }
@@ -199,6 +208,7 @@ export interface FileRouteTypes {
     | '/watch-listen'
     | '/about/design'
     | '/collections/$slug'
+    | '/counties/$slug'
     | '/programs/$slug'
     | '/programs/'
   fileRoutesByTo: FileRoutesByTo
@@ -219,6 +229,7 @@ export interface FileRouteTypes {
     | '/watch-listen'
     | '/about/design'
     | '/collections/$slug'
+    | '/counties/$slug'
     | '/programs/$slug'
     | '/programs'
   id:
@@ -239,6 +250,7 @@ export interface FileRouteTypes {
     | '/watch-listen'
     | '/about/design'
     | '/collections/$slug'
+    | '/counties/$slug'
     | '/programs/$slug'
     | '/programs/'
   fileRoutesById: FileRoutesById
@@ -247,7 +259,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CollectionsRoute: typeof CollectionsRouteWithChildren
   CorpusRoute: typeof CorpusRoute
-  CountiesRoute: typeof CountiesRoute
+  CountiesRoute: typeof CountiesRouteWithChildren
   CountsRoute: typeof CountsRoute
   HousingGapRoute: typeof HousingGapRoute
   JournalismRoute: typeof JournalismRoute
@@ -377,6 +389,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProgramsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/counties/$slug': {
+      id: '/counties/$slug'
+      path: '/$slug'
+      fullPath: '/counties/$slug'
+      preLoaderRoute: typeof CountiesSlugRouteImport
+      parentRoute: typeof CountiesRoute
+    }
     '/collections/$slug': {
       id: '/collections/$slug'
       path: '/$slug'
@@ -406,11 +425,23 @@ const CollectionsRouteWithChildren = CollectionsRoute._addFileChildren(
   CollectionsRouteChildren,
 )
 
+interface CountiesRouteChildren {
+  CountiesSlugRoute: typeof CountiesSlugRoute
+}
+
+const CountiesRouteChildren: CountiesRouteChildren = {
+  CountiesSlugRoute: CountiesSlugRoute,
+}
+
+const CountiesRouteWithChildren = CountiesRoute._addFileChildren(
+  CountiesRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CollectionsRoute: CollectionsRouteWithChildren,
   CorpusRoute: CorpusRoute,
-  CountiesRoute: CountiesRoute,
+  CountiesRoute: CountiesRouteWithChildren,
   CountsRoute: CountsRoute,
   HousingGapRoute: HousingGapRoute,
   JournalismRoute: JournalismRoute,
