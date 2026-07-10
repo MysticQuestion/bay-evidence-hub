@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
+import { EditorialImage } from "@/components/editorial-image";
+import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { PUBLIC_CORPUS_RECORDS } from "@/lib/corpus-ledger";
 
@@ -17,6 +19,8 @@ function CountiesPage() {
         lede="The region operates as one housing and labor market across nine counties, many municipalities, separate homelessness systems, and sharply different housing, service, and enforcement conditions."
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
+        <EditorialImage image={EDITORIAL_IMAGES.region} ratio="wide" className="mb-10" />
+
         <div className="divide-y divide-border border-y border-border">
           {COUNTY_ROOMS.map((room) => {
             const sourceCount = PUBLIC_CORPUS_RECORDS.filter((record) =>
