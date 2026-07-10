@@ -1,0 +1,58 @@
+{
+  "intake_date": "2026-07-10",
+  "status": "UNREVIEWED",
+  "promotion_policy": "Do not promote any item to VERIFIED without human review and source-level validation.",
+  "candidates": [
+    {
+      "id": "be-2026-07-10-sf-psh-repair-fund",
+      "title": "San Francisco supportive-housing repair fund and vacancy-turnaround initiative",
+      "publisher_author": "San Francisco Chronicle reporting on City of San Francisco / Housing Accelerator Fund activity",
+      "url": "https://www.sfchronicle.com/sf/article/supportive-housing-private-funding-22311924.php",
+      "publication_date": "2026-06-23",
+      "retrieval_date": "2026-07-10",
+      "geography": ["San Francisco County"],
+      "topic_system_tags": ["permanent-supportive-housing", "capital-repairs", "unit-vacancy", "homelessness-response", "public-private-finance"],
+      "source_class": "reputable-local-journalism",
+      "evidence_tier": "TIER_2_SECONDARY",
+      "freshness_state": "RECENT_MATERIAL_UPDATE",
+      "evidence_quality_state": "REVIEW_REQUIRED_PRIMARY_RECORDS_NOT_YET_ATTACHED",
+      "summary": "Reports a $7 million privately financed repair initiative covering 63 nonprofit-operated supportive-housing properties, alongside a reported roughly 9 percent vacancy rate in May 2026 and a median 163-day placement interval. The item is potentially important for analyzing the relationship among capital disrepair, vacant units, placement delay, and the substitution of private philanthropy for declining public capital funding.",
+      "methodological_limitations": "Journalistic summary; underlying property list, award schedule, vacancy denominator, unit-level repair scope, contract documents, and placement-time methodology require direct verification.",
+      "suggested_related_records": ["San Francisco HSH supportive-housing inventory", "Housing Accelerator Fund award documents", "FY2026-27 HSH budget", "Controller audits", "property-level code and elevator records"]
+    },
+    {
+      "id": "be-2026-07-10-contra-costa-terraces-lafayette",
+      "title": "Terraces of Lafayette settlement and anticipated 315-unit development",
+      "publisher_author": "SFGATE reporting on Lafayette litigation and settlement records",
+      "url": "https://www.sfgate.com/local/article/lafayette-housing-battle-22326970.php",
+      "publication_date": "2026-07-06",
+      "retrieval_date": "2026-07-10",
+      "geography": ["Contra Costa County", "Lafayette"],
+      "topic_system_tags": ["housing-production", "land-use-litigation", "exclusionary-zoning", "affordable-housing", "state-housing-law"],
+      "source_class": "reputable-local-journalism",
+      "evidence_tier": "TIER_2_SECONDARY",
+      "freshness_state": "NEW",
+      "evidence_quality_state": "REVIEW_REQUIRED_COURT_AND_SETTLEMENT_RECORDS_NEEDED",
+      "summary": "Reports that a fifteen-year land-use dispute involving the proposed 315-unit Terraces of Lafayette project is nearing resolution, with 63 below-market-rate units, a 2026 settlement, potential upzoning of approximately 130 acres, and anticipated 2027 construction. This is a strong case study in delay, local resistance, litigation costs, and the practical force of state housing law in a high-opportunity Bay Area jurisdiction.",
+      "methodological_limitations": "Secondary reporting. Exact settlement terms, affordability levels and duration, project phasing, entitlement status, and litigation chronology should be checked against court filings, City Council records, and planning documents.",
+      "suggested_related_records": ["Lafayette settlement agreement", "Contra Costa Superior Court filings", "California Supreme Court docket", "project entitlement documents", "housing element compliance records"]
+    },
+    {
+      "id": "be-2026-07-10-region-sf-life-dataset",
+      "title": "SF-LIFE: A Large-Scale Simulated Movement Dataset for the San Francisco Bay Area",
+      "publisher_author": "Chanuka Algama et al.",
+      "url": "https://arxiv.org/abs/2606.00430",
+      "publication_date": "2026-05-29",
+      "retrieval_date": "2026-07-10",
+      "geography": ["Nine-county San Francisco Bay Area"],
+      "topic_system_tags": ["regional-mobility", "transportation", "simulation", "public-infrastructure", "urban-computing", "data-methodology"],
+      "source_class": "university-research-preprint-and-dataset",
+      "evidence_tier": "TIER_2_RESEARCH_PREPRINT",
+      "freshness_state": "RECENT",
+      "evidence_quality_state": "METHODS_REVIEW_REQUIRED_NOT_PEER_REVIEW_CONFIRMED",
+      "summary": "Introduces a simulated regional mobility dataset representing 500,000 agents over 70 days using OpenStreetMap and GTFS inputs from more than 40 transit agencies across all nine Bay Area counties. It may support regional access, service-area, evacuation, transit-connectivity, and environmental-justice analysis without exposing real individual trajectories.",
+      "methodological_limitations": "Synthetic rather than observed movement; results depend on model assumptions, agenda generation, demographic synthesis, GTFS completeness, and network representation. It should not be used as direct evidence of actual behavior without validation against observed data.",
+      "suggested_related_records": ["MTC travel-model documentation", "regional GTFS feeds", "Plan Bay Area datasets", "county transit equity analyses", "Bay Area Equity Atlas"]
+    }
+  ]
+}
