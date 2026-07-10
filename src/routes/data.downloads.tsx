@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
-import { CORPUS_RECORDS } from "@/lib/corpus-ledger";
+import { PUBLIC_CORPUS_RECORDS } from "@/lib/corpus-ledger";
 
 export const Route = createFileRoute("/data/downloads")({
   head: () => ({ meta: [{ title: "Data Downloads · Bay Evidence" }] }),
@@ -24,60 +24,83 @@ function escapeCsv(value: string | number) {
   return `"${text.replaceAll('"', '""')}"`;
 }
 
-function corpusCsv() {
-  const header = ["legacyId", "title", "publisher", "year", "tier", "jurisdiction", "auditStatus", "url"];
-  const rows = CORPUS_RECORDS.map((record) => [
-    record.legacyId,
+function sourcesCsv() {
+  const header = ["title", "publisher", "year", "sourceType", "jurisdiction", "url"];
+  const rows = PUBLIC_CORPUS_RECORDS.map((record) => [
     record.title,
     record.publisher,
     record.year,
-    record.tier,
+    sourceTypeLabel(record.tier),
     record.jurisdiction,
-    record.auditStatus,
     record.url,
   ]);
   return [header, ...rows].map((row) => row.map(escapeCsv).join(",")).join("\n");
+}
+
+function publicRecords() {
+  return PUBLIC_CORPUS_RECORDS.map((record) => ({
+    title: record.title,
+    publisher: record.publisher,
+    year: record.year,
+    sourceType: sourceTypeLabel(record.tier),
+    jurisdiction: record.jurisdiction,
+    url: record.url,
+  }));
 }
 
 function DownloadsPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Reusable evidence infrastructure"
-        title="Downloads"
-        lede="Take the audited corpus index with you. Exported records preserve historical ID, title, publisher, year, evidence tier, jurisdiction, link-audit status, and direct source URL."
+        eyebrow="Downloads"
+        title="Download the source list"
+        lede="Export Bay Evidence's verified source list in JSON or CSV format for research, analysis, citation management, or independent review."
       />
       <main className="mx-auto max-w-5xl px-6 py-10">
         <div className="grid gap-px border border-border bg-border md:grid-cols-2">
           <section className="bg-background p-7">
             <div className="font-mono text-xs text-brick">JSON</div>
-            <h2 className="mt-2 font-serif text-2xl">Canonical corpus index</h2>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Machine-readable export of the 127 parsed historical source records.</p>
+            <h2 className="mt-2 font-serif text-2xl">Source list</h2>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              Machine-readable list of verified source titles, publishers, dates, source types, places, and direct URLs.
+            </p>
             <button
               type="button"
-              onClick={() => download("bay-evidence-corpus-2016-2026.json", JSON.stringify(CORPUS_RECORDS, null, 2), "application/json")}
+              onClick={() => download("bay-evidence-sources-2016-2026.json", JSON.stringify(publicRecords(), null, 2), "application/json")}
               className="mt-5 border border-brick px-4 py-2 text-sm font-semibold text-brick hover:bg-brick hover:text-white"
             >
               Download JSON
             </button>
           </section>
+
           <section className="bg-background p-7">
             <div className="font-mono text-xs text-brick">CSV</div>
-            <h2 className="mt-2 font-serif text-2xl">Tabular corpus index</h2>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Spreadsheet-ready export for filtering, review, and research workflows.</p>
+            <h2 className="mt-2 font-serif text-2xl">Spreadsheet format</h2>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              Tabular export for filtering, sorting, comparison, and spreadsheet analysis.
+            </p>
             <button
               type="button"
-              onClick={() => download("bay-evidence-corpus-2016-2026.csv", corpusCsv(), "text/csv;charset=utf-8")}
+              onClick={() => download("bay-evidence-sources-2016-2026.csv", sourcesCsv(), "text/csv;charset=utf-8")}
               className="mt-5 border border-brick px-4 py-2 text-sm font-semibold text-brick hover:bg-brick hover:text-white"
             >
               Download CSV
             </button>
           </section>
         </div>
+
         <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-          These exports represent the audited historical source manifest, not every future indicator value, document annotation, entity relationship, or pending intake candidate. Review status and provenance should remain attached when the records are reused.
+          The downloads contain the same verified public source records used in the evidence library. Source titles and URLs should be rechecked before formal publication because external publishers can move or retire pages.
         </p>
       </main>
     </>
   );
+}
+
+function sourceTypeLabel(tier: string) {
+  if (tier === "A") return "Official records and audits";
+  if (tier === "B") return "Peer-reviewed research";
+  if (tier === "C") return "Institutional research";
+  if (tier === "D") return "Journalism";
+  return "Film, audio, and first-person accounts";
 }
