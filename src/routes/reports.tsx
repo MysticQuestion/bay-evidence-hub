@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
+import { EditorialImage } from "@/components/editorial-image";
+import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 
 export const Route = createFileRoute("/reports")({
   head: () => ({
@@ -39,6 +41,8 @@ function ReportsArchivePage() {
       />
 
       <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
+        <EditorialImage image={EDITORIAL_IMAGES.housing} ratio="wide" className="mb-12" />
+
         <section aria-labelledby="published-reports-title">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
             <div>
