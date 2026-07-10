@@ -12,18 +12,16 @@ export function PageHeader({
   children?: ReactNode;
 }) {
   return (
-    <header className="rule-bottom bg-background">
-      <div className="mx-auto max-w-7xl px-6 py-12 md:py-16">
-        {eyebrow && <div className="small-caps mb-3 text-xs text-brick">{eyebrow}</div>}
-        <h1 className="max-w-4xl font-serif text-4xl leading-tight text-foreground md:text-5xl">
-          {title}
-        </h1>
-        {lede && (
-          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-            {lede}
-          </p>
-        )}
-        {children && <div className="mt-6">{children}</div>}
+    <header className="stone-page-header">
+      <div className="stone-page-header-inner mx-auto max-w-7xl px-6">
+        <div>
+          {eyebrow && <div className="stone-section-kicker mb-4">{eyebrow}</div>}
+          <h1>{title}</h1>
+        </div>
+        <div>
+          {lede && <p className="page-lede">{lede}</p>}
+          {children && <div className="mt-6">{children}</div>}
+        </div>
       </div>
     </header>
   );
@@ -37,9 +35,9 @@ export function MethodCallout({
   children: ReactNode;
 }) {
   return (
-    <aside className="my-8 border-l-4 border-brick bg-brick-soft/40 p-4 text-sm text-foreground/90">
-      <div className="small-caps mb-1 text-xs text-brick">{title}</div>
-      <div className="leading-relaxed">{children}</div>
+    <aside className="my-8 border-y border-border bg-[var(--stone-olive-soft)] px-5 py-5 text-sm text-foreground/90">
+      <div className="stone-category-label mb-2">{title}</div>
+      <div className="font-serif text-base leading-relaxed">{children}</div>
     </aside>
   );
 }
@@ -54,12 +52,10 @@ export function SectionHeading({
   action?: ReactNode;
 }) {
   return (
-    <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+    <div className="mb-6 flex flex-wrap items-end justify-between gap-4 border-t-2 border-[var(--stone-ink)] pt-4">
       <div>
-        {eyebrow && <div className="small-caps mb-1 text-xs text-brick">{eyebrow}</div>}
-        <h2 className="font-serif text-2xl leading-tight text-foreground md:text-3xl">
-          {title}
-        </h2>
+        {eyebrow && <div className="stone-category-label mb-2">{eyebrow}</div>}
+        <h2 className="font-serif text-3xl leading-tight text-foreground md:text-4xl">{title}</h2>
       </div>
       {action}
     </div>
@@ -74,8 +70,8 @@ export function Byline({
   role?: string;
 }) {
   return (
-    <div className="provenance-line">
-      <span className="small-caps text-brick">By</span>{" "}
+    <div className="stone-dateline">
+      <span className="stone-category-label">By</span>{" "}
       <span className="text-foreground">{authors.join(", ")}</span>
       {role && <span className="text-muted-foreground"> · {role}</span>}
     </div>
@@ -90,7 +86,7 @@ export function Dateline({
   date: string;
 }) {
   return (
-    <div className="provenance-line">
+    <div className="stone-dateline">
       {place && <span className="uppercase tracking-wider text-foreground">{place}</span>}
       {place && <span aria-hidden="true"> — </span>}
       <time dateTime={date}>{date}</time>
@@ -106,11 +102,9 @@ export function PullQuote({
   cite?: string;
 }) {
   return (
-    <blockquote className="my-8 border-l-4 border-brick pl-5 font-serif text-xl leading-snug text-foreground">
+    <blockquote className="my-10 border-y-2 border-[var(--stone-ink)] py-6 font-serif text-2xl leading-snug text-foreground md:text-3xl">
       {children}
-      {cite && (
-        <footer className="mt-2 provenance-line not-italic">— {cite}</footer>
-      )}
+      {cite && <footer className="mt-3 font-sans text-xs not-italic text-muted-foreground">— {cite}</footer>}
     </blockquote>
   );
 }
@@ -127,10 +121,10 @@ export function DataCallout({
   children?: ReactNode;
 }) {
   return (
-    <aside className="catalog-card">
-      <div className="eyebrow">{label}</div>
-      <div className="mt-2 metric-figure text-3xl text-foreground">{value}</div>
-      {sub && <div className="mt-1 text-xs text-muted-foreground">{sub}</div>}
+    <aside className="border-t-2 border-[var(--stone-ink)] bg-transparent py-4">
+      <div className="stone-category-label">{label}</div>
+      <div className="stone-number mt-3">{value}</div>
+      {sub && <div className="mt-2 text-xs text-muted-foreground">{sub}</div>}
       {children && <div className="mt-3">{children}</div>}
     </aside>
   );
@@ -147,7 +141,7 @@ export function Figure({
 }) {
   return (
     <figure className="my-8">
-      <div className="rule-top rule-bottom py-4">{children}</div>
+      <div className="border-y-2 border-[var(--stone-ink)] py-4">{children}</div>
       {(caption || credit) && (
         <figcaption className="mt-2 text-xs text-muted-foreground">
           {caption && <span className="text-foreground/80">{caption}</span>}
