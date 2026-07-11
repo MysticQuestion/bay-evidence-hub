@@ -10,7 +10,7 @@ export const Route = createFileRoute("/reports")({
       {
         name: "description",
         content:
-          "Research reports published by the Citizens Transparency Institute of the California San Francisco Bay Area through Bay Evidence.",
+          "Research reports published by the Citizens Transparency Institute and Saga Solutions Research through Bay Evidence.",
       },
     ],
   }),
@@ -29,13 +29,24 @@ const REPORTS = [
     route: "/reports/california-at-edge-of-the-american-housing-crisis",
     pdf: "/reports/california-poverty-homelessness-literature-review-2026.pdf",
   },
+  {
+    number: "02",
+    date: "July 2026",
+    title: "Demographic Divergence in the 2026 Point-in-Time Counts",
+    subtitle:
+      "San Francisco's decline in visible unsheltered homelessness alongside rising family homelessness",
+    description:
+      "An analysis of the reported 22 percent decline in unsheltered homelessness and 85 percent decline in people identified in tents against a simultaneous 15 percent increase in family homelessness.",
+    route: "/reports/2026-pit-demographic-divergence",
+    pdf: "/reports/2026-pit-demographic-divergence-bay-evidence.pdf",
+  },
 ] as const;
 
 function ReportsArchivePage() {
   return (
     <>
       <PageHeader
-        eyebrow="Citizens Transparency Institute"
+        eyebrow="Citizens Transparency Institute · Saga Solutions Research"
         title="Research Reports"
         lede="Long-form public-interest research on housing, homelessness, poverty, displacement, and the performance of public systems."
       />
@@ -49,7 +60,7 @@ function ReportsArchivePage() {
               <div className="small-caps text-xs text-[var(--stone-olive-dark)]">2026</div>
               <h2 id="published-reports-title" className="mt-2 font-serif text-4xl">Published reports</h2>
             </div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Citizens Transparency Institute</div>
+            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Citizens Transparency Institute · Saga Solutions Research</div>
           </div>
 
           <div className="divide-y divide-border">
