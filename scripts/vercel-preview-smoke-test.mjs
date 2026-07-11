@@ -201,22 +201,22 @@ function splitSetCookieHeader(headerValue) {
     .filter(Boolean);
 }
 
+function parsePreviewUrl(value) {
+  try {
+    return new URL(value);
+  } catch {
+    console.error("VERCEL_PREVIEW_URL must be a valid absolute URL.");
+    process.exit(1);
+  }
+}
+
+function normalizePathname(pathname) {
+  return pathname !== "/" && pathname.endsWith("/") ? pathname.slice(0, -1) : pathname;
+}
+
 function parseRouteChecks(rawValue) {
   if (!rawValue) {
     return DEFAULT_ROUTE_CHECKS;
-  }
-
-  function parsePreviewUrl(value) {
-    try {
-      return new URL(value);
-    } catch {
-      console.error("VERCEL_PREVIEW_URL must be a valid absolute URL.");
-      process.exit(1);
-    }
-  }
-
-  function normalizePathname(pathname) {
-    return pathname !== "/" && pathname.endsWith("/") ? pathname.slice(0, -1) : pathname;
   }
 
   const parsed = JSON.parse(rawValue);
