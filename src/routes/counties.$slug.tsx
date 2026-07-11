@@ -83,13 +83,13 @@ function CountyPage() {
           <div>
             <h2 className="font-serif text-2xl">Questions needing better evidence</h2>
             <ul className="mt-4 divide-y divide-border border-y border-border">
-              {room.coverageGaps.map((gap) => <li key={gap} className="py-3 text-sm text-foreground/85">{gap}</li>)}
+              {room.coverageGaps.map((gap: string) => <li key={gap} className="py-3 text-sm text-foreground/85">{gap}</li>)}
             </ul>
           </div>
           <div>
             <h2 className="font-serif text-2xl">Records worth obtaining</h2>
             <ul className="mt-4 divide-y divide-border border-y border-border">
-              {room.publicRecordTargets.map((target) => <li key={target} className="py-3 text-sm text-foreground/85">{target}</li>)}
+              {room.publicRecordTargets.map((target: string) => <li key={target} className="py-3 text-sm text-foreground/85">{target}</li>)}
             </ul>
           </div>
         </section>

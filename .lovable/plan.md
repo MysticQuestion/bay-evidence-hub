@@ -1,71 +1,38 @@
-# Plan: Civic Editorial Modernism + Evidence/Freshness Architecture
 
-Permission-test plan — no code changes made. Scoped against the current tree (`src/styles.css`, `src/lib/sources.ts`, `src/components/{source-card,cite,editorial}.tsx`, `DATA_GOVERNANCE.md`, `data/source-registry.json`, all `src/routes/*`).
+## Goal
 
-## Assumptions
-- "Civic Editorial Modernism" = the aesthetic already latent in the project (serif display, hairline rules, brick/slate palette, small-caps eyebrows, catalog cards). Goal is to codify it as a *constitution* and apply it consistently, not to redesign.
-- "Evidence/freshness architecture" = operationalizing `DATA_GOVERNANCE.md` sections 1–4 (provenance, freshness state, quality state, tier) as first-class typed fields surfaced on every metric and source card.
-- No backend migration in this pass — everything stays typed TS modules, shaped so a later Supabase move is a lift-and-shift.
+Use the 8 attached photos as the site's editorial imagery instead of the current Unsplash URLs. All pages that already render `EDITORIAL_IMAGES.*` (home, data, reports, watch-listen, counties, etc.) will pick up the new photos automatically — no route-by-route rewiring needed.
 
-## Part A — Design constitution
+## Mapping (photo → editorial slot)
 
-1. **Author `DESIGN_CONSTITUTION.md`** at repo root. One page: principles (evidence over ornament, hairline rules over shadows, serif for claims / sans for chrome / mono for provenance), palette rules (brick = accent only, slate-blue = secondary data, no gradients, no purple), typography scale, spacing rhythm, motion budget (≤150ms, no parallax), accessibility floor (WCAG 2.2 AA, visible focus rings on brick).
-2. **Harden `src/styles.css` tokens** — add semantic aliases the constitution names: `--evidence-tier-a/b/c/d/e`, `--freshness-current/due/overdue/superseded`, `--quality-verified/partial/contested/incomplete`. Register them in `@theme inline` so Tailwind classes (`bg-freshness-overdue`, `text-tier-a`) resolve. Extend `.dark` with the same set.
-3. **Add editorial utilities** to `styles.css`: `@utility eyebrow`, `@utility byline`, `@utility provenance-line` (mono, 11px), `@utility metric-figure` (serif, tabular-nums), `@utility rule-both`. Keep existing `catalog-card` / `small-caps`.
-4. **Component primitives** in `src/components/editorial.tsx` (extend existing): `Figure`, `Byline`, `Dateline`, `PullQuote`, `DataCallout`. All consume tokens; none accept raw color props.
-5. **Lint rail** — add an eslint rule (or a lightweight `scripts/check-design-tokens.mjs` in CI) that flags hardcoded color utilities (`text-white`, `bg-black`, `bg-[#…]`, `text-red-500`, etc.) in `src/**/*.tsx`.
+The `EDITORIAL_IMAGES` registry in `src/lib/editorial-images.ts` has 8 slots. One photo per slot, chosen so caption + image stay coherent:
 
-## Part B — Evidence & freshness architecture
+| Slot | Photo | Rationale |
+|---|---|---|
+| `region` | Berkeley-hills sunset over SF + Bay Bridge (`photo-1576848444197`) | Regional overview |
+| `bay` | Golden Gate panorama (`360_F_295998559`) | "Bay" hero |
+| `housing` | Homeless man under umbrella, SoMa rain (`2PG5CWD`) | Housing instability, human subject |
+| `city` | Transamerica pyramid at dusk (`images_12`) | Dense urban neighborhood |
+| `construction` | Bay Bridge + SF skyline dusk (`istockphoto-1136437406`) | Built environment / development |
+| `civic` | Bay Bridge alt angle (`istockphoto-1136437406_1`) | Institutional/infrastructure stand-in |
+| `records` | Oakland encampment, B&W (`2C0XPTY`) | Archival/documentary tone matches "records" caption |
+| `street` | Golden Gate at sunset (`istockphoto-1571494714`) | Street/landscape closer |
 
-1. **Extend `src/lib/sources.ts` `Source` type** with the governance fields (all optional at first, required on new records):
-   - `referencePeriod: { start: string; end: string }`
-   - `publishedAt: string` (ISO)
-   - `retrievedAt: string`
-   - `lastReviewedAt: string`
-   - `expectedCadence: 'daily'|'weekly'|'monthly'|'quarterly'|'annual'|'event-driven'|'irregular'`
-   - `freshness: 'CURRENT'|'DUE_SOON'|'OVERDUE'|'SUPERSEDED'|'HISTORICAL'|'UNKNOWN_CADENCE'`
-   - `quality: 'VERIFIED'|'PARTIALLY_SUBSTANTIATED'|'CONTESTED'|'INCOMPLETE'|'RETRACTED'|'PENDING_REVIEW'`
-   - `methodologyNote?: string`, `limitations?: string`, `supersedes?: string[]`, `supersededBy?: string`
-2. **New `src/lib/evidence/freshness.ts`** — pure functions: `computeFreshness(publishedAt, cadence, now)`, `freshnessRatio(...)`, `isStale(source)`. Deterministic; unit-testable.
-3. **New `src/lib/evidence/registry.ts`** — typed loader that reads `data/source-registry.json` (already exists) and joins by `sourceId` to `Source` records, so registry + records share one truth.
-4. **UI surfaces**:
-   - `SourceCard` gains a provenance strip (Tier badge · Freshness pill · Quality pill · "Reviewed {date}") using new tokens. Existing `LinkStatusChip` stays but moves next to Freshness.
-   - New `<EvidenceBadge tier freshness quality />` primitive in `src/components/evidence-badge.tsx`, reused by `SourceCard`, featured-investigations cards, and any homepage stat tile.
-   - New `<ProvenanceFooter source={...} />` for detail contexts (sources page rows, program pages) exposing the 12 public-trust fields from governance §12.
-5. **Cite integration** — `Cite`/`SourcesList` in `src/components/cite.tsx` render inline Freshness/Quality dots so a `[1]` visibly flags OVERDUE or CONTESTED.
-6. **Homepage & routes** — thread `EvidenceBadge` into: `index.tsx` featured investigations, `counts.tsx` PIT metrics, `spending.tsx` figures, `oak-311.tsx` live tile, `journalism.tsx` / `watch-listen.tsx` cards. Purely additive rendering — no data shape breaks.
+The unused duplicate (`istockphoto-476881195` — near-duplicate of the 1136437406 dusk shot) will be skipped; the two `1136437406` files are byte-identical variants used for `construction`/`civic`.
 
-## Part C — CI & governance loop
-1. Extend `scripts/check-source-freshness.mjs` to also compute freshness state for every record (not just registry entries) and write per-record status into `reports/source-freshness.json`.
-2. Add `scripts/validate-evidence-schema.mjs` (new): fails CI if a `Source` record is missing the new required governance fields *after* a grace flag date.
-3. Wire into `.github/workflows/data-integrity.yml`.
+## Implementation
 
-## Non-goals (this pass)
-- No Supabase migration.
-- No visual redesign of existing routes beyond token/badge additions.
-- No new content or new curated records.
-- No changes to `oak311` live-data pipeline.
+1. Upload each `/mnt/user-uploads/*.jpg|jpeg` via `lovable-assets create --file … --filename bay-<slot>.jpg > src/assets/bay-<slot>.jpg.asset.json` (8 pointer files, no binaries committed).
+2. Rewrite `src/lib/editorial-images.ts`:
+   - Drop the `unsplash()` helper.
+   - Import the 8 `.asset.json` pointers.
+   - Set each slot's `src` to the pointer's `url`; keep existing `alt`, `caption`, `credit`, `position` copy but update `credit` to "Photograph · Stock" (or keep "Editorial image") — captions still describe the concept, not the specific photo.
+   - Tune `position` per photo where the subject sits off-center (e.g. umbrella figure → `"center 65%"`, encampment → `"center"`).
+3. Leave `src/components/editorial-image.tsx` unchanged — the grayscale/contrast/saturate treatment already unifies mixed sources into the paper aesthetic.
+4. No route files change. Verify by loading `/`, `/data`, `/reports`, `/watch-listen`, `/counties` in the preview.
 
-## Files touched (preview)
+## Out of scope
 
-```text
-new   DESIGN_CONSTITUTION.md
-new   src/lib/evidence/freshness.ts
-new   src/lib/evidence/registry.ts
-new   src/components/evidence-badge.tsx
-new   src/components/provenance-footer.tsx
-new   scripts/validate-evidence-schema.mjs
-edit  src/styles.css                        (tokens + utilities)
-edit  src/lib/sources.ts                    (Source type extension)
-edit  src/components/source-card.tsx        (provenance strip)
-edit  src/components/editorial.tsx          (new primitives)
-edit  src/components/cite.tsx               (inline freshness/quality)
-edit  src/routes/{index,counts,spending,sources,oak-311,journalism,watch-listen}.tsx
-edit  scripts/check-source-freshness.mjs
-edit  .github/workflows/data-integrity.yml
-```
-
-## Open questions
-1. Should the new governance fields be **required immediately** (breaking build until every existing `Source` is backfilled) or **optional with a CI warning + hard-fail date**? Recommend the latter.
-2. Freshness/Quality pills on **every** card, or only on detail views and sources page (keeping catalog cards quieter)? Recommend everywhere, muted styling.
-3. Do you want the design constitution as a Markdown doc only, or also surfaced as a `/about/design` route on the site?
+- No new image slots or new placements on routes that don't currently render editorial images.
+- No changes to captions' meaning, layout, ratios, or the stone-paper visual treatment.
+- No edits to OG/social preview image.
