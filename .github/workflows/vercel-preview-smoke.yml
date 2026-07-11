@@ -1,0 +1,67 @@
+name: Vercel protected preview smoke test
+
+on:
+  deployment_status:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: vercel-preview-smoke-${{ github.event.deployment.environment || github.event.deployment.original_environment || 'unknown' }}-${{ github.event.deployment.ref || github.event.deployment.sha || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  smoke-test:
+    if: github.event.deployment_status.state == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - name: Resolve deployment context
+        id: context
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/resolve-vercel-preview-context.mjs
+
+      - name: Skip non-preview deployment
+        if: steps.context.outputs.should_run != 'true'
+        run: echo "Skipping non-preview deployment verification."
+
+      - name: Fail for untrusted fork deployment
+        if: steps.context.outputs.should_run == 'true' && steps.context.outputs.trusted != 'true'
+        run: |
+          echo "${{ steps.context.outputs.reason }}" >&2
+          exit 1
+
+      - name: Fail when deployment URL is unavailable
+        if: steps.context.outputs.should_run == 'true' && steps.context.outputs.trusted == 'true' && steps.context.outputs.deployment_url_available != 'true'
+        run: |
+          echo "Preview deployment URL is unavailable in the deployment_status event payload." >&2
+          exit 1
+
+      - name: Prepare Vercel bypass secret
+        if: steps.context.outputs.should_run == 'true' && steps.context.outputs.trusted == 'true' && steps.context.outputs.deployment_url_available == 'true'
+        env:
+          VERCEL_AUTOMATION_BYPASS_SECRET: ${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
+        run: |
+          if [ -z "${VERCEL_AUTOMATION_BYPASS_SECRET:-}" ]; then
+            echo "VERCEL_AUTOMATION_BYPASS_SECRET is required for protected preview verification." >&2
+            exit 1
+          fi
+          echo "::add-mask::${VERCEL_AUTOMATION_BYPASS_SECRET}"
+
+      - name: Run protected preview smoke test
+        if: steps.context.outputs.should_run == 'true' && steps.context.outputs.trusted == 'true' && steps.context.outputs.deployment_url_available == 'true'
+        env:
+          VERCEL_PREVIEW_URL: ${{ steps.context.outputs.deployment_url }}
+          VERCEL_AUTOMATION_BYPASS_SECRET: ${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
+        run: node scripts/vercel-preview-smoke-test.mjs
