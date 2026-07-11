@@ -298,6 +298,41 @@ export const HELP_RESOURCES: HelpResource[] = [
     notes:
       "Call or check the website for current program availability. Services and eligibility vary by program.",
   },
+  {
+    id: "HELP-ALA-0003",
+    organization: "Eden I&R — 211 Alameda County",
+    program: "Alameda County 211 information and referral",
+    categories: ["housing-crisis", "at-risk", "food-material", "health"],
+    counties: ["Alameda"],
+    serviceTypes: ["Information and referral", "Housing", "Food", "Utilities"],
+    phone: "211",
+    website: "https://www.edenir.org",
+    serviceArea: "Alameda County",
+    hours: "24 hours, 7 days",
+    languageAccess: "Multiple languages available",
+    accessMethod: "call-first",
+    lastVerified: "2026-07-11",
+    verificationSource: "https://www.edenir.org",
+    status: "VERIFIED",
+    notes:
+      "Dial 211 from an Alameda County phone, or call 888-886-9660. Operated by Eden I&R; the primary 211 provider for Alameda County.",
+  },
+  {
+    id: "HELP-ALA-0004",
+    organization: "Abode Services",
+    program: "Housing, rapid rehousing, and outreach — Alameda and Santa Clara",
+    categories: ["housing-crisis", "at-risk"],
+    counties: ["Alameda", "Santa Clara"],
+    serviceTypes: ["Rapid rehousing", "Permanent supportive housing", "Street outreach"],
+    website: "https://www.abodeservices.org",
+    serviceArea: "Alameda and Santa Clara counties",
+    accessMethod: "referral",
+    lastVerified: "2026-07-11",
+    verificationSource: "https://www.abodeservices.org",
+    status: "VERIFIED",
+    notes:
+      "Access typically through coordinated entry or referral partners. Visit the website for current program contacts.",
+  },
 
   // -------------------------------------------------------------------------
   // Santa Clara County
@@ -318,9 +353,58 @@ export const HELP_RESOURCES: HelpResource[] = [
     notes:
       "Destination: Home coordinates Santa Clara County's response. Use 211 or the website to find current access.",
   },
+  {
+    id: "HELP-SCL-0002",
+    organization: "HomeFirst Services of Santa Clara County",
+    program: "Shelter, outreach, and housing services",
+    categories: ["housing-crisis"],
+    counties: ["Santa Clara"],
+    serviceTypes: ["Shelter", "Outreach", "Housing navigation"],
+    phone: "408-539-2100",
+    website: "https://homefirstscc.org",
+    serviceArea: "Santa Clara County",
+    accessMethod: "call-first",
+    lastVerified: "2026-07-11",
+    verificationSource: "https://homefirstscc.org",
+    status: "VERIFIED",
+    notes:
+      "One of the largest shelter and housing providers in Santa Clara County. Call before traveling; availability changes.",
+  },
+  {
+    id: "HELP-SMC-0001",
+    organization: "LifeMoves",
+    program: "Shelter and interim housing — San Mateo and Santa Clara",
+    categories: ["housing-crisis"],
+    counties: ["San Mateo", "Santa Clara"],
+    serviceTypes: ["Interim housing", "Shelter", "Case management"],
+    website: "https://lifemoves.org",
+    serviceArea: "San Mateo and Santa Clara counties",
+    accessMethod: "referral",
+    lastVerified: "2026-07-11",
+    verificationSource: "https://lifemoves.org",
+    status: "VERIFIED",
+    notes:
+      "Access typically through coordinated entry, county referral, or 211. See website for current shelter contacts.",
+  },
+  {
+    id: "HELP-REG-0004",
+    organization: "All Home",
+    program: "Bay Area regional policy and systems change on homelessness",
+    categories: ["housing-crisis"],
+    counties: ["Regional"],
+    serviceTypes: ["Policy", "Research", "Regional coordination"],
+    website: "https://allhomeca.org",
+    serviceArea: "San Francisco Bay Area",
+    accessMethod: "referral",
+    lastVerified: "2026-07-11",
+    verificationSource: "https://allhomeca.org",
+    status: "VERIFIED",
+    notes:
+      "Regional intermediary focused on systemic solutions to homelessness in the Bay Area. Not a direct service provider.",
+  },
 
   // -------------------------------------------------------------------------
-  // Statewide
+  // Statewide and national
   // -------------------------------------------------------------------------
   {
     id: "HELP-CAL-0001",
@@ -357,5 +441,53 @@ export const HELP_RESOURCES: HelpResource[] = [
     status: "VERIFIED",
     notes:
       "Do not publish shelter locations publicly. The hotline provides confidential safety planning and local referrals.",
+  },
+  {
+    id: "HELP-CAL-0003",
+    organization: "National Coalition for the Homeless",
+    program: "Advocacy, education, and civil rights information",
+    categories: ["housing-crisis", "at-risk"],
+    counties: ["Statewide", "Regional"],
+    serviceTypes: ["Advocacy", "Education", "Civil rights information"],
+    website: "https://nationalhomeless.org",
+    serviceArea: "National",
+    accessMethod: "referral",
+    lastVerified: "2026-07-11",
+    verificationSource: "https://nationalhomeless.org",
+    status: "VERIFIED",
+    notes:
+      "National advocacy organization. Not a direct-service or shelter referral line. Useful for policy background and rights information.",
+  },
+  {
+    id: "HELP-CAL-0004",
+    organization: "National Alliance to End Homelessness",
+    program: "Policy research and best-practice guidance",
+    categories: ["housing-crisis"],
+    counties: ["Statewide", "Regional"],
+    serviceTypes: ["Policy research", "Technical assistance"],
+    website: "https://endhomelessness.org",
+    serviceArea: "National",
+    accessMethod: "referral",
+    lastVerified: "2026-07-11",
+    verificationSource: "https://endhomelessness.org",
+    status: "VERIFIED",
+    notes:
+      "Nonpartisan policy organization publishing evidence-based guidance on homelessness response and prevention.",
+  },
+  {
+    id: "HELP-CAL-0005",
+    organization: "National Low Income Housing Coalition",
+    program: "Housing policy research and Out of Reach report",
+    categories: ["at-risk"],
+    counties: ["Statewide", "Regional"],
+    serviceTypes: ["Housing policy research", "Data"],
+    website: "https://nlihc.org",
+    serviceArea: "National",
+    accessMethod: "referral",
+    lastVerified: "2026-07-11",
+    verificationSource: "https://nlihc.org",
+    status: "VERIFIED",
+    notes:
+      "Authoritative source on housing affordability and low-income housing policy. Publishes the annual Out of Reach and Gap reports.",
   },
 ];
