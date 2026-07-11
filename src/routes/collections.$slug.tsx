@@ -18,7 +18,7 @@ function CollectionPage() {
   const records = PUBLIC_CORPUS_RECORDS
     .filter((record) => {
       const haystack = `${record.title} ${record.publisher} ${record.jurisdiction}`.toLowerCase();
-      return collection.keywords.some((keyword) => haystack.includes(keyword.toLowerCase()));
+      return collection.keywords.some((keyword: string) => haystack.includes(keyword.toLowerCase()));
     })
     .sort((a, b) => b.year - a.year || a.legacyId - b.legacyId);
 
