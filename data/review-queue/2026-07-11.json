@@ -1,0 +1,82 @@
+{
+  "retrievalDate": "2026-07-11",
+  "status": "UNREVIEWED",
+  "promotionRule": "Do not promote any item in this file to VERIFIED without source review and corroboration where noted.",
+  "items": [
+    {
+      "provisionalId": "BE-INTAKE-2026-07-11-CWS-EASTBAY-001",
+      "title": "New disclosures show indicted trash haulers' reach into East Bay government",
+      "publisher": "San Francisco Chronicle",
+      "author": "Not captured in automated intake",
+      "url": "https://www.sfchronicle.com/eastbay/article/california-waste-solutions-shawn-wilson-22339745.php",
+      "publicationDate": "2026-07-10",
+      "retrievalDate": "2026-07-11",
+      "geography": ["Oakland", "Alameda County", "East Bay"],
+      "topicTags": ["procurement", "waste contracts", "public ethics", "campaign influence", "housing contracts", "corruption investigation"],
+      "systemTags": ["municipal contracting", "county governance", "public disclosure", "federal criminal investigation"],
+      "sourceClass": "LOCAL_INVESTIGATIVE_JOURNALISM",
+      "evidenceTier": "TIER_2_JOURNALISM_WITH_DOCUMENT_TARGETS",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "CORROBORATION_REQUIRED",
+      "summary": "Reporting identifies an Alameda County official who received consulting income from California Waste Solutions while the company maintained major public contracts and was linked to an existing federal corruption case involving Oakland political figures.",
+      "methodologicalLimitations": "This is journalism, not a primary record set. Claims should be checked against federal court filings, Form 700 disclosures, contracts, invoices, communications, sponsorship records, and procurement files.",
+      "suggestedRelatedRecords": [
+        "Federal indictments, superseding indictments, plea filings, and exhibits involving California Waste Solutions, David Duong, Andy Duong, Sheng Thao, Andre Jones, or Evolutionary Homes",
+        "Alameda County Form 700 filings and amendments for relevant officials",
+        "Oakland and Alameda County contracts, amendments, procurement scoring, invoices, and payment records involving California Waste Solutions or Evolutionary Homes",
+        "Public sponsorship agreements and communications involving local media, elected offices, or county staff"
+      ],
+      "reviewPriority": "HIGH"
+    },
+    {
+      "provisionalId": "BE-INTAKE-2026-07-11-SBDC-IMPACT-002",
+      "title": "The Impact of Publicly Funded Small Business Advisory Services: Firm Take-up and Performance in the United States",
+      "publisher": "arXiv",
+      "author": "Scott Kaplan; Ryan Raimondi",
+      "url": "https://arxiv.org/abs/2607.07849",
+      "publicationDate": "2026-07-08",
+      "retrievalDate": "2026-07-11",
+      "geography": ["Northern California", "United States"],
+      "topicTags": ["small business", "entrepreneurship", "technical assistance", "revenue", "employment"],
+      "systemTags": ["SBDC", "publicly funded advisory services", "economic development"],
+      "sourceClass": "ACADEMIC_WORKING_PAPER",
+      "evidenceTier": "TIER_2_QUASI_EXPERIMENTAL_RESEARCH",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "PROMISING_NOT_PEER_REVIEWED",
+      "summary": "Using Northern California SBDC administrative data from 2006 through 2023 and changes in geographic proximity caused by center openings and closures, the paper estimates that additional consulting time increased firm revenue and employment and that publicly funded advisory services were cost-effective.",
+      "methodologicalLimitations": "The paper is a recent working paper and may not yet be peer reviewed. External validity beyond the Northern California SBDC network and sensitivity to the instrumental-variable assumptions require review.",
+      "suggestedRelatedRecords": [
+        "Northern California SBDC annual reports, center locations, closures, openings, and program budgets",
+        "SBA Small Business Development Center grant awards and performance metrics",
+        "Local procurement and technical-assistance programs serving Oakland and other Bay Area entrepreneurs"
+      ],
+      "reviewPriority": "MEDIUM_HIGH"
+    },
+    {
+      "provisionalId": "BE-INTAKE-2026-07-11-SF-AFFHOUSING-FINANCE-003",
+      "title": "San Francisco's affordable housing funding fight enters a new phase",
+      "publisher": "San Francisco Chronicle",
+      "author": "Not captured in automated intake",
+      "url": "https://www.sfchronicle.com/realestate/article/affordable-housing-22329253.php",
+      "publicationDate": "2026-07-08",
+      "retrievalDate": "2026-07-11",
+      "geography": ["San Francisco"],
+      "topicTags": ["affordable housing", "eviction defense", "transfer tax", "housing trust fund", "ballot measure"],
+      "systemTags": ["municipal finance", "housing production", "tenant protection", "ballot policy"],
+      "sourceClass": "LOCAL_POLICY_JOURNALISM",
+      "evidenceTier": "TIER_2_POLICY_REPORTING",
+      "freshnessState": "NEW_THIS_WEEK",
+      "evidenceQualityState": "PRIMARY_RECORDS_NEEDED",
+      "summary": "Reporting describes competing San Francisco proposals to dedicate or alter property-transfer-tax revenue, expand housing trust funding, support eviction defense, and change inclusionary-housing requirements.",
+      "methodologicalLimitations": "The article summarizes active policy proposals. Ballot text, fiscal analyses, controller estimates, legislative files, and campaign disclosures should control over narrative descriptions.",
+      "suggestedRelatedRecords": [
+        "Affordable Housing Guarantee Act ballot text and legal analysis",
+        "San Francisco Controller fiscal analyses",
+        "Board of Supervisors legislative files and committee reports",
+        "Proposition I revenue history and allocation records",
+        "Inclusionary housing feasibility studies and proposed amendments"
+      ],
+      "reviewPriority": "MEDIUM"
+    }
+  ]
+}
