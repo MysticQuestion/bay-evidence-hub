@@ -8,11 +8,35 @@ export const Route = createFileRoute("/methodology")({
 });
 
 const MEASURES = [
-  { name: "PIT stock", question: "How many people were identified as homeless on one specified night?", warning: "A one-night estimate is not the number of distinct people who experience homelessness during a year." },
-  { name: "HIC capacity", question: "What shelter and housing inventory was available on the inventory date?", warning: "Inventory does not establish actual utilization, quality, eligibility, or durable outcomes." },
-  { name: "HMIS / service-system flow", question: "How many people interacted with participating homelessness services over a period?", warning: "Service-system data exclude people who never interact with participating programs and can be affected by data quality and coverage." },
-  { name: "Inflow", question: "How many people newly entered homelessness during the period?", warning: "First-time-system contact is not always identical to first lifetime homelessness." },
-  { name: "Durable exit", question: "How many people entered stable housing and remained housed over a meaningful follow-up interval?", warning: "Placement without retention follow-up is an incomplete outcome measure." },
+  {
+    name: "PIT stock",
+    question: "How many people were identified as homeless on one specified night?",
+    warning:
+      "A one-night estimate is not the number of distinct people who experience homelessness during a year.",
+  },
+  {
+    name: "HIC capacity",
+    question: "What shelter and housing inventory was available on the inventory date?",
+    warning:
+      "Inventory does not establish actual utilization, quality, eligibility, or durable outcomes.",
+  },
+  {
+    name: "HMIS / service-system flow",
+    question: "How many people interacted with participating homelessness services over a period?",
+    warning:
+      "Service-system data exclude people who never interact with participating programs and can be affected by data quality and coverage.",
+  },
+  {
+    name: "Inflow",
+    question: "How many people newly entered homelessness during the period?",
+    warning: "First-time-system contact is not always identical to first lifetime homelessness.",
+  },
+  {
+    name: "Durable exit",
+    question:
+      "How many people entered stable housing and remained housed over a meaningful follow-up interval?",
+    warning: "Placement without retention follow-up is an incomplete outcome measure.",
+  },
 ] as const;
 
 const QUALITY_STATES = [
@@ -38,7 +62,9 @@ export function MethodologyPage() {
         <section>
           <h2 className="font-serif text-3xl">Evidence hierarchy</h2>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            Tiers describe evidentiary role, not moral worth. Administrative data, scholarship, journalism, and lived-experience evidence answer different questions and should be triangulated rather than flattened into one credibility score.
+            Tiers describe evidentiary role, not moral worth. Administrative data, scholarship,
+            journalism, and lived-experience evidence answer different questions and should be
+            triangulated rather than flattened into one credibility score.
           </p>
           <div className="mt-6 divide-y divide-border border-y border-border">
             {EVIDENCE_TIERS.map((item) => (
@@ -52,11 +78,15 @@ export function MethodologyPage() {
         </section>
 
         <section>
-          <h2 className="font-serif text-3xl">Never collapse stock, flow, inflow, and durable exits</h2>
+          <h2 className="font-serif text-3xl">
+            Never collapse stock, flow, inflow, and durable exits
+          </h2>
           <div className="mt-6 divide-y divide-border border-y border-border">
             {MEASURES.map((item) => (
               <div key={item.name} className="grid gap-3 py-5 lg:grid-cols-[12rem_1fr_1fr]">
-                <div className="font-mono text-xs uppercase tracking-wide text-brick">{item.name}</div>
+                <div className="font-mono text-xs uppercase tracking-wide text-brick">
+                  {item.name}
+                </div>
                 <div className="text-sm leading-relaxed">{item.question}</div>
                 <div className="text-sm leading-relaxed text-muted-foreground">{item.warning}</div>
               </div>
@@ -68,13 +98,21 @@ export function MethodologyPage() {
           <div>
             <h2 className="font-serif text-3xl">Cross-sectional versus longitudinal evidence</h2>
             <p className="mt-4 text-sm leading-relaxed text-foreground/85">
-              Cross-sectional studies describe people observed at a point or period. They are powerful for prevalence, characteristics, and associations, but can overrepresent people with long-duration episodes. Longitudinal studies follow people through time and are stronger for trajectories, exits, returns, and temporal ordering. Bay Evidence will not describe CASPEH as longitudinal; its findings must be read with its cross-sectional design and duration-bias caution intact.
+              Cross-sectional studies describe people observed at a point or period. They are
+              powerful for prevalence, characteristics, and associations, but can overrepresent
+              people with long-duration episodes. Longitudinal studies follow people through time
+              and are stronger for trajectories, exits, returns, and temporal ordering. Bay Evidence
+              will not describe CASPEH as longitudinal; its findings must be read with its
+              cross-sectional design and duration-bias caution intact.
             </p>
           </div>
           <div>
             <h2 className="font-serif text-3xl">Conflicting sources</h2>
             <p className="mt-4 text-sm leading-relaxed text-foreground/85">
-              When credible sources disagree, Bay Evidence should display the disagreement, definitions, universes, dates, and methodological differences. It should not silently select the more convenient number. A conflict can be evidence about measurement architecture, not merely an editorial inconvenience.
+              When credible sources disagree, Bay Evidence should display the disagreement,
+              definitions, universes, dates, and methodological differences. It should not silently
+              select the more convenient number. A conflict can be evidence about measurement
+              architecture, not merely an editorial inconvenience.
             </p>
           </div>
         </section>
@@ -94,14 +132,22 @@ export function MethodologyPage() {
         <section>
           <h2 className="font-serif text-3xl">Link audit policy</h2>
           <p className="mt-4 max-w-4xl text-sm leading-relaxed text-foreground/85">
-            The source ledger distinguishes live, platform-unverified, fetch-limited, and moved-or-unconfirmed destinations. “An automated agent could not retrieve this page” is not logically equivalent to “the source is dead.” Constrained sources remain visible with their status and are not silently removed.
+            The source ledger distinguishes live, platform-unverified, fetch-limited, and
+            moved-or-unconfirmed destinations. “An automated agent could not retrieve this page” is
+            not logically equivalent to “the source is dead.” Constrained sources remain visible
+            with their status and are not silently removed.
           </p>
         </section>
 
         <section>
           <h2 className="font-serif text-3xl">Version control and corrections</h2>
           <p className="mt-4 max-w-4xl text-sm leading-relaxed text-foreground/85">
-            Important metrics should expose source date, publication date, retrieval date, geography, population universe, methodology version, known exclusions, missingness, revision history, comparability warnings, review status, and verification status. Corrections should be public and dated. Changes in counting method, eligibility, geography, or administrative coverage must be treated as potential method breaks rather than invisible footnotes.
+            Important metrics should expose source date, publication date, retrieval date,
+            geography, population universe, methodology version, known exclusions, missingness,
+            revision history, comparability warnings, review status, and verification status.
+            Corrections should be public and dated. Changes in counting method, eligibility,
+            geography, or administrative coverage must be treated as potential method breaks rather
+            than invisible footnotes.
           </p>
         </section>
       </main>

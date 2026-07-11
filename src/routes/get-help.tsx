@@ -175,7 +175,7 @@ function GetHelpPage() {
 
             {filtered.length === 0 ? (
               <div className="border border-border p-8 text-center text-sm text-muted-foreground">
-                <p>No verified resources match this selection.</p>
+                <p>No currently checked resources match this selection.</p>
                 <p className="mt-2">
                   Try "All counties" or{" "}
                   <button
@@ -229,6 +229,13 @@ function GetHelpPage() {
 }
 
 function ResourcePanel({ resource }: { resource: (typeof HELP_RESOURCES)[number] }) {
+  const displayStatus =
+    resource.status === "VERIFIED"
+      ? "CHECKED"
+      : resource.status === "NEEDS_UPDATE"
+        ? "NEEDS UPDATE"
+        : resource.status.replace(/_/g, " ");
+
   const statusColor =
     resource.status === "VERIFIED"
       ? "text-green-700 border-green-200 bg-green-50"
@@ -243,9 +250,9 @@ function ResourcePanel({ resource }: { resource: (typeof HELP_RESOURCES)[number]
           <div className="flex flex-wrap items-center gap-2 mb-1">
             <span
               className={`font-mono text-[11px] border px-1.5 py-0.5 ${statusColor}`}
-              aria-label={`Status: ${resource.status.replace(/_/g, " ")}`}
+              aria-label={`Status: ${displayStatus}`}
             >
-              {resource.status.replace(/_/g, " ")}
+              {displayStatus}
             </span>
             {resource.counties.slice(0, 3).map((c) => (
               <span

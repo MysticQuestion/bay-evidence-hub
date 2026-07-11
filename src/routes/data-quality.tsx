@@ -24,10 +24,19 @@ const FIELDS = [
 
 const STATES = [
   ["CURRENT", "Verified and methodologically comparable for the intended analysis."],
-  ["CURRENT_PROVISIONAL", "Recent data available, but revision or methodological clarification remains possible."],
+  [
+    "CURRENT_PROVISIONAL",
+    "Recent data available, but revision or methodological clarification remains possible.",
+  ],
   ["STALE", "Historically useful, but not suitable for claims about current conditions."],
-  ["METHOD_BREAK", "A change in method, timing, definitions, or coverage compromises direct comparison."],
-  ["PARTIAL_COVERAGE", "The data universe excludes meaningful parts of the target population or geography."],
+  [
+    "METHOD_BREAK",
+    "A change in method, timing, definitions, or coverage compromises direct comparison.",
+  ],
+  [
+    "PARTIAL_COVERAGE",
+    "The data universe excludes meaningful parts of the target population or geography.",
+  ],
   ["CONFLICTED", "Credible sources disagree materially and the discrepancy is not yet reconciled."],
   ["SOURCE_NEEDED", "A claim or figure is circulating without an adequate authoritative source."],
   ["UNDER_REVIEW", "Discovered or ingested but not cleared for headline or analytical use."],
@@ -46,7 +55,9 @@ function DataQualityPage() {
           <h2 className="font-serif text-3xl">Minimum public metadata</h2>
           <div className="mt-6 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
             {FIELDS.map((field) => (
-              <div key={field} className="bg-background p-4 font-mono text-xs text-foreground/80">{field}</div>
+              <div key={field} className="bg-background p-4 font-mono text-xs text-foreground/80">
+                {field}
+              </div>
             ))}
           </div>
         </section>
@@ -67,13 +78,20 @@ function DataQualityPage() {
           <div>
             <h2 className="font-serif text-2xl">Comparability is not automatic</h2>
             <p className="mt-3 text-sm leading-relaxed text-foreground/85">
-              Two jurisdictions can publish measures with the same label while using different universes, geographies, collection windows, deduplication rules, or operational definitions. A trend can also break when one jurisdiction changes enumeration timing, survey approach, administrative coverage, or eligibility rules. Bay Evidence should make those method breaks visible at the point of use.
+              Two jurisdictions can publish measures with the same label while using different
+              universes, geographies, collection windows, deduplication rules, or operational
+              definitions. A trend can also break when one jurisdiction changes enumeration timing,
+              survey approach, administrative coverage, or eligibility rules. Bay Evidence should
+              make those method breaks visible at the point of use.
             </p>
           </div>
           <div>
             <h2 className="font-serif text-2xl">Harmonization is documented transformation</h2>
             <p className="mt-3 text-sm leading-relaxed text-foreground/85">
-              Harmonizing data does not mean forcing every source into one false equivalence. It means preserving original values, documenting transformations, maintaining versioned definitions, and exposing what remains incomparable. The original source should always remain recoverable.
+              Harmonizing data does not mean forcing every source into one false equivalence. It
+              means preserving original values, documenting transformations, maintaining versioned
+              definitions, and exposing what remains incomparable. The original source should always
+              remain recoverable.
             </p>
           </div>
         </section>

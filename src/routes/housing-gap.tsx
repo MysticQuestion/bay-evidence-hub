@@ -1,5 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from "recharts";
+import {
+  BarChart,
+  Bar,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  Legend,
+  ResponsiveContainer,
+} from "recharts";
 import { PageHeader } from "@/components/editorial";
 import { Cite, SourcesList } from "@/components/cite";
 import { RHNA_ROWS, RHNA_REGIONAL } from "@/lib/data/rhna";
@@ -8,9 +17,16 @@ export const Route = createFileRoute("/housing-gap")({
   head: () => ({
     meta: [
       { title: "Housing Production vs Need · BAHEC" },
-      { name: "description", content: "RHNA 6th cycle allocations (2023–2031) versus permits issued to date in the nine Bay Area counties." },
+      {
+        name: "description",
+        content:
+          "RHNA 6th cycle allocations (2023–2031) versus permits issued to date in the nine Bay Area counties.",
+      },
       { property: "og:title", content: "Housing Production vs Need · BAHEC" },
-      { property: "og:description", content: "How Bay Area counties compare to their state-mandated housing targets." },
+      {
+        property: "og:description",
+        content: "How Bay Area counties compare to their state-mandated housing targets.",
+      },
     ],
   }),
   component: HousingGapPage,
@@ -37,23 +53,44 @@ function HousingGapPage() {
       />
       <div className="mx-auto max-w-7xl px-6 py-10 space-y-12">
         <section className="grid gap-4 sm:grid-cols-3">
-          <Stat label="Regional RHNA (2023–2031)" value={RHNA_REGIONAL.allocated.toLocaleString()} cite={1} />
-          <Stat label="Permits issued to date" value={RHNA_REGIONAL.permitted.toLocaleString()} cite={2} />
+          <Stat
+            label="Regional RHNA (2023–2031)"
+            value={RHNA_REGIONAL.allocated.toLocaleString()}
+            cite={1}
+          />
+          <Stat
+            label="Permits issued to date"
+            value={RHNA_REGIONAL.permitted.toLocaleString()}
+            cite={2}
+          />
           <Stat label="Cycle shortfall" value={`${shortfallPct}%`} cite={2} />
         </section>
 
         <section>
           <h2 className="font-serif text-2xl mb-2">Allocated vs permitted by county</h2>
           <p className="mb-4 text-sm text-muted-foreground">
-            Grouped bars compare 8-year RHNA allocation to cumulative permits issued through the most recent HCD APR reporting cycle.<Cite n={[1, 2]} />
+            Grouped bars compare 8-year RHNA allocation to cumulative permits issued through the
+            most recent HCD APR reporting cycle.
+            <Cite n={[1, 2]} />
           </p>
           <div className="rounded-sm border border-border bg-background p-4">
             <ResponsiveContainer width="100%" height={420}>
               <BarChart data={chartData} margin={{ top: 10, right: 20, left: 0, bottom: 40 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e5e0d6" />
-                <XAxis dataKey="county" stroke="#666" fontSize={11} angle={-25} textAnchor="end" interval={0} height={70} />
+                <XAxis
+                  dataKey="county"
+                  stroke="#666"
+                  fontSize={11}
+                  angle={-25}
+                  textAnchor="end"
+                  interval={0}
+                  height={70}
+                />
                 <YAxis stroke="#666" fontSize={12} />
-                <Tooltip contentStyle={{ fontSize: 12 }} formatter={(v: number) => v.toLocaleString()} />
+                <Tooltip
+                  contentStyle={{ fontSize: 12 }}
+                  formatter={(v: number) => v.toLocaleString()}
+                />
                 <Legend />
                 <Bar dataKey="Allocated" fill="#3a5a78" />
                 <Bar dataKey="Permitted" fill="#a1362b" />
@@ -85,9 +122,18 @@ function HousingGapPage() {
                       <td className="p-2 text-right font-mono">{r.allocated.toLocaleString()}</td>
                       <td className="p-2 text-right font-mono">{r.permitted.toLocaleString()}</td>
                       <td className="p-2 text-right font-mono">{pct.toFixed(1)}%</td>
-                      <td className="p-2 text-right font-mono">{(r.allocated - r.permitted).toLocaleString()}</td>
+                      <td className="p-2 text-right font-mono">
+                        {(r.allocated - r.permitted).toLocaleString()}
+                      </td>
                       <td className="p-2">
-                        <a href={r.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-brick hover:underline">HCD APR ↗</a>
+                        <a
+                          href={r.sourceUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-brick hover:underline"
+                        >
+                          HCD APR ↗
+                        </a>
                       </td>
                     </tr>
                   );
@@ -99,13 +145,28 @@ function HousingGapPage() {
 
         <SourcesList
           sources={[
-            { n: 1, label: "Regional Housing Needs Allocation (RHNA)", url: "https://abag.ca.gov/our-work/housing/rhna-regional-housing-needs-allocation", publisher: "ABAG / MTC" },
-            { n: 2, label: "Annual Progress Reports (APR) dashboard", url: "https://www.hcd.ca.gov/planning-and-community-development/annual-progress-reports", publisher: "California HCD" },
-            { n: 3, label: "Housing Element Sites Inventory data", url: "https://www.hcd.ca.gov/planning-and-community-development/housing-elements", publisher: "California HCD" },
+            {
+              n: 1,
+              label: "Regional Housing Needs Allocation (RHNA)",
+              url: "https://abag.ca.gov/our-work/housing/rhna-regional-housing-needs-allocation",
+              publisher: "ABAG / MTC",
+            },
+            {
+              n: 2,
+              label: "Annual Progress Reports (APR) dashboard",
+              url: "https://www.hcd.ca.gov/planning-and-community-development/annual-progress-reports",
+              publisher: "California HCD",
+            },
+            {
+              n: 3,
+              label: "Housing Element Sites Inventory data",
+              url: "https://www.hcd.ca.gov/planning-and-community-development/housing-elements",
+              publisher: "California HCD",
+            },
           ]}
         >
-          RHNA covers all income levels; permit counts reflect all units
-          permitted regardless of affordability.
+          RHNA covers all income levels; permit counts reflect all units permitted regardless of
+          affordability.
         </SourcesList>
       </div>
     </>

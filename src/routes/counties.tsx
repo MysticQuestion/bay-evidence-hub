@@ -24,11 +24,16 @@ function CountiesPage() {
         <div className="divide-y divide-border border-y border-border">
           {COUNTY_ROOMS.map((room) => {
             const sourceCount = PUBLIC_CORPUS_RECORDS.filter((record) =>
-              record.jurisdiction.toLowerCase().includes(room.name.replace(" County", "").toLowerCase()),
+              record.jurisdiction
+                .toLowerCase()
+                .includes(room.name.replace(" County", "").toLowerCase()),
             ).length;
 
             return (
-              <article key={room.slug} className="grid gap-4 py-6 md:grid-cols-[14rem_1fr_8rem] md:items-start">
+              <article
+                key={room.slug}
+                className="grid gap-4 py-6 md:grid-cols-[14rem_1fr_8rem] md:items-start"
+              >
                 <div>
                   <Link
                     to="/counties/$slug"
@@ -37,10 +42,18 @@ function CountiesPage() {
                   >
                     {room.name}
                   </Link>
-                  <div className="mt-2 text-xs text-muted-foreground">{sourceCount} verified sources</div>
+                  <div className="mt-2 text-xs text-muted-foreground">
+                    {sourceCount} verified sources
+                  </div>
                 </div>
                 <p className="text-sm leading-relaxed text-foreground/80">{room.geographyNote}</p>
-                <Link to="/counties/$slug" params={{ slug: room.slug }} className="text-sm font-semibold text-brick hover:underline">Explore →</Link>
+                <Link
+                  to="/counties/$slug"
+                  params={{ slug: room.slug }}
+                  className="text-sm font-semibold text-brick hover:underline"
+                >
+                  Explore →
+                </Link>
               </article>
             );
           })}

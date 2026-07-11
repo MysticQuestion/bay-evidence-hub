@@ -8,9 +8,9 @@ export const Route = createFileRoute("/evidence-brief")({
 });
 
 function RecentResearchPage() {
-  const research = PUBLIC_CORPUS_RECORDS
-    .filter((record) => (record.tier === "B" || record.tier === "C") && record.year >= 2024)
-    .sort((a, b) => b.year - a.year || b.legacyId - a.legacyId);
+  const research = PUBLIC_CORPUS_RECORDS.filter(
+    (record) => (record.tier === "B" || record.tier === "C") && record.year >= 2024,
+  ).sort((a, b) => b.year - a.year || b.legacyId - a.legacyId);
 
   return (
     <>
@@ -22,7 +22,10 @@ function RecentResearchPage() {
       <main className="mx-auto max-w-6xl px-6 py-10">
         <div className="divide-y divide-border border-y border-border">
           {research.map((record) => (
-            <article key={record.legacyId} className="grid gap-4 py-6 md:grid-cols-[7rem_1fr_16rem]">
+            <article
+              key={record.legacyId}
+              className="grid gap-4 py-6 md:grid-cols-[7rem_1fr_16rem]"
+            >
               <div className="font-mono text-xs text-muted-foreground">{record.year}</div>
               <div>
                 <a

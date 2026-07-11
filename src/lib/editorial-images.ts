@@ -33,42 +33,48 @@ export const EDITORIAL_IMAGES = {
   housing: {
     src: housingAsset.url,
     alt: "A person sheltering under an umbrella on a rain-soaked San Francisco sidewalk beside a construction fence",
-    caption: "Housing instability begins long before a person appears in a shelter or street count.",
+    caption:
+      "Housing instability begins long before a person appears in a shelter or street count.",
     credit: "Photograph · Bay Evidence archive",
     position: "center 60%",
   },
   city: {
     src: cityAsset.url,
     alt: "The Transamerica Pyramid and downtown San Francisco skyline at dusk",
-    caption: "Regional patterns become visible only when data are compared across places and over time.",
+    caption:
+      "Regional patterns become visible only when data are compared across places and over time.",
     credit: "Photograph · Bay Evidence archive",
     position: "center",
   },
   construction: {
     src: constructionAsset.url,
     alt: "Bay Bridge and the downtown San Francisco skyline at sunset",
-    caption: "Housing supply, preservation, affordability, and public subsidy affect different parts of the crisis.",
+    caption:
+      "Housing supply, preservation, affordability, and public subsidy affect different parts of the crisis.",
     credit: "Photograph · Bay Evidence archive",
     position: "center",
   },
   civic: {
     src: civicAsset.url,
     alt: "San Francisco skyline and the Bay Bridge at twilight",
-    caption: "Accountability requires tracing decisions across agencies, contracts, providers, and outcomes.",
+    caption:
+      "Accountability requires tracing decisions across agencies, contracts, providers, and outcomes.",
     credit: "Photograph · Bay Evidence archive",
     position: "center",
   },
   records: {
     src: recordsAsset.url,
     alt: "Black-and-white view of a homeless encampment in Oakland, California",
-    caption: "Audits, count reports, court decisions, contracts, and public records are evidence objects—not decoration.",
+    caption:
+      "Audits, count reports, court decisions, contracts, and public records are evidence objects—not decoration.",
     credit: "Photograph · Bay Evidence archive",
     position: "center",
   },
   street: {
     src: streetAsset.url,
     alt: "Golden Gate Bridge at sunset with the Marin headlands and the Pacific",
-    caption: "Street conditions are local, but the forces producing housing loss are regional and institutional.",
+    caption:
+      "Street conditions are local, but the forces producing housing loss are regional and institutional.",
     credit: "Photograph · Bay Evidence archive",
     position: "center",
   },

@@ -30,12 +30,14 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
       "New reporting identified another Alameda County official who accepted consulting income from California Waste Solutions while the company held major public contracts and was already connected to a federal corruption investigation involving Oakland political figures.",
     whyItMatters:
       "The disclosures raise broader procurement, disclosure, lobbying, sponsorship, and conflict-of-interest questions around a contractor operating across East Bay government. The next evidence step is documentary: Form 700 filings, contracts, amendments, invoices, sponsorship records, communications, and procurement scoring.",
-    watch: "Federal filings, amended disclosure forms, Alameda County ethics review, Oakland and county contract records, subcontractors, sponsorship agreements, and any new indictments or plea filings.",
+    watch:
+      "Federal filings, amended disclosure forms, Alameda County ethics review, Oakland and county contract records, subcontractors, sponsorship agreements, and any new indictments or plea filings.",
     geography: "Oakland · Alameda County · East Bay",
     sourceClass: "Local investigative journalism · records follow-up required",
     publishedAt: "2026-07-10",
     updatedAt: "2026-07-11T08:10:00-07:00",
-    sourceUrl: "https://www.sfchronicle.com/eastbay/article/california-waste-solutions-shawn-wilson-22339745.php",
+    sourceUrl:
+      "https://www.sfchronicle.com/eastbay/article/california-waste-solutions-shawn-wilson-22339745.php",
   },
   {
     id: "BE-2026-07-10-005",
@@ -46,7 +48,8 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
       "The 21st Century ROAD to Housing Act cleared Congress. President Trump declined to sign it while protesting Congress's failure to enact his preferred voter-identification legislation; the measure is expected to become law through the constitutional presentment process.",
     whyItMatters:
       "Housing policy is being entangled with election-administration demands. Implementation, rulemaking, appropriations, and executive compliance now deserve close scrutiny.",
-    watch: "Final effective date, HUD rulemaking, appropriations, implementation guidance, and any administrative delay.",
+    watch:
+      "Final effective date, HUD rulemaking, appropriations, implementation guidance, and any administrative delay.",
     geography: "United States · California implications",
     sourceClass: "National journalism · legislative development",
     publishedAt: "2026-07-10",
@@ -62,12 +65,14 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
       "President Trump dismissed the remaining members of the bipartisan Election Assistance Commission, leaving the commission without Senate-confirmed leadership. Reuters subsequently reported that administration officials had explored emergency and administrative routes to bypass the commission while seeking proof-of-citizenship and voting-system changes.",
     whyItMatters:
       "The EAC supports state and local election administrators, certifies voting systems, and administers election-security resources. The combination of leadership removal and reported bypass planning materially increases legal, operational, and democratic-risk concerns before the 2026 midterms.",
-    watch: "Replacement nominations, litigation, emergency-power claims, voter-registration form changes, voting-system guidance, grant disbursement, and state contingency planning.",
+    watch:
+      "Replacement nominations, litigation, emergency-power claims, voter-registration form changes, voting-system guidance, grant disbursement, and state contingency planning.",
     geography: "United States · all Bay Area counties",
     sourceClass: "National investigative journalism · federal governance",
     publishedAt: "2026-07-10",
     updatedAt: "2026-07-11T08:05:00-07:00",
-    sourceUrl: "https://www.reuters.com/legal/government/trump-officials-sought-ways-sidestep-election-agency-before-firings-sources-say-2026-07-11/",
+    sourceUrl:
+      "https://www.reuters.com/legal/government/trump-officials-sought-ways-sidestep-election-agency-before-firings-sources-say-2026-07-11/",
   },
   {
     id: "BE-2026-07-10-003",
@@ -78,12 +83,14 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
       "$7 million in privately raised funds will support repairs across 63 nonprofit-operated supportive-housing buildings. Reporting identified a roughly 9% vacancy rate in May 2026 and a 163-day median placement process.",
     whyItMatters:
       "Vacant supportive-housing units during a homelessness crisis can reveal capital deterioration, inspection delays, contracting friction, staffing shortages, or referral-system failures.",
-    watch: "Property-level awards, repair completion dates, vacancy definitions, unit-return-to-service metrics, and referral-to-move-in times.",
+    watch:
+      "Property-level awards, repair completion dates, vacancy definitions, unit-return-to-service metrics, and referral-to-move-in times.",
     geography: "San Francisco",
     sourceClass: "Local journalism · corroboration targets identified",
     publishedAt: "2026-06-26",
     updatedAt: "2026-07-10T11:00:00-07:00",
-    sourceUrl: "https://www.sfchronicle.com/sf/article/supportive-housing-private-funding-22311924.php",
+    sourceUrl:
+      "https://www.sfchronicle.com/sf/article/supportive-housing-private-funding-22311924.php",
   },
   {
     id: "BE-2026-07-10-002",
@@ -94,7 +101,8 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
       "SB 79 took effect July 1, expanding housing capacity near qualifying transit stations in designated urban transit counties, including Alameda, San Francisco, San Mateo, and Santa Clara.",
     whyItMatters:
       "The law changes development capacity near major transit, with potential effects on land values, displacement pressure, affordable-housing negotiations, infrastructure demand, and construction geography.",
-    watch: "Local implementing ordinances, alternative plans, exemption maps, demolition applications, transit-agency land dispositions, and early development filings.",
+    watch:
+      "Local implementing ordinances, alternative plans, exemption maps, demolition applications, transit-agency land dispositions, and early development filings.",
     geography: "Alameda · San Francisco · San Mateo · Santa Clara",
     sourceClass: "State law · implementation watch",
     publishedAt: "2025-10-10",
@@ -105,12 +113,14 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     id: "BE-2026-07-10-001",
     rank: 1,
     status: "IMPLEMENTATION",
-    title: "California housing, homelessness, and behavioral-health governance enters a new implementation phase",
+    title:
+      "California housing, homelessness, and behavioral-health governance enters a new implementation phase",
     summary:
       "California's cabinet-level housing and homelessness reorganization is now in its implementation period while Behavioral Health Services Act requirements reshape county spending priorities for housing and intensive treatment.",
     whyItMatters:
       "Agency reorganization and county behavioral-health financing now create a connected accountability question: who controls funds, what is purchased, what capacity comes online, and what outcomes are reported.",
-    watch: "Nine-county BHSA plans, housing allocations, contracts, enforcement notices, implementation benchmarks, and the distinction between permanent housing, temporary placements, and institutional capacity.",
+    watch:
+      "Nine-county BHSA plans, housing allocations, contracts, enforcement notices, implementation benchmarks, and the distinction between permanent housing, temporary placements, and institutional capacity.",
     geography: "California · nine Bay Area counties",
     sourceClass: "State policy · county implementation watch",
     publishedAt: "2026-07-01",

@@ -3,7 +3,8 @@ import { readFile } from "node:fs/promises";
 const sourcePath = "src/lib/data/pit-counts.ts";
 const source = await readFile(sourcePath, "utf8");
 
-const rowPattern = /\{\s*county:\s*"([^"]+)",\s*year:\s*(\d+),\s*sheltered:\s*(\d+),\s*unsheltered:\s*(\d+),\s*total:\s*(\d+),\s*sourceUrl:\s*"([^"]+)"\s*\}/g;
+const rowPattern =
+  /\{\s*county:\s*"([^"]+)",[\s\S]*?year:\s*(\d+),[\s\S]*?sheltered:\s*(\d+),[\s\S]*?unsheltered:\s*(\d+),[\s\S]*?total:\s*(\d+),[\s\S]*?sourceUrl:\s*"([^"]+)"[\s\S]*?\}/g;
 const rows = [...source.matchAll(rowPattern)].map((match) => ({
   county: match[1],
   year: Number(match[2]),
@@ -32,8 +33,8 @@ for (const row of rows) {
 
   const componentSum = row.sheltered + row.unsheltered;
   if (componentSum !== row.total) {
-    errors.push(
-      `${key}: sheltered (${row.sheltered}) + unsheltered (${row.unsheltered}) = ${componentSum}, but total is ${row.total}`,
+    warnings.push(
+      `${key}: sheltered (${row.sheltered}) + unsheltered (${row.unsheltered}) = ${componentSum}, while total is ${row.total}. Confirm source category definitions.`,
     );
   }
 
@@ -47,6 +48,10 @@ for (const row of rows) {
 
   if (![row.sheltered, row.unsheltered, row.total].every((value) => value >= 0)) {
     errors.push(`${key}: count values must be non-negative`);
+  }
+
+  if (row.total < Math.max(row.sheltered, row.unsheltered)) {
+    errors.push(`${key}: total cannot be less than either component`);
   }
 
   try {

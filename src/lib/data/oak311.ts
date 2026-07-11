@@ -46,7 +46,9 @@ export function countsByWeek(
   // Anchor on the Monday of the current week.
   const day = now.getUTCDay(); // 0 Sun..6 Sat
   const offsetToMonday = (day + 6) % 7;
-  const monday = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - offsetToMonday));
+  const monday = new Date(
+    Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - offsetToMonday),
+  );
   const buckets: { weekStart: string; count: number }[] = [];
   for (let i = weeks - 1; i >= 0; i--) {
     const start = new Date(monday.getTime() - i * 7 * 24 * 60 * 60 * 1000);

@@ -21,12 +21,19 @@ function NotFoundComponent() {
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">Archive notice</div>
         <h1 className="mt-4 font-serif text-7xl text-foreground">404</h1>
-        <h2 className="mt-4 font-serif text-2xl text-foreground">This record is not in the archive.</h2>
+        <h2 className="mt-4 font-serif text-2xl text-foreground">
+          This record is not in the archive.
+        </h2>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The page may have moved, been corrected, or never existed at this address.
         </p>
         <div className="mt-6">
-          <Link to="/" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Return to Bay Evidence</Link>
+          <Link
+            to="/"
+            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
+          >
+            Return to Bay Evidence
+          </Link>
         </div>
       </div>
     </div>
@@ -44,7 +51,9 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">System notice</div>
-        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">This page did not load.</h1>
+        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">
+          This page did not load.
+        </h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The evidence record is still protected. Try the route again or return to the front page.
         </p>
@@ -58,7 +67,12 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
           >
             Try again
           </button>
-          <a href="/" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Go home</a>
+          <a
+            href="/"
+            className="border border-primary px-4 py-2 text-sm font-semibold text-primary"
+          >
+            Go home
+          </a>
         </div>
       </div>
     </div>
@@ -86,9 +100,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Bay Evidence" },
-      { name: "twitter:description", content: "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area." },
-      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
-      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
+      {
+        name: "twitter:description",
+        content:
+          "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
+      },
+      {
+        property: "og:image",
+        content:
+          "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494",
+      },
+      {
+        name: "twitter:image",
+        content:
+          "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494",
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

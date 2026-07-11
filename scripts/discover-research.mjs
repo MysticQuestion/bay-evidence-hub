@@ -5,9 +5,7 @@ const config = JSON.parse(await readFile("data/discovery-config.json", "utf8"));
 const queuePath = "data/candidates/review-queue.json";
 const lookbackDays = Number(process.env.DISCOVERY_LOOKBACK_DAYS || 3);
 const retrievedAt = new Date().toISOString();
-const fromDate = new Date(Date.now() - lookbackDays * 86400000)
-  .toISOString()
-  .slice(0, 10);
+const fromDate = new Date(Date.now() - lookbackDays * 86400000).toISOString().slice(0, 10);
 
 let queue = { schemaVersion: "1.0.0", updatedAt: null, candidates: [] };
 try {
@@ -16,9 +14,7 @@ try {
   // First discovery run creates the queue.
 }
 
-const existingKeys = new Set(
-  queue.candidates.map((item) => item.dedupeKey).filter(Boolean),
-);
+const existingKeys = new Set(queue.candidates.map((item) => item.dedupeKey).filter(Boolean));
 const discovered = [];
 
 function hash(value) {
@@ -46,9 +42,7 @@ function xmlValue(block, tag) {
 
 function inferTags(text) {
   const haystack = text.toLowerCase();
-  const geographies = config.geographies.filter((item) =>
-    haystack.includes(item.toLowerCase()),
-  );
+  const geographies = config.geographies.filter((item) => haystack.includes(item.toLowerCase()));
   const topics = config.topics.filter((item) =>
     item
       .toLowerCase()
@@ -71,12 +65,14 @@ async function discoverCrossref() {
       "query.bibliographic": query,
       filter: `from-pub-date:${fromDate}`,
       rows: "50",
-      select: "DOI,title,author,published,published-online,published-print,publisher,URL,type,subject,created,indexed",
+      select:
+        "DOI,title,author,published,published-online,published-print,publisher,URL,type,subject,created,indexed",
     });
 
     const response = await fetch(`https://api.crossref.org/works?${params}`, {
       headers: {
-        "user-agent": "BayEvidenceDiscovery/1.0 (https://github.com/MysticQuestion/bay-evidence-hub)",
+        "user-agent":
+          "BayEvidenceDiscovery/1.0 (https://github.com/MysticQuestion/bay-evidence-hub)",
         accept: "application/json",
       },
       signal: AbortSignal.timeout(30000),
@@ -153,7 +149,8 @@ async function discoverNewsLeads() {
 
     const response = await fetch(feedUrl, {
       headers: {
-        "user-agent": "BayEvidenceDiscovery/1.0 (https://github.com/MysticQuestion/bay-evidence-hub)",
+        "user-agent":
+          "BayEvidenceDiscovery/1.0 (https://github.com/MysticQuestion/bay-evidence-hub)",
         accept: "application/rss+xml,application/xml,text/xml",
       },
       signal: AbortSignal.timeout(30000),
@@ -195,9 +192,7 @@ async function discoverNewsLeads() {
         publisherUrl,
         canonicalUrl: null,
         discoveryUrl,
-        publicationDate: publicationDateRaw
-          ? new Date(publicationDateRaw).toISOString()
-          : null,
+        publicationDate: publicationDateRaw ? new Date(publicationDateRaw).toISOString() : null,
         retrievalDate: retrievedAt,
         referencePeriod: null,
         geographies,

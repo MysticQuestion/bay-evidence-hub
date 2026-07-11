@@ -11,7 +11,9 @@ function PublishersPage() {
   const publishers = [...new Set(PUBLIC_CORPUS_RECORDS.map((record) => record.publisher))]
     .map((publisher) => {
       const records = PUBLIC_CORPUS_RECORDS.filter((record) => record.publisher === publisher);
-      const jurisdictions = [...new Set(records.flatMap((record) => record.jurisdiction.split("; ")))];
+      const jurisdictions = [
+        ...new Set(records.flatMap((record) => record.jurisdiction.split("; "))),
+      ];
       const years = records.map((record) => record.year).sort((a, b) => a - b);
       return { publisher, records, jurisdictions, years };
     })
@@ -27,11 +29,20 @@ function PublishersPage() {
       <main className="mx-auto max-w-6xl px-6 py-10">
         <div className="divide-y divide-border border-y border-border">
           {publishers.map((item) => (
-            <article key={item.publisher} className="grid gap-4 py-5 md:grid-cols-[20rem_8rem_1fr_8rem]">
+            <article
+              key={item.publisher}
+              className="grid gap-4 py-5 md:grid-cols-[20rem_8rem_1fr_8rem]"
+            >
               <h2 className="font-serif text-xl leading-snug">{item.publisher}</h2>
-              <div className="text-sm text-muted-foreground">{item.records.length} source{item.records.length === 1 ? "" : "s"}</div>
-              <div className="text-sm leading-relaxed text-muted-foreground">{item.jurisdictions.join(" · ")}</div>
-              <div className="font-mono text-[10px] text-muted-foreground">{item.years[0]}–{item.years[item.years.length - 1]}</div>
+              <div className="text-sm text-muted-foreground">
+                {item.records.length} source{item.records.length === 1 ? "" : "s"}
+              </div>
+              <div className="text-sm leading-relaxed text-muted-foreground">
+                {item.jurisdictions.join(" · ")}
+              </div>
+              <div className="font-mono text-[10px] text-muted-foreground">
+                {item.years[0]}–{item.years[item.years.length - 1]}
+              </div>
             </article>
           ))}
         </div>

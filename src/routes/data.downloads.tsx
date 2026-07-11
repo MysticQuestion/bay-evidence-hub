@@ -62,11 +62,18 @@ function DownloadsPage() {
             <div className="font-mono text-xs text-brick">JSON</div>
             <h2 className="mt-2 font-serif text-2xl">Source list</h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Machine-readable list of verified source titles, publishers, dates, source types, places, and direct URLs.
+              Machine-readable list of verified source titles, publishers, dates, source types,
+              places, and direct URLs.
             </p>
             <button
               type="button"
-              onClick={() => download("bay-evidence-sources-2016-2026.json", JSON.stringify(publicRecords(), null, 2), "application/json")}
+              onClick={() =>
+                download(
+                  "bay-evidence-sources-2016-2026.json",
+                  JSON.stringify(publicRecords(), null, 2),
+                  "application/json",
+                )
+              }
               className="mt-5 border border-brick px-4 py-2 text-sm font-semibold text-brick hover:bg-brick hover:text-white"
             >
               Download JSON
@@ -81,7 +88,13 @@ function DownloadsPage() {
             </p>
             <button
               type="button"
-              onClick={() => download("bay-evidence-sources-2016-2026.csv", sourcesCsv(), "text/csv;charset=utf-8")}
+              onClick={() =>
+                download(
+                  "bay-evidence-sources-2016-2026.csv",
+                  sourcesCsv(),
+                  "text/csv;charset=utf-8",
+                )
+              }
               className="mt-5 border border-brick px-4 py-2 text-sm font-semibold text-brick hover:bg-brick hover:text-white"
             >
               Download CSV
@@ -90,7 +103,9 @@ function DownloadsPage() {
         </div>
 
         <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-          The downloads contain the same verified public source records used in the evidence library. Source titles and URLs should be rechecked before formal publication because external publishers can move or retire pages.
+          The downloads contain the same verified public source records used in the evidence
+          library. Source titles and URLs should be rechecked before formal publication because
+          external publishers can move or retire pages.
         </p>
       </main>
     </>

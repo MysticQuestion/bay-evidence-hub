@@ -23,9 +23,14 @@ export const SWEEPS: SweepRow[] = [
     location: "Mission District, 16th & Mission",
     agencies: ["SFPD", "DPW", "HSOC"],
     displaced: 65,
-    summary: "Coordinated Healthy Streets Operation Center resolution of a long-standing encampment; residents cited limited shelter availability.",
+    summary:
+      "Coordinated Healthy Streets Operation Center resolution of a long-standing encampment; residents cited limited shelter availability.",
     links: [
-      { label: "SF ramps up encampment sweeps in Mission", url: "https://missionlocal.org/2022/08/sf-encampment-sweep-mission/", outlet: "Mission Local" },
+      {
+        label: "SF ramps up encampment sweeps in Mission",
+        url: "https://missionlocal.org/2022/08/sf-encampment-sweep-mission/",
+        outlet: "Mission Local",
+      },
     ],
   },
   {
@@ -35,10 +40,19 @@ export const SWEEPS: SweepRow[] = [
     county: "San Francisco",
     location: "Citywide",
     agencies: ["N.D. Cal. federal court"],
-    summary: "Federal magistrate issues Coalition on Homelessness v. San Francisco injunction restricting enforcement of sit/lie and lodging laws against involuntarily unhoused people.",
+    summary:
+      "Federal magistrate issues Coalition on Homelessness v. San Francisco injunction restricting enforcement of sit/lie and lodging laws against involuntarily unhoused people.",
     links: [
-      { label: "Judge blocks SF from enforcing anti-camping laws", url: "https://www.sfchronicle.com/sf/article/homeless-lawsuit-ruling-17672334.php", outlet: "SF Chronicle" },
-      { label: "Order Granting Preliminary Injunction (PDF)", url: "https://coalitiononhomelessness.org/wp-content/uploads/2022/12/COH-v-CCSF-PI-Order.pdf", outlet: "Court filing" },
+      {
+        label: "Judge blocks SF from enforcing anti-camping laws",
+        url: "https://www.sfchronicle.com/sf/article/homeless-lawsuit-ruling-17672334.php",
+        outlet: "SF Chronicle",
+      },
+      {
+        label: "Order Granting Preliminary Injunction (PDF)",
+        url: "https://coalitiononhomelessness.org/wp-content/uploads/2022/12/COH-v-CCSF-PI-Order.pdf",
+        outlet: "Court filing",
+      },
     ],
   },
   {
@@ -49,10 +63,19 @@ export const SWEEPS: SweepRow[] = [
     location: "Wood Street encampment, West Oakland",
     agencies: ["Caltrans", "Oakland Public Works"],
     displaced: 200,
-    summary: "Caltrans-led closure of the largest encampment in Oakland; residents relocated to a city-run cabin site and RV parking.",
+    summary:
+      "Caltrans-led closure of the largest encampment in Oakland; residents relocated to a city-run cabin site and RV parking.",
     links: [
-      { label: "Caltrans clears Wood Street encampment", url: "https://oaklandside.org/2023/04/10/caltrans-wood-street-encampment-closure/", outlet: "The Oaklandside" },
-      { label: "Wood Street closure: what happened next", url: "https://www.kqed.org/news/11946821/wood-street-oakland-homeless-encampment", outlet: "KQED" },
+      {
+        label: "Caltrans clears Wood Street encampment",
+        url: "https://oaklandside.org/2023/04/10/caltrans-wood-street-encampment-closure/",
+        outlet: "The Oaklandside",
+      },
+      {
+        label: "Wood Street closure: what happened next",
+        url: "https://www.kqed.org/news/11946821/wood-street-oakland-homeless-encampment",
+        outlet: "KQED",
+      },
     ],
   },
   {
@@ -63,9 +86,14 @@ export const SWEEPS: SweepRow[] = [
     location: "Guadalupe River Park",
     agencies: ["San Jose Housing Dept", "Valley Water"],
     displaced: 80,
-    summary: "Court-ordered clearance tied to FAA airport-safety requirements; residents offered interim housing at Rue Ferrari safe parking.",
+    summary:
+      "Court-ordered clearance tied to FAA airport-safety requirements; residents offered interim housing at Rue Ferrari safe parking.",
     links: [
-      { label: "San Jose clears Guadalupe encampment", url: "https://sanjosespotlight.com/san-jose-clears-guadalupe-river-park-encampment-airport/", outlet: "San José Spotlight" },
+      {
+        label: "San Jose clears Guadalupe encampment",
+        url: "https://sanjosespotlight.com/san-jose-clears-guadalupe-river-park-encampment-airport/",
+        outlet: "San José Spotlight",
+      },
     ],
   },
   {
@@ -75,10 +103,19 @@ export const SWEEPS: SweepRow[] = [
     county: "San Francisco",
     location: "Citywide (post Grants Pass)",
     agencies: ["Mayor's Office", "SFPD", "DPW"],
-    summary: "Mayor Breed orders 'very aggressive' sweeps after Grants Pass v. Johnson Supreme Court ruling; SFPD begins citing and arresting under lodging laws.",
+    summary:
+      "Mayor Breed orders 'very aggressive' sweeps after Grants Pass v. Johnson Supreme Court ruling; SFPD begins citing and arresting under lodging laws.",
     links: [
-      { label: "Breed orders aggressive sweeps after Grants Pass", url: "https://www.sfchronicle.com/sf/article/breed-homeless-sweeps-grants-pass-19578822.php", outlet: "SF Chronicle" },
-      { label: "First arrests under new SF sweep policy", url: "https://missionlocal.org/2024/08/sf-homeless-arrests-grants-pass/", outlet: "Mission Local" },
+      {
+        label: "Breed orders aggressive sweeps after Grants Pass",
+        url: "https://www.sfchronicle.com/sf/article/breed-homeless-sweeps-grants-pass-19578822.php",
+        outlet: "SF Chronicle",
+      },
+      {
+        label: "First arrests under new SF sweep policy",
+        url: "https://missionlocal.org/2024/08/sf-homeless-arrests-grants-pass/",
+        outlet: "Mission Local",
+      },
     ],
   },
   {
@@ -89,9 +126,14 @@ export const SWEEPS: SweepRow[] = [
     location: "Mandela Parkway",
     agencies: ["Oakland Public Works", "OPD"],
     displaced: 45,
-    summary: "Encampment along Mandela Parkway resolved after months of neighborhood complaints; only a fraction of residents accepted shelter offers.",
+    summary:
+      "Encampment along Mandela Parkway resolved after months of neighborhood complaints; only a fraction of residents accepted shelter offers.",
     links: [
-      { label: "Oakland closes Mandela Parkway encampment", url: "https://oaklandside.org/2024/11/mandela-parkway-encampment-closure/", outlet: "The Oaklandside" },
+      {
+        label: "Oakland closes Mandela Parkway encampment",
+        url: "https://oaklandside.org/2024/11/mandela-parkway-encampment-closure/",
+        outlet: "The Oaklandside",
+      },
     ],
   },
   {
@@ -102,9 +144,14 @@ export const SWEEPS: SweepRow[] = [
     location: "Columbus Park",
     agencies: ["San Jose Housing Dept"],
     displaced: 60,
-    summary: "Second major Columbus Park clearance tied to airport safety zone; city cites new safe-sleeping and safe-parking capacity as alternative.",
+    summary:
+      "Second major Columbus Park clearance tied to airport safety zone; city cites new safe-sleeping and safe-parking capacity as alternative.",
     links: [
-      { label: "Columbus Park cleared again", url: "https://sanjosespotlight.com/columbus-park-homeless-encampment-cleared/", outlet: "San José Spotlight" },
+      {
+        label: "Columbus Park cleared again",
+        url: "https://sanjosespotlight.com/columbus-park-homeless-encampment-cleared/",
+        outlet: "San José Spotlight",
+      },
     ],
   },
 ];

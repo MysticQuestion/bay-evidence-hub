@@ -18,9 +18,9 @@ export const Route = createFileRoute("/counties/$slug")({
 function CountyPage() {
   const { room } = Route.useLoaderData();
   const needle = room.name.replace(" County", "").toLowerCase();
-  const records = PUBLIC_CORPUS_RECORDS
-    .filter((record) => record.jurisdiction.toLowerCase().includes(needle))
-    .sort((a, b) => b.year - a.year || a.legacyId - b.legacyId);
+  const records = PUBLIC_CORPUS_RECORDS.filter((record) =>
+    record.jurisdiction.toLowerCase().includes(needle),
+  ).sort((a, b) => b.year - a.year || a.legacyId - b.legacyId);
 
   return (
     <>
@@ -41,7 +41,9 @@ function CountyPage() {
           </div>
           <div className="border border-border p-6">
             <div className="small-caps text-xs text-brick">Reading the numbers</div>
-            <p className="mt-3 text-sm leading-relaxed text-foreground/85">{room.methodologyNote}</p>
+            <p className="mt-3 text-sm leading-relaxed text-foreground/85">
+              {room.methodologyNote}
+            </p>
           </div>
         </section>
 
@@ -66,14 +68,17 @@ function CountyPage() {
                   >
                     {record.title} ↗
                   </a>
-                  <div className="mt-1 text-xs text-muted-foreground">{record.publisher} · {record.year}</div>
+                  <div className="mt-1 text-xs text-muted-foreground">
+                    {record.publisher} · {record.year}
+                  </div>
                 </div>
                 <div className="text-sm text-muted-foreground">{sourceTypeLabel(record.tier)}</div>
               </article>
             ))}
             {records.length === 0 && (
               <div className="py-8 text-sm text-muted-foreground">
-                No verified county-specific source is currently listed. The evidence library may contain regional material relevant to this county.
+                No verified county-specific source is currently listed. The evidence library may
+                contain regional material relevant to this county.
               </div>
             )}
           </div>
@@ -83,21 +88,33 @@ function CountyPage() {
           <div>
             <h2 className="font-serif text-2xl">Questions needing better evidence</h2>
             <ul className="mt-4 divide-y divide-border border-y border-border">
-              {room.coverageGaps.map((gap: string) => <li key={gap} className="py-3 text-sm text-foreground/85">{gap}</li>)}
+              {room.coverageGaps.map((gap: string) => (
+                <li key={gap} className="py-3 text-sm text-foreground/85">
+                  {gap}
+                </li>
+              ))}
             </ul>
           </div>
           <div>
             <h2 className="font-serif text-2xl">Records worth obtaining</h2>
             <ul className="mt-4 divide-y divide-border border-y border-border">
-              {room.publicRecordTargets.map((target: string) => <li key={target} className="py-3 text-sm text-foreground/85">{target}</li>)}
+              {room.publicRecordTargets.map((target: string) => (
+                <li key={target} className="py-3 text-sm text-foreground/85">
+                  {target}
+                </li>
+              ))}
             </ul>
           </div>
         </section>
 
         <section className="rule-top pt-6 text-sm">
-          <Link to="/counties" className="font-semibold text-brick hover:underline">← All places</Link>
+          <Link to="/counties" className="font-semibold text-brick hover:underline">
+            ← All places
+          </Link>
           <span className="mx-3 text-muted-foreground">·</span>
-          <Link to="/library" className="text-muted-foreground hover:text-brick">Search the evidence library →</Link>
+          <Link to="/library" className="text-muted-foreground hover:text-brick">
+            Search the evidence library →
+          </Link>
         </section>
       </main>
     </>

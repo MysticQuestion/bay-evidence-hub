@@ -21,7 +21,11 @@ function LibraryPage() {
     const needle = q.toLowerCase().trim();
     return PUBLIC_CORPUS_RECORDS.filter((record) => {
       if (year && String(record.year) !== year) return false;
-      if (needle && !`${record.title} ${record.publisher} ${record.jurisdiction}`.toLowerCase().includes(needle)) return false;
+      if (
+        needle &&
+        !`${record.title} ${record.publisher} ${record.jurisdiction}`.toLowerCase().includes(needle)
+      )
+        return false;
       return true;
     });
   }, [q, year]);
@@ -46,16 +50,25 @@ function LibraryPage() {
                 className="mt-2 w-full rounded-sm border border-border bg-background px-3 py-2 focus:border-brick focus:outline-none"
               />
             </label>
-            <Select label="Year" value={year} onChange={setYear} options={["", ...years.map(String)]} />
+            <Select
+              label="Year"
+              value={year}
+              onChange={setYear}
+              options={["", ...years.map(String)]}
+            />
           </div>
           <div className="mt-4 text-xs text-muted-foreground">
-            Showing <span className="font-mono text-foreground">{filtered.length}</span> of {PUBLIC_CORPUS_RECORD_COUNT} sources with verified live destinations.
+            Showing <span className="font-mono text-foreground">{filtered.length}</span> of{" "}
+            {PUBLIC_CORPUS_RECORD_COUNT} sources with verified live destinations.
           </div>
         </section>
 
         <div className="divide-y divide-border border-y border-border">
           {filtered.map((record) => (
-            <article key={record.legacyId} className="grid gap-4 py-6 lg:grid-cols-[1fr_14rem_8rem_15rem] lg:items-start">
+            <article
+              key={record.legacyId}
+              className="grid gap-4 py-6 lg:grid-cols-[1fr_14rem_8rem_15rem] lg:items-start"
+            >
               <div>
                 <a
                   href={record.url}
@@ -77,7 +90,17 @@ function LibraryPage() {
   );
 }
 
-function Select({ label, value, onChange, options }: { label: string; value: string; onChange: (value: string) => void; options: string[] }) {
+function Select({
+  label,
+  value,
+  onChange,
+  options,
+}: {
+  label: string;
+  value: string;
+  onChange: (value: string) => void;
+  options: string[];
+}) {
   return (
     <label className="block text-xs">
       <span className="small-caps text-muted-foreground">{label}</span>
@@ -86,7 +109,11 @@ function Select({ label, value, onChange, options }: { label: string; value: str
         onChange={(event) => onChange(event.target.value)}
         className="mt-2 w-full rounded-sm border border-border bg-background px-2 py-2 text-sm focus:border-brick focus:outline-none"
       >
-        {options.map((option) => <option key={option || "all"} value={option}>{option || "All years"}</option>)}
+        {options.map((option) => (
+          <option key={option || "all"} value={option}>
+            {option || "All years"}
+          </option>
+        ))}
       </select>
     </label>
   );

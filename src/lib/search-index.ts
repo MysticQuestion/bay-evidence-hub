@@ -3,13 +3,7 @@ import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 import { HELP_RESOURCES } from "@/lib/help/resources";
 
-export type SearchResultType =
-  | "EVIDENCE"
-  | "JOURNALISM"
-  | "MEDIA"
-  | "PLACE"
-  | "QUESTION"
-  | "HELP";
+export type SearchResultType = "EVIDENCE" | "JOURNALISM" | "MEDIA" | "PLACE" | "QUESTION" | "HELP";
 
 export interface SearchResult {
   id: string;

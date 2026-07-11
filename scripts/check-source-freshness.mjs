@@ -29,7 +29,8 @@ for (const source of registry.sources) {
       method: "GET",
       redirect: "follow",
       headers: {
-        "user-agent": "BayEvidenceFreshnessMonitor/1.0 (+public-interest research source monitoring)",
+        "user-agent":
+          "BayEvidenceFreshnessMonitor/1.0 (+public-interest research source monitoring)",
         accept: "text/html,application/json,text/plain,application/pdf,*/*",
       },
       signal: AbortSignal.timeout(30000),
@@ -66,9 +67,7 @@ for (const source of registry.sources) {
   );
 
   const recovered = Boolean(prior?.status && prior.status >= 400 && response?.ok);
-  const newlyBroken = Boolean(
-    prior?.status && prior.status < 400 && (!response || !response.ok),
-  );
+  const newlyBroken = Boolean(prior?.status && prior.status < 400 && (!response || !response.ok));
 
   next.sources[source.id] = fingerprint;
   results.push({
@@ -113,9 +112,7 @@ const changedSources = results.filter((item) => item.changed).map((item) => item
 const brokenSources = results
   .filter((item) => item.status === null || item.status >= 400)
   .map((item) => item.sourceId);
-const newlyBrokenSources = results
-  .filter((item) => item.newlyBroken)
-  .map((item) => item.sourceId);
+const newlyBrokenSources = results.filter((item) => item.newlyBroken).map((item) => item.sourceId);
 
 if (process.env.GITHUB_OUTPUT) {
   await writeFile(
@@ -126,4 +123,6 @@ if (process.env.GITHUB_OUTPUT) {
 }
 
 console.log(`Checked ${results.length} authoritative sources.`);
-console.log(`Changed: ${changedSources.length}; broken: ${brokenSources.length}; newly broken: ${newlyBrokenSources.length}.`);
+console.log(
+  `Changed: ${changedSources.length}; broken: ${brokenSources.length}; newly broken: ${newlyBrokenSources.length}.`,
+);

@@ -2,10 +2,7 @@ import ledgerMarkdown from "../../data/corpus/bahec-source-ledger.md?raw";
 
 export type CorpusTier = "A" | "B" | "C" | "D" | "E";
 export type CorpusAuditStatus =
-  | "live"
-  | "platform-unverified"
-  | "fetch-limited"
-  | "moved-or-unconfirmed";
+  "live" | "platform-unverified" | "fetch-limited" | "moved-or-unconfirmed";
 
 export interface CorpusRecord {
   legacyId: number;
@@ -18,7 +15,8 @@ export interface CorpusRecord {
   auditStatus: CorpusAuditStatus;
 }
 
-const RECORD_RE = /^(\d+)\. \[([^\]]+)\]\((https?:\/\/[^)]+)\) — \*\*([^*]+)\*\*, (\d{4})\. Jurisdiction: (.+)\. Status: `([^`]+)`\.$/;
+const RECORD_RE =
+  /^(\d+)\. \[([^\]]+)\]\((https?:\/\/[^)]+)\) — \*\*([^*]+)\*\*, (\d{4})\. Jurisdiction: (.+)\. Status: `([^`]+)`\.$/;
 
 export function parseCorpusLedger(markdown: string): CorpusRecord[] {
   const records: CorpusRecord[] = [];
@@ -60,7 +58,11 @@ function normalizedDestination(url: string) {
     parsed.pathname = parsed.pathname.replace(/\/+$/, "") || "/";
     return parsed.toString().toLowerCase();
   } catch {
-    return url.trim().toLowerCase().replace(/[?#].*$/, "").replace(/\/+$/, "");
+    return url
+      .trim()
+      .toLowerCase()
+      .replace(/[?#].*$/, "")
+      .replace(/\/+$/, "");
   }
 }
 

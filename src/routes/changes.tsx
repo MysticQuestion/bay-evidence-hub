@@ -12,7 +12,8 @@ const CHANGES = [
     subject: "San Francisco PIT count cycle",
     previous: "2024 PIT cycle and prior enumeration approach",
     next: "2026 results released under a changed count approach",
-    evidence: "San Francisco PIT hub, system-trends reporting, and methodology coverage in the corpus",
+    evidence:
+      "San Francisco PIT hub, system-trends reporting, and methodology coverage in the corpus",
     significance: "CRITICAL",
     note: "Reported trend changes require explicit comparability cautions and should be read alongside annual service-system flow.",
   },
@@ -46,7 +47,8 @@ const CHANGES = [
   {
     date: "2024-06-28",
     subject: "City of Grants Pass v. Johnson",
-    previous: "Ninth Circuit Eighth Amendment framework constrained some enforcement against involuntary public sleeping",
+    previous:
+      "Ninth Circuit Eighth Amendment framework constrained some enforcement against involuntary public sleeping",
     next: "Supreme Court holds that generally applicable public-camping laws do not constitute cruel and unusual punishment under the Eighth Amendment",
     evidence: "U.S. Supreme Court opinion",
     significance: "CRITICAL",
@@ -55,7 +57,8 @@ const CHANGES = [
   {
     date: "2024",
     subject: "California homelessness fiscal accountability",
-    previous: "Large multi-program spending landscape without consistent centralized cost-effectiveness assessment",
+    previous:
+      "Large multi-program spending landscape without consistent centralized cost-effectiveness assessment",
     next: "State Auditor publicly documents major tracking and evaluation weaknesses while identifying stronger evidence for selected programs",
     evidence: "California State Auditor reports 2023-102.1 and 2023-102.2",
     significance: "CRITICAL",
@@ -86,9 +89,17 @@ function ChangesPage() {
             </thead>
             <tbody>
               {CHANGES.map((change) => (
-                <tr key={`${change.date}-${change.subject}`} className="border-b border-border align-top">
+                <tr
+                  key={`${change.date}-${change.subject}`}
+                  className="border-b border-border align-top"
+                >
                   <td className="py-5 pr-4 font-mono text-xs">{change.date}</td>
-                  <td className="py-5 pr-4 font-serif text-lg leading-snug">{change.subject}<p className="mt-2 font-sans text-xs leading-relaxed text-muted-foreground">{change.note}</p></td>
+                  <td className="py-5 pr-4 font-serif text-lg leading-snug">
+                    {change.subject}
+                    <p className="mt-2 font-sans text-xs leading-relaxed text-muted-foreground">
+                      {change.note}
+                    </p>
+                  </td>
                   <td className="py-5 pr-4 text-foreground/80">{change.previous}</td>
                   <td className="py-5 pr-4 text-foreground/80">{change.next}</td>
                   <td className="py-5 pr-4 text-muted-foreground">{change.evidence}</td>
@@ -98,7 +109,11 @@ function ChangesPage() {
             </tbody>
           </table>
         </div>
-        <div className="mt-6 text-sm"><Link to="/library" className="font-semibold text-brick hover:underline">Inspect the source ledger →</Link></div>
+        <div className="mt-6 text-sm">
+          <Link to="/library" className="font-semibold text-brick hover:underline">
+            Inspect the source ledger →
+          </Link>
+        </div>
       </main>
     </>
   );

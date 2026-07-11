@@ -12,7 +12,8 @@ export const Route = createFileRoute("/documents")({
 
 function documentType(title: string, url: string) {
   const text = title.toLowerCase();
-  if (text.includes("audit") || text.includes("oversight") || text.includes("assessment")) return "Audit / oversight";
+  if (text.includes("audit") || text.includes("oversight") || text.includes("assessment"))
+    return "Audit / oversight";
   if (text.includes("count") || text.includes("ahar")) return "Count / methodology";
   if (text.includes("supreme court") || text.includes("v. johnson")) return "Court record";
   if (text.includes("report")) return "Report";
@@ -26,16 +27,22 @@ function DocumentsPage() {
 
   const documents = useMemo(
     () =>
-      PUBLIC_CORPUS_RECORDS
-        .filter((record) => record.tier === "A" || record.url.toLowerCase().endsWith(".pdf"))
-        .map((record) => ({ ...record, documentType: documentType(record.title, record.url) })),
+      PUBLIC_CORPUS_RECORDS.filter(
+        (record) => record.tier === "A" || record.url.toLowerCase().endsWith(".pdf"),
+      ).map((record) => ({ ...record, documentType: documentType(record.title, record.url) })),
     [],
   );
 
   const types = [...new Set(documents.map((document) => document.documentType))].sort();
   const visible = documents.filter((document) => {
     if (type && document.documentType !== type) return false;
-    if (q && !`${document.title} ${document.publisher} ${document.jurisdiction}`.toLowerCase().includes(q.toLowerCase())) return false;
+    if (
+      q &&
+      !`${document.title} ${document.publisher} ${document.jurisdiction}`
+        .toLowerCase()
+        .includes(q.toLowerCase())
+    )
+      return false;
     return true;
   });
 
@@ -64,7 +71,11 @@ function DocumentsPage() {
               className="rounded-sm border border-border bg-background px-3 py-2 text-sm focus:border-brick focus:outline-none"
             >
               <option value="">All document types</option>
-              {types.map((value) => <option key={value} value={value}>{value}</option>)}
+              {types.map((value) => (
+                <option key={value} value={value}>
+                  {value}
+                </option>
+              ))}
             </select>
           </div>
           <p className="mt-3 text-xs text-muted-foreground">{visible.length} documents</p>
@@ -72,8 +83,13 @@ function DocumentsPage() {
 
         <div className="divide-y divide-border border-y border-border">
           {visible.map((document) => (
-            <article key={document.legacyId} className="grid gap-4 py-6 lg:grid-cols-[11rem_1fr_14rem]">
-              <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">{document.documentType}</div>
+            <article
+              key={document.legacyId}
+              className="grid gap-4 py-6 lg:grid-cols-[11rem_1fr_14rem]"
+            >
+              <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                {document.documentType}
+              </div>
               <div>
                 <a
                   href={document.url}
@@ -83,7 +99,9 @@ function DocumentsPage() {
                 >
                   {document.title} ↗
                 </a>
-                <div className="mt-2 text-xs text-muted-foreground">{document.publisher} · {document.year}</div>
+                <div className="mt-2 text-xs text-muted-foreground">
+                  {document.publisher} · {document.year}
+                </div>
               </div>
               <div className="text-sm text-muted-foreground">{document.jurisdiction}</div>
             </article>

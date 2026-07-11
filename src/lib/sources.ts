@@ -103,13 +103,7 @@ export interface Source {
     | "event-driven"
     | "irregular";
   /** Explicit freshness override (else derived from publishedAt + cadence). */
-  freshness?:
-    | "CURRENT"
-    | "DUE_SOON"
-    | "OVERDUE"
-    | "SUPERSEDED"
-    | "HISTORICAL"
-    | "UNKNOWN_CADENCE";
+  freshness?: "CURRENT" | "DUE_SOON" | "OVERDUE" | "SUPERSEDED" | "HISTORICAL" | "UNKNOWN_CADENCE";
   /** Evidence quality state. */
   quality?:
     | "VERIFIED"
@@ -136,7 +130,7 @@ export const TOPIC_LABEL: Record<Topic, string> = {
   "encampments-sweeps": "Encampments & Sweeps",
   "money-contracts-accountability": "Money, Contracts & Accountability",
   "permanent-supportive-housing": "Permanent Supportive Housing",
-  "aging": "Aging",
+  aging: "Aging",
   "youth-family-gender-lgbtq": "Youth, Family, Gender & LGBTQ",
   "health-mortality": "Health & Mortality",
   "behavioral-health-substance-use": "Behavioral Health & Substance Use",
@@ -162,8 +156,8 @@ export const POSITION_LABEL: Record<InstitutionalPosition, string> = {
   "university-research": "University research",
   "nonprofit-policy": "Nonprofit policy group",
   "business-policy": "Business policy group",
-  "newsroom": "Newsroom",
-  "advocacy": "Advocacy outlet",
+  newsroom: "Newsroom",
+  advocacy: "Advocacy outlet",
   "court-legal": "Court / legal primary",
 };
 
@@ -217,7 +211,8 @@ export const SOURCES: Source[] = [
     linkStatus: "verified",
     annotation:
       "Largest representative study of adults experiencing homelessness in California in decades, combining survey and in-depth interviews.",
-    whyItMatters: "Population-level evidence on causes, income, health, and pathways into homelessness.",
+    whyItMatters:
+      "Population-level evidence on causes, income, health, and pathways into homelessness.",
     bestUsedFor: "Grounding claims about statewide drivers and demographics.",
   },
   {
@@ -250,7 +245,8 @@ export const SOURCES: Source[] = [
     url: "https://www.bayareaeconomy.org/report/bay-area-homelessness/",
     access: "open",
     linkStatus: "verified",
-    annotation: "Business-policy assessment of scale, spending, and system fragmentation across the region.",
+    annotation:
+      "Business-policy assessment of scale, spending, and system fragmentation across the region.",
   },
   {
     id: "bacei-2021",
@@ -265,7 +261,8 @@ export const SOURCES: Source[] = [
     url: "https://www.bayareaeconomy.org/report/bay-area-homelessness-2/",
     access: "open",
     linkStatus: "verified",
-    annotation: "Update to the 2019 regional assessment with pandemic-era data and policy recommendations.",
+    annotation:
+      "Update to the 2019 regional assessment with pandemic-era data and policy recommendations.",
   },
   {
     id: "terner-foundations",
@@ -297,7 +294,8 @@ export const SOURCES: Source[] = [
     url: "https://ternercenter.berkeley.edu/research-and-policy/edge-of-homelessness-extremely-low-income-bay-area/",
     access: "open",
     linkStatus: "verified",
-    annotation: "Quantifies ELI renter cost burden and eviction risk feeding inflow to homelessness.",
+    annotation:
+      "Quantifies ELI renter cost burden and eviction risk feeding inflow to homelessness.",
   },
   {
     id: "mckinsey-bayarea",
@@ -328,7 +326,8 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "State audit of homelessness spending and outcome tracking across California.",
-    whyItMatters: "Primary source for the widely-cited finding that California cannot track outcomes of billions in spending.",
+    whyItMatters:
+      "Primary source for the widely-cited finding that California cannot track outcomes of billions in spending.",
   },
   {
     id: "csa-2023-102-2",
@@ -435,7 +434,8 @@ export const SOURCES: Source[] = [
     url: "https://www.sf.gov/reports--december-2024--assessment-san-francisco-shelter-system",
     access: "open",
     linkStatus: "verified",
-    annotation: "City Controller's structural assessment of SF's shelter portfolio and utilization.",
+    annotation:
+      "City Controller's structural assessment of SF's shelter portfolio and utilization.",
   },
   {
     id: "terner-psh",
@@ -482,7 +482,8 @@ export const SOURCES: Source[] = [
     url: "https://media.api.sf.gov/documents/2026_CGJ_Rpt_At_Scale_At_Risk_-_Upgrading_Data_and_Oversight_to_Improve_Homele_woZ0ksh.pdf",
     access: "pdf",
     linkStatus: "verified",
-    annotation: "Civil Grand Jury findings on SF homelessness data infrastructure and oversight gaps.",
+    annotation:
+      "Civil Grand Jury findings on SF homelessness data infrastructure and oversight gaps.",
   },
   {
     id: "sf-hsh-trends-2026",
@@ -636,7 +637,8 @@ export const SOURCES: Source[] = [
     url: "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0155065",
     access: "open",
     linkStatus: "verified",
-    annotation: "Peer-reviewed study identifying two dominant late-life pathways into homelessness.",
+    annotation:
+      "Peer-reviewed study identifying two dominant late-life pathways into homelessness.",
   },
   {
     id: "pmc-family-stays",
@@ -863,7 +865,8 @@ export const SOURCES: Source[] = [
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8149917/",
     access: "open",
     linkStatus: "verified",
-    annotation: "Peer-reviewed research on NIMBY resistance and its effect on supportive housing siting.",
+    annotation:
+      "Peer-reviewed research on NIMBY resistance and its effect on supportive housing siting.",
   },
 ];
 
@@ -872,18 +875,70 @@ export const COLLECTIONS: {
   title: string;
   description: string;
 }[] = [
-  { slug: "causes-pathways", title: "Causes & Pathways", description: "Structural and individual drivers of entry into homelessness across the region." },
-  { slug: "regional-burden-shifting", title: "Regional Burden-Shifting", description: "Evidence on how the nine counties push, absorb, and share responsibility for homelessness response." },
-  { slug: "encampments-sweeps", title: "Encampments & Sweeps", description: "Research and reporting on unsheltered communities, enforcement, and displacement cycles." },
-  { slug: "money-contracts-accountability", title: "Money, Contracts & Accountability", description: "Audits, grand jury reports, and investigations into spending, contracts, and outcomes." },
-  { slug: "permanent-supportive-housing", title: "Permanent Supportive Housing", description: "PSH design, cost, and effectiveness evidence." },
-  { slug: "aging", title: "Aging", description: "The rapidly aging population of adults experiencing homelessness in the Bay Area and California." },
-  { slug: "youth-family-gender-lgbtq", title: "Youth, Family, Gender & LGBTQ", description: "Family shelter access, youth homelessness, and gender / LGBTQ-specific evidence." },
-  { slug: "health-mortality", title: "Health & Mortality", description: "Excess mortality, sudden death, and health-care access research." },
-  { slug: "behavioral-health-substance-use", title: "Behavioral Health & Substance Use", description: "Peer-reviewed and institutional evidence on behavioral health and substance use." },
-  { slug: "race-equity", title: "Race & Equity", description: "Racial disparities in inflow, services, and outcomes." },
-  { slug: "vehicle-homelessness", title: "Vehicle Homelessness", description: "People living in cars, vans, and RVs across Bay Area jurisdictions." },
-  { slug: "prevention-inflow", title: "Prevention & Inflow", description: "Evidence on preventing entries into homelessness at the population level." },
+  {
+    slug: "causes-pathways",
+    title: "Causes & Pathways",
+    description: "Structural and individual drivers of entry into homelessness across the region.",
+  },
+  {
+    slug: "regional-burden-shifting",
+    title: "Regional Burden-Shifting",
+    description:
+      "Evidence on how the nine counties push, absorb, and share responsibility for homelessness response.",
+  },
+  {
+    slug: "encampments-sweeps",
+    title: "Encampments & Sweeps",
+    description:
+      "Research and reporting on unsheltered communities, enforcement, and displacement cycles.",
+  },
+  {
+    slug: "money-contracts-accountability",
+    title: "Money, Contracts & Accountability",
+    description:
+      "Audits, grand jury reports, and investigations into spending, contracts, and outcomes.",
+  },
+  {
+    slug: "permanent-supportive-housing",
+    title: "Permanent Supportive Housing",
+    description: "PSH design, cost, and effectiveness evidence.",
+  },
+  {
+    slug: "aging",
+    title: "Aging",
+    description:
+      "The rapidly aging population of adults experiencing homelessness in the Bay Area and California.",
+  },
+  {
+    slug: "youth-family-gender-lgbtq",
+    title: "Youth, Family, Gender & LGBTQ",
+    description: "Family shelter access, youth homelessness, and gender / LGBTQ-specific evidence.",
+  },
+  {
+    slug: "health-mortality",
+    title: "Health & Mortality",
+    description: "Excess mortality, sudden death, and health-care access research.",
+  },
+  {
+    slug: "behavioral-health-substance-use",
+    title: "Behavioral Health & Substance Use",
+    description: "Peer-reviewed and institutional evidence on behavioral health and substance use.",
+  },
+  {
+    slug: "race-equity",
+    title: "Race & Equity",
+    description: "Racial disparities in inflow, services, and outcomes.",
+  },
+  {
+    slug: "vehicle-homelessness",
+    title: "Vehicle Homelessness",
+    description: "People living in cars, vans, and RVs across Bay Area jurisdictions.",
+  },
+  {
+    slug: "prevention-inflow",
+    title: "Prevention & Inflow",
+    description: "Evidence on preventing entries into homelessness at the population level.",
+  },
 ];
 
 export function searchSources(query: string, list: Source[] = SOURCES): Source[] {

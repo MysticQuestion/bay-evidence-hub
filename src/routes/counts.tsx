@@ -27,9 +27,17 @@ export const Route = createFileRoute("/counts")({
   head: () => ({
     meta: [
       { title: "PIT Counts by County · BAHEC" },
-      { name: "description", content: "Point-in-Time homeless counts for the nine Bay Area counties, 2017–2024, with sheltered/unsheltered breakdowns and links to every source." },
+      {
+        name: "description",
+        content:
+          "Point-in-Time homeless counts for the nine Bay Area counties, 2017–2024, with sheltered/unsheltered breakdowns and links to every source.",
+      },
       { property: "og:title", content: "PIT Counts by County · BAHEC" },
-      { property: "og:description", content: "Nine-county Bay Area Point-in-Time homeless counts, 2017–2024, sourced to HUD CoC data." },
+      {
+        property: "og:description",
+        content:
+          "Nine-county Bay Area Point-in-Time homeless counts, 2017–2024, sourced to HUD CoC data.",
+      },
     ],
   }),
   component: CountsPage,
@@ -37,14 +45,14 @@ export const Route = createFileRoute("/counts")({
 
 const COUNTY_COLORS: Record<string, string> = {
   "San Francisco": "#a1362b",
-  "Alameda": "#3a5a78",
+  Alameda: "#3a5a78",
   "Santa Clara": "#c47a3d",
   "San Mateo": "#5d8a5e",
   "Contra Costa": "#8b5a83",
-  "Marin": "#7a6a4a",
-  "Sonoma": "#4a7a8b",
-  "Napa": "#a8955a",
-  "Solano": "#6a4a5a",
+  Marin: "#7a6a4a",
+  Sonoma: "#4a7a8b",
+  Napa: "#a8955a",
+  Solano: "#6a4a5a",
 };
 
 function CountsPage() {
@@ -55,7 +63,10 @@ function CountsPage() {
   const first = Math.min(...PIT_YEARS);
   const regionalLatest = pitRegionalTotal(latestYear);
   const regionalFirst = pitRegionalTotal(first);
-  const pctChange = (((regionalLatest.total - regionalFirst.total) / regionalFirst.total) * 100).toFixed(1);
+  const pctChange = (
+    ((regionalLatest.total - regionalFirst.total) / regionalFirst.total) *
+    100
+  ).toFixed(1);
 
   const toggle = (c: string) => {
     const next = new Set(visible);
@@ -79,11 +90,7 @@ function CountsPage() {
             value={regionalLatest.total.toLocaleString()}
             cite={1}
           />
-          <Stat
-            label={`Change since ${first}`}
-            value={`${pctChange}%`}
-            cite={1}
-          />
+          <Stat label={`Change since ${first}`} value={`${pctChange}%`} cite={1} />
           <Stat
             label={`Unsheltered share (${latestYear})`}
             value={`${((regionalLatest.unsheltered / regionalLatest.total) * 100).toFixed(0)}%`}
@@ -95,8 +102,9 @@ function CountsPage() {
         <section>
           <h2 className="font-serif text-2xl mb-2">Total PIT by county</h2>
           <p className="mb-4 text-sm text-muted-foreground">
-            Toggle counties by clicking the legend. Y-axis is total people
-            counted (sheltered + unsheltered) on a single January night.<Cite n={1} />
+            Toggle counties by clicking the legend. Y-axis is total people counted in each county on
+            a single January night.
+            <Cite n={1} />
           </p>
           <div className="rounded-sm border border-border bg-background p-4">
             <ResponsiveContainer width="100%" height={380}>
@@ -144,13 +152,28 @@ function CountsPage() {
         <section>
           <h2 className="font-serif text-2xl mb-2">Sheltered vs unsheltered, {latestYear}</h2>
           <p className="mb-4 text-sm text-muted-foreground">
-            Across the nine counties, {((regionalLatest.unsheltered / regionalLatest.total) * 100).toFixed(0)}% of people counted in {latestYear} were unsheltered.<Cite n={1} />
+            Across the nine counties,{" "}
+            {((regionalLatest.unsheltered / regionalLatest.total) * 100).toFixed(0)}% of people
+            counted in {latestYear} were unsheltered.
+            <Cite n={1} />
+          </p>
+          <p className="mb-4 text-xs text-muted-foreground">
+            Some published county totals include category definitions that do not always equal
+            sheltered plus unsheltered subtotals.
           </p>
           <div className="rounded-sm border border-border bg-background p-4">
             <ResponsiveContainer width="100%" height={340}>
               <BarChart data={latest} margin={{ top: 10, right: 20, left: 0, bottom: 40 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e5e0d6" />
-                <XAxis dataKey="county" stroke="#666" fontSize={11} angle={-25} textAnchor="end" interval={0} height={60} />
+                <XAxis
+                  dataKey="county"
+                  stroke="#666"
+                  fontSize={11}
+                  angle={-25}
+                  textAnchor="end"
+                  interval={0}
+                  height={60}
+                />
                 <YAxis stroke="#666" fontSize={12} />
                 <Tooltip contentStyle={{ fontSize: 12 }} />
                 <Legend />
@@ -185,9 +208,18 @@ function CountsPage() {
                       <td className="p-2">{r.county}</td>
                       <td className="p-2 text-right font-mono">{r.sheltered.toLocaleString()}</td>
                       <td className="p-2 text-right font-mono">{r.unsheltered.toLocaleString()}</td>
-                      <td className="p-2 text-right font-mono font-semibold">{r.total.toLocaleString()}</td>
+                      <td className="p-2 text-right font-mono font-semibold">
+                        {r.total.toLocaleString()}
+                      </td>
                       <td className="p-2">
-                        <a href={r.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-brick hover:underline">County PIT ↗</a>
+                        <a
+                          href={r.sourceUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-brick hover:underline"
+                        >
+                          County PIT ↗
+                        </a>
                       </td>
                     </tr>
                   ))}
@@ -198,20 +230,70 @@ function CountsPage() {
 
         <SourcesList
           sources={[
-            { n: 1, label: "HUD CoC Point-in-Time and Housing Inventory Count dashboards", url: "https://www.huduser.gov/portal/datasets/ahar.html", publisher: "HUD USER" },
-            { n: 2, label: "San Francisco PIT count landing page", url: "https://www.sf.gov/san-francisco-point-time-pit-count", publisher: "City & County of San Francisco" },
-            { n: 3, label: "Alameda County PIT count reports", url: "https://health.alamedacountyca.gov/data-and-reports/point-in-time-count/", publisher: "Alameda County Health" },
-            { n: 4, label: "Santa Clara County Homeless Census", url: "https://www.sccgov.org/sites/osh/HomelessCensus/Pages/HomelessCensus.aspx", publisher: "Santa Clara County OSH" },
-            { n: 5, label: "San Mateo One-Day Homeless Count", url: "https://www.smcgov.org/hsa/one-day-homeless-count", publisher: "San Mateo County HSA" },
-            { n: 6, label: "Contra Costa H3 PIT dashboard", url: "https://cchealth.org/h3/coc/pit.php", publisher: "Contra Costa Health" },
-            { n: 7, label: "Marin County PIT count", url: "https://www.marinhhs.org/point-time-count", publisher: "Marin HHS" },
-            { n: 8, label: "Sonoma County PIT count", url: "https://sonomacounty.ca.gov/health-and-human-services/human-services/about-us/departmental-operations/homelessness-services/point-in-time-count", publisher: "Sonoma County" },
-            { n: 9, label: "Napa County PIT count", url: "https://www.countyofnapa.org/1907/Point-In-Time-Count", publisher: "County of Napa" },
-            { n: 10, label: "Solano County CoC data", url: "https://www.solanocounty.com/depts/hss/coc.asp", publisher: "Solano County HSS" },
+            {
+              n: 1,
+              label: "HUD CoC Point-in-Time and Housing Inventory Count dashboards",
+              url: "https://www.huduser.gov/portal/datasets/ahar.html",
+              publisher: "HUD USER",
+            },
+            {
+              n: 2,
+              label: "San Francisco PIT count landing page",
+              url: "https://www.sf.gov/san-francisco-point-time-pit-count",
+              publisher: "City & County of San Francisco",
+            },
+            {
+              n: 3,
+              label: "Alameda County PIT count reports",
+              url: "https://health.alamedacountyca.gov/data-and-reports/point-in-time-count/",
+              publisher: "Alameda County Health",
+            },
+            {
+              n: 4,
+              label: "Santa Clara County Homeless Census",
+              url: "https://www.sccgov.org/sites/osh/HomelessCensus/Pages/HomelessCensus.aspx",
+              publisher: "Santa Clara County OSH",
+            },
+            {
+              n: 5,
+              label: "San Mateo One-Day Homeless Count",
+              url: "https://www.smcgov.org/hsa/one-day-homeless-count",
+              publisher: "San Mateo County HSA",
+            },
+            {
+              n: 6,
+              label: "Contra Costa H3 PIT dashboard",
+              url: "https://cchealth.org/h3/coc/pit.php",
+              publisher: "Contra Costa Health",
+            },
+            {
+              n: 7,
+              label: "Marin County PIT count",
+              url: "https://www.marinhhs.org/point-time-count",
+              publisher: "Marin HHS",
+            },
+            {
+              n: 8,
+              label: "Sonoma County PIT count",
+              url: "https://sonomacounty.ca.gov/health-and-human-services/human-services/about-us/departmental-operations/homelessness-services/point-in-time-count",
+              publisher: "Sonoma County",
+            },
+            {
+              n: 9,
+              label: "Napa County PIT count",
+              url: "https://www.countyofnapa.org/1907/Point-In-Time-Count",
+              publisher: "County of Napa",
+            },
+            {
+              n: 10,
+              label: "Solano County CoC data",
+              url: "https://www.solanocounty.com/depts/hss/coc.asp",
+              publisher: "Solano County HSS",
+            },
           ]}
         >
-          PIT counts are single-night estimates and undercount unsheltered
-          populations. Compare across years with that caveat in mind.
+          PIT counts are single-night estimates and undercount unsheltered populations. Compare
+          across years with that caveat in mind.
         </SourcesList>
       </div>
     </>

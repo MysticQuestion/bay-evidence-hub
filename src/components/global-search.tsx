@@ -97,7 +97,9 @@ export function GlobalSearch() {
       >
         <SearchIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
         <span>Search</span>
-        <kbd className="hidden rounded border border-border bg-background px-1 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-block">/</kbd>
+        <kbd className="hidden rounded border border-border bg-background px-1 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-block">
+          /
+        </kbd>
       </button>
     );
   }
@@ -109,7 +111,11 @@ export function GlobalSearch() {
       aria-modal="true"
       className="fixed inset-0 z-50 flex items-start justify-center pt-[10vh]"
     >
-      <div className="absolute inset-0 bg-ink/40" onClick={() => setOpen(false)} aria-hidden="true" />
+      <div
+        className="absolute inset-0 bg-ink/40"
+        onClick={() => setOpen(false)}
+        aria-hidden="true"
+      />
 
       <Command
         className="relative z-10 w-full max-w-2xl bg-background shadow-2xl"
@@ -179,12 +185,18 @@ export function GlobalSearch() {
                       </span>
                       <div className="min-w-0 flex-1">
                         <div className="truncate font-medium">{result.title}</div>
-                        {result.subtitle && <div className="truncate text-[11px] text-muted-foreground">{result.subtitle}</div>}
+                        {result.subtitle && (
+                          <div className="truncate text-[11px] text-muted-foreground">
+                            {result.subtitle}
+                          </div>
+                        )}
                       </div>
                       {(result.year || result.jurisdiction) && (
                         <div className="shrink-0 text-right font-mono text-[10px] text-muted-foreground">
                           {result.year && <div>{result.year}</div>}
-                          {result.jurisdiction && <div className="max-w-[8rem] truncate">{result.jurisdiction}</div>}
+                          {result.jurisdiction && (
+                            <div className="max-w-[8rem] truncate">{result.jurisdiction}</div>
+                          )}
                         </div>
                       )}
                     </Command.Item>

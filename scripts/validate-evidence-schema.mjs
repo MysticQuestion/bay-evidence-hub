@@ -33,9 +33,7 @@ for (const id of ids) {
   const start = text.indexOf(`id: "${id}"`);
   const next = text.indexOf('id: "', start + 5);
   const block = text.slice(start, next === -1 ? undefined : next);
-  const missing = REQUIRED_FIELDS.filter(
-    (field) => !new RegExp(`\\b${field}\\s*:`).test(block),
-  );
+  const missing = REQUIRED_FIELDS.filter((field) => !new RegExp(`\\b${field}\\s*:`).test(block));
   if (missing.length) {
     findings.push({ id, missing });
   }

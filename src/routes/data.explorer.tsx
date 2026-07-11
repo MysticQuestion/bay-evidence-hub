@@ -15,8 +15,12 @@ function DataExplorerPage() {
   const [group, setGroup] = useState<GroupMode>("year");
 
   const rows = useMemo(() => {
-    const filtered = PUBLIC_CORPUS_RECORDS.filter((record) =>
-      !q || `${record.title} ${record.publisher} ${record.jurisdiction}`.toLowerCase().includes(q.toLowerCase()),
+    const filtered = PUBLIC_CORPUS_RECORDS.filter(
+      (record) =>
+        !q ||
+        `${record.title} ${record.publisher} ${record.jurisdiction}`
+          .toLowerCase()
+          .includes(q.toLowerCase()),
     );
 
     const counts = new Map<string, number>();
@@ -52,12 +56,14 @@ function DataExplorerPage() {
             className="w-full rounded-sm border border-border bg-background px-3 py-2 text-sm focus:border-brick focus:outline-none"
           />
           <div className="mt-4 flex flex-wrap gap-2">
-            {([
-              ["year", "Year"],
-              ["publisher", "Publisher"],
-              ["place", "Place"],
-              ["sourceType", "Source type"],
-            ] as const).map(([value, label]) => (
+            {(
+              [
+                ["year", "Year"],
+                ["publisher", "Publisher"],
+                ["place", "Place"],
+                ["sourceType", "Source type"],
+              ] as const
+            ).map(([value, label]) => (
               <button
                 key={value}
                 onClick={() => setGroup(value)}
@@ -79,8 +85,12 @@ function DataExplorerPage() {
         </div>
 
         <div className="mt-6 flex flex-wrap gap-4 text-sm">
-          <Link to="/library" className="font-semibold text-brick hover:underline">Open the evidence library →</Link>
-          <Link to="/data/downloads" className="text-muted-foreground hover:text-brick">Download source data →</Link>
+          <Link to="/library" className="font-semibold text-brick hover:underline">
+            Open the evidence library →
+          </Link>
+          <Link to="/data/downloads" className="text-muted-foreground hover:text-brick">
+            Download source data →
+          </Link>
         </div>
       </main>
     </>

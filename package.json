@@ -15,7 +15,8 @@
     "corpus:manifest": "node scripts/generate-corpus-manifest.mjs",
     "corpus:verify": "node scripts/generate-corpus-manifest.mjs --verify",
     "source:check": "node scripts/check-source-freshness.mjs",
-    "research:discover": "node scripts/discover-research.mjs"
+    "research:discover": "node scripts/discover-research.mjs",
+    "launch:check": "npm run lint && npm run data:validate && npm run corpus:validate && npm run corpus:verify && npm run build && tsc --noEmit"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

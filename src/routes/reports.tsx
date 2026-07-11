@@ -47,23 +47,42 @@ function ReportsArchivePage() {
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
             <div>
               <div className="small-caps text-xs text-[var(--stone-olive-dark)]">2026</div>
-              <h2 id="published-reports-title" className="mt-2 font-serif text-4xl">Published reports</h2>
+              <h2 id="published-reports-title" className="mt-2 font-serif text-4xl">
+                Published reports
+              </h2>
             </div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Citizens Transparency Institute</div>
+            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+              Citizens Transparency Institute
+            </div>
           </div>
 
           <div className="divide-y divide-border">
             {REPORTS.map((report) => (
-              <article key={report.number} className="grid gap-6 py-8 md:grid-cols-[6rem_1fr_12rem] md:items-start">
+              <article
+                key={report.number}
+                className="grid gap-6 py-8 md:grid-cols-[6rem_1fr_12rem] md:items-start"
+              >
                 <div>
-                  <div className="font-serif text-5xl leading-none text-[var(--stone-olive-dark)]">{report.number}</div>
-                  <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Report</div>
+                  <div className="font-serif text-5xl leading-none text-[var(--stone-olive-dark)]">
+                    {report.number}
+                  </div>
+                  <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                    Report
+                  </div>
                 </div>
                 <div>
-                  <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">{report.date}</div>
-                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">{report.title}</h3>
-                  <p className="mt-2 max-w-3xl font-serif text-lg italic leading-relaxed text-muted-foreground">{report.subtitle}</p>
-                  <p className="mt-5 max-w-3xl text-sm leading-relaxed text-foreground/80">{report.description}</p>
+                  <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                    {report.date}
+                  </div>
+                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">
+                    {report.title}
+                  </h3>
+                  <p className="mt-2 max-w-3xl font-serif text-lg italic leading-relaxed text-muted-foreground">
+                    {report.subtitle}
+                  </p>
+                  <p className="mt-5 max-w-3xl text-sm leading-relaxed text-foreground/80">
+                    {report.description}
+                  </p>
                 </div>
                 <div className="flex flex-col gap-3 md:items-stretch">
                   <Link
@@ -86,9 +105,21 @@ function ReportsArchivePage() {
         </section>
 
         <section className="mt-14 grid gap-5 border-t border-border pt-8 md:grid-cols-3">
-          <ArchiveLink to="/corpus" title="Literature Review" text="Read the wider 2016–2026 synthesis of Bay Area research and major debates." />
-          <ArchiveLink to="/library" title="Evidence Library" text="Search research, official records, audits, public data, and reporting." />
-          <ArchiveLink to="/documents" title="Primary Documents" text="Open audits, count reports, court decisions, and government records." />
+          <ArchiveLink
+            to="/corpus"
+            title="Literature Review"
+            text="Read the wider 2016–2026 synthesis of Bay Area research and major debates."
+          />
+          <ArchiveLink
+            to="/library"
+            title="Evidence Library"
+            text="Search research, official records, audits, public data, and reporting."
+          />
+          <ArchiveLink
+            to="/documents"
+            title="Primary Documents"
+            text="Open audits, count reports, court decisions, and government records."
+          />
         </section>
       </main>
     </>
@@ -98,7 +129,10 @@ function ReportsArchivePage() {
 function ArchiveLink({ to, title, text }: { to: string; title: string; text: string }) {
   return (
     <article className="border-t-2 border-[var(--stone-ink)] pt-4">
-      <Link to={to} className="font-serif text-2xl hover:text-[var(--stone-olive-dark)] hover:underline">
+      <Link
+        to={to}
+        className="font-serif text-2xl hover:text-[var(--stone-olive-dark)] hover:underline"
+      >
         {title}
       </Link>
       <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{text}</p>
