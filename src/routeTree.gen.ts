@@ -19,6 +19,7 @@ import { Route as SpendingRouteImport } from './routes/spending'
 import { Route as SourcesRouteImport } from './routes/sources'
 import { Route as ResourcesRouteImport } from './routes/resources'
 import { Route as ResearchDomainsRouteImport } from './routes/research-domains'
+import { Route as ReportsRouteImport } from './routes/reports'
 import { Route as QuestionsRouteImport } from './routes/questions'
 import { Route as PublishersRouteImport } from './routes/publishers'
 import { Route as ProvidersRouteImport } from './routes/providers'
@@ -49,6 +50,7 @@ import { Route as ClaimsEvidenceRouteImport } from './routes/claims-evidence'
 import { Route as ChangesRouteImport } from './routes/changes'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
+import { Route as ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport } from './routes/reports.california-at-edge-of-the-american-housing-crisis'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
 import { Route as DataMapsRouteImport } from './routes/data.maps'
 import { Route as DataIndicatorsRouteImport } from './routes/data.indicators'
@@ -106,6 +108,11 @@ const ResourcesRoute = ResourcesRouteImport.update({
 const ResearchDomainsRoute = ResearchDomainsRouteImport.update({
   id: '/research-domains',
   path: '/research-domains',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReportsRoute = ReportsRouteImport.update({
+  id: '/reports',
+  path: '/reports',
   getParentRoute: () => rootRouteImport,
 } as any)
 const QuestionsRoute = QuestionsRouteImport.update({
@@ -258,6 +265,12 @@ const ProgramsIndexRoute = ProgramsIndexRouteImport.update({
   path: '/programs/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute =
+  ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport.update({
+    id: '/california-at-edge-of-the-american-housing-crisis',
+    path: '/california-at-edge-of-the-american-housing-crisis',
+    getParentRoute: () => ReportsRoute,
+  } as any)
 const ProgramsSlugRoute = ProgramsSlugRouteImport.update({
   id: '/programs/$slug',
   path: '/programs/$slug',
@@ -329,6 +342,7 @@ export interface FileRoutesByFullPath {
   '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
   '/questions': typeof QuestionsRoute
+  '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
   '/sources': typeof SourcesRoute
@@ -347,6 +361,7 @@ export interface FileRoutesByFullPath {
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
+  '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs/': typeof ProgramsIndexRoute
 }
 export interface FileRoutesByTo {
@@ -379,6 +394,7 @@ export interface FileRoutesByTo {
   '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
   '/questions': typeof QuestionsRoute
+  '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
   '/sources': typeof SourcesRoute
@@ -397,6 +413,7 @@ export interface FileRoutesByTo {
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
+  '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs': typeof ProgramsIndexRoute
 }
 export interface FileRoutesById {
@@ -430,6 +447,7 @@ export interface FileRoutesById {
   '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
   '/questions': typeof QuestionsRoute
+  '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
   '/sources': typeof SourcesRoute
@@ -448,6 +466,7 @@ export interface FileRoutesById {
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
+  '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs/': typeof ProgramsIndexRoute
 }
 export interface FileRouteTypes {
@@ -482,6 +501,7 @@ export interface FileRouteTypes {
     | '/providers'
     | '/publishers'
     | '/questions'
+    | '/reports'
     | '/research-domains'
     | '/resources'
     | '/sources'
@@ -500,6 +520,7 @@ export interface FileRouteTypes {
     | '/data/indicators'
     | '/data/maps'
     | '/programs/$slug'
+    | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -532,6 +553,7 @@ export interface FileRouteTypes {
     | '/providers'
     | '/publishers'
     | '/questions'
+    | '/reports'
     | '/research-domains'
     | '/resources'
     | '/sources'
@@ -550,6 +572,7 @@ export interface FileRouteTypes {
     | '/data/indicators'
     | '/data/maps'
     | '/programs/$slug'
+    | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs'
   id:
     | '__root__'
@@ -582,6 +605,7 @@ export interface FileRouteTypes {
     | '/providers'
     | '/publishers'
     | '/questions'
+    | '/reports'
     | '/research-domains'
     | '/resources'
     | '/sources'
@@ -600,6 +624,7 @@ export interface FileRouteTypes {
     | '/data/indicators'
     | '/data/maps'
     | '/programs/$slug'
+    | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs/'
   fileRoutesById: FileRoutesById
 }
@@ -633,6 +658,7 @@ export interface RootRouteChildren {
   ProvidersRoute: typeof ProvidersRoute
   PublishersRoute: typeof PublishersRoute
   QuestionsRoute: typeof QuestionsRoute
+  ReportsRoute: typeof ReportsRouteWithChildren
   ResearchDomainsRoute: typeof ResearchDomainsRoute
   ResourcesRoute: typeof ResourcesRoute
   SourcesRoute: typeof SourcesRoute
@@ -717,6 +743,13 @@ declare module '@tanstack/react-router' {
       path: '/research-domains'
       fullPath: '/research-domains'
       preLoaderRoute: typeof ResearchDomainsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reports': {
+      id: '/reports'
+      path: '/reports'
+      fullPath: '/reports'
+      preLoaderRoute: typeof ReportsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/questions': {
@@ -929,6 +962,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProgramsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/reports/california-at-edge-of-the-american-housing-crisis': {
+      id: '/reports/california-at-edge-of-the-american-housing-crisis'
+      path: '/california-at-edge-of-the-american-housing-crisis'
+      fullPath: '/reports/california-at-edge-of-the-american-housing-crisis'
+      preLoaderRoute: typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport
+      parentRoute: typeof ReportsRoute
+    }
     '/programs/$slug': {
       id: '/programs/$slug'
       path: '/programs/$slug'
@@ -1030,6 +1070,18 @@ const DataRouteChildren: DataRouteChildren = {
 
 const DataRouteWithChildren = DataRoute._addFileChildren(DataRouteChildren)
 
+interface ReportsRouteChildren {
+  ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute: typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
+}
+
+const ReportsRouteChildren: ReportsRouteChildren = {
+  ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute:
+    ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute,
+}
+
+const ReportsRouteWithChildren =
+  ReportsRoute._addFileChildren(ReportsRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ChangesRoute: ChangesRoute,
@@ -1060,6 +1112,7 @@ const rootRouteChildren: RootRouteChildren = {
   ProvidersRoute: ProvidersRoute,
   PublishersRoute: PublishersRoute,
   QuestionsRoute: QuestionsRoute,
+  ReportsRoute: ReportsRouteWithChildren,
   ResearchDomainsRoute: ResearchDomainsRoute,
   ResourcesRoute: ResourcesRoute,
   SourcesRoute: SourcesRoute,
