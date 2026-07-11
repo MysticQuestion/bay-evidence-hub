@@ -1,7 +1,447 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-10T15:19:06.254Z",
+  "updatedAt": "2026-07-11T14:09:53.482Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-919b4e51c26bb7ae",
+      "dedupeKey": "doi:10.24148/wp2026-12",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Recency Effects in Perceived Uncertainty",
+      "authors": [
+        "Miguel Acosta",
+        "Yeji Sung"
+      ],
+      "publisher": "Federal Reserve Bank of San Francisco",
+      "doi": "10.24148/wp2026-12",
+      "canonicalUrl": "https://doi.org/10.24148/wp2026-12",
+      "publicationDate": "2026-07-08",
+      "retrievalDate": "2026-07-11T14:09:53.482Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7a21d6135b7b784d",
+      "dedupeKey": "doi:10.5206/ijoh.2026.2.24516",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "“Them”: A Qualitative Assessment of Perceptions of Homelessness",
+      "authors": [
+        "Benjamin Scanlan",
+        "Deserai Anderson",
+        "Sarah Gerard"
+      ],
+      "publisher": "University of Western Ontario, Western Libraries",
+      "doi": "10.5206/ijoh.2026.2.24516",
+      "canonicalUrl": "https://doi.org/10.5206/ijoh.2026.2.24516",
+      "publicationDate": "2026-07-09",
+      "retrievalDate": "2026-07-11T14:09:53.482Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e223304efb138b43",
+      "dedupeKey": "doi:10.66586/prisma.v3n2.a50",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Vivienda social y sostenibilidad urbana: alcances y límites del Proyecto San Francisco de Huarcay en Quito, Ecuador",
+      "authors": [
+        "Natalia Lorena Gandarillas-Álvarez",
+        "Dora Arízaga-Guzmán",
+        "María Genoveva Espinoza Santeli",
+        "Jairo Israel Rivera-Vásquez"
+      ],
+      "publisher": "Revista PRISMA Amazónico",
+      "doi": "10.66586/prisma.v3n2.a50",
+      "canonicalUrl": "https://doi.org/10.66586/prisma.v3n2.a50",
+      "publicationDate": "2026-07-10",
+      "retrievalDate": "2026-07-11T14:09:53.482Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-033bdb49b0455060",
+      "dedupeKey": "doi:10.1016/j.indic.2026.101413",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Climate and land-use change reshape shorebird habitat networks in China's greater bay area: Trends from scenario-based projections",
+      "authors": [
+        "Geng Huang",
+        "Wenjia Hu",
+        "Jianguo Du",
+        "Yunzhe Huang",
+        "Yifei Jia",
+        "Yuyu Wang"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.indic.2026.101413",
+      "canonicalUrl": "https://doi.org/10.1016/j.indic.2026.101413",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-07-11T14:09:53.482Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f6b66205e993fc64",
+      "dedupeKey": "doi:10.1080/14036096.2026.2701192",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "De-Financialising Planning Governance? Institutional Recalibration in London’s Inclusionary Housing System",
+      "authors": [
+        "Lucía Cerrada Morato"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/14036096.2026.2701192",
+      "canonicalUrl": "https://doi.org/10.1080/14036096.2026.2701192",
+      "publicationDate": "2026-07-11",
+      "retrievalDate": "2026-07-11T14:09:53.482Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c2fc23a038ed69e7",
+      "dedupeKey": "doi:10.3390/machines14070776",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Multi-Physics Study of Hairpin Winding Cooling Systems in Less-Rare-Earth Permanent Magnet Traction Motors",
+      "authors": [
+        "Ali Zarghani",
+        "Peter Sergeant",
+        "Mohamed N. Ibrahim"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/machines14070776",
+      "canonicalUrl": "https://doi.org/10.3390/machines14070776",
+      "publicationDate": "2026-07-10",
+      "retrievalDate": "2026-07-11T14:09:53.482Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b16301024d231b15",
+      "dedupeKey": "doi:10.36341/rabit.v11i2.7801",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "PERANCANGAN UI/UX PADA APLIKASI VOUCHER BERBASIS WEBSITE MENGGUNAKAN METODE DESIGN THINKING  (STUDI KASUS: KLINIK HIDUP BARU)",
+      "authors": [
+        "Abdi Duta Makarios Zega",
+        "Penidas Fiodinggo Tanaem"
+      ],
+      "publisher": "LPPM Universitas Abdurrab",
+      "doi": "10.36341/rabit.v11i2.7801",
+      "canonicalUrl": "https://doi.org/10.36341/rabit.v11i2.7801",
+      "publicationDate": "2026-07-10",
+      "retrievalDate": "2026-07-11T14:09:53.482Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-27ff24172376472e",
+      "dedupeKey": "doi:10.71079/aside.hs.071026736",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Tuberculosis in People Experiencing Homelessness During the COVID-19 Era: A Narrative Review of Primary Observational Evidence",
+      "authors": [
+        "Sacha Krolow e Silva",
+        "Júlia Krebs Rosa",
+        "Sílvia Maria Spalding",
+        "Luciane Noal Calil"
+      ],
+      "publisher": "American Society for Inclusion, Diversity, and Equity in Healthcare",
+      "doi": "10.71079/aside.hs.071026736",
+      "canonicalUrl": "https://doi.org/10.71079/aside.hs.071026736",
+      "publicationDate": "2026-07-10",
+      "retrievalDate": "2026-07-11T14:09:53.482Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a559d18c1e316179",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10297734/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Perinatal mental health, sexual violence and gender affirmation in a transmasculine twin pregnancy in the context of homelessness: a case-based short communication from Brazil",
+      "authors": [
+        "Lécio Aragão Souza Morais",
+        "Walter Ataalpa de Freitas Neto",
+        "Jenisson Oliveira Conceição"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10297734/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10297734/v1",
+      "publicationDate": "2026-07-10",
+      "retrievalDate": "2026-07-11T14:09:53.482Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c4a2d4d2582f357c",
+      "dedupeKey": "doi:10.1093/haschl/qxag173",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Rural-urban comparisons of area-based socioeconomic disadvantage and vulnerability indices",
+      "authors": [
+        "Hannah Lang",
+        "Kimberly A Rollings"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "doi": "10.1093/haschl/qxag173",
+      "canonicalUrl": "https://doi.org/10.1093/haschl/qxag173",
+      "publicationDate": "2026-07-09",
+      "retrievalDate": "2026-07-11T14:09:53.482Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-114cf3ed091857ba",
       "dedupeKey": "doi:10.32776/arcsh.v12i24.576",
