@@ -22,6 +22,22 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-11-006",
+    rank: 6,
+    status: "NEW",
+    title: "New disclosures widen the East Bay waste-contract corruption inquiry",
+    summary:
+      "New reporting identified another Alameda County official who accepted consulting income from California Waste Solutions while the company held major public contracts and was already connected to a federal corruption investigation involving Oakland political figures.",
+    whyItMatters:
+      "The disclosures raise broader procurement, disclosure, lobbying, sponsorship, and conflict-of-interest questions around a contractor operating across East Bay government. The next evidence step is documentary: Form 700 filings, contracts, amendments, invoices, sponsorship records, communications, and procurement scoring.",
+    watch: "Federal filings, amended disclosure forms, Alameda County ethics review, Oakland and county contract records, subcontractors, sponsorship agreements, and any new indictments or plea filings.",
+    geography: "Oakland · Alameda County · East Bay",
+    sourceClass: "Local investigative journalism · records follow-up required",
+    publishedAt: "2026-07-10",
+    updatedAt: "2026-07-11T08:10:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/eastbay/article/california-waste-solutions-shawn-wilson-22339745.php",
+  },
+  {
     id: "BE-2026-07-10-005",
     rank: 5,
     status: "NEW",
@@ -43,15 +59,15 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     status: "NEW",
     title: "Federal executive power expands into election administration",
     summary:
-      "President Trump dismissed the remaining members of the bipartisan Election Assistance Commission on July 9, leaving the commission without its Senate-confirmed leadership months before the 2026 midterms.",
+      "President Trump dismissed the remaining members of the bipartisan Election Assistance Commission, leaving the commission without Senate-confirmed leadership. Reuters subsequently reported that administration officials had explored emergency and administrative routes to bypass the commission while seeking proof-of-citizenship and voting-system changes.",
     whyItMatters:
-      "The EAC supports state and local election administrators, certifies voting systems, and administers election-security resources. Leadership disruption may affect certification, grant administration, and election preparation.",
-    watch: "Replacement nominations, litigation, voter-registration form changes, grant disbursement, and state contingency planning.",
+      "The EAC supports state and local election administrators, certifies voting systems, and administers election-security resources. The combination of leadership removal and reported bypass planning materially increases legal, operational, and democratic-risk concerns before the 2026 midterms.",
+    watch: "Replacement nominations, litigation, emergency-power claims, voter-registration form changes, voting-system guidance, grant disbursement, and state contingency planning.",
     geography: "United States · all Bay Area counties",
-    sourceClass: "National journalism · federal governance",
+    sourceClass: "National investigative journalism · federal governance",
     publishedAt: "2026-07-10",
-    updatedAt: "2026-07-10T11:30:00-07:00",
-    sourceUrl: "https://www.reuters.com/legal/government/trump-terminates-election-assistance-commission-members-2026-07-10/",
+    updatedAt: "2026-07-11T08:05:00-07:00",
+    sourceUrl: "https://www.reuters.com/legal/government/trump-officials-sought-ways-sidestep-election-agency-before-firings-sources-say-2026-07-11/",
   },
   {
     id: "BE-2026-07-10-003",
