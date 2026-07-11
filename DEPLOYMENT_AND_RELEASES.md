@@ -47,6 +47,7 @@ without authentication.
 |---|---|---|
 | `GITLEAKS_LICENSE` | Enables full gitleaks secret scanning | GitHub Codespaces/Actions secrets |
 | `VERCEL_AUTOMATION_BYPASS_SECRET` | Authenticates GitHub Actions against Vercel protected preview deployments | GitHub Actions repository secrets |
+| `VERCEL_AUTOMATION_BYPASS_SECRET` | Authenticates GitHub Actions against Vercel protected preview deployments | GitHub Actions repository secrets |
 
 ### Development secrets
 
@@ -74,6 +75,14 @@ the repository.
 
 1. `npm audit --audit-level=high` — dependency vulnerability audit
 2. `gitleaks` — secret scanning
+
+### Automated on successful Vercel preview deployments (vercel-preview-smoke.yml)
+
+1. Resolves the deployment URL from the GitHub `deployment_status` event
+2. Uses `VERCEL_AUTOMATION_BYPASS_SECRET` only in the `x-vercel-protection-bypass` header
+3. Verifies the homepage plus critical public routes with retry, redirect, and cookie handling
+
+See `VERCEL_PREVIEW_AUTOMATION.md` for setup and failure handling.
 
 ### Automated on successful Vercel preview deployments (vercel-preview-smoke.yml)
 

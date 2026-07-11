@@ -14,10 +14,7 @@ const event = JSON.parse(await readFile(eventPath, "utf8"));
 const deployment = event.deployment ?? {};
 const deploymentStatus = event.deployment_status ?? {};
 const environmentName = String(
-  deploymentStatus.environment
-    ?? deployment.environment
-    ?? deployment.original_environment
-    ?? "",
+  deploymentStatus.environment ?? deployment.environment ?? deployment.original_environment ?? "",
 );
 const ref = String(deployment.ref ?? "");
 const isPreview = determinePreviewStatus({ deployment, deploymentStatus, environmentName, ref });
@@ -33,19 +30,24 @@ await writeOutput("environment_name", sanitizeOutput(environmentName || "unknown
 await writeOutput("ref_name", sanitizeOutput(ref || "unknown"));
 
 if (!isPreview) {
-  console.log(`Skipping deployment verification for non-preview environment: ${environmentName || "unknown"}.`);
+  console.log(
+    `Skipping deployment verification for non-preview environment: ${environmentName || "unknown"}.`,
+  );
 } else if (!deploymentUrl) {
   console.log("Preview deployment is missing an environment URL in the deployment_status payload.");
 } else if (!trust.trusted) {
   console.log(trust.reason);
 } else {
-  console.log(`Resolved preview deployment URL for ${environmentName || ref || "preview deployment"}.`);
+  console.log(
+    `Resolved preview deployment URL for ${environmentName || ref || "preview deployment"}.`,
+  );
 }
 
 function determinePreviewStatus({ deployment, deploymentStatus, environmentName, ref }) {
   if (deployment.transient_environment === true) return true;
   if (deployment.production_environment === true) return false;
-  if (typeof environmentName === "string" && environmentName.toLowerCase().includes("preview")) return true;
+  if (typeof environmentName === "string" && environmentName.toLowerCase().includes("preview"))
+    return true;
   if (typeof ref === "string" && ref.startsWith("refs/pull/")) return true;
   if (deploymentStatus.target_url) {
     try {
@@ -110,7 +112,10 @@ async function determineTrust({ ref, repository, token }) {
   }
 
   if (!token) {
-    return { trusted: false, reason: "GITHUB_TOKEN is required to verify whether the pull request comes from a fork." };
+    return {
+      trusted: false,
+      reason: "GITHUB_TOKEN is required to verify whether the pull request comes from a fork.",
+    };
   }
 
   const [, pullNumber] = match;
@@ -134,7 +139,10 @@ async function determineTrust({ ref, repository, token }) {
   const pullRequest = await response.json();
   const headRepo = pullRequest?.head?.repo?.full_name;
   if (typeof headRepo !== "string") {
-    return { trusted: false, reason: `Pull request #${pullNumber} is missing head repository metadata.` };
+    return {
+      trusted: false,
+      reason: `Pull request #${pullNumber} is missing head repository metadata.`,
+    };
   }
 
   if (headRepo !== repository) {
@@ -144,7 +152,10 @@ async function determineTrust({ ref, repository, token }) {
     };
   }
 
-  return { trusted: true, reason: `Pull request #${pullNumber} originates from the base repository.` };
+  return {
+    trusted: true,
+    reason: `Pull request #${pullNumber} originates from the base repository.`,
+  };
 }
 
 async function writeOutput(name, value) {
@@ -156,5 +167,7 @@ function escapeOutput(value) {
 }
 
 function sanitizeOutput(value) {
-  return String(value).replace(/[\r\n]+/gu, " ").trim();
+  return String(value)
+    .replace(/[\r\n]+/gu, " ")
+    .trim();
 }

@@ -1,11 +1,20 @@
 const DEFAULT_ROUTE_CHECKS = [
   { path: "/", label: "homepage", expectText: "Bay Evidence" },
-  { path: "/data", label: "data hub", expectText: "Counts, indicators, comparisons, and change over time" },
+  {
+    path: "/data",
+    label: "data hub",
+    expectText: "Counts, indicators, comparisons, and change over time",
+  },
   { path: "/library", label: "evidence library", expectText: "Evidence Library" },
   { path: "/counties", label: "county index", expectText: "The nine-county Bay Area" },
   { path: "/documents", label: "documents", expectText: "Primary Documents" },
   { path: "/contribute", label: "community input", expectText: "Help improve Bay Evidence" },
-  { path: "/sources", label: "legacy sources redirect", expectText: "Evidence Library", expectRedirectTo: "/library" },
+  {
+    path: "/sources",
+    label: "legacy sources redirect",
+    expectText: "Evidence Library",
+    expectRedirectTo: "/library",
+  },
 ];
 
 const REQUIRED_ENV_VARS = ["VERCEL_PREVIEW_URL", "VERCEL_AUTOMATION_BYPASS_SECRET"];
@@ -31,7 +40,9 @@ console.log(`Running Vercel preview smoke test against ${baseUrl.origin}.`);
 for (const routeCheck of routeChecks) {
   const outcome = await verifyRoute(routeCheck);
   const redirectSummary = outcome.redirected ? ` via ${outcome.redirects.join(" -> ")}` : "";
-  console.log(`✓ ${routeCheck.label}: ${routeCheck.path} -> ${outcome.finalPath} (${outcome.status})${redirectSummary}`);
+  console.log(
+    `✓ ${routeCheck.label}: ${routeCheck.path} -> ${outcome.finalPath} (${outcome.status})${redirectSummary}`,
+  );
 }
 
 console.log(`Verified ${routeChecks.length} public route(s).`);
@@ -48,12 +59,16 @@ async function verifyRoute(routeCheck) {
       if (!isRetryable || attempt === MAX_ATTEMPTS) {
         break;
       }
-      console.warn(`Retrying ${routeCheck.path} after attempt ${attempt}/${MAX_ATTEMPTS}: ${error.message}`);
+      console.warn(
+        `Retrying ${routeCheck.path} after attempt ${attempt}/${MAX_ATTEMPTS}: ${error.message}`,
+      );
       await delay(RETRY_DELAY_MS);
     }
   }
 
-  console.error(`Smoke test failed for ${routeCheck.path}: ${lastFailure instanceof Error ? lastFailure.message : String(lastFailure)}`);
+  console.error(
+    `Smoke test failed for ${routeCheck.path}: ${lastFailure instanceof Error ? lastFailure.message : String(lastFailure)}`,
+  );
   process.exit(1);
 }
 
@@ -71,7 +86,9 @@ async function requestRoute(routeCheck) {
         headers: buildHeaders(currentUrl),
       });
     } catch (error) {
-      throw new RetryableRouteError(`request failed for ${currentUrl.pathname}: ${error instanceof Error ? error.message : String(error)}`);
+      throw new RetryableRouteError(
+        `request failed for ${currentUrl.pathname}: ${error instanceof Error ? error.message : String(error)}`,
+      );
     }
 
     persistCookies(response.headers);
@@ -79,7 +96,9 @@ async function requestRoute(routeCheck) {
     if (isRedirect(response.status)) {
       const location = response.headers.get("location");
       if (!location) {
-        throw new RetryableRouteError(`received redirect ${response.status} without a Location header`);
+        throw new RetryableRouteError(
+          `received redirect ${response.status} without a Location header`,
+        );
       }
 
       const nextUrl = new URL(location, currentUrl);
@@ -98,10 +117,15 @@ async function requestRoute(routeCheck) {
 
     const body = await response.text();
     if (routeCheck.expectText && !body.includes(routeCheck.expectText)) {
-      throw new Error(`response for ${currentUrl.pathname} did not include expected content for ${routeCheck.label}`);
+      throw new Error(
+        `response for ${currentUrl.pathname} did not include expected content for ${routeCheck.label}`,
+      );
     }
 
-    if (routeCheck.expectRedirectTo && !redirects.includes(normalizePathname(routeCheck.expectRedirectTo))) {
+    if (
+      routeCheck.expectRedirectTo &&
+      !redirects.includes(normalizePathname(routeCheck.expectRedirectTo))
+    ) {
       throw new Error(`expected ${routeCheck.path} to redirect to ${routeCheck.expectRedirectTo}`);
     }
 
@@ -147,9 +171,10 @@ function buildCookieHeader(targetUrl) {
 }
 
 function persistCookies(headers) {
-  const setCookies = typeof headers.getSetCookie === "function"
-    ? headers.getSetCookie()
-    : splitSetCookieHeader(headers.get("set-cookie"));
+  const setCookies =
+    typeof headers.getSetCookie === "function"
+      ? headers.getSetCookie()
+      : splitSetCookieHeader(headers.get("set-cookie"));
 
   for (const cookie of setCookies) {
     const [pair] = cookie.split(";", 1);
@@ -170,7 +195,10 @@ function splitSetCookieHeader(headerValue) {
     return [];
   }
 
-  return headerValue.split(/,(?=\s*[^;,\s]+=)/u).map((value) => value.trim()).filter(Boolean);
+  return headerValue
+    .split(/,(?=\s*[^;,\s]+=)/u)
+    .map((value) => value.trim())
+    .filter(Boolean);
 }
 
 function parseRouteChecks(rawValue) {
@@ -197,7 +225,12 @@ function parseRouteChecks(rawValue) {
   }
 
   return parsed.map((item) => {
-    if (!item || typeof item !== "object" || typeof item.path !== "string" || typeof item.label !== "string") {
+    if (
+      !item ||
+      typeof item !== "object" ||
+      typeof item.path !== "string" ||
+      typeof item.label !== "string"
+    ) {
       throw new Error("Each VERCEL_PREVIEW_ROUTES item must include string path and label fields.");
     }
     return item;
