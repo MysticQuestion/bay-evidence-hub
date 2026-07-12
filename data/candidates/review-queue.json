@@ -1,7 +1,315 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-11T14:09:53.482Z",
+  "updatedAt": "2026-07-12T14:13:09.202Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-eacfcbbfe4b9827c",
+      "dedupeKey": "doi:10.1016/j.coldregions.2026.105017",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "The instability mechanism of red-clay slope in seasonal frozen area of Qinghai-Tibet Plateau under warm and humid climate",
+      "authors": [
+        "Haitao Zhao",
+        "Zhihong Zhang",
+        "Yanchen Guo"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.coldregions.2026.105017",
+      "canonicalUrl": "https://doi.org/10.1016/j.coldregions.2026.105017",
+      "publicationDate": "2026-10",
+      "retrievalDate": "2026-07-12T14:13:09.202Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f291bf7f746d6c16",
+      "dedupeKey": "doi:10.1108/ijhma-04-2026-0100",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Economic shocks and housing market dynamics: evidence from Shelby County, Tennessee",
+      "authors": [
+        "Fatemeh Kamkar",
+        "Jason Anthony De Freitas",
+        "Mark Sunderman"
+      ],
+      "publisher": "Emerald",
+      "doi": "10.1108/ijhma-04-2026-0100",
+      "canonicalUrl": "https://doi.org/10.1108/ijhma-04-2026-0100",
+      "publicationDate": "2026-07-13",
+      "retrievalDate": "2026-07-12T14:13:09.202Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-0cfa967f213a67aa",
+      "dedupeKey": "doi:10.19044/esipreprint.7.2026.p1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Tackling Homelessness and Public Perceptions: A Narrative Review and Exploratory Survey with Policy Reflections for Fremont",
+      "authors": [
+        "Grant Yuan"
+      ],
+      "publisher": "European Scientific Institute, ESI",
+      "doi": "10.19044/esipreprint.7.2026.p1",
+      "canonicalUrl": "https://doi.org/10.19044/esipreprint.7.2026.p1",
+      "publicationDate": "2026-07-10",
+      "retrievalDate": "2026-07-12T14:13:09.202Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3b99f8c6cd0da7d9",
+      "dedupeKey": "doi:10.3390/bs16071161",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "“I’m Not a Therapist—I Am a Streamer”: An Interpretative Phenomenological Analysis of Twitch Partners’ Experience of Mental Health Within Their Communities",
+      "authors": [
+        "Daniel Lodge",
+        "Anastasia Rousaki",
+        "Rory Colman",
+        "Robyn Mooney",
+        "Dean Fido"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/bs16071161",
+      "canonicalUrl": "https://doi.org/10.3390/bs16071161",
+      "publicationDate": "2026-07-10",
+      "retrievalDate": "2026-07-12T14:13:09.202Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-670b573e73875019",
+      "dedupeKey": "doi:10.1007/s11414-026-10009-3",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Integration of Mental Health Services among Substance Use Disorder Treatment Programs in the United States",
+      "authors": [
+        "Jemima A. Frimpong",
+        "Zeddy Kipyegon",
+        "Yinfei Kong",
+        "Suojin Wang"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s11414-026-10009-3",
+      "canonicalUrl": "https://doi.org/10.1007/s11414-026-10009-3",
+      "publicationDate": "2026-07-10",
+      "retrievalDate": "2026-07-12T14:13:09.202Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8a604da7ac72c89f",
+      "dedupeKey": "doi:10.1016/j.cities.2026.107237",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Housing wealth and mental health in urban China: Evidence from 10 years of longitudinal data",
+      "authors": [
+        "Mingzheng Hu",
+        "Yingying Ouyang",
+        "Shaojie Li",
+        "Jinkang Huo",
+        "Xin Ye"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.cities.2026.107237",
+      "canonicalUrl": "https://doi.org/10.1016/j.cities.2026.107237",
+      "publicationDate": "2026-08",
+      "retrievalDate": "2026-07-12T14:13:09.202Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1be9216886a15645",
+      "dedupeKey": "doi:10.64628/aaj.g477c5m9g",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Abuja’s housing crisis: why affordable homes stay out of reach for low paid workers",
+      "authors": [
+        "Joy Obadoba"
+      ],
+      "publisher": "The Conversation",
+      "doi": "10.64628/aaj.g477c5m9g",
+      "canonicalUrl": "https://doi.org/10.64628/aaj.g477c5m9g",
+      "publicationDate": "2026-07-12",
+      "retrievalDate": "2026-07-12T14:13:09.202Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-919b4e51c26bb7ae",
       "dedupeKey": "doi:10.24148/wp2026-12",
