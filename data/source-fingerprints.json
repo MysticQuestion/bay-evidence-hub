@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "checkedAt": "2026-07-11T14:33:32.974Z",
+  "checkedAt": "2026-07-12T14:38:28.219Z",
   "sources": {
     "SRC-HUD-AHAR": {
       "status": 202,
@@ -8,8 +8,8 @@
       "etag": null,
       "lastModified": null,
       "contentLength": 2407,
-      "sha256": "893257933055e98ceff4b3f8e45cf978f4026b1a5f9f8f2eac8d20fed059509c",
-      "checkedAt": "2026-07-11T14:33:32.974Z"
+      "sha256": "cc221fa4d9b7898c0de7362b05b98f4a0b3a9107b2970400960404bff9d05098",
+      "checkedAt": "2026-07-12T14:38:28.219Z"
     },
     "SRC-CA-HDIS": {
       "status": null,
@@ -18,7 +18,7 @@
       "lastModified": null,
       "contentLength": null,
       "sha256": null,
-      "checkedAt": "2026-07-11T14:33:32.974Z"
+      "checkedAt": "2026-07-12T14:38:28.219Z"
     }
   }
 }
