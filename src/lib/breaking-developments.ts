@@ -22,6 +22,22 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-12-007",
+    rank: 7,
+    status: "NEW",
+    title: "Alameda County budget intervention averts safety-net layoffs and preserves behavioral-health capacity",
+    summary:
+      "Alameda County allocated $19.3 million in its 2026–27 budget to Alameda Health System, prompting the system to cancel 92 planned layoffs and temporarily preserve a behavioral-health program that had been scheduled to close.",
+    whyItMatters:
+      "The intervention exposes the direct operational link between county budgeting, federal Medicaid pressure, safety-net staffing, and behavioral-health capacity. It also creates a near-term accountability question because the reported program extension runs only through October 31.",
+    watch: "Final adopted budget schedules, Alameda Health System board materials, program-level staffing and service metrics, the October 31 continuation deadline, Medicaid revenue assumptions, and any renewed reductions or restructuring proposals.",
+    geography: "Alameda County · Oakland · East Bay",
+    sourceClass: "Local journalism · county budget and health-system records required",
+    publishedAt: "2026-07-10",
+    updatedAt: "2026-07-12T08:37:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/health/article/alameda-health-layoffs-averted-22338195.php",
+  },
+  {
     id: "BE-2026-07-11-006",
     rank: 6,
     status: "NEW",
