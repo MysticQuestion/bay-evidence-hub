@@ -56,18 +56,18 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
     id: "BE-2026-07-10-005",
     rank: 5,
-    status: "NEW",
-    title: "Major federal housing bill advances through an unusual presidential standoff",
+    status: "IMPLEMENTATION",
+    title: "21st Century ROAD to Housing Act becomes law after presidential non-signature",
     summary:
-      "The 21st Century ROAD to Housing Act cleared Congress. President Trump declined to sign it while protesting Congress's failure to enact his preferred voter-identification legislation; the measure is expected to become law through the constitutional presentment process.",
+      "The 21st Century ROAD to Housing Act became law on July 11, 2026, after President Trump neither signed nor vetoed the measure within the constitutional presentment period. The enacted package combines housing-supply, permitting, manufactured-housing, financing, and institutional-investor provisions.",
     whyItMatters:
-      "Housing policy is being entangled with election-administration demands. Implementation, rulemaking, appropriations, and executive compliance now deserve close scrutiny.",
-    watch: "Final effective date, HUD rulemaking, appropriations, implementation guidance, and any administrative delay.",
-    geography: "United States · California implications",
-    sourceClass: "National journalism · legislative development",
-    publishedAt: "2026-07-10",
-    updatedAt: "2026-07-10T12:00:00-07:00",
-    sourceUrl: "https://apnews.com/article/e31c6ff72583f4e810d6d6750eb603d2",
+      "The policy question has shifted from enactment to execution. HUD guidance, appropriations, rulemaking, grant design, and treatment of controversial institutional-investor provisions will determine the law's practical effect on housing production, renters, and affordability.",
+    watch: "Official public-law publication, HUD implementation guidance, appropriations, rulemaking, grant notices, litigation, and any administrative delay or narrowing of the enacted provisions.",
+    geography: "United States · California and Bay Area implications",
+    sourceClass: "National journalism · enacted federal legislation · official public-law text still required",
+    publishedAt: "2026-07-11",
+    updatedAt: "2026-07-13T08:47:00-07:00",
+    sourceUrl: "https://www.theguardian.com/us-news/2026/jul/10/housing-bill-becomes-law-without-trump-veto",
   },
   {
     id: "BE-2026-07-10-004",
