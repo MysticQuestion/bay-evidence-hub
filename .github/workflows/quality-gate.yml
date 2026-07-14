@@ -12,16 +12,14 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out pull-request branch
+      - name: Check out repository
         uses: actions/checkout@v7
-        with:
-          ref: ${{ github.head_ref }}
 
       - name: Set up Node
         uses: actions/setup-node@v5
@@ -31,9 +29,9 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps --no-audit --no-fund --silent
 
-      - name: Format pre-launch audit files
+      - name: Check pre-launch formatting
         run: >-
-          npx prettier --write
+          npx prettier --check
           src/lib/seo.ts
           'src/routes/sitemap[.]xml.ts'
           src/routes/privacy.tsx
@@ -42,27 +40,7 @@ jobs:
           src/components/site-chrome.tsx
           src/server.ts
 
-      - name: Commit formatter output to audit branch
-        if: github.event.pull_request.head.repo.full_name == github.repository
-        run: |
-          git add \
-            src/lib/seo.ts \
-            'src/routes/sitemap[.]xml.ts' \
-            src/routes/privacy.tsx \
-            src/routes/about-contact.tsx \
-            src/routes/__root.tsx \
-            src/components/site-chrome.tsx \
-            src/server.ts
-          if git diff --cached --quiet; then
-            echo "Audit files already formatted."
-            exit 0
-          fi
-          git config user.name "Eric-Michael Wilson"
-          git config user.email "177997203+MysticQuestion@users.noreply.github.com"
-          git commit -m "style: format pre-launch audit files"
-          git push origin "HEAD:${GITHUB_HEAD_REF}"
-
-      - name: Lint formatted pre-launch files
+      - name: Lint pre-launch audit files
         run: >-
           npx eslint
           src/lib/seo.ts
@@ -74,18 +52,7 @@ jobs:
           src/server.ts
 
       - name: Validate PIT data
-        id: pit_data
-        continue-on-error: true
-        run: npm run data:validate > pit-data-validation.log 2>&1
-
-      - name: Upload PIT validation diagnostics
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: pit-data-validation
-          path: pit-data-validation.log
-          if-no-files-found: error
-          retention-days: 7
+        run: npm run data:validate
 
       - name: Verify 127-record historical corpus
         run: npm run corpus:validate
@@ -95,9 +62,3 @@ jobs:
 
       - name: Typecheck generated route graph
         run: npx tsc --noEmit
-
-      - name: Enforce PIT data validation result
-        if: steps.pit_data.outcome == 'failure'
-        run: |
-          echo "PIT data validation failed. See the pit-data-validation artifact."
-          exit 1
