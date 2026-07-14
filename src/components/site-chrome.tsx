@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { GlobalSearch } from "@/components/global-search";
 import supportQr from "@/assets/support-qr.png.asset.json";
 
-const SUPPORT_URL = "https://buymeacoffee.com/ericmichaelwilson";
+const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
 
 const PRIMARY_NAV = [
   { to: "/questions", label: "Questions" },
@@ -165,7 +165,7 @@ export function SiteFooter() {
             />
           </a>
           <div className="text-center font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">
-            Scan to support · buymeacoffee.com/ericmichaelwilson
+            Scan to support · buymeacoffee.com/ericmichael
           </div>
           <div className="text-center font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Support independent public-interest research</div>
         </div>
