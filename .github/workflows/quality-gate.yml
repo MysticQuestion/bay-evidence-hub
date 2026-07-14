@@ -29,9 +29,33 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps --no-audit --no-fund --silent
 
-      - name: Lint pre-launch audit files
-        id: audit-lint
-        continue-on-error: true
+      - name: Format pre-launch audit files
+        run: >-
+          npx prettier --write
+          src/lib/seo.ts
+          'src/routes/sitemap[.]xml.ts'
+          src/routes/privacy.tsx
+          src/routes/about-contact.tsx
+          src/routes/__root.tsx
+          src/components/site-chrome.tsx
+          src/server.ts
+
+      - name: Upload formatted audit files
+        uses: actions/upload-artifact@v4
+        with:
+          name: formatted-prelaunch-files
+          path: |
+            src/lib/seo.ts
+            src/routes/sitemap[.]xml.ts
+            src/routes/privacy.tsx
+            src/routes/about-contact.tsx
+            src/routes/__root.tsx
+            src/components/site-chrome.tsx
+            src/server.ts
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Lint formatted pre-launch files
         run: >-
           npx eslint
           src/lib/seo.ts
@@ -41,20 +65,20 @@ jobs:
           src/routes/__root.tsx
           src/components/site-chrome.tsx
           src/server.ts
-          --format json
-          --output-file lint-report.json
 
-      - name: Upload lint diagnostics
+      - name: Validate PIT data
+        id: pit_data
+        continue-on-error: true
+        run: npm run data:validate > pit-data-validation.log 2>&1
+
+      - name: Upload PIT validation diagnostics
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: prelaunch-lint-report
-          path: lint-report.json
+          name: pit-data-validation
+          path: pit-data-validation.log
           if-no-files-found: error
           retention-days: 7
-
-      - name: Validate PIT data
-        run: npm run data:validate
 
       - name: Verify 127-record historical corpus
         run: npm run corpus:validate
@@ -65,8 +89,8 @@ jobs:
       - name: Typecheck generated route graph
         run: npx tsc --noEmit
 
-      - name: Enforce audit lint result
-        if: steps.audit-lint.outcome == 'failure'
+      - name: Enforce PIT data validation result
+        if: steps.pit_data.outcome == 'failure'
         run: |
-          echo "Pre-launch audit files contain ESLint findings. See the prelaunch-lint-report artifact."
+          echo "PIT data validation failed. See the pit-data-validation artifact."
           exit 1
