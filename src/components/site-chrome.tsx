@@ -2,6 +2,8 @@ import { Link } from "@tanstack/react-router";
 import { GlobalSearch } from "@/components/global-search";
 import supportQr from "@/assets/support-qr.png.asset.json";
 
+const SITE_ORIGIN = "https://bay-evidence-hub.lovable.app";
+
 const PRIMARY_NAV = [
   { to: "/questions", label: "Questions" },
   { to: "/library", label: "Evidence" },
