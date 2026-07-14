@@ -1,0 +1,64 @@
+name: Repair Vercel dependency graph
+
+on:
+  push:
+    branches:
+      - launch/prelaunch-seo-a11y
+    paths:
+      - .github/workflows/repair-vercel-dependency.yml
+
+permissions:
+  contents: write
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out deployment branch
+        uses: actions/checkout@v7
+        with:
+          ref: launch/prelaunch-seo-a11y
+          show-progress: false
+
+      - name: Set up Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - name: Set up Bun for lockfile parity
+        uses: oven-sh/setup-bun@v2
+
+      - name: Remove unused incompatible adapter
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFile, writeFile } from "node:fs/promises";
+
+          const path = "package.json";
+          const pkg = JSON.parse(await readFile(path, "utf8"));
+          if (!pkg.dependencies?.["@tanstack/zod-adapter"]) {
+            throw new Error("@tanstack/zod-adapter is not present in dependencies");
+          }
+          delete pkg.dependencies["@tanstack/zod-adapter"];
+          await writeFile(path, `${JSON.stringify(pkg, null, 2)}\n`);
+          NODE
+
+      - name: Regenerate npm lockfile
+        run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+
+      - name: Regenerate Bun lockfile
+        run: bun install --lockfile-only --ignore-scripts
+
+      - name: Verify clean npm install
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Verify production build
+        run: npm run build
+
+      - name: Remove temporary workflow and commit repair
+        run: |
+          rm -f .github/workflows/repair-vercel-dependency.yml
+          git add package.json package-lock.json bun.lock .github/workflows/repair-vercel-dependency.yml
+          git config user.name "Eric-Michael Wilson"
+          git config user.email "177997203+MysticQuestion@users.noreply.github.com"
+          git commit -m "fix(deps): remove incompatible unused zod adapter"
+          git push origin HEAD:launch/prelaunch-seo-a11y
