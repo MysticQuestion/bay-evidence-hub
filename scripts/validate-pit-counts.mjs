@@ -84,9 +84,7 @@ if (officialRows.length !== 36) {
   errors.push(`Expected 36 official HUD provenance records; found ${officialRows.length}.`);
 }
 
-const officialByKey = new Map(
-  officialRows.map((row) => [`${row.cocCode}:${row.year}`, row]),
-);
+const officialByKey = new Map(officialRows.map((row) => [`${row.cocCode}:${row.year}`, row]));
 
 for (const row of rows) {
   const key = `${row.cocCode}:${row.year}`;
@@ -112,8 +110,7 @@ for (const row of rows) {
     errors.push(`${key}: count fields must be non-negative.`);
   }
 
-  const shelteredComponentSum =
-    row.emergencyShelter + row.transitionalHousing + row.safeHaven;
+  const shelteredComponentSum = row.emergencyShelter + row.transitionalHousing + row.safeHaven;
   if (shelteredComponentSum !== row.sheltered) {
     errors.push(
       `${key}: ES + TH + SH = ${shelteredComponentSum}, but sheltered is ${row.sheltered}.`,
@@ -179,6 +176,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(
-  "PIT arithmetic, CoC geography, count-type flags, and HUD provenance checks passed.",
-);
+console.log("PIT arithmetic, CoC geography, count-type flags, and HUD provenance checks passed.");

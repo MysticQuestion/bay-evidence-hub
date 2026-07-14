@@ -19,15 +19,7 @@ export const HUD_AHAR_2024_URL =
   "https://www.huduser.gov/portal/datasets/ahar/2024-ahar-part-1-pit-estimates-of-homelessness-in-the-us.html";
 
 export type PitCocCode =
-  | "CA-500"
-  | "CA-501"
-  | "CA-502"
-  | "CA-504"
-  | "CA-505"
-  | "CA-507"
-  | "CA-512"
-  | "CA-517"
-  | "CA-518";
+  "CA-500" | "CA-501" | "CA-502" | "CA-504" | "CA-505" | "CA-507" | "CA-512" | "CA-517" | "CA-518";
 
 export type PitCountType = "Sheltered and Unsheltered Count" | "Sheltered-Only Count";
 
@@ -528,9 +520,7 @@ export function pitByYear() {
 
 export function pitLatestByCounty() {
   const latest = Math.max(...PIT_YEARS);
-  return PIT_COUNTS.filter((row) => row.year === latest).sort(
-    (a, b) => b.total - a.total,
-  );
+  return PIT_COUNTS.filter((row) => row.year === latest).sort((a, b) => b.total - a.total);
 }
 
 export function pitRegionalTotal(year: number) {

@@ -102,19 +102,18 @@ function CountsPage() {
             One federal series, one reporting geography
           </h2>
           <p className="mt-3 max-w-5xl text-sm leading-relaxed text-foreground/80">
-            The previous table paired some locally published sheltered and unsheltered
-            components with HUD CoC totals. That produced false arithmetic discrepancies
-            because the values did not always share the same geography, shelter categories,
-            or reporting convention. Every observation below now uses HUD's official CoC
-            fields: emergency shelter, transitional housing, Safe Haven, sheltered total,
-            unsheltered, and overall total.<Cite n={1} />
+            The previous table paired some locally published sheltered and unsheltered components
+            with HUD CoC totals. That produced false arithmetic discrepancies because the values did
+            not always share the same geography, shelter categories, or reporting convention. Every
+            observation below now uses HUD's official CoC fields: emergency shelter, transitional
+            housing, Safe Haven, sheltered total, unsheltered, and overall total.
+            <Cite n={1} />
           </p>
           {latestIncludesShelteredOnly ? (
             <p className="mt-3 max-w-5xl text-sm font-semibold leading-relaxed text-brick">
-              HUD labels CA-500 (San Jose/Santa Clara) in 2024 as a “Sheltered-Only
-              Count.” The workbook carries an unsheltered estimate and overall total, but
-              that value must not be interpreted as a newly enumerated full unsheltered
-              count.
+              HUD labels CA-500 (San Jose/Santa Clara) in 2024 as a “Sheltered-Only Count.” The
+              workbook carries an unsheltered estimate and overall total, but that value must not be
+              interpreted as a newly enumerated full unsheltered count.
             </p>
           ) : null}
         </section>
@@ -136,8 +135,9 @@ function CountsPage() {
         <section>
           <h2 className="mb-2 font-serif text-2xl">Total PIT estimate by selected CoC</h2>
           <p className="mb-4 text-sm text-muted-foreground">
-            Toggle geographies using the controls below. The vertical axis shows HUD's
-            overall PIT estimate for each federal CoC reporting geography.<Cite n={1} />
+            Toggle geographies using the controls below. The vertical axis shows HUD's overall PIT
+            estimate for each federal CoC reporting geography.
+            <Cite n={1} />
           </p>
           <div className="rounded-sm border border-border bg-background p-4">
             <ResponsiveContainer width="100%" height={380}>
@@ -194,9 +194,10 @@ function CountsPage() {
           </h2>
           <p className="mb-4 text-sm text-muted-foreground">
             Across the nine selected CoCs, HUD's workbook classifies{" "}
-            {((regionalLatest.unsheltered / regionalLatest.total) * 100).toFixed(0)}% of
-            the {latestYear} estimate as unsheltered. CA-500's count-coverage limitation
-            is disclosed above and in the table.<Cite n={1} />
+            {((regionalLatest.unsheltered / regionalLatest.total) * 100).toFixed(0)}% of the{" "}
+            {latestYear} estimate as unsheltered. CA-500's count-coverage limitation is disclosed
+            above and in the table.
+            <Cite n={1} />
           </p>
           <div className="rounded-sm border border-border bg-background p-4">
             <ResponsiveContainer width="100%" height={340}>
@@ -224,9 +225,8 @@ function CountsPage() {
         <section>
           <h2 className="mb-2 font-serif text-2xl">All standardized observations</h2>
           <p className="mb-4 max-w-4xl text-sm leading-relaxed text-muted-foreground">
-            “Sheltered” is HUD's sum of emergency shelter, transitional housing, and
-            Safe Haven. The source links open the corresponding HUD CoC Population and
-            Subpopulation report.
+            “Sheltered” is HUD's sum of emergency shelter, transitional housing, and Safe Haven. The
+            source links open the corresponding HUD CoC Population and Subpopulation report.
           </p>
           <div className="overflow-x-auto rounded-sm border border-border">
             <table className="min-w-full text-sm">
@@ -275,12 +275,8 @@ function CountsPage() {
                       <td className="p-2 text-right font-mono">
                         {row.transitionalHousing.toLocaleString()}
                       </td>
-                      <td className="p-2 text-right font-mono">
-                        {row.safeHaven.toLocaleString()}
-                      </td>
-                      <td className="p-2 text-right font-mono">
-                        {row.sheltered.toLocaleString()}
-                      </td>
+                      <td className="p-2 text-right font-mono">{row.safeHaven.toLocaleString()}</td>
+                      <td className="p-2 text-right font-mono">{row.sheltered.toLocaleString()}</td>
                       <td className="p-2 text-right font-mono">
                         {row.unsheltered.toLocaleString()}
                       </td>
@@ -320,11 +316,11 @@ function CountsPage() {
             },
           ]}
         >
-          All plotted and tabulated values come from HUD's federal CoC workbook. PIT
-          estimates describe one night, are affected by local enumeration methods, and
-          should not be interpreted as annual incidence or the number of people served
-          during a year. Local county reports remain important contextual sources but may
-          use different labels, geographies, or revised figures.
+          All plotted and tabulated values come from HUD's federal CoC workbook. PIT estimates
+          describe one night, are affected by local enumeration methods, and should not be
+          interpreted as annual incidence or the number of people served during a year. Local county
+          reports remain important contextual sources but may use different labels, geographies, or
+          revised figures.
         </SourcesList>
       </div>
     </>

@@ -17,9 +17,7 @@
         "Sheltered Total Homeless": 67,
         "Unsheltered Homeless": 83
       },
-      "missingFields": [
-        "CoC Category"
-      ]
+      "missingFields": ["CoC Category"]
     },
     {
       "year": 2019,
@@ -34,9 +32,7 @@
         "Sheltered Total Homeless": 67,
         "Unsheltered Homeless": 83
       },
-      "missingFields": [
-        "CoC Category"
-      ]
+      "missingFields": ["CoC Category"]
     },
     {
       "year": 2022,
@@ -51,9 +47,7 @@
         "Sheltered Total Homeless": 71,
         "Unsheltered Homeless": 88
       },
-      "missingFields": [
-        "CoC Category"
-      ]
+      "missingFields": ["CoC Category"]
     },
     {
       "year": 2024,
