@@ -52,7 +52,18 @@ jobs:
           src/server.ts
 
       - name: Validate PIT data
-        run: npm run data:validate
+        id: pit_data
+        continue-on-error: true
+        run: npm run data:validate > pit-data-validation.log 2>&1
+
+      - name: Upload PIT validation diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pit-data-validation
+          path: pit-data-validation.log
+          if-no-files-found: error
+          retention-days: 7
 
       - name: Verify 127-record historical corpus
         run: npm run corpus:validate
@@ -62,3 +73,9 @@ jobs:
 
       - name: Typecheck generated route graph
         run: npx tsc --noEmit
+
+      - name: Enforce PIT data validation result
+        if: steps.pit_data.outcome == 'failure'
+        run: |
+          echo "PIT data validation failed. See the pit-data-validation artifact."
+          exit 1
