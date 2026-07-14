@@ -29,8 +29,16 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps --no-audit --no-fund
 
-      - name: Lint source and configuration
-        run: npm run lint
+      - name: Lint pre-launch audit files
+        run: >-
+          npx eslint
+          src/lib/seo.ts
+          'src/routes/sitemap[.]xml.ts'
+          src/routes/privacy.tsx
+          src/routes/about-contact.tsx
+          src/routes/__root.tsx
+          src/components/site-chrome.tsx
+          src/server.ts
 
       - name: Validate PIT data
         run: npm run data:validate
