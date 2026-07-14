@@ -146,6 +146,17 @@ export function SiteFooter() {
           </div>
         </div>
 
+        <div className="flex flex-col items-center gap-3 border-t border-[rgb(250_247_239_/_0.22)] pt-8 pb-4">
+          <img
+            src={supportQr.url}
+            alt="Scan to support Bay Evidence"
+            width={140}
+            height={140}
+            className="h-[140px] w-[140px] rounded-md bg-white p-2"
+          />
+          <div className="font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Support independent public-interest research</div>
+        </div>
+
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[rgb(250_247_239_/_0.22)] pt-5 font-mono text-[10px] uppercase tracking-wide text-[rgb(250_247_239_/_0.52)]">
           <span>© {new Date().getFullYear()} Bay Evidence</span>
           <span>Citizens Transparency Institute</span>
