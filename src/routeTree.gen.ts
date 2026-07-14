@@ -51,6 +51,7 @@ import { Route as ChangesRouteImport } from './routes/changes'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport } from './routes/reports.california-at-edge-of-the-american-housing-crisis'
+import { Route as Reports2026PitDemographicDivergenceRouteImport } from './routes/reports.2026-pit-demographic-divergence'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
 import { Route as DataMapsRouteImport } from './routes/data.maps'
 import { Route as DataIndicatorsRouteImport } from './routes/data.indicators'
@@ -271,6 +272,12 @@ const ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute =
     path: '/california-at-edge-of-the-american-housing-crisis',
     getParentRoute: () => ReportsRoute,
   } as any)
+const Reports2026PitDemographicDivergenceRoute =
+  Reports2026PitDemographicDivergenceRouteImport.update({
+    id: '/2026-pit-demographic-divergence',
+    path: '/2026-pit-demographic-divergence',
+    getParentRoute: () => ReportsRoute,
+  } as any)
 const ProgramsSlugRoute = ProgramsSlugRouteImport.update({
   id: '/programs/$slug',
   path: '/programs/$slug',
@@ -361,6 +368,7 @@ export interface FileRoutesByFullPath {
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
+  '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs/': typeof ProgramsIndexRoute
 }
@@ -413,6 +421,7 @@ export interface FileRoutesByTo {
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
+  '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs': typeof ProgramsIndexRoute
 }
@@ -466,6 +475,7 @@ export interface FileRoutesById {
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
+  '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs/': typeof ProgramsIndexRoute
 }
@@ -520,6 +530,7 @@ export interface FileRouteTypes {
     | '/data/indicators'
     | '/data/maps'
     | '/programs/$slug'
+    | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs/'
   fileRoutesByTo: FileRoutesByTo
@@ -572,6 +583,7 @@ export interface FileRouteTypes {
     | '/data/indicators'
     | '/data/maps'
     | '/programs/$slug'
+    | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs'
   id:
@@ -624,6 +636,7 @@ export interface FileRouteTypes {
     | '/data/indicators'
     | '/data/maps'
     | '/programs/$slug'
+    | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs/'
   fileRoutesById: FileRoutesById
@@ -969,6 +982,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport
       parentRoute: typeof ReportsRoute
     }
+    '/reports/2026-pit-demographic-divergence': {
+      id: '/reports/2026-pit-demographic-divergence'
+      path: '/2026-pit-demographic-divergence'
+      fullPath: '/reports/2026-pit-demographic-divergence'
+      preLoaderRoute: typeof Reports2026PitDemographicDivergenceRouteImport
+      parentRoute: typeof ReportsRoute
+    }
     '/programs/$slug': {
       id: '/programs/$slug'
       path: '/programs/$slug'
@@ -1071,10 +1091,13 @@ const DataRouteChildren: DataRouteChildren = {
 const DataRouteWithChildren = DataRoute._addFileChildren(DataRouteChildren)
 
 interface ReportsRouteChildren {
+  Reports2026PitDemographicDivergenceRoute: typeof Reports2026PitDemographicDivergenceRoute
   ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute: typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
 }
 
 const ReportsRouteChildren: ReportsRouteChildren = {
+  Reports2026PitDemographicDivergenceRoute:
+    Reports2026PitDemographicDivergenceRoute,
   ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute:
     ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute,
 }
