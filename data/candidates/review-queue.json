@@ -1,7 +1,415 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-13T15:34:19.408Z",
+  "updatedAt": "2026-07-14T14:28:02.140Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-83ba5dc169c46166",
+      "dedupeKey": "doi:10.5206/ijoh.2026.2.23293",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Situación de Calle y Pertenencias Indígenas en la Ciudad: Políticas Públicas y Procesos Participativos en San Carlos de Bariloche",
+      "authors": [
+        "Elena Grizzi",
+        "Samanta Guiñazú"
+      ],
+      "publisher": "University of Western Ontario, Western Libraries",
+      "doi": "10.5206/ijoh.2026.2.23293",
+      "canonicalUrl": "https://doi.org/10.5206/ijoh.2026.2.23293",
+      "publicationDate": "2026-07-13",
+      "retrievalDate": "2026-07-14T14:28:02.140Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f98b4f3563acd9e0",
+      "dedupeKey": "doi:10.3390/math14142529",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Structural Persistence and Topological Resilience of Maritime Corridors: A Case Study of the Intermediary Role of the Guangdong–Hong Kong–Macao Greater Bay Area",
+      "authors": [
+        "Huida Zhao",
+        "Yanan Yan"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/math14142529",
+      "canonicalUrl": "https://doi.org/10.3390/math14142529",
+      "publicationDate": "2026-07-14",
+      "retrievalDate": "2026-07-14T14:28:02.140Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-0e604ee4cc69f62a",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10070052/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "From \"Knowing\" to \"Doing\": Unpacking the sociocultural and systemic barriers to weight management in Chinese adults within the Greater Bay Area using the COM-B model",
+      "authors": [
+        "Xiaoxue Wei",
+        "Diemei Liu",
+        "Guanjun Yan",
+        "Yang Liu",
+        "Qingfeng Du"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10070052/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10070052/v1",
+      "publicationDate": "2026-07-14",
+      "retrievalDate": "2026-07-14T14:28:02.140Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ad7e30a2a0fca3a3",
+      "dedupeKey": "doi:10.5206/ijoh.2026.2.24084",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Maa-Daa-Qun-Naag: Eternal Flame: Improving Housing Outcomes for Indigenous Youth Transitioning out of Child Wellbeing and Child Welfare to Independent Living",
+      "authors": [
+        "Chasity Hewitt-Brown",
+        "Roshaneh-Fatema Jaffer",
+        "Elena Lifshits Carrera",
+        "Tara Black",
+        "Barbara Fallon",
+        "Kaneisha Echum",
+        "Kodah Jacobs",
+        "Sebastian Lasher",
+        "Autumn Wilson",
+        "Sheylannah Klentz",
+        "Constance Goodwin",
+        "Jason Sides",
+        "Zakkarry Joseph",
+        "Blake Sickles",
+        "Jadyn  Hardie-Bardy",
+        "Kailtlin Lickers"
+      ],
+      "publisher": "University of Western Ontario, Western Libraries",
+      "doi": "10.5206/ijoh.2026.2.24084",
+      "canonicalUrl": "https://doi.org/10.5206/ijoh.2026.2.24084",
+      "publicationDate": "2026-07-13",
+      "retrievalDate": "2026-07-14T14:28:02.140Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c96427aef199d6a3",
+      "dedupeKey": "doi:10.1177/00081256261464622",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "How Remote Work Is Reshaping the Office",
+      "authors": [
+        "Peter Cappelli",
+        "Y. Jasmine Wu"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/00081256261464622",
+      "canonicalUrl": "https://doi.org/10.1177/00081256261464622",
+      "publicationDate": "2026-07-14",
+      "retrievalDate": "2026-07-14T14:28:02.140Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9528a68332af98e8",
+      "dedupeKey": "doi:10.1177/00081256261464630",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Deploying Stablecoins for Good: Paths to Shared Prosperity with Blockchain",
+      "authors": [
+        "Jillian Grennan",
+        "Jennifer Sturdy"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/00081256261464630",
+      "canonicalUrl": "https://doi.org/10.1177/00081256261464630",
+      "publicationDate": "2026-07-14",
+      "retrievalDate": "2026-07-14T14:28:02.140Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-fde2e405236cc69c",
+      "dedupeKey": "doi:10.3389/frsc.2026.1822089",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Solving housing provision and reducing emissions by redistribution: a novel open-data approach for estimating housing usage with register-data",
+      "authors": [
+        "Jack Vahnberg"
+      ],
+      "publisher": "Frontiers Media SA",
+      "doi": "10.3389/frsc.2026.1822089",
+      "canonicalUrl": "https://doi.org/10.3389/frsc.2026.1822089",
+      "publicationDate": "2026-07-14",
+      "retrievalDate": "2026-07-14T14:28:02.140Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ac25066d73b116c2",
+      "dedupeKey": "doi:10.3390/bs16071178",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Psychiatric Assistance Dogs for Adults with Mental Health Conditions: Use, Perceived Effectiveness and Challenges",
+      "authors": [
+        "Yuxuan Zhang",
+        "Amanda J. Salmon",
+        "Nancy A. Pachana"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/bs16071178",
+      "canonicalUrl": "https://doi.org/10.3390/bs16071178",
+      "publicationDate": "2026-07-13",
+      "retrievalDate": "2026-07-14T14:28:02.140Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-69af200e47e96781",
+      "dedupeKey": "doi:10.1037/fsh0001065.supp",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Supplemental Material for Clinician Adopter Profiles of Behavioral Mobile Health Apps: A Two-Profile Typology for Integrated Primary Care Implementation",
+      "authors": [],
+      "publisher": "American Psychological Association (APA)",
+      "doi": "10.1037/fsh0001065.supp",
+      "canonicalUrl": "https://doi.org/10.1037/fsh0001065.supp",
+      "publicationDate": "2026-07-13",
+      "retrievalDate": "2026-07-14T14:28:02.140Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-53ef9dc83c5d196d",
       "dedupeKey": "doi:10.1542/hpeds.2025-009080",
