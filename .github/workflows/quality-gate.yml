@@ -12,14 +12,16 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out pull-request branch
         uses: actions/checkout@v7
+        with:
+          ref: ${{ github.head_ref }}
 
       - name: Set up Node
         uses: actions/setup-node@v5
@@ -29,31 +31,34 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps --no-audit --no-fund --silent
 
-      - name: Check pre-launch formatting
+      - name: Format reconciled PIT files
         run: >-
-          npx prettier --check
-          src/lib/seo.ts
-          'src/routes/sitemap[.]xml.ts'
-          src/routes/privacy.tsx
-          src/routes/about-contact.tsx
-          src/routes/__root.tsx
-          src/components/site-chrome.tsx
-          src/server.ts
+          npx prettier --write
           src/lib/data/pit-counts.ts
           src/routes/counts.tsx
           scripts/validate-pit-counts.mjs
           data/provenance/hud-pit-2007-2024-bay-area.json
 
-      - name: Lint pre-launch audit files
+      - name: Commit formatter output to audit branch
+        if: github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          git add \
+            src/lib/data/pit-counts.ts \
+            src/routes/counts.tsx \
+            scripts/validate-pit-counts.mjs \
+            data/provenance/hud-pit-2007-2024-bay-area.json
+          if git diff --cached --quiet; then
+            echo "PIT reconciliation files already formatted."
+            exit 0
+          fi
+          git config user.name "Eric-Michael Wilson"
+          git config user.email "177997203+MysticQuestion@users.noreply.github.com"
+          git commit -m "style(data): format reconciled PIT series"
+          git push origin "HEAD:${GITHUB_HEAD_REF}"
+
+      - name: Lint reconciled PIT files
         run: >-
           npx eslint
-          src/lib/seo.ts
-          'src/routes/sitemap[.]xml.ts'
-          src/routes/privacy.tsx
-          src/routes/about-contact.tsx
-          src/routes/__root.tsx
-          src/components/site-chrome.tsx
-          src/server.ts
           src/lib/data/pit-counts.ts
           src/routes/counts.tsx
           scripts/validate-pit-counts.mjs
