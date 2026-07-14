@@ -165,7 +165,7 @@ export function SiteFooter() {
             />
           </a>
           <div className="text-center font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">
-            Scan to visit bay-evidence-hub.lovable.app
+            Scan to support · buymeacoffee.com/ericmichaelwilson
           </div>
           <div className="text-center font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Support independent public-interest research</div>
         </div>
