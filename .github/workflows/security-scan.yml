@@ -21,36 +21,36 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          show-progress: false
 
       - name: Set up Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: 24
 
-      - name: Audit production dependencies
-        # --audit-level=high fails the build only on high/critical severity.
-        # Moderate/low are reported but do not block (too many false-positives
-        # in dev-only transitive chains). Adjust as the dependency surface grows.
-        run: |
-          npm install --legacy-peer-deps --no-fund 2>/dev/null || true
-          npm audit --audit-level=high --omit=dev || true
+      - name: Install production dependencies
+        run: npm install --legacy-peer-deps --no-fund --no-audit --silent
+
+      - name: Audit high and critical vulnerabilities
+        run: npm audit --audit-level=high --omit=dev
 
   secret-scan:
     name: Secret / credential scan (gitleaks)
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
+      - name: Check out repository history
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          show-progress: false
 
       - name: Run gitleaks
         uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}
-        # Gitleaks will exit non-zero if secrets are detected. The action
-        # automatically annotates pull requests with findings.
-        # Without GITLEAKS_LICENSE this runs in community mode, which covers
-        # most common secret patterns.
+          GITLEAKS_ENABLE_COMMENTS: "false"
+          GITLEAKS_ENABLE_UPLOAD_ARTIFACT: "true"
+          GITLEAKS_ENABLE_SUMMARY: "true"
+          GITLEAKS_VERSION: "latest"
