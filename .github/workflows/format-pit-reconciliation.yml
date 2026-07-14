@@ -1,0 +1,46 @@
+name: Format reconciled PIT files
+
+on:
+  push:
+    branches:
+      - launch/prelaunch-seo-a11y
+    paths:
+      - .github/workflows/format-pit-reconciliation.yml
+
+permissions:
+  contents: write
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out audit branch
+        uses: actions/checkout@v7
+        with:
+          ref: launch/prelaunch-seo-a11y
+          show-progress: false
+
+      - name: Set up Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        run: npm install --legacy-peer-deps --no-audit --no-fund --silent
+
+      - name: Format reconciled files
+        run: >-
+          npx prettier --write
+          src/lib/data/pit-counts.ts
+          src/routes/counts.tsx
+          scripts/validate-pit-counts.mjs
+          data/provenance/hud-pit-2007-2024-bay-area.json
+
+      - name: Remove formatter and commit
+        run: |
+          rm -f .github/workflows/format-pit-reconciliation.yml
+          git add -A
+          git config user.name "Eric-Michael Wilson"
+          git config user.email "177997203+MysticQuestion@users.noreply.github.com"
+          git commit -m "style(data): format reconciled PIT series"
+          git push origin HEAD:launch/prelaunch-seo-a11y
