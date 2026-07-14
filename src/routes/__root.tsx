@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
@@ -12,6 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import stonePaperCss from "../stone-paper.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { ORGANIZATION_SCHEMA, syncSeoHead } from "../lib/seo";
 import { SiteHeader, SiteFooter } from "../components/site-chrome";
 import { BreakingDevelopments } from "../components/breaking-developments";
 
@@ -21,12 +23,19 @@ function NotFoundComponent() {
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">Archive notice</div>
         <h1 className="mt-4 font-serif text-7xl text-foreground">404</h1>
-        <h2 className="mt-4 font-serif text-2xl text-foreground">This record is not in the archive.</h2>
+        <h2 className="mt-4 font-serif text-2xl text-foreground">
+          This record is not in the archive.
+        </h2>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The page may have moved, been corrected, or never existed at this address.
         </p>
         <div className="mt-6">
-          <Link to="/" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Return to Bay Evidence</Link>
+          <Link
+            to="/"
+            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          >
+            Return to Bay Evidence
+          </Link>
         </div>
       </div>
     </div>
@@ -44,7 +53,9 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">System notice</div>
-        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">This page did not load.</h1>
+        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">
+          This page did not load.
+        </h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The evidence record is still protected. Try the route again or return to the front page.
         </p>
@@ -54,11 +65,16 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
               router.invalidate();
               reset();
             }}
-            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
+            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >
             Try again
           </button>
-          <a href="/" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Go home</a>
+          <a
+            href="/"
+            className="border border-primary px-4 py-2 text-sm font-semibold text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          >
+            Go home
+          </a>
         </div>
       </div>
     </div>
@@ -86,9 +102,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Bay Evidence" },
-      { name: "twitter:description", content: "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area." },
-      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
-      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
+      {
+        name: "twitter:description",
+        content:
+          "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
+      },
+      {
+        property: "og:image",
+        content:
+          "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494",
+      },
+      {
+        name: "twitter:image",
+        content:
+          "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494",
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
@@ -99,6 +127,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap",
+      },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify(ORGANIZATION_SCHEMA),
       },
     ],
   }),
@@ -122,11 +156,22 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+function SeoHeadSync() {
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+
+  useEffect(() => {
+    syncSeoHead(pathname);
+  }, [pathname]);
+
+  return null;
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
   return (
     <QueryClientProvider client={queryClient}>
+      <SeoHeadSync />
       <div className="flex min-h-screen flex-col">
         <SiteHeader />
         <BreakingDevelopments />
