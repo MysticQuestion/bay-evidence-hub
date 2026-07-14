@@ -150,15 +150,15 @@ export function SiteFooter() {
 
         <div className="flex flex-col items-center gap-3 border-t border-[rgb(250_247_239_/_0.22)] pt-8 pb-4">
           <a
-            href={SITE_ORIGIN}
+            href={SUPPORT_URL}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Open Bay Evidence homepage"
+            aria-label="Support Bay Evidence on Buy Me a Coffee"
             className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-paper-light)]"
           >
             <img
               src={supportQr.url}
-              alt="Scan to open bay-evidence-hub.lovable.app"
+              alt="Scan to support Bay Evidence on Buy Me a Coffee"
               width={140}
               height={140}
               className="h-[140px] w-[140px] rounded-md bg-white p-2"
