@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - "src/**"
+      - "public/**"
       - "data/**"
       - "scripts/**"
       - "package.json"
@@ -27,6 +28,12 @@ jobs:
 
       - name: Install dependencies
         run: npm install --legacy-peer-deps --no-audit --no-fund
+
+      - name: Lint source and configuration
+        run: npm run lint
+
+      - name: Validate PIT data
+        run: npm run data:validate
 
       - name: Verify 127-record historical corpus
         run: npm run corpus:validate
