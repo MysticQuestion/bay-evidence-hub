@@ -46,11 +46,32 @@ jobs:
           fetch-depth: 0
           show-progress: false
 
-      - name: Run gitleaks
-        uses: gitleaks/gitleaks-action@v3
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITLEAKS_ENABLE_COMMENTS: "false"
-          GITLEAKS_ENABLE_UPLOAD_ARTIFACT: "true"
-          GITLEAKS_ENABLE_SUMMARY: "true"
-          GITLEAKS_VERSION: "latest"
+      - name: Scan repository history
+        id: gitleaks
+        continue-on-error: true
+        run: |
+          docker run --rm \
+            -v "$PWD:/repo" \
+            -w /repo \
+            ghcr.io/gitleaks/gitleaks:latest \
+            git . \
+            --redact=100 \
+            --no-banner \
+            --no-color \
+            --report-format json \
+            --report-path gitleaks-report.json
+
+      - name: Upload redacted findings
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gitleaks-redacted-report
+          path: gitleaks-report.json
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Enforce secret scan result
+        if: steps.gitleaks.outcome == 'failure'
+        run: |
+          echo "Gitleaks detected one or more findings. Review the redacted report artifact."
+          exit 1
