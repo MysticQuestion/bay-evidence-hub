@@ -22,6 +22,38 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-14-009",
+    rank: 9,
+    status: "NEW",
+    title: "Oakland finalizes a seller-financed Coliseum transaction with long-tail fiscal and redevelopment risk",
+    summary:
+      "Oakland finalized a $125 million sale structure for its Coliseum interest. Reporting indicates $50 million is due up front, while $60 million for the stadium and a $15 million permit-linked payment are deferred over seven years with interest; operating responsibility is expected to transfer at closing.",
+    whyItMatters:
+      "The transaction changes Oakland's near-term budget position and transfers a major East Oakland public asset into a long redevelopment process. Deferred consideration, permit contingencies, maintenance savings, community-benefit obligations, housing commitments, and default protections will determine whether the deal produces durable public value.",
+    watch: "Executed purchase agreements, closing documents, payment security, interest terms, default and reversion clauses, permit milestones, affordable-housing commitments, community-benefit agreements, environmental review, infrastructure obligations, and Coliseum Authority records.",
+    geography: "Oakland · Alameda County · East Oakland",
+    sourceClass: "Local journalism · executed agreements and public records required",
+    publishedAt: "2026-07-14",
+    updatedAt: "2026-07-14T08:29:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/coliseum-sale-catch-delayed-payments-22343254.php",
+  },
+  {
+    id: "BE-2026-07-09-008",
+    rank: 8,
+    status: "WATCH",
+    title: "Multistate litigation challenges HUD's shift away from permanent-housing funding",
+    summary:
+      "A coalition of states filed suit alleging that HUD unlawfully redirected a $1.3 billion funding opportunity toward transitional housing and supportive services after Congress protected existing permanent-housing projects from an earlier proposed restriction.",
+    whyItMatters:
+      "Continuum of Care systems across California depend on federal funding architecture that has historically supported permanent supportive housing. A judicial ruling or administrative reversal could affect renewal stability, project design, provider planning, and the balance between permanent housing, transitional programs, and services-only awards.",
+    watch: "The filed complaint, participating states, venue and docket, preliminary-injunction motions, HUD's funding notice and amendments, California participation, Bay Area CoC exposure, renewal protections, and award timelines.",
+    geography: "United States · California and Bay Area Continuums of Care",
+    sourceClass: "Legal development reported by journalism · complaint and HUD notice required",
+    publishedAt: "2026-07-09",
+    updatedAt: "2026-07-14T08:29:00-07:00",
+    sourceUrl: "https://www.myjournalcourier.com/news/article/illinois-sues-us-department-permanent-housing-22337225.php",
+  },
+  {
     id: "BE-2026-07-12-007",
     rank: 7,
     status: "NEW",
