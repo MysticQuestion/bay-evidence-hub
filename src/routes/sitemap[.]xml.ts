@@ -3,11 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { PROGRAMS } from "@/lib/data/program-profiles";
 import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
-import {
-  PUBLIC_STATIC_ROUTES,
-  SITE_URL,
-  type ChangeFrequency,
-} from "@/lib/seo";
+import { PUBLIC_STATIC_ROUTES, SITE_URL, type ChangeFrequency } from "@/lib/seo";
 
 interface SitemapEntry {
   path: string;

@@ -420,7 +420,10 @@ export function getSeoForPath(pathname: string): PublicRouteSeo {
   if (countyMatch) {
     const county = COUNTY_ROOMS.find((room) => room.slug === countyMatch[1]);
     if (county) {
-      const imageIndex = Math.max(0, COUNTY_ROOMS.findIndex((room) => room.slug === county.slug));
+      const imageIndex = Math.max(
+        0,
+        COUNTY_ROOMS.findIndex((room) => room.slug === county.slug),
+      );
       return {
         path,
         title: `${county.name} · Bay Evidence`,
@@ -512,10 +515,7 @@ export function applySeoToHtml(html: string, pathname: string): string {
   const type = seo.type ?? "website";
 
   let output = html.replace(/<title\b[^>]*>[\s\S]*?<\/title>\s*/gi, "");
-  output = output.replace(
-    /<link\b(?=[^>]*\brel=(?:"canonical"|'canonical'))[^>]*>\s*/gi,
-    "",
-  );
+  output = output.replace(/<link\b(?=[^>]*\brel=(?:"canonical"|'canonical'))[^>]*>\s*/gi, "");
 
   for (const [attribute, value] of [
     ["name", "description"],

@@ -23,7 +23,9 @@ function NotFoundComponent() {
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">Archive notice</div>
         <h1 className="mt-4 font-serif text-7xl text-foreground">404</h1>
-        <h2 className="mt-4 font-serif text-2xl text-foreground">This record is not in the archive.</h2>
+        <h2 className="mt-4 font-serif text-2xl text-foreground">
+          This record is not in the archive.
+        </h2>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The page may have moved, been corrected, or never existed at this address.
         </p>
@@ -51,7 +53,9 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">System notice</div>
-        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">This page did not load.</h1>
+        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">
+          This page did not load.
+        </h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The evidence record is still protected. Try the route again or return to the front page.
         </p>
