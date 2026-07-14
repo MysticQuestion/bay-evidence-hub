@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import { GlobalSearch } from "@/components/global-search";
-import supportQr from "@/assets/support-qr.png.asset.json";
 
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
 
@@ -157,11 +156,12 @@ export function SiteFooter() {
             className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-paper-light)]"
           >
             <img
-              src={supportQr.url}
+              src="/support-qr.svg"
               alt="Scan to support Bay Evidence on Buy Me a Coffee"
-              width={140}
-              height={140}
-              className="h-[140px] w-[140px] rounded-md bg-white p-2"
+              width={160}
+              height={160}
+              loading="lazy"
+              className="h-[160px] w-[160px] rounded-md bg-white p-2"
             />
           </a>
           <div className="text-center font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">
