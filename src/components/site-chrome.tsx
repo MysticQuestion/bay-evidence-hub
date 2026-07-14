@@ -35,6 +35,9 @@ const PARTNER_SITES = [
   },
 ] as const;
 
+const FOCUS_RING =
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-current focus-visible:ring-offset-2 focus-visible:ring-offset-transparent";
+
 export function SiteHeader() {
   return (
     <header>
@@ -44,10 +47,10 @@ export function SiteHeader() {
           <div className="stone-topline-center">Housing · homelessness · displacement · public systems</div>
           <nav aria-label="Public utility" className="flex items-center justify-end gap-4 text-xs">
             <GlobalSearch />
-            <Link to="/contribute" className="hidden hover:text-foreground sm:inline">Contribute</Link>
+            <Link to="/contribute" className={`hidden hover:text-foreground sm:inline ${FOCUS_RING}`}>Contribute</Link>
             <Link
               to="/get-help"
-              className="border border-[var(--stone-olive-dark)] px-2.5 py-1 font-semibold text-[var(--stone-olive-dark)] hover:bg-[var(--stone-olive-dark)] hover:text-[var(--stone-paper-light)]"
+              className={`border border-[var(--stone-olive-dark)] px-2.5 py-1 font-semibold text-[var(--stone-olive-dark)] hover:bg-[var(--stone-olive-dark)] hover:text-[var(--stone-paper-light)] ${FOCUS_RING}`}
             >
               Get Help
             </Link>
@@ -57,7 +60,7 @@ export function SiteHeader() {
 
       <div className="stone-masthead">
         <div className="mx-auto max-w-7xl px-6">
-          <Link to="/" className="block">
+          <Link to="/" aria-label="Bay Evidence home" className={`block ${FOCUS_RING}`}>
             <div className="stone-masthead-title">BAY EVIDENCE</div>
             <div className="stone-masthead-subtitle">Housing · Displacement · Public Systems · Evidence</div>
           </Link>
@@ -127,10 +130,10 @@ export function SiteFooter() {
           <div>
             <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Explore</div>
             <ul className="space-y-3">
-              <li><Link to="/reports" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Research Reports →</Link></li>
-              <li><Link to="/library" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Evidence Library →</Link></li>
-              <li><Link to="/get-help" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Get Help →</Link></li>
-              <li><Link to="/contribute" className="font-semibold text-[var(--stone-paper-light)] hover:underline">Contribute Information →</Link></li>
+              <li><Link to="/reports" className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}>Research Reports →</Link></li>
+              <li><Link to="/library" className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}>Evidence Library →</Link></li>
+              <li><Link to="/get-help" className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}>Get Help →</Link></li>
+              <li><Link to="/contribute" className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}>Contribute Information →</Link></li>
             </ul>
           </div>
 
@@ -139,7 +142,7 @@ export function SiteFooter() {
             <ul className="space-y-3">
               {PARTNER_SITES.map((partner) => (
                 <li key={partner.href}>
-                  <a href={partner.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-[var(--stone-paper-light)] hover:underline">{partner.name} ↗</a>
+                  <a href={partner.href} target="_blank" rel="noopener noreferrer" className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}>{partner.name} ↗</a>
                   <div className="mt-1 text-xs">{partner.role}</div>
                 </li>
               ))}
@@ -170,8 +173,13 @@ export function SiteFooter() {
           <div className="text-center font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">Support independent public-interest research</div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[rgb(250_247_239_/_0.22)] pt-5 font-mono text-[10px] uppercase tracking-wide text-[rgb(250_247_239_/_0.52)]">
+        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[rgb(250_247_239_/_0.22)] pt-5 font-mono text-[10px] uppercase tracking-wide text-[rgb(250_247_239_/_0.52)]">
           <span>© {new Date().getFullYear()} Bay Evidence</span>
+          <nav aria-label="Publication policies" className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <Link to="/about-contact" className={`hover:text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}>About & Contact</Link>
+            <Link to="/privacy" className={`hover:text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}>Privacy</Link>
+            <Link to="/corrections" className={`hover:text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}>Corrections</Link>
+          </nav>
           <span>Citizens Transparency Institute</span>
         </div>
       </div>
