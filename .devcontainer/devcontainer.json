@@ -1,6 +1,9 @@
 {
-  "name": "Bay Evidence",
-  "image": "mcr.microsoft.com/devcontainers/javascript-node:24-bookworm",
+  "name": "Bay Evidence Hub",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-24-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
   "forwardPorts": [5173],
   "portsAttributes": {
     "5173": {
@@ -16,18 +19,33 @@
         "dbaeumer.vscode-eslint",
         "esbenp.prettier-vscode",
         "bradlc.vscode-tailwindcss",
-        "eamodio.gitlens"
+        "eamodio.gitlens",
+        "ms-vscode.vscode-typescript-next",
+        "ms-vsliveshare.vsliveshare"
       ],
       "settings": {
-        "editor.formatOnSave": false,
+        "editor.formatOnSave": true,
         "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.codeActionsOnSave": {
+          "source.fixAll.eslint": "explicit"
+        },
         "typescript.tsdk": "node_modules/typescript/lib",
+        "typescript.preferences.importModuleSpecifier": "non-relative",
+        "tailwindCSS.experimental.classRegex": [
+          ["clsx\\(([^)]*)\\)", "(?:'|\"|`)([^']*)(?:'|\"|`)"],
+          ["cn\\(([^)]*)\\)", "(?:'|\"|`)([^']*)(?:'|\"|`)" ]
+        ],
         "files.exclude": {
+          "**/node_modules": true,
+          "**/.git": true,
           ".output": true,
           ".vinxi": true
         }
       }
     }
+  },
+  "remoteEnv": {
+    "NODE_ENV": "development"
   },
   "remoteUser": "node"
 }
