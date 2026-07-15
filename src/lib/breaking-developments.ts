@@ -22,6 +22,22 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-15-010",
+    rank: 10,
+    status: "NEW",
+    title: "San Francisco approves drug-free rules for newly city-funded supportive housing",
+    summary:
+      "The San Francisco Board of Supervisors approved legislation requiring newly city-funded permanent supportive-housing facilities to adopt drug-free policies. Reporting states that the amended measure allows eviction after repeated illicit-drug use, excludes a single relapse, and requires offers of alternative resources.",
+    whyItMatters:
+      "The policy creates a consequential local test of recovery-oriented housing inside a system historically governed by Housing First principles. Its practical effects will depend on due process, alternative-placement capacity, implementation rules, and whether residents retain housing or return to homelessness after enforcement.",
+    watch: "Final ordinance text, mayoral action, effective date, implementing guidance, affected-site inventory, lease and grievance procedures, eviction and transfer outcomes, shelter placements, housing retention, overdose and relapse indicators, and compatibility with state-funded supportive-housing rules.",
+    geography: "San Francisco",
+    sourceClass: "Local policy journalism · legislative file and implementation records required",
+    publishedAt: "2026-07-15",
+    updatedAt: "2026-07-15T08:34:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/sf/article/drug-free-policy-city-funded-supportive-housing-22344024.php",
+  },
+  {
     id: "BE-2026-07-14-009",
     rank: 9,
     status: "NEW",
