@@ -17,6 +17,7 @@ import { Route as SystemsReviewRouteImport } from './routes/systems-review'
 import { Route as SweepsRouteImport } from './routes/sweeps'
 import { Route as SpendingRouteImport } from './routes/spending'
 import { Route as SourcesRouteImport } from './routes/sources'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ResourcesRouteImport } from './routes/resources'
 import { Route as ResearchDomainsRouteImport } from './routes/research-domains'
 import { Route as ReportsRouteImport } from './routes/reports'
@@ -24,6 +25,7 @@ import { Route as QuestionsRouteImport } from './routes/questions'
 import { Route as PublishersRouteImport } from './routes/publishers'
 import { Route as ProvidersRouteImport } from './routes/providers'
 import { Route as PropertiesRouteImport } from './routes/properties'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as PeopleRouteImport } from './routes/people'
 import { Route as OrganizationsRouteImport } from './routes/organizations'
 import { Route as Oak311RouteImport } from './routes/oak-311'
@@ -48,6 +50,7 @@ import { Route as ContributeRouteImport } from './routes/contribute'
 import { Route as CollectionsRouteImport } from './routes/collections'
 import { Route as ClaimsEvidenceRouteImport } from './routes/claims-evidence'
 import { Route as ChangesRouteImport } from './routes/changes'
+import { Route as AboutContactRouteImport } from './routes/about-contact'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport } from './routes/reports.california-at-edge-of-the-american-housing-crisis'
@@ -101,6 +104,11 @@ const SourcesRoute = SourcesRouteImport.update({
   path: '/sources',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResourcesRoute = ResourcesRouteImport.update({
   id: '/resources',
   path: '/resources',
@@ -134,6 +142,11 @@ const ProvidersRoute = ProvidersRouteImport.update({
 const PropertiesRoute = PropertiesRouteImport.update({
   id: '/properties',
   path: '/properties',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PeopleRoute = PeopleRouteImport.update({
@@ -256,6 +269,11 @@ const ChangesRoute = ChangesRouteImport.update({
   path: '/changes',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutContactRoute = AboutContactRouteImport.update({
+  id: '/about-contact',
+  path: '/about-contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -321,6 +339,7 @@ const CollectionsSlugRoute = CollectionsSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about-contact': typeof AboutContactRoute
   '/changes': typeof ChangesRoute
   '/claims-evidence': typeof ClaimsEvidenceRoute
   '/collections': typeof CollectionsRouteWithChildren
@@ -345,6 +364,7 @@ export interface FileRoutesByFullPath {
   '/oak-311': typeof Oak311Route
   '/organizations': typeof OrganizationsRoute
   '/people': typeof PeopleRoute
+  '/privacy': typeof PrivacyRoute
   '/properties': typeof PropertiesRoute
   '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
@@ -352,6 +372,7 @@ export interface FileRoutesByFullPath {
   '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -374,6 +395,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about-contact': typeof AboutContactRoute
   '/changes': typeof ChangesRoute
   '/claims-evidence': typeof ClaimsEvidenceRoute
   '/collections': typeof CollectionsRouteWithChildren
@@ -398,6 +420,7 @@ export interface FileRoutesByTo {
   '/oak-311': typeof Oak311Route
   '/organizations': typeof OrganizationsRoute
   '/people': typeof PeopleRoute
+  '/privacy': typeof PrivacyRoute
   '/properties': typeof PropertiesRoute
   '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
@@ -405,6 +428,7 @@ export interface FileRoutesByTo {
   '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -428,6 +452,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about-contact': typeof AboutContactRoute
   '/changes': typeof ChangesRoute
   '/claims-evidence': typeof ClaimsEvidenceRoute
   '/collections': typeof CollectionsRouteWithChildren
@@ -452,6 +477,7 @@ export interface FileRoutesById {
   '/oak-311': typeof Oak311Route
   '/organizations': typeof OrganizationsRoute
   '/people': typeof PeopleRoute
+  '/privacy': typeof PrivacyRoute
   '/properties': typeof PropertiesRoute
   '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
@@ -459,6 +485,7 @@ export interface FileRoutesById {
   '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/sweeps': typeof SweepsRoute
@@ -483,6 +510,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/about-contact'
     | '/changes'
     | '/claims-evidence'
     | '/collections'
@@ -507,6 +535,7 @@ export interface FileRouteTypes {
     | '/oak-311'
     | '/organizations'
     | '/people'
+    | '/privacy'
     | '/properties'
     | '/providers'
     | '/publishers'
@@ -514,6 +543,7 @@ export interface FileRouteTypes {
     | '/reports'
     | '/research-domains'
     | '/resources'
+    | '/sitemap.xml'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -536,6 +566,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/about-contact'
     | '/changes'
     | '/claims-evidence'
     | '/collections'
@@ -560,6 +591,7 @@ export interface FileRouteTypes {
     | '/oak-311'
     | '/organizations'
     | '/people'
+    | '/privacy'
     | '/properties'
     | '/providers'
     | '/publishers'
@@ -567,6 +599,7 @@ export interface FileRouteTypes {
     | '/reports'
     | '/research-domains'
     | '/resources'
+    | '/sitemap.xml'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -589,6 +622,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/about-contact'
     | '/changes'
     | '/claims-evidence'
     | '/collections'
@@ -613,6 +647,7 @@ export interface FileRouteTypes {
     | '/oak-311'
     | '/organizations'
     | '/people'
+    | '/privacy'
     | '/properties'
     | '/providers'
     | '/publishers'
@@ -620,6 +655,7 @@ export interface FileRouteTypes {
     | '/reports'
     | '/research-domains'
     | '/resources'
+    | '/sitemap.xml'
     | '/sources'
     | '/spending'
     | '/sweeps'
@@ -643,6 +679,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutContactRoute: typeof AboutContactRoute
   ChangesRoute: typeof ChangesRoute
   ClaimsEvidenceRoute: typeof ClaimsEvidenceRoute
   CollectionsRoute: typeof CollectionsRouteWithChildren
@@ -667,6 +704,7 @@ export interface RootRouteChildren {
   Oak311Route: typeof Oak311Route
   OrganizationsRoute: typeof OrganizationsRoute
   PeopleRoute: typeof PeopleRoute
+  PrivacyRoute: typeof PrivacyRoute
   PropertiesRoute: typeof PropertiesRoute
   ProvidersRoute: typeof ProvidersRoute
   PublishersRoute: typeof PublishersRoute
@@ -674,6 +712,7 @@ export interface RootRouteChildren {
   ReportsRoute: typeof ReportsRouteWithChildren
   ResearchDomainsRoute: typeof ResearchDomainsRoute
   ResourcesRoute: typeof ResourcesRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SourcesRoute: typeof SourcesRoute
   SpendingRoute: typeof SpendingRoute
   SweepsRoute: typeof SweepsRoute
@@ -744,6 +783,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SourcesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/resources': {
       id: '/resources'
       path: '/resources'
@@ -791,6 +837,13 @@ declare module '@tanstack/react-router' {
       path: '/properties'
       fullPath: '/properties'
       preLoaderRoute: typeof PropertiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/people': {
@@ -961,6 +1014,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ChangesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about-contact': {
+      id: '/about-contact'
+      path: '/about-contact'
+      fullPath: '/about-contact'
+      preLoaderRoute: typeof AboutContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -1107,6 +1167,7 @@ const ReportsRouteWithChildren =
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutContactRoute: AboutContactRoute,
   ChangesRoute: ChangesRoute,
   ClaimsEvidenceRoute: ClaimsEvidenceRoute,
   CollectionsRoute: CollectionsRouteWithChildren,
@@ -1131,6 +1192,7 @@ const rootRouteChildren: RootRouteChildren = {
   Oak311Route: Oak311Route,
   OrganizationsRoute: OrganizationsRoute,
   PeopleRoute: PeopleRoute,
+  PrivacyRoute: PrivacyRoute,
   PropertiesRoute: PropertiesRoute,
   ProvidersRoute: ProvidersRoute,
   PublishersRoute: PublishersRoute,
@@ -1138,6 +1200,7 @@ const rootRouteChildren: RootRouteChildren = {
   ReportsRoute: ReportsRouteWithChildren,
   ResearchDomainsRoute: ResearchDomainsRoute,
   ResourcesRoute: ResourcesRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   SourcesRoute: SourcesRoute,
   SpendingRoute: SpendingRoute,
   SweepsRoute: SweepsRoute,
@@ -1152,3 +1215,13 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}
