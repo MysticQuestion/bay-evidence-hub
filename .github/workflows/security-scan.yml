@@ -22,35 +22,56 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
+        with:
+          show-progress: false
 
       - name: Set up Node
-        uses: actions/setup-node@v5
+        uses: actions/setup-node@v7
         with:
           node-version: 24
 
-      - name: Audit production dependencies
-        # --audit-level=high fails the build only on high/critical severity.
-        # Moderate/low are reported but do not block (too many false-positives
-        # in dev-only transitive chains). Adjust as the dependency surface grows.
-        run: |
-          npm install --legacy-peer-deps --no-fund 2>/dev/null || true
-          npm audit --audit-level=high --omit=dev || true
+      - name: Install production dependencies
+        run: npm install --legacy-peer-deps --no-fund --no-audit --silent
+
+      - name: Audit high and critical vulnerabilities
+        run: npm audit --audit-level=high --omit=dev
 
   secret-scan:
     name: Secret / credential scan (gitleaks)
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out repository history
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          show-progress: false
 
-      - name: Run gitleaks
-        uses: gitleaks/gitleaks-action@v3
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}
-        # Gitleaks will exit non-zero if secrets are detected. The action
-        # automatically annotates pull requests with findings.
-        # Without GITLEAKS_LICENSE this runs in community mode, which covers
-        # most common secret patterns.
+      - name: Scan repository history
+        id: gitleaks
+        continue-on-error: true
+        run: |
+          docker run --rm \
+            -v "$PWD:/repo" \
+            -w /repo \
+            ghcr.io/gitleaks/gitleaks:latest \
+            git . \
+            --redact=100 \
+            --no-banner \
+            --no-color \
+            --report-format json \
+            --report-path gitleaks-report.json
+
+      - name: Upload redacted findings
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gitleaks-redacted-report
+          path: gitleaks-report.json
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Enforce secret scan result
+        if: steps.gitleaks.outcome == 'failure'
+        run: |
+          echo "Gitleaks detected one or more findings. Review the redacted report artifact."
+          exit 1
