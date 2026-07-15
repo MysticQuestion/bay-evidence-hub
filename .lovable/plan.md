@@ -1,38 +1,52 @@
+# Pre-Launch Audit — Bay Evidence
 
-## Goal
+## Current status (good news first)
 
-Use the 8 attached photos as the site's editorial imagery instead of the current Unsplash URLs. All pages that already render `EDITORIAL_IMAGES.*` (home, data, reports, watch-listen, counties, etc.) will pick up the new photos automatically — no route-by-route rewiring needed.
+- Already published at `https://bay-evidence-hub.lovable.app`, visibility **public**.
+- **Security scan**: 0 findings (Supabase, connectors, MCP, supply chain).
+- **Dependencies**: 0 high/critical vulnerabilities.
+- **No placeholder content** left in `src/routes/index.tsx`.
+- 46 of 52 routes have per-route `<title>`.
+- Custom favicon present, root `og:image` set, Twitter card configured.
 
-## Mapping (photo → editorial slot)
+## Blockers / must-fix before public launch
 
-The `EDITORIAL_IMAGES` registry in `src/lib/editorial-images.ts` has 8 slots. One photo per slot, chosen so caption + image stay coherent:
+1. **No `public/robots.txt`** — crawlers get a 404 and may deprioritize the site. Add a permissive robots that points at the sitemap.
+2. **No sitemap** — nothing at `/sitemap.xml`. Create a TanStack server route `src/routes/sitemap[.]xml.ts` that enumerates every public page (static routes + dynamic county, program, collection, and report slugs from their loaders).
+3. **6 routes missing any `head()` metadata** — inherit the root title/description, which is bad for share previews and search:
+   - `dashboards.tsx`, `organizations.tsx`, `people.tsx`, `properties.tsx`, `providers.tsx`, `sources.tsx`
+   Add page-specific `title`, `description`, `og:title`, `og:description`.
+4. **Only 2 routes set `og:url`, 0 routes set `canonical`** — social shares and search will attribute deep-linked pages to the homepage. Add `<link rel="canonical">` (leaf routes only) and matching `og:url` to every public route.
 
-| Slot | Photo | Rationale |
-|---|---|---|
-| `region` | Berkeley-hills sunset over SF + Bay Bridge (`photo-1576848444197`) | Regional overview |
-| `bay` | Golden Gate panorama (`360_F_295998559`) | "Bay" hero |
-| `housing` | Homeless man under umbrella, SoMa rain (`2PG5CWD`) | Housing instability, human subject |
-| `city` | Transamerica pyramid at dusk (`images_12`) | Dense urban neighborhood |
-| `construction` | Bay Bridge + SF skyline dusk (`istockphoto-1136437406`) | Built environment / development |
-| `civic` | Bay Bridge alt angle (`istockphoto-1136437406_1`) | Institutional/infrastructure stand-in |
-| `records` | Oakland encampment, B&W (`2C0XPTY`) | Archival/documentary tone matches "records" caption |
-| `street` | Golden Gate at sunset (`istockphoto-1571494714`) | Street/landscape closer |
+## Recommended before launch
 
-The unused duplicate (`istockphoto-476881195` — near-duplicate of the 1136437406 dusk shot) will be skipped; the two `1136437406` files are byte-identical variants used for `construction`/`civic`.
+5. **Route descriptions** — most routes with `head()` set only `title`; add a per-route `description` (SEO snippet) and matching `og:description` for share cards.
+6. **Leaf `og:image`** — the root `og:image` currently overrides every share. For hero pages (index, marquee reports like `reports.2026-pit-demographic-divergence`, `reports.california-at-edge-of-the-american-housing-crisis`, county pages), set a leaf-specific `og:image` so social previews match the page.
+7. **JSON-LD** — add `Organization` schema in `__root.tsx` (Citizens Transparency Institute) and `Article` schema on the two published reports for richer Google surfacing.
+8. **Accessibility sweep** — run an a11y pass on the header/footer nav and forms (Contribute, Get Help) for alt text, aria-labels on icon-only controls, focus-visible states, and heading order. No known blockers but not yet audited.
+9. **404 route sanity** — verify the custom `NotFoundComponent` renders for unknown deep links on the published site (occasional regression when `notFoundComponent` isn't set on leaf routes with loaders).
 
-## Implementation
+## Nice-to-have (not blocking)
 
-1. Upload each `/mnt/user-uploads/*.jpg|jpeg` via `lovable-assets create --file … --filename bay-<slot>.jpg > src/assets/bay-<slot>.jpg.asset.json` (8 pointer files, no binaries committed).
-2. Rewrite `src/lib/editorial-images.ts`:
-   - Drop the `unsplash()` helper.
-   - Import the 8 `.asset.json` pointers.
-   - Set each slot's `src` to the pointer's `url`; keep existing `alt`, `caption`, `credit`, `position` copy but update `credit` to "Photograph · Stock" (or keep "Editorial image") — captions still describe the concept, not the specific photo.
-   - Tune `position` per photo where the subject sits off-center (e.g. umbrella figure → `"center 65%"`, encampment → `"center"`).
-3. Leave `src/components/editorial-image.tsx` unchanged — the grayscale/contrast/saturate treatment already unifies mixed sources into the paper aesthetic.
-4. No route files change. Verify by loading `/`, `/data`, `/reports`, `/watch-listen`, `/counties` in the preview.
+10. **SEO scan** — trigger a fresh `seo_chat` scan after fixes to catch anything else.
+11. **Analytics** — no analytics/telemetry snippet detected. Decide whether to add before launch.
+12. **Legal footer** — no Privacy, Terms, or Contact route linked from the footer. Consider adding a lightweight `/privacy` and `/about-contact` given the site publishes research and accepts community submissions.
+13. **Hide "Edit with Lovable" badge** if on a paid plan and you want a clean public presentation.
 
-## Out of scope
+## Technical notes
 
-- No new image slots or new placements on routes that don't currently render editorial images.
-- No changes to captions' meaning, layout, ratios, or the stone-paper visual treatment.
-- No edits to OG/social preview image.
+- Sitemap should read `FileRoutesByTo` implicitly (i.e. list static paths by hand + fetch dynamic slugs from the same sources the `$slug` loaders use: counties, programs, collections, reports).
+- Canonical/`og:url` base: `https://bay-evidence-hub.lovable.app`.
+- Do NOT put canonical in `__root.tsx` (TanStack concatenates `links` — duplicates).
+- Robots: `User-agent: *` / `Allow: /` / `Sitemap: https://bay-evidence-hub.lovable.app/sitemap.xml`.
+
+## Suggested execution order once approved
+
+1. Add `robots.txt` + sitemap server route.
+2. Add `head()` to the 6 missing routes.
+3. Backfill `description`, `og:url`, `canonical` across all public routes.
+4. Leaf `og:image` on hero pages + JSON-LD.
+5. A11y sweep + fixes.
+6. Re-run SEO scan and security scan; then re-publish.
+
+Reply with which items you want in the launch pass — I'd recommend items **1–4 minimum** before flipping the "go public" switch in your head, plus **5** if you want it truly polished.
