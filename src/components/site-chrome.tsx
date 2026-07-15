@@ -105,7 +105,7 @@ export function SiteHeader() {
         <div className="mx-auto max-w-7xl px-6 py-2">
           <nav
             aria-label="More from Bay Evidence"
-            className="flex gap-x-4 overflow-x-auto whitespace-nowrap pb-1 text-[11px] [scrollbar-width:thin]"
+            className="flex justify-center gap-x-4 overflow-x-auto whitespace-nowrap pb-1 text-[11px] [scrollbar-width:thin]"
           >
             {RESEARCH_NAV.map((item) => (
               <Link
