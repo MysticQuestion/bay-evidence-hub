@@ -1,7 +1,308 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-15T14:26:02.562Z",
+  "updatedAt": "2026-07-16T14:36:48.074Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-efccaa1c9db201e9",
+      "dedupeKey": "doi:10.1007/s11357-026-02409-2",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Personality disorders and related healthcare use among older United States veterans experiencing housing instability and homelessness, 2016–2024",
+      "authors": [
+        "Hind A. Beydoun",
+        "May A. Beydoun",
+        "Amanda Edwards-Stewart",
+        "Jack Tsai"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s11357-026-02409-2",
+      "canonicalUrl": "https://doi.org/10.1007/s11357-026-02409-2",
+      "publicationDate": "2026-07-16",
+      "retrievalDate": "2026-07-16T14:36:48.074Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6de68d2f78adcfbf",
+      "dedupeKey": "doi:10.1016/j.eswa.2026.133565",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Boosting urban housing price forecasting with an innovative directed graph neural model",
+      "authors": [
+        "Gege Dong",
+        "Lu Qiu",
+        "Yanzhe Jiao"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.eswa.2026.133565",
+      "canonicalUrl": "https://doi.org/10.1016/j.eswa.2026.133565",
+      "publicationDate": "2027-01",
+      "retrievalDate": "2026-07-16T14:36:48.074Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ceb34ffa7d7f4379",
+      "dedupeKey": "doi:10.1145/3822454.3822495",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Cross-Layer Analysis of Permanent Faults in Asynchronous NoCs for Neuromorphic Computing",
+      "authors": [
+        "Giuseppe Chessa",
+        "Yuyi Yang",
+        "Edward Jones",
+        "Michele Favalli",
+        "Davide Bertozzi"
+      ],
+      "publisher": "ACM",
+      "doi": "10.1145/3822454.3822495",
+      "canonicalUrl": "https://doi.org/10.1145/3822454.3822495",
+      "publicationDate": "2026-08-04",
+      "retrievalDate": "2026-07-16T14:36:48.074Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-dfe4624855709bd7",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVGhQVDdXbFMzQ09WNEsxYkZ5ME9xcnVlakxSTFdRaW96aW51el9CY1J6R1Q0Qkt3M1NMSjFyRGR0U09WX283SHRiZE5xbEpEZUNTQ1RwZmpob3diSS1RWmRLUXZnUjRKMkxtVmVTUnJQRWswcDFINjhidmQ1QW5NY21MYkk4bkQwMzlTS1pxTGhuQkdCTlUyRkhtMjZIZkNmR0ItQVkyd0hmV3BxM0lRRVhVRE5HejljTzFJUE1jbFJma016ZHItem1DZWxLb1UtZDVQdm9NN3h5bFpW?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Packers Foundation awards $1.65 million in impact grants to organizations serving Green Bay and Milwaukee areas - Green Bay Packers",
+      "authors": [],
+      "publisher": "Green Bay Packers",
+      "publisherUrl": "https://www.packers.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVGhQVDdXbFMzQ09WNEsxYkZ5ME9xcnVlakxSTFdRaW96aW51el9CY1J6R1Q0Qkt3M1NMSjFyRGR0U09WX283SHRiZE5xbEpEZUNTQ1RwZmpob3diSS1RWmRLUXZnUjRKMkxtVmVTUnJQRWswcDFINjhidmQ1QW5NY21MYkk4bkQwMzlTS1pxTGhuQkdCTlUyRkhtMjZIZkNmR0ItQVkyd0hmV3BxM0lRRVhVRE5HejljTzFJUE1jbFJma016ZHItem1DZWxLb1UtZDVQdm9NN3h5bFpW?oc=5",
+      "publicationDate": "2026-07-15T18:39:52.000Z",
+      "retrievalDate": "2026-07-16T14:36:48.074Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4f71cbc7297a3d80",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMixwFBVV95cUxOcER3bXlHaUxCaFRlVlhmVTRwVGVGWDE1elNMZ19Nc1ljcV9HWThiejZweDlRcVlkam52WXF0QTJ4U2htdWFZOC1LWUVXYWNJWFl1ZlUtakVpdVdfRlVEMmptM0p4S2hSRXVCVE1RYktjRnhYUURSOElrbWR2eGEyb1VBb1FzNWlRb0JCY3dINmlVa2RFRlFySUdIMHVSWFJBdmxPSmRKV095emJjYXJvVGJTZzBWWGxHVGwwWjZYZ1cxaXh1Z0NV?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Compassion United opens 2 transitional homes, expanding housing capacity | Conroe - Montgomery - Community Impact",
+      "authors": [],
+      "publisher": "Community Impact",
+      "publisherUrl": "https://communityimpact.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcER3bXlHaUxCaFRlVlhmVTRwVGVGWDE1elNMZ19Nc1ljcV9HWThiejZweDlRcVlkam52WXF0QTJ4U2htdWFZOC1LWUVXYWNJWFl1ZlUtakVpdVdfRlVEMmptM0p4S2hSRXVCVE1RYktjRnhYUURSOElrbWR2eGEyb1VBb1FzNWlRb0JCY3dINmlVa2RFRlFySUdIMHVSWFJBdmxPSmRKV095emJjYXJvVGJTZzBWWGxHVGwwWjZYZ1cxaXh1Z0NV?oc=5",
+      "publicationDate": "2026-07-15T10:00:00.000Z",
+      "retrievalDate": "2026-07-16T14:36:48.074Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4b0e695cfdb83bbb",
+      "dedupeKey": "doi:10.1177/08912432261466987",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Book Review:\n                    <i>Debt trap nation: Family homelessness in a failing state</i>\n                    , by Brickell, Katherine, and Mel Nowicki BrickellKatherineNowickiMel. 2025. Debt trap nation: Family homelessness in a failing state. Newcastle upon Tyne: Agenda Publishing Limited. 182 pp.: ISBN 9781788218641.",
+      "authors": [
+        "Beth Watts-Cobbe"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/08912432261466987",
+      "canonicalUrl": "https://doi.org/10.1177/08912432261466987",
+      "publicationDate": "2026-07-15",
+      "retrievalDate": "2026-07-16T14:36:48.074Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4f083a44aa40bfbf",
+      "dedupeKey": "doi:10.1080/23748834.2026.2693298",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Housing conditions and extreme weather exposure in low-income communities in Gauteng Province, South Africa",
+      "authors": [
+        "Phoka C. Rathebe",
+        "Masilu D. Masekameni",
+        "Khuthatshelo Vincent Mphaga",
+        "Tintswalo Mercy Hlungwani",
+        "Themba Titus Sigudu"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/23748834.2026.2693298",
+      "canonicalUrl": "https://doi.org/10.1080/23748834.2026.2693298",
+      "publicationDate": "2026-07-16",
+      "retrievalDate": "2026-07-16T14:36:48.074Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-ca7323c7d3df3b08",
       "dedupeKey": "doi:10.59962/9780774873307-002",
