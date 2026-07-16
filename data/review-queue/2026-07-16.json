@@ -1,0 +1,36 @@
+{
+  "retrievalDate": "2026-07-16",
+  "status": "UNREVIEWED",
+  "promotionRule": "Do not promote any item in this file to VERIFIED without source review and corroboration where noted.",
+  "items": [
+    {
+      "provisionalId": "BE-INTAKE-2026-07-16-SF-AI-WEALTH-DISPLACEMENT-001",
+      "title": "AI equity concentration raises a new San Francisco displacement and fiscal-policy watch",
+      "publisher": "Business Insider",
+      "author": "Arielle Pardes",
+      "url": "https://www.businessinsider.com/san-francisco-billionaires-anthropic-openai-wealth-gap-2026-7",
+      "publicationDate": "2026-07-16",
+      "retrievalDate": "2026-07-16",
+      "geography": ["San Francisco", "Bay Area"],
+      "topicTags": ["AI economy", "wealth concentration", "housing costs", "rent increases", "displacement", "technology labor market", "municipal taxation"],
+      "systemTags": ["San Francisco housing market", "Urban Displacement Project", "technology sector", "business tax policy", "rent control"],
+      "sourceClass": "BUSINESS_AND_TECHNOLOGY_JOURNALISM",
+      "evidenceTier": "TIER_2_JOURNALISM_WITH_DATA_AND_PRIMARY_RECORD_TARGETS",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "CORROBORATION_REQUIRED",
+      "summary": "Business Insider reports that anticipated OpenAI and Anthropic liquidity events could produce unusually concentrated employee wealth while San Francisco rents and home prices are rising and broader technology employment remains below prior-boom levels. The article presents competing interpretations: displacement researchers warn of hard and soft displacement, while the city economist cautions that rent control and post-pandemic price comparisons complicate claims of a direct causal effect.",
+      "methodologicalLimitations": "This is analytical journalism built from interviews, private-company valuation assumptions, real-estate estimates, rental-platform data, and historical comparisons. The timing and scale of any IPO or liquidity event remain uncertain. The article does not establish causal attribution between AI-company wealth and current rent or home-price changes, and its metro-level purchasing-power estimate is hypothetical. Verification requires official employment, eviction, rent, transaction, business-tax, population, and migration data, with careful separation of nominal price changes, market segments, and preexisting post-pandemic recovery effects.",
+      "suggestedRelatedRecords": [
+        "San Francisco Office of Economic Analysis employment, wage, business-tax, and housing-market reports",
+        "San Francisco Rent Board eviction notices and rent-control coverage data",
+        "American Community Survey migration, occupation, rent burden, and household-income estimates",
+        "California Employment Development Department technology-sector employment and wage data",
+        "San Francisco Assessor-Recorder residential transaction records and price distributions",
+        "Zumper methodology and underlying San Francisco rent series cited by the article",
+        "Urban Displacement Project research on technology booms, eviction, and displacement",
+        "OpenAI and Anthropic public filings or tender-offer disclosures when available"
+      ],
+      "reviewPriority": "HIGH"
+    }
+  ]
+}
