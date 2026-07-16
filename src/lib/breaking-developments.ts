@@ -22,6 +22,22 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-16-011",
+    rank: 11,
+    status: "WATCH",
+    title: "Concentrated AI wealth creates a new San Francisco displacement and fiscal-policy watch",
+    summary:
+      "New reporting examines how anticipated OpenAI and Anthropic liquidity events could concentrate extraordinary employee wealth in San Francisco while rents and home prices rise and broader technology employment remains below earlier boom levels. The article presents both displacement warnings and cautions against attributing current housing-market changes to AI alone.",
+    whyItMatters:
+      "A narrow wealth boom can increase housing demand and political influence without producing broad employment growth or equivalent municipal revenue. The evidence question is whether San Francisco is entering a distinct AI-driven displacement cycle, a post-pandemic market recovery, or some combination of both.",
+    watch: "Official technology employment and wage data, rent and sale-price distributions, eviction notices, migration and rent-burden measures, business-tax receipts, company liquidity events, philanthropic commitments, and research separating AI-sector effects from broader housing-market recovery.",
+    geography: "San Francisco · Bay Area",
+    sourceClass: "Business and technology journalism · analytical watch requiring primary-data corroboration",
+    publishedAt: "2026-07-16",
+    updatedAt: "2026-07-16T08:32:00-07:00",
+    sourceUrl: "https://www.businessinsider.com/san-francisco-billionaires-anthropic-openai-wealth-gap-2026-7",
+  },
+  {
     id: "BE-2026-07-15-010",
     rank: 10,
     status: "NEW",
