@@ -22,6 +22,54 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-16-014",
+    rank: 14,
+    status: "WATCH",
+    title: "San Francisco downtown recovery group expands into office-to-housing conversion strategy",
+    summary:
+      "The privately funded San Francisco Downtown Development Corp. hired housing-finance specialist Geeta Rao to lead real-estate work focused on converting obsolete offices into housing and other uses. The initiative is framed as a response to persistent downtown vacancy, slow conversion economics, regional affordability pressure, and the need for early demonstration projects.",
+    whyItMatters:
+      "Office conversion is often presented as a housing-supply solution, but its relevance to homelessness and displacement depends on affordability levels, subsidy requirements, unit delivery, tenant protections, and whether public or philanthropic support produces housing accessible to people with very low incomes. The organization's private funding and close relationship with city government also warrant transparency about project selection and public benefit.",
+    watch: "Specific conversion sites, financing structures, affordability covenants, public subsidies, development agreements, permitting timelines, acquisition costs, unit counts by income level, displacement protections, and the role of corporate and philanthropic donors in setting priorities.",
+    geography: "San Francisco · Bay Area",
+    sourceClass: "Local real-estate journalism · strategic housing-supply watch requiring project-level records",
+    publishedAt: "2026-07-16",
+    updatedAt: "2026-07-16T13:15:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/realestate/article/sf-downtown-housing-22348056.php",
+  },
+  {
+    id: "BE-2026-07-16-013",
+    rank: 13,
+    status: "NEW",
+    title: "Pacifica seeks overnight parking restrictions at Linda Mar amid vehicle-habitation and sanitation dispute",
+    summary:
+      "Residents urged Pacifica to close Linda Mar Beach parking lots overnight, citing long-term vehicle habitation, parking congestion, sanitation conditions, and testing that identified human waste as a source of bacterial contamination. The city plans to seek California Coastal Commission authorization, while advocates warn that closure without adequate alternatives may displace people living in vehicles.",
+    whyItMatters:
+      "The dispute joins coastal access, public-health enforcement, safe-parking capacity, vehicle residency, and displacement into one local policy decision. Closing a public lot can alter where people sleep without reducing homelessness, while contamination findings require careful verification of source, sampling methods, and remedial responsibility.",
+    watch: "Pacifica's Coastal Commission application and emergency-permit request, water-quality laboratory records, parking-enforcement plans, Safe Parking Permit capacity and eligibility, outreach and relocation offers, vehicle displacement patterns, complaints, citations, towing, and San Mateo County homelessness data.",
+    geography: "Pacifica · San Mateo County",
+    sourceClass: "Local journalism · public-health, coastal-permit, and enforcement records required",
+    publishedAt: "2026-07-16",
+    updatedAt: "2026-07-16T13:15:00-07:00",
+    sourceUrl: "https://www.sfgate.com/local/article/linda-mar-parking-closure-22346829.php",
+  },
+  {
+    id: "BE-2026-07-14-012",
+    rank: 12,
+    status: "WATCH",
+    title: "San Francisco advances a two-year homelessness and supportive-housing spending plan",
+    summary:
+      "San Francisco supervisors considered a Department of Homelessness and Supportive Housing expenditure plan totaling approximately $23.1 million for 2026–27 and $23.4 million for the following year. Reporting states that portions of the plan may support more than 1,200 additional supportive-housing units and related services.",
+    whyItMatters:
+      "The headline allocation does not by itself establish how many units will be newly created, leased, preserved, repaired, or occupied. The plan should be evaluated through appropriation schedules, funding sources, unit definitions, implementation dates, service contracts, placement timelines, and measurable housing-retention outcomes.",
+    watch: "Final Board action, Department of Homelessness and Supportive Housing expenditure schedules, General Fund contributions, project and provider allocations, definitions behind the 1,200-unit estimate, unit opening dates, occupancy, placement duration, service levels, and housing-retention outcomes.",
+    geography: "San Francisco",
+    sourceClass: "Local broadcast journalism · budget, legislative, and departmental records required",
+    publishedAt: "2026-07-14",
+    updatedAt: "2026-07-16T13:15:00-07:00",
+    sourceUrl: "https://www.nbcbayarea.com/news/local/san-francisco-homelessness-supportive-housing-spending-plan/4113399/",
+  },
+  {
     id: "BE-2026-07-16-011",
     rank: 11,
     status: "WATCH",
