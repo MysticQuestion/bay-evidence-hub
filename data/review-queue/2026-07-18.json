@@ -1,0 +1,36 @@
+{
+  "retrievalDate": "2026-07-18",
+  "status": "UNREVIEWED",
+  "promotionRule": "Do not promote any item in this file to VERIFIED without source review and corroboration where noted.",
+  "items": [
+    {
+      "provisionalId": "BE-INTAKE-2026-07-18-SM-HALF-MOON-BAY-CITY-RESPONSE-001",
+      "title": "Half Moon Bay gives compliance timeline and schedules rezoning hearing after state housing lawsuit",
+      "publisher": "SFGATE",
+      "author": "Local news staff reporting",
+      "url": "https://www.sfgate.com/local/article/half-moon-bay-sued-state-22349394.php",
+      "publicationDate": "2026-07-18",
+      "retrievalDate": "2026-07-18",
+      "geography": ["Half Moon Bay", "San Mateo County", "Bay Area", "California"],
+      "topicTags": ["housing element", "housing supply", "rezoning", "affordable housing", "land-use enforcement", "builder's remedy"],
+      "systemTags": ["Half Moon Bay", "California Department of Housing and Community Development", "California Department of Justice", "Half Moon Bay Planning Commission", "San Mateo County Superior Court"],
+      "sourceClass": "REPUTABLE_LOCAL_JOURNALISM_MATERIAL_UPDATE",
+      "evidenceTier": "TIER_2_JOURNALISM_REQUIRING_PRIMARY_RECORD_CORROBORATION",
+      "freshnessState": "MATERIALLY_UPDATED",
+      "evidenceQualityState": "UNREVIEWED_CLAIMS_AND_DATES_REQUIRE_DOCUMENTARY_CONFIRMATION",
+      "summary": "Reporting published July 18 adds Half Moon Bay's response to California's housing-element enforcement action. City Manager Matthew Chidester said the city has built 144 homes during the current planning cycle, expects to complete required compliance work within roughly 45 days, and has scheduled an August 5 Planning Commission hearing to consider rezonings. These claims create specific, testable milestones beyond the state's initial lawsuit announcement.",
+      "methodologicalLimitations": "This item is journalism summarizing statements from state and city officials. The reported 144-home figure may combine market-rate and income-restricted units and should not be treated as proof of compliance or affordability without permit and completion records. The 45-day timeline is a city estimate, not a court order or HCD determination. The August 5 hearing date, rezoning package, parcel feasibility, HCD acceptance, filed petition, and any settlement terms require direct review.",
+      "suggestedRelatedRecords": [
+        "Half Moon Bay Planning Commission agenda, staff report, zoning maps, and attachments for August 5, 2026",
+        "City permit and certificate-of-occupancy records supporting the 144-home production claim",
+        "Unit-level affordability restrictions and income categories for completed housing",
+        "HCD review letters, findings, notices of violation, and technical-assistance correspondence",
+        "San Mateo County Superior Court petition, case docket, exhibits, responses, and orders",
+        "Half Moon Bay sixth-cycle housing element and parcel-level site inventory",
+        "Pending builder's-remedy applications and development proposals",
+        "Any settlement framework, stipulated judgment, compliance schedule, or civil-penalty agreement"
+      ],
+      "reviewPriority": "HIGH"
+    }
+  ]
+}
