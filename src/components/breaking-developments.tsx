@@ -152,7 +152,7 @@ export function BreakingDevelopments() {
             </div>
           </article>
 
-          <aside className="py-7 lg:pl-8" aria-label="Top developments">
+          <aside className="flex min-h-0 flex-col py-7 lg:pl-8" aria-label="Top developments">
             <div className="flex flex-wrap items-center gap-2">
               <div className="font-mono text-[10px] font-bold uppercase tracking-[0.17em] text-white/55">Top developments</div>
               <Link
@@ -188,7 +188,7 @@ export function BreakingDevelopments() {
               </select>
             </div>
 
-            <div className="mt-3 max-h-72 overflow-y-auto divide-y divide-white/20 border-y border-white/20 pr-2">
+            <div className="mt-3 min-h-0 flex-1 overflow-y-auto divide-y divide-white/20 border-y border-white/20 pr-2">
               {listItems.length === 0 ? (
                 <div className="py-6 font-mono text-[11px] uppercase tracking-[0.12em] text-white/50">
                   No developments for this county.
