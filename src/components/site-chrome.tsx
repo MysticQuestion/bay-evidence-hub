@@ -49,7 +49,10 @@ export function SiteHeader() {
           <div className="stone-topline-center">
             Housing · homelessness · displacement · public systems
           </div>
-          <nav aria-label="Public utility" className="flex items-center justify-end gap-4 text-xs">
+          <nav
+            aria-label="Public utility"
+            className="flex items-center justify-end gap-4 text-xs"
+          >
             <GlobalSearch />
             <Link
               to="/contribute"
@@ -69,7 +72,11 @@ export function SiteHeader() {
 
       <div className="stone-masthead">
         <div className="mx-auto max-w-7xl px-6">
-          <Link to="/" aria-label="Bay Evidence home" className={`block ${FOCUS_RING}`}>
+          <Link
+            to="/"
+            aria-label="Bay Evidence home"
+            className={`block ${FOCUS_RING}`}
+          >
             <div className="stone-masthead-title">BAY EVIDENCE</div>
             <div className="stone-masthead-subtitle">
               Housing · Displacement · Public Systems · Evidence
@@ -133,8 +140,8 @@ export function SiteFooter() {
             BAY EVIDENCE
           </div>
           <p className="mt-2 font-serif italic">
-            Independent research and public information about housing, homelessness, displacement,
-            and public systems in the Bay Area.
+            Independent research and public information about housing,
+            homelessness, displacement, and public systems in the Bay Area.
           </p>
         </div>
 
@@ -144,8 +151,9 @@ export function SiteFooter() {
               About
             </div>
             <p className="max-w-sm leading-relaxed">
-              Bay Evidence brings together research, public data, audits, official records, and
-              accountability reporting across the nine-county San Francisco Bay Area.
+              Bay Evidence brings together research, public data, audits,
+              official records, and accountability reporting across the
+              nine-county San Francisco Bay Area.
             </p>
             <p className="mt-3 font-mono text-[10px] uppercase tracking-wide">
               Citizens Transparency Institute
@@ -157,8 +165,8 @@ export function SiteFooter() {
               Counties Covered
             </div>
             <p>
-              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo · Santa Clara ·
-              Solano · Sonoma.
+              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo
+              · Santa Clara · Solano · Sonoma.
             </p>
           </div>
 
@@ -174,6 +182,16 @@ export function SiteFooter() {
                 >
                   Research Reports →
                 </Link>
+              </li>
+              <li>
+                <a
+                  href="/downloads/bay-evidence-vision-statement.pdf"
+                  download
+                  aria-label="Download the Bay Evidence Vision Statement PDF"
+                  className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}
+                >
+                  Vision Statement (PDF) ↓
+                </a>
               </li>
               <li>
                 <Link
