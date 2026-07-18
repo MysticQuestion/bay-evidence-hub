@@ -152,7 +152,7 @@ export function BreakingDevelopments() {
             </div>
           </article>
 
-          <aside className="py-7 lg:pl-8" aria-label="Top developments">
+          <aside className="flex min-h-0 flex-col py-7 lg:pl-8" aria-label="Top developments">
             <div className="flex flex-wrap items-center gap-2">
               <div className="font-mono text-[10px] font-bold uppercase tracking-[0.17em] text-white/55">Top developments</div>
               <Link
