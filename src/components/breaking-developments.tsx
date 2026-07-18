@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { Link } from "@tanstack/react-router";
 import { BREAKING_DEVELOPMENTS, type BreakingDevelopment } from "@/lib/breaking-developments";
 
 const STATUS_LABELS = {
@@ -7,13 +8,62 @@ const STATUS_LABELS = {
   IMPLEMENTATION: "Implementation",
 } as const;
 
+type SortOrder = "newest" | "oldest";
+
+const BAY_COUNTIES = [
+  "Alameda",
+  "Contra Costa",
+  "Marin",
+  "Napa",
+  "San Francisco",
+  "San Mateo",
+  "Santa Clara",
+  "Solano",
+  "Sonoma",
+] as const;
+
+function deriveTier(item: BreakingDevelopment): "A" | "B" | "C" {
+  const s = item.sourceClass.toLowerCase();
+  if (/official|state law|federal|enacted|legislative|public-law|records required/.test(s)) return "A";
+  if (/investigative/.test(s)) return "B";
+  return "C";
+}
+
+function deriveSourceType(item: BreakingDevelopment): string {
+  const s = item.sourceClass.toLowerCase();
+  if (/state law|federal|enacted|public-law/.test(s)) return "Statute";
+  if (/legal|litigation|complaint/.test(s)) return "Legal";
+  if (/investigative/.test(s)) return "Investigative";
+  if (/broadcast/.test(s)) return "Broadcast";
+  if (/business|technology/.test(s)) return "Business";
+  if (/journalism/.test(s)) return "Journalism";
+  return "Report";
+}
+
+function matchesCounty(item: BreakingDevelopment, county: string) {
+  if (county === "all") return true;
+  return item.geography.toLowerCase().includes(county.toLowerCase());
+}
+
 export function BreakingDevelopments() {
-  const items = useMemo(
+  const allItems = useMemo(
     () => [...BREAKING_DEVELOPMENTS].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)),
     [],
   );
-  const [activeId, setActiveId] = useState(items[0]?.id ?? "");
-  const active = items.find((item) => item.id === activeId) ?? items[0];
+  const [activeId, setActiveId] = useState(allItems[0]?.id ?? "");
+  const [sortOrder, setSortOrder] = useState<SortOrder>("newest");
+  const [county, setCounty] = useState<string>("all");
+
+  const listItems = useMemo(() => {
+    const filtered = allItems.filter((i) => matchesCounty(i, county));
+    return filtered.sort((a, b) =>
+      sortOrder === "newest"
+        ? b.updatedAt.localeCompare(a.updatedAt)
+        : a.updatedAt.localeCompare(b.updatedAt),
+    );
+  }, [allItems, sortOrder, county]);
+
+  const active = allItems.find((item) => item.id === activeId) ?? allItems[0];
 
   if (!active) return null;
 
@@ -50,7 +100,7 @@ export function BreakingDevelopments() {
 
         <div className="be-ticker overflow-hidden border-b border-white/25 py-3" aria-label="Breaking development headlines">
           <div className="be-ticker-track flex items-center whitespace-nowrap">
-            {[...items, ...items].map((item, index) => (
+            {[...allItems, ...allItems].map((item, index) => (
               <button
                 key={`${item.id}-${index}`}
                 type="button"
@@ -65,7 +115,7 @@ export function BreakingDevelopments() {
           </div>
         </div>
 
-        <div className="grid gap-0 lg:grid-cols-[minmax(0,1.45fr)_minmax(300px,.55fr)]">
+        <div className="grid gap-0 lg:grid-cols-[minmax(0,1.45fr)_minmax(320px,.55fr)]">
           <article className="border-white/20 py-7 pr-0 lg:border-r lg:pr-8">
             <div className="flex flex-wrap items-center gap-2 font-mono text-[10px] uppercase tracking-[0.14em] text-white/55">
               <span className="border border-white/35 px-2 py-1 text-[#f0b35a]">{STATUS_LABELS[active.status]}</span>
@@ -103,13 +153,56 @@ export function BreakingDevelopments() {
           </article>
 
           <aside className="py-7 lg:pl-8" aria-label="Top developments">
-            <div className="font-mono text-[10px] font-bold uppercase tracking-[0.17em] text-white/55">Top developments</div>
-            <div className="mt-3 max-h-64 overflow-y-auto divide-y divide-white/20 border-y border-white/20 pr-2">
-              {[...items]
-                .sort((a, b) => a.rank - b.rank)
-                .map((item) => (
-                  <DevelopmentButton key={item.id} item={item} active={item.id === active.id} onSelect={setActiveId} />
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="font-mono text-[10px] font-bold uppercase tracking-[0.17em] text-white/55">Top developments</div>
+              <Link
+                to="/timeline"
+                className="ml-auto font-mono text-[10px] uppercase tracking-[0.14em] text-white/70 underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              >
+                View all ↗
+              </Link>
+            </div>
+
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              <label className="sr-only" htmlFor="be-sort">Sort order</label>
+              <select
+                id="be-sort"
+                value={sortOrder}
+                onChange={(e) => setSortOrder(e.target.value as SortOrder)}
+                className="border border-white/25 bg-transparent px-2 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-white/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              >
+                <option value="newest" className="bg-[var(--stone-ink)]">Newest first</option>
+                <option value="oldest" className="bg-[var(--stone-ink)]">Oldest first</option>
+              </select>
+              <label className="sr-only" htmlFor="be-county">County filter</label>
+              <select
+                id="be-county"
+                value={county}
+                onChange={(e) => setCounty(e.target.value)}
+                className="border border-white/25 bg-transparent px-2 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-white/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              >
+                <option value="all" className="bg-[var(--stone-ink)]">All counties</option>
+                {BAY_COUNTIES.map((c) => (
+                  <option key={c} value={c} className="bg-[var(--stone-ink)]">{c}</option>
                 ))}
+              </select>
+            </div>
+
+            <div className="mt-3 max-h-72 overflow-y-auto divide-y divide-white/20 border-y border-white/20 pr-2">
+              {listItems.length === 0 ? (
+                <div className="py-6 font-mono text-[11px] uppercase tracking-[0.12em] text-white/50">
+                  No developments for this county.
+                </div>
+              ) : (
+                listItems.map((item) => (
+                  <DevelopmentButton
+                    key={item.id}
+                    item={item}
+                    active={item.id === active.id}
+                    onSelect={setActiveId}
+                  />
+                ))
+              )}
             </div>
           </aside>
         </div>
@@ -127,6 +220,8 @@ function DevelopmentButton({
   active: boolean;
   onSelect: (id: string) => void;
 }) {
+  const tier = deriveTier(item);
+  const sourceType = deriveSourceType(item);
   return (
     <button
       type="button"
@@ -135,7 +230,15 @@ function DevelopmentButton({
       className={`grid w-full grid-cols-[2rem_1fr] gap-3 py-4 text-left transition ${active ? "text-white" : "text-white/62 hover:text-white"}`}
     >
       <span className={`font-mono text-xs ${active ? "text-[#f0b35a]" : "text-white/35"}`}>{String(item.rank).padStart(2, "0")}</span>
-      <span className="font-serif text-base leading-snug">{item.title}</span>
+      <span className="min-w-0">
+        <span className="block font-serif text-base leading-snug">{item.title}</span>
+        <span className="mt-1.5 flex flex-wrap items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.12em]">
+          <span className={`border px-1.5 py-0.5 ${tier === "A" ? "border-[#f0b35a] text-[#f0b35a]" : tier === "B" ? "border-white/50 text-white/75" : "border-white/25 text-white/55"}`}>
+            Tier {tier}
+          </span>
+          <span className="border border-white/25 px-1.5 py-0.5 text-white/60">{sourceType}</span>
+        </span>
+      </span>
     </button>
   );
 }
