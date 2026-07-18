@@ -1,7 +1,313 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-17T14:15:41.554Z",
+  "updatedAt": "2026-07-18T14:08:01.773Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-1a5f164db797ea09",
+      "dedupeKey": "doi:10.24148/wp2026-13",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Prices and Monetary Policy:   The Role of Financial Constraints",
+      "authors": [
+        "Michael Bauer",
+        "Alexander Czarnota",
+        "Mathias Klein"
+      ],
+      "publisher": "Federal Reserve Bank of San Francisco",
+      "doi": "10.24148/wp2026-13",
+      "canonicalUrl": "https://doi.org/10.24148/wp2026-13",
+      "publicationDate": "2026-07-17",
+      "retrievalDate": "2026-07-18T14:08:01.773Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e97c4d2b33e8b820",
+      "dedupeKey": "doi:10.24148/wp2026-14",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Do Vibes Predict Recessions? Evidence from a Big-Data Forecasting Framework",
+      "authors": [
+        "Nicolas Petrosky-Nadeau",
+        "Yeji Sung",
+        "Daniel J. Wilson"
+      ],
+      "publisher": "Federal Reserve Bank of San Francisco",
+      "doi": "10.24148/wp2026-14",
+      "canonicalUrl": "https://doi.org/10.24148/wp2026-14",
+      "publicationDate": "2026-07-17",
+      "retrievalDate": "2026-07-18T14:08:01.773Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-93ec0a89040d8913",
+      "dedupeKey": "doi:10.1001/jamanetworkopen.2026.23868",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Hospital Discharge for Patients Experiencing Homelessness",
+      "authors": [
+        "Kelly M. Doran",
+        "Larry Thomas"
+      ],
+      "publisher": "American Medical Association (AMA)",
+      "doi": "10.1001/jamanetworkopen.2026.23868",
+      "canonicalUrl": "https://doi.org/10.1001/jamanetworkopen.2026.23868",
+      "publicationDate": "2026-07-17",
+      "retrievalDate": "2026-07-18T14:08:01.773Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-966de8d3534106c8",
+      "dedupeKey": "doi:10.1016/j.ssmph.2026.101953",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Mental health risks before the threshold: A longitudinal study of housing cost burden and depressive symptoms in South Korea",
+      "authors": [
+        "Taegyun Yim",
+        "Euna Kim",
+        "JungHo Park"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.ssmph.2026.101953",
+      "canonicalUrl": "https://doi.org/10.1016/j.ssmph.2026.101953",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-07-18T14:08:01.773Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4a69b37cc26121fe",
+      "dedupeKey": "doi:10.1093/haschl/qxag179",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Health system-community partnerships in a Medicaid nutrition and housing program, 2020-2023: a mixed-methods evaluation",
+      "authors": [
+        "Jessica L McCurley",
+        "Vicki Fung",
+        "Douglas E Levy",
+        "Sydney McGovern",
+        "Christine Vogeli",
+        "Cheryl R Clark",
+        "Anne N Thorndike"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "doi": "10.1093/haschl/qxag179",
+      "canonicalUrl": "https://doi.org/10.1093/haschl/qxag179",
+      "publicationDate": "2026-07-18",
+      "retrievalDate": "2026-07-18T14:08:01.773Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-77ab2f591cd8a982",
+      "dedupeKey": "doi:10.64388/irev10i1-1719816",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "AI-Assisted Passive Design Strategies for Climate-Responsive Affordable Housing in Nigeria: A Systematic Literature Review and Conceptual Framework",
+      "authors": [],
+      "publisher": "Iconic Digital Lab",
+      "doi": "10.64388/irev10i1-1719816",
+      "canonicalUrl": "https://doi.org/10.64388/irev10i1-1719816",
+      "publicationDate": "2026-07-18",
+      "retrievalDate": "2026-07-18T14:08:01.773Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6a286a3e96ab5b1f",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWYwOWZnX2RiRTJ3ejNEY201TVp6SkEzUi1NMllJeHFTMm1JRG96QlllNmhoMlVnaE04WF92S0VSNEpVcWsyQl94Z2swY1RqVWxJWnQ3NzRlZFVVQzNMYnBrNWFFZ3FzUzBOdHN6eFQ1OC1OUmhrbzRRRTdZVDBCMGZTQlhvTmlsZ1lfeXFfY1d4LV9pQkRjbGZLejQycTRzSHQ2UENvRXF1Q3AtUUV2SA?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "204-unit affordable housing community opens in East Austin - Community Impact",
+      "authors": [],
+      "publisher": "Community Impact",
+      "publisherUrl": "https://communityimpact.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWYwOWZnX2RiRTJ3ejNEY201TVp6SkEzUi1NMllJeHFTMm1JRG96QlllNmhoMlVnaE04WF92S0VSNEpVcWsyQl94Z2swY1RqVWxJWnQ3NzRlZFVVQzNMYnBrNWFFZ3FzUzBOdHN6eFQ1OC1OUmhrbzRRRTdZVDBCMGZTQlhvTmlsZ1lfeXFfY1d4LV9pQkRjbGZLejQycTRzSHQ2UENvRXF1Q3AtUUV2SA?oc=5",
+      "publicationDate": "2026-07-17T10:00:00.000Z",
+      "retrievalDate": "2026-07-18T14:08:01.773Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-7bfe0a14250b9568",
       "dedupeKey": "doi:10.1080/09505431.2026.2702918",
