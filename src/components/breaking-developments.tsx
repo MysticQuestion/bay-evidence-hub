@@ -188,7 +188,7 @@ export function BreakingDevelopments() {
               </select>
             </div>
 
-            <div className="mt-3 max-h-72 overflow-y-auto divide-y divide-white/20 border-y border-white/20 pr-2">
+            <div className="mt-3 min-h-0 flex-1 overflow-y-auto divide-y divide-white/20 border-y border-white/20 pr-2">
               {listItems.length === 0 ? (
                 <div className="py-6 font-mono text-[11px] uppercase tracking-[0.12em] text-white/50">
                   No developments for this county.
