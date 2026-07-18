@@ -22,6 +22,22 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-18-015",
+    rank: 15,
+    status: "WATCH",
+    title: "Half Moon Bay sets rezoning hearing and short compliance timeline after state housing lawsuit",
+    summary:
+      "New reporting adds Half Moon Bay's response to California's housing-element enforcement action. The city says it has built 144 homes during the current planning cycle, expects to complete required compliance work within roughly 45 days, and has scheduled an August 5 Planning Commission hearing on rezoning measures.",
+    whyItMatters:
+      "The dispute has shifted from a one-sided enforcement announcement to a testable implementation timeline. The central evidence questions are whether the proposed rezonings satisfy HCD, whether identified sites are economically and legally feasible, and whether claimed production and future capacity translate into homes affordable to lower-income workers and residents facing displacement.",
+    watch: "The August 5 Planning Commission agenda and staff report, rezoning maps and parcel assumptions, HCD correspondence, the filed petition and case docket, the city's 144-unit production claim by affordability level, builder's-remedy applications, settlement terms, and any court-ordered milestones or penalties.",
+    geography: "Half Moon Bay · San Mateo County · Bay Area",
+    sourceClass: "Local journalism · material update to authoritative state enforcement action · city and court records required",
+    publishedAt: "2026-07-18",
+    updatedAt: "2026-07-18T08:56:53-07:00",
+    sourceUrl: "https://www.sfgate.com/local/article/half-moon-bay-sued-state-22349394.php",
+  },
+  {
     id: "BE-2026-07-16-014",
     rank: 14,
     status: "WATCH",
