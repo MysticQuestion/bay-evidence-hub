@@ -102,8 +102,8 @@ export function BreakingDevelopments() {
             </div>
           </article>
 
-          <aside className="py-7 lg:pl-8" aria-label="Top five developments">
-            <div className="font-mono text-[10px] font-bold uppercase tracking-[0.17em] text-white/55">Top five developments</div>
+          <aside className="py-7 lg:pl-8" aria-label="Top developments">
+            <div className="font-mono text-[10px] font-bold uppercase tracking-[0.17em] text-white/55">Top developments</div>
             <div className="mt-3 max-h-64 overflow-y-auto divide-y divide-white/20 border-y border-white/20 pr-2">
               {[...items]
                 .sort((a, b) => a.rank - b.rank)
