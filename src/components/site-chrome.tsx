@@ -176,6 +176,16 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <a
+                  href="/downloads/bay-evidence-vision-statement.pdf"
+                  download
+                  aria-label="Download the Bay Evidence Vision Statement PDF"
+                  className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}
+                >
+                  Vision Statement (PDF) ↓
+                </a>
+              </li>
+              <li>
                 <Link
                   to="/library"
                   className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}
