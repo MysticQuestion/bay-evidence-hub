@@ -227,11 +227,15 @@ function DevelopmentButton({
       type="button"
       onClick={() => onSelect(item.id)}
       aria-pressed={active}
-      className={`grid w-full grid-cols-[2rem_1fr] gap-3 py-4 text-left transition ${active ? "text-white" : "text-white/62 hover:text-white"}`}
+      title={item.summary}
+      className={`group relative grid w-full grid-cols-[2rem_1fr] gap-3 py-4 text-left transition ${active ? "text-white" : "text-white/62 hover:text-white"}`}
     >
       <span className={`font-mono text-xs ${active ? "text-[#f0b35a]" : "text-white/35"}`}>{String(item.rank).padStart(2, "0")}</span>
       <span className="min-w-0">
         <span className="block font-serif text-base leading-snug">{item.title}</span>
+        <span className="mt-1 hidden line-clamp-2 text-xs leading-snug text-white/55 group-hover:block group-focus-visible:block">
+          {item.summary}
+        </span>
         <span className="mt-1.5 flex flex-wrap items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.12em]">
           <span className={`border px-1.5 py-0.5 ${tier === "A" ? "border-[#f0b35a] text-[#f0b35a]" : tier === "B" ? "border-white/50 text-white/75" : "border-white/25 text-white/55"}`}>
             Tier {tier}
