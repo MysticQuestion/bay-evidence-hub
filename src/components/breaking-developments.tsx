@@ -158,11 +158,12 @@ export function BreakingDevelopments() {
             <div className="flex flex-wrap items-center gap-2">
               <div className="font-mono text-[10px] font-bold uppercase tracking-[0.17em] text-white/55">Top developments</div>
               <Link
-                to="/timeline"
+                to="/news"
                 className="ml-auto font-mono text-[10px] uppercase tracking-[0.14em] text-white/70 underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
               >
-                View all ↗
+                News archive ↗
               </Link>
+
             </div>
 
             <div className="mt-3 flex flex-wrap items-center gap-2">
