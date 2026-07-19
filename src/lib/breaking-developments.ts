@@ -22,6 +22,147 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-19-023",
+    rank: 23,
+    status: "WATCH",
+    title: "East Oakland encampment blocks sidewalks near a school, exposing gap between complaints and verified service response",
+    summary:
+      "Local broadcast reporting describes an East Oakland encampment obstructing sidewalks along a route to school, forcing children into the roadway. Residents and school families raise pedestrian-safety and public-health concerns; city outreach, shelter offers, and housing outcomes for the people living at the site are not yet independently documented.",
+    whyItMatters:
+      "The evidence question is whether the city's response translates complaints into measurable outreach contacts, shelter offers actually accepted, and housing placements — or only into clearances that displace the encampment down the street. Sidewalk obstruction near a school is a legitimate safety concern; it does not, on its own, establish what happened to the people involved.",
+    watch:
+      "Route-to-school pedestrian counts and incident reports, OPD and Oakland Public Works service tickets at the location, HSD outreach logs, shelter and safe-parking offers and acceptances, subsequent encampment locations, and any Homekey/PSH placements attributable to this site.",
+    geography: "East Oakland · Alameda County",
+    sourceClass: "Local broadcast journalism · service and outcome records required",
+    publishedAt: "2026-07-16",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQkl0eHZSa0xMT3hMM21WbWV4VUMyQWZrX25BUk1PYWRWREl2SkRweWowUHM3Nms1cVdHcFE2eHJzY1NSVG0walB5Qjl3MFpvM3cySUwzUjdQdTMtcDExaENFZVRTMEEwekHSAW9BVV95cUxPZ0VKVVpZZGhTS0pWOUgwRk1saVlfTFpWQV9Vc0xnek9NX05XYTJsazE4ZTVSWHltWDItZXFfWmdTT0dqalI3T1QySkJIRjlZc0FUcUxDWFJpOHgwVm5XTnJIRE42S2g4Q3QyV3hhREU?oc=5",
+  },
+  {
+    id: "BE-2026-07-19-022",
+    rank: 22,
+    status: "IMPLEMENTATION",
+    title: "Governor signs AB 179 in Oakland, restructuring California affordable-housing finance and extending HHAP",
+    summary:
+      "Broadcast reporting from the Oakland signing describes AB 179 as an affordable-housing finance reform expected to reduce per-unit costs by a reported $60,000–$70,000, seed a $100 million disaster rebuilding fund, and extend the Homeless Housing, Assistance and Prevention (HHAP) program by approximately $900 million in FY2026-27. Primary statutory and budget text is still required to verify scope and definitions.",
+    whyItMatters:
+      "If enacted as reported, AB 179 shifts both the cost structure of affordable-housing production and the near-term funding runway for county homelessness responses. The evidence question is whether reported per-unit savings and HHAP extension survive the enrolled bill, appropriation schedules, and HCD/CalHFA implementing rules — and whether savings translate into more units delivered to lower-income households, not just lower nominal costs.",
+    watch:
+      "Enrolled AB 179 text and chaptered date, FY2026-27 Budget Act line items for HHAP and disaster rebuilding, HCD and CalHFA implementing guidance, per-unit cost baselines and methodology, county HHAP round terms, and independent LAO or nonpartisan analysis of the cost-reduction claim.",
+    geography: "California · Oakland signing",
+    sourceClass: "Local broadcast journalism · state law · primary statute and budget verification required",
+    publishedAt: "2026-07-14",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl: "https://www.nbcbayarea.com/news/local/newsom-affordable-housing-bill-oakland/4113424/",
+  },
+  {
+    id: "BE-2026-07-19-021",
+    rank: 21,
+    status: "IMPLEMENTATION",
+    title: "Alameda County transfers 8215 MacArthur Blvd. to Black Cultural Zone CDC for $10 for affordable housing",
+    summary:
+      "The Alameda County Board of Supervisors approved the sale of a surplus East Oakland property at 8215 MacArthur Blvd. to Black Cultural Zone Community Development Corporation for a nominal $10, framed as an affordable-housing and community-wealth-building transfer. Deed restrictions, financing plan, unit count, affordability mix, and delivery timeline remain to be documented.",
+    whyItMatters:
+      "Public-property transfers at nominal consideration are a durable tool for community-controlled housing, but the public benefit depends on binding deed restrictions, enforceable affordability terms, capital stack feasibility, and delivery. Without those, a $10 sale can become a long-dormant parcel rather than housing.",
+    watch:
+      "Executed grant deed and deed restrictions, purchase-and-sale conditions, term of affordability, unit mix by AMI, financing sources (LIHTC, HCD, Alameda County A1, city funds), construction and occupancy timeline, community-benefit agreement, and reversion or clawback provisions.",
+    geography: "East Oakland · Alameda County",
+    sourceClass: "Local nonprofit journalism · county surplus-property records required",
+    publishedAt: "2026-07-15",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://localnewsmatters.org/2026/07/15/alameda-county-supervisors-approve-sale-of-east-oakland-property-for-affordable-housing/",
+  },
+  {
+    id: "BE-2026-07-19-020",
+    rank: 20,
+    status: "WATCH",
+    title: "Concord Valley Motel conversion advances: 12 supportive units for at least ten years, then 13 multifamily units",
+    summary:
+      "The Concord Planning Commission is considering conversion of the Valley Motel into permanent supportive housing. As reported, the project would operate as 12 supportive-housing units for a minimum of ten years and then convert to 13 multifamily units. Operator identity, service model, staffing, funding stack, and affordability terms after year ten require primary-record verification.",
+    whyItMatters:
+      "Motel conversions have become a core Bay Area strategy, but their durability depends on operator capacity, funded services, enforceable affordability covenants past the initial term, and honest accounting of per-unit cost escalation and fee waivers. The ten-year supportive-housing horizon and subsequent multifamily conversion make the year-ten transition a key accountability moment.",
+    watch:
+      "Planning Commission staff report and approved entitlements, operator agreement and service scope, capital funding sources and per-unit costs, entitlement and impact-fee waivers, occupancy and length-of-stay metrics, retention and exit outcomes, and the year-ten conversion terms and tenant protections.",
+    geography: "Concord · Contra Costa County",
+    sourceClass: "Local journalism · planning and operating records required",
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://contracosta.news/2026/07/13/valley-motel-conversion-into-homeless-housing-heads-to-concord-planning-commission/",
+  },
+  {
+    id: "BE-2026-07-19-019",
+    rank: 19,
+    status: "WATCH",
+    title: "Antioch weighs Homekey+ decision as residents describe City Hall and railroad-track displacement cycle",
+    summary:
+      "Members of Antioch's unhoused community urged the City Council to approve a pending Homekey+ housing project after recent clearances at City Hall and along nearby railroad rights-of-way. Reporting describes short-notice clearings, personal-property loss, limited shelter offers, and reappearance of encampments in adjacent locations.",
+    whyItMatters:
+      "The Homekey+ decision is the concrete accountability moment for whether Antioch converts a rolling displacement cycle into a durable placement pipeline. Evidence must separate what the city announces from what people who were displaced actually receive: notice, storage, shelter offers accepted, and housing placements.",
+    watch:
+      "Council vote and staff report on the Homekey+ application, HCD award status, notice and property-handling logs for City Hall and railroad clearances, shelter and outreach records, subsequent encampment locations, and post-project occupancy and retention metrics.",
+    geography: "Antioch · Contra Costa County",
+    sourceClass: "Local broadcast journalism · city and HCD records required",
+    publishedAt: "2026-07-02",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl: "https://www.nbcbayarea.com/news/local/unhoused-urge-antioch-housing-project/4108274/",
+  },
+  {
+    id: "BE-2026-07-19-018",
+    rank: 18,
+    status: "NEW",
+    title: "Antioch use-of-force incident during encampment clearing prompts body-camera and review questions",
+    summary:
+      "Broadcast reporting includes video of an Antioch police officer striking an unhoused woman during an encampment-related interaction; the department states the officer was bitten before the strike. The account, the video, and the departmental record are not yet reconciled in a public review record.",
+    whyItMatters:
+      "Encampment enforcement can escalate into use-of-force events whose review determines both individual accountability and the operating rules for future clearings. The evidence question is not who tells the more sympathetic story but what the body-worn camera, arrest paperwork, medical records, and independent review actually establish about notice, force options considered, and mental-health response availability.",
+    watch:
+      "Full body-worn camera footage release, arrest and booking records, Antioch Police Department use-of-force review and any independent oversight review, prosecutor charging decisions, civil claims, encampment clearance notice and property protocols, and mental-health response availability at the time of the incident.",
+    geography: "Antioch · Contra Costa County",
+    sourceClass: "Local broadcast journalism · police and oversight records required",
+    publishedAt: "2026-07-07",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl: "https://www.nbcbayarea.com/news/local/antioch-cop-punches-unhoused-woman/4110372/",
+  },
+  {
+    id: "BE-2026-07-19-017",
+    rank: 17,
+    status: "IMPLEMENTATION",
+    title: "Covenant House California expands Oakland youth capacity from 40 to 60 beds",
+    summary:
+      "Covenant House California opened 20 additional youth-housing beds at its Oakland site, expanding capacity from 40 to 60 for people ages 18–24. Program reporting emphasizes youth-specific case management; independent occupancy, length-of-stay, and exit-to-permanent-housing outcomes are the accountability evidence.",
+    whyItMatters:
+      "Transitional-age youth are chronically undercounted in PIT counts and underserved in mainstream shelter systems. Additional beds matter only if they are actually filled, retained, and paired with placements into permanent housing — and if LGBTQ+ youth, who are overrepresented in youth homelessness, experience safe and equitable outcomes on-site.",
+    watch:
+      "Nightly occupancy and utilization, average length of stay, exits to permanent housing versus returns to homelessness, youth-specific funding share (federal RHY, HHAP youth set-aside, county general fund), LGBTQ+ safety and outcome metrics, and staffing ratios.",
+    geography: "Oakland · Alameda County",
+    sourceClass: "LGBTQ+ community journalism · provider and county youth-system records required",
+    publishedAt: "2026-07-08",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://www.ebar.com/story/168105/News/Amid%20youth%20homelessness%20crisis%2C%20Covenant%20House%20California%20in%20Oakland%20opens%2020%20new%20beds",
+  },
+  {
+    id: "BE-2026-07-19-016",
+    rank: 16,
+    status: "WATCH",
+    title: "Berkeley budget cuts affect a mental-health crisis team and a homeless shelter",
+    summary:
+      "Local reporting states that Berkeley's adopted budget reduces two safety-net programs: a mental-health crisis response team and a homeless shelter. Specific dollar amounts, program end dates, and replacement capacity are not established in the headline reporting and require verification against the adopted budget and departmental records.",
+    whyItMatters:
+      "Crisis response and shelter capacity are load-bearing pieces of the visible homelessness system. Cutting them without documented replacement capacity typically shifts costs onto police response, hospital emergency departments, and street conditions, rather than reducing need.",
+    watch:
+      "Adopted FY2026-27 Berkeley budget line items, program end dates and staffing reductions, replacement capacity (alternative crisis responders, county behavioral-health capacity), estimated calls diverted or unserved, shelter-bed loss and any offsetting bed additions, and any council reconsideration.",
+    geography: "Berkeley · Alameda County",
+    sourceClass: "Local journalism · adopted-budget and departmental records required",
+    publishedAt: "2026-07-06",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSzBCNE1fUldoSGxYMkxCMHlQcWJaZi1ZVjhMV0NMc3BORFdUNXQ2LV9LNW91Y3dSR3JIcnNpbHB1QWMzTlc3TWhlRzJQZXMyRzJudFpWMGFISzdRZ1FqdUFSamZxYlh3ZE1FZk5yOHlHaS02ZDR5V1NpUlpQczc2ZlVLQXJZV0pKLTNuLVJ3NlNaVmN0UXc?oc=5",
+  },
+
     id: "BE-2026-07-18-015",
     rank: 15,
     status: "WATCH",
