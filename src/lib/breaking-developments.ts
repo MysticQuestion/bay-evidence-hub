@@ -162,8 +162,9 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     sourceUrl:
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSzBCNE1fUldoSGxYMkxCMHlQcWJaZi1ZVjhMV0NMc3BORFdUNXQ2LV9LNW91Y3dSR3JIcnNpbHB1QWMzTlc3TWhlRzJQZXMyRzJudFpWMGFISzdRZ1FqdUFSamZxYlh3ZE1FZk5yOHlHaS02ZDR5V1NpUlpQczc2ZlVLQXJZV0pKLTNuLVJ3NlNaVmN0UXc?oc=5",
   },
-
+  {
     id: "BE-2026-07-18-015",
+
     rank: 15,
     status: "WATCH",
     title: "Half Moon Bay sets rezoning hearing and short compliance timeline after state housing lawsuit",
