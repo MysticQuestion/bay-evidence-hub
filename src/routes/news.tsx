@@ -28,8 +28,9 @@ export const Route = createFileRoute("/news")({
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { rel: "canonical", href: "/news" } as never,
     ],
+    links: [{ rel: "canonical", href: "/news" }],
+
   }),
   component: NewsArchivePage,
 });
