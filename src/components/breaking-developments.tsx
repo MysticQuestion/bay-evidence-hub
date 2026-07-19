@@ -97,7 +97,7 @@ export function BreakingDevelopments() {
         <div className="flex items-center gap-3 border-b border-white/25 py-3">
           <span className="be-live-dot h-2.5 w-2.5 rounded-full bg-[#d84d3f]" aria-hidden="true" />
           <div className="font-mono text-[11px] font-bold uppercase tracking-[0.19em]">Live Evidence Desk</div>
-          <div className="ml-auto font-mono text-[10px] uppercase tracking-[0.14em] text-white/60">Updated July 10, 2026 · Pacific</div>
+          <div className="ml-auto font-mono text-[10px] uppercase tracking-[0.14em] text-white/60">Updated {formatUpdatedAt(latestUpdatedAt)} · Pacific</div>
         </div>
 
         <div className="be-ticker overflow-hidden border-b border-white/25 py-3" aria-label="Breaking development headlines">
