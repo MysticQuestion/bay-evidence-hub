@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { GlobalSearch } from "@/components/global-search";
+import { SocialMonitor } from "@/components/social-monitor";
 
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
 
@@ -145,7 +146,7 @@ export function SiteFooter() {
           </p>
         </div>
 
-        <div className="grid gap-10 py-10 md:grid-cols-2 xl:grid-cols-4">
+        <div className="grid gap-8 py-10 md:grid-cols-2 xl:grid-cols-5">
           <div>
             <div className="mb-3 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">
               About
@@ -240,6 +241,8 @@ export function SiteFooter() {
               ))}
             </ul>
           </div>
+
+          <SocialMonitor />
         </div>
 
         <div className="flex flex-col items-center gap-3 border-t border-[rgb(250_247_239_/_0.22)] pt-8 pb-4">
