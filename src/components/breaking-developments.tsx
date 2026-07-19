@@ -258,3 +258,16 @@ function formatDate(value: string) {
     timeZone: "America/Los_Angeles",
   }).format(new Date(`${value}T12:00:00-07:00`));
 }
+
+function formatUpdatedAt(value: string) {
+  if (!value) return "—";
+  const d = new Date(value);
+  if (Number.isNaN(d.getTime())) return value;
+  return new Intl.DateTimeFormat("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "America/Los_Angeles",
+  }).format(d);
+}
+
