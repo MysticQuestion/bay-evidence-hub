@@ -50,9 +50,11 @@ export function BreakingDevelopments() {
     () => [...BREAKING_DEVELOPMENTS].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)),
     [],
   );
+  const latestUpdatedAt = allItems[0]?.updatedAt ?? "";
   const [activeId, setActiveId] = useState(allItems[0]?.id ?? "");
   const [sortOrder, setSortOrder] = useState<SortOrder>("newest");
   const [county, setCounty] = useState<string>("all");
+
 
   const listItems = useMemo(() => {
     const filtered = allItems.filter((i) => matchesCounty(i, county));
