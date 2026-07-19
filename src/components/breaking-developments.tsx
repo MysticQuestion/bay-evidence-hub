@@ -55,7 +55,6 @@ export function BreakingDevelopments() {
   const [sortOrder, setSortOrder] = useState<SortOrder>("newest");
   const [county, setCounty] = useState<string>("all");
 
-
   const listItems = useMemo(() => {
     const filtered = allItems.filter((i) => matchesCounty(i, county));
     return filtered.sort((a, b) =>
@@ -118,7 +117,7 @@ export function BreakingDevelopments() {
         </div>
 
         <div className="grid gap-0 lg:grid-cols-[minmax(0,1.45fr)_minmax(320px,.55fr)]">
-          <article className="border-white/20 py-7 pr-0 lg:border-r lg:pr-8">
+          <article className="border-white/20 py-5 pr-0 lg:border-r lg:pr-8">
             <div className="flex flex-wrap items-center gap-2 font-mono text-[10px] uppercase tracking-[0.14em] text-white/55">
               <span className="border border-white/35 px-2 py-1 text-[#f0b35a]">{STATUS_LABELS[active.status]}</span>
               <span>{active.geography}</span>
@@ -126,12 +125,12 @@ export function BreakingDevelopments() {
               <span>{active.id}</span>
             </div>
 
-            <h2 id="breaking-developments-title" className="mt-5 max-w-4xl font-serif text-3xl leading-[1.05] md:text-5xl">
+            <h2 id="breaking-developments-title" className="mt-4 max-w-4xl font-serif text-3xl leading-[1.05] md:text-4xl">
               {active.title}
             </h2>
-            <p className="mt-5 max-w-4xl font-serif text-lg leading-relaxed text-white/78">{active.summary}</p>
+            <p className="mt-3 max-w-4xl font-serif text-base leading-relaxed text-white/78">{active.summary}</p>
 
-            <div className="mt-7 grid gap-5 border-t border-white/25 pt-5 md:grid-cols-2">
+            <div className="mt-5 grid gap-4 border-t border-white/25 pt-4 md:grid-cols-2">
               <div>
                 <div className="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-[#f0b35a]">Why it matters</div>
                 <p className="mt-2 text-sm leading-relaxed text-white/72">{active.whyItMatters}</p>
@@ -142,7 +141,7 @@ export function BreakingDevelopments() {
               </div>
             </div>
 
-            <div className="mt-6 flex flex-wrap items-center gap-3 font-mono text-[10px] uppercase tracking-[0.12em] text-white/50">
+            <div className="mt-4 flex flex-wrap items-center gap-3 font-mono text-[10px] uppercase tracking-[0.12em] text-white/50">
               <span>{active.sourceClass}</span>
               <span>·</span>
               <span>Published {formatDate(active.publishedAt)}</span>
@@ -154,7 +153,7 @@ export function BreakingDevelopments() {
             </div>
           </article>
 
-          <aside className="flex min-h-0 flex-col py-7 lg:pl-8" aria-label="Top developments">
+          <aside className="py-5 lg:pl-8" aria-label="Top developments">
             <div className="flex flex-wrap items-center gap-2">
               <div className="font-mono text-[10px] font-bold uppercase tracking-[0.17em] text-white/55">Top developments</div>
               <Link
@@ -163,7 +162,6 @@ export function BreakingDevelopments() {
               >
                 News archive ↗
               </Link>
-
             </div>
 
             <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -191,7 +189,7 @@ export function BreakingDevelopments() {
               </select>
             </div>
 
-            <div className="mt-3 min-h-0 flex-1 overflow-y-auto divide-y divide-white/20 border-y border-white/20 pr-2">
+            <div className="mt-3 h-[23.75rem] overflow-y-auto overscroll-contain divide-y divide-white/20 border-y border-white/20 pr-2 [scrollbar-gutter:stable]">
               {listItems.length === 0 ? (
                 <div className="py-6 font-mono text-[11px] uppercase tracking-[0.12em] text-white/50">
                   No developments for this county.
@@ -231,15 +229,15 @@ function DevelopmentButton({
       onClick={() => onSelect(item.id)}
       aria-pressed={active}
       title={item.summary}
-      className={`group relative grid w-full grid-cols-[2rem_1fr] gap-3 py-4 text-left transition ${active ? "text-white" : "text-white/62 hover:text-white"}`}
+      className={`group relative grid h-[4.75rem] w-full grid-cols-[2rem_1fr] gap-3 overflow-hidden py-2.5 text-left transition ${active ? "text-white" : "text-white/62 hover:text-white"}`}
     >
       <span className={`font-mono text-xs ${active ? "text-[#f0b35a]" : "text-white/35"}`}>{String(item.rank).padStart(2, "0")}</span>
-      <span className="min-w-0">
-        <span className="block font-serif text-base leading-snug">{item.title}</span>
-        <span className="mt-1 hidden line-clamp-2 text-xs leading-snug text-white/55 group-hover:block group-focus-visible:block">
+      <span className="flex min-w-0 flex-col justify-center">
+        <span className="line-clamp-2 font-serif text-sm leading-snug">{item.title}</span>
+        <span className="mt-1 hidden truncate text-[11px] leading-snug text-white/55 group-hover:block group-focus-visible:block">
           {item.summary}
         </span>
-        <span className="mt-1.5 flex flex-wrap items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.12em]">
+        <span className="mt-1 flex flex-wrap items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.12em] group-hover:hidden group-focus-visible:hidden">
           <span className={`border px-1.5 py-0.5 ${tier === "A" ? "border-[#f0b35a] text-[#f0b35a]" : tier === "B" ? "border-white/50 text-white/75" : "border-white/25 text-white/55"}`}>
             Tier {tier}
           </span>
@@ -270,4 +268,3 @@ function formatUpdatedAt(value: string) {
     timeZone: "America/Los_Angeles",
   }).format(d);
 }
-
