@@ -1,7 +1,197 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-18T14:08:01.773Z",
+  "updatedAt": "2026-07-19T14:11:08.781Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-517a3c3f2458aa20",
+      "dedupeKey": "doi:10.1007/s11270-026-09767-9",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Ecological and Human Health Risk Assessment of Supratidal Sediments Affected by Legacy Lead Smelting (San Antonio Bay, Argentina)",
+      "authors": [
+        "Leonardo E. Scherger",
+        "Francisco J. Martín‑Peinado",
+        "Annika Parviainen",
+        "Carina V. Luengo",
+        "Claudio Lexow",
+        "Marcelo J. Avena"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s11270-026-09767-9",
+      "canonicalUrl": "https://doi.org/10.1007/s11270-026-09767-9",
+      "publicationDate": "2026-07-18",
+      "retrievalDate": "2026-07-19T14:11:08.781Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1c95c67b6fa49401",
+      "dedupeKey": "doi:10.63313/ijsseh.9055",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "From Learning Outcomes to Assessment Evidence: Designing a Problem-Based Course on the Guangdong–Hong Kong–Macao Greater Bay Area Economy",
+      "authors": [
+        "Jiancong Liang"
+      ],
+      "publisher": "Erytis Publishing Limited",
+      "doi": "10.63313/ijsseh.9055",
+      "canonicalUrl": "https://doi.org/10.63313/ijsseh.9055",
+      "publicationDate": "2026-07-20",
+      "retrievalDate": "2026-07-19T14:11:08.781Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3bbc6780c45e66a2",
+      "dedupeKey": "doi:10.1186/s12955-026-02588-8",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Empowerment and quality of life through cancer prevention in people experiencing homelessness: evaluating the Health Navigator Model",
+      "authors": [
+        "Tobias Fragner",
+        "Tamara Alhambra-Borrás",
+        "Ascensión Doñate-Martínez",
+        "Vicent Blanes-Selva",
+        "Juan M. García-Gómez",
+        "Julia Gawronska",
+        "Maria Moudatsou",
+        "Ioanna Tabaki",
+        "Katerina Belogianni",
+        "Pania Karnaki",
+        "Miguel Rico Varadé",
+        "Rosa Gómez Trenado",
+        "Jaime Barrio-Cortes",
+        "Lee Smith",
+        "Alejandro Gil-Salmeron",
+        "Igor Grabovac"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12955-026-02588-8",
+      "canonicalUrl": "https://doi.org/10.1186/s12955-026-02588-8",
+      "publicationDate": "2026-07-19",
+      "retrievalDate": "2026-07-19T14:11:08.781Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-bc7fda02f4fdbd7d",
+      "dedupeKey": "doi:10.1186/s12889-026-28643-z",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "The association between cold weather and mortality among populations ever and never experiencing homelessness in British Columbia, Canada",
+      "authors": [
+        "Jiayun Yao",
+        "Silvina Mema",
+        "Sarah B. Henderson"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12889-026-28643-z",
+      "canonicalUrl": "https://doi.org/10.1186/s12889-026-28643-z",
+      "publicationDate": "2026-07-18",
+      "retrievalDate": "2026-07-19T14:11:08.781Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-1a5f164db797ea09",
       "dedupeKey": "doi:10.24148/wp2026-13",
