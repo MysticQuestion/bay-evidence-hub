@@ -42,7 +42,9 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/latest-intake", changefreq: "daily", priority: "0.7" },
   { path: "/library", changefreq: "weekly", priority: "0.8" },
   { path: "/methodology", changefreq: "monthly", priority: "0.6" },
+  { path: "/news", changefreq: "daily", priority: "0.8" },
   { path: "/oak-311", changefreq: "monthly", priority: "0.5" },
+
   { path: "/programs", changefreq: "monthly", priority: "0.7" },
   { path: "/publishers", changefreq: "monthly", priority: "0.6" },
   { path: "/questions", changefreq: "monthly", priority: "0.6" },

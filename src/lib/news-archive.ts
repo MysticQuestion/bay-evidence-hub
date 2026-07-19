@@ -1,0 +1,300 @@
+export type NewsArticleType = "reporting" | "analysis" | "commentary" | "documentary";
+
+export type NewsArchiveItem = {
+  id: string;
+  publishedAt: string; // YYYY-MM-DD
+  title: string;
+  publisher: string;
+  geography: string;
+  county: string; // Bay Area county or "California" / "Regional"
+  topic: string;
+  articleType: NewsArticleType;
+  sourceUrl: string;
+  intakeSource: "IFTTT · Google News RSS";
+  editorNote?: string;
+};
+
+/**
+ * News Archive
+ * -----------------------------------------------------------------
+ * Automated intake from an IFTTT → Google News RSS pipeline into the
+ * "Bay Evidence News Intake" sheet, then filtered by a human editor for
+ * regional relevance and obvious false positives (Oakland County MI,
+ * Richmond Hill ON, hazmat shelter-in-place, Concord NH, and duplicate
+ * CBS Antioch City Hall camp posts). Inclusion here is a relevance
+ * signal, not an endorsement of the underlying reporting.
+ */
+export const NEWS_ARCHIVE: NewsArchiveItem[] = [
+  // ---------- JUNE 2026 ----------
+  {
+    id: "NA-2026-06-22-001",
+    publishedAt: "2026-06-22",
+    title: "‘Wood Street’ doc follows Oakland homeless community as sweep looms",
+    publisher: "The Oaklandside",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Encampment · Documentary",
+    articleType: "documentary",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb1pPLU96NVl4UjYwNXdjY0JRRFpHYkFMeUxTeHVWaGx6Sl9GQ1M4NXJlRXQ2V0FqNkY0ekZZQnhOQ2tweW9iUng0V0xTYnp3dmdJX3JTWVVxNm5RaW0waW9FUWhzdFotcEpwa3gxcjlwUVNQa1RaNVdCM21rUWRncnJBR21kY0M3aERXRWNKRU5xY005VEE?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-06-23-002",
+    publishedAt: "2026-06-23",
+    title: "More Drug Arrests At Concord Coalition To End Homelessness Apartment Building: Concord Police Log",
+    publisher: "Patch",
+    geography: "Concord · Contra Costa County",
+    county: "Contra Costa",
+    topic: "Supportive housing · Enforcement",
+    articleType: "reporting",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0hKMjY5dTBFU3EybTRXUkltTHdtQ0pYcHNBY2xHT1dfbXpYZi1PRUFXNjg1MjhfNWVycFFjajgxREYtUm9TRUlFbXlodmdJMUd2WVR6OFZLVFlfV3NfLXBBd3BtUk5nY0oxdDlUd3VjazZ0c1dVeks1RWhheGZJdFBabkE3WnRvZVdlY1BpUG0tUTJnNnpybUwta09rd0xLdHJOOUs2YVVqcGxlSmoxbzVTb2c?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-06-24-003",
+    publishedAt: "2026-06-24",
+    title: "Antioch City Council Punts HomeKey+ Decision, Schedule Study Session",
+    publisher: "Contra Costa News",
+    geography: "Antioch · Contra Costa County",
+    county: "Contra Costa",
+    topic: "Homekey+ · City council",
+    articleType: "reporting",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWFHbTRhcXZabjNuWWJYZzBVMnJYemltdlYwRmxFaVh4a2N2X182Y0ZObTNsZWtDWkFWNlc4eFlRaDQtQU95aVJUZmkwdVNIN1Y5VUhDTFdVVUhFb0I1Y3FXTXZzOW5GRXNhcV9wWERfTDZiTm1vSkxqaklDMzlTNDRHQ2h1T3BRN3pfY0liYnpEOE8tMmNkeHNsbXNpVmRqUjZGdnln?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-06-25-004",
+    publishedAt: "2026-06-25",
+    title: "New dog park opens in South Berkeley at site of former ‘Here There’ encampment",
+    publisher: "Berkeleyside",
+    geography: "Berkeley · Alameda County",
+    county: "Alameda",
+    topic: "Post-encampment site use",
+    articleType: "reporting",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGoyaWNlMjdEOVNoRk13UHFzTW1NVkNPZmhtSTBTV1ZNWnNZRlBYb2dtVnppR0hMTnBDT0I2NjJmU1lsdHZJVzBKOHB5Vm9TUVF6QVg3SXo3SkxGS3pkQnVtS1VqMzlkSk1kbUw0WDNqeGN2bUlvWEpmdFVBZVVkQV9zY1hNbEFnOGVGOHBaQUdpa2xGNUlrenlJX2lwRjNFOThlSnlla01qOFk5Vm42NzR3cldjLTg?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-06-25-005",
+    publishedAt: "2026-06-25",
+    title: "Concord makes concessions to push motel-to-homeless housing project ahead",
+    publisher: "The Mercury News",
+    geography: "Concord · Contra Costa County",
+    county: "Contra Costa",
+    topic: "Motel conversion · Supportive housing",
+    articleType: "reporting",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNkhyWmZvaVhxUm9oRGdzQzlIbWZtcWUtWWVMc0xpUDVwNHAyUTFQVW9HejBselMydFNDcDNOVTNXaEp3dV9FajVNb3VaR3UxVXNpMU16WWw5WVRPVEluTEdxbHBBQXc2QzhvWjZKNmEzVkxtTTdnb0FDZDdTLXVYU2duQdIBiAFBVV95cUxQR3RxdFFFZDRlTUw3V2s3eW5aWW14d2FvSEJyakJKeGtQTkVvcWtMZkVCSFpBV0N3ZnIzOVVFdXdBTnV0VVZQVUp4dkJJTU80SUdVTjhLZmR2c0xsRDVOWlctRWpiQWlldXZrcWstQ2RGeU9paDBycGJSYTBuVTFKNVZIU1piODI2?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-06-29-006",
+    publishedAt: "2026-06-29",
+    title: "Antioch to decide on Homekey grant in July in effort to help city’s homeless",
+    publisher: "The Mercury News",
+    geography: "Antioch · Contra Costa County",
+    county: "Contra Costa",
+    topic: "Homekey+ · Funding decision",
+    articleType: "reporting",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMC1zZTRoUzJPWjJqQkFYTEp2alhsN0UzSU04anYxZjY0TXJQS1NCWUV4Nzhwb3BMZ21HS1RwQi1Hc1VGM1FRaFlHMFdLYVJFaUpLTnFpZk1yRjZKVlBmbmd2WnpZaEotZ1RMSlh5MlNMZTRxRzZyNmpwX3gyMTc0amk2YVUxSDUxam5vWlNnNkFiS1JCRmk3THRSZWJXNE1YZnI0N1hLb3pjdDlZMjhZNVNVNU5ZZ9IBuwFBVV95cUxQaWxRc1VBdTAyTjNZQlJPTzd1Q1M2cDQwdHpfYk02cnNPOWJ4WE1ORzJyd3NEOUZqYng2QlhEbXo4M2dSU1k3aFNqWlZ5MTBtak5xZkUxdzkyNTFMaXpkNERpT0N5WDZZR25LRzFpUHVBUW9RZ1A2dURKcmdSbmw1Vl9UTmdMSE5EX2diTFdLYk9ReFJYOTh2WXRCODVmTzFrNDBiOXJueVdOT2F0alhlUUFmM0xueEhhY2dB?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+
+  // ---------- JULY 2026 ----------
+  {
+    id: "NA-2026-07-02-007",
+    publishedAt: "2026-07-02",
+    title: "Antioch clears out homeless camp at City Hall ahead of July 4th festivities",
+    publisher: "CBS News",
+    geography: "Antioch · Contra Costa County",
+    county: "Contra Costa",
+    topic: "Encampment clearing · City Hall",
+    articleType: "reporting",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTlieWxSakpWNWE4b3R4b2VmM3c2TUE1TEs2a2R4R2tkYk1NejJMVEtmWUNTZzZqcU41aV82UnVYTGpKQ1hESUwtWlJ5ZHNZbUZBenpKVjIwM1YxaXJ3eEgtbnEyc0NPTjFKS25uX1dHNk5heDU1X2w4eFF3b05BdmR2dkF6dFhGcUp1di16SEs0QW9iNkpiOUtWRXo2TDJoaEdIbG1JVjdmVU8zdUY0b3gxZjlRTXBRRFMw?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Retained one CBS City Hall clearance item; duplicate CBS variants covering the same event were dropped in intake review.",
+  },
+  {
+    id: "NA-2026-07-02-008",
+    publishedAt: "2026-07-02",
+    title: "Members of unhoused community urge Antioch to approve housing project",
+    publisher: "NBC Bay Area",
+    geography: "Antioch · Contra Costa County",
+    county: "Contra Costa",
+    topic: "Homekey+ · Community input",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.nbcbayarea.com/news/local/unhoused-urge-antioch-housing-project/4108274/",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-07-06-009",
+    publishedAt: "2026-07-06",
+    title: "Berkeley slashes 2 safety net programs — a mental health crisis team and a homeless shelter",
+    publisher: "Berkeleyside",
+    geography: "Berkeley · Alameda County",
+    county: "Alameda",
+    topic: "Budget · Behavioral health · Shelter",
+    articleType: "reporting",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSzBCNE1fUldoSGxYMkxCMHlQcWJaZi1ZVjhMV0NMc3BORFdUNXQ2LV9LNW91Y3dSR3JIcnNpbHB1QWMzTlc3TWhlRzJQZXMyRzJudFpWMGFISzdRZ1FqdUFSamZxYlh3ZE1FZk5yOHlHaS02ZDR5V1NpUlpQczc2ZlVLQXJZV0pKLTNuLVJ3NlNaVmN0UXc?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-07-07-010",
+    publishedAt: "2026-07-07",
+    title: "Video shows Antioch cop punch unhoused woman after being bitten",
+    publisher: "NBC Bay Area",
+    geography: "Antioch · Contra Costa County",
+    county: "Contra Costa",
+    topic: "Use of force · Encampment clearing",
+    articleType: "reporting",
+    sourceUrl: "https://www.nbcbayarea.com/news/local/antioch-cop-punches-unhoused-woman/4110372/",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-07-08-011",
+    publishedAt: "2026-07-08",
+    title: "Amid youth homelessness crisis, Covenant House California in Oakland opens 20 new beds",
+    publisher: "Bay Area Reporter",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Youth housing · Capacity expansion",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.ebar.com/story/168105/News/Amid%20youth%20homelessness%20crisis%2C%20Covenant%20House%20California%20in%20Oakland%20opens%2020%20new%20beds",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-07-09-012",
+    publishedAt: "2026-07-09",
+    title: "What Berkeley’s Homeless Encampment Lawsuit Means for Cities and Unhoused Residents",
+    publisher: "FindLaw",
+    geography: "Berkeley · Alameda County",
+    county: "Alameda",
+    topic: "Litigation · Encampment policy",
+    articleType: "analysis",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcWllWFpFT201M3FxWFhSdk0yQ043TVRCYXZtbHlHNGR1MlBocF9STERWQlhESlZ0dU5pT0VTRDZvZFVUNXRMU3pfQ3VUdklTck9LSHdjOUxWODNoX0dRbHFyamdHUm9fU1JlMWZtNlBRNXBNdkxpeGNGbS1ub1ZfSV9henFBNzZzV1FaeFRaVkg5VnlWNVBxeWp6LUNPQXpjVEpvclhXeE1IN3RKZEpmMHctRU85UDUxRERqMENKcjVXR2plNmxyN3A5bw?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-07-13-013",
+    publishedAt: "2026-07-13",
+    title: "Berkeley zoning board approves Shattuck mixed-use development, debates waiving affordable housing requirement",
+    publisher: "Daily Cal",
+    geography: "Berkeley · Alameda County",
+    county: "Alameda",
+    topic: "Zoning · Affordable housing requirement",
+    articleType: "reporting",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPQzEyU3ZpLV90aF9iOEdlbDFWNm14Vi1HZzJRZV9OLTIwMXNRVG9Da3VOWlBFR1UtbzZHMGZBTnJJbHgwQnZicnJ5Y2xDUHVGNlV0eDhIRGl4Y2VaV0lGRnZnVnBNME8yZWVtd19qSzE4NW1zMnR0Y0hBcEZjZmV0UlV5WjZ1UzM2ZkF6cEQzQ2UzNEdBOUJqOXFKSlJCSVBDOVNlSmdmOTV6azd3T1dOakhmRXhkZ3VLaXlZYjVBWkNKWDFRTHRHNXRqOEU0Ukh0dHo5V210d05lUEEydHlGZndkMENaYUNwQXFYRTZ5Z05uWE90U0k4dEQ1bVVYWlJWWnRHeGRoMTRCaURxaWhLTkpJR1hhUjE3aHdmOFVBYkh4WXJqX25oLQ?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-07-13-014",
+    publishedAt: "2026-07-13",
+    title: "Valley Motel Conversion into Homeless Housing Heads to Concord Planning Commission",
+    publisher: "Contra Costa News",
+    geography: "Concord · Contra Costa County",
+    county: "Contra Costa",
+    topic: "Motel conversion · Planning commission",
+    articleType: "reporting",
+    sourceUrl:
+      "https://contracosta.news/2026/07/13/valley-motel-conversion-into-homeless-housing-heads-to-concord-planning-commission/",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-07-14-015",
+    publishedAt: "2026-07-14",
+    title: "Newsom signs affordable housing bill in Oakland",
+    publisher: "NBC Bay Area",
+    geography: "California · Oakland",
+    county: "California",
+    topic: "State law · Affordable housing finance",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.nbcbayarea.com/news/local/newsom-affordable-housing-bill-oakland/4113424/",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-07-15-016",
+    publishedAt: "2026-07-15",
+    title: "Alameda County supervisors approve sale of East Oakland property for affordable housing",
+    publisher: "Local News Matters",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Public property transfer · Affordable housing",
+    articleType: "reporting",
+    sourceUrl:
+      "https://localnewsmatters.org/2026/07/15/alameda-county-supervisors-approve-sale-of-east-oakland-property-for-affordable-housing/",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-07-16-017",
+    publishedAt: "2026-07-16",
+    title: "In Oakland, one nonprofit looks beyond the dog days",
+    publisher: "KALW",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Nonprofit response",
+    articleType: "reporting",
+    sourceUrl: "https://www.kalw.org/2026-07-16/in-oakland-one-nonprofit-looks-beyond-the-dog-days",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-07-16-018",
+    publishedAt: "2026-07-16",
+    title: "Encampments cover sidewalks in East Oakland, leaving school kids to walk in the street",
+    publisher: "KTVU",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Sidewalks · School access · Safety",
+    articleType: "reporting",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQkl0eHZSa0xMT3hMM21WbWV4VUMyQWZrX25BUk1PYWRWREl2SkRweWowUHM3Nms1cVdHcFE2eHJzY1NSVG0walB5Qjl3MFpvM3cySUwzUjdQdTMtcDExaENFZVRTMEEwekHSAW9BVV95cUxPZ0VKVVpZZGhTS0pWOUgwRk1saVlfTFpWQV9Vc0xnek9NX05XYTJsazE4ZTVSWHltWDItZXFfWmdTT0dqalI3T1QySkJIRjlZc0FUcUxDWFJpOHgwVm5XTnJIRE42S2g4Q3QyV3hhREU?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+  {
+    id: "NA-2026-07-17-019",
+    publishedAt: "2026-07-17",
+    title: "Student contempt exacerbates Berkeley’s lack of support for unhoused people",
+    publisher: "Daily Cal",
+    geography: "Berkeley · Alameda County",
+    county: "Alameda",
+    topic: "Campus attitudes · Commentary",
+    articleType: "commentary",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdE9qRjYyUHhGMmU3RlBWMzdnSndlY2Q0dHlSOVZXeTF4alV2d1hlMVNFMTNTcFkzN3ZEc1NFblgxRWhWbGVVY3o3NGM4S3NKaXhEemJYTW5CcEU2TmVVNUNocVNwV1lTM2NYRjc3QVJzWjlmSUE3SHlsVUo2N1JwRXNidE04SkdDbmhxYWhra0dlaWxwN2FHSWNkcnNfWnpQb3Q1aDhOSUZmUkdlT0xKVlk4aVNWQWxCMHNYWm1xaUs4dzFZSkNJZm1VcUFLREcxMlRDWDZwR01YbzJNb1BLR0xNSEhzeHpvaDRtN2V4OEtBNnA1ak4xdTJvWDl2MTQ?oc=5",
+    intakeSource: "IFTTT · Google News RSS",
+  },
+];
+
+export const NEWS_ARCHIVE_COUNTIES = Array.from(
+  new Set(NEWS_ARCHIVE.map((item) => item.county)),
+).sort();
+
+export const NEWS_ARCHIVE_ARTICLE_TYPES: NewsArticleType[] = [
+  "reporting",
+  "analysis",
+  "commentary",
+  "documentary",
+];
+
+export function newsArchiveMonthKey(item: NewsArchiveItem): string {
+  return item.publishedAt.slice(0, 7); // YYYY-MM
+}
+
+export function formatNewsArchiveMonth(monthKey: string): string {
+  const [y, m] = monthKey.split("-").map(Number);
+  return new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric" }).format(
+    new Date(y, m - 1, 1),
+  );
+}

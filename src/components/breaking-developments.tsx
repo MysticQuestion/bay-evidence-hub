@@ -50,9 +50,11 @@ export function BreakingDevelopments() {
     () => [...BREAKING_DEVELOPMENTS].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)),
     [],
   );
+  const latestUpdatedAt = allItems[0]?.updatedAt ?? "";
   const [activeId, setActiveId] = useState(allItems[0]?.id ?? "");
   const [sortOrder, setSortOrder] = useState<SortOrder>("newest");
   const [county, setCounty] = useState<string>("all");
+
 
   const listItems = useMemo(() => {
     const filtered = allItems.filter((i) => matchesCounty(i, county));
@@ -95,7 +97,7 @@ export function BreakingDevelopments() {
         <div className="flex items-center gap-3 border-b border-white/25 py-3">
           <span className="be-live-dot h-2.5 w-2.5 rounded-full bg-[#d84d3f]" aria-hidden="true" />
           <div className="font-mono text-[11px] font-bold uppercase tracking-[0.19em]">Live Evidence Desk</div>
-          <div className="ml-auto font-mono text-[10px] uppercase tracking-[0.14em] text-white/60">Updated July 10, 2026 · Pacific</div>
+          <div className="ml-auto font-mono text-[10px] uppercase tracking-[0.14em] text-white/60">Updated {formatUpdatedAt(latestUpdatedAt)} · Pacific</div>
         </div>
 
         <div className="be-ticker overflow-hidden border-b border-white/25 py-3" aria-label="Breaking development headlines">
@@ -156,11 +158,12 @@ export function BreakingDevelopments() {
             <div className="flex flex-wrap items-center gap-2">
               <div className="font-mono text-[10px] font-bold uppercase tracking-[0.17em] text-white/55">Top developments</div>
               <Link
-                to="/timeline"
+                to="/news"
                 className="ml-auto font-mono text-[10px] uppercase tracking-[0.14em] text-white/70 underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
               >
-                View all ↗
+                News archive ↗
               </Link>
+
             </div>
 
             <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -255,3 +258,16 @@ function formatDate(value: string) {
     timeZone: "America/Los_Angeles",
   }).format(new Date(`${value}T12:00:00-07:00`));
 }
+
+function formatUpdatedAt(value: string) {
+  if (!value) return "—";
+  const d = new Date(value);
+  if (Number.isNaN(d.getTime())) return value;
+  return new Intl.DateTimeFormat("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "America/Los_Angeles",
+  }).format(d);
+}
+

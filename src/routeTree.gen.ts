@@ -29,6 +29,7 @@ import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as PeopleRouteImport } from './routes/people'
 import { Route as OrganizationsRouteImport } from './routes/organizations'
 import { Route as Oak311RouteImport } from './routes/oak-311'
+import { Route as NewsRouteImport } from './routes/news'
 import { Route as MethodologyRouteImport } from './routes/methodology'
 import { Route as LibraryRouteImport } from './routes/library'
 import { Route as LatestIntakeRouteImport } from './routes/latest-intake'
@@ -162,6 +163,11 @@ const OrganizationsRoute = OrganizationsRouteImport.update({
 const Oak311Route = Oak311RouteImport.update({
   id: '/oak-311',
   path: '/oak-311',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NewsRoute = NewsRouteImport.update({
+  id: '/news',
+  path: '/news',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MethodologyRoute = MethodologyRouteImport.update({
@@ -361,6 +367,7 @@ export interface FileRoutesByFullPath {
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
+  '/news': typeof NewsRoute
   '/oak-311': typeof Oak311Route
   '/organizations': typeof OrganizationsRoute
   '/people': typeof PeopleRoute
@@ -417,6 +424,7 @@ export interface FileRoutesByTo {
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
+  '/news': typeof NewsRoute
   '/oak-311': typeof Oak311Route
   '/organizations': typeof OrganizationsRoute
   '/people': typeof PeopleRoute
@@ -474,6 +482,7 @@ export interface FileRoutesById {
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
+  '/news': typeof NewsRoute
   '/oak-311': typeof Oak311Route
   '/organizations': typeof OrganizationsRoute
   '/people': typeof PeopleRoute
@@ -532,6 +541,7 @@ export interface FileRouteTypes {
     | '/latest-intake'
     | '/library'
     | '/methodology'
+    | '/news'
     | '/oak-311'
     | '/organizations'
     | '/people'
@@ -588,6 +598,7 @@ export interface FileRouteTypes {
     | '/latest-intake'
     | '/library'
     | '/methodology'
+    | '/news'
     | '/oak-311'
     | '/organizations'
     | '/people'
@@ -644,6 +655,7 @@ export interface FileRouteTypes {
     | '/latest-intake'
     | '/library'
     | '/methodology'
+    | '/news'
     | '/oak-311'
     | '/organizations'
     | '/people'
@@ -701,6 +713,7 @@ export interface RootRouteChildren {
   LatestIntakeRoute: typeof LatestIntakeRoute
   LibraryRoute: typeof LibraryRoute
   MethodologyRoute: typeof MethodologyRoute
+  NewsRoute: typeof NewsRoute
   Oak311Route: typeof Oak311Route
   OrganizationsRoute: typeof OrganizationsRoute
   PeopleRoute: typeof PeopleRoute
@@ -865,6 +878,13 @@ declare module '@tanstack/react-router' {
       path: '/oak-311'
       fullPath: '/oak-311'
       preLoaderRoute: typeof Oak311RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/news': {
+      id: '/news'
+      path: '/news'
+      fullPath: '/news'
+      preLoaderRoute: typeof NewsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/methodology': {
@@ -1189,6 +1209,7 @@ const rootRouteChildren: RootRouteChildren = {
   LatestIntakeRoute: LatestIntakeRoute,
   LibraryRoute: LibraryRoute,
   MethodologyRoute: MethodologyRoute,
+  NewsRoute: NewsRoute,
   Oak311Route: Oak311Route,
   OrganizationsRoute: OrganizationsRoute,
   PeopleRoute: PeopleRoute,
