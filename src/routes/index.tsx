@@ -210,7 +210,7 @@ function HomePage() {
           </article>
 
           <aside className="bg-[var(--stone-olive-soft)]">
-            <img src={HOME_IMAGES.bay.src} alt={HOME_IMAGES.bay.alt} className="mb-6 aspect-[16/9] w-full object-cover grayscale-[18%]" loading="lazy" />
+            <EditorialImage image={EDITORIAL_IMAGES.bay} ratio="wide" className="mb-6" />
             <div className="stone-category-label">Four major explanations</div>
             <ol className="mt-4 divide-y divide-[var(--stone-rule)] border-y border-[var(--stone-rule)]">
               {[
