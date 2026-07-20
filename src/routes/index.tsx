@@ -130,12 +130,12 @@ function HomePage() {
             <p className="stone-dateline mt-4">Citizens Transparency Institute of the California San Francisco Bay Area</p>
           </div>
           <div className="mt-6 flex flex-col gap-3 md:mt-0 md:items-stretch">
-            <Link
-              to="/reports/california-at-edge-of-the-american-housing-crisis"
+            <a
+              href="/reports/california-at-edge-of-the-american-housing-crisis"
               className="inline-flex justify-center border border-primary bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90"
             >
-              Read the report
-            </Link>
+              Read report online
+            </a>
             <a
               href="/reports/california-poverty-homelessness-literature-review-2026.pdf"
               download
