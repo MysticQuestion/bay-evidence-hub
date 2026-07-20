@@ -22,6 +22,40 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-20-025",
+    rank: 25,
+    status: "IMPLEMENTATION",
+    title: "Santa Clara commits up to $6.59 million to a 30-apartment interim housing community for families",
+    summary:
+      "The Santa Clara City Council unanimously approved an amended agreement committing up to $6.59 million in state Permanent Local Housing Allocation and local housing funds toward seven years of operations for the Santa Clara Family Community near Lawrence Expressway and Benton Street. The Homekey project is planned as 30 apartments with 90 bedrooms, serving up to 36 families with minor children, with 24-hour staffing and quarterly reporting. First occupancy is anticipated in 2027 after remaining permitting and environmental work.",
+    whyItMatters:
+      "The project adds family-specific interim capacity in a county where families face long shelter waits, but its value depends on whether families actually move through the program into permanent housing rather than cycling through temporary placements. The substantial operating commitment and revised family-only design also create clear accountability measures.",
+    watch:
+      "Executed amended agreement; building permits and environmental clearance; construction start and completion; final capital and operating budget; quarterly occupancy and demographic reports; average length of stay; exits to permanent housing; returns to homelessness; staffing levels; neighborhood meeting records; and whether the first families enter in 2027.",
+    geography: "Santa Clara · Santa Clara County",
+    sourceClass: "Local nonprofit journalism · city agreement and Homekey records required",
+    publishedAt: "2026-07-16",
+    updatedAt: "2026-07-20T00:46:00-07:00",
+    sourceUrl: "https://sanjosespotlight.com/santa-clara-approves-plans-for-temporary-homeless-housing/",
+  },
+  {
+    id: "BE-2026-07-20-024",
+    rank: 24,
+    status: "WATCH",
+    title: "San Rafael pairs a sanctioned-encampment closure with 65 interim cabins and a broader camping ban",
+    summary:
+      "San Rafael is preparing to move 53 residents of the Mahon Creek Path sanctioned encampment, together with eligible people camping along Andersen Drive, into 65 private cabins at 350 Merrydale Road this fall. At the same time, the City Council prohibited new camping along Andersen Drive and expanded camping restrictions around public properties. Reporting places the interim project cost at about $12.5 million, including $8 million from Marin County, while the existing sanctioned site was supported by a $6 million Encampment Resolution Fund grant.",
+    whyItMatters:
+      "This is a test of whether an encampment-resolution strategy produces durable indoor placements or simply combines a limited placement opportunity with expanded exclusion zones. The planned cabins offer heat, power, services and private space, but the program is temporary and the site is scheduled to close by June 30, 2029, with an 80-unit affordable-housing redevelopment contemplated afterward.",
+    watch:
+      "Verified resident census and eligibility list; number of people actually offered and accepting cabins; treatment of people excluded from the original list; opening date and occupancy; service-provider contract; program exits and housing retention; enforcement and property-handling records under the expanded camping ban; the June 2029 closure plan; and entitlements, financing and delivery of the proposed 80 permanent affordable units.",
+    geography: "San Rafael · Marin County",
+    sourceClass: "Bay City News reporting · city, county and Encampment Resolution Fund records required",
+    publishedAt: "2026-06-25",
+    updatedAt: "2026-07-20T00:46:00-07:00",
+    sourceUrl: "https://localnewsmatters.org/2026/06/25/san-rafael-bans-new-camping-ahead-of-homeless-relocation/",
+  },
+  {
     id: "BE-2026-07-19-023",
     rank: 23,
     status: "WATCH",
