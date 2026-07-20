@@ -39,17 +39,6 @@ const DESK_LINKS = [
   ["Current Evidence", "/week-in-evidence", "The newest verified reports and records."],
 ] as const;
 
-const HOME_IMAGES = {
-  landscape: {
-    src: "https://images.unsplash.com/photo-1534050359320-02900022671e?auto=format&fit=crop&w=1400&q=85",
-    alt: "Golden Gate Bridge rising above the Bay Area landscape",
-    caption: "The Bay Area operates as one housing and labor market across many separate local governments and service systems.",
-  },
-  bay: {
-    src: "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1000&q=85",
-    alt: "Golden Gate Bridge above San Francisco Bay",
-  },
-} as const;
 
 function HomePage() {
   const latest = PUBLIC_CORPUS_RECORDS
