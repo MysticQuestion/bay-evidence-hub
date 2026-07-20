@@ -1,7 +1,222 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-19T14:11:08.781Z",
+  "updatedAt": "2026-07-20T14:57:26.683Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-07496510f896d2f0",
+      "dedupeKey": "doi:10.1016/j.epsr.2026.113487",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Novel hybrid control structure for the speed of permanent magnet synchronous motors: A robust finite-time approach with chattering reduction and mathematically guaranteed stability",
+      "authors": [
+        "Yaofeng Wu",
+        "Ke Meng",
+        "Chengbo Ren",
+        "Xiang Yan",
+        "Tengchao Tong"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.epsr.2026.113487",
+      "canonicalUrl": "https://doi.org/10.1016/j.epsr.2026.113487",
+      "publicationDate": "2026-12",
+      "retrievalDate": "2026-07-20T14:57:26.683Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-04457f4af6a1ebf9",
+      "dedupeKey": "doi:10.1177/00081256261470443",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Analytical Abundance: Why Ai Makes Strategy Harder",
+      "authors": [
+        "Marc G. Baaij"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/00081256261470443",
+      "canonicalUrl": "https://doi.org/10.1177/00081256261470443",
+      "publicationDate": "2026-07-20",
+      "retrievalDate": "2026-07-20T14:57:26.683Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-78b9aa26536a5db0",
+      "dedupeKey": "doi:10.1186/s12889-026-28500-z",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Housing quality as a social determinant of developmental &amp; behavioral health",
+      "authors": [
+        "Zachary Fritz",
+        "Shelby Wyand",
+        "Karen Ganacias",
+        "Janine A. Rethy"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12889-026-28500-z",
+      "canonicalUrl": "https://doi.org/10.1186/s12889-026-28500-z",
+      "publicationDate": "2026-07-20",
+      "retrievalDate": "2026-07-20T14:57:26.683Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e3b01db8cf82d45d",
+      "dedupeKey": "doi:10.3390/bs16071212",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Academic Stress and Mental Health Challenges Among International Students in China",
+      "authors": [
+        "Dongxia Zeng",
+        "Asim Zubair",
+        "Haijun Dong"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/bs16071212",
+      "canonicalUrl": "https://doi.org/10.3390/bs16071212",
+      "publicationDate": "2026-07-17",
+      "retrievalDate": "2026-07-20T14:57:26.683Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5bb0d5c20803e144",
+      "dedupeKey": "doi:10.5603/imh.105010",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Influence of nutritional and behavioral risk factors on blood pressure profiles of the selected marine fishers",
+      "authors": [
+        "Adithiyalakshmi Srinivasanarayanan",
+        "Sridevi Sivakami Palanivelu"
+      ],
+      "publisher": "VM Media Group sp. z o.o",
+      "doi": "10.5603/imh.105010",
+      "canonicalUrl": "https://doi.org/10.5603/imh.105010",
+      "publicationDate": "2026-07-20",
+      "retrievalDate": "2026-07-20T14:57:26.683Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-517a3c3f2458aa20",
       "dedupeKey": "doi:10.1007/s11270-026-09767-9",
