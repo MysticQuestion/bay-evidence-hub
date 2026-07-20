@@ -98,6 +98,12 @@ function ReportPage() {
   return (
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <div className="mx-auto max-w-7xl px-6 pt-6">
+        <a href="/reports" className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-wider text-[var(--stone-olive-dark)] hover:underline">
+          ← Back to all reports
+        </a>
+      </div>
+
 
       <section className="border-b border-border bg-[var(--stone-paper-light)]">
         <div className="mx-auto max-w-7xl px-6 py-10 md:py-16">
