@@ -1,28 +1,27 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-const PDF_URL = "/reports/2026-pit-demographic-divergence-bay-evidence.pdf";
+const PDF_URL = "/reports/beyond-visibility-july-2026.pdf";
 const REPORT_URL = "https://bay-evidence-hub.lovable.app/reports/2026-pit-demographic-divergence";
-const INSTITUTION = "Citizens Transparency Institute and Saga Solutions Research";
+const INSTITUTION = "Citizens Transparency Institute · Saga Solutions Research";
+const REPORT_TITLE = "Beyond Visibility";
+const REPORT_SUBTITLE =
+  "Reconciling San Francisco's 2026 Point-in-Time Reductions with Longitudinal Housing Retention";
 
 export const Route = createFileRoute("/reports/2026-pit-demographic-divergence")({
   head: () => ({
     meta: [
-      { title: "Demographic Divergence in the 2026 PIT Counts · Bay Evidence" },
+      { title: `${REPORT_TITLE} · Bay Evidence` },
       {
         name: "description",
         content:
-          "An analysis of San Francisco's reported decline in unsheltered homelessness and tents alongside a 15 percent increase in family homelessness.",
+          "An evidence brief connecting San Francisco's 2026 Point-in-Time reductions to shelter expansion, enforcement, HMIS performance, housing retention, and family homelessness.",
       },
-      { name: "citation_title", content: "Demographic Divergence in the 2026 Point-in-Time Counts" },
+      { name: "citation_title", content: REPORT_TITLE },
       { name: "citation_author", content: INSTITUTION },
       { name: "citation_publication_date", content: "2026/07" },
       { name: "citation_pdf_url", content: `https://bay-evidence-hub.lovable.app${PDF_URL}` },
-      { property: "og:title", content: "Demographic Divergence in the 2026 Point-in-Time Counts" },
-      {
-        property: "og:description",
-        content:
-          "Research Report No. 2: why visible street homelessness can fall while family homelessness rises.",
-      },
+      { property: "og:title", content: REPORT_TITLE },
+      { property: "og:description", content: REPORT_SUBTITLE },
       { property: "og:type", content: "article" },
       { property: "og:url", content: REPORT_URL },
     ],
@@ -61,29 +60,61 @@ const FINDINGS = [
 ] as const;
 
 const FACTORS = [
-  ["Shelter expansion", "San Francisco added net shelter and interim capacity, increasing the number of people counted as sheltered rather than unsheltered."],
-  ["Encampment enforcement", "Post-Grants Pass enforcement made tents and sidewalk encampments less durable and less visible, with uncertain effects on regional displacement."],
-  ["Permanent-housing bottlenecks", "Housing placements did not rise at the same pace as visible street reductions, leaving a gap between temporary placement and durable exit."],
-  ["Family housing economics", "Extremely high rents, low vacancy, income volatility, and limited family-sized affordable units continue to generate new family homelessness."],
-  ["Vehicle homelessness", "Families living in cars and RVs are counted differently from tent residents and can remain hidden from shelter waitlists and conventional outreach."],
-  ["Count design", "A single-night estimate is sensitive to timing, volunteer deployment, occupancy assumptions, weather, enforcement activity, and who can be observed or interviewed."],
+  [
+    "Shelter expansion",
+    "San Francisco added net shelter and interim capacity, increasing the number of people counted as sheltered rather than unsheltered.",
+  ],
+  [
+    "Encampment enforcement",
+    "Post-Grants Pass enforcement made tents and sidewalk encampments less durable and less visible, with uncertain effects on regional displacement.",
+  ],
+  [
+    "Permanent-housing bottlenecks",
+    "Housing placements did not rise at the same pace as visible street reductions, leaving a gap between temporary placement and durable exit.",
+  ],
+  [
+    "Family housing economics",
+    "Extremely high rents, low vacancy, income volatility, and limited family-sized affordable units continue to generate new family homelessness.",
+  ],
+  [
+    "Vehicle homelessness",
+    "Families living in cars and RVs are counted differently from tent residents and can remain hidden from shelter waitlists and conventional outreach.",
+  ],
+  [
+    "Count design",
+    "A single-night estimate is sensitive to timing, volunteer deployment, occupancy assumptions, weather, enforcement activity, and who can be observed or interviewed.",
+  ],
 ] as const;
 
 const SOURCES = [
-  ["San Francisco 2026 PIT preliminary results", "https://www.sf.gov/2026-point-in-time-count-preliminary-results"],
-  ["San Francisco Homelessness Oversight Commission data report", "https://media.api.sf.gov/documents/Agenda_Item_12_Data_Officer_Report.pdf"],
-  ["KQED reporting on San Francisco's 2026 count", "https://www.kqed.org/news/12083310/fewer-people-are-sleeping-on-san-francisco-streets-but-family-homelessness-is-up"],
-  ["Alameda County 2026 PIT summary", "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=484&dbid=0&repo=ACH-DocumentLibrary"],
-  ["San Mateo County 2026 homelessness totals", "https://www.smcgov.org/ceo/news/2026-homelessness-totals"],
+  [
+    "San Francisco 2026 PIT preliminary results",
+    "https://www.sf.gov/2026-point-in-time-count-preliminary-results",
+  ],
+  [
+    "San Francisco Homelessness Oversight Commission data report",
+    "https://media.api.sf.gov/documents/Agenda_Item_12_Data_Officer_Report.pdf",
+  ],
+  [
+    "KQED reporting on San Francisco's 2026 count",
+    "https://www.kqed.org/news/12083310/fewer-people-are-sleeping-on-san-francisco-streets-but-family-homelessness-is-up",
+  ],
+  [
+    "Alameda County 2026 PIT summary",
+    "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=484&dbid=0&repo=ACH-DocumentLibrary",
+  ],
+  [
+    "San Mateo County 2026 homelessness totals",
+    "https://www.smcgov.org/ceo/news/2026-homelessness-totals",
+  ],
 ] as const;
 
 function ReportPage() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Report",
-    name: "Demographic Divergence in the 2026 Point-in-Time Counts",
-    alternateName:
-      "San Francisco's decline in visible unsheltered homelessness alongside rising family homelessness",
+    name: REPORT_TITLE,
+    alternateName: REPORT_SUBTITLE,
     datePublished: "2026-07",
     author: { "@type": "Organization", name: INSTITUTION },
     publisher: { "@type": "Organization", name: "Bay Evidence" },
@@ -99,44 +130,61 @@ function ReportPage() {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="mx-auto max-w-7xl px-6 pt-6">
-        <a href="/reports" className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-wider text-[var(--stone-olive-dark)] hover:underline">
+        <a
+          href="/reports"
+          className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-wider text-[var(--stone-olive-dark)] hover:underline"
+        >
           ← Back to all reports
         </a>
       </div>
 
-
       <section className="border-b border-border bg-[var(--stone-paper-light)]">
         <div className="mx-auto max-w-7xl px-6 py-10 md:py-16">
           <div className="flex flex-wrap items-center gap-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-            <Link to="/reports" className="hover:text-foreground hover:underline">Research Reports</Link>
+            <Link to="/reports" className="hover:text-foreground hover:underline">
+              Research Reports
+            </Link>
             <span>·</span>
-            <span>Report No. 2</span>
+            <span>Evidence Brief No. 2</span>
             <span>·</span>
             <span>July 2026</span>
           </div>
 
           <div className="mt-6 grid gap-10 lg:grid-cols-[1fr_19rem] lg:items-end">
             <div>
-              <div className="stone-section-kicker">Bay Evidence analytical series</div>
+              <div className="stone-section-kicker">Bay Evidence evidence brief</div>
               <h1 className="mt-5 max-w-5xl font-serif text-5xl leading-[0.98] tracking-[-0.035em] md:text-7xl">
-                Demographic Divergence in the 2026 Point-in-Time Counts
+                {REPORT_TITLE}
               </h1>
               <p className="mt-6 max-w-4xl font-serif text-2xl italic leading-relaxed text-muted-foreground">
-                San Francisco's decline in visible unsheltered homelessness alongside rising family homelessness
+                {REPORT_SUBTITLE}
               </p>
               <p className="mt-6 max-w-3xl text-base leading-relaxed text-foreground/80">
-                The 2026 results do not describe one uniform improvement. They describe a redistribution across categories: fewer people visible in tents and on sidewalks, more people inside shelters or interim settings, and a growing number of families without stable housing.
+                The 2026 results do not describe one uniform improvement. They describe a redistribution
+                across categories: fewer people visible in tents and on sidewalks, more people inside
+                shelters or interim settings, and a growing number of families without stable housing.
               </p>
             </div>
 
             <aside className="border-t-2 border-[var(--stone-ink)] pt-4">
-              <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Institutional credit</div>
+              <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                Institutional credit
+              </div>
               <p className="mt-2 font-serif text-lg leading-relaxed">{INSTITUTION}</p>
               <div className="mt-6 flex flex-col gap-3">
-                <a href={PDF_URL} download className="border border-primary bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:opacity-90">
+                <a
+                  href={PDF_URL}
+                  download
+                  className="border border-primary bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:opacity-90"
+                >
                   Download the full PDF
                 </a>
-                <a href={PDF_URL} target="_blank" rel="noopener noreferrer" className="border border-primary px-4 py-3 text-center text-sm font-semibold text-primary hover:bg-primary hover:text-primary-foreground">
+                <a
+                  href={PDF_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="border border-primary px-4 py-3 text-center text-sm font-semibold text-primary hover:bg-primary hover:text-primary-foreground"
+                >
                   Open PDF in browser
                 </a>
               </div>
@@ -147,13 +195,19 @@ function ReportPage() {
 
       <section className="mx-auto max-w-7xl px-6 py-12 md:py-16">
         <div className="grid gap-10 lg:grid-cols-[16rem_1fr]">
-          <aside><div className="small-caps text-xs text-[var(--stone-olive-dark)]">Central finding</div></aside>
+          <aside>
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Central finding</div>
+          </aside>
           <div>
             <p className="max-w-4xl font-serif text-3xl leading-[1.22] md:text-4xl">
-              San Francisco appears to have reduced visible street homelessness faster than it reduced homelessness itself.
+              San Francisco appears to have reduced visible street homelessness faster than it reduced
+              homelessness itself.
             </p>
             <p className="mt-6 max-w-4xl text-base leading-relaxed text-foreground/80">
-              The strongest explanation is a combined effect: expanded shelter and interim capacity, intensive encampment and vehicle interventions, continued barriers to permanent housing, and severe economic pressure on families. Because the city changed elements of its count, the precise size of the improvement remains uncertain.
+              The strongest explanation is a combined effect: expanded shelter and interim capacity,
+              intensive encampment and vehicle interventions, continued barriers to permanent housing,
+              and severe economic pressure on families. Because the city changed elements of its count,
+              the precise size of the improvement remains uncertain.
             </p>
           </div>
         </div>
@@ -177,14 +231,18 @@ function ReportPage() {
 
       <section className="mx-auto max-w-7xl px-6 py-12 md:py-16">
         <div className="grid gap-10 lg:grid-cols-[16rem_1fr]">
-          <aside><div className="small-caps text-xs text-[var(--stone-olive-dark)]">Executive findings</div></aside>
+          <aside>
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Executive findings</div>
+          </aside>
           <div className="divide-y divide-border border-y border-border">
             {FINDINGS.map((finding, index) => (
               <article key={finding.title} className="grid gap-3 py-6 md:grid-cols-[3.5rem_1fr]">
                 <div className="font-serif text-3xl text-[var(--stone-olive-dark)]">0{index + 1}</div>
                 <div>
                   <h2 className="font-serif text-2xl leading-tight">{finding.title}</h2>
-                  <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">{finding.text}</p>
+                  <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+                    {finding.text}
+                  </p>
                 </div>
               </article>
             ))}
@@ -195,7 +253,9 @@ function ReportPage() {
       <section className="border-y border-border bg-[var(--stone-paper-light)]">
         <div className="mx-auto max-w-7xl px-6 py-12 md:py-16">
           <div className="stone-section-kicker">Causal assessment</div>
-          <h2 className="mt-3 max-w-4xl font-serif text-4xl leading-tight md:text-5xl">Concurrent trends can be produced by different parts of the homelessness system.</h2>
+          <h2 className="mt-3 max-w-4xl font-serif text-4xl leading-tight md:text-5xl">
+            Concurrent trends can be produced by different parts of the homelessness system.
+          </h2>
           <div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
             {FACTORS.map(([title, text]) => (
               <article key={title} className="border-t-2 border-[var(--stone-ink)] bg-background p-5">
@@ -209,15 +269,21 @@ function ReportPage() {
 
       <section className="mx-auto max-w-7xl px-6 py-12 md:py-16">
         <div className="grid gap-10 lg:grid-cols-[16rem_1fr]">
-          <aside><div className="small-caps text-xs text-[var(--stone-olive-dark)]">Interpretive caution</div></aside>
+          <aside>
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Interpretive caution</div>
+          </aside>
           <div>
             <h2 className="font-serif text-4xl">A PIT decline is not automatically a durable housing outcome.</h2>
             <p className="mt-5 max-w-4xl text-base leading-relaxed text-foreground/80">
-              The test of progress is not only whether fewer people are counted outdoors on one January morning. It is whether entries into homelessness fall, permanent housing exits rise, returns to homelessness decline, families remain connected to schools and services, and people are not simply displaced across neighborhoods or county lines.
+              The test of progress is not only whether fewer people are counted outdoors on one January
+              morning. It is whether entries into homelessness fall, permanent housing exits rise,
+              returns to homelessness decline, families remain connected to schools and services, and
+              people are not simply displaced across neighborhoods or county lines.
             </p>
             <div className="mt-8 border-l-4 border-[var(--stone-olive-dark)] bg-[var(--stone-paper-light)] p-6">
               <p className="font-serif text-2xl leading-relaxed">
-                The available evidence supports a finding of real operational change, but not a claim that San Francisco has reduced every form of homelessness by 22 percent.
+                The available evidence supports a finding of real operational change, but not a claim
+                that San Francisco has reduced every form of homelessness by 22 percent.
               </p>
             </div>
           </div>
@@ -230,9 +296,17 @@ function ReportPage() {
           <h2 className="mt-3 font-serif text-4xl">Source record</h2>
           <div className="mt-7 divide-y divide-border border-y border-border">
             {SOURCES.map(([title, href]) => (
-              <a key={href} href={href} target="_blank" rel="noopener noreferrer" className="grid gap-2 py-4 hover:text-[var(--stone-olive-dark)] md:grid-cols-[1fr_auto]">
+              <a
+                key={href}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="grid gap-2 py-4 hover:text-[var(--stone-olive-dark)] md:grid-cols-[1fr_auto]"
+              >
                 <span className="font-semibold">{title}</span>
-                <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Open source ↗</span>
+                <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                  Open source ↗
+                </span>
               </a>
             ))}
           </div>
@@ -242,10 +316,18 @@ function ReportPage() {
       <section className="mx-auto max-w-7xl px-6 py-12 md:py-16">
         <div className="flex flex-wrap items-center justify-between gap-6 border-t-2 border-[var(--stone-ink)] pt-8">
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Research Report No. 2</div>
-            <p className="mt-2 max-w-2xl font-serif text-2xl">Read the complete analysis, references, and policy implications.</p>
+            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+              Evidence Brief No. 2
+            </div>
+            <p className="mt-2 max-w-2xl font-serif text-2xl">
+              Read the complete analysis, references, methodology, and policy implications.
+            </p>
           </div>
-          <a href={PDF_URL} download className="border border-primary bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90">
+          <a
+            href={PDF_URL}
+            download
+            className="border border-primary bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90"
+          >
             Download PDF
           </a>
         </div>
