@@ -1,5 +1,4 @@
-import { createFileRoute, Outlet, useRouterState } from "@tanstack/react-router";
-import { Link } from "@tanstack/react-router";
+import { createFileRoute, Link, Outlet, useRouterState } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
 import { EditorialImage } from "@/components/editorial-image";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
@@ -19,7 +18,7 @@ export const Route = createFileRoute("/reports")({
 });
 
 function ReportsRoute() {
-  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
   const isChild = pathname.replace(/\/$/, "") !== "/reports";
   if (isChild) return <Outlet />;
   return <ReportsArchivePage />;
@@ -40,13 +39,13 @@ const REPORTS = [
   {
     number: "02",
     date: "July 2026",
-    title: "Demographic Divergence in the 2026 Point-in-Time Counts",
+    title: "Beyond Visibility",
     subtitle:
-      "San Francisco's decline in visible unsheltered homelessness alongside rising family homelessness",
+      "Reconciling San Francisco's 2026 Point-in-Time Reductions with Longitudinal Housing Retention",
     description:
-      "An analysis of the reported 22 percent decline in unsheltered homelessness and 85 percent decline in people identified in tents against a simultaneous 15 percent increase in family homelessness.",
+      "An evidence brief connecting San Francisco's 2026 Point-in-Time reductions to shelter expansion, enforcement, HMIS system performance, housing retention, and the rise in family homelessness.",
     route: "/reports/2026-pit-demographic-divergence",
-    pdf: "/reports/2026-pit-demographic-divergence-bay-evidence.pdf",
+    pdf: "/reports/beyond-visibility-july-2026.pdf",
   },
 ] as const;
 
@@ -111,23 +110,42 @@ function ReportsArchivePage() {
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
             <div>
               <div className="small-caps text-xs text-[var(--stone-olive-dark)]">2026</div>
-              <h2 id="published-reports-title" className="mt-2 font-serif text-4xl">Published reports</h2>
+              <h2 id="published-reports-title" className="mt-2 font-serif text-4xl">
+                Published reports
+              </h2>
             </div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Citizens Transparency Institute · Saga Solutions Research</div>
+            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+              Citizens Transparency Institute · Saga Solutions Research
+            </div>
           </div>
 
           <div className="divide-y divide-border">
             {REPORTS.map((report) => (
-              <article key={report.number} className="grid gap-6 py-8 md:grid-cols-[6rem_1fr_12rem] md:items-start">
+              <article
+                key={report.number}
+                className="grid gap-6 py-8 md:grid-cols-[6rem_1fr_12rem] md:items-start"
+              >
                 <div>
-                  <div className="font-serif text-5xl leading-none text-[var(--stone-olive-dark)]">{report.number}</div>
-                  <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Report</div>
+                  <div className="font-serif text-5xl leading-none text-[var(--stone-olive-dark)]">
+                    {report.number}
+                  </div>
+                  <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                    Report
+                  </div>
                 </div>
                 <div>
-                  <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">{report.date}</div>
-                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">{report.title}</h3>
-                  <p className="mt-2 max-w-3xl font-serif text-lg italic leading-relaxed text-muted-foreground">{report.subtitle}</p>
-                  <p className="mt-5 max-w-3xl text-sm leading-relaxed text-foreground/80">{report.description}</p>
+                  <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                    {report.date}
+                  </div>
+                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">
+                    {report.title}
+                  </h3>
+                  <p className="mt-2 max-w-3xl font-serif text-lg italic leading-relaxed text-muted-foreground">
+                    {report.subtitle}
+                  </p>
+                  <p className="mt-5 max-w-3xl text-sm leading-relaxed text-foreground/80">
+                    {report.description}
+                  </p>
                 </div>
                 <div className="flex flex-col gap-3 md:items-stretch">
                   <a
@@ -153,7 +171,9 @@ function ReportsArchivePage() {
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
             <div>
               <div className="small-caps text-xs text-[var(--stone-olive-dark)]">In development</div>
-              <h2 id="pipeline-title" className="mt-2 font-serif text-4xl">Research pipeline</h2>
+              <h2 id="pipeline-title" className="mt-2 font-serif text-4xl">
+                Research pipeline
+              </h2>
             </div>
             <div className="max-w-md font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
               Proposed and in-development investigations. Not yet published findings.
@@ -161,19 +181,30 @@ function ReportsArchivePage() {
           </div>
 
           <p className="mt-6 max-w-3xl font-serif text-base italic leading-relaxed text-muted-foreground">
-            These priorities describe the questions Bay Evidence is preparing to investigate next. Scope, data design, and methodology are being assembled ahead of publication. Nothing on this list should be cited as a Bay Evidence finding.
+            These priorities describe the questions Bay Evidence is preparing to investigate next. Scope,
+            data design, and methodology are being assembled ahead of publication. Nothing on this list
+            should be cited as a Bay Evidence finding.
           </p>
 
           <ol className="mt-8 divide-y divide-[var(--stone-rule)] border-y-2 border-[var(--stone-ink)]">
             {PIPELINE.map((item) => (
-              <li key={item.number} className="grid gap-4 py-7 md:grid-cols-[5rem_1fr_14rem] md:items-start">
+              <li
+                key={item.number}
+                className="grid gap-4 py-7 md:grid-cols-[5rem_1fr_14rem] md:items-start"
+              >
                 <div>
-                  <div className="font-serif text-3xl leading-none text-[var(--stone-olive-dark)]">{item.number}</div>
-                  <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Pipeline</div>
+                  <div className="font-serif text-3xl leading-none text-[var(--stone-olive-dark)]">
+                    {item.number}
+                  </div>
+                  <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                    Pipeline
+                  </div>
                 </div>
                 <div>
                   <h3 className="font-serif text-2xl leading-tight">{item.title}</h3>
-                  <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/80">{item.scope}</p>
+                  <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/80">
+                    {item.scope}
+                  </p>
                 </div>
                 <div className="md:text-right">
                   <span className="inline-block border border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-[var(--stone-ink)]">
@@ -186,9 +217,21 @@ function ReportsArchivePage() {
         </section>
 
         <section className="mt-14 grid gap-5 border-t border-border pt-8 md:grid-cols-3">
-          <ArchiveLink to="/corpus" title="Literature Review" text="Read the wider 2016–2026 synthesis of Bay Area research and major debates." />
-          <ArchiveLink to="/library" title="Evidence Library" text="Search research, official records, audits, public data, and reporting." />
-          <ArchiveLink to="/documents" title="Primary Documents" text="Open audits, count reports, court decisions, and government records." />
+          <ArchiveLink
+            to="/corpus"
+            title="Literature Review"
+            text="Read the wider 2016–2026 synthesis of Bay Area research and major debates."
+          />
+          <ArchiveLink
+            to="/library"
+            title="Evidence Library"
+            text="Search research, official records, audits, public data, and reporting."
+          />
+          <ArchiveLink
+            to="/documents"
+            title="Primary Documents"
+            text="Open audits, count reports, court decisions, and government records."
+          />
         </section>
       </main>
     </>
@@ -198,7 +241,10 @@ function ReportsArchivePage() {
 function ArchiveLink({ to, title, text }: { to: string; title: string; text: string }) {
   return (
     <article className="border-t-2 border-[var(--stone-ink)] pt-4">
-      <Link to={to} className="font-serif text-2xl hover:text-[var(--stone-olive-dark)] hover:underline">
+      <Link
+        to={to}
+        className="font-serif text-2xl hover:text-[var(--stone-olive-dark)] hover:underline"
+      >
         {title}
       </Link>
       <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{text}</p>
