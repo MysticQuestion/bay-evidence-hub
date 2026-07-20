@@ -6,6 +6,7 @@ import {
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
+import { EditorialImage } from "@/components/editorial-image";
 
 export const Route = createFileRoute("/")({
   head: () => ({
