@@ -22,6 +22,74 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-22-029",
+    rank: 29,
+    status: "NEW",
+    title: "Federal court certifies classes challenging Berkeley encampment sweeps and disability-accommodation practices",
+    summary:
+      "On July 14, U.S. District Judge Edward M. Chen granted class certification in part in Prado v. City of Berkeley. The court certified an unhoused-people class for claims challenging seizure and destruction of property under the Fourth and Fourteenth Amendments and California Constitution, and a vehicle-resident subclass challenging Berkeley's categorical denial of disability accommodations from the 72-hour parking rule under Title II of the ADA. Certification was denied for the proposed state-created-danger class. This is a procedural ruling, not a judgment on the merits.",
+    whyItMatters:
+      "Class certification converts parts of the case from individual disputes into classwide claims capable of producing injunctive relief affecting encampment notice, property handling, vehicle enforcement, and disability accommodations. The result could shape Berkeley policy and provide a litigation model for other Bay Area jurisdictions, but the underlying allegations still must be proven.",
+    watch:
+      "Merits rulings; motions for preliminary or permanent injunction; any appeal of class certification; settlement discussions; Berkeley policy revisions; records on property storage and destruction; individualized ADA-accommodation procedures; vehicle citations and towing; and whether the city begins publishing compliance data.",
+    geography: "Berkeley · Alameda County",
+    sourceClass: "Federal court order · civil-rights litigation · merits unresolved",
+    publishedAt: "2026-07-14",
+    updatedAt: "2026-07-22T13:27:00-07:00",
+    sourceUrl: "https://docs.justia.com/cases/federal/district-courts/california/candce/3%3A2023cv04537/417854/261",
+  },
+  {
+    id: "BE-2026-07-22-028",
+    rank: 28,
+    status: "IMPLEMENTATION",
+    title: "California dedicates $116 million over three years to identify and support students experiencing homelessness",
+    summary:
+      "California's 2026-27 budget establishes a one-time, three-year competitive grant program totaling $116 million to help schools identify and support students experiencing homelessness. Reporting based on state data says nearly 300,000 California students were identified as homeless in 2024-25, while advocates warn that the total remains an undercount. The investment is the state's first funding stream dedicated specifically to this identification-and-support function.",
+    whyItMatters:
+      "School data capture forms one of the clearest windows into hidden family and youth homelessness, including students living doubled up, in motels, vehicles, shelters, or unstable arrangements that PIT counts routinely miss. Better identification can unlock transportation, enrollment protections, and other services, but a one-time grant may not create durable local capacity.",
+    watch:
+      "California Department of Education grant guidance; eligible uses and match requirements; county and district awards; staffing of McKinney-Vento liaisons; annual housing-questionnaire completion; changes in identified-student counts; transportation and attendance outcomes; service connections; geographic equity; spending reports; and whether funding becomes ongoing after three years.",
+    geography: "California statewide · Bay Area school districts",
+    sourceClass: "Education journalism · state budget implementation · district-level outcomes required",
+    publishedAt: "2026-07-14",
+    updatedAt: "2026-07-22T13:27:00-07:00",
+    sourceUrl: "https://edsource.org/2026/california-schools-allocate-dedicated-funding-to-identify-homeless-students/762013",
+  },
+  {
+    id: "BE-2026-07-22-027",
+    rank: 27,
+    status: "IMPLEMENTATION",
+    title: "California launches a cabinet-level Housing and Homelessness Agency under Secretary Tomiquia Moss",
+    summary:
+      "California formally launched the California Housing and Homelessness Agency on July 1, with Tomiquia Moss as secretary. The new cabinet-level structure coordinates the Civil Rights Department, Department of Housing and Community Development, California Housing Finance Agency, California Interagency Council on Homelessness, and the new Housing Development and Finance Committee under one agency framework.",
+    whyItMatters:
+      "The restructuring changes where responsibility sits for affordable-housing finance, homelessness programs, civil-rights enforcement, and statewide performance reporting. Centralization could reduce fragmented oversight, but only if the agency publishes clear authority lines, common outcome measures, enforceable accountability, and transparent interagency data.",
+    watch:
+      "Final organizational chart and delegated authority; 2026-27 appropriations; agency-wide strategic plan; public dashboards; Cal ICH and HCD reporting changes; Housing Development and Finance Committee rules; civil-rights review of housing and encampment policy; Bay Area grant allocations; audit findings; and whether duplicated programs or reporting systems are consolidated.",
+    geography: "California statewide · Bay Area governance relevance",
+    sourceClass: "Primary state announcement · administrative restructuring · implementation evidence required",
+    publishedAt: "2026-07-01",
+    updatedAt: "2026-07-22T13:27:00-07:00",
+    sourceUrl: "https://housing.ca.gov/news/california-debuts-the-chha/",
+  },
+  {
+    id: "BE-2026-07-22-026",
+    rank: 26,
+    status: "WATCH",
+    title: "Major California homelessness contractor pays $3 million settlement tied to housing funds for projects that were not built",
+    summary:
+      "Step Up on Second agreed to repay $3 million in a partial settlement of a state civil-fraud lawsuit concerning money intended for new homeless housing in Salinas that was not constructed. The California Attorney General's lawsuit also names development partner Shangri-La Industries; Step Up says it was itself a victim of the partner's conduct. Sacramento reporting separately notes that Step Up has received nearly $20 million from that city and has faced audit questions involving data, staffing, and expenditures. The remaining allegations have not been finally adjudicated.",
+    whyItMatters:
+      "The case connects development finance, nonprofit contracting, and program-performance oversight. It illustrates why Bay Evidence should track not only awards and ribbon cuttings but also land control, construction milestones, disbursements, subcontractors, service staffing, client outcomes, recoveries, and consequences when promised housing is not delivered.",
+    watch:
+      "Executed settlement agreement; state recovery of funds; remaining claims against Step Up, Shangri-La, and related entities; bankruptcy proceedings; HCD grant controls; status of the Salinas projects; Sacramento contract renewals; audit corrective actions; staffing and case-management records; permanent-housing exits; and whether other jurisdictions review Step Up contracts.",
+    geography: "California statewide · contractor-accountability relevance",
+    sourceClass: "Investigative local journalism · state civil litigation · allegations and settlement distinguished",
+    publishedAt: "2026-06-29",
+    updatedAt: "2026-07-22T13:27:00-07:00",
+    sourceUrl: "https://www.sacbee.com/news/local/article316152763.html",
+  },
+  {
     id: "BE-2026-07-20-025",
     rank: 25,
     status: "IMPLEMENTATION",
