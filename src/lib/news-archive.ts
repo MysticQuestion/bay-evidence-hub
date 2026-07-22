@@ -274,7 +274,9 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     sourceUrl:
       "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdE9qRjYyUHhGMmU3RlBWMzdnSndlY2Q0dHlSOVZXeTF4alV2d1hlMVNFMTNTcFkzN3ZEc1NFblgxRWhWbGVVY3o3NGM4S3NKaXhEemJYTW5CcEU2TmVVNUNocVNwV1lTM2NYRjc3QVJzWjlmSUE3SHlsVUo2N1JwRXNidE04SkdDbmhxYWhra0dlaWxwN2FHSWNkcnNfWnpQb3Q1aDhOSUZmUkdlT0xKVlk4aVNWQWxCMHNYWm1xaUs4dzFZSkNJZm1VcUFLREcxMlRDWDZwR01YbzJNb1BLR0xNSEhzeHpvaDRtN2V4OEtBNnA1ak4xdTJvWDl2MTQ?oc=5",
     intakeSource: "IFTTT · Google News RSS",
+  },
   {
+
     id: "NA-2026-07-20-020",
     publishedAt: "2026-07-20",
     title: "Court Certifies Class of Unhoused People with Disabilities in Lawsuit Challenging Berkeley's Encampment Sweep Practices",
