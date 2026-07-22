@@ -1,0 +1,55 @@
+{
+  "retrievalDate": "2026-07-22",
+  "status": "REVIEW_QUEUE",
+  "items": [
+    {
+      "provisionalId": "BE-INTAKE-2026-07-22-SF-HOMERISE-CONTRACT-TRANSITION-001",
+      "title": "San Francisco declines to renew four HomeRise supportive-services contracts and begins provider transition",
+      "publisher": "San Francisco Chronicle and UC Berkeley Investigative Reporting Program",
+      "author": "Kevin Fagan, Michael Barba, and Daniel Hennessy; exact byline should be confirmed from the published article",
+      "url": "https://www.sfchronicle.com/bayarea/article/homerise-homeless-housing-san-francisco-22348377.php",
+      "publicationDate": "2026-07-22",
+      "retrievalDate": "2026-07-22",
+      "geography": [
+        "San Francisco",
+        "Bay Area"
+      ],
+      "topicTags": [
+        "permanent supportive housing",
+        "homelessness services",
+        "provider oversight",
+        "contract nonrenewal",
+        "housing retention",
+        "behavioral health"
+      ],
+      "systemTags": [
+        "San Francisco Department of Homelessness and Supportive Housing",
+        "HomeRise",
+        "Mayor's Office of Housing and Community Development",
+        "supportive-services contracting",
+        "nonprofit accountability"
+      ],
+      "sourceClass": "Reputable investigative journalism with identified city-contract, audit, monitoring, and transition records",
+      "evidenceTier": "TIER_2_INVESTIGATIVE_JOURNALISM",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "PRIMARY_RECORDS_REQUIRED",
+      "reviewPriority": "URGENT",
+      "summary": "San Francisco's Department of Homelessness and Supportive Housing reportedly decided not to renew four expiring HomeRise supportive-services contracts that the city had contemplated extending for three years at a combined value of approximately $39 million. The affected portfolio houses more than 400 residents, roughly one-third of HomeRise's approximately 1,500 residents. The city plans temporary extensions through the end of 2026 while seeking replacement providers. HomeRise retains other supportive-services contracts reported at approximately $22.6 million and separate property-related funding administered by the Mayor's Office of Housing and Community Development.",
+      "methodologicalLimitations": "The article establishes a reported administrative decision but does not substitute for the executed contracts, nonrenewal notices, monitoring findings, transition plan, property-level service scopes, staffing data, resident communications, procurement records, or subsequent housing-retention outcomes. Contract face values may span multiple years and should not be treated as annual expenditures. Reported operational failures and allegations require differentiation among confirmed audit findings, city monitoring observations, litigation claims, and unadjudicated allegations.",
+      "suggestedRelatedRecords": [
+        "The four expiring HomeRise supportive-services contracts, amendments, scopes of work, budgets, invoices, and performance reports",
+        "Formal nonrenewal notices and temporary-extension documents through December 2026",
+        "HSH corrective-action plans, monitoring reports, fiscal findings, and escalation records",
+        "The San Francisco Controller audit concerning HomeRise financial activities and use of city funds",
+        "City Attorney investigation records to the extent disclosable",
+        "Replacement-provider solicitation, scoring, selection, and transition documents",
+        "Property-level staffing ratios, case-management vacancies, wellness-check protocols, incident records, and service-delivery metrics",
+        "Resident notices, grievance procedures, continuity-of-care plans, and language-access materials",
+        "Housing-retention, eviction, hospitalization, overdose, death, transfer, and vacancy outcomes during and after transition",
+        "MOHCD property-management, capital, maintenance, and operating agreements with HomeRise"
+      ],
+      "verificationNotes": "Treat the July 22 article as a high-priority investigative source. Do not classify the reported contract action, allegations, or provider failures as fully verified until contract and oversight records are collected and reconciled. No social or public post is treated as authoritative evidence in this intake.",
+      "verificationStatus": "NOT_VERIFIED"
+    }
+  ]
+}
