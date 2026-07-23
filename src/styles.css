@@ -49,14 +49,14 @@
   --radius: 0.25rem;
 
   /* Editorial palette */
-  --paper: oklch(0.972 0.012 85);        /* warm off-white */
+  --paper: oklch(0.982 0.018 82);        /* warm cream */
   --ink: oklch(0.24 0.015 60);           /* charcoal */
   --graphite: oklch(0.42 0.012 60);
-  --rule: oklch(0.86 0.012 75);          /* hairline rule */
-  --brick: oklch(0.48 0.13 35);          /* rust / brick accent */
-  --brick-soft: oklch(0.92 0.04 40);
-  --slate-blue: oklch(0.48 0.035 245);   /* muted blue-gray */
-  --slate-blue-soft: oklch(0.93 0.015 245);
+  --rule: oklch(0.86 0.014 75);          /* hairline rule */
+  --brick: oklch(0.52 0.15 35);          /* rust / brick accent */
+  --brick-soft: oklch(0.93 0.05 40);
+  --slate-blue: oklch(0.50 0.045 245);   /* muted blue-gray */
+  --slate-blue-soft: oklch(0.94 0.02 245);
 
   /* Evidence tiers (subtle chroma; muted-by-default) */
   --tier-a: oklch(0.42 0.10 155);
