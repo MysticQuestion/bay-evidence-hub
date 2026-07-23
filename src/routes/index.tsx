@@ -69,7 +69,7 @@ function HomePage() {
               <img
                 src={EDITORIAL_IMAGES.region.src}
                 alt={EDITORIAL_IMAGES.region.alt}
-                className="aspect-[16/7] w-full object-cover grayscale-[12%] contrast-[0.96] saturate-[0.86]"
+                className="aspect-[16/7] w-full object-cover contrast-[1.06] saturate-[1.12]"
                 style={{ objectPosition: EDITORIAL_IMAGES.region.position ?? "center" }}
                 fetchPriority="high"
               />
