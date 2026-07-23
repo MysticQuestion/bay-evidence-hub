@@ -24,7 +24,7 @@ export function EditorialImage({
         <img
           src={image.src}
           alt={image.alt}
-          className={`${RATIO_CLASSES[ratio]} w-full object-cover grayscale-[12%] contrast-[0.96] saturate-[0.86]`}
+          className={`${RATIO_CLASSES[ratio]} w-full object-cover contrast-[1.03] saturate-[1.08] brightness-[1.02]`}
           style={{ objectPosition: image.position ?? "center" }}
           loading={eager ? "eager" : "lazy"}
           fetchPriority={eager ? "high" : "auto"}
