@@ -1,7 +1,493 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-22T14:46:28.960Z",
+  "updatedAt": "2026-07-23T14:53:14.783Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-09110f7ed167379f",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHVoTDZLRTVUVGRseDI4djlIZG9RRVhWdGRqLUlQSnRpblA4Snl0cnJaSW55R2t6VEFjNk5lMVktY0xDNEhqZGlxQXpteDZscEg4QU1RRDF6dUx0LWNwRkZ2ckhxQXFvQzFBZjlsWXp5RTYyOHU1bEgzcl9BQTMtU2tKYw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area housing displacement public systems",
+      "title": "The Bay Area has a massive shelter shortage. More beds alone won’t solve homelessness - The Press Democrat",
+      "authors": [],
+      "publisher": "The Press Democrat",
+      "publisherUrl": "https://www.pressdemocrat.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHVoTDZLRTVUVGRseDI4djlIZG9RRVhWdGRqLUlQSnRpblA4Snl0cnJaSW55R2t6VEFjNk5lMVktY0xDNEhqZGlxQXpteDZscEg4QU1RRDF6dUx0LWNwRkZ2ckhxQXFvQzFBZjlsWXp5RTYyOHU1bEgzcl9BQTMtU2tKYw?oc=5",
+      "publicationDate": "2026-07-23T11:03:50.000Z",
+      "retrievalDate": "2026-07-23T14:53:14.783Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7fae0b229d7229f4",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTBmZDBaQVV0QW5rUU1DcEdYUXlYMVNXbmdCTHphbFZaVW1YT0J2aFoyTXljSzdnUkZfM05DdFZrbmd2cEREdTJTaDNNU0p4eTdXNjNaWHRhQlY2OVVpRkVCMEl4YmRLaW1CRERTNDdfQWJDazFZcnNZVEFxcWY4T0JNanlRb3phZGo0ZWJtMVJjWVloTlhQcHdyUFk?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area shelter housing homelessness contract audit",
+      "title": "S.F. cuts millions in funding to troubled housing nonprofit after Chronicle investigation - San Francisco Chronicle",
+      "authors": [],
+      "publisher": "San Francisco Chronicle",
+      "publisherUrl": "https://www.sfchronicle.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTBmZDBaQVV0QW5rUU1DcEdYUXlYMVNXbmdCTHphbFZaVW1YT0J2aFoyTXljSzdnUkZfM05DdFZrbmd2cEREdTJTaDNNU0p4eTdXNjNaWHRhQlY2OVVpRkVCMEl4YmRLaW1CRERTNDdfQWJDazFZcnNZVEFxcWY4T0JNanlRb3phZGo0ZWJtMVJjWVloTlhQcHdyUFk?oc=5",
+      "publicationDate": "2026-07-22T11:03:40.000Z",
+      "retrievalDate": "2026-07-23T14:53:14.783Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-32ded6913f773516",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWU9XNmJOMks2b18yMjJTR0dqMHpsZXhsSUtyRVZJWDBEVW1MTldPeVRlTjV5T1hSdVB3clVPakdSSzdpWEVTdW1lendKREFya1VwS2wyWTNuREVVRWhzbVRsYm5QaDRGbFVtckZJdzFoT3F4NkJ4QS1xY1pIbGpoS3JISnJ1Y3l0Y0xZS3I4UmZQdGdIOFF0ZjJNRzdrbFFjMHZMS1ZiTzRWaV9kUldrZjRTOEduVXA5amdWWkZ5aVVobDZoTnR2WFc0bHJ5QV9JRE5ycnBFbGM4a1RCVlg3Z09GT3RDdTg?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area shelter housing homelessness contract audit",
+      "title": "Over 3 years, homeless nonprofit paid more than $1.7 million to companies owned by its chief executive - Los Angeles Times",
+      "authors": [],
+      "publisher": "Los Angeles Times",
+      "publisherUrl": "https://www.latimes.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWU9XNmJOMks2b18yMjJTR0dqMHpsZXhsSUtyRVZJWDBEVW1MTldPeVRlTjV5T1hSdVB3clVPakdSSzdpWEVTdW1lendKREFya1VwS2wyWTNuREVVRWhzbVRsYm5QaDRGbFVtckZJdzFoT3F4NkJ4QS1xY1pIbGpoS3JISnJ1Y3l0Y0xZS3I4UmZQdGdIOFF0ZjJNRzdrbFFjMHZMS1ZiTzRWaV9kUldrZjRTOEduVXA5amdWWkZ5aVVobDZoTnR2WFc0bHJ5QV9JRE5ycnBFbGM4a1RCVlg3Z09GT3RDdTg?oc=5",
+      "publicationDate": "2026-07-22T10:00:00.000Z",
+      "retrievalDate": "2026-07-23T14:53:14.783Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-263b3964310ada0a",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiggFBVV95cUxQSm9LTmVQaHI0SHZsSGxTZ2NQbWRNVUpFckwzcEZTWE5CQ21QTGlnbkI5U0lUV0ZHWlAwajE1eWxqY3Vza2kwdThmckNKY2lfc2hIZGE2M0c3LTg4b012emhlcXJ3b092clRqR3ZJXzVIMFFJMEhTYjlGYUZzSkFJVnNR?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Alameda County housing shelter displacement",
+      "title": "The Bay Area has a massive shelter shortage. More beds alone won’t solve homelessness - Petaluma Argus-Courier",
+      "authors": [],
+      "publisher": "Petaluma Argus-Courier",
+      "publisherUrl": "https://www.petalumanews.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSm9LTmVQaHI0SHZsSGxTZ2NQbWRNVUpFckwzcEZTWE5CQ21QTGlnbkI5U0lUV0ZHWlAwajE1eWxqY3Vza2kwdThmckNKY2lfc2hIZGE2M0c3LTg4b012emhlcXJ3b092clRqR3ZJXzVIMFFJMEhTYjlGYUZzSkFJVnNR?oc=5",
+      "publicationDate": "2026-07-23T13:02:36.000Z",
+      "retrievalDate": "2026-07-23T14:53:14.783Z",
+      "referencePeriod": null,
+      "geographies": [
+        "Alameda County"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7e5fa363c78629a9",
+      "dedupeKey": "doi:10.1080/10530789.2026.2704281",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Discrimination in public space of youth experiencing homelessness: by police, businesses, and community",
+      "authors": [
+        "Olga Koumoundouros",
+        "Jungeun Olivia Lee",
+        "Laura Onasch-Vera",
+        "Laura Petry",
+        "Eric Rice"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2704281",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2704281",
+      "publicationDate": "2026-07-23",
+      "retrievalDate": "2026-07-23T14:53:14.783Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6821a9ac964ae804",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMigAFBVV95cUxPYl9DYTBvRDVia24zckJDWWpHRkpzUzFlOWxCVlhTX0c3LUFoSEpBMEx2RGdlZndfcmgxWTl1Y2l1ckY3eE9Fc1RDTm5DNFc1dmpqV3hPRzlicjMxekNpTTRQUU45dmczdURoakVzQWRMMWNYWmh2cHZNRFV2ZENWWdIBhgFBVV95cUxQdXI2aEtMWk0zaXcyQ0RUbVZBb3poRkFTTkNFUHNvLXdScUwzUmNJYUpFWUU4clo3dGlWX1hESkE0cFFGeVZFWDRfT1R3b2M3dWU4bElLMTJYemVfalZOZ3d1SXJfd0ZiNE1vby1DUDhGUy1fS1B3RVhadWFSeHQ1ZlZmTmEtUQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "San Francisco housing shelter displacement public spending",
+      "title": "The Bay Area has a massive shelter shortage. More beds alone won’t solve homelessness - The Mercury News",
+      "authors": [],
+      "publisher": "The Mercury News",
+      "publisherUrl": "https://www.mercurynews.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYl9DYTBvRDVia24zckJDWWpHRkpzUzFlOWxCVlhTX0c3LUFoSEpBMEx2RGdlZndfcmgxWTl1Y2l1ckY3eE9Fc1RDTm5DNFc1dmpqV3hPRzlicjMxekNpTTRQUU45dmczdURoakVzQWRMMWNYWmh2cHZNRFV2ZENWWdIBhgFBVV95cUxQdXI2aEtMWk0zaXcyQ0RUbVZBb3poRkFTTkNFUHNvLXdScUwzUmNJYUpFWUU4clo3dGlWX1hESkE0cFFGeVZFWDRfT1R3b2M3dWU4bElLMTJYemVfalZOZ3d1SXJfd0ZiNE1vby1DUDhGUy1fS1B3RVhadWFSeHQ1ZlZmTmEtUQ?oc=5",
+      "publicationDate": "2026-07-23T11:00:59.000Z",
+      "retrievalDate": "2026-07-23T14:53:14.783Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a7d87ef0b27857d9",
+      "dedupeKey": "doi:10.1007/s10900-026-01602-w",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Housing is Health: A Longitudinal Study of Individual and Social Factors Predicting Long Term Retention and Health Outcomes in Permanent Supportive Housing",
+      "authors": [
+        "Jamie Suki Chang",
+        "Micah R Lattanner",
+        "Prabhleen Kaur",
+        "Stella Palumbo",
+        "Carly Petersen",
+        "Cheryl Ho"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10900-026-01602-w",
+      "canonicalUrl": "https://doi.org/10.1007/s10900-026-01602-w",
+      "publicationDate": "2026-07-23",
+      "retrievalDate": "2026-07-23T14:53:14.783Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6b8977a4e740be64",
+      "dedupeKey": "doi:10.1111/desc.70257",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "School Entry Deferral: Effects of Age and Schooling on Children's Longitudinal Executive Function Development and Parent‐Reported Socio‐Emotional and Regulatory Outcomes",
+      "authors": [
+        "Heather G. Simpson",
+        "Nicolas Chevalier",
+        "Josie N. Booth"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1111/desc.70257",
+      "canonicalUrl": "https://doi.org/10.1111/desc.70257",
+      "publicationDate": "2026-07-21",
+      "retrievalDate": "2026-07-23T14:53:14.783Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7cfcaa3fbf80888a",
+      "dedupeKey": "doi:10.1080/1947461x.2026.2684355",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Charles Darwin James III (1942–2025)",
+      "authors": [
+        "Dick Markley"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/1947461x.2026.2684355",
+      "canonicalUrl": "https://doi.org/10.1080/1947461x.2026.2684355",
+      "publicationDate": "2026-07-22",
+      "retrievalDate": "2026-07-23T14:53:14.783Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9aa65c5aa1d6a7a8",
+      "dedupeKey": "doi:10.1002/fgc.34862",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Fair Housing Initiatives Program—Fair Housing Organizations Initiative (HUD)",
+      "authors": [],
+      "publisher": "Wiley",
+      "doi": "10.1002/fgc.34862",
+      "canonicalUrl": "https://doi.org/10.1002/fgc.34862",
+      "publicationDate": "2026-07-21",
+      "retrievalDate": "2026-07-23T14:53:14.783Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1871dce0eef99f16",
+      "dedupeKey": "doi:10.1037/fsh0001065",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Clinician adopter profiles of behavioral mobile health apps: A two-profile typology for integrated primary care implementation.",
+      "authors": [
+        "David J. Johnson",
+        "Tania Perez Rodriguez"
+      ],
+      "publisher": "American Psychological Association (APA)",
+      "doi": "10.1037/fsh0001065",
+      "canonicalUrl": "https://doi.org/10.1037/fsh0001065",
+      "publicationDate": "2026-07-23",
+      "retrievalDate": "2026-07-23T14:53:14.783Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-32b71eefe00d68ed",
       "dedupeKey": "doi:10.1016/j.landusepol.2026.108212",
