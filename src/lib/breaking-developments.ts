@@ -22,6 +22,23 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-22-030",
+    rank: 30,
+    status: "WATCH",
+    title: "San Francisco declines to renew four HomeRise supportive-services contracts and begins provider transition",
+    summary:
+      "The San Francisco Department of Homelessness and Supportive Housing reportedly declined to renew four expiring supportive-services contracts with HomeRise that the city had contemplated extending for three years at a combined value of approximately $39 million. The affected portfolio houses more than 400 residents, roughly one-third of HomeRise's roughly 1,500 residents. The city plans temporary extensions through the end of 2026 while seeking replacement providers; HomeRise retains other supportive-services contracts reported at approximately $22.6 million and separate property-related funding administered by the Mayor's Office of Housing and Community Development. This is a reported administrative decision and allegations, not a final determination of contract performance, monitoring findings, or provider fault.",
+    whyItMatters:
+      "Continuity-of-care and resident stability are at risk whenever a large supportive-services provider transitions, even when the change is driven by accountability concerns. The watch question is whether the city can replace providers without displacing residents, losing case-management continuity, or worsening housing retention, eviction, overdose, and mortality outcomes.",
+    watch:
+      "Executed contracts and formal nonrenewal notices; temporary-extension documents through December 2026; HSH corrective-action plans, monitoring reports, and fiscal findings; the San Francisco Controller audit and any City Attorney investigation records disclosable; replacement-provider solicitation, scoring, selection, and transition documents; property-level staffing ratios and case-management vacancies; wellness-check and incident protocols; resident notices, grievance procedures, continuity-of-care plans, and language-access materials; housing retention, eviction, hospitalization, overdose, death, transfer, and vacancy outcomes during and after transition; and remaining HomeRise agreements and MOHCD property funding.",
+    geography: "San Francisco",
+    sourceClass: "Investigative journalism · city contract and oversight records required · allegations and administrative action distinguished",
+    publishedAt: "2026-07-22",
+    updatedAt: "2026-07-23T08:45:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/homerise-homeless-housing-san-francisco-22348377.php",
+  },
+  {
     id: "BE-2026-07-22-029",
     rank: 29,
     status: "NEW",
