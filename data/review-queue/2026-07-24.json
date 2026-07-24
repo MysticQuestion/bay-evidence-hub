@@ -1,0 +1,65 @@
+{
+  "retrievalDate": "2026-07-24",
+  "status": "REVIEW_QUEUE",
+  "items": [
+    {
+      "provisionalId": "BE-INTAKE-2026-07-24-BAY-PIT-REGIONAL-TRENDS-001",
+      "title": "Bay Area homelessness declines across most reporting counties while San Mateo County rises slightly",
+      "publisher": "San Francisco Chronicle",
+      "author": "Christian Leonard",
+      "url": "https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php",
+      "publicationDate": "2026-07-24",
+      "retrievalDate": "2026-07-24",
+      "geography": [
+        "Bay Area",
+        "Alameda County",
+        "Contra Costa County",
+        "Napa County",
+        "San Francisco",
+        "San Mateo County",
+        "Sonoma County",
+        "Marin County",
+        "Solano County"
+      ],
+      "topicTags": [
+        "Point-in-Time Count",
+        "homelessness trends",
+        "unsheltered homelessness",
+        "permanent supportive housing",
+        "shelter capacity",
+        "rental assistance",
+        "federal homelessness funding",
+        "regional comparison"
+      ],
+      "systemTags": [
+        "Bay Area Continuums of Care",
+        "HUD Continuum of Care funding",
+        "county homelessness systems",
+        "Housing First",
+        "PIT methodology",
+        "San Francisco count methodology"
+      ],
+      "sourceClass": "Regional data journalism synthesizing county PIT releases and official interviews; underlying county reports and federal funding records required",
+      "evidenceTier": "TIER_2_REGIONAL_JOURNALISM",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "PRIMARY_DATA_CORROBORATION_REQUIRED",
+      "reviewPriority": "URGENT",
+      "summary": "The Chronicle reports that six Bay Area counties with released 2026 Point-in-Time results counted approximately 23,000 people experiencing homelessness, down from roughly 25,700 in the comparable 2024 regional effort. Alameda County declined from 9,450 to about 8,200, while San Mateo County increased slightly from just over 2,100 to more than 2,200 and Napa County rose from 414 to 428. Contra Costa remained below its 2022 peak but increased from 2025, and Sonoma was essentially flat from 2025 after a larger multiyear decline. County officials attributed progress to combinations of shelter, supportive housing, rental assistance, and state funding, while warning that proposed federal shifts away from permanent housing could reverse gains.",
+      "methodologicalLimitations": "The article compares preliminary or recently released county PIT totals collected on a single night and does not establish causal effects of any program. County count schedules differ: Contra Costa counts annually, while most counties count biennially. San Francisco changed its 2026 enumeration timing and procedures, complicating comparison with 2024. Marin and Solano had conducted counts but had not released results at publication, and Santa Clara was not included in the six-county total described. PIT counts undercount hidden and episodic homelessness, and county totals do not distinguish housing placements, shelter expansion, enforcement displacement, migration, mortality, or methodological changes without additional records.",
+      "suggestedRelatedRecords": [
+        "Final 2026 PIT reports, methodology appendices, count dates, geographic coverage, and confidence or imputation notes for all nine Bay Area counties",
+        "County-level sheltered and unsheltered totals by city, household type, age, race, disability, and living situation",
+        "Housing inventory counts and shelter-bed additions for 2024 through 2026",
+        "Permanent-housing placements, rental-assistance enrollments, exits, and 6- and 12-month housing-retention outcomes",
+        "Encampment closure, towing, citation, outreach, shelter-offer, and property-storage records during the comparison period",
+        "Returns to homelessness and inflow data from HMIS by county",
+        "HUD Continuum of Care award inventories and county exposure to proposed permanent-housing funding reductions",
+        "San Francisco's 2024 and 2026 PIT methodology documents and reconciliation analysis",
+        "Marin, Solano, and Santa Clara 2026 PIT releases when available",
+        "County budget and contract records identifying the state and local programs officials credit for changes"
+      ],
+      "verificationNotes": "Treat the Chronicle synthesis as a high-priority regional comparison and records roadmap, not as verified proof that homelessness declined uniformly or that any single intervention caused the reported changes. Preserve county-specific reference periods and methodological differences. No social or public post is treated as authoritative evidence in this intake.",
+      "verificationStatus": "NOT_VERIFIED"
+    }
+  ]
+}
