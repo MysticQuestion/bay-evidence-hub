@@ -22,6 +22,26 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-07-24-031",
+    rank: 31,
+    status: "WATCH",
+    title:
+      "Regional 2026 counts show homelessness declining across most reporting Bay Area counties, with important exceptions and comparability limits",
+    summary:
+      "New regional reporting synthesizes 2026 Point-in-Time results from six Bay Area counties that had released data by July 24. Those counties counted approximately 23,000 people experiencing homelessness, down from roughly 25,700 in the comparable 2024 effort. Alameda County reported a substantial decline, while San Mateo and Napa increased slightly; Contra Costa remained below its 2022 peak but rose from 2025, and Sonoma was essentially flat from 2025 after a larger multiyear decline. The reporting also warns that proposed federal shifts away from permanent-housing funding could reverse recent gains. These are PIT estimates, not a complete census or causal evaluation.",
+    whyItMatters:
+      "The regional decline is potentially consequential, but it cannot be interpreted responsibly without separating permanent-housing placements, shelter expansion, rental assistance, enforcement and displacement, migration, mortality, and methodology changes. County count schedules and methods differ, and San Francisco changed its 2026 enumeration procedures. The development creates a concrete evidence agenda for determining whether reported reductions represent durable housing outcomes or a temporary and partly methodological change.",
+    watch:
+      "Final 2026 PIT reports and methodology appendices for all nine counties; release of Marin, Solano, and Santa Clara results; sheltered versus unsheltered changes; county HMIS inflow, exits, returns to homelessness, and housing-retention measures; housing inventory and shelter-bed changes; rental-assistance and permanent-supportive-housing placements; encampment closure, towing, citation, outreach, and shelter-offer records; San Francisco's methodology reconciliation; HUD Continuum of Care award inventories; and county exposure to proposed federal permanent-housing funding reductions.",
+    geography: "Bay Area · nine-county regional relevance",
+    sourceClass:
+      "Regional data journalism · county PIT reports, HMIS outcomes, methodology records, and federal funding documents required",
+    publishedAt: "2026-07-24",
+    updatedAt: "2026-07-24T15:30:00-07:00",
+    sourceUrl:
+      "https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php",
+  },
+  {
     id: "BE-2026-07-22-030",
     rank: 30,
     status: "WATCH",
@@ -309,7 +329,6 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   },
   {
     id: "BE-2026-07-18-015",
-
     rank: 15,
     status: "WATCH",
     title:
