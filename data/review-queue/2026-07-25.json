@@ -1,0 +1,54 @@
+{
+  "retrievalDate": "2026-07-25",
+  "status": "REVIEW_QUEUE",
+  "items": [
+    {
+      "provisionalId": "BE-INTAKE-2026-07-25-SF-JULIA-MORGAN-SENIOR-HOUSING-001",
+      "title": "Historic Julia Morgan campus redevelopment would expand San Francisco senior housing to 122 units",
+      "publisher": "San Francisco Chronicle",
+      "author": "Laura Waxmann",
+      "url": "https://www.sfchronicle.com/realestate/article/marina-housing-safeway-julia-morgan-22359205.php",
+      "publicationDate": "2026-07-24",
+      "retrievalDate": "2026-07-25",
+      "geography": [
+        "San Francisco",
+        "Marina District",
+        "Bay Area"
+      ],
+      "topicTags": [
+        "senior housing",
+        "housing development",
+        "historic preservation",
+        "state housing law",
+        "land use"
+      ],
+      "systemTags": [
+        "San Francisco Planning Department",
+        "Heritage on the Marina",
+        "Sequoia Living",
+        "density bonus",
+        "housing streamlining"
+      ],
+      "sourceClass": "Reputable local housing and real-estate journalism describing a filed development application; planning records required",
+      "evidenceTier": "TIER_2_JOURNALISM",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "PRIMARY_RECORDS_REQUIRED",
+      "reviewPriority": "MEDIUM",
+      "summary": "Heritage on the Marina and Sequoia Living are proposing to preserve the historic Julia Morgan Building, replace other campus structures with a new eight-story residential building, and increase the senior-living campus to 122 units. The proposal would renovate 20 existing Julia Morgan Building apartments into 10 larger units, relocate the Stone Cottage for use as a public historic center, and rely in part on California housing-streamlining laws. The article reports that a city application was filed on July 24, 2026.",
+      "methodologicalLimitations": "The article reports the project concept and application filing but does not substitute for the filed planning application, entitlement pathway, affordability restrictions, care-level mix, resident-displacement plan, financing structure, environmental review, preservation approvals, construction schedule, or final approval. The 122-unit figure should be reconciled against existing occupied units, net additions, and care classifications.",
+      "suggestedRelatedRecords": [
+        "San Francisco Planning Department application and project intake records",
+        "Historic Preservation Commission filings and staff reports",
+        "Current and proposed unit counts by care level and affordability",
+        "Resident relocation and right-to-return plan",
+        "Heritage on the Marina and Sequoia Living development and operating agreements",
+        "Project financing sources and public subsidies",
+        "State housing-law eligibility analysis",
+        "Demolition, preservation, and environmental-review documents",
+        "Planning Commission hearing schedule and final entitlement decision"
+      ],
+      "verificationNotes": "Treat as a new housing-development intake item, not a verified project outcome. Do not add to Breaking Developments unless primary planning records confirm the filing and the project reaches a material entitlement, financing, displacement, or construction milestone.",
+      "verificationStatus": "NOT_VERIFIED"
+    }
+  ]
+}
