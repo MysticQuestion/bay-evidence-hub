@@ -1,7 +1,307 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-26T14:13:44.895Z",
+  "updatedAt": "2026-07-27T15:30:32.346Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-d341b498ac5abb99",
+      "dedupeKey": "doi:10.1080/13467581.2026.2706339",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Users’ psychological interactions in post-earthquake permanent housing: a PRISMA-guided scientometric and content analysis",
+      "authors": [
+        "Merve Yildizber Dinc",
+        "Irem Kose"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/13467581.2026.2706339",
+      "canonicalUrl": "https://doi.org/10.1080/13467581.2026.2706339",
+      "publicationDate": "2026-07-27",
+      "retrievalDate": "2026-07-27T15:30:32.346Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7ee135542f325af2",
+      "dedupeKey": "doi:10.3390/urbansci10080426",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Residents’ Responses to Urban Disaster Risks in the Guangdong–Hong Kong–Macao Greater Bay Area: A Systematic Review Using Bibliometric and Topic-Modelling Approaches",
+      "authors": [
+        "Qixiang Geng",
+        "Shufang Zhao",
+        "Hang Yang",
+        "Xi Wang"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/urbansci10080426",
+      "canonicalUrl": "https://doi.org/10.3390/urbansci10080426",
+      "publicationDate": "2026-07-25",
+      "retrievalDate": "2026-07-27T15:30:32.346Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7d599a9f2ba0ae3c",
+      "dedupeKey": "doi:10.17226/29515",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Approaches for Transitioning from Disease-Specific Programs to Integrated, Country-Led Health Care Systems",
+      "authors": [
+        "Rifat Atun",
+        "Donald M. Berwick",
+        "Wafaa El-Sadr",
+        "Diane Havlir",
+        "Osondu Ogbuoji"
+      ],
+      "publisher": "National Academies Press",
+      "doi": "10.17226/29515",
+      "canonicalUrl": "https://doi.org/10.17226/29515",
+      "publicationDate": "2026-07-26",
+      "retrievalDate": "2026-07-27T15:30:32.346Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e51d4ea8f43e54a1",
+      "dedupeKey": "doi:10.1080/02673037.2026.2705237",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "The price of not owning: housing discipline among highly educated renters in urban China",
+      "authors": [
+        "Haiyan Yang",
+        "Yini Shi"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02673037.2026.2705237",
+      "canonicalUrl": "https://doi.org/10.1080/02673037.2026.2705237",
+      "publicationDate": "2026-07-26",
+      "retrievalDate": "2026-07-27T15:30:32.346Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5776c0fc97a2fda7",
+      "dedupeKey": "doi:10.1201/9781003782254-133",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Evaluating Efficiency of Sustainable Waste Management Systems in Selected Public Housing in Lagos, Nigeria",
+      "authors": [
+        "F.O. Jegede",
+        "T.A. Bailey",
+        "E.Y. Ekeh",
+        "F.D. Jackson",
+        "O.W. Ajonye",
+        "O.N. Okere"
+      ],
+      "publisher": "CRC Press",
+      "doi": "10.1201/9781003782254-133",
+      "canonicalUrl": "https://doi.org/10.1201/9781003782254-133",
+      "publicationDate": "2026-07-27",
+      "retrievalDate": "2026-07-27T15:30:32.346Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3f6cfe0e0fd2d8bd",
+      "dedupeKey": "doi:10.1111/1540-6229.70065",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Real estate agents’ collaboration and housing outcomes",
+      "authors": [
+        "Lu Fang",
+        "Darren K. Hayunga",
+        "Henry J. Munneke"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1111/1540-6229.70065",
+      "canonicalUrl": "https://doi.org/10.1111/1540-6229.70065",
+      "publicationDate": "2026-07-26",
+      "retrievalDate": "2026-07-27T15:30:32.346Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f8ada7e2293260cc",
+      "dedupeKey": "doi:10.64628/aam.kkjfymk4a",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "The homelessness scourge in cities like London, Ont., exposes the evils of wealth inequality",
+      "authors": [
+        "Farid Saberi"
+      ],
+      "publisher": "The Conversation",
+      "doi": "10.64628/aam.kkjfymk4a",
+      "canonicalUrl": "https://doi.org/10.64628/aam.kkjfymk4a",
+      "publicationDate": "2026-07-26",
+      "retrievalDate": "2026-07-27T15:30:32.346Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-d359fed471c6d4fd",
       "dedupeKey": "doi:10.1080/15555240.2026.2701421",
