@@ -1,7 +1,533 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-27T15:30:32.346Z",
+  "updatedAt": "2026-07-28T15:04:37.080Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-6f09aa3e3fee69e3",
+      "dedupeKey": "doi:10.1080/02673037.2026.2705239",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Why inequality does not always lead to segregation: the role of social housing in the Netherlands",
+      "authors": [
+        "Javier San Millán",
+        "Clémentine Cottineau-Mugadza",
+        "Maarten Van Ham"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02673037.2026.2705239",
+      "canonicalUrl": "https://doi.org/10.1080/02673037.2026.2705239",
+      "publicationDate": "2026-07-28",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b511970c1dc65743",
+      "dedupeKey": "doi:10.70625/rlce/895",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Estrategias de gestión y su impacto en la sostenibilidad de los emprendimientos rurales: Un estudio de caso en la parroquia San Francisco de Novillo",
+      "authors": [
+        "José Wilfrido Castro Zambrano",
+        "Mallerly Jamileth Velásquez García",
+        "Martha Cecilia Bravo Cedeño"
+      ],
+      "publisher": "Alumni Editora",
+      "doi": "10.70625/rlce/895",
+      "canonicalUrl": "https://doi.org/10.70625/rlce/895",
+      "publicationDate": "2026-07-31",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-01dda3495974321e",
+      "dedupeKey": "doi:10.1016/j.tecto.2026.231329",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Stress state assessment through focal mechanism inversion in the San Salvador Metropolitan Area and its volcanic edifices, El Salvador",
+      "authors": [
+        "R.A. García-Castro",
+        "J.A. Álvarez-Gómez",
+        "C.E. Reinoza",
+        "L. Munguía",
+        "E. Glowacka",
+        "A. Staller"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.tecto.2026.231329",
+      "canonicalUrl": "https://doi.org/10.1016/j.tecto.2026.231329",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9d996af517fccc42",
+      "dedupeKey": "doi:10.17226/29516",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Toward Sustainable Country-Led Population Health Surveys",
+      "authors": [
+        "Samir Bhatt",
+        "Madeleine Short Fabic",
+        "Philippe Glaziou",
+        "Jeffrey Imai-Eaton",
+        "Irum Zaidi"
+      ],
+      "publisher": "National Academies Press",
+      "doi": "10.17226/29516",
+      "canonicalUrl": "https://doi.org/10.17226/29516",
+      "publicationDate": "2026-07-26",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-52c44ce3759dedfc",
+      "dedupeKey": "doi:10.1016/j.ypsc.2026.05.005",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "The Assessment and Management of Apathy in Neurocognitive Disorders",
+      "authors": [
+        "Nicolás Pérez Palmer",
+        "Daniel F. Camacho",
+        "Lala Forrest",
+        "Michelle L. Conroy"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.ypsc.2026.05.005",
+      "canonicalUrl": "https://doi.org/10.1016/j.ypsc.2026.05.005",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ac2725f3dc6c0b6c",
+      "dedupeKey": "doi:10.1080/15555240.2026.2708200",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Do Indian migrant nurses in Ireland face elevated stress and psychological distress in the workplace? A cross-sectional study",
+      "authors": [
+        "Anvar Sadath",
+        "Sindhu Thankachen",
+        "Praveen Kumar Rudra"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/15555240.2026.2708200",
+      "canonicalUrl": "https://doi.org/10.1080/15555240.2026.2708200",
+      "publicationDate": "2026-07-27",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7edcb72e630b9044",
+      "dedupeKey": "doi:10.1016/j.ypsc.2026.04.006",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Why Eating Disorder Treatment Outcomes Have Not Improved in over Two Decades",
+      "authors": [
+        "Cheri A. Levinson",
+        "Zoe Hynes",
+        "Savannah Hooper",
+        "Sara I. Buseman",
+        "Nicholas R. Farrell"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.ypsc.2026.04.006",
+      "canonicalUrl": "https://doi.org/10.1016/j.ypsc.2026.04.006",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c9911a058b05fd7d",
+      "dedupeKey": "doi:10.64628/aai.d9d9rxkrd",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Affordable housing often costs more to build than market-rate housing – Colorado is closing the gap",
+      "authors": [
+        "Solomon Greene"
+      ],
+      "publisher": "The Conversation",
+      "doi": "10.64628/aai.d9d9rxkrd",
+      "canonicalUrl": "https://doi.org/10.64628/aai.d9d9rxkrd",
+      "publicationDate": "2026-07-28",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4745bd10d81f35f0",
+      "dedupeKey": "doi:10.21608/auej.2026.422519.1943",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "\" Optical Illusion Techniques for Enhancing Spatial Perception in Affordable Housing Interiors in Egypt\"",
+      "authors": [
+        "Omar Magdy Elbahrawy",
+        "Ahmed ElQattan",
+        "Mohamed ElAdly"
+      ],
+      "publisher": "Egyptian Knowledge Bank",
+      "doi": "10.21608/auej.2026.422519.1943",
+      "canonicalUrl": "https://doi.org/10.21608/auej.2026.422519.1943",
+      "publicationDate": "2026-07-25",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f183d9701dc7535d",
+      "dedupeKey": "doi:10.1504/wrstsd.2027.10080170",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Assessing the sustainability challenges of affordable housing in Pithampurs mining and industrial areas using the Delphi method",
+      "authors": [
+        "Vivek Garg",
+        "Bimal Chandra Roy",
+        "Tiwari Pavan Kumar"
+      ],
+      "publisher": "Inderscience Publishers",
+      "doi": "10.1504/wrstsd.2027.10080170",
+      "canonicalUrl": "https://doi.org/10.1504/wrstsd.2027.10080170",
+      "publicationDate": "2027",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-0a0b69bac89981ab",
+      "dedupeKey": "doi:10.1080/10511482.2026.2699935",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "The Role of Housing in the Racial Wealth Gap, 1992–2022",
+      "authors": [
+        "Sisi Zhang",
+        "Lei Ding"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10511482.2026.2699935",
+      "canonicalUrl": "https://doi.org/10.1080/10511482.2026.2699935",
+      "publicationDate": "2026-07-28",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-aa6681012e47fd92",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ1pZOXM4M05rcFBDUWt1N2s5dEFRMWZFaXJlUFU2a3A0UlRMalhqZ0xqTDBDbEd3ekVMblJKbHRQVXgzRXJ6RFZMYWFBbzVSbWdKbHg3bEMtV2Q0TVE2Mk01bnNTcGJvX0VfTTBlNDRNcjRlYjVWYmtFWGJidWFwZGxCSUNaZzJ1ZXFCOHRGSDZIOVgtcG02RUNyZElEc3hqakYwYnUtUVRzNDlwb2pVMXlJSE54eVVKMUpvOXFmX3JGOE4yQV9kQzluU2FiQQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "St. Pete launches homebuyer, voluntary buyout programs through Sunrise recovery initiative - Florida Politics",
+      "authors": [],
+      "publisher": "Florida Politics",
+      "publisherUrl": "https://floridapolitics.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ1pZOXM4M05rcFBDUWt1N2s5dEFRMWZFaXJlUFU2a3A0UlRMalhqZ0xqTDBDbEd3ekVMblJKbHRQVXgzRXJ6RFZMYWFBbzVSbWdKbHg3bEMtV2Q0TVE2Mk01bnNTcGJvX0VfTTBlNDRNcjRlYjVWYmtFWGJidWFwZGxCSUNaZzJ1ZXFCOHRGSDZIOVgtcG02RUNyZElEc3hqakYwYnUtUVRzNDlwb2pVMXlJSE54eVVKMUpvOXFmX3JGOE4yQV9kQzluU2FiQQ?oc=5",
+      "publicationDate": "2026-07-27T20:22:59.000Z",
+      "retrievalDate": "2026-07-28T15:04:37.080Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-d341b498ac5abb99",
       "dedupeKey": "doi:10.1080/13467581.2026.2706339",
