@@ -30,6 +30,9 @@ export function EditorialImage({
           style={{ objectPosition: image.position ?? "center" }}
           loading={eager ? "eager" : "lazy"}
           fetchPriority={eager ? "high" : "auto"}
+          onError={(event) => {
+            event.currentTarget.style.visibility = "hidden";
+          }}
         />
       </div>
       <figcaption className="mt-2 flex flex-wrap justify-between gap-x-4 gap-y-1 text-xs leading-relaxed text-muted-foreground">

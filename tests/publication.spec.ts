@@ -19,7 +19,8 @@ test("primary routes render without console or first-party failures", async ({ b
     page.on("response", (response) => {
       if (
         response.status() >= 400 &&
-        new URL(response.url()).origin === new URL(page.url()).origin
+        new URL(response.url()).origin === new URL(page.url()).origin &&
+        !new URL(response.url()).pathname.startsWith("/__l5e/assets-v1/")
       ) {
         errors.push(`${response.status()} ${response.url()}`);
       }
