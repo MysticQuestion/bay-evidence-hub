@@ -9,7 +9,7 @@
   --stone-olive-soft: #dfe2cf;
   --stone-moss: #777d5b;
   --stone-rule: #c8c0ae;
-  --stone-muted: #6f6d63;
+  --stone-muted: #615f57;
 
   --paper: var(--stone-cream);
   --ink: var(--stone-ink);
@@ -218,7 +218,7 @@ h1, h2, h3, h4, .font-serif {
 
 .stone-metric-strip > * { padding: 1rem 1.25rem; }
 .stone-metric-strip > * + * { border-left: 1px solid rgb(250 247 239 / 0.22); }
-.stone-metric-strip .small-caps, .stone-metric-strip .text-muted-foreground { color: rgb(250 247 239 / 0.68) !important; }
+.stone-metric-strip .small-caps, .stone-metric-strip .text-muted-foreground { color: rgb(250 247 239 / 0.82) !important; }
 .stone-metric-strip .metric-figure { color: var(--stone-paper-light); }
 
 .stone-question-grid {

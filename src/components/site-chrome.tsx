@@ -251,7 +251,7 @@ export function SiteFooter() {
           </a>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[rgb(250_247_239_/_0.22)] pt-5 font-mono text-[10px] uppercase tracking-wide text-[rgb(250_247_239_/_0.52)]">
+        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[rgb(250_247_239_/_0.22)] pt-5 font-mono text-[10px] uppercase tracking-wide text-[rgb(250_247_239_/_0.78)]">
           <span>© {new Date().getFullYear()} Bay Evidence</span>
           <nav
             aria-label="Publication policies"

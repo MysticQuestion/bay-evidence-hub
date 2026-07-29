@@ -51,10 +51,15 @@ jobs:
           upload: never
           upload-database: false
 
+      - name: Stage CodeQL SARIF results
+        run: |
+          mkdir -p codeql-results
+          cp ../results/*.sarif codeql-results/
+
       - name: Preserve CodeQL SARIF results
         uses: actions/upload-artifact@v7
         with:
           name: codeql-javascript-typescript-sarif
-          path: ../results/*.sarif
+          path: codeql-results/*.sarif
           if-no-files-found: error
           retention-days: 30

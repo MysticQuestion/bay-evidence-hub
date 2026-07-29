@@ -13,7 +13,9 @@ export default defineConfig({
   webServer: process.env.PREVIEW_URL
     ? undefined
     : {
-        command: "npm run dev -- --host 127.0.0.1",
+        command: process.env.CI
+          ? "npm run preview -- --host 127.0.0.1"
+          : "npm run dev -- --host 127.0.0.1",
         url: "http://127.0.0.1:8080",
         reuseExistingServer: true,
         timeout: 120_000,
