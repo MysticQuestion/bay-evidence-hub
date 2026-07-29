@@ -1,7 +1,365 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-28T15:04:37.080Z",
+  "updatedAt": "2026-07-29T14:57:33.419Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-fafc5724a672ea16",
+      "dedupeKey": "doi:10.38124/ijisrt/26jul1068",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Resilience Architecture in Post-Disaster Area: A Case Study of the West Mamboro Independent Housing Relocation Area",
+      "authors": [
+        "Anne Rufaida",
+        "Puteri Fitriaty",
+        "Mashuri .",
+        "Muhammad Bakri",
+        "Zaenal Siradjuddin"
+      ],
+      "publisher": "International Journal of Innovative Science and Research Technology",
+      "doi": "10.38124/ijisrt/26jul1068",
+      "canonicalUrl": "https://doi.org/10.38124/ijisrt/26jul1068",
+      "publicationDate": "2026-07-29",
+      "retrievalDate": "2026-07-29T14:57:33.419Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1c36a9e1059454de",
+      "dedupeKey": "doi:10.1111/jan.70694",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Exploring the Impacts of Housing Instability on Intimate Partner Violence, Adverse Health and Risk Behaviours Among Women",
+      "authors": [
+        "Claudia L. Michaels",
+        "Jianfang Liu",
+        "Jean Jimenez",
+        "Maeve Brin",
+        "Nancy Glass",
+        "Amy K. Johnson",
+        "Mirjam‐Colette Kempf",
+        "Rebecca Schnall"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1111/jan.70694",
+      "canonicalUrl": "https://doi.org/10.1111/jan.70694",
+      "publicationDate": "2026-07-29",
+      "retrievalDate": "2026-07-29T14:57:33.419Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ce26760bc36696e6",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10453462/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Neighborhood Social Vulnerability and Oral Health Outcomes in California: A Census-Tract Ecological Analysis",
+      "authors": [
+        "Anna-Lena Asiedu¹",
+        "Collins Gaba²"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10453462/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10453462/v1",
+      "publicationDate": "2026-07-28",
+      "retrievalDate": "2026-07-29T14:57:33.419Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-79845c64a9533e1d",
+      "dedupeKey": "doi:10.1002/adaw.34988",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Voucher program in North Dakota celebrates 10‐year anniversary",
+      "authors": [
+        "Alison Knopf"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/adaw.34988",
+      "canonicalUrl": "https://doi.org/10.1002/adaw.34988",
+      "publicationDate": "2026-07-29",
+      "retrievalDate": "2026-07-29T14:57:33.419Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8b27aad3850ad5a9",
+      "dedupeKey": "doi:10.1186/s12875-026-03494-0",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Breast cancer screening for persons experiencing homelessness",
+      "authors": [
+        "Karie Feldman",
+        "Chirag Shah",
+        "Heather McKee Hurwitz"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12875-026-03494-0",
+      "canonicalUrl": "https://doi.org/10.1186/s12875-026-03494-0",
+      "publicationDate": "2026-07-28",
+      "retrievalDate": "2026-07-29T14:57:33.419Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9f0572db5a59589f",
+      "dedupeKey": "doi:10.35870/jemsi.v12i4.6492",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Pengaruh Strategi Promosi Voucher Berbasis Lokasi di TikTok terhadap Minat Beli Konsumen",
+      "authors": [
+        "Azril Akbar Agustiyanti",
+        "Chaerudin Chaerudin"
+      ],
+      "publisher": "Lembaga KITA",
+      "doi": "10.35870/jemsi.v12i4.6492",
+      "canonicalUrl": "https://doi.org/10.35870/jemsi.v12i4.6492",
+      "publicationDate": "2026-08-01",
+      "retrievalDate": "2026-07-29T14:57:33.419Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f633c54c273e3f55",
+      "dedupeKey": "doi:10.1002/pds.70444",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Comment on ‘Comparative Effectiveness and Safety of Three Oral Antihypertensive Therapies on Maternal and Infant Outcomes in a California Medicaid Population, 2016–2020’",
+      "authors": [
+        "Maajid Mohi Ud Din Malik",
+        "Rajesh Prasad Jayaswal"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/pds.70444",
+      "canonicalUrl": "https://doi.org/10.1002/pds.70444",
+      "publicationDate": "2026-07-27",
+      "retrievalDate": "2026-07-29T14:57:33.419Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-713e6b5e672e4021",
+      "dedupeKey": "doi:10.1108/ijhma-06-2026-0184",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Explainable fuzzy logic for sustainable housing investment risk assessment: evidence from Türkiye",
+      "authors": [
+        "Naci Büyükkaracığan"
+      ],
+      "publisher": "Emerald",
+      "doi": "10.1108/ijhma-06-2026-0184",
+      "canonicalUrl": "https://doi.org/10.1108/ijhma-06-2026-0184",
+      "publicationDate": "2026-07-29",
+      "retrievalDate": "2026-07-29T14:57:33.419Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-6f09aa3e3fee69e3",
       "dedupeKey": "doi:10.1080/02673037.2026.2705239",
