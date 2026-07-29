@@ -174,10 +174,10 @@ function RootComponent() {
       <SeoHeadSync />
       <div className="flex min-h-screen flex-col">
         <SiteHeader />
-        <BreakingDevelopments />
-        <main className="flex-1">
+        <main id="main-content" tabIndex={-1} className="flex-1">
           <Outlet />
         </main>
+        <BreakingDevelopments />
         <SiteFooter />
       </div>
     </QueryClientProvider>

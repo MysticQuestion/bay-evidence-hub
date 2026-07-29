@@ -1,0 +1,258 @@
+{
+  "baselineCommit": "4911d500c13bed92d160f1304b125973a99c333f",
+  "routes": [
+    {
+      "path": "/about-contact",
+      "file": "src/routes/about-contact.tsx"
+    },
+    {
+      "path": "/changes",
+      "file": "src/routes/changes.tsx"
+    },
+    {
+      "path": "/claims-evidence",
+      "file": "src/routes/claims-evidence.tsx"
+    },
+    {
+      "path": "/collections/:slug",
+      "file": "src/routes/collections.$slug.tsx"
+    },
+    {
+      "path": "/collections",
+      "file": "src/routes/collections.tsx"
+    },
+    {
+      "path": "/contribute",
+      "file": "src/routes/contribute.tsx"
+    },
+    {
+      "path": "/corpus",
+      "file": "src/routes/corpus.tsx"
+    },
+    {
+      "path": "/corrections",
+      "file": "src/routes/corrections.tsx"
+    },
+    {
+      "path": "/counties/:slug",
+      "file": "src/routes/counties.$slug.tsx"
+    },
+    {
+      "path": "/counties",
+      "file": "src/routes/counties.tsx"
+    },
+    {
+      "path": "/counts",
+      "file": "src/routes/counts.tsx"
+    },
+    {
+      "path": "/dashboards",
+      "file": "src/routes/dashboards.tsx"
+    },
+    {
+      "path": "/data-quality",
+      "file": "src/routes/data-quality.tsx"
+    },
+    {
+      "path": "/data/comparisons",
+      "file": "src/routes/data.comparisons.tsx"
+    },
+    {
+      "path": "/data/downloads",
+      "file": "src/routes/data.downloads.tsx"
+    },
+    {
+      "path": "/data/explorer",
+      "file": "src/routes/data.explorer.tsx"
+    },
+    {
+      "path": "/data/indicators",
+      "file": "src/routes/data.indicators.tsx"
+    },
+    {
+      "path": "/data/maps",
+      "file": "src/routes/data.maps.tsx"
+    },
+    {
+      "path": "/data",
+      "file": "src/routes/data.tsx"
+    },
+    {
+      "path": "/documents",
+      "file": "src/routes/documents.tsx"
+    },
+    {
+      "path": "/evidence-brief",
+      "file": "src/routes/evidence-brief.tsx"
+    },
+    {
+      "path": "/follow-the-money",
+      "file": "src/routes/follow-the-money.tsx"
+    },
+    {
+      "path": "/get-help",
+      "file": "src/routes/get-help.tsx"
+    },
+    {
+      "path": "/graph",
+      "file": "src/routes/graph.tsx"
+    },
+    {
+      "path": "/housing-gap",
+      "file": "src/routes/housing-gap.tsx"
+    },
+    {
+      "path": "/",
+      "file": "src/routes/index.tsx"
+    },
+    {
+      "path": "/journalism",
+      "file": "src/routes/journalism.tsx"
+    },
+    {
+      "path": "/latest-intake",
+      "file": "src/routes/latest-intake.tsx"
+    },
+    {
+      "path": "/library",
+      "file": "src/routes/library.tsx"
+    },
+    {
+      "path": "/methodology",
+      "file": "src/routes/methodology.tsx"
+    },
+    {
+      "path": "/news",
+      "file": "src/routes/news.tsx"
+    },
+    {
+      "path": "/oak-311",
+      "file": "src/routes/oak-311.tsx"
+    },
+    {
+      "path": "/organizations",
+      "file": "src/routes/organizations.tsx"
+    },
+    {
+      "path": "/people",
+      "file": "src/routes/people.tsx"
+    },
+    {
+      "path": "/privacy",
+      "file": "src/routes/privacy.tsx"
+    },
+    {
+      "path": "/programs/:slug",
+      "file": "src/routes/programs.$slug.tsx"
+    },
+    {
+      "path": "/programs",
+      "file": "src/routes/programs.index.tsx"
+    },
+    {
+      "path": "/properties",
+      "file": "src/routes/properties.tsx"
+    },
+    {
+      "path": "/providers",
+      "file": "src/routes/providers.tsx"
+    },
+    {
+      "path": "/publishers",
+      "file": "src/routes/publishers.tsx"
+    },
+    {
+      "path": "/questions",
+      "file": "src/routes/questions.tsx"
+    },
+    {
+      "path": "/reports/2026-pit-demographic-divergence",
+      "file": "src/routes/reports.2026-pit-demographic-divergence.tsx"
+    },
+    {
+      "path": "/reports/california-at-edge-of-the-american-housing-crisis",
+      "file": "src/routes/reports.california-at-edge-of-the-american-housing-crisis.tsx"
+    },
+    {
+      "path": "/reports",
+      "file": "src/routes/reports.tsx"
+    },
+    {
+      "path": "/research-domains",
+      "file": "src/routes/research-domains.tsx"
+    },
+    {
+      "path": "/resources",
+      "file": "src/routes/resources.tsx"
+    },
+    {
+      "path": "/sitemap.xml",
+      "file": "src/routes/sitemap[.]xml.ts"
+    },
+    {
+      "path": "/sources",
+      "file": "src/routes/sources.tsx"
+    },
+    {
+      "path": "/spending",
+      "file": "src/routes/spending.tsx"
+    },
+    {
+      "path": "/sweeps",
+      "file": "src/routes/sweeps.tsx"
+    },
+    {
+      "path": "/systems-review",
+      "file": "src/routes/systems-review.tsx"
+    },
+    {
+      "path": "/timeline",
+      "file": "src/routes/timeline.tsx"
+    },
+    {
+      "path": "/unknowns",
+      "file": "src/routes/unknowns.tsx"
+    },
+    {
+      "path": "/watch-listen",
+      "file": "src/routes/watch-listen.tsx"
+    },
+    {
+      "path": "/week-in-evidence",
+      "file": "src/routes/week-in-evidence.tsx"
+    }
+  ],
+  "internalLinks": [
+    "/",
+    "/about-contact",
+    "/collections",
+    "/collections/$slug",
+    "/contribute",
+    "/corpus",
+    "/corrections",
+    "/counties",
+    "/counties/$slug",
+    "/data/downloads",
+    "/data/indicators",
+    "/documents",
+    "/downloads/bay-evidence-vision-statement.pdf",
+    "/follow-the-money",
+    "/get-help",
+    "/latest-intake",
+    "/library",
+    "/methodology",
+    "/moderation-policy",
+    "/news",
+    "/oak-311",
+    "/privacy",
+    "/programs",
+    "/programs/$slug",
+    "/questions",
+    "/reports",
+    "/reports/california-at-edge-of-the-american-housing-crisis",
+    "/reports/california-poverty-homelessness-literature-review-2026.pdf",
+    "/spending",
+    "/timeline"
+  ],
+  "missingInternalRoutes": ["/moderation-policy"]
+}

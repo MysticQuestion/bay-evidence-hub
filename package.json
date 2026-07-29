@@ -14,6 +14,9 @@
     "corpus:validate": "node scripts/validate-corpus-ledger.mjs",
     "corpus:manifest": "node scripts/generate-corpus-manifest.mjs",
     "corpus:verify": "node scripts/generate-corpus-manifest.mjs --verify",
+    "content:inventory": "node scripts/content-inventory.mjs",
+    "content:verify": "node scripts/content-inventory.mjs --verify",
+    "downloads:verify": "node scripts/verify-downloads.mjs",
     "source:check": "node scripts/check-source-freshness.mjs",
     "research:discover": "node scripts/discover-research.mjs"
   },

@@ -15,6 +15,24 @@ export type BreakingDevelopment = {
   sourceUrl?: string;
 };
 
+export type EditorialStatus = "DISCOVERY" | "INTAKE" | "CORROBORATED" | "VERIFIED" | "SUPERSEDED";
+
+export function developmentSlug(item: BreakingDevelopment) {
+  return `${item.id.toLowerCase()}-${item.title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "")
+    .slice(0, 72)}`;
+}
+
+export function developmentEditorialStatus(item: BreakingDevelopment): EditorialStatus {
+  const source = item.sourceClass.toLowerCase();
+  if (/court order|state law|federal law|official/.test(source)) return "VERIFIED";
+  if (/required|unresolved|allegation/.test(source)) return "INTAKE";
+  if (item.sourceUrl) return "CORROBORATED";
+  return "DISCOVERY";
+}
+
 /**
  * Editorial feed for the front-page Breaking Developments module.
  * Append new vetted items here; do not mutate historical IDs.

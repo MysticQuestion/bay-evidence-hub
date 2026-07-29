@@ -1,0 +1,275 @@
+{
+  "baselineCommit": "4911d500c13bed92d160f1304b125973a99c333f",
+  "assets": [
+    {
+      "path": ".devcontainer/devcontainer.json",
+      "extension": ".json",
+      "bytes": 1308,
+      "sha256": "5f4d3cc1bfa18302dabd592b153928c01c1fad96d79ac5f59bf0f884f79afaee"
+    },
+    {
+      "path": ".lovable/project.json",
+      "extension": ".json",
+      "bytes": 124,
+      "sha256": "c9051e8fc10e50d4bb1ebb73ef2247baef2849d096e3c0bb8cbefac32fd6722d"
+    },
+    {
+      "path": "components.json",
+      "extension": ".json",
+      "bytes": 443,
+      "sha256": "37c484818824d2521eee3367e7aa2c2abbd19635d8103d19734b6e24603d0292"
+    },
+    {
+      "path": "data/candidates/review-queue.json",
+      "extension": ".json",
+      "bytes": 696616,
+      "sha256": "3a2bcf45825dda457a34659f3e5191b4ca37a2e64e9a35d2042b763b4d56b90c"
+    },
+    {
+      "path": "data/corpus/integrity-manifest.json",
+      "extension": ".json",
+      "bytes": 548,
+      "sha256": "9c72192b1d24532f2c35bc1aec11fd3749344895da99df55e63b0ed0938da481"
+    },
+    {
+      "path": "data/discovery-config.json",
+      "extension": ".json",
+      "bytes": 2294,
+      "sha256": "aa9b3b90313a91507f107efe432437caffbc69acd45c0c8c9a3ca02deb12075b"
+    },
+    {
+      "path": "data/provenance/hud-pit-2007-2024-bay-area.json",
+      "extension": ".json",
+      "bytes": 17420,
+      "sha256": "8940dc56621f37e3aa840e180095a3d93ccc701370287661e8f0ee4b633b9c18"
+    },
+    {
+      "path": "data/research-intake/2026-07-13-road-to-housing-enactment.json",
+      "extension": ".json",
+      "bytes": 2311,
+      "sha256": "a99a4b3639cfe689ecf6ac9eafa073152df0ff5eccdf8616b67ec39f0b3c9dfa"
+    },
+    {
+      "path": "data/review-queue/2026-07-10-daily-intake.json",
+      "extension": ".json",
+      "bytes": 5390,
+      "sha256": "ea3b3727a7c560a36bc8c83b108de83e55302417e94e81b74b4bb7dcd84fc23c"
+    },
+    {
+      "path": "data/review-queue/2026-07-11.json",
+      "extension": ".json",
+      "bytes": 5934,
+      "sha256": "fd67f0afaeca52ab8b562d5ec39460b680d863b45ad0a867306d24d5726cdad3"
+    },
+    {
+      "path": "data/review-queue/2026-07-12.json",
+      "extension": ".json",
+      "bytes": 2565,
+      "sha256": "457acd920a6a73e445cb6b4cc84979dc61674dcab892f9b1edf78b84eb532f75"
+    },
+    {
+      "path": "data/review-queue/2026-07-15.json",
+      "extension": ".json",
+      "bytes": 2882,
+      "sha256": "cda15277a80d724455f036460ece06672d8da5ab9f3eef055eab36f408d1d7d2"
+    },
+    {
+      "path": "data/review-queue/2026-07-16.json",
+      "extension": ".json",
+      "bytes": 3284,
+      "sha256": "cdfbb708ad4a2316d29ecc42d9b63b3ad33f8b76db17eccbc6b03063d73ae135"
+    },
+    {
+      "path": "data/review-queue/2026-07-17.json",
+      "extension": ".json",
+      "bytes": 3548,
+      "sha256": "86be59bd697240bf804e8ad0d55b4db018d3bc06d5a003b2dc8f2bc0d94dd9d7"
+    },
+    {
+      "path": "data/review-queue/2026-07-18.json",
+      "extension": ".json",
+      "bytes": 3231,
+      "sha256": "ac0e9ce3b26c514ba45184df2f02967ca147987360719cfbba7da37e2d43d8bd"
+    },
+    {
+      "path": "data/review-queue/2026-07-19.json",
+      "extension": ".json",
+      "bytes": 5344,
+      "sha256": "d2188d19bf3b9fc89385920a0c908d0c52a1555f8707d0e77aff0c8268e50c93"
+    },
+    {
+      "path": "data/review-queue/2026-07-20.json",
+      "extension": ".json",
+      "bytes": 3290,
+      "sha256": "f8f5103eb406b54f7d9ff549a8fda3450d617dc771be44a7914d655c36283009"
+    },
+    {
+      "path": "data/review-queue/2026-07-22.json",
+      "extension": ".json",
+      "bytes": 4415,
+      "sha256": "5dd80ae124b35909335a6b26dcba59ab6a9fe6470ffed299273237fbc7d69bce"
+    },
+    {
+      "path": "data/review-queue/2026-07-24.json",
+      "extension": ".json",
+      "bytes": 4833,
+      "sha256": "6a0d0866a08dd667e1a68045a25e4fad51a0e342bdde3b67bed273e9dd2e84d1"
+    },
+    {
+      "path": "data/review-queue/2026-07-25.json",
+      "extension": ".json",
+      "bytes": 3369,
+      "sha256": "8b5a63f5e65ffd2358075f819f57cf9da8e0cc5c245ea4b2376398c8e139bee1"
+    },
+    {
+      "path": "data/source-fingerprints.json",
+      "extension": ".json",
+      "bytes": 678,
+      "sha256": "3196d86ea7abf2d25d48a053cce08d24c1ee7ca6a334874907f96a95eeeb7454"
+    },
+    {
+      "path": "data/source-registry.json",
+      "extension": ".json",
+      "bytes": 1566,
+      "sha256": "f69ae2e9abb2261a67a95b3d9f0fa494255c5e1a6c13b1fe8a35528d01902ff5"
+    },
+    {
+      "path": "docs/audits/baseline-content-inventory.json",
+      "extension": ".json",
+      "bytes": 113183,
+      "sha256": "809adfcb02981d97e7d93ddd2817030ab9ba9cb598e6da46540219d124367282"
+    },
+    {
+      "path": "docs/audits/baseline-download-manifest.json",
+      "extension": ".json",
+      "bytes": 7982,
+      "sha256": "0d6659e3445ae96828d52ac79f053457521654668b58fbd77166cf41b2dcab70"
+    },
+    {
+      "path": "docs/audits/baseline-route-manifest.json",
+      "extension": ".json",
+      "bytes": 5661,
+      "sha256": "faf9bdc49b2357f4c4caab256f4b6111b04d2a91121d21731bb898a8edb719b4"
+    },
+    {
+      "path": "docs/audits/baseline-visual-asset-register.json",
+      "extension": ".json",
+      "bytes": 5030,
+      "sha256": "2e4d0776f708619051a333bcc14a1fdb27afa7c0bf746254874ad59c6598c139"
+    },
+    {
+      "path": "docs/audits/download-link-report.json",
+      "extension": ".json",
+      "bytes": 1183,
+      "sha256": "80818d243bd8921a34f5ea655e817d91d85f02184de6d2f70658ef7ba5b20c77"
+    },
+    {
+      "path": "package-lock.json",
+      "extension": ".json",
+      "bytes": 261943,
+      "sha256": "253527686e76596a75e0d558c539a164614a30e9e2f404276a3f2b86c0f18e31"
+    },
+    {
+      "path": "package.json",
+      "extension": ".json",
+      "bytes": 3486,
+      "sha256": "f6773733ae09295980a3c7ca887dbfa6d1a821a08d8ec3f4b168276d80d4f3b7"
+    },
+    {
+      "path": "public/bay-evidence-support-qr.svg",
+      "extension": ".svg",
+      "bytes": 12303,
+      "sha256": "c7c920d7338220a2620b31ae6548bf92d66a071dde6fb69aa865a3be9b54e661"
+    },
+    {
+      "path": "public/downloads/bay-evidence-vision-statement.pdf",
+      "extension": ".pdf",
+      "bytes": 5835,
+      "sha256": "ace86ea544eb8303f8f09ff39e0c362d504584be5eb5b4779ea0a79f356fad9e"
+    },
+    {
+      "path": "public/reports/2026-pit-demographic-divergence-bay-evidence.pdf",
+      "extension": ".pdf",
+      "bytes": 15124,
+      "sha256": "6199922dd44fa60e4bf826c5bf4bac7b4c3ef4ea25697ae645330995ea78d557"
+    },
+    {
+      "path": "public/reports/beyond-visibility-july-2026.pdf",
+      "extension": ".pdf",
+      "bytes": 7563,
+      "sha256": "1a3764615a6d5a93a977f299c2aa499a918b1b99dc73bdd2e05037328eae65e7"
+    },
+    {
+      "path": "public/reports/california-poverty-homelessness-literature-review-2026.pdf",
+      "extension": ".pdf",
+      "bytes": 105854,
+      "sha256": "f48493314f70d7eb86ccc956f9e370c0673271f3bdd92b920c20f2b0de13dc02"
+    },
+    {
+      "path": "public/support-qr.svg",
+      "extension": ".svg",
+      "bytes": 2810,
+      "sha256": "a729a0fb9f28c035627754c31fc5e81013e3e0de4b291a51971aeb174b9854c0"
+    },
+    {
+      "path": "src/assets/bay-bay.jpg.asset.json",
+      "extension": ".json",
+      "bytes": 441,
+      "sha256": "6ca40421fb0cee241b17321ace3e623365faf98979041136502b4bc69ff32cbb"
+    },
+    {
+      "path": "src/assets/bay-city.jpg.asset.json",
+      "extension": ".json",
+      "bytes": 443,
+      "sha256": "1511b6ac9157ea4e887fbfc84b2e5d86d741d153d7f9f9441ebf8c20670deff5"
+    },
+    {
+      "path": "src/assets/bay-civic.jpg.asset.json",
+      "extension": ".json",
+      "bytes": 446,
+      "sha256": "88ca3204416401d688a3dece7d6b47a0eecc1b3ce46c3874d71a5f1befed5470"
+    },
+    {
+      "path": "src/assets/bay-construction.jpg.asset.json",
+      "extension": ".json",
+      "bytes": 467,
+      "sha256": "008f11e92e1b9ae68d3e0ef24badc15feb094a0e3b3d582e5954269f8831bfde"
+    },
+    {
+      "path": "src/assets/bay-housing.jpg.asset.json",
+      "extension": ".json",
+      "bytes": 453,
+      "sha256": "39078f02add2add96d494f11fe320bdd7c40e388bb8c5329c2baf88c968ac1d3"
+    },
+    {
+      "path": "src/assets/bay-records.jpg.asset.json",
+      "extension": ".json",
+      "bytes": 453,
+      "sha256": "40c0c8f7593e9c841b1411ae593549f8b2f4bfa4a2924eb63047b79dfc582c67"
+    },
+    {
+      "path": "src/assets/bay-region.jpg.asset.json",
+      "extension": ".json",
+      "bytes": 451,
+      "sha256": "4ac9eed8335d3858bb400988ec4101a7914e9a382d943b8e57aa0bda5c067234"
+    },
+    {
+      "path": "src/assets/bay-street.jpg.asset.json",
+      "extension": ".json",
+      "bytes": 449,
+      "sha256": "d9e0d227c232b3096dcc47f5512cca6a7e9a3b144c5de7bb9a56ea449c5f1f10"
+    },
+    {
+      "path": "src/assets/support-qr.png.asset.json",
+      "extension": ".json",
+      "bytes": 449,
+      "sha256": "e81c146a4952d317123585ad699596195d9fdd375a2bec89e96865035e9766dc"
+    },
+    {
+      "path": "tsconfig.json",
+      "extension": ".json",
+      "bytes": 672,
+      "sha256": "8f085c1d4841928370f6922fc9b8cabe3dfe84d266fc734a08d3e0dc3f92490d"
+    }
+  ]
+}
