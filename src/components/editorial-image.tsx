@@ -23,6 +23,8 @@ export function EditorialImage({
       <div className="overflow-hidden border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)]">
         <img
           src={image.src}
+          width={image.width}
+          height={image.height}
           alt={image.alt}
           className={`${RATIO_CLASSES[ratio]} w-full object-cover contrast-[1.03] saturate-[1.08] brightness-[1.02]`}
           style={{ objectPosition: image.position ?? "center" }}
