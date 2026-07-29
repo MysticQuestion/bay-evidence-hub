@@ -94,8 +94,15 @@ project without explicit project identification and workflow approval.
 - Confirm external image permission records.
 - Resolve the pre-existing repository-wide formatting debt.
 - Investigate the one currently broken authoritative source.
-- Obtain verified deployment linkage and authorization before preview or
-  production promotion.
+- Complete the two still-running GitHub checks (`verify` and CodeQL).
+- Obtain explicit approval before production promotion.
 
-Preview, pull-request, and production URLs are intentionally blank until those
-artifacts exist and are verified.
+## Release artifacts
+
+- Draft pull request:
+  <https://github.com/MysticQuestion/bay-evidence-hub/pull/74>
+- Verified Vercel preview:
+  <https://bay-evidence-6x6rfgfcb-mysticquestions-projects.vercel.app>
+- Preview verification: Vercel deployment and protected-preview smoke checks
+  passed. Direct anonymous access redirects to Vercel authentication.
+- Production: not promoted.
