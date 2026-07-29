@@ -14,7 +14,7 @@ export default defineConfig({
     ? undefined
     : {
         command: process.env.CI
-          ? "npm run preview -- --host 127.0.0.1"
+          ? "npm run preview -- --host 127.0.0.1 --port 8080"
           : "npm run dev -- --host 127.0.0.1",
         url: "http://127.0.0.1:8080",
         reuseExistingServer: true,
