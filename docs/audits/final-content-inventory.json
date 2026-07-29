@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-07-29T22:55:06.127Z",
+  "generatedAt": "2026-07-29T23:07:11.043Z",
   "baselineCommit": "4911d500c13bed92d160f1304b125973a99c333f",
   "counts": {
-    "routes": 58,
-    "internalLinks": 32,
-    "externalUrls": 1248,
+    "routes": 60,
+    "internalLinks": 31,
+    "externalUrls": 1275,
     "corpusRecords": 127,
     "breakingDevelopments": 31,
     "newsArchiveItems": 27,
-    "assets": 45,
+    "assets": 63,
     "imageRegisters": 9
   },
   "routes": [
@@ -141,6 +141,10 @@
       "file": "src/routes/methodology.tsx"
     },
     {
+      "path": "/moderation-policy",
+      "file": "src/routes/moderation-policy.tsx"
+    },
+    {
       "path": "/news",
       "file": "src/routes/news.tsx"
     },
@@ -183,6 +187,10 @@
     {
       "path": "/questions",
       "file": "src/routes/questions.tsx"
+    },
+    {
+      "path": "/records",
+      "file": "src/routes/records.tsx"
     },
     {
       "path": "/reports/2026-pit-demographic-divergence",
@@ -263,7 +271,6 @@
     "/downloads/bay-evidence-vision-statement.pdf",
     "/follow-the-money",
     "/get-help",
-    "/latest-intake",
     "/library",
     "/methodology",
     "/moderation-policy",
@@ -271,18 +278,25 @@
     "/privacy",
     "/programs",
     "/programs/$slug",
-    "/questions",
+    "/records",
     "/reports",
-    "/reports/california-at-edge-of-the-american-housing-crisis",
-    "/reports/california-poverty-homelessness-literature-review-2026.pdf",
+    "/reports/2026-pit-demographic-divergence",
+    "/reports/beyond-visibility-july-2026.pdf",
     "/research-agenda",
     "/spending",
     "/timeline"
   ],
   "externalUrls": [
     "http://*",
+    "http://127.0.0.1:8080",
+    "http://bellard.org/jslinux/",
     "http://localhost:3000",
     "http://www.sitemaps.org/schemas/sitemap/0.9",
+    "http://www.w3.org/1998/Math/MathML",
+    "http://www.w3.org/1999/xhtml",
+    "http://www.w3.org/1999/xlink",
+    "http://www.w3.org/2000/svg",
+    "http://www.w3.org/XML/1998/namespace",
     "https://${resolved_url}",
     "https://*",
     "https://211alamedacounty.org/",
@@ -294,6 +308,7 @@
     "https://abode.org/maf",
     "https://abode.org/need-help",
     "https://abode.org/outreach",
+    "https://aka.ms/playwright/trace-viewer-file-protocol",
     "https://allhomeca.org",
     "https://arxiv.org/abs/2508.06409",
     "https://arxiv.org/abs/2606.00430",
@@ -729,6 +744,7 @@
     "https://escholarship.org/uc/item/5bg662mz",
     "https://eslint.org/donate",
     "https://files.hudexchange.info/reports/published/CoC_PopSub_CoC_${cocCode}-${year}_CA_${year}.pdf",
+    "https://firstamendmentcoalition.org/handbook/california-public-records-act/",
     "https://floridapolitics.com",
     "https://fonts.googleapis.com",
     "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap",
@@ -737,6 +753,7 @@
     "https://github.com/TanStack/router/issues",
     "https://github.com/chalk/ansi-styles?sponsor=1",
     "https://github.com/chalk/chalk?sponsor=1",
+    "https://github.com/chjj/term.js",
     "https://github.com/prettier/prettier?sponsor=1",
     "https://github.com/recharts/recharts/wiki/3.0-migration-guide",
     "https://github.com/sponsors/Boshen",
@@ -782,6 +799,7 @@
     "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2789907",
     "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2822410",
     "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0155065",
+    "https://json-schema.org/draft/2020-12/schema",
     "https://larkinstreetyouth.org",
     "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB79",
     "https://lifemoves.org",
@@ -832,6 +850,8 @@
     "https://nlihc.org",
     "https://norcalpublicmedia.org/20260625101344/news-feed/san-rafaels-city-sanctioned-homeless-encampment-closes-council-takes-steps-to-prevent-new-arrivals",
     "https://oag.ca.gov/news/press-releases/attorney-general-bonta-newsom-administration-take-legal-action-against-local",
+    "https://oaklandca.nextrequest.com/requests",
+    "https://oaklandca.nextrequest.com/requests/new",
     "https://oaklandside.org/2020/08/19/are-oaklands-community-cabin-sites-working/",
     "https://oaklandside.org/2022/09/19/oakland-homelessness-audit/",
     "https://oaklandside.org/2023/04/10/caltrans-wood-street-encampment-closure/",
@@ -867,6 +887,8 @@
     "https://projects.sfchronicle.com/sf-homeless/homeless-questions/",
     "https://projects.sfchronicle.com/sf-homeless/numbers/",
     "https://pubmed.ncbi.nlm.nih.gov/40931255/",
+    "https://reactjs.org/docs/error-decoder.html?invariant=",
+    "https://registry.npmjs.org/@axe-core/playwright/-/playwright-4.10.2.tgz",
     "https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.27.1.tgz",
     "https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.7.tgz",
     "https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.29.7.tgz",
@@ -951,6 +973,7 @@
     "https://registry.npmjs.org/@oxc-project/types/-/types-0.120.0.tgz",
     "https://registry.npmjs.org/@oxc-project/types/-/types-0.139.0.tgz",
     "https://registry.npmjs.org/@pkgr/core/-/core-0.3.6.tgz",
+    "https://registry.npmjs.org/@playwright/test/-/test-1.55.0.tgz",
     "https://registry.npmjs.org/@radix-ui/number/-/number-1.1.2.tgz",
     "https://registry.npmjs.org/@radix-ui/primitive/-/primitive-1.1.5.tgz",
     "https://registry.npmjs.org/@radix-ui/react-accordion/-/react-accordion-1.2.16.tgz",
@@ -1099,6 +1122,7 @@
     "https://registry.npmjs.org/ansis/-/ansis-4.3.1.tgz",
     "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz",
     "https://registry.npmjs.org/aria-hidden/-/aria-hidden-1.2.6.tgz",
+    "https://registry.npmjs.org/axe-core/-/axe-core-4.10.3.tgz",
     "https://registry.npmjs.org/babel-dead-code-elimination/-/babel-dead-code-elimination-1.0.12.tgz",
     "https://registry.npmjs.org/balanced-match/-/balanced-match-1.0.2.tgz",
     "https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz",
@@ -1179,6 +1203,7 @@
     "https://registry.npmjs.org/find-up/-/find-up-5.0.0.tgz",
     "https://registry.npmjs.org/flat-cache/-/flat-cache-4.0.1.tgz",
     "https://registry.npmjs.org/flatted/-/flatted-3.4.2.tgz",
+    "https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz",
     "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz",
     "https://registry.npmjs.org/gensync/-/gensync-1.0.0-beta.2.tgz",
     "https://registry.npmjs.org/get-nonce/-/get-nonce-1.0.1.tgz",
@@ -1254,6 +1279,8 @@
     "https://registry.npmjs.org/pathe/-/pathe-2.0.3.tgz",
     "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
     "https://registry.npmjs.org/picomatch/-/picomatch-4.0.5.tgz",
+    "https://registry.npmjs.org/playwright-core/-/playwright-core-1.55.0.tgz",
+    "https://registry.npmjs.org/playwright/-/playwright-1.55.0.tgz",
     "https://registry.npmjs.org/postcss/-/postcss-8.5.16.tgz",
     "https://registry.npmjs.org/prelude-ls/-/prelude-ls-1.2.1.tgz",
     "https://registry.npmjs.org/prettier-linter-helpers/-/prettier-linter-helpers-1.0.1.tgz",
@@ -1330,6 +1357,9 @@
     "https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz",
     "https://registry.npmjs.org/yocto-queue/-/yocto-queue-0.1.0.tgz",
     "https://registry.npmjs.org/zod/-/zod-4.4.3.tgz",
+    "https://sanfrancisco.nextrequest.com/",
+    "https://sanfrancisco.nextrequest.com/requests",
+    "https://sanfrancisco.nextrequest.com/requests/new",
     "https://sanjosespotlight.com/bay-area-has-third-largest-homeless-population-new-report-says/",
     "https://sanjosespotlight.com/columbus-park-homeless-encampment-cleared/",
     "https://sanjosespotlight.com/destination-home-homelessness-prevention-thousands-housed/",
@@ -1380,6 +1410,7 @@
     "https://www.businessinsider.com/san-francisco-billionaires-anthropic-openai-wealth-gap-2026-7",
     "https://www.capsolanojpa.gov/wp-content/uploads/2025/02/2024-Solano-Point-in-Time-Count-Report-FINAL-REVISED-optimized-8-19-24.pdf",
     "https://www.compass-sf.org",
+    "https://www.contracosta.ca.gov/2345/Public-Records",
     "https://www.dailybreeze.com",
     "https://www.deque.com/axe/",
     "https://www.doclands.com/the-way-home-the-most-vulnerable",
@@ -1437,9 +1468,11 @@
     "https://www.kvi.com",
     "https://www.latimes.com",
     "https://www.latimes.com/california/story/2024-04-03/california-audit-homekey-oversight",
+    "https://www.marincounty.gov/departments/county-counsel/public-records/request-public-record",
     "https://www.mckinsey.com/industries/public-sector/our-insights/the-ongoing-crisis-of-homelessness-in-the-bay-area-whats-working-whats-not",
     "https://www.mercurynews.com",
     "https://www.mercurynews.com/2022/06/15/santa-clara-county-homeless-count-2022/",
+    "https://www.muckrock.com/",
     "https://www.myjournalcourier.com/news/article/illinois-sues-us-department-permanent-housing-22337225.php",
     "https://www.napacounty.gov/m/newsflash/Home/Detail/732",
     "https://www.nbcbayarea.com/news/local/antioch-cop-punches-unhoused-woman/4110372/",
@@ -1448,6 +1481,7 @@
     "https://www.nbcbayarea.com/news/local/unhoused-urge-antioch-housing-project/4108274/",
     "https://www.oaklandauditor.com/wp-content/uploads/2022/09/20220919_Performance-Audit_The-City-of-Oaklands-Homelessness-Services_Final.pdf",
     "https://www.oaklandauditor.com/wp-content/uploads/2024/10/20241016_Audit-Recommendation-Follow-Up-Report-as-of-June-30-2024.pdf",
+    "https://www.oaklandca.gov/Government/Public-Records",
     "https://www.oaklandca.gov/services/oak-311",
     "https://www.oaklandca.gov/topics/homelessness",
     "https://www.packers.com",
@@ -1764,6 +1798,18 @@
       "sha256": "8940dc56621f37e3aa840e180095a3d93ccc701370287661e8f0ee4b633b9c18"
     },
     {
+      "path": "data/public-records/portal-directory.json",
+      "extension": ".json",
+      "bytes": 4553,
+      "sha256": "6ba4efd748dc7c602b53049111f0a13ab20d2e05d96031c8c85cb4642b2aa169"
+    },
+    {
+      "path": "data/public-records/records-request-ledger.schema.json",
+      "extension": ".json",
+      "bytes": 1729,
+      "sha256": "91fa5fdb44309354c333677457d54c2f090ecaebb810094772ee0c0192a8c141"
+    },
+    {
       "path": "data/research-intake/2026-07-13-road-to-housing-enactment.json",
       "extension": ".json",
       "bytes": 2311,
@@ -1881,19 +1927,115 @@
       "path": "docs/audits/download-link-report.json",
       "extension": ".json",
       "bytes": 1183,
-      "sha256": "80818d243bd8921a34f5ea655e817d91d85f02184de6d2f70658ef7ba5b20c77"
+      "sha256": "223663da3629509e997f4292a0637b72de0c7ab2b243b45af5eea0d584b0454f"
+    },
+    {
+      "path": "docs/audits/final-content-inventory.json",
+      "extension": ".json",
+      "bytes": 119743,
+      "sha256": "bd01013f5734350e8b7c93bca4c4af920f0e3d8f5fe6333901d4f14cce56f10b"
+    },
+    {
+      "path": "docs/audits/final-download-manifest.json",
+      "extension": ".json",
+      "bytes": 11890,
+      "sha256": "bb7912b303f277f6295c2fdc9d3a03b1c6a046c240498a47aef80c1f820b1738"
+    },
+    {
+      "path": "docs/audits/final-route-manifest.json",
+      "extension": ".json",
+      "bytes": 6019,
+      "sha256": "7b10f49affc6c94c411570217a08915d1f9724da8f1c3f9dd717d929f0b8aaa5"
+    },
+    {
+      "path": "docs/audits/final-visual-asset-register.json",
+      "extension": ".json",
+      "bytes": 5030,
+      "sha256": "2e4d0776f708619051a333bcc14a1fdb27afa7c0bf746254874ad59c6598c139"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-1-laptop.png",
+      "extension": ".png",
+      "bytes": 686720,
+      "sha256": "a3cad903e588fa3150c719dca2f21b46282a06ce147e8fc81ccaa3335c78a76c"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-1-mobile.png",
+      "extension": ".png",
+      "bytes": 553955,
+      "sha256": "93258b6d551fac8b7c383a067de7c7b0f06cd86158cbb56a6eb51f6d73e13cf4"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-1-tablet.png",
+      "extension": ".png",
+      "bytes": 648934,
+      "sha256": "857f738e232d011fe8c1c848eaff6f1d1f6ef32c8c0132689a74db63721be569"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-1-wide.png",
+      "extension": ".png",
+      "bytes": 854053,
+      "sha256": "e76fe931530c9a2de8908838d3dbaccd46409c73be8c68d568448fca9f5d7382"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-2-laptop.png",
+      "extension": ".png",
+      "bytes": 334681,
+      "sha256": "04fc388dde9eb7f83377c6b93d1e38bac8e4f68eaa6b4542f6a1c932d00fd44b"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-2-mobile.png",
+      "extension": ".png",
+      "bytes": 245909,
+      "sha256": "a1ec9679f5faf3ab443a3fe3bc975d41c3df9d43bafcafb1b0d8caf3cedb50d5"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-2-tablet.png",
+      "extension": ".png",
+      "bytes": 259876,
+      "sha256": "4d188678e2d25ae04c9fab9d4e19e339660593d473a4e6553f3751b5096f298d"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-2-wide.png",
+      "extension": ".png",
+      "bytes": 378083,
+      "sha256": "6992b62ac179f15ddf7a5cee998c2b477898ba4819a4e51a5c14ab3ba966796c"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-3-laptop.png",
+      "extension": ".png",
+      "bytes": 261177,
+      "sha256": "8007f1ab5a1af30db3d864c6c3630248b1e80d955c1e9901143df27c9edd520c"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-3-mobile.png",
+      "extension": ".png",
+      "bytes": 151232,
+      "sha256": "88b2f6a92b9eb18f9ecb9baa722c89831f1c85bf6bf596dce8a35990f898cea8"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-3-tablet.png",
+      "extension": ".png",
+      "bytes": 275880,
+      "sha256": "a6cb550e37efcb18991fe43de0328afbaaa44aae46d21fb0e0ad98505b9ddba6"
+    },
+    {
+      "path": "docs/audits/screenshots/cycle-3-wide.png",
+      "extension": ".png",
+      "bytes": 283058,
+      "sha256": "1e478ec0a4482a1367a35c83b5ac167a0a19b22f34b156bc25e8ccfaff71a89d"
     },
     {
       "path": "package-lock.json",
       "extension": ".json",
-      "bytes": 261943,
-      "sha256": "253527686e76596a75e0d558c539a164614a30e9e2f404276a3f2b86c0f18e31"
+      "bytes": 264851,
+      "sha256": "f7ea9d6199dce92784fdf037a15b667e1a71fbc3a77faf8e89eba84b4153f20a"
     },
     {
       "path": "package.json",
       "extension": ".json",
-      "bytes": 3486,
-      "sha256": "f6773733ae09295980a3c7ca887dbfa6d1a821a08d8ec3f4b168276d80d4f3b7"
+      "bytes": 3659,
+      "sha256": "8119c92966677245633c5e500e7580d9ab0c24fdfc21d7eb762e6fb06d974844"
     },
     {
       "path": "public/bay-evidence-support-qr.svg",
@@ -2103,9 +2245,7 @@
     }
   ],
   "validation": {
-    "missingInternalRoutes": [
-      "/moderation-policy"
-    ],
+    "missingInternalRoutes": [],
     "duplicateCorpusIds": [],
     "duplicateBreakingIds": [],
     "zeroByteAssets": []

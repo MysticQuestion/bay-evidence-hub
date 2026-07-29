@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bay Evidence public-records request ledger",
+  "type": "object",
+  "required": ["id", "researchQuestion", "agency", "department", "status", "lastUpdated"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^BE-PRR-[0-9]{4}-[0-9]{3}$" },
+    "researchQuestion": { "type": "string" },
+    "agency": { "type": "string" },
+    "department": { "type": "string" },
+    "portal": { "type": ["string", "null"] },
+    "requestText": { "type": ["string", "null"] },
+    "submissionDate": { "type": ["string", "null"], "format": "date" },
+    "statutoryDeterminationDate": { "type": ["string", "null"], "format": "date" },
+    "agencyRequestNumber": { "type": ["string", "null"] },
+    "status": {
+      "enum": [
+        "draft",
+        "submitted",
+        "clarification",
+        "determination",
+        "production",
+        "review",
+        "closed",
+        "appeal"
+      ]
+    },
+    "clarificationCorrespondence": { "type": "array", "items": { "type": "string" } },
+    "feeEstimate": { "type": ["number", "null"], "minimum": 0 },
+    "exemptionsCited": { "type": "array", "items": { "type": "string" } },
+    "productionDates": { "type": "array", "items": { "type": "string", "format": "date" } },
+    "fileInventory": { "type": "array", "items": { "type": "string" } },
+    "completenessAssessment": { "type": ["string", "null"] },
+    "appealOrMediationStatus": { "type": ["string", "null"] },
+    "relatedPublication": { "type": ["string", "null"] },
+    "publicReleaseUrl": { "type": ["string", "null"], "format": "uri" },
+    "notes": { "type": ["string", "null"] },
+    "lastUpdated": { "type": "string", "format": "date-time" }
+  }
+}

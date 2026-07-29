@@ -293,6 +293,22 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     priority: 0.9,
   },
   {
+    path: "/records",
+    title: "Public Records Desk · Bay Evidence",
+    description:
+      "Verified official starting points, request drafting guidance, and records-preservation workflow for Bay Area public records.",
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/research-agenda",
+    title: "Research Agenda · Bay Evidence",
+    description:
+      "Proposed and in-development Bay Evidence investigations, clearly separated from published findings.",
+    changefreq: "monthly",
+    priority: 0.5,
+  },
+  {
     path: "/reports/2026-pit-demographic-divergence",
     title: "Demographic Divergence in the 2026 PIT Counts · Bay Evidence",
     description:

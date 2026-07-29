@@ -130,6 +130,10 @@
       "file": "src/routes/methodology.tsx"
     },
     {
+      "path": "/moderation-policy",
+      "file": "src/routes/moderation-policy.tsx"
+    },
+    {
       "path": "/news",
       "file": "src/routes/news.tsx"
     },
@@ -172,6 +176,10 @@
     {
       "path": "/questions",
       "file": "src/routes/questions.tsx"
+    },
+    {
+      "path": "/records",
+      "file": "src/routes/records.tsx"
     },
     {
       "path": "/reports/2026-pit-demographic-divergence",
@@ -252,7 +260,6 @@
     "/downloads/bay-evidence-vision-statement.pdf",
     "/follow-the-money",
     "/get-help",
-    "/latest-intake",
     "/library",
     "/methodology",
     "/moderation-policy",
@@ -260,15 +267,13 @@
     "/privacy",
     "/programs",
     "/programs/$slug",
-    "/questions",
+    "/records",
     "/reports",
-    "/reports/california-at-edge-of-the-american-housing-crisis",
-    "/reports/california-poverty-homelessness-literature-review-2026.pdf",
+    "/reports/2026-pit-demographic-divergence",
+    "/reports/beyond-visibility-july-2026.pdf",
     "/research-agenda",
     "/spending",
     "/timeline"
   ],
-  "missingInternalRoutes": [
-    "/moderation-policy"
-  ]
+  "missingInternalRoutes": []
 }

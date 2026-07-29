@@ -193,6 +193,14 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link
+                  to="/records"
+                  className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}
+                >
+                  Public Records Desk →
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/get-help"
                   className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}
                 >
