@@ -6,7 +6,7 @@ const routes = ["/", "/reports", "/library", "/data", "/counties", "/get-help", 
 for (const route of routes) {
   test(`${route} has no serious accessibility violations`, async ({ page }) => {
     await page.goto(route);
-    await expect(page.locator("main")).toHaveAttribute("id", "main-content");
+    await expect(page.locator("main#main-content")).toHaveCount(1);
     await expect(page.locator("h1")).toHaveCount(1);
     const results = await new AxeBuilder({ page })
       .withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"])

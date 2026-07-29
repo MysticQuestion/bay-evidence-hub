@@ -76,7 +76,7 @@ function ReportsArchivePage() {
         lede="Two equal series: Evidence Briefs (what the record shows) and Follow the Money Briefs (where public dollars went and what durable result is documented)."
       />
 
-      <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
+      <div className="mx-auto max-w-6xl px-6 py-10 md:py-14">
         <EditorialImage image={EDITORIAL_IMAGES.housing} ratio="wide" className="mb-12" />
 
         <section aria-labelledby="series-title" className="mb-16">
@@ -199,7 +199,7 @@ function ReportsArchivePage() {
             text="Accountability chain, chain breaks, and verified spend anchors."
           />
         </section>
-      </main>
+      </div>
     </>
   );
 }

@@ -12,7 +12,17 @@ test("primary routes render without console or first-party failures", async ({ b
   for (const route of routes) {
     const page = await browser.newPage();
     page.on("console", (message) => {
-      if (message.type() === "error") errors.push(message.text());
+      if (message.type() === "error" && !message.text().startsWith("Failed to load resource:")) {
+        errors.push(message.text());
+      }
+    });
+    page.on("response", (response) => {
+      if (
+        response.status() >= 400 &&
+        new URL(response.url()).origin === new URL(page.url()).origin
+      ) {
+        errors.push(`${response.status()} ${response.url()}`);
+      }
     });
     page.on("requestfailed", (request) => {
       if (new URL(request.url()).origin === new URL(page.url()).origin) {

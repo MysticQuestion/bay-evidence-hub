@@ -33,7 +33,7 @@ function LibraryPage() {
         title="Research, records, and reporting"
         lede="Search verified source links covering public data, audits, scholarship, policy research, journalism, documentary work, and official records on homelessness and housing insecurity across the Bay Area."
       />
-      <main className="mx-auto max-w-7xl px-6 py-10">
+      <div className="mx-auto max-w-7xl px-6 py-10">
         <section className="rule-bottom mb-6 pb-6" aria-label="Library filters">
           <div className="grid gap-3 md:grid-cols-[1fr_14rem]">
             <label className="block">
@@ -72,7 +72,7 @@ function LibraryPage() {
             </article>
           ))}
         </div>
-      </main>
+      </div>
     </>
   );
 }
