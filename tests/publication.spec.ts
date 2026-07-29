@@ -7,20 +7,22 @@ const downloads = [
   "/downloads/bay-evidence-vision-statement.pdf",
 ];
 
-test("primary routes render without console or first-party failures", async ({ page }) => {
+test("primary routes render without console or first-party failures", async ({ browser }) => {
   const errors: string[] = [];
-  page.on("console", (message) => {
-    if (message.type() === "error") errors.push(message.text());
-  });
-  page.on("requestfailed", (request) => {
-    if (new URL(request.url()).origin === new URL(page.url()).origin) {
-      errors.push(`${request.method()} ${request.url()}`);
-    }
-  });
   for (const route of routes) {
+    const page = await browser.newPage();
+    page.on("console", (message) => {
+      if (message.type() === "error") errors.push(message.text());
+    });
+    page.on("requestfailed", (request) => {
+      if (new URL(request.url()).origin === new URL(page.url()).origin) {
+        errors.push(`${request.method()} ${request.url()}`);
+      }
+    });
     const response = await page.goto(route);
     expect(response?.ok(), route).toBeTruthy();
     await expect(page.locator("h1")).toHaveCount(1);
+    await page.close();
   }
   expect(errors).toEqual([]);
 });
