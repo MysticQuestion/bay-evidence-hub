@@ -1,7 +1,148 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-29T14:57:33.419Z",
+  "updatedAt": "2026-07-30T14:54:16.047Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-36a5ad56fc813b93",
+      "dedupeKey": "doi:10.1016/j.regsciurbeco.2026.104265",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Housing market pressures and post-earthquake displacement: Evidence from the 2023 Türkiye earthquakes",
+      "authors": [
+        "Muhammed Hamza Kayrıcı",
+        "Yusuf Emre Akgündüz"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.regsciurbeco.2026.104265",
+      "canonicalUrl": "https://doi.org/10.1016/j.regsciurbeco.2026.104265",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-07-30T14:54:16.047Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-68e8320937d655da",
+      "dedupeKey": "doi:10.1016/j.tranpol.2026.104325",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "The implementation impact of the combined-port policy in the Guangdong–Hong Kong–Macao Greater Bay Area: A causal effect analysis",
+      "authors": [
+        "Huida Zhao",
+        "Tingfang Li",
+        "Chanjuan Liu"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.tranpol.2026.104325",
+      "canonicalUrl": "https://doi.org/10.1016/j.tranpol.2026.104325",
+      "publicationDate": "2026-10",
+      "retrievalDate": "2026-07-30T14:54:16.047Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-253e89a6f89e89b8",
+      "dedupeKey": "doi:10.1080/10511482.2026.2688182",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Where Did They Go After HOPE VI? A Longitudinal Study of Long-Term Neighborhood Attainment Outcomes in Chicago",
+      "authors": [
+        "Wenfei Xu",
+        "Yeonhwa Lee",
+        "Yining Lei",
+        "Zihao Zhou",
+        "Yucheng Zhang",
+        "Lance Freeman"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10511482.2026.2688182",
+      "canonicalUrl": "https://doi.org/10.1080/10511482.2026.2688182",
+      "publicationDate": "2026-07-29",
+      "retrievalDate": "2026-07-30T14:54:16.047Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-fafc5724a672ea16",
       "dedupeKey": "doi:10.38124/ijisrt/26jul1068",
