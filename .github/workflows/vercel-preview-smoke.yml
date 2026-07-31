@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       deployment_url:
-        description: "Optional Vercel preview URL to validate (defaults to protected preview URL)"
+        description: "Optional Vercel deployment URL to validate (defaults to production project alias)"
         required: false
         type: string
 
@@ -13,7 +13,9 @@ permissions:
   contents: read
 
 env:
-  DEFAULT_DEPLOYMENT_URL: https://bay-evidence-pndnasp88-mysticquestions-projects.vercel.app
+  # Stable project production alias (Vercel Authentication required; bypass secret used below).
+  # Prefer event/manual URLs when present. Do not hard-code ephemeral deployment hostnames.
+  DEFAULT_DEPLOYMENT_URL: https://bay-evidence-hub-mysticquestions-projects.vercel.app
 
 jobs:
   smoke-test:
@@ -21,7 +23,10 @@ jobs:
       github.event_name == 'workflow_dispatch' ||
       (github.event_name == 'deployment_status' &&
       github.event.deployment_status.state == 'success' &&
-      (github.event.deployment.environment == 'Preview' || github.event.deployment.environment == 'preview'))
+      (github.event.deployment.environment == 'Preview' ||
+       github.event.deployment.environment == 'preview' ||
+       github.event.deployment.environment == 'Production' ||
+       github.event.deployment.environment == 'production'))
     runs-on: ubuntu-latest
     steps:
       - name: Resolve deployment URL
@@ -29,13 +34,14 @@ jobs:
         env:
           MANUAL_DEPLOYMENT_URL: ${{ inputs.deployment_url }}
           EVENT_DEPLOYMENT_URL: ${{ github.event.deployment_status.environment_url || github.event.deployment_status.target_url || github.event.deployment_status.deployment_url }}
+          EVENT_ENVIRONMENT: ${{ github.event.deployment.environment }}
         run: |
           set -euo pipefail
 
           resolved_url=""
-          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ] && [ -n "${MANUAL_DEPLOYMENT_URL}" ]; then
+          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ] && [ -n "${MANUAL_DEPLOYMENT_URL:-}" ]; then
             resolved_url="${MANUAL_DEPLOYMENT_URL}"
-          elif [ "${GITHUB_EVENT_NAME}" = "deployment_status" ] && [ -n "${EVENT_DEPLOYMENT_URL}" ]; then
+          elif [ "${GITHUB_EVENT_NAME}" = "deployment_status" ] && [ -n "${EVENT_DEPLOYMENT_URL:-}" ]; then
             resolved_url="${EVENT_DEPLOYMENT_URL}"
           else
             resolved_url="${DEFAULT_DEPLOYMENT_URL}"
@@ -47,10 +53,12 @@ jobs:
 
           resolved_url="${resolved_url%/}"
           echo "deployment_url=${resolved_url}" >> "${GITHUB_OUTPUT}"
+          echo "environment=${EVENT_ENVIRONMENT:-manual}" >> "${GITHUB_OUTPUT}"
 
       - name: Validate homepage and important public routes
         env:
           DEPLOYMENT_URL: ${{ steps.resolve-url.outputs.deployment_url }}
+          DEPLOYMENT_ENVIRONMENT: ${{ steps.resolve-url.outputs.environment }}
           VERCEL_AUTOMATION_BYPASS_SECRET: ${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
         run: |
           set -euo pipefail
@@ -111,9 +119,10 @@ jobs:
           done
 
           {
-            echo "### Vercel preview smoke test results"
+            echo "### Vercel smoke test results"
             echo
             echo "- Deployment URL: \`${DEPLOYMENT_URL}\`"
+            echo "- Environment: \`${DEPLOYMENT_ENVIRONMENT}\`"
             echo
             echo "| Route | Path | HTTP status | Classification |"
             echo "| --- | --- | ---: | --- |"

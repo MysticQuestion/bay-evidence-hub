@@ -1,33 +1,35 @@
 # Bay Evidence — Deployment and Releases
 
-**Last reviewed:** 2026-07-10  
-**Stack:** TanStack Start + React 19 + Vite + Tailwind CSS v4 + Nitro (Cloudflare Workers)  
+**Last reviewed:** 2026-07-30  
+**Stack:** TanStack Start + React 19 + Vite + Tailwind CSS v4 + Nitro  
+**Primary hosts:** Vercel (Git-integrated project `bay-evidence-hub`) and Lovable sync
 
 ---
 
 ## Deployment architecture
 
-Bay Evidence is a TanStack Start application built for deployment to
-**Cloudflare Workers** via Nitro (configured in `@lovable.dev/vite-tanstack-config`).
-
-The application is **connected to Lovable**. Commits to the `main` branch sync
-back to Lovable automatically. See the `AGENTS.md` warning: do not rewrite
-published git history.
-
-### Build pipeline
+Bay Evidence is a TanStack Start application. The production build is produced by:
 
 ```
 npm run build
 ```
 
-Produces a `dist/` directory with:
-- `dist/public/` — static assets (JS, CSS, fonts)
-- `dist/server/` — Cloudflare Worker entry point
+Nitro emits serverless/worker output under `.output/` (and related Wrangler metadata used by the Lovable/Cloudflare path). Vercel builds the same `npm run build` pipeline via the connected GitHub repository and framework preset `tanstack-start-lovable`.
+
+### Hosts
+
+| Host | Role | Notes |
+|---|---|---|
+| **Vercel** project `bay-evidence-hub` (team `mysticquestions-projects`) | Git production + preview deploys | Previews work for human-authored branches. Recent `main` production deploys from `bay-evidence-bot` have been **BLOCKED** by Vercel author policy. |
+| **Lovable** (`https://bay-evidence-hub.lovable.app`) | Still serves a public site | Canonical SEO URLs currently point here (`src/lib/seo.ts`). |
+| Custom domain `bayevidence.org` | **Not ready** | DNS is NXDOMAIN as of 2026-07-30. Do not advertise until DNS + Vercel domain attachment succeed. |
+
+See `AGENTS.md`: do not rewrite published git history on `main`.
 
 ### Server entry
 
 ```
-src/server.ts  →  Cloudflare Worker handler
+src/server.ts  →  SSR / Nitro server entry
 src/start.ts   →  TanStack Start middleware (security headers, error handling)
 ```
 
@@ -37,21 +39,55 @@ src/start.ts   →  TanStack Start middleware (security headers, error handling)
 
 ### Required environment variables
 
-None. Bay Evidence does not require any environment variables to serve
-the public site. The OAK 311 server function uses the SeeClickFix public API
-without authentication.
+None to serve the public site. The OAK 311 server function uses the SeeClickFix public API without authentication.
 
-### Optional environment variables
+### Optional / operational variables
 
 | Variable | Purpose | Where to configure |
 |---|---|---|
-| `GITLEAKS_LICENSE` | Enables full gitleaks secret scanning | GitHub Codespaces/Actions secrets |
+| `GITLEAKS_LICENSE` | Full gitleaks secret scanning | GitHub Actions secrets |
+| `VERCEL_AUTOMATION_BYPASS_SECRET` | Smoke tests against Vercel Authentication-protected URLs | GitHub Actions secret (must match Vercel project automation bypass) |
+| `VITE_SITE_URL` | Future public canonical origin override | Vercel project env (not wired as sole source yet; code still defaults to Lovable URL) |
 
 ### Development secrets
 
-Document optional development secrets in GitHub Codespaces secrets or
-repository/organization secret systems. Do not commit any credentials to
-the repository.
+Document optional development secrets in GitHub Codespaces secrets or repository/organization secret systems. Do not commit credentials.
+
+---
+
+## Vercel production readiness checklist
+
+Use this before promoting a Vercel production cutover:
+
+1. **Git author / bot deploys**  
+   Production deployments authored only by `bay-evidence-bot` are currently **BLOCKED** on Vercel.  
+   Fixes (pick one):
+   - Redeploy latest `main` from the Vercel dashboard as a team member, or
+   - Push a human-authored commit to `main` that triggers a production deploy, or
+   - Add the bot identity to the Vercel team / relax “only team members can deploy production”.
+
+2. **Smoke tests**  
+   - Workflow: `.github/workflows/vercel-preview-smoke.yml`  
+   - Secret: `VERCEL_AUTOMATION_BYPASS_SECRET` (present)  
+   - Triggers: successful Preview **and** Production `deployment_status`, plus manual `workflow_dispatch`  
+   - Default URL: project alias `https://bay-evidence-hub-mysticquestions-projects.vercel.app`
+
+3. **Quality gate**  
+   Local/CI must pass:
+   - `npm install --legacy-peer-deps` (or `npm ci --legacy-peer-deps` after lockfile sync)
+   - `npm run corpus:validate`
+   - `npm run data:validate`
+   - `npm run build`
+   - `npx tsc --noEmit`
+
+4. **Custom domain**  
+   Point DNS for the public hostname to Vercel, attach the domain on the project, then update `SITE_URL` / sitemap base URL away from `bay-evidence-hub.lovable.app`.
+
+5. **Deployment protection**  
+   Vercel Authentication is enabled for all non-custom-domain URLs (`all_except_custom_domains`). Public cutover requires either a custom domain or intentional protection disable for production.
+
+6. **Editorial overhaul branch**  
+   Draft PR #74 (`codex/bay-evidence-editorial-system`) has successful Vercel previews and green smoke tests. Merge only after product review; it is not yet production.
 
 ---
 
@@ -59,61 +95,51 @@ the repository.
 
 ### Automated on every PR (quality-gate.yml)
 
-1. `npm run corpus:validate` — verifies 127-record corpus completeness and integrity manifest
-2. `npm run build` — verifies production build
-3. `npx tsc --noEmit` — verifies TypeScript
+1. `npm run corpus:validate` — 127-record corpus completeness and integrity manifest  
+2. `npm run build` — production build  
+3. `npx tsc --noEmit` — TypeScript  
+4. Targeted prettier/eslint on launch-critical paths  
+5. `npm run data:validate` — PIT/HUD provenance
 
 ### Automated on every PR (data-integrity.yml, when data files change)
 
-1. `node scripts/validate-pit-counts.mjs`
-2. `node scripts/validate-corpus-ledger.mjs`
+1. `node scripts/validate-pit-counts.mjs`  
+2. `node scripts/validate-corpus-ledger.mjs`  
 3. `node scripts/validate-evidence-schema.mjs`
 
 ### Automated on PRs and pushes to main (security-scan.yml)
 
-1. `npm audit --audit-level=high` — dependency vulnerability audit
-2. `gitleaks` — secret scanning
+1. `npm audit --audit-level=high`  
+2. `gitleaks`
 
 ### Automated weekly (codeql.yml)
 
 1. GitHub CodeQL JavaScript/TypeScript analysis
 
-### Automated daily (source-freshness.yml)
+### Automated daily (source-freshness.yml / daily-research-discovery.yml)
 
-1. `node scripts/check-source-freshness.mjs` — checks authoritative source URLs
-2. Commits updated fingerprints if sources have changed
-3. Opens GitHub issues for changed or broken sources
+1. Source fingerprint refresh  
+2. Research candidate discovery into `data/candidates/review-queue.json`  
+   **Note:** these commits use `bay-evidence-bot` and currently fail to promote on Vercel production.
 
-### Automated daily (daily-research-discovery.yml)
+### Vercel smoke tests (vercel-preview-smoke.yml)
 
-1. `node scripts/discover-research.mjs` — finds new research candidates
-2. Commits updated `data/candidates/review-queue.json`
+1. On successful Preview/Production deployment status, or manual dispatch  
+2. Hit key public routes with `x-vercel-protection-bypass`  
+3. Fail distinctly on protection (401/403) vs app-level non-2xx
 
 ---
 
-## Hosting-layer security configuration (Cloudflare)
+## Hosting-layer security
 
-The following security controls are set at the application layer (`src/start.ts`)
-but should also be configured at the Cloudflare layer for defense in depth:
-
-| Control | Application layer | Cloudflare layer |
-|---|---|---|
-| HSTS | ✓ (max-age=31536000) | Configure via SSL/TLS settings |
-| CSP | ✓ | — |
-| X-Content-Type-Options | ✓ | — |
-| X-Frame-Options | ✓ | — |
-| Referrer-Policy | ✓ | — |
-| Permissions-Policy | ✓ | — |
-| DDoS protection | — | Enable Cloudflare DDoS |
-| Bot management | — | Enable Cloudflare Bot Management |
-| Rate limiting (community input) | ✓ (in-memory) | Add Cloudflare Rate Limiting on `/contribute` |
-| WAF rules | — | Consider custom WAF for `/contribute` |
+Application headers are set in `src/start.ts` (HSTS, CSP, X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy). Configure equivalent controls on Vercel (and Cloudflare if still in path) for defense in depth.
 
 ### HSTS preload
 
 Before enrolling in the HSTS preload list:
-1. Verify HTTPS is working correctly on all subdomains
-2. Confirm `Strict-Transport-Security` header is being sent
+
+1. Verify HTTPS on all public hostnames  
+2. Confirm `Strict-Transport-Security` is sent  
 3. Submit at https://hstspreload.org
 
 ---
@@ -126,46 +152,26 @@ See `EVIDENCE_PROMOTION_WORKFLOW.md §5`.
 
 ### Application rollback
 
-Cloudflare Workers deployments support rollback via the Cloudflare dashboard
-or `wrangler rollback`. Because Lovable syncs from `main`, application rollbacks
-should be done by reverting the specific commit in `main` (not force-push) and
-allowing the deployment pipeline to re-run.
+- **Vercel:** promote a previous READY production deployment from the dashboard, or revert the commit on `main` (no force-push) and redeploy.  
+- **Lovable:** commits to `main` sync automatically; prefer git revert over history rewrite.
 
 ---
 
 ## Branch strategy
 
-- `main` — production. All commits sync to Lovable and deploy.
-- Feature branches — for all development. PR into `main` with CI passing.
-- Do not rebase or force-push any commit that has already been pushed to `main`.
+- `main` — production candidate. Bot data commits currently block Vercel production promotion.  
+- Feature / draft branches — preview deploys on Vercel when authored by team members.  
+- Do not rebase or force-push commits already on `main`.
 
 ---
 
 ## What requires human review before deployment
 
 Any change to:
-- `data/corpus/bahec-source-ledger.md` — must include regenerated integrity manifest
-- `src/lib/sources.ts` — requires evidence tier and methodology review
-- `data/source-registry.json` — authoritative source governance
-- `.github/workflows/` — workflow permissions and security controls
-- `src/start.ts` — security headers middleware
-- `src/lib/oak311.functions.ts` — upstream API security controls
-- `src/lib/community/` — editorial firewall implementation
 
----
-
-## First deployment checklist
-
-Before the first public deployment:
-
-- [ ] Configure `security@bayevidence.org` (referenced in `SECURITY.md`)
-- [ ] Configure `privacy@bayevidence.org` (referenced in `PRIVACY_AND_PII_POLICY.md`)
-- [ ] Enable Cloudflare HSTS and verify HTTPS
-- [ ] Configure Cloudflare rate limiting on `/contribute`
-- [ ] Configure Cloudflare bot management
-- [ ] Upgrade in-memory rate limiter to Cloudflare KV or Durable Objects
-- [ ] Enroll in HSTS preload when confident in HTTPS stability
-- [ ] Set up gitleaks license if using full scan mode
-- [ ] Review and update all resource records in `src/lib/help/resources.ts`
-- [ ] Verify all Get Help phone numbers, websites, and hours are current
-- [ ] Set up a database for community submission moderation queue (optional, see `src/lib/community/submission.functions.ts`)
+- `data/corpus/bahec-source-ledger.md` — regenerate integrity manifest  
+- `src/lib/sources.ts` — evidence tier and methodology review  
+- `data/source-registry.json` — authoritative source governance  
+- `.github/workflows/` — workflow permissions and security controls  
+- SEO base URL / custom domain cutover  
+- Merging the editorial overhaul (PR #74) to production
