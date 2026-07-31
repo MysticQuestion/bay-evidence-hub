@@ -1,7 +1,471 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-07-30T14:54:16.047Z",
+  "updatedAt": "2026-07-31T15:08:25.856Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-6f56813dae3989f9",
+      "dedupeKey": "doi:10.22320/07196466.2026.44.069.05",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Colegio San Francisco Javier. Arquitectura, educación y patrimonio jesuítico en la ciudad de Puerto Montt, Chile",
+      "authors": [
+        "José Marcelo Bravo-Sánchez",
+        "Diana Obando-Aedo",
+        "Patricio Hernán Duarte-Gutiérrez"
+      ],
+      "publisher": "Universidad del Bio Bio",
+      "doi": "10.22320/07196466.2026.44.069.05",
+      "canonicalUrl": "https://doi.org/10.22320/07196466.2026.44.069.05",
+      "publicationDate": "2026-07-30",
+      "retrievalDate": "2026-07-31T15:08:25.856Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-05942425d4c34e05",
+      "dedupeKey": "doi:10.1093/milmed/usag340",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Suicide Attempts by Gender Among Veterans Experiencing Housing Instability",
+      "authors": [
+        "Abby Mulcahy",
+        "John R Blosnich",
+        "Aerin deRussy",
+        "Joshua Richman",
+        "Melissa E Dichter",
+        "Gala True",
+        "Ann Elizabeth Montgomery"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "doi": "10.1093/milmed/usag340",
+      "canonicalUrl": "https://doi.org/10.1093/milmed/usag340",
+      "publicationDate": "2026-07-30",
+      "retrievalDate": "2026-07-31T15:08:25.856Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f3ea944e913b0011",
+      "dedupeKey": "doi:10.2196/95347",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Development of Sarcopenia Management Systems for Former Homeless Older Adults Residing in Supportive Housing: Mixed Methods Study",
+      "authors": [
+        "Phatcharaphon Whaikid",
+        "Noppawan Piaseu",
+        "Tiraporn Junda",
+        "Kamonrat Kittipimpanon",
+        "Anita M Souza",
+        "Kulapong Jayanama"
+      ],
+      "publisher": "JMIR Publications Inc.",
+      "doi": "10.2196/95347",
+      "canonicalUrl": "https://doi.org/10.2196/95347",
+      "publicationDate": "2026-07-29",
+      "retrievalDate": "2026-07-31T15:08:25.856Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b36d77f68b2a8c15",
+      "dedupeKey": "doi:10.7203/ciriec-e.117.30450",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Affordable cooperative housing. An international typology, supportive institutions and public policies",
+      "authors": [
+        "Manuel Ahedo Santisteban",
+        "Santiago Merino Hernández",
+        "Aitziber Etxezarreta-Etxarri"
+      ],
+      "publisher": "Universitat de Valencia",
+      "doi": "10.7203/ciriec-e.117.30450",
+      "canonicalUrl": "https://doi.org/10.7203/ciriec-e.117.30450",
+      "publicationDate": "2026-07-28",
+      "retrievalDate": "2026-07-31T15:08:25.856Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f543614bc382d4ac",
+      "dedupeKey": "doi:10.38124/ijisrt/26jul1208",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Performance Evaluation Study on The Effectiveness of the SPAM KK Pombewе in Serving the Pombewе Permanent Housing (HUNTAP)",
+      "authors": [
+        "Dede Musdalifa",
+        "Alifi Yunar",
+        "Rudi Herman"
+      ],
+      "publisher": "International Journal of Innovative Science and Research Technology",
+      "doi": "10.38124/ijisrt/26jul1208",
+      "canonicalUrl": "https://doi.org/10.38124/ijisrt/26jul1208",
+      "publicationDate": "2026-07-31",
+      "retrievalDate": "2026-07-31T15:08:25.856Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-93fbe43bba011516",
+      "dedupeKey": "doi:10.1016/j.jmarsys.2026.104273",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Shifting patterns of tropical cyclogenesis in the Bay of Bengal and landfalls over the eastern Indian coast",
+      "authors": [
+        "Sidha Sankalpa Moharana",
+        "Debadatta Swain"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jmarsys.2026.104273",
+      "canonicalUrl": "https://doi.org/10.1016/j.jmarsys.2026.104273",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-07-31T15:08:25.856Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3b28a4332c62d490",
+      "dedupeKey": "doi:10.17226/29347",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Enabling DOE Regional Energy–Water Technology Pilots",
+      "authors": [],
+      "publisher": "National Academies Press",
+      "doi": "10.17226/29347",
+      "canonicalUrl": "https://doi.org/10.17226/29347",
+      "publicationDate": "2026-07-28",
+      "retrievalDate": "2026-07-31T15:08:25.856Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b07d12938df5d0b4",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiSEFVX3lxTE55b1RBcWxWU09GMHNjc2F2UUlHallaMF9xcUh6MkVmZlc4NFB3bi1jZDNoa0EtVUJ1Sm9obEFxRndrRW56MGNwdQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area encampment policy court budget contract",
+      "title": "California education news: What’s the latest? - EdSource",
+      "authors": [],
+      "publisher": "EdSource",
+      "publisherUrl": "https://edsource.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55b1RBcWxWU09GMHNjc2F2UUlHallaMF9xcUh6MkVmZlc4NFB3bi1jZDNoa0EtVUJ1Sm9obEFxRndrRW56MGNwdQ?oc=5",
+      "publicationDate": "2026-07-29T07:00:00.000Z",
+      "retrievalDate": "2026-07-31T15:08:25.856Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "encampment policy"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3dac73a687915a0c",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMigAFBVV95cUxNX1ZXb0ZONy0xRWJrci1UcDcyRmtuaWpiTjRwY3NZMU1PWlUzdnIwUUdNc1RYRUVES0RpWGVwdm03c3E2SEhrMlFlSmUyWE1VRXY5eVY3cUVHRGkxQ0Y2Q0VxdVllNmpnMmpTQ2ppR3dzeURBWUhkS2k0OEdBclc2dg?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Stanford Medicine supports economic stability, food security, access to care in local community - Stanford Medicine",
+      "authors": [],
+      "publisher": "Stanford Medicine",
+      "publisherUrl": "https://med.stanford.edu",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX1ZXb0ZONy0xRWJrci1UcDcyRmtuaWpiTjRwY3NZMU1PWlUzdnIwUUdNc1RYRUVES0RpWGVwdm03c3E2SEhrMlFlSmUyWE1VRXY5eVY3cUVHRGkxQ0Y2Q0VxdVllNmpnMmpTQ2ppR3dzeURBWUhkS2k0OEdBclc2dg?oc=5",
+      "publicationDate": "2026-07-30T17:14:26.000Z",
+      "retrievalDate": "2026-07-31T15:08:25.856Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b7207bf8993524dc",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiugFBVV95cUxQOThYTmVnTU1PM1cyanZUNW5ZT19hQmltVmFWeG9mXy0zN1lMNWx0RzZTbndaTGFkUU11TURnbVdPTF9PQnQ4TW9xN2RDdVU4d240U3JHdFNFcDJJX0xNV1FZYnR6UmlnNTAyMjBhRGM1MS1YcW9EamRlLWpMZW5ueWYwVTgxVEZadjIzel9IMlFDZ0FrbTlIZjNLV3hpRFRhRlY4LUd0cjNUMkUyRFIxaXBoekRnUUQwN0E?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Trump policy clears way for civil commitment of homeless in some states - CBS News",
+      "authors": [],
+      "publisher": "CBS News",
+      "publisherUrl": "https://www.cbsnews.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOThYTmVnTU1PM1cyanZUNW5ZT19hQmltVmFWeG9mXy0zN1lMNWx0RzZTbndaTGFkUU11TURnbVdPTF9PQnQ4TW9xN2RDdVU4d240U3JHdFNFcDJJX0xNV1FZYnR6UmlnNTAyMjBhRGM1MS1YcW9EamRlLWpMZW5ueWYwVTgxVEZadjIzel9IMlFDZ0FrbTlIZjNLV3hpRFRhRlY4LUd0cjNUMkUyRFIxaXBoekRnUUQwN0E?oc=5",
+      "publicationDate": "2026-07-29T01:55:00.000Z",
+      "retrievalDate": "2026-07-31T15:08:25.856Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2871d4315548890b",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMioAJBVV95cUxNeTJiSXNZTUZTZ25TR1BSZ3g0VmwzaHk3Zi1kWmxJeTgxdzJVV0Q0MTJoUm1jdFlDREZVTVN1QWtXdmN5bTBObWVLMlNDUVdqZlZXUDFld2JYdWR3VV9IUE5fS2VBMkdsNUtOZzAzR0t3RFJTcUFRejdOVlFUdVVjSkhUSWx2bVBTOWpXZ3BNSGVZUGxVQ3QxeWk4RzFFYnRhaWZBbXpJanlNRjRydnNYeXo5UkNOZTlyNU5NLWExVUplQkFHem0yV3NLSTc5cjF5Z01vVGZpMXNVZGI4UjM5ckxtTjFsbFlTRVdCSTZleXZJWE5kQ0tzUkdGOThqYmhnZk4yWEQxSjg3OXg2SGxOMDRJMW55QzBRVkctWXFqaUk?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Peninsula residents say ‘not here’: Neighbors cite congestion, crime and noise to oppose dyslexia, treatment and public assistance services - San Mateo Daily Journal",
+      "authors": [],
+      "publisher": "San Mateo Daily Journal",
+      "publisherUrl": "https://www.smdailyjournal.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNeTJiSXNZTUZTZ25TR1BSZ3g0VmwzaHk3Zi1kWmxJeTgxdzJVV0Q0MTJoUm1jdFlDREZVTVN1QWtXdmN5bTBObWVLMlNDUVdqZlZXUDFld2JYdWR3VV9IUE5fS2VBMkdsNUtOZzAzR0t3RFJTcUFRejdOVlFUdVVjSkhUSWx2bVBTOWpXZ3BNSGVZUGxVQ3QxeWk4RzFFYnRhaWZBbXpJanlNRjRydnNYeXo5UkNOZTlyNU5NLWExVUplQkFHem0yV3NLSTc5cjF5Z01vVGZpMXNVZGI4UjM5ckxtTjFsbFlTRVdCSTZleXZJWE5kQ0tzUkdGOThqYmhnZk4yWEQxSjg3OXg2SGxOMDRJMW55QzBRVkctWXFqaUk?oc=5",
+      "publicationDate": "2026-07-29T12:00:00.000Z",
+      "retrievalDate": "2026-07-31T15:08:25.856Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-36a5ad56fc813b93",
       "dedupeKey": "doi:10.1016/j.regsciurbeco.2026.104265",
