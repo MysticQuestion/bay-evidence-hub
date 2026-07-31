@@ -1,0 +1,113 @@
+{
+  "baselineCommit": "4911d500c13bed92d160f1304b125973a99c333f",
+  "images": [
+    {
+      "path": "src/assets/bay-bay.jpg.asset.json",
+      "version": 1,
+      "asset_id": "58d4bae3-a0a9-4ae7-b6b6-f8cba98ad44d",
+      "project_id": "5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9",
+      "url": "/__l5e/assets-v1/58d4bae3-a0a9-4ae7-b6b6-f8cba98ad44d/bay-bay.jpg",
+      "r2_key": "a/v1/5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9/58d4bae3-a0a9-4ae7-b6b6-f8cba98ad44d/bay-bay.jpg",
+      "original_filename": "bay-bay.jpg",
+      "size": 116683,
+      "content_type": "image/jpeg",
+      "created_at": "2026-07-11T01:35:29Z"
+    },
+    {
+      "path": "src/assets/bay-city.jpg.asset.json",
+      "version": 1,
+      "asset_id": "7a782e67-6308-4a55-902c-7c114ee6fbea",
+      "project_id": "5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9",
+      "url": "/__l5e/assets-v1/7a782e67-6308-4a55-902c-7c114ee6fbea/bay-city.jpg",
+      "r2_key": "a/v1/5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9/7a782e67-6308-4a55-902c-7c114ee6fbea/bay-city.jpg",
+      "original_filename": "bay-city.jpg",
+      "size": 39566,
+      "content_type": "image/jpeg",
+      "created_at": "2026-07-11T01:35:29Z"
+    },
+    {
+      "path": "src/assets/bay-civic.jpg.asset.json",
+      "version": 1,
+      "asset_id": "0d18e436-7ca2-4312-b02c-2fdd06729fea",
+      "project_id": "5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9",
+      "url": "/__l5e/assets-v1/0d18e436-7ca2-4312-b02c-2fdd06729fea/bay-civic.jpg",
+      "r2_key": "a/v1/5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9/0d18e436-7ca2-4312-b02c-2fdd06729fea/bay-civic.jpg",
+      "original_filename": "bay-civic.jpg",
+      "size": 60376,
+      "content_type": "image/jpeg",
+      "created_at": "2026-07-11T01:35:29Z"
+    },
+    {
+      "path": "src/assets/bay-construction.jpg.asset.json",
+      "version": 1,
+      "asset_id": "a41c3ccd-07de-47cf-815e-63687b2d84f8",
+      "project_id": "5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9",
+      "url": "/__l5e/assets-v1/a41c3ccd-07de-47cf-815e-63687b2d84f8/bay-construction.jpg",
+      "r2_key": "a/v1/5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9/a41c3ccd-07de-47cf-815e-63687b2d84f8/bay-construction.jpg",
+      "original_filename": "bay-construction.jpg",
+      "size": 47904,
+      "content_type": "image/jpeg",
+      "created_at": "2026-07-11T01:35:29Z"
+    },
+    {
+      "path": "src/assets/bay-housing.jpg.asset.json",
+      "version": 1,
+      "asset_id": "b5e1367f-281e-4a82-922e-ab218b348c6a",
+      "project_id": "5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9",
+      "url": "/__l5e/assets-v1/b5e1367f-281e-4a82-922e-ab218b348c6a/bay-housing.jpg",
+      "r2_key": "a/v1/5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9/b5e1367f-281e-4a82-922e-ab218b348c6a/bay-housing.jpg",
+      "original_filename": "bay-housing.jpg",
+      "size": 160624,
+      "content_type": "image/jpeg",
+      "created_at": "2026-07-11T01:35:12Z"
+    },
+    {
+      "path": "src/assets/bay-records.jpg.asset.json",
+      "version": 1,
+      "asset_id": "6b8ba752-000c-4a82-b034-21d86d09c584",
+      "project_id": "5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9",
+      "url": "/__l5e/assets-v1/6b8ba752-000c-4a82-b034-21d86d09c584/bay-records.jpg",
+      "r2_key": "a/v1/5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9/6b8ba752-000c-4a82-b034-21d86d09c584/bay-records.jpg",
+      "original_filename": "bay-records.jpg",
+      "size": 141485,
+      "content_type": "image/jpeg",
+      "created_at": "2026-07-11T01:35:29Z"
+    },
+    {
+      "path": "src/assets/bay-region.jpg.asset.json",
+      "version": 1,
+      "asset_id": "9d896e6d-3452-4c05-b3c1-556c79a6bd8d",
+      "project_id": "5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9",
+      "url": "/__l5e/assets-v1/9d896e6d-3452-4c05-b3c1-556c79a6bd8d/bay-region.jpg",
+      "r2_key": "a/v1/5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9/9d896e6d-3452-4c05-b3c1-556c79a6bd8d/bay-region.jpg",
+      "original_filename": "bay-region.jpg",
+      "size": 1032854,
+      "content_type": "image/jpeg",
+      "created_at": "2026-07-11T01:35:13Z"
+    },
+    {
+      "path": "src/assets/bay-street.jpg.asset.json",
+      "version": 1,
+      "asset_id": "eeac8910-5e23-4213-817c-8d7e61ce2f85",
+      "project_id": "5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9",
+      "url": "/__l5e/assets-v1/eeac8910-5e23-4213-817c-8d7e61ce2f85/bay-street.jpg",
+      "r2_key": "a/v1/5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9/eeac8910-5e23-4213-817c-8d7e61ce2f85/bay-street.jpg",
+      "original_filename": "bay-street.jpg",
+      "size": 44803,
+      "content_type": "image/jpeg",
+      "created_at": "2026-07-11T01:35:12Z"
+    },
+    {
+      "path": "src/assets/support-qr.png.asset.json",
+      "version": 1,
+      "asset_id": "79a337f3-58d3-467d-a25c-ba079bf10201",
+      "project_id": "5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9",
+      "url": "/__l5e/assets-v1/79a337f3-58d3-467d-a25c-ba079bf10201/support-qr.png",
+      "r2_key": "a/v1/5afa63b7-dc49-40e9-a8e5-f2b67d1da1e9/79a337f3-58d3-467d-a25c-ba079bf10201/support-qr.png",
+      "original_filename": "support-qr.png",
+      "size": 300460,
+      "content_type": "image/png",
+      "created_at": "2026-07-14T01:28:15Z"
+    }
+  ]
+}

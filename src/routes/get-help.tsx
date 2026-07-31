@@ -290,7 +290,7 @@ function GetHelpPage() {
           </aside>
 
           {/* Results */}
-          <main>
+          <div>
             <div
               aria-live="polite"
               aria-atomic="true"
@@ -356,7 +356,7 @@ function GetHelpPage() {
                 .
               </p>
             </div>
-          </main>
+          </div>
         </div>
       </div>
     </div>

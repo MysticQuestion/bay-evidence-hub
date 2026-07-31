@@ -14,6 +14,11 @@
     "corpus:validate": "node scripts/validate-corpus-ledger.mjs",
     "corpus:manifest": "node scripts/generate-corpus-manifest.mjs",
     "corpus:verify": "node scripts/generate-corpus-manifest.mjs --verify",
+    "content:inventory": "node scripts/content-inventory.mjs",
+    "content:verify": "node scripts/content-inventory.mjs --verify",
+    "downloads:verify": "node scripts/verify-downloads.mjs",
+    "test:e2e": "playwright test",
+    "test:a11y": "playwright test tests/accessibility.spec.ts",
     "source:check": "node scripts/check-source-freshness.mjs",
     "research:discover": "node scripts/discover-research.mjs"
   },
@@ -72,8 +77,10 @@
     "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
     "@eslint/js": "^9.39.5",
     "@lovable.dev/vite-tanstack-config": "2.7.7",
+    "@playwright/test": "^1.55.0",
     "@types/node": "^22.16.5",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",

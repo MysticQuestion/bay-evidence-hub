@@ -4,22 +4,12 @@ import { GlobalSearch } from "@/components/global-search";
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
 
 const PRIMARY_NAV = [
-  { to: "/questions", label: "Questions" },
+  { to: "/reports", label: "Research" },
   { to: "/library", label: "Evidence" },
   { to: "/data", label: "Data" },
   { to: "/counties", label: "Places" },
   { to: "/follow-the-money", label: "Money" },
-  { to: "/documents", label: "Documents" },
-  { to: "/timeline", label: "Chronology" },
-] as const;
-
-const RESEARCH_NAV = [
-  { to: "/reports", label: "Research Reports" },
-  { to: "/corpus", label: "Research Review" },
-  { to: "/collections", label: "Collections" },
-  { to: "/changes", label: "Updates" },
-  { to: "/watch-listen", label: "Watch & Listen" },
-  { to: "/resources", label: "Resources" },
+  { to: "/get-help", label: "Get Help" },
 ] as const;
 
 const PARTNER_SITES = [
@@ -41,6 +31,12 @@ const FOCUS_RING =
 export function SiteHeader() {
   return (
     <header>
+      <a
+        href="#main-content"
+        className="sr-only z-50 bg-background px-4 py-3 text-sm font-semibold text-foreground focus:not-sr-only focus:fixed focus:left-3 focus:top-3"
+      >
+        Skip to main content
+      </a>
       <div className="stone-topline">
         <div className="stone-topline-inner mx-auto max-w-7xl px-6">
           <div className="font-mono text-[10px] uppercase tracking-wider">
@@ -49,10 +45,7 @@ export function SiteHeader() {
           <div className="stone-topline-center">
             Housing · homelessness · displacement · public systems
           </div>
-          <nav
-            aria-label="Public utility"
-            className="flex items-center justify-end gap-4 text-xs"
-          >
+          <nav aria-label="Public utility" className="flex items-center justify-end gap-4 text-xs">
             <GlobalSearch />
             <Link
               to="/contribute"
@@ -72,11 +65,7 @@ export function SiteHeader() {
 
       <div className="stone-masthead">
         <div className="mx-auto max-w-7xl px-6">
-          <Link
-            to="/"
-            aria-label="Bay Evidence home"
-            className={`block ${FOCUS_RING}`}
-          >
+          <Link to="/" aria-label="Bay Evidence home" className={`block ${FOCUS_RING}`}>
             <div className="stone-masthead-title">BAY EVIDENCE</div>
             <div className="stone-masthead-subtitle">
               Housing · Displacement · Public Systems · Evidence
@@ -85,11 +74,11 @@ export function SiteHeader() {
         </div>
       </div>
 
-      <div className="stone-primary-nav">
+      <div className="stone-primary-nav hidden md:block">
         <div className="mx-auto max-w-7xl px-6">
           <nav
             aria-label="Primary"
-            className="flex items-center justify-center gap-x-6 gap-y-2 overflow-x-auto py-3 text-xs font-semibold uppercase tracking-[0.08em] [scrollbar-width:none]"
+            className="flex items-center justify-center gap-x-8 py-3 text-xs font-semibold uppercase tracking-[0.08em]"
           >
             {PRIMARY_NAV.map((item) => (
               <Link
@@ -108,23 +97,25 @@ export function SiteHeader() {
         </div>
       </div>
 
-      <div className="stone-research-band">
+      <div className="stone-primary-nav md:hidden">
         <div className="mx-auto max-w-7xl px-6 py-2">
-          <nav
-            aria-label="More from Bay Evidence"
-            className="flex justify-center gap-x-4 overflow-x-auto whitespace-nowrap pb-1 text-[11px] [scrollbar-width:thin]"
-          >
-            {RESEARCH_NAV.map((item) => (
-              <Link
-                key={item.to}
-                to={item.to}
-                className="text-muted-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-olive-dark)]"
-                activeProps={{ className: "font-semibold text-foreground" }}
-              >
-                {item.label}
-              </Link>
-            ))}
-          </nav>
+          <details>
+            <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between font-semibold uppercase tracking-[0.08em]">
+              Sections <span aria-hidden="true">＋</span>
+            </summary>
+            <nav aria-label="Mobile primary" className="grid border-t border-border py-2">
+              {PRIMARY_NAV.map((item) => (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  className="flex min-h-11 items-center border-b border-border py-2 text-sm"
+                  activeProps={{ className: "font-semibold text-[var(--stone-olive-dark)]" }}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </nav>
+          </details>
         </div>
       </div>
     </header>
@@ -140,8 +131,8 @@ export function SiteFooter() {
             BAY EVIDENCE
           </div>
           <p className="mt-2 font-serif italic">
-            Independent research and public information about housing,
-            homelessness, displacement, and public systems in the Bay Area.
+            Independent research and public information about housing, homelessness, displacement,
+            and public systems in the Bay Area.
           </p>
         </div>
 
@@ -151,9 +142,8 @@ export function SiteFooter() {
               About
             </div>
             <p className="max-w-sm leading-relaxed">
-              Bay Evidence brings together research, public data, audits,
-              official records, and accountability reporting across the
-              nine-county San Francisco Bay Area.
+              Bay Evidence brings together research, public data, audits, official records, and
+              accountability reporting across the nine-county San Francisco Bay Area.
             </p>
             <p className="mt-3 font-mono text-[10px] uppercase tracking-wide">
               Citizens Transparency Institute
@@ -165,8 +155,8 @@ export function SiteFooter() {
               Counties Covered
             </div>
             <p>
-              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo
-              · Santa Clara · Solano · Sonoma.
+              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo · Santa Clara ·
+              Solano · Sonoma.
             </p>
           </div>
 
@@ -199,6 +189,14 @@ export function SiteFooter() {
                   className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}
                 >
                   Evidence Library →
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/records"
+                  className={`font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}
+                >
+                  Public Records Desk →
                 </Link>
               </li>
               <li>
@@ -242,32 +240,18 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="flex flex-col items-center gap-3 border-t border-[rgb(250_247_239_/_0.22)] pt-8 pb-4">
+        <div className="border-t border-[rgb(250_247_239_/_0.22)] py-5 text-center text-xs">
           <a
             href={SUPPORT_URL}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Support Bay Evidence on Buy Me a Coffee"
-            className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-paper-light)]"
+            className={`text-[var(--stone-paper-light)] underline underline-offset-4 ${FOCUS_RING}`}
           >
-            <img
-              src="/support-qr.svg"
-              alt="Scan to support Bay Evidence on Buy Me a Coffee"
-              width={160}
-              height={160}
-              loading="lazy"
-              className="h-[160px] w-[160px] rounded-md bg-white p-2"
-            />
+            Support the publication
           </a>
-          <div className="text-center font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">
-            Scan to support · buymeacoffee.com/ericmichael
-          </div>
-          <div className="text-center font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">
-            Support independent public-interest research
-          </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[rgb(250_247_239_/_0.22)] pt-5 font-mono text-[10px] uppercase tracking-wide text-[rgb(250_247_239_/_0.52)]">
+        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[rgb(250_247_239_/_0.22)] pt-5 font-mono text-[10px] uppercase tracking-wide text-[rgb(250_247_239_/_0.78)]">
           <span>© {new Date().getFullYear()} Bay Evidence</span>
           <nav
             aria-label="Publication policies"

@@ -69,3 +69,9 @@ jobs:
 
       - name: Typecheck generated route graph
         run: npx tsc --noEmit
+
+      - name: Install Playwright browser
+        run: npx playwright install --with-deps chromium
+
+      - name: Verify accessibility and public routes
+        run: npm run test:e2e

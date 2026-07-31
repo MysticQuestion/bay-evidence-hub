@@ -43,14 +43,21 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/library", changefreq: "weekly", priority: "0.8" },
   { path: "/methodology", changefreq: "monthly", priority: "0.6" },
   { path: "/news", changefreq: "daily", priority: "0.8" },
+  { path: "/developments", changefreq: "daily", priority: "0.8" },
   { path: "/oak-311", changefreq: "monthly", priority: "0.5" },
 
   { path: "/programs", changefreq: "monthly", priority: "0.7" },
   { path: "/publishers", changefreq: "monthly", priority: "0.6" },
   { path: "/questions", changefreq: "monthly", priority: "0.6" },
   { path: "/reports", changefreq: "monthly", priority: "0.8" },
+  { path: "/records", changefreq: "monthly", priority: "0.8" },
+  { path: "/research-agenda", changefreq: "monthly", priority: "0.5" },
   { path: "/reports/2026-pit-demographic-divergence", changefreq: "monthly", priority: "0.8" },
-  { path: "/reports/california-at-edge-of-the-american-housing-crisis", changefreq: "monthly", priority: "0.8" },
+  {
+    path: "/reports/california-at-edge-of-the-american-housing-crisis",
+    changefreq: "monthly",
+    priority: "0.8",
+  },
   { path: "/research-domains", changefreq: "monthly", priority: "0.6" },
   { path: "/resources", changefreq: "monthly", priority: "0.5" },
   { path: "/spending", changefreq: "monthly", priority: "0.6" },
@@ -64,9 +71,21 @@ export const Route = createFileRoute("/sitemap.xml")({
     handlers: {
       GET: async () => {
         const dynamic: SitemapEntry[] = [
-          ...COUNTY_ROOMS.map((r) => ({ path: `/counties/${r.slug}`, changefreq: "monthly" as const, priority: "0.7" })),
-          ...RESEARCH_COLLECTIONS.map((c) => ({ path: `/collections/${c.slug}`, changefreq: "monthly" as const, priority: "0.6" })),
-          ...PROGRAMS.map((p) => ({ path: `/programs/${p.slug}`, changefreq: "monthly" as const, priority: "0.6" })),
+          ...COUNTY_ROOMS.map((r) => ({
+            path: `/counties/${r.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.7",
+          })),
+          ...RESEARCH_COLLECTIONS.map((c) => ({
+            path: `/collections/${c.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.6",
+          })),
+          ...PROGRAMS.map((p) => ({
+            path: `/programs/${p.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.6",
+          })),
         ];
 
         const entries = [...STATIC_PATHS, ...dynamic];

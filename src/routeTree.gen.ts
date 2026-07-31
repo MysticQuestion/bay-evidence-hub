@@ -20,7 +20,9 @@ import { Route as SourcesRouteImport } from './routes/sources'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ResourcesRouteImport } from './routes/resources'
 import { Route as ResearchDomainsRouteImport } from './routes/research-domains'
+import { Route as ResearchAgendaRouteImport } from './routes/research-agenda'
 import { Route as ReportsRouteImport } from './routes/reports'
+import { Route as RecordsRouteImport } from './routes/records'
 import { Route as QuestionsRouteImport } from './routes/questions'
 import { Route as PublishersRouteImport } from './routes/publishers'
 import { Route as ProvidersRouteImport } from './routes/providers'
@@ -30,6 +32,7 @@ import { Route as PeopleRouteImport } from './routes/people'
 import { Route as OrganizationsRouteImport } from './routes/organizations'
 import { Route as Oak311RouteImport } from './routes/oak-311'
 import { Route as NewsRouteImport } from './routes/news'
+import { Route as ModerationPolicyRouteImport } from './routes/moderation-policy'
 import { Route as MethodologyRouteImport } from './routes/methodology'
 import { Route as LibraryRouteImport } from './routes/library'
 import { Route as LatestIntakeRouteImport } from './routes/latest-intake'
@@ -40,6 +43,7 @@ import { Route as GetHelpRouteImport } from './routes/get-help'
 import { Route as FollowTheMoneyRouteImport } from './routes/follow-the-money'
 import { Route as EvidenceBriefRouteImport } from './routes/evidence-brief'
 import { Route as DocumentsRouteImport } from './routes/documents'
+import { Route as DevelopmentsRouteImport } from './routes/developments'
 import { Route as DataQualityRouteImport } from './routes/data-quality'
 import { Route as DataRouteImport } from './routes/data'
 import { Route as DashboardsRouteImport } from './routes/dashboards'
@@ -57,6 +61,7 @@ import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport } from './routes/reports.california-at-edge-of-the-american-housing-crisis'
 import { Route as Reports2026PitDemographicDivergenceRouteImport } from './routes/reports.2026-pit-demographic-divergence'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
+import { Route as DevelopmentsSlugRouteImport } from './routes/developments.$slug'
 import { Route as DataMapsRouteImport } from './routes/data.maps'
 import { Route as DataIndicatorsRouteImport } from './routes/data.indicators'
 import { Route as DataExplorerRouteImport } from './routes/data.explorer'
@@ -120,9 +125,19 @@ const ResearchDomainsRoute = ResearchDomainsRouteImport.update({
   path: '/research-domains',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ResearchAgendaRoute = ResearchAgendaRouteImport.update({
+  id: '/research-agenda',
+  path: '/research-agenda',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ReportsRoute = ReportsRouteImport.update({
   id: '/reports',
   path: '/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RecordsRoute = RecordsRouteImport.update({
+  id: '/records',
+  path: '/records',
   getParentRoute: () => rootRouteImport,
 } as any)
 const QuestionsRoute = QuestionsRouteImport.update({
@@ -168,6 +183,11 @@ const Oak311Route = Oak311RouteImport.update({
 const NewsRoute = NewsRouteImport.update({
   id: '/news',
   path: '/news',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ModerationPolicyRoute = ModerationPolicyRouteImport.update({
+  id: '/moderation-policy',
+  path: '/moderation-policy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MethodologyRoute = MethodologyRouteImport.update({
@@ -218,6 +238,11 @@ const EvidenceBriefRoute = EvidenceBriefRouteImport.update({
 const DocumentsRoute = DocumentsRouteImport.update({
   id: '/documents',
   path: '/documents',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DevelopmentsRoute = DevelopmentsRouteImport.update({
+  id: '/developments',
+  path: '/developments',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DataQualityRoute = DataQualityRouteImport.update({
@@ -307,6 +332,11 @@ const ProgramsSlugRoute = ProgramsSlugRouteImport.update({
   path: '/programs/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DevelopmentsSlugRoute = DevelopmentsSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => DevelopmentsRoute,
+} as any)
 const DataMapsRoute = DataMapsRouteImport.update({
   id: '/maps',
   path: '/maps',
@@ -357,6 +387,7 @@ export interface FileRoutesByFullPath {
   '/dashboards': typeof DashboardsRoute
   '/data': typeof DataRouteWithChildren
   '/data-quality': typeof DataQualityRoute
+  '/developments': typeof DevelopmentsRouteWithChildren
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
@@ -367,6 +398,7 @@ export interface FileRoutesByFullPath {
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
+  '/moderation-policy': typeof ModerationPolicyRoute
   '/news': typeof NewsRoute
   '/oak-311': typeof Oak311Route
   '/organizations': typeof OrganizationsRoute
@@ -376,7 +408,9 @@ export interface FileRoutesByFullPath {
   '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
   '/questions': typeof QuestionsRoute
+  '/records': typeof RecordsRoute
   '/reports': typeof ReportsRouteWithChildren
+  '/research-agenda': typeof ResearchAgendaRoute
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -395,6 +429,7 @@ export interface FileRoutesByFullPath {
   '/data/explorer': typeof DataExplorerRoute
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
+  '/developments/$slug': typeof DevelopmentsSlugRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
@@ -414,6 +449,7 @@ export interface FileRoutesByTo {
   '/dashboards': typeof DashboardsRoute
   '/data': typeof DataRouteWithChildren
   '/data-quality': typeof DataQualityRoute
+  '/developments': typeof DevelopmentsRouteWithChildren
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
@@ -424,6 +460,7 @@ export interface FileRoutesByTo {
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
+  '/moderation-policy': typeof ModerationPolicyRoute
   '/news': typeof NewsRoute
   '/oak-311': typeof Oak311Route
   '/organizations': typeof OrganizationsRoute
@@ -433,7 +470,9 @@ export interface FileRoutesByTo {
   '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
   '/questions': typeof QuestionsRoute
+  '/records': typeof RecordsRoute
   '/reports': typeof ReportsRouteWithChildren
+  '/research-agenda': typeof ResearchAgendaRoute
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -452,6 +491,7 @@ export interface FileRoutesByTo {
   '/data/explorer': typeof DataExplorerRoute
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
+  '/developments/$slug': typeof DevelopmentsSlugRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
@@ -472,6 +512,7 @@ export interface FileRoutesById {
   '/dashboards': typeof DashboardsRoute
   '/data': typeof DataRouteWithChildren
   '/data-quality': typeof DataQualityRoute
+  '/developments': typeof DevelopmentsRouteWithChildren
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
@@ -482,6 +523,7 @@ export interface FileRoutesById {
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
+  '/moderation-policy': typeof ModerationPolicyRoute
   '/news': typeof NewsRoute
   '/oak-311': typeof Oak311Route
   '/organizations': typeof OrganizationsRoute
@@ -491,7 +533,9 @@ export interface FileRoutesById {
   '/providers': typeof ProvidersRoute
   '/publishers': typeof PublishersRoute
   '/questions': typeof QuestionsRoute
+  '/records': typeof RecordsRoute
   '/reports': typeof ReportsRouteWithChildren
+  '/research-agenda': typeof ResearchAgendaRoute
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -510,6 +554,7 @@ export interface FileRoutesById {
   '/data/explorer': typeof DataExplorerRoute
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
+  '/developments/$slug': typeof DevelopmentsSlugRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
@@ -531,6 +576,7 @@ export interface FileRouteTypes {
     | '/dashboards'
     | '/data'
     | '/data-quality'
+    | '/developments'
     | '/documents'
     | '/evidence-brief'
     | '/follow-the-money'
@@ -541,6 +587,7 @@ export interface FileRouteTypes {
     | '/latest-intake'
     | '/library'
     | '/methodology'
+    | '/moderation-policy'
     | '/news'
     | '/oak-311'
     | '/organizations'
@@ -550,7 +597,9 @@ export interface FileRouteTypes {
     | '/providers'
     | '/publishers'
     | '/questions'
+    | '/records'
     | '/reports'
+    | '/research-agenda'
     | '/research-domains'
     | '/resources'
     | '/sitemap.xml'
@@ -569,6 +618,7 @@ export interface FileRouteTypes {
     | '/data/explorer'
     | '/data/indicators'
     | '/data/maps'
+    | '/developments/$slug'
     | '/programs/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
@@ -588,6 +638,7 @@ export interface FileRouteTypes {
     | '/dashboards'
     | '/data'
     | '/data-quality'
+    | '/developments'
     | '/documents'
     | '/evidence-brief'
     | '/follow-the-money'
@@ -598,6 +649,7 @@ export interface FileRouteTypes {
     | '/latest-intake'
     | '/library'
     | '/methodology'
+    | '/moderation-policy'
     | '/news'
     | '/oak-311'
     | '/organizations'
@@ -607,7 +659,9 @@ export interface FileRouteTypes {
     | '/providers'
     | '/publishers'
     | '/questions'
+    | '/records'
     | '/reports'
+    | '/research-agenda'
     | '/research-domains'
     | '/resources'
     | '/sitemap.xml'
@@ -626,6 +680,7 @@ export interface FileRouteTypes {
     | '/data/explorer'
     | '/data/indicators'
     | '/data/maps'
+    | '/developments/$slug'
     | '/programs/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
@@ -645,6 +700,7 @@ export interface FileRouteTypes {
     | '/dashboards'
     | '/data'
     | '/data-quality'
+    | '/developments'
     | '/documents'
     | '/evidence-brief'
     | '/follow-the-money'
@@ -655,6 +711,7 @@ export interface FileRouteTypes {
     | '/latest-intake'
     | '/library'
     | '/methodology'
+    | '/moderation-policy'
     | '/news'
     | '/oak-311'
     | '/organizations'
@@ -664,7 +721,9 @@ export interface FileRouteTypes {
     | '/providers'
     | '/publishers'
     | '/questions'
+    | '/records'
     | '/reports'
+    | '/research-agenda'
     | '/research-domains'
     | '/resources'
     | '/sitemap.xml'
@@ -683,6 +742,7 @@ export interface FileRouteTypes {
     | '/data/explorer'
     | '/data/indicators'
     | '/data/maps'
+    | '/developments/$slug'
     | '/programs/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
@@ -703,6 +763,7 @@ export interface RootRouteChildren {
   DashboardsRoute: typeof DashboardsRoute
   DataRoute: typeof DataRouteWithChildren
   DataQualityRoute: typeof DataQualityRoute
+  DevelopmentsRoute: typeof DevelopmentsRouteWithChildren
   DocumentsRoute: typeof DocumentsRoute
   EvidenceBriefRoute: typeof EvidenceBriefRoute
   FollowTheMoneyRoute: typeof FollowTheMoneyRoute
@@ -713,6 +774,7 @@ export interface RootRouteChildren {
   LatestIntakeRoute: typeof LatestIntakeRoute
   LibraryRoute: typeof LibraryRoute
   MethodologyRoute: typeof MethodologyRoute
+  ModerationPolicyRoute: typeof ModerationPolicyRoute
   NewsRoute: typeof NewsRoute
   Oak311Route: typeof Oak311Route
   OrganizationsRoute: typeof OrganizationsRoute
@@ -722,7 +784,9 @@ export interface RootRouteChildren {
   ProvidersRoute: typeof ProvidersRoute
   PublishersRoute: typeof PublishersRoute
   QuestionsRoute: typeof QuestionsRoute
+  RecordsRoute: typeof RecordsRoute
   ReportsRoute: typeof ReportsRouteWithChildren
+  ResearchAgendaRoute: typeof ResearchAgendaRoute
   ResearchDomainsRoute: typeof ResearchDomainsRoute
   ResourcesRoute: typeof ResourcesRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
@@ -817,11 +881,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResearchDomainsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/research-agenda': {
+      id: '/research-agenda'
+      path: '/research-agenda'
+      fullPath: '/research-agenda'
+      preLoaderRoute: typeof ResearchAgendaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/reports': {
       id: '/reports'
       path: '/reports'
       fullPath: '/reports'
       preLoaderRoute: typeof ReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/records': {
+      id: '/records'
+      path: '/records'
+      fullPath: '/records'
+      preLoaderRoute: typeof RecordsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/questions': {
@@ -885,6 +963,13 @@ declare module '@tanstack/react-router' {
       path: '/news'
       fullPath: '/news'
       preLoaderRoute: typeof NewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/moderation-policy': {
+      id: '/moderation-policy'
+      path: '/moderation-policy'
+      fullPath: '/moderation-policy'
+      preLoaderRoute: typeof ModerationPolicyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/methodology': {
@@ -955,6 +1040,13 @@ declare module '@tanstack/react-router' {
       path: '/documents'
       fullPath: '/documents'
       preLoaderRoute: typeof DocumentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/developments': {
+      id: '/developments'
+      path: '/developments'
+      fullPath: '/developments'
+      preLoaderRoute: typeof DevelopmentsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/data-quality': {
@@ -1076,6 +1168,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProgramsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/developments/$slug': {
+      id: '/developments/$slug'
+      path: '/$slug'
+      fullPath: '/developments/$slug'
+      preLoaderRoute: typeof DevelopmentsSlugRouteImport
+      parentRoute: typeof DevelopmentsRoute
+    }
     '/data/maps': {
       id: '/data/maps'
       path: '/maps'
@@ -1170,6 +1269,18 @@ const DataRouteChildren: DataRouteChildren = {
 
 const DataRouteWithChildren = DataRoute._addFileChildren(DataRouteChildren)
 
+interface DevelopmentsRouteChildren {
+  DevelopmentsSlugRoute: typeof DevelopmentsSlugRoute
+}
+
+const DevelopmentsRouteChildren: DevelopmentsRouteChildren = {
+  DevelopmentsSlugRoute: DevelopmentsSlugRoute,
+}
+
+const DevelopmentsRouteWithChildren = DevelopmentsRoute._addFileChildren(
+  DevelopmentsRouteChildren,
+)
+
 interface ReportsRouteChildren {
   Reports2026PitDemographicDivergenceRoute: typeof Reports2026PitDemographicDivergenceRoute
   ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute: typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
@@ -1199,6 +1310,7 @@ const rootRouteChildren: RootRouteChildren = {
   DashboardsRoute: DashboardsRoute,
   DataRoute: DataRouteWithChildren,
   DataQualityRoute: DataQualityRoute,
+  DevelopmentsRoute: DevelopmentsRouteWithChildren,
   DocumentsRoute: DocumentsRoute,
   EvidenceBriefRoute: EvidenceBriefRoute,
   FollowTheMoneyRoute: FollowTheMoneyRoute,
@@ -1209,6 +1321,7 @@ const rootRouteChildren: RootRouteChildren = {
   LatestIntakeRoute: LatestIntakeRoute,
   LibraryRoute: LibraryRoute,
   MethodologyRoute: MethodologyRoute,
+  ModerationPolicyRoute: ModerationPolicyRoute,
   NewsRoute: NewsRoute,
   Oak311Route: Oak311Route,
   OrganizationsRoute: OrganizationsRoute,
@@ -1218,7 +1331,9 @@ const rootRouteChildren: RootRouteChildren = {
   ProvidersRoute: ProvidersRoute,
   PublishersRoute: PublishersRoute,
   QuestionsRoute: QuestionsRoute,
+  RecordsRoute: RecordsRoute,
   ReportsRoute: ReportsRouteWithChildren,
+  ResearchAgendaRoute: ResearchAgendaRoute,
   ResearchDomainsRoute: ResearchDomainsRoute,
   ResourcesRoute: ResourcesRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
@@ -1236,3 +1351,13 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

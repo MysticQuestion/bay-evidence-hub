@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-07-29T23:05:31.356Z",
+  "links": [
+    "/downloads/bay-evidence-vision-statement.pdf",
+    "/reports/beyond-visibility-july-2026.pdf",
+    "/reports/california-poverty-homelessness-literature-review-2026.pdf"
+  ],
+  "known": [
+    "/reports/california-poverty-homelessness-literature-review-2026.pdf",
+    "/reports/beyond-visibility-july-2026.pdf",
+    "/downloads/bay-evidence-vision-statement.pdf"
+  ],
+  "missingKnownReferences": [],
+  "results": [
+    {
+      "url": "/downloads/bay-evidence-vision-statement.pdf",
+      "path": "public/downloads/bay-evidence-vision-statement.pdf",
+      "bytes": 5835,
+      "exists": true,
+      "signatureValid": true
+    },
+    {
+      "url": "/reports/beyond-visibility-july-2026.pdf",
+      "path": "public/reports/beyond-visibility-july-2026.pdf",
+      "bytes": 7563,
+      "exists": true,
+      "signatureValid": true
+    },
+    {
+      "url": "/reports/california-poverty-homelessness-literature-review-2026.pdf",
+      "path": "public/reports/california-poverty-homelessness-literature-review-2026.pdf",
+      "bytes": 105854,
+      "exists": true,
+      "signatureValid": true
+    }
+  ],
+  "failures": []
+}

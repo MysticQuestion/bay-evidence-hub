@@ -18,7 +18,7 @@ function CountiesPage() {
         title="The nine-county Bay Area"
         lede="The region operates as one housing and labor market across nine counties, many municipalities, separate homelessness systems, and sharply different housing, service, and enforcement conditions."
       />
-      <main className="mx-auto max-w-6xl px-6 py-10">
+      <div className="mx-auto max-w-6xl px-6 py-10">
         <EditorialImage image={EDITORIAL_IMAGES.region} ratio="wide" className="mb-10" />
 
         <div className="divide-y divide-border border-y border-border">
@@ -45,7 +45,7 @@ function CountiesPage() {
             );
           })}
         </div>
-      </main>
+      </div>
     </>
   );
 }

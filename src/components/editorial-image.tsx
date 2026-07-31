@@ -23,11 +23,16 @@ export function EditorialImage({
       <div className="overflow-hidden border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)]">
         <img
           src={image.src}
+          width={image.width}
+          height={image.height}
           alt={image.alt}
           className={`${RATIO_CLASSES[ratio]} w-full object-cover contrast-[1.03] saturate-[1.08] brightness-[1.02]`}
           style={{ objectPosition: image.position ?? "center" }}
           loading={eager ? "eager" : "lazy"}
           fetchPriority={eager ? "high" : "auto"}
+          onError={(event) => {
+            event.currentTarget.style.visibility = "hidden";
+          }}
         />
       </div>
       <figcaption className="mt-2 flex flex-wrap justify-between gap-x-4 gap-y-1 text-xs leading-relaxed text-muted-foreground">
