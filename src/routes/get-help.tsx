@@ -304,22 +304,35 @@ function GetHelpPage() {
 
           {/* Results */}
           <main>
-            <div
-              aria-live="polite"
-              aria-atomic="true"
-              className="mb-4 text-sm text-muted-foreground"
-            >
-              {filtered.length === 0
-                ? "No resources found for this selection."
-                : `${filtered.length} resource${filtered.length !== 1 ? "s" : ""}`}
-              {selectedCategory !== "all" && (
-                <> for <em>{HELP_CATEGORY_LABELS[selectedCategory]}</em></>
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+              <div
+                aria-live="polite"
+                aria-atomic="true"
+                className="text-sm text-muted-foreground"
+              >
+                {filtered.length === 0
+                  ? "No resources found for this selection."
+                  : `${filtered.length} resource${filtered.length !== 1 ? "s" : ""}`}
+                {selectedCategory !== "all" && (
+                  <> for <em>{HELP_CATEGORY_LABELS[selectedCategory]}</em></>
+                )}
+                {selectedCounty !== "all" && (
+                  <> in <em>{selectedCounty}</em></>
+                )}
+                {query && <> matching <em>&ldquo;{query}&rdquo;</em></>}
+              </div>
+              {filtered.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => window.print()}
+                  className="inline-flex min-h-11 items-center gap-2 border-2 border-[var(--stone-ink)] bg-[var(--stone-paper-light)] px-3 py-2 text-sm transition hover:bg-brick-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
+                  aria-label={`Print or download a PDF of these ${filtered.length} resources`}
+                >
+                  🖨 Print / download directory
+                </button>
               )}
-              {selectedCounty !== "all" && (
-                <> in <em>{selectedCounty}</em></>
-              )}
-              {query && <> matching <em>&ldquo;{query}&rdquo;</em></>}
             </div>
+
 
             {filtered.length === 0 ? (
               <div className="border border-border p-6 text-center text-sm text-muted-foreground">
