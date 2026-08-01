@@ -426,12 +426,18 @@ function DirectoryPrintSheet({
         <div key={r.id} className="print-entry">
           <div style={{ fontWeight: 700, fontSize: "11pt" }}>{r.program}</div>
           <div style={{ fontSize: "9.5pt" }}>{r.organization}</div>
-          <div style={{ fontSize: "9.5pt" }}>
-            {r.phone ? <>Phone: {r.phone} · </> : null}
-            {r.email ? <>Email: {r.email} · </> : null}
-            {r.textLine ? <>Text: {r.textLine} · </> : null}
-            {r.website ? <>Web: {r.website}</> : null}
-          </div>
+          {(r.phone || r.email || r.textLine || r.website) && (
+            <div style={{ fontSize: "9.5pt" }}>
+              {[
+                r.phone ? `Phone: ${r.phone}` : null,
+                r.email ? `Email: ${r.email}` : null,
+                r.textLine ? `Text: ${r.textLine}` : null,
+                r.website ? `Web: ${r.website}` : null,
+              ]
+                .filter(Boolean)
+                .join(" · ")}
+            </div>
+          )}
           {r.address && <div style={{ fontSize: "9.5pt" }}>Address: {r.address}</div>}
           {r.hours && <div style={{ fontSize: "9.5pt" }}>Hours: {r.hours}</div>}
           {r.serviceArea && (
