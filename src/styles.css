@@ -286,3 +286,57 @@
   }
 }
 
+
+/* ---------------------------------------------------------------------------
+   Print sheet — used by the /get-help "Print / download directory" action.
+   Screen keeps the interactive directory; print swaps in a clean, ink-cheap
+   one-column sheet of the current filtered results.
+--------------------------------------------------------------------------- */
+.print-sheet {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 14mm 12mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  .print-hidden {
+    display: none !important;
+  }
+  .print-sheet {
+    display: block !important;
+    font-size: 10pt;
+    line-height: 1.35;
+    color: #000;
+  }
+  .print-sheet a {
+    color: #000 !important;
+    text-decoration: none;
+  }
+  .print-sheet .print-entry {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-bottom: 1px solid #bbb;
+    padding: 6pt 0;
+  }
+  .print-sheet .print-head {
+    border-bottom: 2pt solid #000;
+    padding-bottom: 6pt;
+    margin-bottom: 8pt;
+  }
+  .print-sheet .print-note {
+    border: 1pt solid #000;
+    padding: 5pt 7pt;
+    margin-bottom: 8pt;
+  }
+}
