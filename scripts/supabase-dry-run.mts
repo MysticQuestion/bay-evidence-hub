@@ -11,11 +11,16 @@ import { HELP_RESOURCES } from "../src/lib/help/resources";
 import { BREAKING_DEVELOPMENTS } from "../src/lib/breaking-developments";
 import { NEWS_ARCHIVE } from "../src/lib/news-archive";
 import { FEATURED_INVESTIGATIONS } from "../src/lib/data/featured-investigations";
-import { parseCorpusLedger } from "../src/lib/corpus-ledger";
 
-const ledger = parseCorpusLedger(
-  readFileSync("data/corpus/bahec-source-ledger.md", "utf8"),
-);
+// The app parses the ledger via a `?raw` import, which plain Node cannot
+// resolve, so re-apply the same record regex here against the markdown.
+const RECORD_RE =
+  /^(\d+)\. \[([^\]]+)\]\((https?:\/\/[^)]+)\) — \*\*([^*]+)\*\*, (\d{4})\. Jurisdiction: (.+)\. Status: `([^`]+)`\.$/;
+const ledger = readFileSync("data/corpus/bahec-source-ledger.md", "utf8")
+  .split(/\r?\n/)
+  .map((line) => line.trim().match(RECORD_RE))
+  .filter((m): m is RegExpMatchArray => Boolean(m))
+  .map((m) => ({ legacyId: Number(m[1]) }));
 
 const sourceIds = new Set(SOURCES.map((s) => s.id));
 const orphanFeatured = FEATURED_INVESTIGATIONS.filter(
