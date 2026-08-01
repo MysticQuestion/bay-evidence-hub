@@ -386,6 +386,78 @@ function GetHelpPage() {
         </div>
       </div>
     </div>
+    <DirectoryPrintSheet resources={filtered} filterSummary={filterSummary} />
+    </>
+  );
+}
+
+/** Print-only one-column sheet of the current filtered results. */
+function DirectoryPrintSheet({
+  resources,
+  filterSummary,
+}: {
+  resources: HelpResource[];
+  filterSummary: string;
+}) {
+  return (
+    <section className="print-sheet" aria-hidden="true">
+      <div className="print-head">
+        <div style={{ fontSize: "8pt", letterSpacing: "0.08em", textTransform: "uppercase" }}>
+          Bay Evidence · bay-evidence-hub.lovable.app
+        </div>
+        <h1 style={{ fontSize: "18pt", margin: "3pt 0" }}>Bay Area help directory</h1>
+        <div style={{ fontSize: "9pt" }}>
+          {filterSummary} · {resources.length} listing{resources.length !== 1 ? "s" : ""} ·
+          Printed {new Date().toISOString().slice(0, 10)}
+        </div>
+      </div>
+
+      <div className="print-note">
+        <strong>Emergency:</strong> call 911. Mental health crisis: call or text 988. In
+        Alameda County, the first step for housing, shelter, food, and benefits is{" "}
+        <strong>211</strong> (or 1-888-886-9660), 24/7, 300+ languages.
+        <br />
+        Capacity and hours change frequently — <strong>call before traveling</strong> and
+        verify with the program. Bay Evidence is a research institution, not a service
+        provider; listing is not endorsement.
+      </div>
+
+      {resources.map((r) => (
+        <div key={r.id} className="print-entry">
+          <div style={{ fontWeight: 700, fontSize: "11pt" }}>{r.program}</div>
+          <div style={{ fontSize: "9.5pt" }}>{r.organization}</div>
+          <div style={{ fontSize: "9.5pt" }}>
+            {r.phone ? <>Phone: {r.phone} · </> : null}
+            {r.email ? <>Email: {r.email} · </> : null}
+            {r.textLine ? <>Text: {r.textLine} · </> : null}
+            {r.website ? <>Web: {r.website}</> : null}
+          </div>
+          {r.address && <div style={{ fontSize: "9.5pt" }}>Address: {r.address}</div>}
+          {r.hours && <div style={{ fontSize: "9.5pt" }}>Hours: {r.hours}</div>}
+          {r.serviceArea && (
+            <div style={{ fontSize: "9.5pt" }}>Service area: {r.serviceArea}</div>
+          )}
+          <div style={{ fontSize: "9.5pt" }}>
+            Access:{" "}
+            {r.accessMethod ? ACCESS_METHOD_LABELS[r.accessMethod] : "Contact for details"}
+            {r.referralRequirement ? ` — ${r.referralRequirement}` : ""}
+          </div>
+          {r.eligibility && (
+            <div style={{ fontSize: "9.5pt" }}>Eligibility: {r.eligibility}</div>
+          )}
+          {r.languageAccess && (
+            <div style={{ fontSize: "9pt" }}>Languages: {r.languageAccess}</div>
+          )}
+          {r.disabilityAccess && (
+            <div style={{ fontSize: "9pt" }}>Accessibility: {r.disabilityAccess}</div>
+          )}
+          {r.notes && <div style={{ fontSize: "9pt" }}>{r.notes}</div>}
+          <div style={{ fontSize: "8pt" }}>
+            Status {r.status.replace(/_/g, " ")} · Last verified {r.lastVerified} · {r.id}
+          </div>
+        </div>
+      ))}
+    </section>
   );
 }
 
