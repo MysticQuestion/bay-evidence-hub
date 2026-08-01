@@ -109,8 +109,21 @@ function GetHelpPage() {
     });
   }, [selectedCategory, selectedCounty, query]);
 
+  const filterSummary = useMemo(() => {
+    const parts: string[] = [];
+    parts.push(
+      selectedCategory === "all"
+        ? "All situations"
+        : HELP_CATEGORY_LABELS[selectedCategory],
+    );
+    parts.push(selectedCounty === "all" ? "All counties" : `${selectedCounty} County`);
+    if (query.trim()) parts.push(`Search: “${query.trim()}”`);
+    return parts.join(" · ");
+  }, [selectedCategory, selectedCounty, query]);
+
   return (
-    <div className="flex min-h-screen flex-col">
+    <>
+    <div className="print-hidden flex min-h-screen flex-col">
       {/* Emergency banner */}
       <div className="bg-destructive px-4 py-3 text-center text-sm font-semibold text-destructive-foreground">
         <strong>In immediate danger, call{" "}
