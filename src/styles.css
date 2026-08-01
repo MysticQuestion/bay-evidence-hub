@@ -305,16 +305,25 @@
     background: #fff !important;
     color: #000 !important;
   }
+  /* Hide the entire app shell, then reveal only the print sheet. */
+  body * {
+    visibility: hidden !important;
+  }
+  .print-sheet,
+  .print-sheet * {
+    visibility: visible !important;
+  }
   header,
   footer,
-  .no-print {
-    display: none !important;
-  }
+  .no-print,
   .print-hidden {
     display: none !important;
   }
   .print-sheet {
     display: block !important;
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
     font-size: 10pt;
     line-height: 1.35;
     color: #000;
