@@ -1,7 +1,53 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-01T14:11:47.754Z",
+  "updatedAt": "2026-08-02T14:13:34.999Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-1281dcb854ae8eec",
+      "dedupeKey": "doi:10.5206/ijoh.2026.2.23409",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Comparative Research on Homelessness in Iran and Canada with a Focus on Housing Policies",
+      "authors": [
+        "Naser Barakpour",
+        "Reza Azimi"
+      ],
+      "publisher": "University of Western Ontario, Western Libraries",
+      "doi": "10.5206/ijoh.2026.2.23409",
+      "canonicalUrl": "https://doi.org/10.5206/ijoh.2026.2.23409",
+      "publicationDate": "2026-07-31",
+      "retrievalDate": "2026-08-02T14:13:34.999Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-e8d28683a6735762",
       "dedupeKey": "doi:10.1038/s41598-026-63737-z",
