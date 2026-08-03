@@ -377,6 +377,67 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     intakeSource: "IFTTT · Google News RSS",
     editorNote: "Related to existing Top Development No. 24; archive as source coverage without creating a duplicate development.",
   },
+  // ---------- REVIEWED FROM JULY 29–AUGUST 1 IFTTT DIGESTS ----------
+  {
+    id: "NA-2026-07-05-028",
+    publishedAt: "2026-07-05",
+    title: "Supreme Court ruling allows San Jose to penalize homeless people",
+    publisher: "San José Spotlight",
+    geography: "San José · Santa Clara County",
+    county: "Santa Clara",
+    topic: "Encampment enforcement · Grants Pass · Shelter capacity",
+    articleType: "reporting",
+    sourceUrl:
+      "https://sanjosespotlight.com/supreme-court-ruling-allows-san-jose-to-penalize-homeless-people/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Reported policy review following City of Grants Pass v. Johnson; the Supreme Court decision permits enforcement of generally applicable public-camping laws but does not itself validate every local practice described.",
+  },
+  {
+    id: "NA-2026-07-06-029",
+    publishedAt: "2026-07-06",
+    title: "$900M in homelessness funding restored to California local governments",
+    publisher: "Smart Cities Dive",
+    geography: "California statewide",
+    county: "California",
+    topic: "HHAP · State budget · Local accountability",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.smartcitiesdive.com/news/900m-in-homeless-funding-restored-to-california-local-governments/824480/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "State-budget reporting; funding availability, allocations, and compliance conditions should be checked against final state budget and HHAP program records before reuse in a Bay Evidence finding.",
+  },
+  {
+    id: "NA-2026-07-29-030",
+    publishedAt: "2026-07-29",
+    title: "Homelessness in California Declined in 2025",
+    publisher: "Public Policy Institute of California",
+    geography: "California statewide · Bay Area counties included",
+    county: "California",
+    topic: "Point-in-time counts · Sheltered and unsheltered trends · HHAP",
+    articleType: "analysis",
+    sourceUrl:
+      "https://www.ppic.org/blog/homelessness-in-california-declined-in-2025/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Secondary analysis of federal PIT data. County counts reflect local PIT methodologies and are not a causal evaluation of state spending or enforcement policy.",
+  },
+  {
+    id: "NA-2026-07-30-031",
+    publishedAt: "2026-07-30",
+    title: "City of Antioch turns down homelessness funding from state. Here's why.",
+    publisher: "CBS News Bay Area",
+    geography: "Antioch · Contra Costa County",
+    county: "Contra Costa",
+    topic: "Homekey+ · City council · State grant",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.cbsnews.com/sanfrancisco/video/city-of-antioch-turns-down-homelessness-funding-from-state-heres-why/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Video report on a council funding decision; confirm the adopted motion, vote, grant amount, and any application deadline in Antioch meeting records before presenting the outcome as a verified finding.",
+  },
 ];
 
 
