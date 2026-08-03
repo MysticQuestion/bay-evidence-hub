@@ -1,7 +1,225 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-02T14:13:34.999Z",
+  "updatedAt": "2026-08-03T15:30:45.467Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-c6988d74691f247a",
+      "dedupeKey": "doi:10.5206/ijoh.2026.2.24782",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Using GPS Tracking To Reveal Policy Gaps in Homelessness Support in London",
+      "authors": [
+        "Melissa Jogie",
+        "Zulfikar Dinar Wahidayat Putra"
+      ],
+      "publisher": "University of Western Ontario, Western Libraries",
+      "doi": "10.5206/ijoh.2026.2.24782",
+      "canonicalUrl": "https://doi.org/10.5206/ijoh.2026.2.24782",
+      "publicationDate": "2026-08-02",
+      "retrievalDate": "2026-08-03T15:30:45.467Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4c7a893b94b30758",
+      "dedupeKey": "doi:10.55700/oahsj.v7i2.237",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Behavioral Analysis of Malaria Incidence in the Working Area of Hebeybhulu Yoka Public Health Center, Jayapura City",
+      "authors": [
+        "Dolfinus Yufu Bouway",
+        "Elsa Destalya Pasanda",
+        "Konstantina Marthina Pariaribo"
+      ],
+      "publisher": "Griya Eka",
+      "doi": "10.55700/oahsj.v7i2.237",
+      "canonicalUrl": "https://doi.org/10.55700/oahsj.v7i2.237",
+      "publicationDate": "2026-08-01",
+      "retrievalDate": "2026-08-03T15:30:45.467Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-45dc9db841e5fe17",
+      "dedupeKey": "doi:10.1176/appi.ps.20250517",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Integrating Mental Health and Social Care in Transitional Housing: Horizon Health and Housing Partnership",
+      "authors": [
+        "Ericka Agostini",
+        "Nicolas Franck",
+        "Guillaume Barbalat"
+      ],
+      "publisher": "American Psychiatric Association Publishing",
+      "doi": "10.1176/appi.ps.20250517",
+      "canonicalUrl": "https://doi.org/10.1176/appi.ps.20250517",
+      "publicationDate": "2026-08-01",
+      "retrievalDate": "2026-08-03T15:30:45.467Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8bf1dcd822985117",
+      "dedupeKey": "doi:10.1080/21642850.2026.2711472",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Further validation of the patient roles and responsibilities scale",
+      "authors": [
+        "Valerie Shilling",
+        "Rebecca Foster",
+        "Lynn Calman",
+        "Claire Foster"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/21642850.2026.2711472",
+      "canonicalUrl": "https://doi.org/10.1080/21642850.2026.2711472",
+      "publicationDate": "2026-07-31",
+      "retrievalDate": "2026-08-03T15:30:45.467Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-245245bd7891f925",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiekFVX3lxTE01TXY2cTVqM2FYOUs1T3YtS3JwUFpXbXpHYV8tSVM2X21PTk01ZERfNUN0TUhjQzNEcXFPaGZCOEhYelJhY2gxSHlrbzlPbXYtc19hQzVucXVqNUcwM1VOVzJtZGlLSWl3b2JmUEh0THZjU2xwcXBXRHNB?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Bay Area city to pay homeless to clean up their encampments in controversial pilot - AOL.com",
+      "authors": [],
+      "publisher": "AOL.com",
+      "publisherUrl": "https://www.aol.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01TXY2cTVqM2FYOUs1T3YtS3JwUFpXbXpHYV8tSVM2X21PTk01ZERfNUN0TUhjQzNEcXFPaGZCOEhYelJhY2gxSHlrbzlPbXYtc19hQzVucXVqNUcwM1VOVzJtZGlLSWl3b2JmUEh0THZjU2xwcXBXRHNB?oc=5",
+      "publicationDate": "2026-08-02T11:12:58.000Z",
+      "retrievalDate": "2026-08-03T15:30:45.467Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-1281dcb854ae8eec",
       "dedupeKey": "doi:10.5206/ijoh.2026.2.23409",
