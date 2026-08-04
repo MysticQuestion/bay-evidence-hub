@@ -1,7 +1,497 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-03T15:30:45.467Z",
+  "updatedAt": "2026-08-04T15:09:18.979Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-f3fd6711ff9e7893",
+      "dedupeKey": "doi:10.1016/j.evalprogplan.2026.102807",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Chicago’s Single-Room Occupancy Preservation Ordinance: An Evaluation of Uptown Tenant Experiences upon Housing Displacement",
+      "authors": [
+        "Shadman Saquib",
+        "Molly Brown",
+        "Christina Carr",
+        "Camilla Cummings"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.evalprogplan.2026.102807",
+      "canonicalUrl": "https://doi.org/10.1016/j.evalprogplan.2026.102807",
+      "publicationDate": "2026-08",
+      "retrievalDate": "2026-08-04T15:09:18.979Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e616b25f34f6d5d2",
+      "dedupeKey": "doi:10.1080/00206814.2026.2692493",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Cenozoic cooling history of the San Francisco–Lambrama region, Andes of South Peru, through fission‑track thermochronology and U-Pb geochronology",
+      "authors": [
+        "P. S. van Heiningen",
+        "V. Carlotto",
+        "R. Donelick",
+        "A. D. Zuloaga-Gastiaburu",
+        "N. Kaymakci"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/00206814.2026.2692493",
+      "canonicalUrl": "https://doi.org/10.1080/00206814.2026.2692493",
+      "publicationDate": "2026-08-04",
+      "retrievalDate": "2026-08-04T15:09:18.979Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a478e89e851c47fa",
+      "dedupeKey": "doi:10.5070/b3.67900",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "California Housing Development: The Role of Local Commissions on Completion Time",
+      "authors": [
+        "Matthew J Aini"
+      ],
+      "publisher": "California Digital Library (CDL)",
+      "doi": "10.5070/b3.67900",
+      "canonicalUrl": "https://doi.org/10.5070/b3.67900",
+      "publicationDate": "2026-08-02",
+      "retrievalDate": "2026-08-04T15:09:18.979Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-562c254279ca4785",
+      "dedupeKey": "doi:10.1177/10775595261471520",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Urbanicity and County-Level Variation in Transitional Housing Placements for Transition-Age Youth in California Foster Care",
+      "authors": [
+        "Sunggeun Park",
+        "Selena Liu-Raphael",
+        "Anthony Gómez",
+        "Justin Harty",
+        "Nathanael Okpych"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/10775595261471520",
+      "canonicalUrl": "https://doi.org/10.1177/10775595261471520",
+      "publicationDate": "2026-08-03",
+      "retrievalDate": "2026-08-04T15:09:18.979Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-89313670ba803de7",
+      "dedupeKey": "doi:10.1080/19491247.2026.2704488",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Can national governments reform local housing policy? The case of the Portuguese local housing strategies (Estratégias Locais de Habitação)",
+      "authors": [
+        "Simone Tulumello",
+        "Caterina Di Giovanni",
+        "Felippe Clemente",
+        "Marco Allegra"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/19491247.2026.2704488",
+      "canonicalUrl": "https://doi.org/10.1080/19491247.2026.2704488",
+      "publicationDate": "2026-08-03",
+      "retrievalDate": "2026-08-04T15:09:18.979Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8a5f109ed8feb4e0",
+      "dedupeKey": "doi:10.1007/s12054-026-00886-5",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Wohnungslosigkeit, Diskriminierung und Anerkennung",
+      "authors": [
+        "Tim Sonnenberg"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s12054-026-00886-5",
+      "canonicalUrl": "https://doi.org/10.1007/s12054-026-00886-5",
+      "publicationDate": "2026-08-03",
+      "retrievalDate": "2026-08-04T15:09:18.979Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-42a00e00fd53daf0",
+      "dedupeKey": "doi:10.1080/02673037.2026.2705250",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "One room only: the role of marginal housing tenure in residential mobility among low-income households",
+      "authors": [
+        "Václav Walach",
+        "Petr Lang",
+        "Petr Kupka"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02673037.2026.2705250",
+      "canonicalUrl": "https://doi.org/10.1080/02673037.2026.2705250",
+      "publicationDate": "2026-08-03",
+      "retrievalDate": "2026-08-04T15:09:18.979Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2d5a31503b3c3596",
+      "dedupeKey": "doi:10.1080/19491247.2026.2704487",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Housing opacity in North America and beyond: a feasibility study",
+      "authors": [
+        "Cloé St-Hilaire",
+        "Mikael Brunila",
+        "David Wachsmuth"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/19491247.2026.2704487",
+      "canonicalUrl": "https://doi.org/10.1080/19491247.2026.2704487",
+      "publicationDate": "2026-08-03",
+      "retrievalDate": "2026-08-04T15:09:18.979Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9fc791a81fcbc36d",
+      "dedupeKey": "doi:10.36253/smp-17084",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Legal Aid at the Margins: Realizing Rights for People Experiencing Homelessness in Italy",
+      "authors": [
+        "Maria Chiara Pedroni"
+      ],
+      "publisher": "Firenze University Press",
+      "doi": "10.36253/smp-17084",
+      "canonicalUrl": "https://doi.org/10.36253/smp-17084",
+      "publicationDate": "2026-08-04",
+      "retrievalDate": "2026-08-04T15:09:18.979Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-34ebd521ad74a641",
+      "dedupeKey": "doi:10.1016/j.apnu.2026.152208",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Therapeutic policing: How public-order homelessness policy reconfigures psychiatric nursing work",
+      "authors": [
+        "Elijah Grant"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.apnu.2026.152208",
+      "canonicalUrl": "https://doi.org/10.1016/j.apnu.2026.152208",
+      "publicationDate": "2026-08",
+      "retrievalDate": "2026-08-04T15:09:18.979Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-90a3ff92ed23eb29",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMikgJBVV95cUxQRWNRMldqUno3amMzcFJ1OTBCQzQ1VmZEMGhqWktPOGZQLS1rUHhmelNoa085Wk9lSkxMNk9FT1ZXWTVINlVYb19Cc1lGVFgzSVctSXdGYzZ0ZUlUSFp1Vi12OTdSNHZ1dEhMOG5VQ2hIdE9RcWVmcHVtTnA0TGNyWXZzbm14Z2FpcU1RYnYtUE5uTG1QYmcxeHlaQkZWTUZFMFVqLVhDM3IycUZISm9zSkpyS3d1YzJfZmpQaFJaVGNaM2c3R2RsWmhWNmZBeGV1MkNZOFpDY0wtd1d2dmphMExTdkdZaEdSUnJac2FMNUxNeUxvOFJDV0ZRSzU1cmM1c0thbHZwUEZGVHV3RDRXWG9R?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "San Mateo County housing shelter displacement",
+      "title": "150 displaced by 6-alarm fire: Foster City condo building destroyed after fire spreads across roughly 50 units - San Mateo Daily Journal",
+      "authors": [],
+      "publisher": "San Mateo Daily Journal",
+      "publisherUrl": "https://www.smdailyjournal.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQRWNRMldqUno3amMzcFJ1OTBCQzQ1VmZEMGhqWktPOGZQLS1rUHhmelNoa085Wk9lSkxMNk9FT1ZXWTVINlVYb19Cc1lGVFgzSVctSXdGYzZ0ZUlUSFp1Vi12OTdSNHZ1dEhMOG5VQ2hIdE9RcWVmcHVtTnA0TGNyWXZzbm14Z2FpcU1RYnYtUE5uTG1QYmcxeHlaQkZWTUZFMFVqLVhDM3IycUZISm9zSkpyS3d1YzJfZmpQaFJaVGNaM2c3R2RsWmhWNmZBeGV1MkNZOFpDY0wtd1d2dmphMExTdkdZaEdSUnJac2FMNUxNeUxvOFJDV0ZRSzU1cmM1c0thbHZwUEZGVHV3RDRXWG9R?oc=5",
+      "publicationDate": "2026-08-04T12:15:00.000Z",
+      "retrievalDate": "2026-08-04T15:09:18.979Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Mateo County"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-c6988d74691f247a",
       "dedupeKey": "doi:10.5206/ijoh.2026.2.24782",
