@@ -1,7 +1,1659 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-04T15:09:18.979Z",
+  "updatedAt": "2026-08-05T15:00:22.427Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-02182c00b8cdfa7b",
+      "dedupeKey": "doi:10.1080/08882746.2026.2713387",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Community-informed anti-stigma interventions for homelessness: a qualitative consultation",
+      "authors": [
+        "Sarah Canham",
+        "Dayttn Bartschi",
+        "Danielle Littman",
+        "Jeffrey Rose",
+        "Elizabeth Siantz",
+        "Emma Greenwood",
+        "Kyle Rehn",
+        "Morgan Erisman",
+        "Shannon Jones",
+        "Sumiko Anderson"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/08882746.2026.2713387",
+      "canonicalUrl": "https://doi.org/10.1080/08882746.2026.2713387",
+      "publicationDate": "2026-08-04",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-55d82fd2096c09a5",
+      "dedupeKey": "doi:10.1177/19427891261475144",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Medical Respite as a Transitional Care Intervention to Improve Health and Housing Outcomes for Women Experiencing Homelessness",
+      "authors": [
+        "Karen Distelhorst Arnold",
+        "Beth Graham",
+        "Delaney Ryan",
+        "Tom Albanese"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/19427891261475144",
+      "canonicalUrl": "https://doi.org/10.1177/19427891261475144",
+      "publicationDate": "2026-08-05",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-29a2bda41564e135",
+      "dedupeKey": "doi:10.1080/19388160.2026.2712232",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Mapping Multisensory Tourism in the Greater Bay Area: The Micro and Macro Perspectives",
+      "authors": [
+        "Kam Hung",
+        "Yueshuang He"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/19388160.2026.2712232",
+      "canonicalUrl": "https://doi.org/10.1080/19388160.2026.2712232",
+      "publicationDate": "2026-08-04",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5d3e2e3192a54d3a",
+      "dedupeKey": "doi:10.1093/ofid/ofag481",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Outcomes of a program to support outpatient antibiotic adherence among people experiencing housing instability with serious injection drug-related infections in Boston, MA: a propensity score matched study",
+      "authors": [
+        "Nicole C McCann",
+        "Elizabeth Glaser",
+        "Jake R Morgan",
+        "Dominic Hodgkin",
+        "Ghulam Karim Khan",
+        "Simeon D Kimmel"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "doi": "10.1093/ofid/ofag481",
+      "canonicalUrl": "https://doi.org/10.1093/ofid/ofag481",
+      "publicationDate": "2026-08-05",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-fbac0f03bf7e589b",
+      "dedupeKey": "doi:10.1080/02673037.2026.2712273",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Housing precarity pathways, responses and meanings among Bangladeshi migrants in Dublin",
+      "authors": [
+        "Mohammad Altaf Hossain",
+        "Michelle Norris"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02673037.2026.2712273",
+      "canonicalUrl": "https://doi.org/10.1080/02673037.2026.2712273",
+      "publicationDate": "2026-08-05",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-450a887cd30cc21e",
+      "dedupeKey": "doi:10.1515/9781642834543-006",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "5. From Shelter to Security: Home Repair and the Fight for Black Wealth in Richmond",
+      "authors": [
+        "Karen Black",
+        "Woody Rogers"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-006",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-006",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-dee4117e05d141cf",
+      "dedupeKey": "doi:10.3390/su18157834",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Sustainable Electric Radiant Heating Systems for Industrial High-Bay Spaces: Experimental Performance and Decarbonization Assessment",
+      "authors": [
+        "Nicoleta Tănase",
+        "Mirela Sanda Toropoc",
+        "Tiberiu Catalina"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/su18157834",
+      "canonicalUrl": "https://doi.org/10.3390/su18157834",
+      "publicationDate": "2026-08-03",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8294d3c18bc5bbeb",
+      "dedupeKey": "doi:10.1002/gj.70448",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Evaluating the Relationship Between Multi‐Parameter Transport Capacity of Oil‐Source Faults and Hydrocarbon Accumulation: A Case Study of the Mesozoic in the Chengdao‐Zhuanghai Area, Bohai Bay Basin",
+      "authors": [
+        "Shilong Ma",
+        "Shaochun Yang",
+        "Yanjia Wu",
+        "Dongmou Huang",
+        "Yifan Zhang"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/gj.70448",
+      "canonicalUrl": "https://doi.org/10.1002/gj.70448",
+      "publicationDate": "2026-08-03",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ec9c47ae98cbe041",
+      "dedupeKey": "doi:10.1108/978-1-80686-929-920261037",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Intersectional Solidarity: A Path to Resilient DEI in Supportive and Adversarial Contexts",
+      "authors": [
+        "Mustafa F. Özbilgin"
+      ],
+      "publisher": "Emerald Publishing Limited",
+      "doi": "10.1108/978-1-80686-929-920261037",
+      "canonicalUrl": "https://doi.org/10.1108/978-1-80686-929-920261037",
+      "publicationDate": "2026-08-18",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5300d4dca0b572ac",
+      "dedupeKey": "doi:10.1108/978-1-80686-929-920261001",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Modern (Work) Family: Critical Questions in Crafting Parent-Supportive Policy",
+      "authors": [
+        "David F. Arena",
+        "Patricia Guerrero"
+      ],
+      "publisher": "Emerald Publishing Limited",
+      "doi": "10.1108/978-1-80686-929-920261001",
+      "canonicalUrl": "https://doi.org/10.1108/978-1-80686-929-920261001",
+      "publicationDate": "2026-08-18",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d155adcb1c23c395",
+      "dedupeKey": "doi:10.1515/9781642834543-009",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "8. “Everything Can’t Be Pretty, Proper, and Pristine”: Black Women’s Experiences with Housing Disrepair in the Housing Choice Voucher Program",
+      "authors": [
+        "Marnay Avant"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-009",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-009",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7d93462c67a14202",
+      "dedupeKey": "doi:10.1515/9781642834543-013",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "12. Unsafe Rental Housing and Poor Health: Using Tenant Organizing to Empower Community and Address Housing Deterioration",
+      "authors": [
+        "Kristian Blackmon",
+        "Ruqaiijah Yearby",
+        "Crystal N. Lewis",
+        "Yi Wang",
+        "Sunni Hutton"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-013",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-013",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-51c9c71ba1175477",
+      "dedupeKey": "doi:10.1080/08882746.2026.2713388",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Is cohabitation in vertically segregated apartment buildings in Athens harmonious or conflictual?",
+      "authors": [
+        "Nikolina Myofa"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/08882746.2026.2713388",
+      "canonicalUrl": "https://doi.org/10.1080/08882746.2026.2713388",
+      "publicationDate": "2026-08-05",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1a7e9b906bde7c28",
+      "dedupeKey": "doi:10.1080/02673037.2026.2712269",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "What does home mean for young people in foster care?",
+      "authors": [
+        "Kristin Natalier",
+        "Sharyn Goudie",
+        "Kate Seymour",
+        "Michelle Jones"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02673037.2026.2712269",
+      "canonicalUrl": "https://doi.org/10.1080/02673037.2026.2712269",
+      "publicationDate": "2026-08-05",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a6600115f0d83e33",
+      "dedupeKey": "doi:10.1515/9781642834543-003",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "2. Linking Deteriorated Housing with Child Health: Smart Policy for Stronger Communities",
+      "authors": [
+        "Charles Bruner"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-003",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-003",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-758b0e8cd0c4712a",
+      "dedupeKey": "doi:10.1007/s10597-026-01700-y",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "The Role of Compassion and Self-Compassion in Community Integration and Emotional Well-Being: A Systematic Review Focused on Homelessness",
+      "authors": [
+        "Alvaro Lleó-Forcada",
+        "Javier Comes-Fayos",
+        "Luis Moya-Albiol"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10597-026-01700-y",
+      "canonicalUrl": "https://doi.org/10.1007/s10597-026-01700-y",
+      "publicationDate": "2026-08-04",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-75b3853b7e190dc2",
+      "dedupeKey": "doi:10.1176/appi.pn.2026.09.9.31",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Health Care Leaders Sign HHS Behavioral Health Pledge",
+      "authors": [
+        "Katie O’Connor"
+      ],
+      "publisher": "American Psychiatric Association Publishing",
+      "doi": "10.1176/appi.pn.2026.09.9.31",
+      "canonicalUrl": "https://doi.org/10.1176/appi.pn.2026.09.9.31",
+      "publicationDate": "2026-08-03",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ac479f2c12e1070b",
+      "dedupeKey": "doi:10.3390/bs16081337",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Engaging Black and Latinx Communities in Building Capacity for Behavioral Health",
+      "authors": [
+        "Hoa B. Appel",
+        "Mabel C. Ezeonwu",
+        "Damari Peralez-Long",
+        "Leonor Bejarano",
+        "Dan Hudson",
+        "Roy L. Szeto"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/bs16081337",
+      "canonicalUrl": "https://doi.org/10.3390/bs16081337",
+      "publicationDate": "2026-08-04",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f8f95dac5159c92f",
+      "dedupeKey": "doi:10.1080/21642850.2026.2700076",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Longitudinal associations of depressive and burnout symptoms with eating behavior and physical activity in occupational health clients with obesity",
+      "authors": [
+        "Siniriikka A. Männistö",
+        "Joona Muotka",
+        "Laura-Unnukka Suojanen",
+        "Raimo Lappalainen",
+        "Kirsi H. Pietiläinen",
+        "Riitta Korpela"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/21642850.2026.2700076",
+      "canonicalUrl": "https://doi.org/10.1080/21642850.2026.2700076",
+      "publicationDate": "2026-08-05",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e9e0ea788482d2d3",
+      "dedupeKey": "doi:10.66857/3f1c",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "EVICTION LAWS AND TENANT SECURITY: BALANCING PROPERTY RIGHTS AND HOUSING STABILITY IN PAKISTAN",
+      "authors": [
+        "Author Contributor"
+      ],
+      "publisher": "OpenGate Scholarly Press",
+      "doi": "10.66857/3f1c",
+      "canonicalUrl": "https://doi.org/10.66857/3f1c",
+      "publicationDate": "2026-08-04",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-678cbfeedcbd44f5",
+      "dedupeKey": "doi:10.1515/9781642834543-fm",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Frontmatter",
+      "authors": [],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-fm",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-fm",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4799458001e4ca7c",
+      "dedupeKey": "doi:10.1515/9781642834543-toc",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Contents",
+      "authors": [],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-toc",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-toc",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-98b22fa7bbe706db",
+      "dedupeKey": "doi:10.1515/9781642834543-017",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Notes",
+      "authors": [],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-017",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-017",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4ed66832dac1b4c4",
+      "dedupeKey": "doi:10.1515/9781642834543-019",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Index",
+      "authors": [],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-019",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-019",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-34b2eedaeb1c0f80",
+      "dedupeKey": "doi:10.1515/9781642834543-001",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Preface and Acknowledgements",
+      "authors": [],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-001",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-001",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-93220c1bc6824d1c",
+      "dedupeKey": "doi:10.1515/9781642834543-018",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "About the Contributors",
+      "authors": [],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-018",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-018",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2955fe49ad52f4e7",
+      "dedupeKey": "doi:10.1515/9781642834543-016",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "15. Always a Bridesmaid, Never a Bride: Housing Deterioration, Home Repair, and Public Policy",
+      "authors": [
+        "Alan Mallach"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-016",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-016",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3e03ed80443853ea",
+      "dedupeKey": "doi:10.1515/9781642834543-007",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "6. Investor-Ownership and Housing Quality Decline and Disrepair",
+      "authors": [
+        "Edward G. Goetz",
+        "Anthony Damiano",
+        "Evan Davis"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-007",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-007",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-37f8915d54c3d8ef",
+      "dedupeKey": "doi:10.1515/9781642834543",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "The Other Housing Crisis",
+      "authors": [],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543",
+      "publicationDate": "2026-08-25",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f02cdcefd23cfc8c",
+      "dedupeKey": "doi:10.1515/9781642834543-004",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "3. On-Site: Ten Years of Addressing Housing Deterioration in the Mississippi Delta",
+      "authors": [
+        "Emily Roush-Elliott",
+        "Michelle Stadelman"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-004",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-004",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-84fa61eec1b37844",
+      "dedupeKey": "doi:10.1515/9781642834543-002",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "1. Introduction: Why Home Repair? Why Now?",
+      "authors": [
+        "Todd Swanstrom"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-002",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-002",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9759c60a7f5e6581",
+      "dedupeKey": "doi:10.1515/9781642834543-010",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "9. Decent Rental Housing in Hot Markets: Lessons from the Repeat Offender Program in Austin, Texas",
+      "authors": [
+        "Elizabeth J. Mueller",
+        "Ben Martin",
+        "Kathryn L. Howell"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-010",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-010",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-dede327b3e638d0d",
+      "dedupeKey": "doi:10.1515/9781642834543-008",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "7. Home Repair and Neighborhood Preservation: The Memphis Case",
+      "authors": [
+        "Austin Harrison",
+        "Chris Reeder-Young"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-008",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-008",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3f100167aad09dc8",
+      "dedupeKey": "doi:10.1515/9781642834543-015",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "14. Why Does Saint Louis Spend So Little on Home Repairs?",
+      "authors": [
+        "Brian Adler",
+        "Todd Swanstrom"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-015",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-015",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4e3ae2401d34796e",
+      "dedupeKey": "doi:10.63680/ijsate082605.05",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Population, Ageing, and Affordable Housing in the Global South: A review of literature with evidence from Abuja, Nigeria",
+      "authors": [
+        "Aliyu Abubakar"
+      ],
+      "publisher": "International Journal of Science, Architecture, Technology and Environment",
+      "doi": "10.63680/ijsate082605.05",
+      "canonicalUrl": "https://doi.org/10.63680/ijsate082605.05",
+      "publicationDate": "2026-08-04",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b07c94e32542d7f8",
+      "dedupeKey": "doi:10.1515/9781642834543-014",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "13. Declining Home Repair Investments in Cleveland: How and Why",
+      "authors": [
+        "Jenna Dublin-Boc",
+        "Kelly Kinahan",
+        "Stephanie Ryberg-Webster"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-014",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-014",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b8acff748f88c377",
+      "dedupeKey": "doi:10.1515/9781642834543-011",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "10. “They Want You to Have Nothing in Order to Get Anything”: How the Implementation of Home Repair Programs Matters",
+      "authors": [
+        "Robin Bartram"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-011",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-011",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-65cbc42415f0877f",
+      "dedupeKey": "doi:10.1016/j.cities.2026.107406",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Affordable yet constrained: Is shared housing a long-term strategy for migrants' settlement in high-cost cities?",
+      "authors": [
+        "Haitao Du",
+        "Eddie Chi-Man Hui",
+        "Gum-Ryeong Park",
+        "Xiaojing Li",
+        "Ya Wang",
+        "Xiaomei Cai"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.cities.2026.107406",
+      "canonicalUrl": "https://doi.org/10.1016/j.cities.2026.107406",
+      "publicationDate": "2026-12",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d247eb896da693a9",
+      "dedupeKey": "doi:10.1515/9781642834543-005",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "4. The Whole House Model: An Integrated Approach to Home Repair, Climate Change, and Health Equity",
+      "authors": [
+        "Ruth Ann Norton",
+        "Brendan Wade Brown",
+        "Kevin Chan",
+        "Wynn Tucker"
+      ],
+      "publisher": "Island Press",
+      "doi": "10.1515/9781642834543-005",
+      "canonicalUrl": "https://doi.org/10.1515/9781642834543-005",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-05T15:00:22.427Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-f3fd6711ff9e7893",
       "dedupeKey": "doi:10.1016/j.evalprogplan.2026.102807",
