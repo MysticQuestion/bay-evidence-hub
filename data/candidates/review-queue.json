@@ -1,7 +1,237 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-06T14:59:24.621Z",
+  "updatedAt": "2026-08-07T13:58:22.131Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-879485614cab5a38",
+      "dedupeKey": "doi:10.1111/anti.70179",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Framing Displacement, Forcing Perspective: Black Visual Geographies and the Crisis of Homelessness in Oakland",
+      "authors": [
+        "Clara Pérez Medina"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1111/anti.70179",
+      "canonicalUrl": "https://doi.org/10.1111/anti.70179",
+      "publicationDate": "2026-08-07",
+      "retrievalDate": "2026-08-07T13:58:22.131Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1f5d8dc08e8723b3",
+      "dedupeKey": "doi:10.4324/9781003795568-3",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Rose Fong goes for a ride: Women, moviegoing and social change in early 20th century San Francisco Chinatown",
+      "authors": [
+        "Kim K. Fahlstedt"
+      ],
+      "publisher": "Routledge",
+      "doi": "10.4324/9781003795568-3",
+      "canonicalUrl": "https://doi.org/10.4324/9781003795568-3",
+      "publicationDate": "2026-08-07",
+      "retrievalDate": "2026-08-07T13:58:22.131Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e15587007c1d399a",
+      "dedupeKey": "doi:10.3390/systems14080958",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "A System Evolutionary Game Analysis of Tripartite Collaborative Disaster Governance Under Dynamic Reward–Punishment in the Guangdong–Hong Kong–Macao Greater Bay Area",
+      "authors": [
+        "Rongjiang Cai",
+        "Xi Wang",
+        "Tao Zhang"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/systems14080958",
+      "canonicalUrl": "https://doi.org/10.3390/systems14080958",
+      "publicationDate": "2026-08-07",
+      "retrievalDate": "2026-08-07T13:58:22.131Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2b2536b8119e03e4",
+      "dedupeKey": "doi:10.1186/s13006-026-00876-z",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "From local milk banks to a coordinated national system: policy innovation, quality harmonisation and early outcomes of Belgium’s donor human milk programme (2023–2025)",
+      "authors": [
+        "An Eerdekens",
+        "Veerle Cossey",
+        "Pierre Maton",
+        "Dominique Grossman",
+        "Freya Couvin",
+        "Kelly Janssens",
+        "Isabelle Hermans",
+        "Catheline Kessen",
+        "Virginie De Halleux"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s13006-026-00876-z",
+      "canonicalUrl": "https://doi.org/10.1186/s13006-026-00876-z",
+      "publicationDate": "2026-08-06",
+      "retrievalDate": "2026-08-07T13:58:22.131Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5a8cd7b4acf9909d",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi7gFBVV95cUxON2l0OFpKTDhOcW90cXJ6VDY1NVYtbERaTXY1RUdBSjlBSnVGLXJReFdzRzAzcFJtZ1RzN0JKekp6Ynpjc0NxbUl5WFpuZFVKcW5yTGVRdG1QclNQVTlpN05SZURnNjZ1LVVwSlBqN1B1T2JfMmd0cV9OVC1Zdmlva0ltZ254YjMwLVJjamZtTm5RRmtGLWsxaVFxTDdQQmVmSjlQTW9lUlZrNFhMVVp6TFNOZ0F6eER6UGJza0FxR0JLT0JleVJiMmdDYjJGUEMtUEtzWWtnVFF1WThiS0dPdFhsd3JqSXdMVUJ6MmpB?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "New senior housing opens in the Mission - San Francisco Examiner",
+      "authors": [],
+      "publisher": "San Francisco Examiner",
+      "publisherUrl": "https://www.sfexaminer.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxON2l0OFpKTDhOcW90cXJ6VDY1NVYtbERaTXY1RUdBSjlBSnVGLXJReFdzRzAzcFJtZ1RzN0JKekp6Ynpjc0NxbUl5WFpuZFVKcW5yTGVRdG1QclNQVTlpN05SZURnNjZ1LVVwSlBqN1B1T2JfMmd0cV9OVC1Zdmlva0ltZ254YjMwLVJjamZtTm5RRmtGLWsxaVFxTDdQQmVmSjlQTW9lUlZrNFhMVVp6TFNOZ0F6eER6UGJza0FxR0JLT0JleVJiMmdDYjJGUEMtUEtzWWtnVFF1WThiS0dPdFhsd3JqSXdMVUJ6MmpB?oc=5",
+      "publicationDate": "2026-08-06T03:00:00.000Z",
+      "retrievalDate": "2026-08-07T13:58:22.131Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-023b67812a2c1133",
       "dedupeKey": "doi:10.7312/stan22311-016",
