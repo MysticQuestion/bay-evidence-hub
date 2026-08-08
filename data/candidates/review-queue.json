@@ -1,7 +1,314 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-07T13:58:22.131Z",
+  "updatedAt": "2026-08-08T13:31:27.021Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-e278f55151140880",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10353211/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Effects of 3DP coral-inspired shelter geometry on reef fish occupancy and shelter use",
+      "authors": [
+        "Raz Levy",
+        "Asa Oren",
+        "Liat Biniuri",
+        "Natalie Chernihovsky",
+        "Ezri Tarazi",
+        "Nadav Shashar"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10353211/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10353211/v1",
+      "publicationDate": "2026-08-07",
+      "retrievalDate": "2026-08-08T13:31:27.021Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1c0be91b4f706f17",
+      "dedupeKey": "doi:10.1117/12.3119191",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Design of multi-source old-age care big data fusion and real-time analysis algorithm in Guangdong-Hong Kong-Macao Greater Bay Area",
+      "authors": [
+        "Xiaoxiao Liu",
+        "Yujie Zhang",
+        "Xiaoyun Liu"
+      ],
+      "publisher": "SPIE",
+      "doi": "10.1117/12.3119191",
+      "canonicalUrl": "https://doi.org/10.1117/12.3119191",
+      "publicationDate": "2026-08-07",
+      "retrievalDate": "2026-08-08T13:31:27.021Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5eea98ea8042ee79",
+      "dedupeKey": "doi:10.1016/j.jhe.2026.102162",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Rolling windows, closed doors: Mobility and tenure effects of Oregon’s statewide rent stabilization policy",
+      "authors": [
+        "Adi Tarabeih"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jhe.2026.102162",
+      "canonicalUrl": "https://doi.org/10.1016/j.jhe.2026.102162",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-08-08T13:31:27.021Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-99b2b18194f83200",
+      "dedupeKey": "doi:10.1093/9780197851449.003.0565",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Past and Present Racial Inequities, Housing and Health in the USA",
+      "authors": [
+        "Helen C S Meier",
+        "Carolyn Swope",
+        "Sarah E Laurent"
+      ],
+      "publisher": "Oxford University PressNew York, NY",
+      "doi": "10.1093/9780197851449.003.0565",
+      "canonicalUrl": "https://doi.org/10.1093/9780197851449.003.0565",
+      "publicationDate": "2026-08-05",
+      "retrievalDate": "2026-08-08T13:31:27.021Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-244d8796e35a7db7",
+      "dedupeKey": "doi:10.1002/mhw.34967",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Groups sign HHS pledge to strengthen behavioral health system",
+      "authors": [
+        "Valerie A. Canady"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/mhw.34967",
+      "canonicalUrl": "https://doi.org/10.1002/mhw.34967",
+      "publicationDate": "2026-08-07",
+      "retrievalDate": "2026-08-08T13:31:27.021Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-97ca6de1b2702d87",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10447084/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Who accesses cooperative housing? Socioeconomic inequalities, gender dynamics, and health in grant-of-use cooperative housing in Catalonia",
+      "authors": [
+        "Irene Macaya Munell",
+        "Ana M. Novoa",
+        "Carme Borrell",
+        "Juli Carrere",
+        "Lali Davi",
+        "Anna Fernández",
+        "Cristina Gamboa",
+        "Alexia Reyes",
+        "Constanza Vásquez-Vera",
+        "Katherine Pérez"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10447084/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10447084/v1",
+      "publicationDate": "2026-08-05",
+      "retrievalDate": "2026-08-08T13:31:27.021Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7f4105588cfcc6af",
+      "dedupeKey": "doi:10.1016/j.ijdrr.2026.106335",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "When affordable means hotter: The disproportionate heat risk of naturally occurring affordable housing in Los Angeles County",
+      "authors": [
+        "Seungbeom Kang",
+        "Spenser J. Robinson",
+        "Hyeyoung Shin",
+        "Meen Chel Jung"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.ijdrr.2026.106335",
+      "canonicalUrl": "https://doi.org/10.1016/j.ijdrr.2026.106335",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-08-08T13:31:27.021Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-879485614cab5a38",
       "dedupeKey": "doi:10.1111/anti.70179",
