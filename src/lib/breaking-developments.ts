@@ -58,8 +58,7 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
       "Local broadcast journalism · council minutes, state award records, operating projections, and alternative-plan documents required",
     publishedAt: "2026-07-30",
     updatedAt: "2026-08-07T17:05:00-07:00",
-    sourceUrl:
-      "https://www.nbcbayarea.com/news/local/antioch-rejects-homeless-housing/4120524/",
+    sourceUrl: "https://www.nbcbayarea.com/news/local/antioch-rejects-homeless-housing/4120524/",
   },
   {
     id: "BE-2026-07-24-031",
