@@ -22,6 +22,45 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-08-07-033",
+    rank: 33,
+    status: "IMPLEMENTATION",
+    title:
+      "California enacts 2026–27 housing finance reforms and another $900 million HHAP round with new local conditions",
+    summary:
+      "On July 13, California announced the 2026–27 housing budget package and AB 179 housing trailer legislation. The package includes reforms intended to coordinate state housing-finance programs through a One-Stop Shop framework, $900 million for another Homeless Housing, Assistance and Prevention round with new local accountability conditions, $500 million in enhanced state low-income housing tax credits, and $200 million for the Multifamily Housing Program. Treat the announcement as a primary record of enacted state policy and appropriations, not evidence that the reforms have yet produced units, reduced homelessness, or improved housing retention.",
+    whyItMatters:
+      "Bay Area counties and cities depend heavily on state housing and homelessness finance, so changes in eligibility, matching expectations, Prohousing requirements, application sequencing, and funding administration can materially affect local pipelines. The evidentiary question is implementation: which Bay Area jurisdictions qualify, what they receive, what projects and programs the money supports, and whether appropriations translate into completed housing and durable exits from homelessness.",
+    watch:
+      "Final HHAP guidance and award schedule; Bay Area jurisdiction applications and allocations; local matching and Prohousing compliance requirements; One-Stop Shop rules and timelines; tax-credit and Multifamily Housing Program awards; project-level financing stacks; permitting and construction milestones; contracted capacity; occupancy; permanent-housing exits; housing retention; returns to homelessness; and state/local audit findings.",
+    geography: "California statewide · Bay Area funding and implementation relevance",
+    sourceClass:
+      "Primary state legislation and budget implementation · local allocations and delivery outcomes required",
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-08-07T17:06:00-07:00",
+    sourceUrl:
+      "https://www.gov.ca.gov/2026/07/13/more-housing-faster-governor-newsom-signs-historic-housing-affordability-reforms/",
+  },
+  {
+    id: "BE-2026-08-07-032",
+    rank: 32,
+    status: "WATCH",
+    title:
+      "Antioch rejects roughly $35 million Homekey+ grant for an 85-unit supportive-housing conversion",
+    summary:
+      "Antioch's City Council rejected a proposed Homekey+ project that would have used roughly $35 million in state funding to convert the former Comfort Inn into supportive housing for up to 85 people. Reporting says the city would have faced an operating contribution of roughly $1.2 million annually for 15 years while its general-fund budget is under significant pressure. The vote establishes that this proposal did not proceed; reporting alone does not establish that the city's fiscal assumptions were the only viable assumptions or that an alternative homelessness strategy will produce equivalent housing capacity.",
+    whyItMatters:
+      "The decision creates a concrete local accountability question: Antioch declined a major state capital investment because of projected long-term operating exposure. The relevant comparison is not simply grant accepted versus grant rejected, but the cost, capacity, population served, fiscal risk, implementation timeline, and durable housing outcomes of whatever alternative the city pursues.",
+    watch:
+      "Official council minutes and staff report; Homekey+ award and withdrawal/reallocation records; the city's 15-year operating-cost assumptions; any revised financing or service-provider proposal; state disposition of the approximately $35 million; Antioch shelter and supportive-housing capacity; unsheltered homelessness and encampment trends; alternative city spending; placements into permanent housing; retention; and cost per durable outcome.",
+    geography: "Antioch · Contra Costa County",
+    sourceClass:
+      "Local broadcast journalism · council minutes, state award records, operating projections, and alternative-plan documents required",
+    publishedAt: "2026-07-30",
+    updatedAt: "2026-08-07T17:05:00-07:00",
+    sourceUrl: "https://www.nbcbayarea.com/news/local/antioch-rejects-homeless-housing/4120524/",
+  },
+  {
     id: "BE-2026-07-24-031",
     rank: 31,
     status: "WATCH",
