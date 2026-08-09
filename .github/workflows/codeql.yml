@@ -55,6 +55,6 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: codeql-javascript-typescript-sarif
-          path: ../results/*.sarif
+          path: results/*.sarif
           if-no-files-found: error
           retention-days: 30
