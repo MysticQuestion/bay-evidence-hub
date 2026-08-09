@@ -94,7 +94,7 @@ function ReportsArchivePage() {
                 <p className="mt-3 font-serif text-xl leading-snug">{s.question}</p>
                 <p className="mt-4 text-sm text-muted-foreground">{s.cadence}</p>
                 <p className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                  {s.filename}
+                  Filename pattern · {s.filename}
                 </p>
               </article>
             ))}
