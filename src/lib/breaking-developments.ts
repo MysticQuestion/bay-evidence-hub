@@ -22,6 +22,65 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-08-07-033",
+    rank: 33,
+    status: "IMPLEMENTATION",
+    title:
+      "California enacts 2026–27 housing finance reforms and another $900 million HHAP round with new local conditions",
+    summary:
+      "On July 13, California announced the 2026–27 housing budget package and AB 179 housing trailer legislation. The package includes reforms intended to coordinate state housing-finance programs through a One-Stop Shop framework, $900 million for another Homeless Housing, Assistance and Prevention round with new local accountability conditions, $500 million in enhanced state low-income housing tax credits, and $200 million for the Multifamily Housing Program. Treat the announcement as a primary record of enacted state policy and appropriations, not evidence that the reforms have yet produced units, reduced homelessness, or improved housing retention.",
+    whyItMatters:
+      "Bay Area counties and cities depend heavily on state housing and homelessness finance, so changes in eligibility, matching expectations, Prohousing requirements, application sequencing, and funding administration can materially affect local pipelines. The evidentiary question is implementation: which Bay Area jurisdictions qualify, what they receive, what projects and programs the money supports, and whether appropriations translate into completed housing and durable exits from homelessness.",
+    watch:
+      "Final HHAP guidance and award schedule; Bay Area jurisdiction applications and allocations; local matching and Prohousing compliance requirements; One-Stop Shop rules and timelines; tax-credit and Multifamily Housing Program awards; project-level financing stacks; permitting and construction milestones; contracted capacity; occupancy; permanent-housing exits; housing retention; returns to homelessness; and state/local audit findings.",
+    geography: "California statewide · Bay Area funding and implementation relevance",
+    sourceClass:
+      "Primary state legislation and budget implementation · local allocations and delivery outcomes required",
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-08-07T17:06:00-07:00",
+    sourceUrl:
+      "https://www.gov.ca.gov/2026/07/13/more-housing-faster-governor-newsom-signs-historic-housing-affordability-reforms/",
+  },
+  {
+    id: "BE-2026-08-07-032",
+    rank: 32,
+    status: "WATCH",
+    title:
+      "Antioch rejects roughly $35 million Homekey+ grant for an 85-unit supportive-housing conversion",
+    summary:
+      "Antioch's City Council rejected a proposed Homekey+ project that would have used roughly $35 million in state funding to convert the former Comfort Inn into supportive housing for up to 85 people. Reporting says the city would have faced an operating contribution of roughly $1.2 million annually for 15 years while its general-fund budget is under significant pressure. The vote establishes that this proposal did not proceed; reporting alone does not establish that the city's fiscal assumptions were the only viable assumptions or that an alternative homelessness strategy will produce equivalent housing capacity.",
+    whyItMatters:
+      "The decision creates a concrete local accountability question: Antioch declined a major state capital investment because of projected long-term operating exposure. The relevant comparison is not simply grant accepted versus grant rejected, but the cost, capacity, population served, fiscal risk, implementation timeline, and durable housing outcomes of whatever alternative the city pursues.",
+    watch:
+      "Official council minutes and staff report; Homekey+ award and withdrawal/reallocation records; the city's 15-year operating-cost assumptions; any revised financing or service-provider proposal; state disposition of the approximately $35 million; Antioch shelter and supportive-housing capacity; unsheltered homelessness and encampment trends; alternative city spending; placements into permanent housing; retention; and cost per durable outcome.",
+    geography: "Antioch · Contra Costa County",
+    sourceClass:
+      "Local broadcast journalism · council minutes, state award records, operating projections, and alternative-plan documents required",
+    publishedAt: "2026-07-30",
+    updatedAt: "2026-08-07T17:05:00-07:00",
+    sourceUrl: "https://www.nbcbayarea.com/news/local/antioch-rejects-homeless-housing/4120524/",
+  },
+  {
+    id: "BE-2026-07-24-031",
+    rank: 31,
+    status: "WATCH",
+    title:
+      "Regional 2026 counts show homelessness declining across most reporting Bay Area counties, with important exceptions and comparability limits",
+    summary:
+      "Alameda County reported the largest 2026 Point-in-Time decline among Bay Area counties that had released data by July 24, and drives most of the regional change. New regional reporting synthesizes results from six counties, which together counted approximately 23,000 people experiencing homelessness, down from roughly 25,700 in the comparable 2024 effort. San Mateo and Napa increased slightly; Contra Costa remained below its 2022 peak but rose from 2025; and Sonoma was essentially flat from 2025 after a larger multiyear decline. The reporting also warns that proposed federal shifts away from permanent-housing funding could reverse recent gains. These are PIT estimates on differing county schedules and methods, not a complete census or causal evaluation, and San Francisco changed its 2026 enumeration procedures.",
+    whyItMatters:
+      "The regional decline is potentially consequential, but it cannot be interpreted responsibly without separating permanent-housing placements, shelter expansion, rental assistance, enforcement and displacement, migration, mortality, and methodology changes. County count schedules and methods differ, and San Francisco changed its 2026 enumeration procedures. The development creates a concrete evidence agenda for determining whether reported reductions represent durable housing outcomes or a temporary and partly methodological change.",
+    watch:
+      "Final 2026 PIT reports and methodology appendices for all nine counties; release of Marin, Solano, and Santa Clara results; sheltered versus unsheltered changes; county HMIS inflow, exits, returns to homelessness, and housing-retention measures; housing inventory and shelter-bed changes; rental-assistance and permanent-supportive-housing placements; encampment closure, towing, citation, outreach, and shelter-offer records; San Francisco's methodology reconciliation; HUD Continuum of Care award inventories; and county exposure to proposed federal permanent-housing funding reductions.",
+    geography: "Bay Area · nine-county regional relevance",
+    sourceClass:
+      "Regional data journalism · county PIT reports, HMIS outcomes, methodology records, and federal funding documents required",
+    publishedAt: "2026-07-24",
+    updatedAt: "2026-07-24T15:30:00-07:00",
+    sourceUrl:
+      "https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php",
+  },
+  {
     id: "BE-2026-07-22-030",
     rank: 30,
     status: "WATCH",
@@ -309,7 +368,6 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   },
   {
     id: "BE-2026-07-18-015",
-
     rank: 15,
     status: "WATCH",
     title:

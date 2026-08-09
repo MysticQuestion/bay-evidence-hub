@@ -3,10 +3,11 @@ import { useState, useMemo } from "react";
 import {
   HELP_RESOURCES,
   HELP_CATEGORY_LABELS,
+  ACCESS_METHOD_LABELS,
   type HelpCategory,
   type HelpCounty,
+  type HelpResource,
 } from "@/lib/help/resources";
-import { BAY_AREA_COUNTIES } from "@/lib/community/submission-schema";
 
 export const Route = createFileRoute("/get-help")({
   head: () => ({
@@ -15,7 +16,7 @@ export const Route = createFileRoute("/get-help")({
       {
         name: "description",
         content:
-          "Bay Area housing crisis resources, emergency lines, shelter access, rental assistance, food, health, and specialized services — organized by county and situation.",
+          "Bay Area housing crisis resources, emergency lines, shelter access, rental assistance, food, health, legal, reentry, and specialized services — organized by county, situation, and access method.",
       },
     ],
   }),
@@ -26,10 +27,14 @@ const SITUATION_FILTERS: Array<{ label: string; category: HelpCategory }> = [
   { label: "Immediate danger", category: "immediate-danger" },
   { label: "Currently unsheltered", category: "housing-crisis" },
   { label: "At risk of losing housing", category: "at-risk" },
+  { label: "Coordinated entry / navigation", category: "navigation" },
   { label: "Food and material needs", category: "food-material" },
-  { label: "Health crisis", category: "health" },
+  { label: "Health", category: "health" },
   { label: "Mental health / substance use", category: "behavioral-health" },
   { label: "Domestic violence", category: "domestic-violence" },
+  { label: "Legal assistance", category: "legal" },
+  { label: "Reentry", category: "reentry" },
+  { label: "Employment", category: "employment" },
   { label: "Youth (under 25)", category: "youth" },
   { label: "Families with children", category: "families" },
   { label: "Veterans", category: "veterans" },
@@ -52,55 +57,203 @@ const COUNTY_OPTIONS: HelpCounty[] = [
   "Statewide",
 ];
 
+/** Turn a display phone (e.g. "1-888-886-9660", "211") into a valid tel: value. */
+function toTelHref(display: string): string {
+  const trimmed = display.trim();
+  // Short codes (211, 311, 988, 911): keep as-is.
+  if (/^\d{3,4}$/.test(trimmed)) return `tel:${trimmed}`;
+  const digits = trimmed.replace(/\D/g, "");
+  if (!digits) return "";
+  // Add +1 for 10-digit US numbers.
+  if (digits.length === 10) return `tel:+1${digits}`;
+  if (digits.length === 11 && digits.startsWith("1")) return `tel:+${digits}`;
+  return `tel:${digits}`;
+}
+
+function resourceMatchesText(r: HelpResource, q: string): boolean {
+  if (!q) return true;
+  const needle = q.toLowerCase();
+  const hay = [
+    r.organization,
+    r.program,
+    r.serviceArea ?? "",
+    r.address ?? "",
+    r.notes ?? "",
+    r.eligibility ?? "",
+    r.referralRequirement ?? "",
+    ...(r.serviceTypes ?? []),
+    ...(r.populations ?? []),
+    ...r.counties,
+  ]
+    .join(" ")
+    .toLowerCase();
+  return hay.includes(needle);
+}
+
 function GetHelpPage() {
   const [selectedCategory, setSelectedCategory] = useState<HelpCategory | "all">("all");
   const [selectedCounty, setSelectedCounty] = useState<HelpCounty | "all">("all");
+  const [query, setQuery] = useState("");
 
   const filtered = useMemo(() => {
     return HELP_RESOURCES.filter((r) => {
       if (r.status === "INACTIVE") return false;
-      const categoryMatch = selectedCategory === "all" || r.categories.includes(selectedCategory);
+      const categoryMatch =
+        selectedCategory === "all" || r.categories.includes(selectedCategory);
       const countyMatch =
         selectedCounty === "all" ||
         r.counties.includes(selectedCounty) ||
         r.counties.includes("Regional") ||
         r.counties.includes("Statewide");
-      return categoryMatch && countyMatch;
+      return categoryMatch && countyMatch && resourceMatchesText(r, query);
     });
-  }, [selectedCategory, selectedCounty]);
+  }, [selectedCategory, selectedCounty, query]);
+
+  const filterSummary = useMemo(() => {
+    const parts: string[] = [];
+    parts.push(
+      selectedCategory === "all"
+        ? "All situations"
+        : HELP_CATEGORY_LABELS[selectedCategory],
+    );
+    parts.push(selectedCounty === "all" ? "All counties" : `${selectedCounty} County`);
+    if (query.trim()) parts.push(`Search: “${query.trim()}”`);
+    return parts.join(" · ");
+  }, [selectedCategory, selectedCounty, query]);
 
   return (
-    <div className="flex min-h-screen flex-col">
+    <>
+    <div className="print-hidden flex min-h-screen flex-col">
       {/* Emergency banner */}
-      <div className="bg-destructive px-6 py-3 text-center text-sm font-semibold text-destructive-foreground">
-        <strong>If you or someone is in immediate danger, call 911.</strong> For mental health
-        crisis, call or text{" "}
-        <a href="tel:988" className="underline hover:no-underline">
-          988
-        </a>
-        .
+      <div className="bg-destructive px-4 py-3 text-center text-sm font-semibold text-destructive-foreground">
+        <strong>In immediate danger, call{" "}
+          <a href="tel:911" className="underline hover:no-underline">911</a>.
+        </strong>{" "}
+        Mental health crisis: call or text{" "}
+        <a href="tel:988" className="underline hover:no-underline">988</a>.
       </div>
 
-      <div className="mx-auto w-full max-w-7xl px-6 py-12">
-        <div className="mb-4 small-caps text-xs text-brick">Bay Evidence · Get Help</div>
-        <h1 className="font-serif text-4xl leading-tight">Get Help</h1>
+      <div className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 sm:py-12">
+        <div className="mb-3 small-caps text-xs text-brick">Bay Evidence · Get Help</div>
+        <h1 className="font-serif text-3xl leading-tight sm:text-4xl">Get Help</h1>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-          Bay Area crisis lines, shelter access points, rental assistance, food, health, and
-          specialized services — organized by county and situation.
+          Bay Area crisis lines, coordinated-entry access, shelter, rental assistance, food,
+          health, legal, reentry, employment, and specialized services — filterable by
+          county, situation, and access method.
         </p>
 
-        <div className="mt-3 rounded-none border border-brick-soft bg-brick-soft/40 p-4 text-xs leading-relaxed">
-          <strong>Important:</strong> Bay Evidence is a research and accountability institution, not
-          an emergency response provider. We cannot guarantee that any listed resource is currently
-          available, accepting clients, or has capacity. Hours and eligibility change frequently.{" "}
-          <strong>Call before traveling. Verify availability directly with the program.</strong> All
-          records include a last-verified date.
+        <div className="mt-3 rounded-none border border-brick-soft bg-brick-soft/40 p-3 text-xs leading-relaxed sm:p-4">
+          <strong>Important:</strong> Bay Evidence is a research and accountability
+          institution, not an emergency response provider. Capacity and hours change
+          frequently.{" "}
+          <strong>Call before traveling and verify directly with the program.</strong> Every
+          record shows a last-verified date and source link.
         </div>
 
-        <div className="mt-8 grid gap-8 lg:grid-cols-[14rem_1fr]">
-          {/* Filters sidebar */}
-          <aside aria-label="Filter resources">
-            <div className="mb-6">
+        {/* Alameda start-here panel */}
+        <section
+          aria-labelledby="alameda-start"
+          className="mt-6 border-2 border-[var(--stone-ink)] bg-[var(--stone-paper-light)] p-4 sm:p-6"
+        >
+          <div className="small-caps text-xs text-brick">Start here · Alameda County</div>
+          <h2 id="alameda-start" className="mt-1 font-serif text-2xl leading-snug">
+            The fastest first step is 211
+          </h2>
+          <p className="mt-2 text-sm leading-relaxed text-foreground/85">
+            For most people seeking housing, shelter, food, or benefits in Alameda County,
+            the primary first step is Eden I&amp;R's 211 line. 211 explains Alameda County{" "}
+            <strong>Coordinated Entry</strong> — the countywide intake that assesses need
+            and connects people to current openings — and provides referrals in more than
+            300 languages, 24/7. 211 does not itself guarantee a shelter bed; it routes you
+            into the system that can.
+          </p>
+          <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            <a
+              href="tel:211"
+              className="block border-2 border-[var(--stone-ink)] bg-[var(--stone-ink)] px-4 py-4 text-center text-[var(--stone-paper-light)] transition hover:bg-brick focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
+            >
+              <div className="font-mono text-[11px] uppercase tracking-wider opacity-80">
+                Dial from any Alameda County phone
+              </div>
+              <div className="mt-1 font-serif text-3xl">Call 211</div>
+            </a>
+            <a
+              href="tel:+18888869660"
+              className="block border-2 border-[var(--stone-ink)] bg-[var(--stone-paper-light)] px-4 py-4 text-center transition hover:bg-brick-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
+            >
+              <div className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
+                If you can't dial 211
+              </div>
+              <div className="mt-1 font-serif text-2xl">1-888-886-9660</div>
+            </a>
+          </div>
+          <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
+            Verified 2026-07-27 ·{" "}
+            <a
+              href="https://211alamedacounty.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brick hover:underline"
+            >
+              211alamedacounty.org ↗
+            </a>
+          </p>
+        </section>
+
+        {/* Access legend */}
+        <section
+          aria-labelledby="access-legend"
+          className="mt-6 border border-border p-3 text-xs sm:p-4"
+        >
+          <h2 id="access-legend" className="small-caps text-xs text-brick">
+            Direct access vs. referral required
+          </h2>
+          <ul className="mt-2 grid gap-2 sm:grid-cols-2">
+            <li>
+              <span className="mr-2 inline-block border border-green-300 bg-green-50 px-1.5 py-0.5 font-mono text-[10px] text-green-800">
+                Walk-in
+              </span>
+              Visit during posted hours; no referral needed.
+            </li>
+            <li>
+              <span className="mr-2 inline-block border border-sky-300 bg-sky-50 px-1.5 py-0.5 font-mono text-[10px] text-sky-800">
+                Call first
+              </span>
+              Phone the program before traveling.
+            </li>
+            <li>
+              <span className="mr-2 inline-block border border-sky-300 bg-sky-50 px-1.5 py-0.5 font-mono text-[10px] text-sky-800">
+                Call or email
+              </span>
+              Contact by phone or email for intake.
+            </li>
+            <li>
+              <span className="mr-2 inline-block border border-amber-300 bg-amber-50 px-1.5 py-0.5 font-mono text-[10px] text-amber-800">
+                Referral
+              </span>
+              A case manager, hospital, or Coordinated Entry must refer you.
+            </li>
+          </ul>
+        </section>
+
+        {/* Filters + search */}
+        <div className="mt-8 grid gap-6 lg:grid-cols-[15rem_1fr]">
+          <aside aria-label="Filter resources" className="space-y-6">
+            <div>
+              <label htmlFor="search" className="mb-2 block small-caps text-xs text-brick">
+                Search
+              </label>
+              <input
+                id="search"
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Organization, service, city, population…"
+                className="w-full border border-border bg-background p-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
+              />
+            </div>
+
+            <div>
               <label htmlFor="county-filter" className="mb-2 block small-caps text-xs text-brick">
                 County
               </label>
@@ -121,13 +274,13 @@ function GetHelpPage() {
 
             <div>
               <div className="mb-2 small-caps text-xs text-brick">Situation</div>
-              <nav aria-label="Situation filters">
+              <nav aria-label="Situation filters" className="flex flex-wrap gap-1 lg:block">
                 <button
                   onClick={() => setSelectedCategory("all")}
-                  className={`mb-1 block w-full text-left px-3 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick ${
+                  className={`min-h-11 rounded-none px-3 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick lg:mb-0.5 lg:block lg:w-full lg:text-left ${
                     selectedCategory === "all"
                       ? "bg-brick text-primary-foreground"
-                      : "text-foreground hover:bg-muted"
+                      : "border border-border text-foreground hover:bg-muted lg:border-0"
                   }`}
                 >
                   All situations
@@ -136,10 +289,10 @@ function GetHelpPage() {
                   <button
                     key={category}
                     onClick={() => setSelectedCategory(category)}
-                    className={`mb-0.5 block w-full text-left px-3 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick ${
+                    className={`min-h-11 rounded-none px-3 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick lg:mb-0.5 lg:block lg:w-full lg:text-left ${
                       selectedCategory === category
                         ? "bg-brick text-primary-foreground"
-                        : "text-foreground hover:bg-muted"
+                        : "border border-border text-foreground hover:bg-muted lg:border-0"
                     }`}
                   >
                     {label}
@@ -151,30 +304,38 @@ function GetHelpPage() {
 
           {/* Results */}
           <main>
-            <div
-              aria-live="polite"
-              aria-atomic="true"
-              className="mb-4 text-sm text-muted-foreground"
-            >
-              {filtered.length === 0
-                ? "No resources found for this selection."
-                : `${filtered.length} resource${filtered.length !== 1 ? "s" : ""}`}
-              {selectedCategory !== "all" && (
-                <>
-                  {" "}
-                  for <em>{HELP_CATEGORY_LABELS[selectedCategory]}</em>
-                </>
-              )}
-              {selectedCounty !== "all" && (
-                <>
-                  {" "}
-                  in <em>{selectedCounty}</em>
-                </>
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+              <div
+                aria-live="polite"
+                aria-atomic="true"
+                className="text-sm text-muted-foreground"
+              >
+                {filtered.length === 0
+                  ? "No resources found for this selection."
+                  : `${filtered.length} resource${filtered.length !== 1 ? "s" : ""}`}
+                {selectedCategory !== "all" && (
+                  <> for <em>{HELP_CATEGORY_LABELS[selectedCategory]}</em></>
+                )}
+                {selectedCounty !== "all" && (
+                  <> in <em>{selectedCounty}</em></>
+                )}
+                {query && <> matching <em>&ldquo;{query}&rdquo;</em></>}
+              </div>
+              {filtered.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => window.print()}
+                  className="inline-flex min-h-11 items-center gap-2 border-2 border-[var(--stone-ink)] bg-[var(--stone-paper-light)] px-3 py-2 text-sm transition hover:bg-brick-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
+                  aria-label={`Print or download a PDF of these ${filtered.length} resources`}
+                >
+                  🖨 Print / download directory
+                </button>
               )}
             </div>
 
+
             {filtered.length === 0 ? (
-              <div className="border border-border p-8 text-center text-sm text-muted-foreground">
+              <div className="border border-border p-6 text-center text-sm text-muted-foreground">
                 <p>No verified resources match this selection.</p>
                 <p className="mt-2">
                   Try "All counties" or{" "}
@@ -182,6 +343,7 @@ function GetHelpPage() {
                     onClick={() => {
                       setSelectedCategory("all");
                       setSelectedCounty("all");
+                      setQuery("");
                     }}
                     className="text-brick hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
                   >
@@ -207,14 +369,13 @@ function GetHelpPage() {
             <div className="mt-8 border border-border p-4 text-xs text-muted-foreground">
               <div className="small-caps mb-2 text-brick">Data status</div>
               <p>
-                These resources are a <span className="font-mono font-semibold">PARTIAL DATA</span>{" "}
-                seed covering regional crisis lines and county coordinated-entry points. Full
-                county-by-county coverage requires additional research. Records marked{" "}
-                <span className="font-mono">NEEDS_UPDATE</span> require re-verification before being
-                relied upon.
+                Records were re-verified against official provider sources on 2026-07-27.
+                Availability changes frequently — always confirm directly. Records marked{" "}
+                <span className="font-mono">NEEDS_UPDATE</span> require re-verification
+                before being relied upon.
               </p>
               <p className="mt-2">
-                To suggest a resource,{" "}
+                To suggest a resource or correction,{" "}
                 <Link to="/contribute" className="text-brick hover:underline">
                   submit via the community input form
                 </Link>
@@ -225,10 +386,102 @@ function GetHelpPage() {
         </div>
       </div>
     </div>
+    <DirectoryPrintSheet resources={filtered} filterSummary={filterSummary} />
+    </>
   );
 }
 
-function ResourcePanel({ resource }: { resource: (typeof HELP_RESOURCES)[number] }) {
+/** Print-only one-column sheet of the current filtered results. */
+function DirectoryPrintSheet({
+  resources,
+  filterSummary,
+}: {
+  resources: HelpResource[];
+  filterSummary: string;
+}) {
+  return (
+    <section className="print-sheet" aria-hidden="true">
+      <div className="print-head">
+        <div style={{ fontSize: "8pt", letterSpacing: "0.08em", textTransform: "uppercase" }}>
+          Bay Evidence · bay-evidence-hub.lovable.app
+        </div>
+        <h1 style={{ fontSize: "18pt", margin: "3pt 0" }}>Bay Area help directory</h1>
+        <div style={{ fontSize: "9pt" }}>
+          {filterSummary} · {resources.length} listing{resources.length !== 1 ? "s" : ""} ·
+          Printed {new Date().toISOString().slice(0, 10)}
+        </div>
+      </div>
+
+      <div className="print-note">
+        <strong>Emergency:</strong> call 911. Mental health crisis: call or text 988. In
+        Alameda County, the first step for housing, shelter, food, and benefits is{" "}
+        <strong>211</strong> (or 1-888-886-9660), 24/7, 300+ languages.
+        <br />
+        Capacity and hours change frequently — <strong>call before traveling</strong> and
+        verify with the program. Bay Evidence is a research institution, not a service
+        provider; listing is not endorsement.
+      </div>
+
+      {resources.map((r) => (
+        <div key={r.id} className="print-entry">
+          <div style={{ fontWeight: 700, fontSize: "11pt" }}>{r.program}</div>
+          <div style={{ fontSize: "9.5pt" }}>{r.organization}</div>
+          {(r.phone || r.email || r.textLine || r.website) && (
+            <div style={{ fontSize: "9.5pt" }}>
+              {[
+                r.phone ? `Phone: ${r.phone}` : null,
+                r.email ? `Email: ${r.email}` : null,
+                r.textLine ? `Text: ${r.textLine}` : null,
+                r.website ? `Web: ${r.website}` : null,
+              ]
+                .filter(Boolean)
+                .join(" · ")}
+            </div>
+          )}
+          {r.address && <div style={{ fontSize: "9.5pt" }}>Address: {r.address}</div>}
+          {r.hours && <div style={{ fontSize: "9.5pt" }}>Hours: {r.hours}</div>}
+          {r.serviceArea && (
+            <div style={{ fontSize: "9.5pt" }}>Service area: {r.serviceArea}</div>
+          )}
+          <div style={{ fontSize: "9.5pt" }}>
+            Access:{" "}
+            {r.accessMethod ? ACCESS_METHOD_LABELS[r.accessMethod] : "Contact for details"}
+            {r.referralRequirement ? ` — ${r.referralRequirement}` : ""}
+          </div>
+          {r.eligibility && (
+            <div style={{ fontSize: "9.5pt" }}>Eligibility: {r.eligibility}</div>
+          )}
+          {r.languageAccess && (
+            <div style={{ fontSize: "9pt" }}>Languages: {r.languageAccess}</div>
+          )}
+          {r.disabilityAccess && (
+            <div style={{ fontSize: "9pt" }}>Accessibility: {r.disabilityAccess}</div>
+          )}
+          {r.notes && <div style={{ fontSize: "9pt" }}>{r.notes}</div>}
+          <div style={{ fontSize: "8pt" }}>
+            Status {r.status.replace(/_/g, " ")} · Last verified {r.lastVerified} · {r.id}
+          </div>
+        </div>
+      ))}
+    </section>
+  );
+}
+
+function accessBadgeClass(method?: HelpResource["accessMethod"]): string {
+  switch (method) {
+    case "walk-in":
+      return "border-green-300 bg-green-50 text-green-800";
+    case "referral":
+      return "border-amber-300 bg-amber-50 text-amber-800";
+    case "call-first":
+    case "call-or-email":
+      return "border-sky-300 bg-sky-50 text-sky-800";
+    default:
+      return "border-border bg-muted text-muted-foreground";
+  }
+}
+
+function ResourcePanel({ resource }: { resource: HelpResource }) {
   const statusColor =
     resource.status === "VERIFIED"
       ? "text-green-700 border-green-200 bg-green-50"
@@ -237,29 +490,33 @@ function ResourcePanel({ resource }: { resource: (typeof HELP_RESOURCES)[number]
         : "text-muted-foreground border-border bg-muted";
 
   return (
-    <article className="py-6">
-      <div className="flex flex-wrap items-start gap-3">
-        <div className="flex-1 min-w-0">
-          <div className="flex flex-wrap items-center gap-2 mb-1">
-            <span
-              className={`font-mono text-[11px] border px-1.5 py-0.5 ${statusColor}`}
-              aria-label={`Status: ${resource.status.replace(/_/g, " ")}`}
-            >
-              {resource.status.replace(/_/g, " ")}
-            </span>
-            {resource.counties.slice(0, 3).map((c) => (
-              <span
-                key={c}
-                className="text-[11px] text-muted-foreground border border-border px-1.5 py-0.5"
-              >
-                {c}
-              </span>
-            ))}
-          </div>
-          <h2 className="font-serif text-xl leading-snug">{resource.program}</h2>
-          <div className="text-sm text-muted-foreground">{resource.organization}</div>
-        </div>
+    <article className="py-5 sm:py-6">
+      <div className="flex flex-wrap items-start gap-2">
+        <span
+          className={`font-mono text-[11px] border px-1.5 py-0.5 ${statusColor}`}
+          aria-label={`Status: ${resource.status.replace(/_/g, " ")}`}
+        >
+          {resource.status.replace(/_/g, " ")}
+        </span>
+        {resource.accessMethod && (
+          <span
+            className={`font-mono text-[11px] border px-1.5 py-0.5 ${accessBadgeClass(resource.accessMethod)}`}
+          >
+            {ACCESS_METHOD_LABELS[resource.accessMethod]}
+          </span>
+        )}
+        {resource.counties.slice(0, 3).map((c) => (
+          <span
+            key={c}
+            className="text-[11px] text-muted-foreground border border-border px-1.5 py-0.5"
+          >
+            {c}
+          </span>
+        ))}
       </div>
+
+      <h2 className="mt-2 font-serif text-lg leading-snug sm:text-xl">{resource.program}</h2>
+      <div className="text-sm text-muted-foreground">{resource.organization}</div>
 
       {resource.serviceTypes.length > 0 && (
         <div className="mt-2 flex flex-wrap gap-1">
@@ -271,39 +528,58 @@ function ResourcePanel({ resource }: { resource: (typeof HELP_RESOURCES)[number]
         </div>
       )}
 
-      <dl className="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+      {/* Contact — mobile-first with large tap targets */}
+      <div className="mt-3 flex flex-wrap gap-2">
         {resource.phone && (
-          <div>
-            <dt className="text-[11px] small-caps text-muted-foreground">Phone</dt>
-            <dd>
-              <a
-                href={`tel:${resource.phone.replace(/\D/g, "")}`}
-                className="font-mono font-semibold text-brick hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
-              >
-                {resource.phone}
-              </a>
-            </dd>
-          </div>
+          <a
+            href={toTelHref(resource.phone)}
+            className="inline-flex min-h-11 items-center border-2 border-[var(--stone-ink)] bg-[var(--stone-ink)] px-3 py-2 font-mono text-sm font-semibold text-[var(--stone-paper-light)] transition hover:bg-brick focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
+            aria-label={`Call ${resource.organization} at ${resource.phone}`}
+          >
+            📞 {resource.phone}
+          </a>
+        )}
+        {resource.email && (
+          <a
+            href={`mailto:${resource.email}`}
+            className="inline-flex min-h-11 items-center border border-border bg-background px-3 py-2 text-sm text-brick hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
+          >
+            ✉︎ {resource.email}
+          </a>
         )}
         {resource.textLine && (
-          <div>
-            <dt className="text-[11px] small-caps text-muted-foreground">Text</dt>
-            <dd className="font-mono text-sm">{resource.textLine}</dd>
-          </div>
+          <span className="inline-flex min-h-11 items-center border border-border bg-background px-3 py-2 font-mono text-sm">
+            {resource.textLine}
+          </span>
         )}
+      </div>
+
+      <dl className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
         {resource.website && (
           <div>
             <dt className="text-[11px] small-caps text-muted-foreground">Website</dt>
-            <dd>
+            <dd className="break-words">
               <a
                 href={resource.website}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-brick hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
               >
-                {new URL(resource.website).hostname} ↗
+                {(() => {
+                  try {
+                    return new URL(resource.website).hostname + " ↗";
+                  } catch {
+                    return resource.website + " ↗";
+                  }
+                })()}
               </a>
             </dd>
+          </div>
+        )}
+        {resource.address && (
+          <div>
+            <dt className="text-[11px] small-caps text-muted-foreground">Address</dt>
+            <dd>{resource.address}</dd>
           </div>
         )}
         {resource.hours && (
@@ -318,16 +594,34 @@ function ResourcePanel({ resource }: { resource: (typeof HELP_RESOURCES)[number]
             <dd>{resource.serviceArea}</dd>
           </div>
         )}
+        {resource.populations && resource.populations.length > 0 && (
+          <div>
+            <dt className="text-[11px] small-caps text-muted-foreground">Populations</dt>
+            <dd>{resource.populations.join(", ")}</dd>
+          </div>
+        )}
+        {resource.eligibility && (
+          <div className="sm:col-span-2">
+            <dt className="text-[11px] small-caps text-muted-foreground">Eligibility</dt>
+            <dd>{resource.eligibility}</dd>
+          </div>
+        )}
+        {resource.referralRequirement && (
+          <div className="sm:col-span-2">
+            <dt className="text-[11px] small-caps text-muted-foreground">Referral</dt>
+            <dd>{resource.referralRequirement}</dd>
+          </div>
+        )}
         {resource.languageAccess && (
           <div>
             <dt className="text-[11px] small-caps text-muted-foreground">Languages</dt>
             <dd className="text-xs">{resource.languageAccess}</dd>
           </div>
         )}
-        {resource.accessMethod && (
+        {resource.disabilityAccess && (
           <div>
             <dt className="text-[11px] small-caps text-muted-foreground">Access</dt>
-            <dd className="capitalize">{resource.accessMethod.replace(/-/g, " ")}</dd>
+            <dd className="text-xs">{resource.disabilityAccess}</dd>
           </div>
         )}
       </dl>
@@ -338,22 +632,24 @@ function ResourcePanel({ resource }: { resource: (typeof HELP_RESOURCES)[number]
 
       <div className="mt-3 font-mono text-[10px] text-muted-foreground">
         Last verified: {resource.lastVerified} ·{" "}
-        <a
-          href={
-            resource.verificationSource.startsWith("http") ? resource.verificationSource : undefined
-          }
-          target={resource.verificationSource.startsWith("http") ? "_blank" : undefined}
-          rel="noopener noreferrer"
-          className={
-            resource.verificationSource.startsWith("http")
-              ? "text-brick hover:underline"
-              : undefined
-          }
-        >
-          {resource.verificationSource.startsWith("http")
-            ? new URL(resource.verificationSource).hostname
-            : resource.verificationSource}
-        </a>{" "}
+        {resource.verificationSource.startsWith("http") ? (
+          <a
+            href={resource.verificationSource}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-brick hover:underline"
+          >
+            {(() => {
+              try {
+                return new URL(resource.verificationSource).hostname;
+              } catch {
+                return resource.verificationSource;
+              }
+            })()}
+          </a>
+        ) : (
+          <span>{resource.verificationSource}</span>
+        )}{" "}
         · {resource.id}
       </div>
     </article>

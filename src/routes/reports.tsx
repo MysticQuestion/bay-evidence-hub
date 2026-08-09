@@ -10,7 +10,7 @@ export const Route = createFileRoute("/reports")({
       {
         name: "description",
         content:
-          "Research reports published by the Citizens Transparency Institute and Saga Solutions Research through Bay Evidence.",
+          "Evidence Briefs and Follow the Money Briefs published by the Citizens Transparency Institute and Saga Solutions Research through Bay Evidence.",
       },
     ],
   }),
@@ -27,6 +27,7 @@ function ReportsRoute() {
 const REPORTS = [
   {
     number: "01",
+    series: "Literature Review",
     date: "July 2026",
     title: "California at the Edge of the American Housing Crisis",
     subtitle:
@@ -38,6 +39,7 @@ const REPORTS = [
   },
   {
     number: "02",
+    series: "Evidence Brief",
     date: "July 2026",
     title: "Beyond Visibility",
     subtitle:
@@ -49,17 +51,60 @@ const REPORTS = [
   },
 ] as const;
 
+const SERIES = [
+  {
+    name: "Evidence Brief",
+    question: "What does the current record and research show, and with what confidence?",
+    cadence: "Bi-weekly (same interval as Follow the Money)",
+    filename: "evidence-brief-YYYY-MM-DD.pdf",
+  },
+  {
+    name: "Follow the Money Brief",
+    question:
+      "Where did the dollars go, who controlled them, and what durable result is documented?",
+    cadence: "Bi-weekly (same interval as Evidence Brief)",
+    filename: "follow-the-money-brief-YYYY-MM-DD.pdf",
+  },
+] as const;
 function ReportsArchivePage() {
   return (
     <>
       <PageHeader
         eyebrow="Citizens Transparency Institute · Saga Solutions Research"
         title="Research Reports"
-        lede="Long-form public-interest research on housing, homelessness, poverty, displacement, and the performance of public systems."
+        lede="Two equal series: Evidence Briefs (what the record shows) and Follow the Money Briefs (where public dollars went and what durable result is documented)."
       />
 
       <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
         <EditorialImage image={EDITORIAL_IMAGES.housing} ratio="wide" className="mb-12" />
+
+        <section aria-labelledby="series-title" className="mb-16">
+          <div className="border-b-2 border-[var(--stone-ink)] pb-3">
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">
+              Publication system
+            </div>
+            <h2 id="series-title" className="mt-2 font-serif text-4xl">
+              Two equal tracks
+            </h2>
+          </div>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            {SERIES.map((s) => (
+              <article key={s.name} className="border border-border p-6">
+                <div className="small-caps text-xs text-brick">{s.name}</div>
+                <p className="mt-3 font-serif text-xl leading-snug">{s.question}</p>
+                <p className="mt-4 text-sm text-muted-foreground">{s.cadence}</p>
+                <p className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                  {s.filename}
+                </p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+            Both series use the Beyond Visibility template, ship as separate downloadable PDFs, and
+            receive equal placement. See <span className="font-mono text-xs">REPORT_SERIES.md</span>{" "}
+            in the repository for production rules.
+          </p>
+        </section>
 
         <section aria-labelledby="published-reports-title">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
@@ -85,7 +130,7 @@ function ReportsArchivePage() {
                     {report.number}
                   </div>
                   <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                    Report
+                    {report.series}
                   </div>
                 </div>
                 <div>
@@ -134,9 +179,9 @@ function ReportsArchivePage() {
             text="Search research, official records, audits, public data, and reporting."
           />
           <ArchiveLink
-            to="/documents"
-            title="Primary Documents"
-            text="Open audits, count reports, court decisions, and government records."
+            to="/follow-the-money"
+            title="Follow the Money"
+            text="Accountability chain, chain breaks, and verified spend anchors."
           />
         </section>
       </main>
