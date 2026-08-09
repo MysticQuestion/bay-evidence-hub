@@ -56,14 +56,14 @@ const SERIES = [
     name: "Evidence Brief",
     question: "What does the current record and research show, and with what confidence?",
     cadence: "Bi-weekly (same interval as Follow the Money)",
-    filename: "evidence-brief-YYYY-MM-DD.pdf",
+    filenamePattern: "evidence-brief-YYYY-MM-DD.pdf",
   },
   {
     name: "Follow the Money Brief",
     question:
       "Where did the dollars go, who controlled them, and what durable result is documented?",
     cadence: "Bi-weekly (same interval as Evidence Brief)",
-    filename: "follow-the-money-brief-YYYY-MM-DD.pdf",
+    filenamePattern: "follow-the-money-brief-YYYY-MM-DD.pdf",
   },
 ] as const;
 function ReportsArchivePage() {
@@ -94,7 +94,7 @@ function ReportsArchivePage() {
                 <p className="mt-3 font-serif text-xl leading-snug">{s.question}</p>
                 <p className="mt-4 text-sm text-muted-foreground">{s.cadence}</p>
                 <p className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                  Filename pattern · {s.filename}
+                  Filename pattern · {s.filenamePattern}
                 </p>
               </article>
             ))}
