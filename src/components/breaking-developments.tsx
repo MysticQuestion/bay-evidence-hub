@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link, useRouterState } from "@tanstack/react-router";
 import { BREAKING_DEVELOPMENTS, type BreakingDevelopment } from "@/lib/breaking-developments";
 
 const STATUS_LABELS = {
@@ -9,6 +9,7 @@ const STATUS_LABELS = {
 } as const;
 
 type SortOrder = "newest" | "oldest";
+type EvidenceTier = "A" | "B" | "C" | "D" | "E";
 
 const BAY_COUNTIES = [
   "Alameda",
@@ -22,22 +23,28 @@ const BAY_COUNTIES = [
   "Sonoma",
 ] as const;
 
-function deriveTier(item: BreakingDevelopment): "A" | "B" | "C" {
+function deriveTier(item: BreakingDevelopment): EvidenceTier {
   const s = item.sourceClass.toLowerCase();
-  if (/official|state law|federal|enacted|legislative|public-law|records required/.test(s)) return "A";
-  if (/investigative/.test(s)) return "B";
+  if (/documentary|first-person|oral history|testimony/.test(s)) return "E";
+  if (/journalism|investigative|broadcast|business|real-estate|education|news/.test(s)) return "D";
+  if (/peer-reviewed|journal article|systematic review|randomized|longitudinal study/.test(s)) return "B";
+  if (/official|primary state|state law|federal court|court order|enacted|legislative|public-law|state policy|agency announcement|administrative restructuring/.test(s)) return "A";
   return "C";
 }
 
 function deriveSourceType(item: BreakingDevelopment): string {
   const s = item.sourceClass.toLowerCase();
-  if (/state law|federal|enacted|public-law/.test(s)) return "Statute";
+  if (/court order|federal court/.test(s)) return "Court order";
+  if (/state law|enacted|public-law|legislat/.test(s)) return "Legislation";
+  if (/budget|appropriation/.test(s)) return "Budget";
+  if (/audit/.test(s)) return "Audit";
   if (/legal|litigation|complaint/.test(s)) return "Legal";
-  if (/investigative/.test(s)) return "Investigative";
-  if (/broadcast/.test(s)) return "Broadcast";
-  if (/business|technology/.test(s)) return "Business";
-  if (/journalism/.test(s)) return "Journalism";
-  return "Report";
+  if (/investigative/.test(s)) return "Investigative journalism";
+  if (/broadcast/.test(s)) return "Broadcast journalism";
+  if (/journalism|news/.test(s)) return "Journalism";
+  if (/research|study|university/.test(s)) return "Research";
+  if (/report/.test(s)) return "Report";
+  return "Source";
 }
 
 function matchesCounty(item: BreakingDevelopment, county: string) {
@@ -46,6 +53,7 @@ function matchesCounty(item: BreakingDevelopment, county: string) {
 }
 
 export function BreakingDevelopments() {
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
   const allItems = useMemo(
     () => [...BREAKING_DEVELOPMENTS].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)),
     [],
@@ -67,6 +75,10 @@ export function BreakingDevelopments() {
   const active = allItems.find((item) => item.id === activeId) ?? allItems[0];
 
   if (!active) return null;
+
+  if (pathname !== "/" && pathname !== "/news") {
+    return <EvidenceDeskStatusBar count={allItems.length} latestUpdatedAt={latestUpdatedAt} />;
+  }
 
   return (
     <section aria-labelledby="breaking-developments-title" className="border-y-2 border-[var(--stone-ink)] bg-[var(--stone-ink)] text-[var(--stone-paper-light)]">
@@ -142,7 +154,9 @@ export function BreakingDevelopments() {
             </div>
 
             <div className="mt-4 flex flex-wrap items-center gap-3 font-mono text-[10px] uppercase tracking-[0.12em] text-white/50">
-              <span>{active.sourceClass}</span>
+              <span>Tier {deriveTier(active)}</span>
+              <span>·</span>
+              <span>{deriveSourceType(active)}</span>
               <span>·</span>
               <span>Published {formatDate(active.publishedAt)}</span>
               {active.sourceUrl ? (
@@ -212,6 +226,21 @@ export function BreakingDevelopments() {
   );
 }
 
+function EvidenceDeskStatusBar({ count, latestUpdatedAt }: { count: number; latestUpdatedAt: string }) {
+  return (
+    <div className="border-y border-[var(--stone-ink)] bg-[var(--stone-ink)] text-[var(--stone-paper-light)]">
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-3 px-6 py-2.5 font-mono text-[10px] uppercase tracking-[0.14em]">
+        <span className="h-2 w-2 rounded-full bg-[#d84d3f]" aria-hidden="true" />
+        <span className="font-bold">Evidence Desk</span>
+        <span className="text-white/55">{count} tracked developments · updated {formatUpdatedAt(latestUpdatedAt)}</span>
+        <Link to="/news" className="ml-auto text-white/80 underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-white">
+          Open Desk →
+        </Link>
+      </div>
+    </div>
+  );
+}
+
 function DevelopmentButton({
   item,
   active,
@@ -238,7 +267,7 @@ function DevelopmentButton({
           {item.summary}
         </span>
         <span className="mt-1 flex flex-wrap items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.12em] group-hover:hidden group-focus-visible:hidden">
-          <span className={`border px-1.5 py-0.5 ${tier === "A" ? "border-[#f0b35a] text-[#f0b35a]" : tier === "B" ? "border-white/50 text-white/75" : "border-white/25 text-white/55"}`}>
+          <span className={`border px-1.5 py-0.5 ${tier === "A" ? "border-[#f0b35a] text-[#f0b35a]" : tier === "B" ? "border-white/65 text-white/85" : tier === "C" ? "border-white/45 text-white/70" : tier === "D" ? "border-white/30 text-white/60" : "border-white/20 text-white/50"}`}>
             Tier {tier}
           </span>
           <span className="border border-white/25 px-1.5 py-0.5 text-white/60">{sourceType}</span>
