@@ -3,7 +3,7 @@ import { PROGRAMS } from "@/lib/data/program-profiles";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
 
-export const SITE_URL = "https://bay-evidence-hub.lovable.app";
+export const SITE_URL = "https://bayevidence.com";
 export const DEFAULT_OG_IMAGE =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494";
 
