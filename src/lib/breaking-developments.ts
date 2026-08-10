@@ -22,6 +22,25 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-08-10-034",
+    rank: 34,
+    status: "WATCH",
+    title:
+      "California Policy Lab causal study finds Rapid Re-Housing reduces subsequent homeless-service use, with stronger persistence for families",
+    summary:
+      "California Policy Lab researchers Brian Blackwell and Max Gross report causal estimates using linked Los Angeles County administrative data comparing Rapid Re-Housing enrollees who successfully leased up with otherwise similar enrollees who did not. Participants who leased up received an average subsidy of about $1,500 per month for seven months. Lease-up reduced homeless-service use over four years by about 30% for individuals and 25% for families. Effects persisted for families but faded for individuals after about three years. The study also reports improvements in health and criminal-justice outcomes and higher public-assistance income for families, but not individuals, and finds no evidence of reduced employment or earnings. Treat this as strong program-level evidence from Los Angeles County, not proof that every Bay Area RRH program will produce the same effects.",
+    whyItMatters:
+      "Bay Area homelessness systems spend heavily on rental assistance and time-limited subsidies, yet local public reporting often emphasizes placements or dollars spent rather than counterfactual impact, durability, and subgroup differences. This study gives the Hub a stronger benchmark for asking whether Bay Area RRH programs reduce subsequent homelessness, for whom, for how long, and at what cost relative to alternatives.",
+    watch:
+      "Bay Area RRH program designs and subsidy levels; lease-up rates; comparison-group or quasi-experimental evaluations; individual-versus-family outcomes; HMIS returns to homelessness at 12, 24, 36, and 48 months; housing retention after subsidy expiration; employment and earnings; health and criminal-justice utilization; landlord participation; cost per durable housing outcome; and whether local results replicate or diverge from Los Angeles County.",
+    geography: "California statewide · Los Angeles County evidence · Bay Area policy relevance",
+    sourceClass:
+      "Peer-reviewed causal policy research · Los Angeles County administrative data · Bay Area transferability unproven",
+    publishedAt: "2026-07-09",
+    updatedAt: "2026-08-10T12:29:00-07:00",
+    sourceUrl: "https://capolicylab.org/does-rapid-re-housing-reduce-homelessness/",
+  },
+  {
     id: "BE-2026-08-07-033",
     rank: 33,
     status: "IMPLEMENTATION",
@@ -459,8 +478,7 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
       "Business and technology journalism · analytical watch requiring primary-data corroboration",
     publishedAt: "2026-07-16",
     updatedAt: "2026-07-16T08:32:00-07:00",
-    sourceUrl:
-      "https://www.businessinsider.com/san-francisco-billionaires-anthropic-openai-wealth-gap-2026-7",
+    sourceUrl: "https://www.businessinsider.com/san-francisco-billionaires-anthropic-openai-wealth-gap-2026-7",
   },
   {
     id: "BE-2026-07-15-010",
