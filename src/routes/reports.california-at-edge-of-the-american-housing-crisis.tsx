@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 const PDF_URL = "/reports/california-poverty-homelessness-literature-review-2026.pdf";
-const REPORT_URL = "https://bay-evidence-hub.lovable.app/reports/california-at-edge-of-the-american-housing-crisis";
+const REPORT_URL = "https://bayevidence.com/reports/california-at-edge-of-the-american-housing-crisis";
 const INSTITUTION = "Citizens Transparency Institute of the California San Francisco Bay Area";
 
 export const Route = createFileRoute("/reports/california-at-edge-of-the-american-housing-crisis")({
@@ -16,7 +16,7 @@ export const Route = createFileRoute("/reports/california-at-edge-of-the-america
       { name: "citation_title", content: "California at the Edge of the American Housing Crisis" },
       { name: "citation_author", content: INSTITUTION },
       { name: "citation_publication_date", content: "2026/07" },
-      { name: "citation_pdf_url", content: `https://bay-evidence-hub.lovable.app${PDF_URL}` },
+      { name: "citation_pdf_url", content: `https://bayevidence.com${PDF_URL}` },
       { property: "og:title", content: "California at the Edge of the American Housing Crisis" },
       {
         property: "og:description",
@@ -79,7 +79,7 @@ function ReportPage() {
     url: REPORT_URL,
     encoding: {
       "@type": "MediaObject",
-      contentUrl: `https://bay-evidence-hub.lovable.app${PDF_URL}`,
+      contentUrl: `https://bayevidence.com${PDF_URL}`,
       encodingFormat: "application/pdf",
     },
   };
