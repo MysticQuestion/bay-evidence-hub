@@ -50,11 +50,12 @@ jobs:
           # the unavailable Code Scanning upload API.
           upload: never
           upload-database: false
+          output: sarif-results
 
       - name: Preserve CodeQL SARIF results
         uses: actions/upload-artifact@v7
         with:
           name: codeql-javascript-typescript-sarif
-          path: ../results/*.sarif
+          path: sarif-results/*.sarif
           if-no-files-found: error
           retention-days: 30
