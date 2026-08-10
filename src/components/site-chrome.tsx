@@ -156,7 +156,7 @@ export function SiteFooter() {
               nine-county San Francisco Bay Area.
             </p>
             <p className="mt-3 font-mono text-[10px] uppercase tracking-wide">
-              Citizens Transparency Institute
+              Eric-Michael Wilson II · Citizens Transparency Institute
             </p>
           </div>
 
@@ -247,12 +247,12 @@ export function SiteFooter() {
             href={SUPPORT_URL}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Support Bay Evidence on Buy Me a Coffee"
+            aria-label="Support Bay Evidence through the project support account"
             className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-paper-light)]"
           >
             <img
               src="/support-qr.svg"
-              alt="Scan to support Bay Evidence on Buy Me a Coffee"
+              alt="Scan to open the Bay Evidence project support page"
               width={160}
               height={160}
               loading="lazy"
@@ -260,11 +260,19 @@ export function SiteFooter() {
             />
           </a>
           <div className="text-center font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">
-            Scan to support · buymeacoffee.com/ericmichael
+            Project support account · administered by Eric-Michael Wilson II
           </div>
-          <div className="text-center font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--stone-olive-soft)]">
-            Support independent public-interest research
+          <div className="max-w-xl text-center text-xs leading-relaxed text-[rgb(250_247_239_/_0.68)]">
+            Contributions support research, reporting, data work, publishing
+            infrastructure, and related operating costs. They are not represented
+            as tax-deductible charitable donations.
           </div>
+          <Link
+            to="/about-contact"
+            className={`text-xs font-semibold text-[var(--stone-paper-light)] hover:underline ${FOCUS_RING}`}
+          >
+            Funding and institutional disclosure →
+          </Link>
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[rgb(250_247_239_/_0.22)] pt-5 font-mono text-[10px] uppercase tracking-wide text-[rgb(250_247_239_/_0.52)]">
