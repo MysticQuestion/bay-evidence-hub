@@ -1,7 +1,408 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-10T14:04:58.550Z",
+  "updatedAt": "2026-08-11T14:04:52.087Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-1a938f61117036c2",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMitwFBVV95cUxPTzF5U0hkWW9Bby1TYlpPemY5VEJRRXlvY1JYbWxXSnB5Qzk0Z1JjOG5MY0xCa0JYZVBjX0o1X2FMUXhzUDdaeE1tcW8xangzbjF6WVJieC15YXZva2tybGdHOFItTEExNnpMWDhNejJkbFZNb3FHM3BpXzdwbWZrRzJTeWtIbVV6UjFsckd2bDdnZ2U3VDNELW52YThScGlqTVBPeW56MVhSaXFCWGxTSS1fQTQ5dWfSAbwBQVVfeXFMTWhaQ1I3SFZQdVNVaXNZVVVkVU1FQ1BGX0FhektWSGE5VVZoajAzOXNhdWpQOXlfd3Rwd0pSVGpYc1diN29zcmlaMG1DMUdsNzlneUx2aGhKYndWQU9UWGIzeU83bGxMUmtzMTJxaDFPaVBjLWhSa08yTF9kVVBRbFQtZDdLVVhQRXdIY1NhR29zd296a3ZZQktVSXpnZlo1cFQ4ZmNuWUVoWjdLSUpxZy1XdmhySTMyUmFyRWc?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area shelter housing homelessness contract audit",
+      "title": "San Francisco grand jury report raises safety concerns in supportive housing system - ABC7 Bay Area",
+      "authors": [],
+      "publisher": "ABC7 Bay Area",
+      "publisherUrl": "https://abc7news.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTzF5U0hkWW9Bby1TYlpPemY5VEJRRXlvY1JYbWxXSnB5Qzk0Z1JjOG5MY0xCa0JYZVBjX0o1X2FMUXhzUDdaeE1tcW8xangzbjF6WVJieC15YXZva2tybGdHOFItTEExNnpMWDhNejJkbFZNb3FHM3BpXzdwbWZrRzJTeWtIbVV6UjFsckd2bDdnZ2U3VDNELW52YThScGlqTVBPeW56MVhSaXFCWGxTSS1fQTQ5dWfSAbwBQVVfeXFMTWhaQ1I3SFZQdVNVaXNZVVVkVU1FQ1BGX0FhektWSGE5VVZoajAzOXNhdWpQOXlfd3Rwd0pSVGpYc1diN29zcmlaMG1DMUdsNzlneUx2aGhKYndWQU9UWGIzeU83bGxMUmtzMTJxaDFPaVBjLWhSa08yTF9kVVBRbFQtZDdLVVhQRXdIY1NhR29zd296a3ZZQktVSXpnZlo1cFQ4ZmNuWUVoWjdLSUpxZy1XdmhySTMyUmFyRWc?oc=5",
+      "publicationDate": "2026-08-11T00:19:02.000Z",
+      "retrievalDate": "2026-08-11T14:04:52.087Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8cda8339efa86483",
+      "dedupeKey": "doi:10.1080/19491247.2026.2711471",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Understanding homelessness in Ireland since independence: decades in the making",
+      "authors": [
+        "Lynne McMordie"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/19491247.2026.2711471",
+      "canonicalUrl": "https://doi.org/10.1080/19491247.2026.2711471",
+      "publicationDate": "2026-08-11",
+      "retrievalDate": "2026-08-11T14:04:52.087Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-42a3b91f148a84be",
+      "dedupeKey": "doi:10.24148/wp2026-16",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Reaching for Duration",
+      "authors": [
+        "Thomas M. Mertens",
+        "Pascal Paul",
+        "Andres Schneider"
+      ],
+      "publisher": "Federal Reserve Bank of San Francisco",
+      "doi": "10.24148/wp2026-16",
+      "canonicalUrl": "https://doi.org/10.24148/wp2026-16",
+      "publicationDate": "2026-08-10",
+      "retrievalDate": "2026-08-11T14:04:52.087Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9953c4f5fe1c03a6",
+      "dedupeKey": "doi:10.24148/wp2026-15",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Will AI Intensify or Weaken Market Competition?",
+      "authors": [
+        "Hamid Firooz",
+        "Sylvain Leduc",
+        "Zheng Liu"
+      ],
+      "publisher": "Federal Reserve Bank of San Francisco",
+      "doi": "10.24148/wp2026-15",
+      "canonicalUrl": "https://doi.org/10.24148/wp2026-15",
+      "publicationDate": "2026-08-10",
+      "retrievalDate": "2026-08-11T14:04:52.087Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a8d9780f494a5a0f",
+      "dedupeKey": "doi:10.1080/14683857.2026.2714049",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "An operationalization of urban populism: populists and non-populists in New York City, Tel Aviv-Jaffa, San Francisco, and Hazleton",
+      "authors": [
+        "Omri Cohen"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/14683857.2026.2714049",
+      "canonicalUrl": "https://doi.org/10.1080/14683857.2026.2714049",
+      "publicationDate": "2026-08-10",
+      "retrievalDate": "2026-08-11T14:04:52.087Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4c2bc490314774e0",
+      "dedupeKey": "doi:10.1080/19491247.2026.2707742",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Pushing housing hyper-commodification: how new rental market intermediaries capture flows of labour and capital under platform capitalism",
+      "authors": [
+        "Constance Uyttebrouck",
+        "Antoine Paccoud"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/19491247.2026.2707742",
+      "canonicalUrl": "https://doi.org/10.1080/19491247.2026.2707742",
+      "publicationDate": "2026-08-10",
+      "retrievalDate": "2026-08-11T14:04:52.087Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a68095efc275acf6",
+      "dedupeKey": "doi:10.1080/19491247.2026.2713312",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Through the Roof: housing, capitalism, and the state in America and Germany",
+      "authors": [
+        "Shai Karp"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/19491247.2026.2713312",
+      "canonicalUrl": "https://doi.org/10.1080/19491247.2026.2713312",
+      "publicationDate": "2026-08-11",
+      "retrievalDate": "2026-08-11T14:04:52.087Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e8cd9a816021c6a1",
+      "dedupeKey": "doi:10.1080/02673037.2026.2712264",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Negotiating relationships and space in the share household, a gendered perspective",
+      "authors": [
+        "Alessandra Buxton",
+        "Hazel Easthope",
+        "Hazel Blunden"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02673037.2026.2712264",
+      "canonicalUrl": "https://doi.org/10.1080/02673037.2026.2712264",
+      "publicationDate": "2026-08-10",
+      "retrievalDate": "2026-08-11T14:04:52.087Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-def2d9a4e7b9e23a",
+      "dedupeKey": "doi:10.1108/ijhma-04-2026-0093",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Measurement and comparative analysis of owner-occupied housing services in China",
+      "authors": [
+        "Xuguang Song",
+        "Ziyi Zhu"
+      ],
+      "publisher": "Emerald",
+      "doi": "10.1108/ijhma-04-2026-0093",
+      "canonicalUrl": "https://doi.org/10.1108/ijhma-04-2026-0093",
+      "publicationDate": "2026-08-11",
+      "retrievalDate": "2026-08-11T14:04:52.087Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-b0253941386c0b08",
       "dedupeKey": "doi:10.1002/ajcp.70096",
