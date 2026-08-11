@@ -438,6 +438,21 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     editorNote:
       "Video report on a council funding decision; confirm the adopted motion, vote, grant amount, and any application deadline in Antioch meeting records before presenting the outcome as a verified finding.",
   },
+  {
+    id: "NA-2026-07-22-032",
+    publishedAt: "2026-07-22",
+    title: "Over 3 years, homeless nonprofit paid more than $1.7 million to companies owned by its chief executive",
+    publisher: "Los Angeles Times",
+    geography: "Los Angeles County · California contractor-oversight relevance",
+    county: "California",
+    topic: "Contractor oversight · Related-party transactions · Public funds",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.latimes.com/california/story/2026-07-22/over-3-years-homeless-nonprofit-paid-more-than-1-7-million-to-companies-owned-by-its-chief-executive",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Investigative reporting based on tax filings and internal records. The nonprofit disputed that the related-party food contracts harmed the organization; Los Angeles County required a formal conflict disclosure and repayment for separate unapproved work. Retained for contractor-governance comparison, not as evidence about Bay Area provider conduct.",
+  },
 ];
 
 
