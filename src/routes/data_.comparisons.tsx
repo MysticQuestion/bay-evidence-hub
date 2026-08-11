@@ -16,6 +16,8 @@ import {
   PIT_YEARS,
 } from "@/lib/data/pit-counts";
 
+const NUMBER_FORMAT = new Intl.NumberFormat("en-US");
+
 export const Route = createFileRoute("/data/comparisons")({
   head: () => ({
     meta: [
@@ -131,11 +133,11 @@ function ComparisonsPage() {
               <dl className="mt-5 grid gap-4 border-t border-border pt-4 sm:grid-cols-3">
                 <div>
                   <dt className="stone-category-label">{fromYear}</dt>
-                  <dd className="mt-1 font-mono text-xl">{first.total.toLocaleString()}</dd>
+                  <dd className="mt-1 font-mono text-xl">{NUMBER_FORMAT.format(first.total)}</dd>
                 </div>
                 <div>
                   <dt className="stone-category-label">{toYear}</dt>
-                  <dd className="mt-1 font-mono text-xl">{second.total.toLocaleString()}</dd>
+                  <dd className="mt-1 font-mono text-xl">{NUMBER_FORMAT.format(second.total)}</dd>
                 </div>
                 <div>
                   <dt className="stone-category-label">Arithmetic difference</dt>
