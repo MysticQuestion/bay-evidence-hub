@@ -57,11 +57,11 @@ import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport } from './routes/reports.california-at-edge-of-the-american-housing-crisis'
 import { Route as Reports2026PitDemographicDivergenceRouteImport } from './routes/reports.2026-pit-demographic-divergence'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
+import { Route as DataComparisonsRouteImport } from './routes/data_.comparisons'
 import { Route as DataMapsRouteImport } from './routes/data.maps'
 import { Route as DataIndicatorsRouteImport } from './routes/data.indicators'
 import { Route as DataExplorerRouteImport } from './routes/data.explorer'
 import { Route as DataDownloadsRouteImport } from './routes/data.downloads'
-import { Route as DataComparisonsRouteImport } from './routes/data.comparisons'
 import { Route as CountiesSlugRouteImport } from './routes/counties.$slug'
 import { Route as CollectionsSlugRouteImport } from './routes/collections.$slug'
 
@@ -307,6 +307,11 @@ const ProgramsSlugRoute = ProgramsSlugRouteImport.update({
   path: '/programs/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DataComparisonsRoute = DataComparisonsRouteImport.update({
+  id: '/data_/comparisons',
+  path: '/data/comparisons',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DataMapsRoute = DataMapsRouteImport.update({
   id: '/maps',
   path: '/maps',
@@ -325,11 +330,6 @@ const DataExplorerRoute = DataExplorerRouteImport.update({
 const DataDownloadsRoute = DataDownloadsRouteImport.update({
   id: '/downloads',
   path: '/downloads',
-  getParentRoute: () => DataRoute,
-} as any)
-const DataComparisonsRoute = DataComparisonsRouteImport.update({
-  id: '/comparisons',
-  path: '/comparisons',
   getParentRoute: () => DataRoute,
 } as any)
 const CountiesSlugRoute = CountiesSlugRouteImport.update({
@@ -390,11 +390,11 @@ export interface FileRoutesByFullPath {
   '/week-in-evidence': typeof WeekInEvidenceRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/counties/$slug': typeof CountiesSlugRoute
-  '/data/comparisons': typeof DataComparisonsRoute
   '/data/downloads': typeof DataDownloadsRoute
   '/data/explorer': typeof DataExplorerRoute
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
+  '/data/comparisons': typeof DataComparisonsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
@@ -447,11 +447,11 @@ export interface FileRoutesByTo {
   '/week-in-evidence': typeof WeekInEvidenceRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/counties/$slug': typeof CountiesSlugRoute
-  '/data/comparisons': typeof DataComparisonsRoute
   '/data/downloads': typeof DataDownloadsRoute
   '/data/explorer': typeof DataExplorerRoute
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
+  '/data/comparisons': typeof DataComparisonsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
@@ -505,11 +505,11 @@ export interface FileRoutesById {
   '/week-in-evidence': typeof WeekInEvidenceRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/counties/$slug': typeof CountiesSlugRoute
-  '/data/comparisons': typeof DataComparisonsRoute
   '/data/downloads': typeof DataDownloadsRoute
   '/data/explorer': typeof DataExplorerRoute
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
+  '/data_/comparisons': typeof DataComparisonsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
@@ -564,11 +564,11 @@ export interface FileRouteTypes {
     | '/week-in-evidence'
     | '/collections/$slug'
     | '/counties/$slug'
-    | '/data/comparisons'
     | '/data/downloads'
     | '/data/explorer'
     | '/data/indicators'
     | '/data/maps'
+    | '/data/comparisons'
     | '/programs/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
@@ -621,11 +621,11 @@ export interface FileRouteTypes {
     | '/week-in-evidence'
     | '/collections/$slug'
     | '/counties/$slug'
-    | '/data/comparisons'
     | '/data/downloads'
     | '/data/explorer'
     | '/data/indicators'
     | '/data/maps'
+    | '/data/comparisons'
     | '/programs/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
@@ -678,11 +678,11 @@ export interface FileRouteTypes {
     | '/week-in-evidence'
     | '/collections/$slug'
     | '/counties/$slug'
-    | '/data/comparisons'
     | '/data/downloads'
     | '/data/explorer'
     | '/data/indicators'
     | '/data/maps'
+    | '/data_/comparisons'
     | '/programs/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
@@ -734,6 +734,7 @@ export interface RootRouteChildren {
   UnknownsRoute: typeof UnknownsRoute
   WatchListenRoute: typeof WatchListenRoute
   WeekInEvidenceRoute: typeof WeekInEvidenceRoute
+  DataComparisonsRoute: typeof DataComparisonsRoute
   ProgramsSlugRoute: typeof ProgramsSlugRoute
   ProgramsIndexRoute: typeof ProgramsIndexRoute
 }
@@ -1076,6 +1077,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProgramsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/data_/comparisons': {
+      id: '/data_/comparisons'
+      path: '/data/comparisons'
+      fullPath: '/data/comparisons'
+      preLoaderRoute: typeof DataComparisonsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/data/maps': {
       id: '/data/maps'
       path: '/maps'
@@ -1102,13 +1110,6 @@ declare module '@tanstack/react-router' {
       path: '/downloads'
       fullPath: '/data/downloads'
       preLoaderRoute: typeof DataDownloadsRouteImport
-      parentRoute: typeof DataRoute
-    }
-    '/data/comparisons': {
-      id: '/data/comparisons'
-      path: '/comparisons'
-      fullPath: '/data/comparisons'
-      preLoaderRoute: typeof DataComparisonsRouteImport
       parentRoute: typeof DataRoute
     }
     '/counties/$slug': {
@@ -1153,7 +1154,6 @@ const CountiesRouteWithChildren = CountiesRoute._addFileChildren(
 )
 
 interface DataRouteChildren {
-  DataComparisonsRoute: typeof DataComparisonsRoute
   DataDownloadsRoute: typeof DataDownloadsRoute
   DataExplorerRoute: typeof DataExplorerRoute
   DataIndicatorsRoute: typeof DataIndicatorsRoute
@@ -1161,7 +1161,6 @@ interface DataRouteChildren {
 }
 
 const DataRouteChildren: DataRouteChildren = {
-  DataComparisonsRoute: DataComparisonsRoute,
   DataDownloadsRoute: DataDownloadsRoute,
   DataExplorerRoute: DataExplorerRoute,
   DataIndicatorsRoute: DataIndicatorsRoute,
@@ -1230,9 +1229,20 @@ const rootRouteChildren: RootRouteChildren = {
   UnknownsRoute: UnknownsRoute,
   WatchListenRoute: WatchListenRoute,
   WeekInEvidenceRoute: WeekInEvidenceRoute,
+  DataComparisonsRoute: DataComparisonsRoute,
   ProgramsSlugRoute: ProgramsSlugRoute,
   ProgramsIndexRoute: ProgramsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}
