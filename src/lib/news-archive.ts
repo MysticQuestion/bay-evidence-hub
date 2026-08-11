@@ -453,6 +453,21 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     editorNote:
       "Investigative reporting based on tax filings and internal records. The nonprofit disputed that the related-party food contracts harmed the organization; Los Angeles County required a formal conflict disclosure and repayment for separate unapproved work. Retained for contractor-governance comparison, not as evidence about Bay Area provider conduct.",
   },
+  {
+    id: "NA-2026-07-07-033",
+    publishedAt: "2026-07-07",
+    title: "California can move the needle on homelessness — if local governments deliver",
+    publisher: "San Francisco Chronicle · Open Forum",
+    geography: "California statewide · San Francisco example",
+    county: "California",
+    topic: "Proposition 1 · Behavioral health housing · County implementation",
+    articleType: "commentary",
+    sourceUrl:
+      "https://www.sfchronicle.com/opinion/openforum/article/homelessness-california-mental-health-newsom-22328865.php",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Contributor commentary by former Newsom administration officials Mark Ghaly and Jason Elliott. Retained as an implementation argument and source of claims to test; not treated as an independent evaluation of Proposition 1 outcomes.",
+  },
 ];
 
 
