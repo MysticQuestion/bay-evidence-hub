@@ -4,7 +4,7 @@ import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
 import { PROGRAMS } from "@/lib/data/program-profiles";
 
-const BASE_URL = "https://bay-evidence-hub.lovable.app";
+const BASE_URL = "https://bayevidence.com";
 
 interface SitemapEntry {
   path: string;
