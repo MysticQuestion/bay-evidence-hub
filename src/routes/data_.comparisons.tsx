@@ -96,7 +96,7 @@ function ComparisonsPage() {
         />
       </PageHeader>
 
-      <main className="mx-auto max-w-7xl space-y-12 px-6 py-10">
+      <div className="mx-auto max-w-7xl space-y-12 px-6 py-10">
         <section aria-labelledby="check-title">
           <div className="stone-section-kicker">Deadline utility</div>
           <h2 id="check-title" className="mt-3 font-serif text-3xl md:text-4xl">
@@ -195,7 +195,7 @@ function ComparisonsPage() {
             </Link>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }
