@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 const PDF_URL = "/reports/beyond-visibility-july-2026.pdf";
-const REPORT_URL = "https://bay-evidence-hub.lovable.app/reports/2026-pit-demographic-divergence";
+const REPORT_URL = "https://bayevidence.com/reports/2026-pit-demographic-divergence";
 const INSTITUTION = "Citizens Transparency Institute · Saga Solutions Research";
 const REPORT_TITLE = "Beyond Visibility";
 const REPORT_SUBTITLE =
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/reports/2026-pit-demographic-divergence")
       { name: "citation_title", content: REPORT_TITLE },
       { name: "citation_author", content: INSTITUTION },
       { name: "citation_publication_date", content: "2026/07" },
-      { name: "citation_pdf_url", content: `https://bay-evidence-hub.lovable.app${PDF_URL}` },
+      { name: "citation_pdf_url", content: `https://bayevidence.com${PDF_URL}` },
       { property: "og:title", content: REPORT_TITLE },
       { property: "og:description", content: REPORT_SUBTITLE },
       { property: "og:type", content: "article" },
@@ -121,7 +121,7 @@ function ReportPage() {
     url: REPORT_URL,
     encoding: {
       "@type": "MediaObject",
-      contentUrl: `https://bay-evidence-hub.lovable.app${PDF_URL}`,
+      contentUrl: `https://bayevidence.com${PDF_URL}`,
       encodingFormat: "application/pdf",
     },
   };
