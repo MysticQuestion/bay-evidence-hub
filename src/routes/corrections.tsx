@@ -37,6 +37,12 @@ const CORRECTIONS = [
     correction: "A decrease in observed homelessness, tents, or a PIT estimate is not automatically equivalent to an increase in permanent housing placements.",
     caution: "People can enter shelter, move to another geography, shift into vehicles, become institutionalized, disengage from services, or otherwise disappear from a measurement system. Durable housing outcomes require direct placement and retention evidence.",
   },
+  {
+    id: "COR-006",
+    subject: "Research Report No. 1 · Version 1.1 · August 10, 2026",
+    correction: "The report was reissued to remove Appendix A, which publicly cataloged candidate bibliography entries that were excluded because they could not be verified as written. The authoritative bibliography now contains only sources retained for publication, the bibliographic-verification rule is stated as a standing methodology control, and Eric-Michael Wilson II is identified as the report author.",
+    caution: "The removed appendix was an editorial audit trail rather than evidence supporting the report's findings. Candidate or rejected citations should be handled inside the editorial verification process and should not be presented as part of a finished literature review unless their publication status is itself substantively relevant to the report.",
+  },
 ] as const;
 
 function CorrectionsPage() {
