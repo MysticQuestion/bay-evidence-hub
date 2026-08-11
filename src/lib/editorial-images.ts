@@ -1,11 +1,7 @@
-import regionAsset from "@/assets/bay-region.jpg.asset.json";
-import bayAsset from "@/assets/bay-bay.jpg.asset.json";
-import housingAsset from "@/assets/bay-housing.jpg.asset.json";
-import cityAsset from "@/assets/bay-city.jpg.asset.json";
-import constructionAsset from "@/assets/bay-construction.jpg.asset.json";
-import civicAsset from "@/assets/bay-civic.jpg.asset.json";
-import recordsAsset from "@/assets/bay-records.jpg.asset.json";
-import streetAsset from "@/assets/bay-street.jpg.asset.json";
+import { REGION_IMAGE } from "@/assets/editorial/region.data";
+import { HOUSING_IMAGE } from "@/assets/editorial/housing.data";
+import { RECORDS_IMAGE } from "@/assets/editorial/records.data";
+import { STREET_IMAGE } from "@/assets/editorial/street.data";
 
 export interface EditorialImageAsset {
   src: string;
@@ -15,61 +11,63 @@ export interface EditorialImageAsset {
   position?: string;
 }
 
+const ORIGINAL_CREDIT = "Original editorial image · Bay Evidence";
+
 export const EDITORIAL_IMAGES = {
   region: {
-    src: regionAsset.url,
-    alt: "San Francisco and the Bay Bridge viewed from the Berkeley hills at dusk",
-    caption: "One regional housing market, many local governments and service systems.",
-    credit: "Photograph · Bay Evidence archive",
+    src: REGION_IMAGE,
+    alt: "Older and newer Bay Area housing, transit infrastructure, the Bay Bridge, and San Francisco layered across an after-rain regional view",
+    caption: "One housing market connects neighborhoods, transit, infrastructure, and public systems across the Bay.",
+    credit: ORIGINAL_CREDIT,
     position: "center",
   },
   bay: {
-    src: bayAsset.url,
-    alt: "Golden Gate Bridge and the mouth of San Francisco Bay",
-    caption: "Housing pressure and displacement cross city and county lines.",
-    credit: "Photograph · Bay Evidence archive",
-    position: "center",
+    src: REGION_IMAGE,
+    alt: "Bay Area homes and transit in the foreground with the Bay Bridge and San Francisco across the water",
+    caption: "Regional housing pressure is experienced block by block, but it crosses every jurisdictional line.",
+    credit: ORIGINAL_CREDIT,
+    position: "center 58%",
   },
   housing: {
-    src: housingAsset.url,
-    alt: "A person sheltering under an umbrella on a rain-soaked San Francisco sidewalk beside a construction fence",
-    caption: "Housing instability begins long before a person appears in a shelter or street count.",
-    credit: "Photograph · Bay Evidence archive",
-    position: "center 60%",
+    src: HOUSING_IMAGE,
+    alt: "The worn entrance of an occupied apartment building beside active housing construction and a passing transit vehicle after rain",
+    caption: "Housing pressure appears at the threshold between existing homes, new construction, mobility, and displacement.",
+    credit: ORIGINAL_CREDIT,
+    position: "center",
   },
   city: {
-    src: cityAsset.url,
-    alt: "The Transamerica Pyramid and downtown San Francisco skyline at dusk",
-    caption: "Regional patterns become visible only when data are compared across places and over time.",
-    credit: "Photograph · Bay Evidence archive",
-    position: "center",
+    src: STREET_IMAGE,
+    alt: "An Oakland corridor where elevated transit, older homes, service vehicles, public works, and street infrastructure meet",
+    caption: "Urban conditions emerge where housing, transportation, maintenance, and service systems overlap.",
+    credit: ORIGINAL_CREDIT,
+    position: "center 58%",
   },
   construction: {
-    src: constructionAsset.url,
-    alt: "Bay Bridge and the downtown San Francisco skyline at sunset",
-    caption: "Housing supply, preservation, affordability, and public subsidy affect different parts of the crisis.",
-    credit: "Photograph · Bay Evidence archive",
-    position: "center",
+    src: HOUSING_IMAGE,
+    alt: "An older apartment entrance facing a multi-story housing project under construction along a transit corridor",
+    caption: "New supply, preservation, affordability, and displacement pressures occupy the same neighborhoods.",
+    credit: ORIGINAL_CREDIT,
+    position: "center 44%",
   },
   civic: {
-    src: civicAsset.url,
-    alt: "San Francisco skyline and the Bay Bridge at twilight",
-    caption: "Accountability requires tracing decisions across agencies, contracts, providers, and outcomes.",
-    credit: "Photograph · Bay Evidence archive",
+    src: RECORDS_IMAGE,
+    alt: "An investigative desk layered with Bay Area maps, contracts, audit pages, redactions, receipts, and a spreadsheet",
+    caption: "Accountability begins by connecting decisions, contracts, places, expenditures, and outcomes.",
+    credit: ORIGINAL_CREDIT,
     position: "center",
   },
   records: {
-    src: recordsAsset.url,
-    alt: "Black-and-white view of a homeless encampment in Oakland, California",
-    caption: "Audits, count reports, court decisions, contracts, and public records are evidence objects—not decoration.",
-    credit: "Photograph · Bay Evidence archive",
-    position: "center",
+    src: RECORDS_IMAGE,
+    alt: "Public-record research materials including maps, redacted documents, tabs, receipts, notes, and data",
+    caption: "Audits, contracts, court filings, public data, and records are evidence objects—not decoration.",
+    credit: ORIGINAL_CREDIT,
+    position: "center 54%",
   },
   street: {
-    src: streetAsset.url,
-    alt: "Golden Gate Bridge at sunset with the Marin headlands and the Pacific",
-    caption: "Street conditions are local, but the forces producing housing loss are regional and institutional.",
-    credit: "Photograph · Bay Evidence archive",
+    src: STREET_IMAGE,
+    alt: "A textured Oakland industrial-residential corridor beneath elevated transit with public works staging and street infrastructure",
+    caption: "The subject is the condition of the place—and the public systems responsible for it.",
+    credit: ORIGINAL_CREDIT,
     position: "center",
   },
 } satisfies Record<string, EditorialImageAsset>;

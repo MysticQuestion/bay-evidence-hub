@@ -1,6 +1,6 @@
 # Bay Evidence — Dual Report Series
 
-**Status:** Adopted 25 July 2026  
+**Status:** Adopted 25 July 2026
 **Template:** All PDFs follow `REPORT_PUBLICATION_TEMPLATE.md` (Beyond Visibility system).
 
 Bay Evidence publishes **two equal-weight, parallel series**. Neither is secondary.
@@ -19,7 +19,7 @@ Bay Evidence publishes **two equal-weight, parallel series**. Neither is seconda
 - Classified bibliography (OFFICIAL EVIDENCE / ACADEMIC RESEARCH / LEGAL / JOURNALISM)
 - Explicit limits of inference and open questions
 
-**Filename pattern:** `evidence-brief-YYYY-MM-DD.pdf`  
+**Filename pattern:** `evidence-brief-YYYY-MM-DD.pdf`
 **Document class on title page:** `EVIDENCE BRIEF`
 
 ---
@@ -36,14 +36,14 @@ Bay Evidence publishes **two equal-weight, parallel series**. Neither is seconda
 - Named **chain breaks** where the record stops (appropriation ≠ expenditure ≠ placement ≠ retention)
 - Classified bibliography with fiscal and audit sources highlighted
 
-**Filename pattern:** `follow-the-money-brief-YYYY-MM-DD.pdf`  
+**Filename pattern:** `follow-the-money-brief-YYYY-MM-DD.pdf`
 **Document class on title page:** `FOLLOW THE MONEY BRIEF`
 
 ---
 
 ## Cadence
 
-**Default:** Bi-weekly (same schedule for both series).  
+**Default:** Bi-weekly (same schedule for both series).
 Weekly is allowed when discovery volume or a major release warrants it; both series still ship together or on the same interval so neither lags.
 
 ## Production rules

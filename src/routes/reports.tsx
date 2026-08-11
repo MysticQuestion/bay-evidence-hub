@@ -56,62 +56,16 @@ const SERIES = [
     name: "Evidence Brief",
     question: "What does the current record and research show, and with what confidence?",
     cadence: "Bi-weekly (same interval as Follow the Money)",
-    filename: "evidence-brief-YYYY-MM-DD.pdf",
+    filenamePattern: "evidence-brief-YYYY-MM-DD.pdf",
   },
   {
     name: "Follow the Money Brief",
     question:
       "Where did the dollars go, who controlled them, and what durable result is documented?",
     cadence: "Bi-weekly (same interval as Evidence Brief)",
-    filename: "follow-the-money-brief-YYYY-MM-DD.pdf",
+    filenamePattern: "follow-the-money-brief-YYYY-MM-DD.pdf",
   },
 ] as const;
-
-const PIPELINE = [
-  {
-    number: "P1",
-    title: "The Disappearing Homeless",
-    scope:
-      "Audit California's claimed decline in unsheltered homelessness across the nine Bay Area counties, separating housing placements from shelter expansion, enforcement, geographic displacement, and PIT-method changes.",
-    status: "Priority 1 · Scoping",
-  },
-  {
-    number: "P2",
-    title: "The Geography of Displacement",
-    scope:
-      "Trace encampment closures through 311 records, towing, enforcement, outreach, shelter offers, and where people or encampments reappear.",
-    status: "Priority 2 · Data design",
-  },
-  {
-    number: "P3",
-    title: "Where the Money Went",
-    scope:
-      "Compare major homelessness contracts, amendments, payments, promised deliverables, and durable outcomes across selected Bay Area counties.",
-    status: "Priority 3 · Records collection",
-  },
-  {
-    number: "P4",
-    title: "From Motel to Home",
-    scope:
-      "Evaluate Homekey, Homekey+, and motel conversions by cost per unit, opening delays, service models, occupancy, retention, and post-program affordability.",
-    status: "Priority 4 · Project inventory",
-  },
-  {
-    number: "P5",
-    title: "Hidden Family Homelessness",
-    scope:
-      "Examine vehicles, doubled-up households, school instability, shelter waiting lists, and the shortage of family-sized affordable units.",
-    status: "Priority 5 · Source development",
-  },
-  {
-    number: "P6",
-    title: "Beyond Placement",
-    scope:
-      "Track 30-, 90-, and 180-day housing retention, returns to homelessness, health and mortality indicators, benefit continuity, and housing quality after placement.",
-    status: "Priority 6 · Methodology",
-  },
-] as const;
-
 function ReportsArchivePage() {
   return (
     <>
@@ -126,7 +80,9 @@ function ReportsArchivePage() {
 
         <section aria-labelledby="series-title" className="mb-16">
           <div className="border-b-2 border-[var(--stone-ink)] pb-3">
-            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Publication system</div>
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">
+              Publication system
+            </div>
             <h2 id="series-title" className="mt-2 font-serif text-4xl">
               Two equal tracks
             </h2>
@@ -138,7 +94,7 @@ function ReportsArchivePage() {
                 <p className="mt-3 font-serif text-xl leading-snug">{s.question}</p>
                 <p className="mt-4 text-sm text-muted-foreground">{s.cadence}</p>
                 <p className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                  {s.filename}
+                  Filename pattern · {s.filenamePattern}
                 </p>
               </article>
             ))}
@@ -181,7 +137,9 @@ function ReportsArchivePage() {
                   <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
                     {report.date}
                   </div>
-                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">{report.title}</h3>
+                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">
+                    {report.title}
+                  </h3>
                   <p className="mt-2 max-w-3xl font-serif text-lg italic leading-relaxed text-muted-foreground">
                     {report.subtitle}
                   </p>
@@ -207,55 +165,6 @@ function ReportsArchivePage() {
               </article>
             ))}
           </div>
-        </section>
-
-        <section aria-labelledby="pipeline-title" className="mt-16">
-          <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
-            <div>
-              <div className="small-caps text-xs text-[var(--stone-olive-dark)]">In development</div>
-              <h2 id="pipeline-title" className="mt-2 font-serif text-4xl">
-                Research pipeline
-              </h2>
-            </div>
-            <div className="max-w-md font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-              Proposed and in-development investigations. Not yet published findings.
-            </div>
-          </div>
-
-          <p className="mt-6 max-w-3xl font-serif text-base italic leading-relaxed text-muted-foreground">
-            These priorities describe the questions Bay Evidence is preparing to investigate next. Scope,
-            data design, and methodology are being assembled ahead of publication. Nothing on this list
-            should be cited as a Bay Evidence finding.
-          </p>
-
-          <ol className="mt-8 divide-y divide-[var(--stone-rule)] border-y-2 border-[var(--stone-ink)]">
-            {PIPELINE.map((item) => (
-              <li
-                key={item.number}
-                className="grid gap-4 py-7 md:grid-cols-[5rem_1fr_14rem] md:items-start"
-              >
-                <div>
-                  <div className="font-serif text-3xl leading-none text-[var(--stone-olive-dark)]">
-                    {item.number}
-                  </div>
-                  <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                    Pipeline
-                  </div>
-                </div>
-                <div>
-                  <h3 className="font-serif text-2xl leading-tight">{item.title}</h3>
-                  <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/80">
-                    {item.scope}
-                  </p>
-                </div>
-                <div className="md:text-right">
-                  <span className="inline-block border border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-[var(--stone-ink)]">
-                    {item.status}
-                  </span>
-                </div>
-              </li>
-            ))}
-          </ol>
         </section>
 
         <section className="mt-14 grid gap-5 border-t border-border pt-8 md:grid-cols-3">
