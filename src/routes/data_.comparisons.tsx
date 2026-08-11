@@ -18,7 +18,7 @@ import {
 
 const NUMBER_FORMAT = new Intl.NumberFormat("en-US");
 
-export const Route = createFileRoute("/data/comparisons")({
+export const Route = createFileRoute("/data_/comparisons")({
   head: () => ({
     meta: [
       { title: "PIT Comparability Check · Bay Evidence" },
