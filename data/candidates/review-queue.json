@@ -1,7 +1,600 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-11T14:04:52.087Z",
+  "updatedAt": "2026-08-12T14:05:24.182Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-e175fe7e00dcbdc7",
+      "dedupeKey": "doi:10.3390/jmse14161493",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "The Impacts of the Construction of the Pillar Point Harbor Breakwaters on the Half Moon Bay Shoreline, San Mateo County, California",
+      "authors": [
+        "Gary B. Griggs"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/jmse14161493",
+      "canonicalUrl": "https://doi.org/10.3390/jmse14161493",
+      "publicationDate": "2026-08-12",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco",
+        "San Mateo County"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a9a00d2d11e267b7",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUGpaZDh1ZlV6SHRJZGE3MUFaV2U5ODRiZmVVc0VvVE5XaDNlQnEtOFVTeTBTTGRkY2h0LU02MHMtQ2lZTXR4c1BsekctOFJBRUtUNTJYZ0c5NjdRal9xbWM4VmM4aEgtRHl3cUpjVWZvRUNaZW5HdlpMOVdMd21sa2dFUFdOb3FYeXRld0x1M3NiNGRCdTlaU01MZGw2dWtTTmZVLTkwVWhMQS04My1xemhhUUNyTC1OQzFIMjF5Y1prWDI5cnlUZG4tNG4tTjdWV3JpUkp3R1d2bXAxLTJ6S1RWTQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "'It's going to take a village': San Antonio groups unite to house Cattleman Square homeless population - kens5.com",
+      "authors": [],
+      "publisher": "kens5.com",
+      "publisherUrl": "https://www.kens5.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUGpaZDh1ZlV6SHRJZGE3MUFaV2U5ODRiZmVVc0VvVE5XaDNlQnEtOFVTeTBTTGRkY2h0LU02MHMtQ2lZTXR4c1BsekctOFJBRUtUNTJYZ0c5NjdRal9xbWM4VmM4aEgtRHl3cUpjVWZvRUNaZW5HdlpMOVdMd21sa2dFUFdOb3FYeXRld0x1M3NiNGRCdTlaU01MZGw2dWtTTmZVLTkwVWhMQS04My1xemhhUUNyTC1OQzFIMjF5Y1prWDI5cnlUZG4tNG4tTjdWV3JpUkp3R1d2bXAxLTJ6S1RWTQ?oc=5",
+      "publicationDate": "2026-08-11T04:26:00.000Z",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7a31e05d908e2fae",
+      "dedupeKey": "doi:10.1007/978-3-032-33851-8_33",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Control Strategy of a Wind Energy Conversion System Based on Five-Phase Permanent-Magnet Synchronous Generator",
+      "authors": [
+        "Zirar Mohammed Salah Eddine",
+        "Mehedi Fayçal",
+        "Ismail Bouyakoub"
+      ],
+      "publisher": "Springer Nature Switzerland",
+      "doi": "10.1007/978-3-032-33851-8_33",
+      "canonicalUrl": "https://doi.org/10.1007/978-3-032-33851-8_33",
+      "publicationDate": "2026-08-09",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e084888f0a7b047b",
+      "dedupeKey": "doi:10.1016/j.jvs.2026.05.024",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Too Little Too Late: Housing Status and Outcomes after AAA Repair",
+      "authors": [
+        "Andrea T. Fisher",
+        "Amanda C. Filiberto"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jvs.2026.05.024",
+      "canonicalUrl": "https://doi.org/10.1016/j.jvs.2026.05.024",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-cb199b492f677133",
+      "dedupeKey": "doi:10.1016/j.jvs.2026.04.036",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Impact of housing status on postoperative outcomes following endovascular and open abdominal aortic aneurysm repair",
+      "authors": [
+        "Lisa Vi",
+        "Naomi Eisenberg",
+        "Miranda Witheford"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jvs.2026.04.036",
+      "canonicalUrl": "https://doi.org/10.1016/j.jvs.2026.04.036",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-fa21fc1d8918cb1f",
+      "dedupeKey": "doi:10.26635/6965.e1640",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Move on to where: homelessness is a health issue",
+      "authors": [
+        "Jacqui Frizelle",
+        "Frank Frizelle"
+      ],
+      "publisher": "Pasifika Medical Association Group",
+      "doi": "10.26635/6965.e1640",
+      "canonicalUrl": "https://doi.org/10.26635/6965.e1640",
+      "publicationDate": "2026-08-14",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-878f09811d3cecfe",
+      "dedupeKey": "doi:10.1007/s12592-026-00597-4",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Wohnungslose Menschen ausforschen oder Wohnungslosigkeit bekämpfen?",
+      "authors": [
+        "Stefan Schneider",
+        "Kevin Stützel"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s12592-026-00597-4",
+      "canonicalUrl": "https://doi.org/10.1007/s12592-026-00597-4",
+      "publicationDate": "2026-08-12",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1491ce6997e37c0d",
+      "dedupeKey": "doi:10.3366/9781399549752-006",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "3 Care, homelessness and nuclear power: My Atomic Aunt and 0.5mm",
+      "authors": [],
+      "publisher": "Edinburgh University Press",
+      "doi": "10.3366/9781399549752-006",
+      "canonicalUrl": "https://doi.org/10.3366/9781399549752-006",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-50fcb529243a9a41",
+      "dedupeKey": "doi:10.20944/preprints202608.0623.v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Intergenerational Housing Equity Index (IEIH): Proposal for a Composite Indicator to Measure Disparity in Access to Housing Between Generations Within the Framework of SDG 11",
+      "authors": [
+        "Jorge Pablo Aguilar Zavaleta"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.20944/preprints202608.0623.v1",
+      "canonicalUrl": "https://doi.org/10.20944/preprints202608.0623.v1",
+      "publicationDate": "2026-08-10",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7fb9d123bd536265",
+      "dedupeKey": "doi:10.17226/29430",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Understanding Brain–Body Interactions to Advance Brain Health",
+      "authors": [],
+      "publisher": "National Academies Press",
+      "doi": "10.17226/29430",
+      "canonicalUrl": "https://doi.org/10.17226/29430",
+      "publicationDate": "2026-08-10",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-307f59a79170c496",
+      "dedupeKey": "doi:10.1080/21642850.2026.2716444",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Embodied meaning in therapeutic discourse during cognitive-behavioral therapy for generalized anxiety disorder: an image schema analysis",
+      "authors": [
+        "Fereshteh Mohamadpour",
+        "Mehrdad Askarian"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/21642850.2026.2716444",
+      "canonicalUrl": "https://doi.org/10.1080/21642850.2026.2716444",
+      "publicationDate": "2026-08-10",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-32e63e12a0489ebd",
+      "dedupeKey": "doi:10.1080/21642850.2026.2704846",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "The right time to quit: patients' experiences of smoking cessation support during COPD hospitalisation",
+      "authors": [
+        "Louise Muxoll Grønhaug",
+        "Jannie Christina Frølund",
+        "Anders Løkke",
+        "Ingeborg Farver-Vestergaard"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/21642850.2026.2704846",
+      "canonicalUrl": "https://doi.org/10.1080/21642850.2026.2704846",
+      "publicationDate": "2026-08-11",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-0f07bcb561ad8c50",
+      "dedupeKey": "doi:10.3390/bs16081370",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Effects of Three Assertion Training Sessions on Schoolchildren’s Assertiveness and Mental Health",
+      "authors": [
+        "Yuka Shiota",
+        "Naomi Fukushima",
+        "Yuki Hasegawa",
+        "Chiharu Tsuji"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/bs16081370",
+      "canonicalUrl": "https://doi.org/10.3390/bs16081370",
+      "publicationDate": "2026-08-10",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f0ed1d94106122b9",
+      "dedupeKey": "doi:10.1177/13591053261475122",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Health behavior intentions predict change in perceived capacity, not controllability: A motivational account of perceived behavioral control",
+      "authors": [
+        "Antonio L. Freitas"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/13591053261475122",
+      "canonicalUrl": "https://doi.org/10.1177/13591053261475122",
+      "publicationDate": "2026-08-10",
+      "retrievalDate": "2026-08-12T14:05:24.182Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-1a938f61117036c2",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMitwFBVV95cUxPTzF5U0hkWW9Bby1TYlpPemY5VEJRRXlvY1JYbWxXSnB5Qzk0Z1JjOG5MY0xCa0JYZVBjX0o1X2FMUXhzUDdaeE1tcW8xangzbjF6WVJieC15YXZva2tybGdHOFItTEExNnpMWDhNejJkbFZNb3FHM3BpXzdwbWZrRzJTeWtIbVV6UjFsckd2bDdnZ2U3VDNELW52YThScGlqTVBPeW56MVhSaXFCWGxTSS1fQTQ5dWfSAbwBQVVfeXFMTWhaQ1I3SFZQdVNVaXNZVVVkVU1FQ1BGX0FhektWSGE5VVZoajAzOXNhdWpQOXlfd3Rwd0pSVGpYc1diN29zcmlaMG1DMUdsNzlneUx2aGhKYndWQU9UWGIzeU83bGxMUmtzMTJxaDFPaVBjLWhSa08yTF9kVVBRbFQtZDdLVVhQRXdIY1NhR29zd296a3ZZQktVSXpnZlo1cFQ4ZmNuWUVoWjdLSUpxZy1XdmhySTMyUmFyRWc?oc=5",
