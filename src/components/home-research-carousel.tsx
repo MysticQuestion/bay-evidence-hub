@@ -38,9 +38,9 @@ function FeedLink({ item }: { item: HomeFeedItem }) {
 
   if (item.url.startsWith("/")) {
     return (
-      <Link to={item.url} className={className}>
+      <a href={item.url} className={className}>
         Read report →
-      </Link>
+      </a>
     );
   }
 
