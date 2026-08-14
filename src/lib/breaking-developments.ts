@@ -22,6 +22,78 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-08-14-040",
+    rank: 40,
+    status: "WATCH",
+    title: "Los Angeles count revision exposes a broader longitudinal-comparability risk",
+    summary:
+      "Los Angeles Times reporting found that inconsistent treatment of long-used shelter beds accounted for nearly half of the city’s reported 2026 increase. The Bay Area implication is methodological: a change in counting practice can be mistaken for a change in population.",
+    whyItMatters:
+      "PIT and shelter totals are used to describe trends, allocate attention, and judge performance. Comparisons fail when bed inventories, inclusion rules, or counting procedures change without a clearly disclosed bridge between years.",
+    watch:
+      "LAHSA correction files, revised historical series, methodological memoranda, and whether Bay Area continuums publish comparable change logs for local count revisions.",
+    geography: "California · statewide methodology relevance",
+    sourceClass: "Accountability journalism · primary count files required",
+    publishedAt: "2026-08-11",
+    updatedAt: "2026-08-14T08:00:00-07:00",
+    sourceUrl:
+      "https://www.latimes.com/california/story/2026-08-11/accounting-glitch-caused-nearly-half-of-l-a-s-increase-in-homeless-count",
+  },
+  {
+    id: "BE-2026-08-14-039",
+    rank: 39,
+    status: "WATCH",
+    title: "Federal court certifies disability class in Berkeley encampment-sweep litigation",
+    summary:
+      "A federal judge certified a class of unhoused people with disabilities challenging Berkeley’s accommodation, property-seizure, and vehicle-movement practices. Disability Rights Advocates published the development and links to the underlying case record.",
+    whyItMatters:
+      "Class certification does not decide the merits, but it materially changes the scale of the litigation and foregrounds whether municipal sweep systems can accommodate disability without destroying essential property or imposing impossible movement rules.",
+    watch:
+      "The certification order, merits briefing, settlement activity, Berkeley policy revisions, accommodation records, property-storage practices, and outcomes for the vehicle subclass.",
+    geography: "Berkeley · Alameda County",
+    sourceClass: "Legal development · organizational release linking to federal court records",
+    publishedAt: "2026-07-20",
+    updatedAt: "2026-08-14T07:50:00-07:00",
+    sourceUrl:
+      "https://dralegal.org/press/berkeley-encampment-sweeps-class-certification/",
+  },
+  {
+    id: "BE-2026-08-14-038",
+    rank: 38,
+    status: "NEW",
+    title: "Wood Street documentary centers the consequences of clearance and temporary placement",
+    summary:
+      "KQED reporting on Caron Creighton’s documentary follows Wood Street residents through organizing, eviction, and subsequent displacement from temporary housing. It is retained as documentary and lived-experience evidence, not as an official program evaluation.",
+    whyItMatters:
+      "Administrative records can count offers and placements without showing what repeated displacement does to documents, health, property, social support, and prospects for durable housing. Documentary evidence identifies questions that outcome data should answer.",
+    watch:
+      "Resident housing destinations, duration of placements, returns to homelessness, shelter closures, the affordability of housing built near the former site, and city or county outcome records.",
+    geography: "West Oakland · Alameda County",
+    sourceClass: "Documentary journalism · first-person and contextual evidence",
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-08-14T07:40:00-07:00",
+    sourceUrl:
+      "https://www.kqed.org/arts/13991605/wood-street-oakland-documentary-caron-creighton",
+  },
+  {
+    id: "BE-2026-08-14-037",
+    rank: 37,
+    status: "IMPLEMENTATION",
+    title: "AB 179 changes California’s affordable-housing finance and approval environment",
+    summary:
+      "ABC7 Bay Area reported on Governor Newsom’s signing of AB 179, a budget trailer bill containing housing provisions intended to redirect financing and reduce development delays. The article is an intake source; statutory text and implementation guidance control.",
+    whyItMatters:
+      "Financing rules can change which projects advance, where state resources flow, and how quickly units reach occupancy. Enactment is only the first step in an accountability chain ending with completed, income-restricted, occupied homes.",
+    watch:
+      "Final statutory text, agency guidance, funding notices, geographic allocation, income targeting, project selection, groundbreaking and completion dates, and unit occupancy.",
+    geography: "California · Bay Area implications",
+    sourceClass: "Local broadcast journalism · enacted legislation and agency records required",
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-08-14T07:30:00-07:00",
+    sourceUrl:
+      "https://abc7news.com/post/california-governor-gavin-newsom-signs-affordable-housing-bill-changing-where-state-directs-financing-build-developments/19501847/",
+  },
+  {
     id: "BE-2026-08-10-034",
     rank: 34,
     status: "WATCH",
