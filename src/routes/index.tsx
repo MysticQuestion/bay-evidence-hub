@@ -37,7 +37,7 @@ const DESK_LINKS = [
   ["Research Reports", "/reports", "Long-form CTI research and analysis."],
   ["Recent Research", "/evidence-brief", "New scholarship and policy analysis."],
   ["Systems Review", "/systems-review", "Institutions, contracts, spending, and performance."],
-  ["Current Evidence", "/week-in-evidence", "The newest verified reports and records."],
+  ["Current Evidence", "/week-in-evidence", "The newest verified reports and records."],\n  ["Oakland Video Library", "/oakland-housing-video-library", "Curated reporting, public forums, and community accounts on Oakland housing."],
 ] as const;
 
 
