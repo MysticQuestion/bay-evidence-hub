@@ -6,7 +6,8 @@ import {
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
-import { EditorialImage } from "@/components/editorial-image";\nimport { HomeResearchCarousel } from "@/components/home-research-carousel";
+import { EditorialImage } from "@/components/editorial-image";
+import { HomeResearchCarousel } from "@/components/home-research-carousel";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -37,7 +38,8 @@ const DESK_LINKS = [
   ["Research Reports", "/reports", "Long-form CTI research and analysis."],
   ["Recent Research", "/evidence-brief", "New scholarship and policy analysis."],
   ["Systems Review", "/systems-review", "Institutions, contracts, spending, and performance."],
-  ["Current Evidence", "/week-in-evidence", "The newest verified reports and records."],\n  ["Oakland Video Library", "/oakland-housing-video-library", "Curated reporting, public forums, and community accounts on Oakland housing."],
+  ["Current Evidence", "/week-in-evidence", "The newest verified reports and records."],
+  ["Oakland Video Library", "/oakland-housing-video-library", "Curated reporting, public forums, and community accounts on Oakland housing."],
 ] as const;
 
 
@@ -156,7 +158,9 @@ function HomePage() {
         </div>
       </section>
 
-      <HomeResearchCarousel />\n\n      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
+      <HomeResearchCarousel />
+
+      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
           <div>
             <div className="stone-section-kicker">Questions that matter</div>
