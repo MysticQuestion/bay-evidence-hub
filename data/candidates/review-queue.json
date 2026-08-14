@@ -1,7 +1,322 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-13T14:07:03.215Z",
+  "updatedAt": "2026-08-14T14:01:35.752Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-c567c5feb79a2c9b",
+      "dedupeKey": "doi:10.2337/figshare.33080627",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Housing Instability Associated with Cost-Related Nonadherence and Financial Toxicity in People with Uncontrolled Diabetes",
+      "authors": [
+        "Victoria H. Davis",
+        "Roshanak Mehdipanah",
+        "Minal R. Patel"
+      ],
+      "publisher": "American Diabetes Association",
+      "doi": "10.2337/figshare.33080627",
+      "canonicalUrl": "https://doi.org/10.2337/figshare.33080627",
+      "publicationDate": "2026-08-13",
+      "retrievalDate": "2026-08-14T14:01:35.752Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f1c78163567442d2",
+      "dedupeKey": "doi:10.2337/figshare.33080627.v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Housing Instability Associated with Cost-Related Nonadherence and Financial Toxicity in People with Uncontrolled Diabetes",
+      "authors": [
+        "Victoria H. Davis",
+        "Roshanak Mehdipanah",
+        "Minal R. Patel"
+      ],
+      "publisher": "American Diabetes Association",
+      "doi": "10.2337/figshare.33080627.v1",
+      "canonicalUrl": "https://doi.org/10.2337/figshare.33080627.v1",
+      "publicationDate": "2026-08-13",
+      "retrievalDate": "2026-08-14T14:01:35.752Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-97abeb23648bd302",
+      "dedupeKey": "doi:10.2337/dc26-1152",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Housing Instability Associated With Cost-Related Nonadherence and Financial Toxicity in People With Uncontrolled Diabetes",
+      "authors": [
+        "Victoria H. Davis",
+        "Roshanak Mehdipanah",
+        "Minal R. Patel"
+      ],
+      "publisher": "American Diabetes Association",
+      "doi": "10.2337/dc26-1152",
+      "canonicalUrl": "https://doi.org/10.2337/dc26-1152",
+      "publicationDate": "2026-08-13",
+      "retrievalDate": "2026-08-14T14:01:35.752Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-838bbf7d74f6c44f",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10360397/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Spatial differentiation and policy-relevant heritage-sport supply: Wushu-related POIs in the Guangdong-Hong Kong-Macao Greater Bay Area",
+      "authors": [
+        "ZEXIN WU",
+        "SHAOYU CHEN",
+        "YE ZHANG"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10360397/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10360397/v1",
+      "publicationDate": "2026-08-13",
+      "retrievalDate": "2026-08-14T14:01:35.752Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-80a03c284d4d377a",
+      "dedupeKey": "doi:10.1103/m9sq-j42t",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Area-law entanglement in quantum chaotic systems",
+      "authors": [
+        "Anonymous"
+      ],
+      "publisher": "American Physical Society (APS)",
+      "doi": "10.1103/m9sq-j42t",
+      "canonicalUrl": "https://doi.org/10.1103/m9sq-j42t",
+      "publicationDate": "2026-08-13",
+      "retrievalDate": "2026-08-14T14:01:35.752Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5390ba5a4aea0500",
+      "dedupeKey": "doi:10.1186/s12913-026-15290-8",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Evaluating the performance of administrative data elements used to document homelessness among psychiatric patients in Ontario, Canada: a validation study",
+      "authors": [
+        "Salimah Z. Shariff",
+        "Melody Lam",
+        "Cheryl Forchuk",
+        "Richard G. Booth"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12913-026-15290-8",
+      "canonicalUrl": "https://doi.org/10.1186/s12913-026-15290-8",
+      "publicationDate": "2026-08-14",
+      "retrievalDate": "2026-08-14T14:01:35.752Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8597977d377fd4cd",
+      "dedupeKey": "doi:10.1038/s44220-026-00694-6",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Governing beyond crisis: toward durable behavioral health reform",
+      "authors": [
+        "Bennett Allen",
+        "Chirlane I. McCray"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1038/s44220-026-00694-6",
+      "canonicalUrl": "https://doi.org/10.1038/s44220-026-00694-6",
+      "publicationDate": "2026-08-14",
+      "retrievalDate": "2026-08-14T14:01:35.752Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-5839273e083f7602",
       "dedupeKey": "doi:10.51952/9781447379690.ch019",
