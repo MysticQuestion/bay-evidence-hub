@@ -42,7 +42,9 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/latest-intake", changefreq: "daily", priority: "0.7" },
   { path: "/library", changefreq: "weekly", priority: "0.8" },
   { path: "/methodology", changefreq: "monthly", priority: "0.6" },
-  { path: "/news", changefreq: "daily", priority: "0.8" },\n  { path: "/oakland-housing-video-library", changefreq: "monthly", priority: "0.7" },\n  { path: "/watch-listen", changefreq: "monthly", priority: "0.7" },
+  { path: "/news", changefreq: "daily", priority: "0.8" },
+  { path: "/oakland-housing-video-library", changefreq: "monthly", priority: "0.7" },
+  { path: "/watch-listen", changefreq: "monthly", priority: "0.7" },
   { path: "/oak-311", changefreq: "monthly", priority: "0.5" },
 
   { path: "/programs", changefreq: "monthly", priority: "0.7" },
@@ -81,16 +83,19 @@ export const Route = createFileRoute("/sitemap.xml")({
               `  </url>`,
             ]
               .filter(Boolean)
-              .join("\n"),
+              .join("
+"),
           )
-          .join("\n");
+          .join("
+");
 
         const xml = [
           `<?xml version="1.0" encoding="UTF-8"?>`,
           `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`,
           urls,
           `</urlset>`,
-        ].join("\n");
+        ].join("
+");
 
         return new Response(xml, {
           headers: {
