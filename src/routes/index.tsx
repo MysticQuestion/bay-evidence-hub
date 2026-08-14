@@ -6,6 +6,7 @@ import {
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
+import { EditorialImage } from "@/components/editorial-image";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -39,17 +40,6 @@ const DESK_LINKS = [
   ["Current Evidence", "/week-in-evidence", "The newest verified reports and records."],
 ] as const;
 
-const HOME_IMAGES = {
-  landscape: {
-    src: "https://images.unsplash.com/photo-1534050359320-02900022671e?auto=format&fit=crop&w=1400&q=85",
-    alt: "Golden Gate Bridge rising above the Bay Area landscape",
-    caption: "The Bay Area operates as one housing and labor market across many separate local governments and service systems.",
-  },
-  bay: {
-    src: "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1000&q=85",
-    alt: "Golden Gate Bridge above San Francisco Bay",
-  },
-} as const;
 
 function HomePage() {
   const latest = PUBLIC_CORPUS_RECORDS
@@ -140,12 +130,12 @@ function HomePage() {
             <p className="stone-dateline mt-4">Citizens Transparency Institute of the California San Francisco Bay Area</p>
           </div>
           <div className="mt-6 flex flex-col gap-3 md:mt-0 md:items-stretch">
-            <Link
-              to="/reports/california-at-edge-of-the-american-housing-crisis"
+            <a
+              href="/reports/california-at-edge-of-the-american-housing-crisis"
               className="inline-flex justify-center border border-primary bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90"
             >
-              Read the report
-            </Link>
+              Read report online
+            </a>
             <a
               href="/reports/california-poverty-homelessness-literature-review-2026.pdf"
               download
@@ -221,7 +211,7 @@ function HomePage() {
           </article>
 
           <aside className="bg-[var(--stone-olive-soft)]">
-            <img src={HOME_IMAGES.bay.src} alt={HOME_IMAGES.bay.alt} className="mb-6 aspect-[16/9] w-full object-cover grayscale-[18%]" loading="lazy" />
+            <EditorialImage image={EDITORIAL_IMAGES.bay} ratio="wide" className="mb-6" />
             <div className="stone-category-label">Four major explanations</div>
             <ol className="mt-4 divide-y divide-[var(--stone-rule)] border-y border-[var(--stone-rule)]">
               {[

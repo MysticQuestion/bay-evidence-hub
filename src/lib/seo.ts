@@ -3,9 +3,9 @@ import { PROGRAMS } from "@/lib/data/program-profiles";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
 
-export const SITE_URL = "https://bay-evidence-hub.lovable.app";
+export const SITE_URL = "https://bayevidence.com";
 export const DEFAULT_OG_IMAGE =
-  "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494";
+  `${SITE_URL}/og-bay-evidence.svg`;
 
 export type ChangeFrequency = "daily" | "weekly" | "monthly" | "yearly";
 
@@ -114,9 +114,9 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
   },
   {
     path: "/data/comparisons",
-    title: "Data Comparisons · Bay Evidence",
+    title: "PIT Comparability Check · Bay Evidence",
     description:
-      "Compare housing, homelessness, shelter, spending, and system indicators across Bay Area jurisdictions and reporting periods.",
+      "Check whether two Bay Area PIT observations share a standardized source, reporting geography, and full-count coverage before describing change.",
     changefreq: "monthly",
     priority: 0.7,
   },

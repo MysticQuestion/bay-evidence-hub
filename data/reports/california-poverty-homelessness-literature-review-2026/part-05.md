@@ -21,25 +21,3 @@ California is the American crisis in concentrated form. Its housing market demon
 The strategic distinction that follows is decisive: the institutions that produce homelessness are not identical to the institutions that manage homelessness after it occurs. Housing policy, labor markets, income support, health systems, criminal legal institutions, family policy, and land use shape entry. Shelters, outreach teams, CoCs, contractors, hospitals, police, sanitation departments, and supportive housing providers manage the consequences. A serious American response must reduce the production of housing loss while making the response system faster, more humane, more transparent, and more capable of producing durable housing outcomes.
 
 California should therefore be studied neither as a cautionary caricature nor as an exceptional failure. It is a national warning and a national laboratory. The policy question is not whether the United States knows anything about how to reduce homelessness. The evidence base is substantial. The harder question is whether public institutions can align housing supply, deep affordability, prevention, services, and accountability at the scale and duration the crisis requires.
-
-## Appendix A. Audit of the Supplied Bibliography
-
-The source list supplied for this assignment mixed verified publications, projected releases, and citations that could not be verified as written. The following audit preserves the supplied entries while preventing unverified citations from entering the authoritative bibliography.
-
-1. **U.S. Department of Housing and Urban Development. (2024). The 2024 Annual Homeless Assessment Report (AHAR) to Congress, Part 1: Point-in-Time estimates of homelessness.**  
-   *Status:* Verified. Official HUD USER release, posted December 2024.
-
-2. **U.S. Interagency Council on Homelessness. (2022). All In: The federal strategic plan to prevent and end homelessness.**  
-   *Status:* Verified.
-
-3. **U.S. Department of Housing and Urban Development. (2025).* The 2025 Annual Homeless Assessment Report (AHAR) to Congress, Part 1.**  
-   *Status:* Status updated. No longer projected: HUD posted the 2025 AHAR Part 1 in May 2026.
-
-4. **National Alliance to End Homelessness. (2024). State of homelessness: 2024 edition.**  
-   *Status:* Verified series/title.
-
-5. **National Alliance to End Homelessness. (2025).* State of homelessness: 2025 edition.**  
-   *Status:* Status updated. 2025 edition is now published.
-
-6. **National Low Income Housing Coalition. (2024). The gap: A shortage of affordable homes.**  
-   *Status:* Verified.
