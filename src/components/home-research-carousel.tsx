@@ -1,4 +1,3 @@
-import { Link } from "@tanstack/react-router";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useRef, useState } from "react";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
