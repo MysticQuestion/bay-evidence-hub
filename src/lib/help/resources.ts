@@ -917,4 +917,5 @@ export const HELP_RESOURCES: HelpResource[] = [
     status: "VERIFIED",
     notes:
       "Building Futures serves people facing homelessness and domestic violence. Protected shelter locations are intentionally not published here; use the official site or a confidential hotline for current access.",
-  },\n];
+  },
+];
