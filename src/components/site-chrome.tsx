@@ -53,7 +53,10 @@ export function SiteHeader() {
       <header className={`prime-header ${tight ? "is-tight" : ""}`}>
         <div className="prime-masthead mx-auto max-w-7xl px-6">
           <Link to="/" aria-label="Bay Evidence home" className="prime-wordmark">
-            <strong><i aria-hidden="true" />Bay Evidence</strong>
+            <strong>
+              <i aria-hidden="true" />
+              Bay Evidence
+            </strong>
             <small>Nine counties · Housing · Displacement · Public systems</small>
           </Link>
           <div className="prime-actions">
@@ -75,11 +78,7 @@ export function SiteHeader() {
         <nav className="prime-nav" aria-label="Primary">
           <div className="prime-nav-scroll mx-auto max-w-7xl px-6">
             {NAV.map((item) => (
-              <Link
-                key={item.to}
-                to={item.to}
-                activeProps={{ "aria-current": "page" }}
-              >
+              <Link key={item.to} to={item.to} activeProps={{ "aria-current": "page" }}>
                 {item.label}
               </Link>
             ))}
@@ -98,8 +97,8 @@ export function SiteFooter() {
           <div>
             <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
-              Independent research and public information about housing, homelessness,
-              displacement, and public systems across the nine-county Bay Area.
+              Independent research and public information about housing, homelessness, displacement,
+              and public systems across the nine-county Bay Area.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
               Eric-Michael Wilson II · Citizens Transparency Institute
@@ -118,10 +117,15 @@ export function SiteFooter() {
           <div>
             <div className="font-mono text-[10px] uppercase tracking-[.16em]">Coverage</div>
             <p className="prime-footer-muted mt-4 leading-relaxed">
-              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo ·
-              Santa Clara · Solano · Sonoma
+              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo · Santa Clara ·
+              Solano · Sonoma
             </p>
-            <a className="mt-4 inline-block" href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">
+            <a
+              className="mt-4 inline-block"
+              href={SUPPORT_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Project support ↗
             </a>
           </div>

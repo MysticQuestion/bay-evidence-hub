@@ -51,8 +51,8 @@ function AboutContactPage() {
             <div className="space-y-3 text-sm leading-relaxed text-foreground/85">
               <p>
                 Wilson is a UC Berkeley graduate in sociology and media whose work focuses on civic
-                accountability, housing instability, homelessness, displacement, public records,
-                and the gap between institutional claims and durable outcomes.
+                accountability, housing instability, homelessness, displacement, public records, and
+                the gap between institutional claims and durable outcomes.
               </p>
               <p>
                 The publication also draws on lived experience of housing instability in Oakland.
@@ -76,7 +76,8 @@ function AboutContactPage() {
             <p>
               Contributions made through project support links are used to support research,
               reporting, data work, publishing infrastructure, and related operating costs. Bay
-              Evidence does not represent those contributions as tax-deductible charitable donations.
+              Evidence does not represent those contributions as tax-deductible charitable
+              donations.
             </p>
           </div>
         </section>

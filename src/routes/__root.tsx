@@ -92,7 +92,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "The Bay Area observatory for housing instability, homelessness, displacement, public systems, research evidence, data quality, accountability, and primary documents.",
       },
-      { name: "author", content: "Bay Evidence · Citizens Transparency Institute" },
+      {
+        name: "author",
+        content: "Bay Evidence · Citizens Transparency Institute",
+      },
       { property: "og:title", content: "Bay Evidence" },
       {
         property: "og:description",
@@ -109,13 +112,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       {
         property: "og:image",
-        content:
-          "https://bayevidence.com/og-bay-evidence.svg",
+        content: "https://bayevidence.com/og-bay-evidence.svg",
       },
       {
         name: "twitter:image",
-        content:
-          "https://bayevidence.com/og-bay-evidence.svg",
+        content: "https://bayevidence.com/og-bay-evidence.svg",
       },
     ],
     links: [
@@ -123,7 +124,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: stonePaperCss },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "preconnect",
+        href: "https://fonts.gstatic.com",
+        crossOrigin: "anonymous",
+      },
       {
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
@@ -157,7 +162,9 @@ function RootShell({ children }: { children: ReactNode }) {
 }
 
 function SeoHeadSync() {
-  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const pathname = useRouterState({
+    select: (state) => state.location.pathname,
+  });
 
   useEffect(() => {
     syncSeoHead(pathname);
@@ -174,10 +181,10 @@ function RootComponent() {
       <SeoHeadSync />
       <div className="flex min-h-screen flex-col">
         <SiteHeader />
-        <BreakingDevelopments />
         <main className="flex-1">
           <Outlet />
         </main>
+        <BreakingDevelopments />
         <SiteFooter />
       </div>
     </QueryClientProvider>

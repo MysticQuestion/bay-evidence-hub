@@ -4,8 +4,7 @@ import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
 
 export const SITE_URL = "https://bayevidence.com";
-export const DEFAULT_OG_IMAGE =
-  `${SITE_URL}/og-bay-evidence.svg`;
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-bay-evidence.svg`;
 
 export type ChangeFrequency = "daily" | "weekly" | "monthly" | "yearly";
 

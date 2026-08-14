@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { PageHeader } from "@/components/editorial";
 import { EditorialImage } from "@/components/editorial-image";
@@ -35,6 +35,24 @@ function WatchListenPage() {
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
         <EditorialImage image={EDITORIAL_IMAGES.bay} ratio="wide" className="mb-10" />
+
+        <section className="mb-10 border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-5 py-6 md:grid md:grid-cols-[1fr_auto] md:items-center md:gap-8">
+          <div>
+            <div className="stone-section-kicker">Oakland focus</div>
+            <h2 className="mt-2 font-serif text-3xl">Oakland Housing Video Library</h2>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+              A curated guide to credible reporting, public forums, expert interpretation,
+              and community accounts—organized by the housing questions each source can
+              help explain.
+            </p>
+          </div>
+          <Link
+            to="/oakland-housing-video-library"
+            className="mt-5 inline-flex min-h-11 items-center border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground md:mt-0"
+          >
+            Open the Oakland library →
+          </Link>
+        </section>
 
         <section className="rule-bottom pb-6">
           <div className="grid gap-3 md:grid-cols-2">
