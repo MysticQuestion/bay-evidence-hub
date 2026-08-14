@@ -270,6 +270,16 @@ function GetHelpPage() {
                   </option>
                 ))}
               </select>
+              <button
+                type="button"
+                onClick={() => {
+                  setSelectedCounty("Alameda");
+                  setQuery("Oakland");
+                }}
+                className="mt-2 inline-flex min-h-11 w-full items-center justify-center border border-[var(--stone-ink)] px-3 py-2 text-sm font-semibold hover:bg-brick-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
+              >
+                Show Oakland resources
+              </button>
             </div>
 
             <div>
@@ -369,7 +379,7 @@ function GetHelpPage() {
             <div className="mt-8 border border-border p-4 text-xs text-muted-foreground">
               <div className="small-caps mb-2 text-brick">Data status</div>
               <p>
-                Records were re-verified against official provider sources on 2026-07-27.
+                Core records were verified on 2026-07-27; new Oakland records were verified on 2026-08-14.
                 Availability changes frequently — always confirm directly. Records marked{" "}
                 <span className="font-mono">NEEDS_UPDATE</span> require re-verification
                 before being relied upon.
