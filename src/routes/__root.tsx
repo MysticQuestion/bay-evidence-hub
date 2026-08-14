@@ -21,16 +21,13 @@ function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <div className="stone-section-kicker justify-center">
-          Archive notice
-        </div>
+        <div className="stone-section-kicker justify-center">Archive notice</div>
         <h1 className="mt-4 font-serif text-7xl text-foreground">404</h1>
         <h2 className="mt-4 font-serif text-2xl text-foreground">
           This record is not in the archive.
         </h2>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          The page may have moved, been corrected, or never existed at this
-          address.
+          The page may have moved, been corrected, or never existed at this address.
         </p>
         <div className="mt-6">
           <Link
@@ -60,8 +57,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
           This page did not load.
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          The evidence record is still protected. Try the route again or return
-          to the front page.
+          The evidence record is still protected. Try the route again or return to the front page.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <button
@@ -85,73 +81,71 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   );
 }
 
-export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
-  {
-    head: () => ({
-      meta: [
-        { charSet: "utf-8" },
-        { name: "viewport", content: "width=device-width, initial-scale=1" },
-        { title: "Bay Evidence" },
-        {
-          name: "description",
-          content:
-            "The Bay Area observatory for housing instability, homelessness, displacement, public systems, research evidence, data quality, accountability, and primary documents.",
-        },
-        {
-          name: "author",
-          content: "Bay Evidence · Citizens Transparency Institute",
-        },
-        { property: "og:title", content: "Bay Evidence" },
-        {
-          property: "og:description",
-          content:
-            "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
-        },
-        { property: "og:type", content: "website" },
-        { name: "twitter:card", content: "summary_large_image" },
-        { name: "twitter:title", content: "Bay Evidence" },
-        {
-          name: "twitter:description",
-          content:
-            "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
-        },
-        {
-          property: "og:image",
-          content: "https://bayevidence.com/og-bay-evidence.svg",
-        },
-        {
-          name: "twitter:image",
-          content: "https://bayevidence.com/og-bay-evidence.svg",
-        },
-      ],
-      links: [
-        { rel: "stylesheet", href: appCss },
-        { rel: "stylesheet", href: stonePaperCss },
-        { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
-        { rel: "preconnect", href: "https://fonts.googleapis.com" },
-        {
-          rel: "preconnect",
-          href: "https://fonts.gstatic.com",
-          crossOrigin: "anonymous",
-        },
-        {
-          rel: "stylesheet",
-          href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
-        },
-      ],
-      scripts: [
-        {
-          type: "application/ld+json",
-          children: JSON.stringify(ORGANIZATION_SCHEMA),
-        },
-      ],
-    }),
-    shellComponent: RootShell,
-    component: RootComponent,
-    notFoundComponent: NotFoundComponent,
-    errorComponent: ErrorComponent,
-  },
-);
+export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  head: () => ({
+    meta: [
+      { charSet: "utf-8" },
+      { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { title: "Bay Evidence" },
+      {
+        name: "description",
+        content:
+          "The Bay Area observatory for housing instability, homelessness, displacement, public systems, research evidence, data quality, accountability, and primary documents.",
+      },
+      {
+        name: "author",
+        content: "Bay Evidence · Citizens Transparency Institute",
+      },
+      { property: "og:title", content: "Bay Evidence" },
+      {
+        property: "og:description",
+        content:
+          "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Bay Evidence" },
+      {
+        name: "twitter:description",
+        content:
+          "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
+      },
+      {
+        property: "og:image",
+        content: "https://bayevidence.com/og-bay-evidence.svg",
+      },
+      {
+        name: "twitter:image",
+        content: "https://bayevidence.com/og-bay-evidence.svg",
+      },
+    ],
+    links: [
+      { rel: "stylesheet", href: appCss },
+      { rel: "stylesheet", href: stonePaperCss },
+      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      {
+        rel: "preconnect",
+        href: "https://fonts.gstatic.com",
+        crossOrigin: "anonymous",
+      },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+      },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify(ORGANIZATION_SCHEMA),
+      },
+    ],
+  }),
+  shellComponent: RootShell,
+  component: RootComponent,
+  notFoundComponent: NotFoundComponent,
+  errorComponent: ErrorComponent,
+});
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
