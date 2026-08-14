@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 
 import { GlobalSearch } from "@/components/global-search";
+import { SocialMonitor } from "@/components/social-monitor";
 
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
 
@@ -94,7 +95,7 @@ export function SiteFooter() {
   return (
     <footer className="prime-footer">
       <div className="mx-auto max-w-7xl px-6 py-12 text-sm">
-        <div className="grid gap-10 md:grid-cols-[1.2fr_.8fr_.8fr]">
+        <div className="grid gap-10 md:grid-cols-[1.2fr_.8fr_.8fr] xl:grid-cols-[1.2fr_.8fr_.8fr_1fr]">
           <div>
             <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
@@ -125,6 +126,8 @@ export function SiteFooter() {
               Project support ↗
             </a>
           </div>
+
+          <SocialMonitor />
         </div>
         <div className="prime-footer-muted mt-10 flex flex-wrap justify-between gap-3 border-t border-current pt-5 font-mono text-[10px] uppercase tracking-[.12em]">
           <span>© {new Date().getFullYear()} Bay Evidence</span>
