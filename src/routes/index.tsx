@@ -6,7 +6,7 @@ import {
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
-import { EditorialImage } from "@/components/editorial-image";
+import { EditorialImage } from "@/components/editorial-image";\nimport { HomeResearchCarousel } from "@/components/home-research-carousel";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -156,7 +156,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
+      <HomeResearchCarousel />\n\n      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
           <div>
             <div className="stone-section-kicker">Questions that matter</div>
