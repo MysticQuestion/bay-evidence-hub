@@ -30,9 +30,13 @@ export function SiteHeader() {
 
     const updateScroll = () => {
       setTight(window.scrollY > 40);
-      const available = document.documentElement.scrollHeight - window.innerHeight;
+      const available =
+        document.documentElement.scrollHeight - window.innerHeight;
       const progress = available > 0 ? (window.scrollY / available) * 100 : 0;
-      document.documentElement.style.setProperty("--reading-progress", `${progress}%`);
+      document.documentElement.style.setProperty(
+        "--reading-progress",
+        `${progress}%`,
+      );
     };
 
     updateScroll();
@@ -52,9 +56,18 @@ export function SiteHeader() {
       <div className="prime-progress" aria-hidden="true" />
       <header className={`prime-header ${tight ? "is-tight" : ""}`}>
         <div className="prime-masthead mx-auto max-w-7xl px-6">
-          <Link to="/" aria-label="Bay Evidence home" className="prime-wordmark">
-            <strong><i aria-hidden="true" />Bay Evidence</strong>
-            <small>Nine counties · Housing · Displacement · Public systems</small>
+          <Link
+            to="/"
+            aria-label="Bay Evidence home"
+            className="prime-wordmark"
+          >
+            <strong>
+              <i aria-hidden="true" />
+              Bay Evidence
+            </strong>
+            <small>
+              Nine counties · Housing · Displacement · Public systems
+            </small>
           </Link>
           <div className="prime-actions">
             <GlobalSearch />
@@ -96,18 +109,26 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-6 py-12 text-sm">
         <div className="grid gap-10 md:grid-cols-[1.2fr_.8fr_.8fr]">
           <div>
-            <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
+            <div className="font-serif text-3xl font-semibold">
+              Bay Evidence
+            </div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
-              Independent research and public information about housing, homelessness,
-              displacement, and public systems across the nine-county Bay Area.
+              Independent research and public information about housing,
+              homelessness, displacement, and public systems across the
+              nine-county Bay Area.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
               Eric-Michael Wilson II · Citizens Transparency Institute
             </p>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Publication</div>
-            <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Publication
+            </div>
+            <nav
+              className="prime-footer-muted mt-4 grid gap-2"
+              aria-label="Publication policies"
+            >
               <Link to="/about-contact">About & contact</Link>
               <Link to="/methodology">Methodology</Link>
               <Link to="/corrections">Corrections</Link>
@@ -116,12 +137,19 @@ export function SiteFooter() {
             </nav>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Coverage</div>
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Coverage
+            </div>
             <p className="prime-footer-muted mt-4 leading-relaxed">
-              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo ·
-              Santa Clara · Solano · Sonoma
+              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo
+              · Santa Clara · Solano · Sonoma
             </p>
-            <a className="mt-4 inline-block" href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">
+            <a
+              className="mt-4 inline-block"
+              href={SUPPORT_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Project support ↗
             </a>
           </div>
