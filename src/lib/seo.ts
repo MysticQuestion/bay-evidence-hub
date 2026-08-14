@@ -4,8 +4,7 @@ import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
 
 export const SITE_URL = "https://bayevidence.com";
-export const DEFAULT_OG_IMAGE =
-  `${SITE_URL}/og-bay-evidence.svg`;
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-bay-evidence.svg`;
 
 export type ChangeFrequency = "daily" | "weekly" | "monthly" | "yearly";
 
@@ -305,7 +304,8 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
   },
   {
     path: "/reports/california-at-edge-of-the-american-housing-crisis",
-    title: "California at the Edge of the American Housing Crisis · Bay Evidence",
+    title:
+      "California at the Edge of the American Housing Crisis · Bay Evidence",
     description:
       "A research report on California's housing affordability emergency, homelessness, displacement, institutional systems, and policy choices.",
     image: EDITORIAL_IMAGES.housing.src,
@@ -389,7 +389,9 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
   },
 ];
 
-const STATIC_ROUTE_BY_PATH = new Map(PUBLIC_STATIC_ROUTES.map((route) => [route.path, route]));
+const STATIC_ROUTE_BY_PATH = new Map(
+  PUBLIC_STATIC_ROUTES.map((route) => [route.path, route]),
+);
 const COUNTY_IMAGES = [
   EDITORIAL_IMAGES.region.src,
   EDITORIAL_IMAGES.bay.src,
@@ -452,7 +454,9 @@ export function getSeoForPath(pathname: string): PublicRouteSeo {
 
   const collectionMatch = path.match(/^\/collections\/([^/]+)$/);
   if (collectionMatch) {
-    const collection = RESEARCH_COLLECTIONS.find((item) => item.slug === collectionMatch[1]);
+    const collection = RESEARCH_COLLECTIONS.find(
+      (item) => item.slug === collectionMatch[1],
+    );
     if (collection) {
       return {
         path,
@@ -499,7 +503,11 @@ function escapeHtml(value: string): string {
     .replaceAll("'", "&#39;");
 }
 
-function stripMeta(html: string, attribute: "name" | "property", value: string): string {
+function stripMeta(
+  html: string,
+  attribute: "name" | "property",
+  value: string,
+): string {
   const escapedValue = value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const pattern = new RegExp(
     `<meta\\b(?=[^>]*\\b${attribute}=(?:"${escapedValue}"|'${escapedValue}'))[^>]*>\\s*`,
@@ -515,7 +523,10 @@ export function applySeoToHtml(html: string, pathname: string): string {
   const type = seo.type ?? "website";
 
   let output = html.replace(/<title\b[^>]*>[\s\S]*?<\/title>\s*/gi, "");
-  output = output.replace(/<link\b(?=[^>]*\brel=(?:"canonical"|'canonical'))[^>]*>\s*/gi, "");
+  output = output.replace(
+    /<link\b(?=[^>]*\brel=(?:"canonical"|'canonical'))[^>]*>\s*/gi,
+    "",
+  );
 
   for (const [attribute, value] of [
     ["name", "description"],
@@ -550,9 +561,15 @@ export function applySeoToHtml(html: string, pathname: string): string {
   return output.replace(/<\/head>/i, `${tags}\n</head>`);
 }
 
-function upsertMeta(attribute: "name" | "property", value: string, content: string) {
+function upsertMeta(
+  attribute: "name" | "property",
+  value: string,
+  content: string,
+) {
   const selector = `meta[${attribute}="${value}"]`;
-  const matches = Array.from(document.head.querySelectorAll<HTMLMetaElement>(selector));
+  const matches = Array.from(
+    document.head.querySelectorAll<HTMLMetaElement>(selector),
+  );
   const element = matches.shift() ?? document.createElement("meta");
   element.setAttribute(attribute, value);
   element.content = content;
@@ -581,7 +598,8 @@ export function syncSeoHead(pathname: string): void {
   const canonicalLinks = Array.from(
     document.head.querySelectorAll<HTMLLinkElement>('link[rel="canonical"]'),
   );
-  const canonicalLink = canonicalLinks.shift() ?? document.createElement("link");
+  const canonicalLink =
+    canonicalLinks.shift() ?? document.createElement("link");
   canonicalLink.rel = "canonical";
   canonicalLink.href = canonical;
   if (!canonicalLink.isConnected) document.head.appendChild(canonicalLink);
