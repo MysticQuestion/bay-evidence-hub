@@ -1,0 +1,23 @@
+name: APEX formatter preview
+
+on:
+  push:
+    branches:
+      - agent/bay-evidence-apex-foundation
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm install --legacy-peer-deps --no-audit --no-fund --silent
+      - name: Print formatted site chrome
+        run: npx prettier src/components/site-chrome.tsx
+      - name: Print formatted sitemap
+        run: npx prettier 'src/routes/sitemap[.]xml.ts'
