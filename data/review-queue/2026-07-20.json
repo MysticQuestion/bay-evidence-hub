@@ -1,0 +1,56 @@
+{
+  "retrievalDate": "2026-07-20",
+  "status": "REVIEW_QUEUE",
+  "items": [
+    {
+      "provisionalId": "BE-INTAKE-2026-07-20-BAY-ALBERTSONS-VACANT-GROCERY-001",
+      "title": "Vacant Bay Area grocery properties raise food-access, restrictive-covenant, and land-use questions",
+      "publisher": "SFGATE",
+      "author": "Not independently confirmed in this intake pass",
+      "url": "https://www.sfgate.com/food/article/albertsons-california-grocery-stores-22346899.php",
+      "publicationDate": "2026-07-20",
+      "retrievalDate": "2026-07-20",
+      "geography": [
+        "Bay Area",
+        "Larkspur",
+        "Marin County",
+        "Oakland",
+        "Alameda County"
+      ],
+      "topicTags": [
+        "food access",
+        "commercial vacancy",
+        "restrictive covenants",
+        "grocery retail",
+        "land use",
+        "community development"
+      ],
+      "systemTags": [
+        "local government",
+        "planning",
+        "real estate",
+        "public health",
+        "economic development"
+      ],
+      "sourceClass": "Reputable local journalism requiring property, covenant, planning, and legislative corroboration",
+      "evidenceTier": "TIER_2_JOURNALISM",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "UNREVIEWED_PRIMARY_RECORDS_REQUIRED",
+      "reviewPriority": "HIGH",
+      "summary": "Reporting published July 20 describes Bay Area grocery properties kept vacant for extended periods and alleges that restrictive covenants or redevelopment strategies may impede replacement grocers, with potential consequences for food access and neighborhood affordability. The report identifies a former Lucky property in Larkspur and connects the issue to broader Bay Area disputes, including Oakland redevelopment and proposed vacancy-policy responses.",
+      "methodologicalLimitations": "The article is a journalism source, not a complete property or competition-law record. Claims about intentional competitive exclusion, covenant scope, vacancy duration, ownership control, and food-access effects require parcel-level deeds, lease restrictions, planning files, market analyses, correspondence, and demographic or travel-distance data. A vacant store does not by itself establish a food desert or unlawful anticompetitive conduct.",
+      "suggestedRelatedRecords": [
+        "Recorded deeds, easements, and restrictive covenants for identified grocery parcels",
+        "County assessor ownership and transfer records",
+        "Local planning applications, redevelopment proposals, and environmental review files",
+        "Correspondence between property owners, prospective grocers, and city officials",
+        "Vacancy-tax or grocery-preservation ordinance drafts and staff reports",
+        "USDA food-access research atlas data and local public-health food-access measures",
+        "Competition-law complaints, litigation, or attorney-general correspondence",
+        "Oakland planning records concerning the Rockridge Trader Joe's redevelopment proposal"
+      ],
+      "verificationNotes": "Treat allegations of deliberate market exclusion as claims pending documentary corroboration. No social-media post is used as authoritative evidence in this record.",
+      "verificationStatus": "NOT_VERIFIED"
+    }
+  ]
+}

@@ -1,71 +1,52 @@
-# Plan: Civic Editorial Modernism + Evidence/Freshness Architecture
+# Pre-Launch Audit — Bay Evidence
 
-Permission-test plan — no code changes made. Scoped against the current tree (`src/styles.css`, `src/lib/sources.ts`, `src/components/{source-card,cite,editorial}.tsx`, `DATA_GOVERNANCE.md`, `data/source-registry.json`, all `src/routes/*`).
+## Current status (good news first)
 
-## Assumptions
-- "Civic Editorial Modernism" = the aesthetic already latent in the project (serif display, hairline rules, brick/slate palette, small-caps eyebrows, catalog cards). Goal is to codify it as a *constitution* and apply it consistently, not to redesign.
-- "Evidence/freshness architecture" = operationalizing `DATA_GOVERNANCE.md` sections 1–4 (provenance, freshness state, quality state, tier) as first-class typed fields surfaced on every metric and source card.
-- No backend migration in this pass — everything stays typed TS modules, shaped so a later Supabase move is a lift-and-shift.
+- Already published at `https://bay-evidence-hub.lovable.app`, visibility **public**.
+- **Security scan**: 0 findings (Supabase, connectors, MCP, supply chain).
+- **Dependencies**: 0 high/critical vulnerabilities.
+- **No placeholder content** left in `src/routes/index.tsx`.
+- 46 of 52 routes have per-route `<title>`.
+- Custom favicon present, root `og:image` set, Twitter card configured.
 
-## Part A — Design constitution
+## Blockers / must-fix before public launch
 
-1. **Author `DESIGN_CONSTITUTION.md`** at repo root. One page: principles (evidence over ornament, hairline rules over shadows, serif for claims / sans for chrome / mono for provenance), palette rules (brick = accent only, slate-blue = secondary data, no gradients, no purple), typography scale, spacing rhythm, motion budget (≤150ms, no parallax), accessibility floor (WCAG 2.2 AA, visible focus rings on brick).
-2. **Harden `src/styles.css` tokens** — add semantic aliases the constitution names: `--evidence-tier-a/b/c/d/e`, `--freshness-current/due/overdue/superseded`, `--quality-verified/partial/contested/incomplete`. Register them in `@theme inline` so Tailwind classes (`bg-freshness-overdue`, `text-tier-a`) resolve. Extend `.dark` with the same set.
-3. **Add editorial utilities** to `styles.css`: `@utility eyebrow`, `@utility byline`, `@utility provenance-line` (mono, 11px), `@utility metric-figure` (serif, tabular-nums), `@utility rule-both`. Keep existing `catalog-card` / `small-caps`.
-4. **Component primitives** in `src/components/editorial.tsx` (extend existing): `Figure`, `Byline`, `Dateline`, `PullQuote`, `DataCallout`. All consume tokens; none accept raw color props.
-5. **Lint rail** — add an eslint rule (or a lightweight `scripts/check-design-tokens.mjs` in CI) that flags hardcoded color utilities (`text-white`, `bg-black`, `bg-[#…]`, `text-red-500`, etc.) in `src/**/*.tsx`.
+1. **No `public/robots.txt`** — crawlers get a 404 and may deprioritize the site. Add a permissive robots that points at the sitemap.
+2. **No sitemap** — nothing at `/sitemap.xml`. Create a TanStack server route `src/routes/sitemap[.]xml.ts` that enumerates every public page (static routes + dynamic county, program, collection, and report slugs from their loaders).
+3. **6 routes missing any `head()` metadata** — inherit the root title/description, which is bad for share previews and search:
+   - `dashboards.tsx`, `organizations.tsx`, `people.tsx`, `properties.tsx`, `providers.tsx`, `sources.tsx`
+   Add page-specific `title`, `description`, `og:title`, `og:description`.
+4. **Only 2 routes set `og:url`, 0 routes set `canonical`** — social shares and search will attribute deep-linked pages to the homepage. Add `<link rel="canonical">` (leaf routes only) and matching `og:url` to every public route.
 
-## Part B — Evidence & freshness architecture
+## Recommended before launch
 
-1. **Extend `src/lib/sources.ts` `Source` type** with the governance fields (all optional at first, required on new records):
-   - `referencePeriod: { start: string; end: string }`
-   - `publishedAt: string` (ISO)
-   - `retrievedAt: string`
-   - `lastReviewedAt: string`
-   - `expectedCadence: 'daily'|'weekly'|'monthly'|'quarterly'|'annual'|'event-driven'|'irregular'`
-   - `freshness: 'CURRENT'|'DUE_SOON'|'OVERDUE'|'SUPERSEDED'|'HISTORICAL'|'UNKNOWN_CADENCE'`
-   - `quality: 'VERIFIED'|'PARTIALLY_SUBSTANTIATED'|'CONTESTED'|'INCOMPLETE'|'RETRACTED'|'PENDING_REVIEW'`
-   - `methodologyNote?: string`, `limitations?: string`, `supersedes?: string[]`, `supersededBy?: string`
-2. **New `src/lib/evidence/freshness.ts`** — pure functions: `computeFreshness(publishedAt, cadence, now)`, `freshnessRatio(...)`, `isStale(source)`. Deterministic; unit-testable.
-3. **New `src/lib/evidence/registry.ts`** — typed loader that reads `data/source-registry.json` (already exists) and joins by `sourceId` to `Source` records, so registry + records share one truth.
-4. **UI surfaces**:
-   - `SourceCard` gains a provenance strip (Tier badge · Freshness pill · Quality pill · "Reviewed {date}") using new tokens. Existing `LinkStatusChip` stays but moves next to Freshness.
-   - New `<EvidenceBadge tier freshness quality />` primitive in `src/components/evidence-badge.tsx`, reused by `SourceCard`, featured-investigations cards, and any homepage stat tile.
-   - New `<ProvenanceFooter source={...} />` for detail contexts (sources page rows, program pages) exposing the 12 public-trust fields from governance §12.
-5. **Cite integration** — `Cite`/`SourcesList` in `src/components/cite.tsx` render inline Freshness/Quality dots so a `[1]` visibly flags OVERDUE or CONTESTED.
-6. **Homepage & routes** — thread `EvidenceBadge` into: `index.tsx` featured investigations, `counts.tsx` PIT metrics, `spending.tsx` figures, `oak-311.tsx` live tile, `journalism.tsx` / `watch-listen.tsx` cards. Purely additive rendering — no data shape breaks.
+5. **Route descriptions** — most routes with `head()` set only `title`; add a per-route `description` (SEO snippet) and matching `og:description` for share cards.
+6. **Leaf `og:image`** — the root `og:image` currently overrides every share. For hero pages (index, marquee reports like `reports.2026-pit-demographic-divergence`, `reports.california-at-edge-of-the-american-housing-crisis`, county pages), set a leaf-specific `og:image` so social previews match the page.
+7. **JSON-LD** — add `Organization` schema in `__root.tsx` (Citizens Transparency Institute) and `Article` schema on the two published reports for richer Google surfacing.
+8. **Accessibility sweep** — run an a11y pass on the header/footer nav and forms (Contribute, Get Help) for alt text, aria-labels on icon-only controls, focus-visible states, and heading order. No known blockers but not yet audited.
+9. **404 route sanity** — verify the custom `NotFoundComponent` renders for unknown deep links on the published site (occasional regression when `notFoundComponent` isn't set on leaf routes with loaders).
 
-## Part C — CI & governance loop
-1. Extend `scripts/check-source-freshness.mjs` to also compute freshness state for every record (not just registry entries) and write per-record status into `reports/source-freshness.json`.
-2. Add `scripts/validate-evidence-schema.mjs` (new): fails CI if a `Source` record is missing the new required governance fields *after* a grace flag date.
-3. Wire into `.github/workflows/data-integrity.yml`.
+## Nice-to-have (not blocking)
 
-## Non-goals (this pass)
-- No Supabase migration.
-- No visual redesign of existing routes beyond token/badge additions.
-- No new content or new curated records.
-- No changes to `oak311` live-data pipeline.
+10. **SEO scan** — trigger a fresh `seo_chat` scan after fixes to catch anything else.
+11. **Analytics** — no analytics/telemetry snippet detected. Decide whether to add before launch.
+12. **Legal footer** — no Privacy, Terms, or Contact route linked from the footer. Consider adding a lightweight `/privacy` and `/about-contact` given the site publishes research and accepts community submissions.
+13. **Hide "Edit with Lovable" badge** if on a paid plan and you want a clean public presentation.
 
-## Files touched (preview)
+## Technical notes
 
-```text
-new   DESIGN_CONSTITUTION.md
-new   src/lib/evidence/freshness.ts
-new   src/lib/evidence/registry.ts
-new   src/components/evidence-badge.tsx
-new   src/components/provenance-footer.tsx
-new   scripts/validate-evidence-schema.mjs
-edit  src/styles.css                        (tokens + utilities)
-edit  src/lib/sources.ts                    (Source type extension)
-edit  src/components/source-card.tsx        (provenance strip)
-edit  src/components/editorial.tsx          (new primitives)
-edit  src/components/cite.tsx               (inline freshness/quality)
-edit  src/routes/{index,counts,spending,sources,oak-311,journalism,watch-listen}.tsx
-edit  scripts/check-source-freshness.mjs
-edit  .github/workflows/data-integrity.yml
-```
+- Sitemap should read `FileRoutesByTo` implicitly (i.e. list static paths by hand + fetch dynamic slugs from the same sources the `$slug` loaders use: counties, programs, collections, reports).
+- Canonical/`og:url` base: `https://bay-evidence-hub.lovable.app`.
+- Do NOT put canonical in `__root.tsx` (TanStack concatenates `links` — duplicates).
+- Robots: `User-agent: *` / `Allow: /` / `Sitemap: https://bay-evidence-hub.lovable.app/sitemap.xml`.
 
-## Open questions
-1. Should the new governance fields be **required immediately** (breaking build until every existing `Source` is backfilled) or **optional with a CI warning + hard-fail date**? Recommend the latter.
-2. Freshness/Quality pills on **every** card, or only on detail views and sources page (keeping catalog cards quieter)? Recommend everywhere, muted styling.
-3. Do you want the design constitution as a Markdown doc only, or also surfaced as a `/about/design` route on the site?
+## Suggested execution order once approved
+
+1. Add `robots.txt` + sitemap server route.
+2. Add `head()` to the 6 missing routes.
+3. Backfill `description`, `og:url`, `canonical` across all public routes.
+4. Leaf `og:image` on hero pages + JSON-LD.
+5. A11y sweep + fixes.
+6. Re-run SEO scan and security scan; then re-publish.
+
+Reply with which items you want in the launch pass — I'd recommend items **1–4 minimum** before flipping the "go public" switch in your head, plus **5** if you want it truly polished.

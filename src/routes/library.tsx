@@ -2,10 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { PageHeader } from "@/components/editorial";
 import {
-  CORPUS_RECORDS,
-  CORPUS_RECORD_COUNT,
-  corpusIntegrity,
-  type CorpusAuditStatus,
+  PUBLIC_CORPUS_RECORDS,
+  PUBLIC_CORPUS_RECORD_COUNT,
   type CorpusTier,
 } from "@/lib/corpus-ledger";
 
@@ -14,122 +12,167 @@ export const Route = createFileRoute("/library")({
   component: LibraryPage,
 });
 
+const TIER_LABELS: Record<CorpusTier, string> = {
+  A: "Primary records",
+  B: "Peer-reviewed empirical",
+  C: "Institutional research",
+  D: "Accountability journalism",
+  E: "Documentary / first-person",
+};
+
 function LibraryPage() {
   const [q, setQ] = useState("");
-  const [tier, setTier] = useState("");
   const [year, setYear] = useState("");
-  const [status, setStatus] = useState("");
-  const integrity = corpusIntegrity();
+  const [tier, setTier] = useState<CorpusTier | "">("");
 
   const years = useMemo(
-    () => [...new Set(CORPUS_RECORDS.map((r) => r.year))].sort((a, b) => b - a),
+    () => [...new Set(PUBLIC_CORPUS_RECORDS.map((record) => record.year))].sort((a, b) => b - a),
     [],
   );
 
   const filtered = useMemo(() => {
     const needle = q.toLowerCase().trim();
-    return CORPUS_RECORDS.filter((r) => {
-      if (tier && r.tier !== tier) return false;
-      if (year && String(r.year) !== year) return false;
-      if (status && r.auditStatus !== status) return false;
-      if (needle && !`${r.title} ${r.publisher} ${r.jurisdiction}`.toLowerCase().includes(needle)) return false;
+    return PUBLIC_CORPUS_RECORDS.filter((record) => {
+      if (year && String(record.year) !== year) return false;
+      if (tier && record.tier !== tier) return false;
+      if (
+        needle &&
+        !`${record.title} ${record.publisher} ${record.jurisdiction}`
+          .toLowerCase()
+          .includes(needle)
+      )
+        return false;
       return true;
     });
-  }, [q, tier, year, status]);
+  }, [q, year, tier]);
 
   return (
     <>
       <PageHeader
         eyebrow="Evidence Library"
-        title="The audited historical corpus"
-        lede="127 source-level records covering primary data, audits, scholarship, policy analysis, journalism, documentary, video, and audio across the Bay Area homelessness record, 2016 through July 7, 2026."
+        title="Research, records, and reporting"
+        lede="Search public data, audits, scholarship, policy research, journalism, documentary work, and official records on homelessness and housing insecurity across the Bay Area."
       />
       <main className="mx-auto max-w-7xl px-6 py-10">
-        <div className="rule-bottom mb-8 grid gap-4 pb-6 sm:grid-cols-3">
-          <Metric label="Historical records" value={String(CORPUS_RECORD_COUNT)} />
-          <Metric label="Unique IDs" value={String(integrity.uniqueCount)} />
-          <Metric label="Integrity gate" value={integrity.valid ? "Passed" : "Failed"} />
-        </div>
-
         <section className="rule-bottom mb-6 pb-6" aria-label="Library filters">
-          <label className="block">
-            <span className="small-caps text-xs text-brick">Search</span>
-            <input
-              type="search"
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              placeholder="Title, publisher, or jurisdiction"
-              className="mt-2 w-full rounded-sm border border-border bg-background px-3 py-2 focus:border-brick focus:outline-none"
-            />
-          </label>
-          <div className="mt-4 grid gap-3 sm:grid-cols-3">
-            <Select label="Tier" value={tier} onChange={setTier} options={["", "A", "B", "C", "D", "E"]} />
-            <Select label="Year" value={year} onChange={setYear} options={["", ...years.map(String)]} />
+          <div className="grid gap-3 md:grid-cols-[1fr_12rem_15rem]">
+            <label className="block">
+              <span className="small-caps text-xs text-brick">Search</span>
+              <input
+                type="search"
+                value={q}
+                onChange={(event) => setQ(event.target.value)}
+                placeholder="Search by title, publisher, place, or subject"
+                className="mt-2 w-full rounded-sm border border-border bg-background px-3 py-2 focus:border-brick focus:outline-none"
+              />
+            </label>
             <Select
-              label="Audit status"
-              value={status}
-              onChange={setStatus}
-              options={["", "live", "platform-unverified", "fetch-limited", "moved-or-unconfirmed"]}
+              label="Year"
+              value={year}
+              onChange={setYear}
+              options={["", ...years.map(String)]}
+              allLabel="All years"
             />
+            <label className="block text-xs">
+              <span className="small-caps text-muted-foreground">Evidence tier</span>
+              <select
+                value={tier}
+                onChange={(event) => setTier(event.target.value as CorpusTier | "")}
+                className="mt-2 w-full rounded-sm border border-border bg-background px-2 py-2 text-sm focus:border-brick focus:outline-none"
+              >
+                <option value="">All tiers</option>
+                {(Object.keys(TIER_LABELS) as CorpusTier[]).map((value) => (
+                  <option key={value} value={value}>
+                    Tier {value} · {TIER_LABELS[value]}
+                  </option>
+                ))}
+              </select>
+            </label>
           </div>
-          <div className="mt-4 text-xs text-muted-foreground">
-            <span className="font-mono text-foreground">{filtered.length}</span> of {CORPUS_RECORD_COUNT} records
+          <div className="mt-4 text-xs leading-relaxed text-muted-foreground">
+            Showing <span className="font-mono text-foreground">{filtered.length}</span> of{" "}
+            {PUBLIC_CORPUS_RECORD_COUNT} public records whose current link-ledger state is{" "}
+            <span className="font-mono text-foreground">live</span>. Link status is displayed per
+            record and is not a claim that the underlying publication is methodologically valid for
+            every use.
           </div>
         </section>
 
-        <div className="overflow-x-auto">
-          <table className="w-full min-w-[840px] border-collapse text-left text-sm">
-            <thead>
-              <tr className="rule-bottom text-xs text-muted-foreground">
-                <th className="py-3 pr-4">ID</th>
-                <th className="py-3 pr-4">Source</th>
-                <th className="py-3 pr-4">Publisher</th>
-                <th className="py-3 pr-4">Year</th>
-                <th className="py-3 pr-4">Tier</th>
-                <th className="py-3 pr-4">Jurisdiction</th>
-                <th className="py-3">Audit status</th>
-              </tr>
-            </thead>
-            <tbody>
-              {filtered.map((r) => (
-                <tr key={r.legacyId} className="border-b border-border align-top">
-                  <td className="py-4 pr-4 font-mono text-xs text-muted-foreground">{r.legacyId}</td>
-                  <td className="max-w-lg py-4 pr-4">
-                    <a href={r.url} target="_blank" rel="noopener noreferrer" className="font-serif text-base text-foreground hover:text-brick hover:underline">
-                      {r.title} ↗
-                    </a>
-                  </td>
-                  <td className="py-4 pr-4 text-muted-foreground">{r.publisher}</td>
-                  <td className="py-4 pr-4 font-mono text-xs">{r.year}</td>
-                  <td className="py-4 pr-4 font-mono text-xs">◆ {r.tier}</td>
-                  <td className="py-4 pr-4 text-muted-foreground">{r.jurisdiction}</td>
-                  <td className="py-4"><Status value={r.auditStatus} /></td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <div className="divide-y divide-border border-y border-border">
+          {filtered.map((record) => (
+            <article
+              key={record.legacyId}
+              className="grid gap-4 py-6 lg:grid-cols-[4rem_1fr_13rem_7rem_13rem] lg:items-start"
+            >
+              <div className="font-mono text-[10px] text-muted-foreground">
+                #{String(record.legacyId).padStart(3, "0")}
+              </div>
+              <div>
+                <a
+                  href={record.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-serif text-xl leading-snug text-foreground hover:text-brick hover:underline"
+                >
+                  {record.title} ↗
+                </a>
+                <div className="mt-2 flex flex-wrap gap-2 font-mono text-[9px] uppercase tracking-wide">
+                  <span className="border border-brick px-1.5 py-0.5 text-brick">
+                    Tier {record.tier}
+                  </span>
+                  <span className="border border-border px-1.5 py-0.5 text-muted-foreground">
+                    {TIER_LABELS[record.tier]}
+                  </span>
+                  <span className="border border-border px-1.5 py-0.5 text-muted-foreground">
+                    Link: {record.auditStatus}
+                  </span>
+                </div>
+              </div>
+              <div className="text-sm text-muted-foreground">{record.publisher}</div>
+              <div className="font-mono text-xs text-muted-foreground">{record.year}</div>
+              <div className="text-sm text-muted-foreground">{record.jurisdiction}</div>
+            </article>
+          ))}
         </div>
+
+        <section className="mt-8 border-l-4 border-brick pl-5 text-sm leading-relaxed text-muted-foreground">
+          <strong className="text-foreground">Metadata expansion in progress.</strong> The current
+          public ledger does not yet model author, DOI, archive mirror, retrieval date, paywall state,
+          or a source-type field independent of evidence tier. Bay Evidence will add those fields from
+          verified bibliographic records rather than infer or fabricate missing metadata.
+        </section>
       </main>
     </>
   );
 }
 
-function Metric({ label, value }: { label: string; value: string }) {
-  return <div><div className="small-caps text-xs text-muted-foreground">{label}</div><div className="metric-figure mt-1 text-3xl">{value}</div></div>;
-}
-
-function Select({ label, value, onChange, options }: { label: string; value: string; onChange: (value: string) => void; options: string[] }) {
+function Select({
+  label,
+  value,
+  onChange,
+  options,
+  allLabel,
+}: {
+  label: string;
+  value: string;
+  onChange: (value: string) => void;
+  options: string[];
+  allLabel: string;
+}) {
   return (
     <label className="block text-xs">
       <span className="small-caps text-muted-foreground">{label}</span>
-      <select value={value} onChange={(e) => onChange(e.target.value)} className="mt-1 w-full rounded-sm border border-border bg-background px-2 py-2 text-sm focus:border-brick focus:outline-none">
-        {options.map((option) => <option key={option || "all"} value={option}>{option || "All"}</option>)}
+      <select
+        value={value}
+        onChange={(event) => onChange(event.target.value)}
+        className="mt-2 w-full rounded-sm border border-border bg-background px-2 py-2 text-sm focus:border-brick focus:outline-none"
+      >
+        {options.map((option) => (
+          <option key={option || "all"} value={option}>
+            {option || allLabel}
+          </option>
+        ))}
       </select>
     </label>
   );
-}
-
-function Status({ value }: { value: CorpusAuditStatus }) {
-  const glyph = value === "live" ? "●" : value === "moved-or-unconfirmed" ? "?" : "◐";
-  return <span className="inline-flex items-center gap-1 rounded-sm border border-border bg-muted/40 px-2 py-1 font-mono text-[10px] text-muted-foreground"><span aria-hidden="true">{glyph}</span>{value}</span>;
 }

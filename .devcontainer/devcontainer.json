@@ -1,6 +1,7 @@
 {
   "name": "Bay Evidence Hub",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:1-24-bookworm",
+<<<<<<< HEAD
   "features": {
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
@@ -13,13 +14,33 @@
   },
   "postCreateCommand": "npm install --legacy-peer-deps --no-audit --no-fund",
   "postAttachCommand": "printf '\nBay Evidence Codespace ready. Start with: npm run dev -- --host 0.0.0.0\nValidation: npm run corpus:validate && npm run build && npx tsc --noEmit\n\n'",
+=======
+
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "Bay Evidence dev server",
+      "onAutoForward": "notify"
+    }
+  },
+
+  "postCreateCommand": "npm install --legacy-peer-deps --no-audit --no-fund",
+
+>>>>>>> origin/main
   "customizations": {
     "vscode": {
       "extensions": [
         "dbaeumer.vscode-eslint",
         "esbenp.prettier-vscode",
         "bradlc.vscode-tailwindcss",
+<<<<<<< HEAD
         "eamodio.gitlens",
+=======
+>>>>>>> origin/main
         "ms-vscode.vscode-typescript-next",
         "ms-vsliveshare.vsliveshare"
       ],
@@ -29,6 +50,7 @@
         "editor.codeActionsOnSave": {
           "source.fixAll.eslint": "explicit"
         },
+<<<<<<< HEAD
         "typescript.tsdk": "node_modules/typescript/lib",
         "typescript.preferences.importModuleSpecifier": "non-relative",
         "tailwindCSS.experimental.classRegex": [
@@ -40,12 +62,29 @@
           "**/.git": true,
           ".output": true,
           ".vinxi": true
+=======
+        "typescript.preferences.importModuleSpecifier": "non-relative",
+        "tailwindCSS.experimental.classRegex": [
+          ["clsx\\(([^)]*)\\)", "(?:'|\"|`)([^']*)(?:'|\"|`)"],
+          ["cn\\(([^)]*)\\)", "(?:'|\"|`)([^']*)(?:'|\"|`)"]
+        ],
+        "files.exclude": {
+          "**/node_modules": true,
+          "**/.git": true
+>>>>>>> origin/main
         }
       }
     }
   },
+<<<<<<< HEAD
   "remoteEnv": {
     "NODE_ENV": "development"
   },
   "remoteUser": "node"
+=======
+
+  "remoteEnv": {
+    "NODE_ENV": "development"
+  }
+>>>>>>> origin/main
 }

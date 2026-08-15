@@ -1,0 +1,33 @@
+{
+  "retrievalDate": "2026-07-12",
+  "status": "UNREVIEWED",
+  "promotionRule": "Do not promote any item in this file to VERIFIED without source review and corroboration where noted.",
+  "items": [
+    {
+      "provisionalId": "BE-INTAKE-2026-07-12-AHS-BUDGET-001",
+      "title": "Alameda County budget intervention averts Alameda Health System layoffs",
+      "publisher": "San Francisco Chronicle",
+      "author": "Not captured in automated intake",
+      "url": "https://www.sfchronicle.com/health/article/alameda-health-layoffs-averted-22338195.php",
+      "publicationDate": "2026-07-10",
+      "retrievalDate": "2026-07-12",
+      "geography": ["Alameda County", "Oakland", "East Bay"],
+      "topicTags": ["safety-net health care", "behavioral health", "county budget", "Medicaid", "public-sector layoffs"],
+      "systemTags": ["Alameda Health System", "Alameda County Board of Supervisors", "behavioral-health services", "county finance"],
+      "sourceClass": "LOCAL_HEALTH_AND_BUDGET_JOURNALISM",
+      "evidenceTier": "TIER_2_JOURNALISM_WITH_PRIMARY_RECORD_TARGETS",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "CORROBORATION_REQUIRED",
+      "summary": "Reporting states that Alameda County added $19.3 million for Alameda Health System in the 2026–27 county budget, after which the system canceled 92 planned layoffs and extended a behavioral-health program that had been scheduled to close. The reported continuation currently runs through October 31, creating a defined follow-up date.",
+      "methodologicalLimitations": "The item is based on journalism and does not by itself establish the final adopted line-item structure, program-level service effects, staffing changes produced through attrition, or the long-term fiscal gap. County budget schedules, board files, Alameda Health System board materials, labor notices, and program metrics should control.",
+      "suggestedRelatedRecords": [
+        "Alameda County FY 2026–27 adopted budget schedules and amendments concerning Alameda Health System",
+        "Board of Supervisors agenda files, staff reports, and vote records for the $19.3 million allocation",
+        "Alameda Health System board packets, financial reports, layoff notices, and revised staffing plans",
+        "Behavioral-health program census, staffing, closure, and extension records through and after October 31, 2026",
+        "Federal Medicaid revenue assumptions and California Medi-Cal reimbursement changes affecting Alameda Health System"
+      ],
+      "reviewPriority": "HIGH"
+    }
+  ]
+}

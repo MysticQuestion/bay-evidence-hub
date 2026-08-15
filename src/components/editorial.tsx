@@ -1,16 +1,6 @@
 import type { ReactNode } from "react";
 
-export function PageHeader({
-  eyebrow,
-  title,
-  lede,
-  children,
-}: {
-  eyebrow?: string;
-  title: string;
-  lede?: string;
-  children?: ReactNode;
-}) {
+export function PageHeader({ eyebrow, title, lede, children }: { eyebrow?: string; title: string; lede?: string; children?: ReactNode }) {
   return (
     <header className="stone-page-header">
       <div className="stone-page-header-inner mx-auto max-w-7xl px-6">
@@ -27,13 +17,7 @@ export function PageHeader({
   );
 }
 
-export function MethodCallout({
-  title = "Method note",
-  children,
-}: {
-  title?: string;
-  children: ReactNode;
-}) {
+export function MethodCallout({ title = "Method note", children }: { title?: string; children: ReactNode }) {
   return (
     <aside className="my-8 border-y border-border bg-[var(--stone-olive-soft)] px-5 py-5 text-sm text-foreground/90">
       <div className="stone-category-label mb-2">{title}</div>
@@ -42,15 +26,7 @@ export function MethodCallout({
   );
 }
 
-export function SectionHeading({
-  eyebrow,
-  title,
-  action,
-}: {
-  eyebrow?: string;
-  title: string;
-  action?: ReactNode;
-}) {
+export function SectionHeading({ eyebrow, title, action }: { eyebrow?: string; title: string; action?: ReactNode }) {
   return (
     <div className="mb-6 flex flex-wrap items-end justify-between gap-4 border-t-2 border-[var(--stone-ink)] pt-4">
       <div>
@@ -62,13 +38,7 @@ export function SectionHeading({
   );
 }
 
-export function Byline({
-  authors,
-  role,
-}: {
-  authors: string[];
-  role?: string;
-}) {
+export function Byline({ authors, role }: { authors: string[]; role?: string }) {
   return (
     <div className="stone-dateline">
       <span className="stone-category-label">By</span>{" "}
@@ -78,13 +48,7 @@ export function Byline({
   );
 }
 
-export function Dateline({
-  place,
-  date,
-}: {
-  place?: string;
-  date: string;
-}) {
+export function Dateline({ place, date }: { place?: string; date: string }) {
   return (
     <div className="stone-dateline">
       {place && <span className="uppercase tracking-wider text-foreground">{place}</span>}
@@ -94,13 +58,7 @@ export function Dateline({
   );
 }
 
-export function PullQuote({
-  children,
-  cite,
-}: {
-  children: ReactNode;
-  cite?: string;
-}) {
+export function PullQuote({ children, cite }: { children: ReactNode; cite?: string }) {
   return (
     <blockquote className="my-10 border-y-2 border-[var(--stone-ink)] py-6 font-serif text-2xl leading-snug text-foreground md:text-3xl">
       {children}
@@ -109,17 +67,7 @@ export function PullQuote({
   );
 }
 
-export function DataCallout({
-  label,
-  value,
-  sub,
-  children,
-}: {
-  label: string;
-  value: string;
-  sub?: string;
-  children?: ReactNode;
-}) {
+export function DataCallout({ label, value, sub, children }: { label: string; value: string; sub?: string; children?: ReactNode }) {
   return (
     <aside className="border-t-2 border-[var(--stone-ink)] bg-transparent py-4">
       <div className="stone-category-label">{label}</div>
@@ -130,15 +78,7 @@ export function DataCallout({
   );
 }
 
-export function Figure({
-  caption,
-  credit,
-  children,
-}: {
-  caption?: string;
-  credit?: string;
-  children: ReactNode;
-}) {
+export function Figure({ caption, credit, children }: { caption?: string; credit?: string; children: ReactNode }) {
   return (
     <figure className="my-8">
       <div className="border-y-2 border-[var(--stone-ink)] py-4">{children}</div>

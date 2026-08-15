@@ -1,0 +1,36 @@
+{
+  "retrievalDate": "2026-07-17",
+  "status": "UNREVIEWED",
+  "promotionRule": "Do not promote any item in this file to VERIFIED without source review and corroboration where noted.",
+  "items": [
+    {
+      "provisionalId": "BE-INTAKE-2026-07-17-SM-HALF-MOON-BAY-HOUSING-ELEMENT-001",
+      "title": "California files housing-element enforcement action against Half Moon Bay",
+      "publisher": "California Department of Justice; California Department of Housing and Community Development",
+      "author": "Office of the California Attorney General and HCD",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-newsom-administration-take-legal-action-against-local",
+      "publicationDate": "2026-07-16",
+      "retrievalDate": "2026-07-17",
+      "geography": ["Half Moon Bay", "San Mateo County", "Bay Area", "California"],
+      "topicTags": ["housing element", "housing supply", "affordable housing", "land-use enforcement", "builder's remedy", "civil penalties"],
+      "systemTags": ["California Department of Justice", "California Department of Housing and Community Development", "Half Moon Bay", "San Mateo County Superior Court", "Regional Housing Needs Allocation"],
+      "sourceClass": "AUTHORITATIVE_GOVERNMENT_LEGAL_AND_ADMINISTRATIVE_RECORD",
+      "evidenceTier": "TIER_1_PRIMARY_GOVERNMENT_ACTION",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "PRIMARY_SOURCE_REVIEW_REQUIRED",
+      "summary": "California's Attorney General and Department of Housing and Community Development announced that they filed a writ petition in San Mateo County Superior Court against Half Moon Bay for continued noncompliance with the sixth-cycle Housing Element Law. The agencies state that Half Moon Bay is at least two and a half years past its compliance deadline and received notices, a written-response period, and two rounds of meetings before referral for enforcement. Potential consequences include court-ordered compliance, civil penalties directed to affordable housing, and continued exposure to the builder's remedy.",
+      "methodologicalLimitations": "The announcement is an authoritative statement that an enforcement action was filed, but it presents the state's allegations and procedural account. The filed petition, exhibits, docket, Half Moon Bay's response, current housing-element drafts, HCD review letters, RHNA site inventory, and any pending builder's-remedy applications must be reviewed before drawing conclusions about specific zoning capacity, feasibility, bad faith, or likely housing production. Housing-element compliance is a planning measure and does not itself establish that units will be permitted, financed, constructed, or affordable to households experiencing housing instability.",
+      "suggestedRelatedRecords": [
+        "San Mateo County Superior Court writ petition, case number, docket, exhibits, and subsequent orders",
+        "HCD Housing Element Review and Compliance Report for Half Moon Bay",
+        "HCD notices of violation, findings letters, and technical-assistance correspondence",
+        "Half Moon Bay sixth-cycle housing element drafts, adoption records, and staff reports",
+        "Half Moon Bay RHNA allocation and parcel-level site inventory",
+        "Pending and approved builder's-remedy applications in Half Moon Bay",
+        "City legal responses, closed-session disclosures, and outside-counsel contracts",
+        "Affordable-housing civil-penalty provisions under SB 1037"
+      ],
+      "reviewPriority": "HIGH"
+    }
+  ]
+}

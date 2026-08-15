@@ -1,9 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
-import { EVIDENCE_TIERS, UNKNOWN_REGISTRY } from "@/lib/research-architecture";
+import { UNKNOWN_REGISTRY } from "@/lib/research-architecture";
 
 export const Route = createFileRoute("/corpus")({
-  head: () => ({ meta: [{ title: "Research Corpus · Bay Evidence" }] }),
+  head: () => ({ meta: [{ title: "Literature Review · Bay Evidence" }] }),
   component: CorpusPage,
 });
 
@@ -27,7 +27,7 @@ const CORE_LIBRARY = [
   "Stanford SIEPR — Homelessness in California: Recent Challenges and New Horizons",
   "San Francisco Civil Grand Jury — At Scale, At Risk (2026)",
   "San Francisco HSH — Homelessness System Trends: 2024 vs. 2026",
-  "Official HUD and nine-county PIT, HIC, HMIS, and methodology network",
+  "Official HUD and nine-county PIT, HIC, HMIS, and methodology sources",
 ] as const;
 
 const SCHOLARLY_CLUSTERS = [
@@ -68,7 +68,7 @@ const CRITICAL_SECTIONS = [
   },
   {
     title: "III. Aging changes the service problem",
-    body: "The HOPE HOME literature may be the richest specialized Bay Area scholarly program in the corpus. It covers late-life pathways into homelessness, falls, disability, symptom burden, caregiving, depression, loneliness, mortality, exits, and returns. The institutional question is stark: at what point does a homelessness system become an informal and poorly designed long-term-care system? Program evaluation must distinguish whether a person needs housing search, addiction treatment, psychiatric care, mobility support, nursing, or assistance with daily living. 'Homeless services' is too broad a category for serious evaluation.",
+    body: "The HOPE HOME literature may be the richest specialized Bay Area scholarly program in the review. It covers late-life pathways into homelessness, falls, disability, symptom burden, caregiving, depression, loneliness, mortality, exits, and returns. The institutional question is stark: at what point does a homelessness system become an informal and poorly designed long-term-care system? Program evaluation must distinguish whether a person needs housing search, addiction treatment, psychiatric care, mobility support, nursing, or assistance with daily living. 'Homeless services' is too broad a category for serious evaluation.",
   },
   {
     title: "IV. Homelessness as a public-health condition",
@@ -104,7 +104,7 @@ const CRITICAL_SECTIONS = [
   },
   {
     title: "XII. Where the evidence broadly converges",
-    body: "The strongest evidence supports several broad conclusions: housing scarcity and extreme rent burden are fundamental structural conditions; behavioral health is a major part of the crisis but a weak standalone explanation of regional prevalence; prevention is underdeveloped relative to crisis response; durable outcomes are insufficiently tracked; unsheltered homelessness produces distinctive exposure to violence, weather, disease, property loss, treatment interruption, and mortality; and 'the homeless' is not one policy population.",
+    body: "The strongest evidence supports several broad conclusions: housing scarcity and extreme rent burden are fundamental structural conditions; behavioral health is a major part of the crisis but a weak standalone explanation of regional prevalence; prevention is underdeveloped relative to crisis response; durable outcomes are insufficiently tracked; unsheltered homelessness produces distinctive exposure to violence, weather, disease, property loss, treatment interruption, and mortality; and people experiencing homelessness do not constitute one uniform policy population.",
   },
   {
     title: "XIII. Where genuine disagreement remains",
@@ -112,7 +112,7 @@ const CRITICAL_SECTIONS = [
   },
   {
     title: "XIV. The central synthesis",
-    body: "The Bay Area does not have one homelessness crisis. It has an interacting system of extreme housing-market exclusion, poverty and income volatility, racialized inequality, aging and disability, behavioral-health treatment deficits, overdose mortality, institutional discharge failures, fragmented governance, insufficient shelter and deeply affordable housing, contract-management and data-accountability problems, and geographically uneven enforcement and service provision. The defensible thesis is neither that housing costs explain everything nor that drugs, mental illness, or individual irresponsibility explain everything. The more consequential research problem is how these systems interact, which variables are causal, which are consequences, and which political actors benefit when one explanation is used to suppress scrutiny of another.",
+    body: "The Bay Area does not have one homelessness crisis. It has an interacting system of extreme housing-market exclusion, poverty and income volatility, racialized inequality, aging and disability, behavioral-health treatment deficits, overdose mortality, institutional discharge failures, divided governance, insufficient shelter and deeply affordable housing, contract-management and data-accountability problems, and geographically uneven enforcement and service provision. The defensible thesis is neither that housing costs explain everything nor that drugs, mental illness, or individual irresponsibility explain everything. The more consequential research problem is how these systems interact, which variables are causal, which are consequences, and which political actors benefit when one explanation is used to suppress scrutiny of another.",
   },
 ] as const;
 
@@ -120,62 +120,48 @@ function CorpusPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Research corpus · 2016–July 7, 2026"
-        title="Homelessness in the San Francisco Bay Area: a critical literature review"
-        lede="A research-grade working canon and interpretive synthesis spanning nine counties, official data, audits, peer-reviewed scholarship, university research, policy analysis, accountability journalism, documentary work, and first-person evidence."
+        eyebrow="Literature Review · 2016–2026"
+        title="Homelessness in the San Francisco Bay Area"
+        lede="A critical review of official data, audits, peer-reviewed scholarship, university research, policy analysis, accountability journalism, documentary work, and first-person evidence across the nine-county Bay Area."
       />
       <main className="mx-auto max-w-5xl px-6 py-10 space-y-16">
         <section className="rule-bottom pb-10">
           <p className="font-serif text-2xl leading-relaxed text-foreground">
-            Bay Evidence treats the literature as source architecture for a research institute and investigative newsroom, not as a pile of interesting links. The corpus is broad but does not pretend literal exhaustiveness: paywalls, deleted pages, weak indexing, archival restrictions, document-retention practices, and unpublished administrative data make that claim impossible.
+            Over the past decade, Bay Area research has moved from describing visible street homelessness toward a more complete account of housing scarcity, poverty, aging, disability, behavioral health, racial inequality, institutional discharge, regional governance, and the performance of public systems.
           </p>
           <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
             Geographic frame: Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, and Sonoma Counties.
           </p>
           <div className="mt-6 flex flex-wrap gap-4 text-sm">
-            <Link to="/library" className="font-semibold text-brick hover:underline">Open the 127-record evidence library →</Link>
-            <Link to="/methodology" className="text-muted-foreground hover:text-brick">Read the methodology →</Link>
-            <Link to="/corrections" className="text-muted-foreground hover:text-brick">Read the correction ledger →</Link>
-          </div>
-        </section>
-
-        <section>
-          <h2 className="font-serif text-3xl">The evidence hierarchy</h2>
-          <div className="mt-6 divide-y divide-border border-y border-border">
-            {EVIDENCE_TIERS.map((item) => (
-              <div key={item.tier} className="grid gap-3 py-5 md:grid-cols-[7rem_16rem_1fr]">
-                <div className="font-mono text-xs text-brick">TIER {item.tier}</div>
-                <div className="font-serif text-lg">{item.name}</div>
-                <div className="text-sm leading-relaxed text-foreground/80">{item.use}</div>
-              </div>
-            ))}
+            <Link to="/library" className="font-semibold text-brick hover:underline">Search the evidence library →</Link>
+            <Link to="/reports" className="text-muted-foreground hover:text-brick">Read CTI research reports →</Link>
           </div>
         </section>
 
         <section className="border-l-4 border-brick pl-6">
-          <div className="small-caps text-xs text-brick">Primary methodological warning</div>
-          <h2 className="mt-2 font-serif text-3xl">Never treat a PIT count as the number of people who experience homelessness during a year.</h2>
+          <div className="small-caps text-xs text-brick">A crucial counting distinction</div>
+          <h2 className="mt-2 font-serif text-3xl">A PIT count is not the number of people who experience homelessness during a year.</h2>
           <p className="mt-4 text-sm leading-relaxed text-foreground/85">
-            A Point-in-Time count is fundamentally a single-night estimate. Unsheltered estimates are sensitive to weather, volunteer capacity, geographic coverage, survey design, classification practices, enumeration timing, and local methodology. Annual HMIS or ONE System data measure a different universe: people interacting with participating services over a longer period. Stock, service flow, inflow, and durable exits must remain analytically distinct.
+            A Point-in-Time count is a single-night estimate. Unsheltered estimates are sensitive to weather, volunteer capacity, geographic coverage, survey design, classification practices, enumeration timing, and local methodology. Annual HMIS or ONE System data measure a different population: people interacting with participating services over a longer period. Point-in-time stock, annual service flow, inflow, and durable exits answer different questions.
           </p>
         </section>
 
         <section>
-          <h2 className="font-serif text-3xl">The indispensable starting library</h2>
-          <p className="mt-3 max-w-3xl text-sm text-muted-foreground">The twenty source groups to read before a major investigation, white paper, documentary treatment, grant proposal, or book chapter.</p>
+          <h2 className="font-serif text-3xl">Twenty important starting points</h2>
+          <p className="mt-3 max-w-3xl text-sm text-muted-foreground">A concise starting library for understanding the region's research, policy, and accountability record.</p>
           <ol className="mt-6 divide-y divide-border border-y border-border">
             {CORE_LIBRARY.map((item, index) => (
-              <li key={item} className="grid gap-3 py-4 sm:grid-cols-[3rem_1fr]">
+              <li key={item} className="grid grid-cols-[3rem_1fr] gap-3 py-4">
                 <span className="font-mono text-xs text-muted-foreground">{String(index + 1).padStart(2, "0")}</span>
                 <span className="font-serif text-lg leading-snug">{item}</span>
               </li>
             ))}
           </ol>
-          <Link to="/library" className="mt-5 inline-block text-sm font-semibold text-brick hover:underline">Resolve every item to its source record and direct URL →</Link>
+          <Link to="/library" className="mt-5 inline-block text-sm font-semibold text-brick hover:underline">Search titles and open source links →</Link>
         </section>
 
         <section>
-          <h2 className="font-serif text-3xl">Peer-reviewed and university research library</h2>
+          <h2 className="font-serif text-3xl">Major areas of scholarship</h2>
           <div className="mt-6 space-y-8">
             {SCHOLARLY_CLUSTERS.map((cluster) => (
               <article key={cluster.title} className="rule-bottom pb-7">
@@ -211,13 +197,13 @@ function CorpusPage() {
         </section>
 
         <section>
-          <h2 className="font-serif text-3xl">Four competing stories the evidence must hold together</h2>
+          <h2 className="font-serif text-3xl">Four major explanations the evidence must hold together</h2>
           <ol className="mt-6 grid gap-px border border-border bg-border md:grid-cols-2">
             {[
-              "A housing-affordability and displacement story",
-              "A behavioral-health and addiction story",
-              "A governmental-capacity and institutional-accountability story",
-              "A regional political-geography story in which displacement, services, enforcement, and fiscal responsibility are unevenly distributed",
+              "Housing affordability and displacement",
+              "Behavioral health and addiction",
+              "Government capacity and institutional accountability",
+              "Regional political geography, uneven service responsibility, and burden shifting",
             ].map((item, index) => (
               <li key={item} className="bg-background p-6">
                 <div className="font-mono text-xs text-muted-foreground">0{index + 1}</div>
@@ -229,7 +215,7 @@ function CorpusPage() {
 
         <section>
           <h2 className="font-serif text-3xl">Major research gaps</h2>
-          <p className="mt-3 text-sm text-muted-foreground">These questions are maintained as a public research agenda rather than buried in a concluding paragraph.</p>
+          <p className="mt-3 text-sm text-muted-foreground">Important questions that remain unresolved across the regional evidence base.</p>
           <div className="mt-6 divide-y divide-border border-y border-border">
             {UNKNOWN_REGISTRY.map((item) => (
               <div key={item.question} className="py-5">
@@ -238,7 +224,6 @@ function CorpusPage() {
               </div>
             ))}
           </div>
-          <Link to="/unknowns" className="mt-5 inline-block text-sm font-semibold text-brick hover:underline">Open the Unknowns Registry →</Link>
         </section>
 
         <section className="rule-top pt-8">
@@ -247,7 +232,7 @@ function CorpusPage() {
             The decade's literature leads to a more difficult conclusion than either major political camp usually permits: the Bay Area does not have one homelessness crisis.
           </p>
           <p className="mt-5 text-[15px] leading-7 text-foreground/85">
-            The region has constructed a highly stratified housing market that continually exposes low-income people to severe housing instability, while an administratively fragmented homelessness system struggles to distinguish, treat, shelter, house, and support populations with very different needs. Once people become homeless, homelessness itself compounds illness, injury, isolation, victimization, substance use, and institutional dependency. Political systems frequently measure the visibility of the crisis more effectively than durable resolution. Bay Evidence exists to connect the evidence necessary to test those systems rather than reproduce their slogans.
+            The region has constructed a highly stratified housing market that continually exposes low-income people to severe housing instability, while a divided homelessness system struggles to distinguish, treat, shelter, house, and support populations with very different needs. Once people become homeless, homelessness itself compounds illness, injury, isolation, victimization, substance use, and institutional dependency. Political systems frequently measure the visibility of the crisis more effectively than durable resolution.
           </p>
         </section>
       </main>

@@ -2,6 +2,7 @@ import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
+import { applySeoToHtml } from "./lib/seo";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -73,6 +74,24 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
   });
 }
 
+async function normalizeSeoResponse(response: Response, request: Request): Promise<Response> {
+  if (response.status !== 200) return response;
+  const contentType = response.headers.get("content-type") ?? "";
+  if (!contentType.includes("text/html")) return response;
+
+  const html = await response.text();
+  const pathname = new URL(request.url).pathname;
+  const transformedHtml = applySeoToHtml(html, pathname);
+  const headers = new Headers(response.headers);
+  headers.delete("content-length");
+
+  return new Response(transformedHtml, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+}
+
 function isH3SwallowedErrorBody(body: string): boolean {
   try {
     const payload = JSON.parse(body) as { unhandled?: unknown; message?: unknown };
@@ -87,8 +106,13 @@ export default {
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
+<<<<<<< HEAD
       const normalized = await normalizeCatastrophicSsrResponse(response);
       return applySecurityHeaders(normalized, request);
+=======
+      const normalizedResponse = await normalizeCatastrophicSsrResponse(response);
+      return await normalizeSeoResponse(normalizedResponse, request);
+>>>>>>> origin/main
     } catch (error) {
       console.error(error);
       const response = new Response(renderErrorPage(), {
