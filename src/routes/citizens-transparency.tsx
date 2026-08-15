@@ -41,7 +41,7 @@ const PATHS = [
     title: "Obtain government records",
     description:
       "Identify the custodian, narrow the record set, submit a precise request, track deadlines, and challenge an inadequate response.",
-    href: "#records-workbench",
+    href: "/citizens-transparency/records-request",
   },
   {
     icon: FileSearch,
@@ -49,7 +49,7 @@ const PATHS = [
     title: "Investigate a public claim",
     description:
       "Move from an allegation to a source map, contemporaneous records, corroboration, contradiction testing, and a publishable evidence file.",
-    href: "#osint-method",
+    href: "/citizens-transparency/osint",
   },
   {
     icon: Fingerprint,
@@ -57,7 +57,7 @@ const PATHS = [
     title: "Inspect your own data",
     description:
       "Find credit, tenant, employment, banking, insurance, criminal-history, utility, identity, and income records held about you.",
-    href: "#personal-data",
+    href: "/citizens-transparency/your-data",
   },
   {
     icon: Building2,
@@ -65,7 +65,7 @@ const PATHS = [
     title: "Verify an institution",
     description:
       "Trace companies, public contracts, campaign money, property records, court activity, audits, regulations, and responsible officials.",
-    href: "#resource-library",
+    href: "/citizens-transparency/institution-check",
   },
 ] as const;
 
@@ -81,35 +81,35 @@ const CTI_PROJECTS = [
     status: "Public beta",
     title: "Open Records Workbench",
     description: "A browser-local request builder, procedural guide, evidence log, response-tracking method, and escalation framework for federal and California records.",
-    href: "#records-workbench",
-    internal: false,
+    href: "/citizens-transparency/projects/open-records-workbench",
+    internal: true,
   },
   {
     status: "Public beta",
     title: "Citizen Data Audit",
     description: "A guided inventory of credit, tenant, employment, banking, insurance, criminal-history, utility, income, and identity files held about an individual.",
-    href: "#personal-data",
-    internal: false,
+    href: "/citizens-transparency/projects/citizen-data-audit",
+    internal: true,
   },
   {
     status: "Public beta",
     title: "Open-Source Verification Lab",
     description: "A reproducible method for defining claims, mapping entities, preserving public material, corroborating findings, and testing contrary evidence.",
-    href: "#osint-method",
-    internal: false,
+    href: "/citizens-transparency/projects/open-source-verification-lab",
+    internal: true,
   },
   {
     status: "Developing",
     title: "Accountability Casebook",
     description: "A public-document architecture connecting appropriations, contracts, vendors, capacity, reported outcomes, audits, corrections, and unresolved questions.",
-    href: "/documents",
+    href: "/citizens-transparency/projects/accountability-casebook",
     internal: true,
   },
   {
     status: "Scoping",
     title: "Oakland Public Assets & Contracts File",
     description: "Document-led investigations of procurement, grants, real-property transfers, public-private agreements, the Coliseum disposition, and fiscal responsibility.",
-    href: "/follow-the-money",
+    href: "/citizens-transparency/projects/oakland-public-assets-contracts",
     internal: true,
   },
 ] as const;
@@ -264,9 +264,9 @@ function CitizensTransparencyPage() {
               <p className="font-serif text-xl leading-relaxed text-[var(--stone-paper)]/85">
                 A public-interest civic intelligence center for people who need evidence, procedural leverage, and a reliable starting point.
               </p>
-              <a href="#start" className="mt-7 inline-flex min-h-11 items-center gap-2 border border-[var(--stone-paper)] px-4 py-2 text-sm font-semibold hover:bg-[var(--stone-paper)] hover:text-[var(--stone-ink)]">
+              <Link to="/citizens-transparency/projects" className="mt-7 inline-flex min-h-11 items-center gap-2 border border-[var(--stone-paper)] px-4 py-2 text-sm font-semibold hover:bg-[var(--stone-paper)] hover:text-[var(--stone-ink)]">
                 Choose a path <ArrowRight size={16} aria-hidden="true" />
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -274,13 +274,13 @@ function CitizensTransparencyPage() {
 
       <nav className="border-b border-border bg-background" aria-label="CTI section navigation">
         <div className="mx-auto flex max-w-7xl gap-6 overflow-x-auto px-6 py-3 font-mono text-[10px] uppercase tracking-[.13em]">
-          <a href="#start">Start</a>
-          <a href="#projects">Projects</a>
-          <a href="#records-workbench">Records request</a>
-          <a href="#osint-method">OSINT method</a>
-          <a href="#personal-data">Your data</a>
-          <a href="#resource-library">Resource library</a>
-          <a href="#safety">Safety & ethics</a>
+          <Link to="/citizens-transparency">Start</Link>
+          <Link to="/citizens-transparency/projects">Projects</Link>
+          <Link to="/citizens-transparency/records-request">Records request</Link>
+          <Link to="/citizens-transparency/osint">OSINT method</Link>
+          <Link to="/citizens-transparency/your-data">Your data</Link>
+          <Link to="/citizens-transparency/resources">Resource library</Link>
+          <Link to="/citizens-transparency/safety">Safety & ethics</Link>
         </div>
       </nav>
 
@@ -299,7 +299,7 @@ function CitizensTransparencyPage() {
             {PATHS.map((path, index) => {
               const Icon = path.icon;
               return (
-                <a key={path.title} href={path.href} className={`group min-h-[19rem] border-border p-6 hover:bg-muted/60 ${index < PATHS.length - 1 ? "border-b md:border-r xl:border-b-0" : ""}`}>
+                <Link key={path.title} to={path.href} className={`group min-h-[19rem] border-border p-6 hover:bg-muted/60 ${index < PATHS.length - 1 ? "border-b md:border-r xl:border-b-0" : ""}`}>
                   <div className="flex items-start justify-between">
                     <Icon size={28} strokeWidth={1.4} aria-hidden="true" />
                     <span className="font-mono text-xs text-muted-foreground">{path.number}</span>
@@ -309,7 +309,7 @@ function CitizensTransparencyPage() {
                   <div className="mt-6 flex items-center gap-1 text-sm font-semibold text-brick">
                     Open pathway <ChevronRight className="transition-transform group-hover:translate-x-1" size={15} aria-hidden="true" />
                   </div>
-                </a>
+                </Link>
               );
             })}
           </div>
