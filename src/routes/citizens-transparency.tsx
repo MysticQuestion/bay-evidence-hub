@@ -69,6 +69,58 @@ const PATHS = [
   },
 ] as const;
 
+const CTI_PROJECTS = [
+  {
+    status: "Operating",
+    title: "Bay Evidence",
+    description: "The nine-county research observatory for housing instability, homelessness, displacement, public spending, service systems, and institutional accountability.",
+    href: "/",
+    internal: true,
+  },
+  {
+    status: "Public beta",
+    title: "Open Records Workbench",
+    description: "A browser-local request builder, procedural guide, evidence log, response-tracking method, and escalation framework for federal and California records.",
+    href: "#records-workbench",
+    internal: false,
+  },
+  {
+    status: "Public beta",
+    title: "Citizen Data Audit",
+    description: "A guided inventory of credit, tenant, employment, banking, insurance, criminal-history, utility, income, and identity files held about an individual.",
+    href: "#personal-data",
+    internal: false,
+  },
+  {
+    status: "Public beta",
+    title: "Open-Source Verification Lab",
+    description: "A reproducible method for defining claims, mapping entities, preserving public material, corroborating findings, and testing contrary evidence.",
+    href: "#osint-method",
+    internal: false,
+  },
+  {
+    status: "Developing",
+    title: "Accountability Casebook",
+    description: "A public-document architecture connecting appropriations, contracts, vendors, capacity, reported outcomes, audits, corrections, and unresolved questions.",
+    href: "/documents",
+    internal: true,
+  },
+  {
+    status: "Scoping",
+    title: "Oakland Public Assets & Contracts File",
+    description: "Document-led investigations of procurement, grants, real-property transfers, public-private agreements, the Coliseum disposition, and fiscal responsibility.",
+    href: "/follow-the-money",
+    internal: true,
+  },
+] as const;
+
+const PROCEDURAL_CLOCKS = [
+  ["California CPRA", "10 calendar days", "Initial determination, not a production deadline. A written extension of up to 14 additional days is permitted only for defined unusual circumstances."],
+  ["Federal FOIA", "20 working days", "Determination period, not a promise that all records will arrive by then. Unusual circumstances, clarification, fee questions, and backlogs can affect processing."],
+  ["Credit-report dispute", "Usually 30 days", "A consumer reporting company generally investigates within 30 days; some circumstances allow up to 45. Results generally follow within five business days after completion."],
+  ["California privacy request", "45 calendar days", "A covered business generally responds to a request to know, delete, or correct within 45 days and may extend once for another 45 days with notice."],
+] as const;
+
 const RECORD_STEPS = [
   ["Find the custodian", "Name the agency, department, office, program, contractor, and likely record system. Ask for records held by the agency—not answers to questions."],
   ["Search before requesting", "Check open-data portals, meeting packets, prior request logs, audit repositories, contracts, and retention schedules first."],
@@ -223,6 +275,7 @@ function CitizensTransparencyPage() {
       <nav className="border-b border-border bg-background" aria-label="CTI section navigation">
         <div className="mx-auto flex max-w-7xl gap-6 overflow-x-auto px-6 py-3 font-mono text-[10px] uppercase tracking-[.13em]">
           <a href="#start">Start</a>
+          <a href="#projects">Projects</a>
           <a href="#records-workbench">Records request</a>
           <a href="#osint-method">OSINT method</a>
           <a href="#personal-data">Your data</a>
@@ -262,6 +315,39 @@ function CitizensTransparencyPage() {
           </div>
         </section>
 
+        <section id="projects" className="scroll-mt-36 border-y border-border bg-muted/35">
+          <div className="mx-auto max-w-7xl px-6 py-16">
+            <div className="grid gap-8 md:grid-cols-[.55fr_1.45fr]">
+              <div>
+                <div className="small-caps text-xs text-brick">Institutional register</div>
+                <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">CTI develops public research infrastructure, citizen self-audit tools, and document-led accountability projects.</p>
+              </div>
+              <div>
+                <h2 className="font-serif text-5xl">One institute. Six connected projects.</h2>
+                <div className="mt-8 divide-y divide-border border-y border-border">
+                  {CTI_PROJECTS.map((project, index) => {
+                    const content = (
+                      <>
+                        <div className="font-mono text-[10px] uppercase tracking-[.14em] text-brick">{project.status}</div>
+                        <div>
+                          <h3 className="font-serif text-2xl">{project.title}</h3>
+                          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{project.description}</p>
+                        </div>
+                        <div className="font-mono text-xs text-muted-foreground">{String(index + 1).padStart(2, "0")} →</div>
+                      </>
+                    );
+                    return project.internal ? (
+                      <Link key={project.title} to={project.href} className="grid gap-4 py-6 hover:bg-background md:grid-cols-[9rem_1fr_auto] md:items-start">{content}</Link>
+                    ) : (
+                      <a key={project.title} href={project.href} className="grid gap-4 py-6 hover:bg-background md:grid-cols-[9rem_1fr_auto] md:items-start">{content}</a>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section id="records-workbench" className="scroll-mt-36 border-y border-border bg-muted/35">
           <div className="mx-auto max-w-7xl px-6 py-16">
             <div className="grid gap-10 lg:grid-cols-[.7fr_1.3fr]">
@@ -282,6 +368,19 @@ function CitizensTransparencyPage() {
                     </li>
                   ))}
                 </ol>
+                <div className="mt-9">
+                  <h3 className="font-serif text-3xl">Know what the clock measures</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">A statutory determination date is often different from the date records must actually be produced. Log both.</p>
+                  <div className="mt-5 divide-y divide-border border-y border-border">
+                    {PROCEDURAL_CLOCKS.map(([label, time, detail]) => (
+                      <article key={label} className="grid gap-2 py-4 sm:grid-cols-[9rem_8rem_1fr]">
+                        <div className="text-sm font-semibold">{label}</div>
+                        <div className="font-mono text-xs text-brick">{time}</div>
+                        <p className="text-xs leading-relaxed text-muted-foreground">{detail}</p>
+                      </article>
+                    ))}
+                  </div>
+                </div>
               </div>
 
               <div className="border border-border bg-background p-5 sm:p-7">
