@@ -339,6 +339,114 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     priority: 0.9,
   },
   {
+    path: "/citizens-transparency/projects",
+    title: "CTI Projects · Citizens Transparency Institute",
+    description:
+      "The institutional register for Bay Evidence, the Open Records Workbench, Citizen Data Audit, Verification Lab, Accountability Casebook, and Oakland public-assets research.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/citizens-transparency/records-request",
+    title: "Public Records Request Workbench · CTI",
+    description:
+      "Build, track, review, and escalate California CPRA, federal FOIA, and other public-records requests.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/citizens-transparency/osint",
+    title: "Open-Source Verification Method · CTI",
+    description:
+      "A lawful, reproducible OSINT method for testing public claims, resolving entities, preserving evidence, corroborating findings, and documenting uncertainty.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/citizens-transparency/your-data",
+    title: "Citizen Data Audit · CTI",
+    description:
+      "Find and dispute credit, tenant, employment, banking, identity, criminal-history, utility, and background-report files held about you.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/citizens-transparency/resources",
+    title: "Transparency Resource Library · CTI",
+    description:
+      "Search verified government, public-records, OSINT, court, money, company, credit, identity, and background-report entry points.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/citizens-transparency/safety",
+    title: "Research Safety, Privacy & Ethics · CTI",
+    description:
+      "Guidance for lawful access, data minimization, source protection, secure handling, fair publication, corrections, and anti-doxxing.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/citizens-transparency/institution-check",
+    title: "Verify an Institution · CTI",
+    description:
+      "Trace legal identity, authority, public money, contracts, grants, property, influence, litigation, regulation, audits, and responsible officials.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/citizens-transparency/projects/open-records-workbench",
+    title: "Open Records Workbench Project · CTI",
+    description:
+      "The CTI browser-local request builder, tracking method, production audit, and public-records escalation project.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.7,
+  },
+  {
+    path: "/citizens-transparency/projects/citizen-data-audit",
+    title: "Citizen Data Audit Project · CTI",
+    description:
+      "The CTI self-audit project for consumer, screening, identity, income, and government files.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.7,
+  },
+  {
+    path: "/citizens-transparency/projects/open-source-verification-lab",
+    title: "Open-Source Verification Lab Project · CTI",
+    description:
+      "The CTI project for reproducible public-source research, provenance, corroboration, contradiction testing, and corrections.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.7,
+  },
+  {
+    path: "/citizens-transparency/projects/accountability-casebook",
+    title: "Accountability Casebook Project · CTI",
+    description:
+      "A developing public-document architecture connecting claims, appropriations, contracts, vendors, capacity, outcomes, audits, and unknowns.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.7,
+  },
+  {
+    path: "/citizens-transparency/projects/oakland-public-assets-contracts",
+    title: "Oakland Public Assets & Contracts File · CTI",
+    description:
+      "A scoping project for Oakland procurement, grants, property transfers, public-private agreements, Coliseum records, and continuing obligations.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.7,
+  },
+  {
     path: "/spending",
     title: "Public Spending · Bay Evidence",
     description:
