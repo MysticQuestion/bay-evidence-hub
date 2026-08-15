@@ -23,19 +23,27 @@ function NotFoundComponent() {
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">Archive notice</div>
         <h1 className="mt-4 font-serif text-7xl text-foreground">404</h1>
+<<<<<<< HEAD
+        <h2 className="mt-4 font-serif text-2xl text-foreground">This record is not in the archive.</h2>
+=======
         <h2 className="mt-4 font-serif text-2xl text-foreground">
           This record is not in the archive.
         </h2>
+>>>>>>> origin/main
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The page may have moved, been corrected, or never existed at this address.
         </p>
         <div className="mt-6">
+<<<<<<< HEAD
+          <Link to="/" className="signal-button">Return to Bay Evidence</Link>
+=======
           <Link
             to="/"
             className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >
             Return to Bay Evidence
           </Link>
+>>>>>>> origin/main
         </div>
       </div>
     </div>
@@ -53,9 +61,13 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">System notice</div>
+<<<<<<< HEAD
+        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">This page did not load.</h1>
+=======
         <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">
           This page did not load.
         </h1>
+>>>>>>> origin/main
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The evidence record is still protected. Try the route again or return to the front page.
         </p>
@@ -65,6 +77,13 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
               router.invalidate();
               reset();
             }}
+<<<<<<< HEAD
+            className="signal-button"
+          >
+            Try again
+          </button>
+          <a href="/" className="signal-button-secondary">Go home</a>
+=======
             className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >
             Try again
@@ -75,6 +94,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
           >
             Go home
           </a>
+>>>>>>> origin/main
         </div>
       </div>
     </div>
@@ -131,6 +151,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       {
         rel: "stylesheet",
+<<<<<<< HEAD
+        href: "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap",
+=======
         href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
       },
     ],
@@ -138,6 +161,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         type: "application/ld+json",
         children: JSON.stringify(ORGANIZATION_SCHEMA),
+>>>>>>> origin/main
       },
     ],
   }),

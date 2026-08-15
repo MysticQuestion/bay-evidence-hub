@@ -1,155 +1,71 @@
-# Bay Evidence — Privacy and PII Policy
+# Bay Evidence Privacy and PII Policy
 
-**Last reviewed:** 2026-07-10  
-**Scope:** bayevidence.org and all Bay Evidence data systems  
+## Principle
 
----
+Bay Evidence collects and publishes only the information necessary for a legitimate public-interest evidence purpose.
 
-## Who this applies to
+Public availability elsewhere does not automatically justify republication in a new context.
 
-This policy applies to:
+## Data minimization
 
-1. People who visit the Bay Evidence website
-2. People who submit community input via the `/contribute` form
-3. People mentioned in the evidence corpus (public figures, officials, researchers)
-4. People whose data appears in source records (in aggregate, anonymized form)
+Public contribution forms should not request unnecessary sensitive information.
 
----
+Contact email is optional and is for follow-up only.
 
-## What we do not collect (visitors)
+The first community-input implementation should not accept arbitrary file uploads.
 
-Bay Evidence does not currently:
+## Information that requires heightened review
 
-- Use tracking cookies
-- Collect analytics (no Google Analytics, Mixpanel, or equivalent)
-- Sell or share visitor data
-- Require account creation to access any content
-- Track individual browsing behavior
+- exact sleeping locations;
+- exact encampment coordinates;
+- confidential shelter locations;
+- survivor location information;
+- medical or behavioral-health records;
+- immigration status linked to an identifiable person;
+- information about minors;
+- personal telephone numbers, email addresses, and home addresses;
+- financial identifiers;
+- government identification numbers;
+- case numbers that expose sensitive individual records.
 
-The site loads fonts from Google Fonts (fonts.googleapis.com). This means
-Google's servers see font requests from browsers. If you prefer to avoid this,
-you may use a browser extension to block Google Fonts — the site will fall back
-to system fonts.
+## Geolocation
 
----
+Bay Evidence must distinguish between useful geographic analysis and person-level tracking.
 
-## Community input submissions
+The project should prefer aggregation appropriate to the research question. Exact coordinates should be published only when they concern a legitimately public facility, property, or infrastructure object and do not create a foreseeable safety risk.
 
-If you submit via the `/contribute` form, we collect:
+No live person-level tracking, facial recognition, or license-plate tracking is permitted.
 
-| Field | What we do with it |
-|---|---|
-| Submission type | Used for routing and triage |
-| Title and description | Reviewed by Bay Evidence editorial team |
-| URL (optional) | Used to evaluate the source |
-| County | Used for geographic routing |
-| Contact email (optional) | Stored securely; used only for editorial follow-up |
-| Permission to follow up | Respected |
+## Public records
 
-We do **not** collect:
-- Full names (unless voluntarily included in the description)
-- Address or location
-- Financial information
-- Social security numbers or government IDs
-- Medical information
+Public records may contain personal information. Before publication, review whether redaction is necessary even when the originating agency released the document.
 
-### How submission data is stored
+Consider:
 
-Submissions are currently logged server-side (console log) pending database
-implementation. Future database storage will use row-level access controls
-limiting access to authorized reviewers.
+- foreseeable safety harm;
+- relevance to the accountability question;
+- whether a less identifying representation answers the same question;
+- whether the person is a public decision-maker acting in an official capacity or a private individual interacting with a public system.
 
-Contact emails:
-- Are stored only in the moderation queue
-- Are never displayed publicly
-- Are used only for editorial follow-up with permission
-- Are deleted from active storage if a submission is rejected for spam, PII, or
-  doxxing violations
+## Community submissions
 
-### PII screening
+Persistent community submissions should separate public content from private moderation fields.
 
-All submissions are automatically screened for patterns suggesting:
-- Social Security Number format
-- Credit card number format
-- Password-like text
-- Home addresses referencing private individuals
+Private by default:
 
-Flagged submissions are held for human review. We do not process or display
-flagged submissions until a reviewer has assessed the safety concern.
+- contact information;
+- reviewer identity where operationally necessary;
+- abuse signals;
+- moderation notes;
+- unpublished submission text;
+- PII and doxxing flags.
 
-### Doxxing prevention
+## Retention and deletion
 
-Submissions that appear to contain location information about private
-individuals (especially people experiencing homelessness) are flagged for
-safety review. Bay Evidence will not publish information that could enable harm
-to vulnerable individuals, even if that information is technically public.
+When persistence is introduced, Bay Evidence must document retention periods for rejected submissions, contact information, abuse logs, and moderation history.
 
----
+A redaction and deletion process must exist for mistakenly submitted sensitive information.
 
-## People mentioned in the evidence corpus
+## AI processing
 
-Bay Evidence's evidence records concern:
-
-- **Public figures and officials** — elected officials, agency heads, program
-  directors, and other public-role individuals. Information about their
-  professional conduct and official responsibilities is within scope.
-- **Researchers and journalists** — named as authors of sources. Standard
-  academic and professional attribution.
-- **Aggregate or anonymized population data** — PIT count totals, HMIS
-  aggregate statistics, survey results. Never individual-level identifying data.
-
-Bay Evidence does not:
-- Publish home addresses of any individuals
-- Publish financial details of private individuals
-- Publish information that could be used to locate a specific person
-  experiencing homelessness or in a shelter
-- Intentionally identify specific individuals in data about vulnerable populations
-
----
-
-## Confidential shelter locations
-
-Bay Evidence follows established journalistic and social-service practice:
-domestic violence shelter locations and other safety-sensitive service
-locations are not published. The `Get Help` resource directory links to
-organizations' own referral systems rather than publishing locations
-that should remain confidential.
-
----
-
-## Data retention
-
-| Data type | Retention |
-|---|---|
-| Community submissions (approved) | Indefinite (part of the public record) |
-| Community submissions (rejected) | 90 days (for audit/appeal), then deleted |
-| Contact emails (editorial follow-up) | Deleted after case is closed or 1 year, whichever is sooner |
-| Server logs | Per hosting provider default |
-
----
-
-## Your rights
-
-You may:
-- Request deletion of your community submission (contact us via the method
-  in `SECURITY.md`, using "Privacy request" in the subject)
-- Request that your contact email be removed from our records
-- Submit anonymously at any time
-
----
-
-## Third-party services
-
-| Service | Purpose | Data shared |
-|---|---|---|
-| Google Fonts | Typography | Font file requests (IP visible to Google) |
-| Cloudflare | CDN and DDoS protection | All request traffic |
-| SeeClickFix (OAK 311) | Server-to-server data fetch only | No visitor data |
-| GitHub | Repository hosting and CI/CD | Repository metadata |
-
----
-
-## Contact
-
-Privacy questions: **privacy@bayevidence.org**  
-*(Update this address before public deployment)*
+Do not send unnecessary PII to AI services. AI-assisted screening should operate on minimized data and must not make final publication decisions.

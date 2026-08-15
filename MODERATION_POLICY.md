@@ -1,132 +1,59 @@
-# Bay Evidence — Moderation Policy
+# Bay Evidence Moderation Policy
 
-**Last reviewed:** 2026-07-10  
-**Scope:** Community input submissions, comment moderation, editorial decisions  
+## Purpose
 
----
+Moderation protects contributor safety, evidence quality, and the separation between community knowledge and authoritative publication.
 
-## Principles
+## Moderation principles
 
-Bay Evidence's moderation approach is grounded in:
+1. Review the content, not the contributor's status or popularity.
+2. Do not require ideological agreement.
+3. Distinguish factual claims from interpretation and first-person experience.
+4. Preserve uncertainty.
+5. Do not publish private contact information.
+6. Do not publish material that creates a foreseeable safety risk without a compelling public-interest justification and senior editorial review.
+7. Document material state transitions.
 
-1. **Evidence integrity** — the authoritative corpus must not be contaminated by
-   unreviewed submissions
-2. **Human dignity** — people experiencing housing instability are not data points;
-   their experiences deserve respectful treatment
-3. **Epistemic honesty** — advocacy and lived experience are valuable but distinct
-   from peer-reviewed research; our labels must reflect those distinctions
-4. **Non-retaliation** — rejected submissions are not publicly identified or shamed
+## Review questions
 
----
+For each submission, reviewers should assess:
 
-## What moderators review
+- Is it within Bay Evidence's scope?
+- Is it intelligible enough to review?
+- Does it contain PII, doxxing, threats, or sensitive location information?
+- Is it a duplicate?
+- Is the contributor describing direct experience, second-hand information, or a documentary source?
+- Can the claim be corroborated?
+- Does a stronger primary source exist?
+- Does it conflict with an existing record?
+- Would publication create a privacy or safety risk?
+- What is the appropriate disposition?
 
-All community input submissions enter a `PENDING_REVIEW` state before any
-editorial action is taken. Moderators assess:
+## State transitions
 
-1. **Spam check** — automated score ≥ 70 triggers silent rejection; borderline
-   scores (40–69) are reviewed by a human
-2. **PII assessment** — any submission flagged for possible PII is reviewed
-   before any processing
-3. **Doxxing assessment** — any submission containing apparent location
-   information about private individuals is reviewed for safety
-4. **Relevance** — is this within Bay Evidence's scope?
-5. **Duplicate detection** — does this duplicate an existing record?
-6. **Source quality** — if a source is suggested, does it meet minimum standards
-   for entering the discovery pipeline?
+Only authorized reviewers or editors may move a persistent submission between editorial states.
 
----
+Recommended states:
 
-## Moderation states
+- `PENDING_REVIEW`
+- `NEEDS_CLARIFICATION`
+- `DUPLICATE`
+- `REJECTED_SAFETY`
+- `REJECTED_OUT_OF_SCOPE`
+- `ACCEPTED_AS_LEAD`
+- `ACCEPTED_AS_CONTEXT`
+- `CORROBORATION_REQUIRED`
+- `ELIGIBLE_FOR_EVIDENCE_REVIEW`
+- `PUBLISHED_CONTEXT`
 
-| State | Meaning |
-|---|---|
-| `PENDING_REVIEW` | Received; automated checks passed; awaiting human review |
-| `IN_REVIEW` | A moderator is actively reviewing this submission |
-| `APPROVED_AS_LEAD` | Cleared as a source lead for the discovery pipeline |
-| `APPROVED_AS_CONTEXT` | Cleared to appear as context on an existing record |
-| `APPROVED_AS_LIVED_EXPERIENCE` | Cleared as lived-experience testimony |
-| `CORROBORATED` | Independently verified and upgraded |
-| `REJECTED_SPAM` | Rejected as spam (automated or human) |
-| `REJECTED_IRRELEVANT` | Rejected as outside Bay Evidence's scope |
-| `REJECTED_DUPLICATE` | Rejected as a duplicate of an existing submission or record |
-| `REJECTED_POLICY` | Rejected for violation of the community input policy |
-| `REDACTED` | Approved but with PII redacted from the displayed version |
+Promotion into the authoritative evidence corpus requires the separate evidence-review workflow.
 
----
+## Coordinated abuse
 
-## What we will never publish
+Moderators may rate-limit, temporarily suppress, or reject coordinated spam and brigading. A high submission volume is not evidence that a claim is true.
 
-Regardless of the submission's other qualities, Bay Evidence will not publish:
+## Appeals and corrections
 
-- Personal identifying information (name, address, phone, email) of private individuals
-- Precise locations of shelters, safe houses, or individuals experiencing homelessness
-- Unsubstantiated allegations against named individuals
-- Content designed to harass, target, or expose vulnerable people
-- Information that could reasonably be used to locate or harm someone
-- Political advocacy content without an evidence basis (advocacy research is
-  labeled as such and its source's institutional position is visible)
+A contributor may provide additional documentation or clarification. Bay Evidence may revise a disposition when new evidence materially changes the record.
 
----
-
-## Escalation
-
-Submissions that present safety concerns are escalated immediately to the
-senior editorial staff. Examples:
-
-- A submission appears to contain a threat against a named individual
-- A submission appears to include a precise location for a domestic violence
-  shelter
-- A submission appears to be an attempt to identify a specific person's
-  current location
-
-Escalated submissions are not processed further until a safety review is
-complete.
-
----
-
-## Appeals
-
-Submitters whose submissions were rejected may:
-
-1. Resubmit with additional context (for relevance rejections)
-2. Open a GitHub issue to request reconsideration (for source-quality rejections)
-
-Bay Evidence will not reinstate submissions rejected for safety, spam, doxxing,
-or harassment violations.
-
----
-
-## Reviewer conduct
-
-Moderators commit to:
-
-- Reviewing submissions based on their merit relative to the policy, not
-  based on whether they agree with the submitter's perspective
-- Not publicly identifying or shaming rejected submitters
-- Maintaining confidentiality of contact information
-- Escalating safety concerns promptly
-- Documenting decisions in the moderation record for audit purposes
-- Recusing themselves from reviewing submissions about topics where they have
-  a personal conflict
-
----
-
-## Transparency
-
-Bay Evidence will maintain public transparency about the moderation system by:
-
-- Publishing this policy
-- Publishing `COMMUNITY_INPUT_POLICY.md`
-- Maintaining the moderation workflow in `EVIDENCE_PROMOTION_WORKFLOW.md`
-- Making submission states visible to the submitter where feasible
-- Reporting aggregate moderation statistics annually (e.g., total submissions,
-  approval rates, rejection categories) without disclosing individual submissions
-
----
-
-## Revision history
-
-| Date | Change |
-|---|---|
-| 2026-07-10 | Initial policy created |
+Published corrections should follow the public corrections process. Private moderation details should not be disclosed unless necessary for safety, legal compliance, or transparent correction of a public statement.

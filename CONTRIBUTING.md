@@ -1,170 +1,94 @@
-# Bay Evidence — Contributing Guide
+# Contributing to Bay Evidence
 
-Bay Evidence is a public-interest evidence observatory for housing instability,
-homelessness, displacement, and public systems in the nine-county San Francisco
-Bay Area.
+Bay Evidence is a public-interest evidence observatory. Contributions must preserve provenance, uncertainty, privacy, and the separation between source discovery and authoritative publication.
 
-The governing principle: **Bay Evidence reduces the distance between a question
-and a defensible answer.**
+## Before changing code
 
----
+Read:
 
-## Before you contribute
-
-Read these documents first:
-
-- `DATA_GOVERNANCE.md` — evidence quality standards, freshness protocol, source hierarchy
-- `DESIGN_CONSTITUTION.md` — visual and interaction design principles
-- `EVIDENCE_PROMOTION_WORKFLOW.md` — how evidence enters the authoritative corpus
-- `THREAT_MODEL.md` — what security threats the project guards against
-- `SECURITY.md` — how to report vulnerabilities
-
----
-
-## Types of contributions
-
-### Evidence contributions (highest standards)
-
-Any change to:
-
-- `data/corpus/bahec-source-ledger.md` — the canonical 127-record historical corpus
-- `src/lib/sources.ts` — the typed evidence library
-- `data/source-registry.json` — authoritative source governance metadata
-- `src/lib/data/pit-counts.ts`, `spending.ts`, `sweeps.ts`, etc.
-
-**These require:**
-1. A source with a stable URL, publication date, and institutional affiliation
-2. An annotation explaining what the source establishes and what it cannot
-3. Evidence tier assignment (A–E) per `DATA_GOVERNANCE.md §4`
-4. Freshness and quality state fields
-5. If the corpus changes: regenerate the integrity manifest with
-   `npm run corpus:manifest` and include it in the same PR
-6. All CI gates must pass
-
-**Never:**
-- Promote a candidate to VERIFIED automatically
-- Assign a higher evidence tier than the source methodology supports
-- Delete or overwrite historical records (mark superseded instead)
-- Infer a relationship between people, organizations, or programs from name
-  similarity alone
-
-### Corrections
-
-See `EVIDENCE_PROMOTION_WORKFLOW.md §5` for the correction workflow.
-
-Corrections must:
-- Identify the specific record(s) affected
-- Provide the corrected value with source
-- Explain what was wrong and why
-- Add a correction entry (do not silently overwrite)
-
-### Application code contributions
-
-1. Fork the repository and create a feature branch
-2. Run `npm install --legacy-peer-deps`
-3. Make your change
-4. Run `npm run corpus:validate` if you touched any data files
-5. Run `npm run build` to verify the build succeeds
-6. Run `npx tsc --noEmit` to verify TypeScript
-7. Run `npm run lint` to check lint
-8. Open a pull request against `main`
-
-### Community input (public)
-
-If you want to suggest a source, report a change, or add context without
-making a code change, use the public community input form at `/contribute`.
-
-Community submissions enter a moderated review process and never directly
-modify the authoritative corpus.
-
----
+- `DATA_GOVERNANCE.md`
+- `SECURITY.md`
+- `THREAT_MODEL.md`
+- `EVIDENCE_PROMOTION_WORKFLOW.md`
+- `COMMUNITY_INPUT_POLICY.md` when touching community contribution features
+- `PRIVACY_AND_PII_POLICY.md` when touching person-level, location, or submission data
 
 ## Development setup
 
-### GitHub Codespaces (recommended)
+Use the repository Codespaces configuration when working in GitHub Codespaces, or install a compatible Node version locally.
 
-Open the repository in GitHub Codespaces. The `.devcontainer/devcontainer.json`
-configuration will install Node 24, install dependencies, and forward port 3000.
-
-### Local setup
-
-Requirements: Node 24+, npm 10+
-
-```bash
-git clone https://github.com/MysticQuestion/bay-evidence-hub.git
-cd bay-evidence-hub
-npm install --legacy-peer-deps
+```text
+npm install --legacy-peer-deps --no-audit --no-fund
 npm run dev
 ```
 
-The development server will start at `http://localhost:3000`.
+Before opening a pull request:
 
-### Environment variables
+```text
+npm run corpus:validate
+npm run build
+npx tsc --noEmit
+```
 
-Bay Evidence does not require any environment variables to run in development.
-The OAK 311 server function fetches from the public SeeClickFix API directly.
+Run `npm run lint` and fix new lint failures in files you change.
 
-If you need to test with a different API endpoint, use a `.env.local` file
-(which is git-ignored).
+## Evidence changes
 
----
+Do not:
 
-## CI quality gates
+- change stable historical IDs casually;
+- replace source URLs silently;
+- infer claims from titles alone;
+- promote intake candidates automatically;
+- treat community submissions as verified;
+- remove a conflicting source because it complicates the narrative.
 
-All pull requests run the following checks automatically:
+Evidence-related pull requests should explain:
 
-| Check | Command | What it verifies |
-|---|---|---|
-| Corpus completeness | `npm run corpus:validate` | All 127 records present, unique IDs, integrity manifest hash |
-| Production build | `npm run build` | No TypeScript errors at compile time, all routes generate |
-| TypeScript | `npx tsc --noEmit` | Type safety across the codebase |
-| Data integrity | `node scripts/validate-pit-counts.mjs` | PIT count arithmetic and record integrity |
-| Evidence schema | `node scripts/validate-evidence-schema.mjs` | Freshness/quality field coverage |
-| CodeQL | `.github/workflows/codeql.yml` | Security vulnerability scan |
+- what changed;
+- why;
+- source authority;
+- date and geography;
+- method implications;
+- whether the record supersedes or conflicts with another record.
 
-PRs will not be merged if any gate fails.
+## Design contributions
 
----
+Bay Evidence uses the Civic Signal Editorial visual system.
 
-## Architecture overview
+Prefer:
 
-See `ARCHITECTURE.md` for a full description of the file structure, data flow,
-and the distinction between source-of-truth files, derived files, and
-review-required files.
+- editorial hierarchy;
+- tabular alignment;
+- documentary stamps;
+- thin rules;
+- evidence-state visibility;
+- strong typography;
+- restrained color;
+- accessible mobile layouts.
 
----
+Avoid:
 
-## Code style
+- glassmorphism;
+- decorative gradients;
+- pill-heavy SaaS UI;
+- icon grids used as information architecture;
+- generic testimonials;
+- fake dashboard completeness;
+- stock imagery that aestheticizes homelessness.
 
-- TypeScript strict mode
-- ESLint with the project's eslint.config.js
-- Prettier with the project's .prettierrc
-- Tailwind CSS v4 using the semantic tokens in `src/styles.css`
-- Never use `text-white`, `bg-black`, or arbitrary `bg-[#…]` — use semantic tokens
-- See `DESIGN_CONSTITUTION.md` for the full visual system
+## Accessibility
 
----
+New interactive controls must be keyboard usable and visibly focusable. Form inputs require labels. State must not be conveyed by color alone. Complex tables need mobile alternatives or scroll behavior that does not hide context.
 
-## Governance
+## Pull request description
 
-Bay Evidence follows these non-negotiable editorial rules:
+Include:
 
-- No doxxing
-- No harassment or targeting of individuals
-- No precise sensitive location publication without a public-interest and safety review
-- Personal stories belong in designated community evidence channels, not in the
-  administrative dataset
-- Advocacy research is not discarded, but its institutional position is visible
-- Public criticism of agencies or providers must be evidence-linked
-- Correction requests are auditable
-- Rejected submissions are not publicly identified or shamed
-
----
-
-## Getting help
-
-Open a GitHub Discussion for questions about the codebase or data.
-
-For security issues, see `SECURITY.md`.
-
-For evidence questions, open a GitHub Issue with the `evidence` label.
+- purpose;
+- affected routes and data files;
+- evidence/privacy implications;
+- screenshots for visual changes;
+- commands run and results;
+- known limitations;
+- deployment or migration requirements.

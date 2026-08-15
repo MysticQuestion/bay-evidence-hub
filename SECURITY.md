@@ -1,151 +1,97 @@
-# Bay Evidence — Security Policy
+# Bay Evidence Security Policy
 
-## Supported versions
+Bay Evidence is public-interest evidence infrastructure. Its primary security concerns include traditional application security risks and a second class of risks that are especially important for civic research systems: evidence corruption, provenance loss, unauthorized editorial promotion, deployment compromise, and privacy harm.
 
-Bay Evidence is a public-interest evidence repository operated as a continuous
-deployment from the `main` branch. There is no separate version matrix. The
-current `main` branch is the only supported version.
+## Reporting a security issue
 
----
+Do not open a public GitHub issue for a vulnerability that could expose sensitive information, compromise repository or deployment authority, permit unauthorized writes, or facilitate abuse.
 
-## Reporting a vulnerability
+Report suspected vulnerabilities privately to the project maintainer through the private security-reporting channel configured for the repository. If private vulnerability reporting is not enabled, contact the repository owner directly before disclosing technical details publicly.
 
-**Please do not report security vulnerabilities as public GitHub issues.**
+A useful report should include:
 
-### How to report
+- affected route, function, workflow, or dependency;
+- reproduction steps;
+- expected and observed behavior;
+- impact assessment;
+- whether data integrity, confidentiality, availability, or privacy is affected;
+- evidence that the issue applies to this repository rather than a generic platform pattern.
 
-1. Email: **security@bayevidence.org** *(configure this address before deploying)*
-2. Or use GitHub's private security advisory system:
-   **Repository → Security → Advisories → "Report a vulnerability"**
+## Security priorities
 
-Include:
-- A clear description of the vulnerability
-- Steps to reproduce (proof of concept if available)
-- Potential impact
-- Affected component (OAK 311 server function, community input pipeline, search, etc.)
-- Whether you believe it is being actively exploited
+### 1. Evidence integrity
 
-We do not require a minimum report format. A clear description is enough to
-begin the process.
+The canonical historical corpus, methodology definitions, corrections, evidence tiers, source identifiers, and source URLs must not be silently altered.
 
-### What to expect
+Controls include:
 
-| Stage | Timeline |
-|---|---|
-| Acknowledgement | Within 72 hours |
-| Initial assessment | Within 7 days |
-| Status update | Within 14 days |
-| Fix (critical) | Within 30 days |
-| Fix (high) | Within 60 days |
-| Disclosure | Coordinated with reporter |
+- stable historical IDs;
+- corpus completeness validation;
+- duplicate and gap detection;
+- pull-request quality gates;
+- Git history and attributable commits;
+- review-required promotion from discovery queues into authoritative records;
+- explicit correction and revision records.
 
----
+### 2. Editorial pipeline integrity
 
-## Threat model summary
+Automated discovery, community submissions, and external feeds are untrusted inputs.
 
-See `THREAT_MODEL.md` for the full threat model.
+They must remain separate from the authoritative corpus until reviewed. `PENDING_REVIEW`, community context, discovery leads, and verified evidence are different states and must not be collapsed.
 
-The primary security concerns for Bay Evidence are:
+### 3. Deployment authority
 
-1. **Evidence corruption** — unauthorized or unnoticed changes to the canonical
-   historical corpus (`data/corpus/bahec-source-ledger.md`)
-2. **Provenance loss** — removal of source attribution, methodology notes, or
-   correction records
-3. **Editorial pipeline compromise** — unauthorized publication of unreviewed
-   community submissions as verified evidence
-4. **Upstream data injection** — malformed or malicious data from the OAK 311
-   SeeClickFix API injected into the UI
-5. **PII exposure** — accidental publication of personally identifying
-   information submitted via community input
-6. **Dependency vulnerabilities** — supply chain compromise via npm dependencies
+Production deployment must originate from an approved repository state. Do not treat a visual-builder preview or generated branch as authoritative merely because it is publicly reachable.
 
----
+### 4. Privacy and vulnerable populations
 
-## What is in scope
+Bay Evidence must not become an infrastructure for locating or tracking vulnerable individuals.
 
-- All routes and server functions in `src/`
-- The community input pipeline (`src/lib/community/`)
-- The OAK 311 server function (`src/lib/oak311.functions.ts`)
-- The corpus integrity system (`data/corpus/`, `scripts/`)
-- GitHub Actions workflows (`.github/workflows/`)
-- The content delivery surface (any deployed URL serving `bayevidence.org`)
+Do not publish:
 
-## What is out of scope
+- private sleeping locations;
+- unnecessary precise encampment coordinates;
+- personally identifying information that is not essential to a documented public-interest accountability purpose;
+- confidential shelter locations;
+- medical information;
+- survivor location data;
+- information about minors that creates foreseeable safety risk.
 
-- Third-party services (SeeClickFix/OAK 311 API, Google Fonts, Cloudflare CDN)
-- Issues affecting only development environments with no path to production
-- Denial of service via legitimate high-traffic (not weaponized)
-- Findings that require physical access to a maintainer device
+### 5. Secrets
 
----
+Never commit:
 
-## Security controls
+- API keys;
+- service-role credentials;
+- database passwords;
+- deployment tokens;
+- webhook secrets;
+- private certificates;
+- personal access tokens.
 
-### In-application
+Use repository, organization, deployment-platform, or Codespaces secret storage appropriate to the environment.
 
-| Control | Location | Status |
-|---|---|---|
-| OAK 311 request timeout | `src/lib/oak311.functions.ts` | ✓ Implemented |
-| OAK 311 response size limit | `src/lib/oak311.functions.ts` | ✓ Implemented |
-| OAK 311 upstream schema validation | `src/lib/oak311.functions.ts` | ✓ Implemented |
-| OAK 311 error sanitization | `src/lib/oak311.functions.ts` | ✓ Implemented |
-| Community input rate limiting | `src/lib/community/submission.functions.ts` | ✓ In-memory |
-| Community input honeypot | `src/lib/community/submission.functions.ts` | ✓ Implemented |
-| Community input spam scoring | `src/lib/community/submission.functions.ts` | ✓ Implemented |
-| Community input PII/doxxing detection | `src/lib/community/submission.functions.ts` | ✓ Implemented |
-| Community input text sanitization | `src/lib/community/submission.functions.ts` | ✓ Implemented |
-| Content Security Policy | `src/start.ts` | ✓ Implemented |
-| X-Content-Type-Options | `src/start.ts` | ✓ Implemented |
-| X-Frame-Options / frame-ancestors | `src/start.ts` | ✓ Implemented |
-| Referrer-Policy | `src/start.ts` | ✓ Implemented |
-| Permissions-Policy | `src/start.ts` | ✓ Implemented |
-| HSTS | `src/start.ts` + Cloudflare | ✓ Implemented |
-| Corpus integrity manifest | `data/corpus/integrity-manifest.json` | ✓ Implemented |
-| External link `rel="noopener noreferrer"` | `src/components/site-chrome.tsx` | ✓ Implemented |
+## Supported security baseline
 
-### CI/CD
+At minimum, changes affecting runtime behavior should be checked for:
 
-| Control | Workflow | Status |
-|---|---|---|
-| Corpus completeness gate | `quality-gate.yml` | ✓ |
-| Corpus integrity hash verification | `quality-gate.yml` | ✓ |
-| TypeScript typecheck | `quality-gate.yml` | ✓ |
-| Production build verification | `quality-gate.yml` | ✓ |
-| CodeQL security scan | `codeql.yml` | ✓ |
-| Dependency vulnerability audit | `security-scan.yml` | ✓ |
-| Secret scanning (gitleaks) | `security-scan.yml` | ✓ |
-| Dependabot (npm + Actions) | `dependabot.yml` | ✓ |
-| Minimal GitHub Actions permissions | All workflows | ✓ |
+- input validation;
+- output encoding;
+- safe external-link behavior;
+- least-privilege workflow permissions;
+- dependency risk;
+- upstream timeout and malformed-response handling;
+- public error-message leakage;
+- rate and resource exhaustion;
+- privacy implications of location data;
+- authorization on write paths.
 
-### Hosting-layer (Cloudflare — must be configured separately)
+## Current architecture note
 
-- HSTS preload enrollment
-- DDoS protection
-- Bot management
-- WAF rules for the community input endpoint
-- Rate limiting at CDN layer (complements in-application rate limiting)
-- Access controls for any admin interfaces
+Do not assume the application uses Supabase or another database merely because it is developed or deployed through a platform that commonly integrates with one. Security findings must be grounded in the actual repository and deployment configuration.
 
-See `DEPLOYMENT_AND_RELEASES.md` for Cloudflare configuration requirements.
+At the time this policy was introduced, the core evidence corpus and current intake views were repository-backed. Any future database-backed community-input or moderation system must ship with explicit authorization rules and tests before public write access is enabled.
 
----
+## Coordinated disclosure
 
-## Responsible disclosure
-
-Bay Evidence commits to:
-
-- Acknowledging reports promptly
-- Keeping reporters informed of progress
-- Coordinating disclosure timing
-- Not taking legal action against good-faith security researchers
-
-We currently do not operate a bug bounty program.
-
----
-
-## Maintainer contact
-
-For non-security inquiries, open a GitHub issue or discussion.
-
-For security matters only: **security@bayevidence.org**
-*(Update this address before public deployment)*
+The project intends to acknowledge good-faith reports, investigate them, and document material remediations. Public disclosure timing should account for user safety and remediation status.
