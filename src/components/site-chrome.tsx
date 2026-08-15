@@ -15,6 +15,7 @@ const NAV = [
   { to: "/documents", label: "Documents" },
   { to: "/timeline", label: "Chronology" },
   { to: "/reports", label: "Reports" },
+  { to: "/citizens-transparency", label: "CTI" },
   { to: "/changes", label: "Updates" },
 ] as const;
 
@@ -107,6 +108,7 @@ export function SiteFooter() {
           <div>
             <div className="font-mono text-[10px] uppercase tracking-[.16em]">Publication</div>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
+              <Link to="/citizens-transparency">Citizens Transparency Institute</Link>
               <Link to="/about-contact">About & contact</Link>
               <Link to="/methodology">Methodology</Link>
               <Link to="/corrections">Corrections</Link>

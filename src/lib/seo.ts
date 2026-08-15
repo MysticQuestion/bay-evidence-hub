@@ -330,6 +330,15 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     priority: 0.7,
   },
   {
+    path: "/citizens-transparency",
+    title: "Citizens Transparency Institute · Bay Evidence",
+    description:
+      "A practical civic intelligence center for public records, OSINT, government data, credit reports, background files, courts, companies, property, money, and accountability.",
+    image: EDITORIAL_IMAGES.records.src,
+    changefreq: "monthly",
+    priority: 0.9,
+  },
+  {
     path: "/spending",
     title: "Public Spending · Bay Evidence",
     description:
