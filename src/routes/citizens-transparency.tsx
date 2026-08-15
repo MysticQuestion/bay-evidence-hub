@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, Outlet, useLocation } from "@tanstack/react-router";
 import {
   ArrowRight,
   BookOpen,
@@ -183,6 +183,13 @@ const SAFETY_RULES = [
 ] as const;
 
 function CitizensTransparencyPage() {
+  const location = useLocation();
+  if (location.pathname !== "/citizens-transparency") return <Outlet />;
+
+  return <CitizensTransparencyHome />;
+}
+
+function CitizensTransparencyHome() {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<(typeof CTI_CATEGORIES)[number]>("All");
   const [agency, setAgency] = useState("");
