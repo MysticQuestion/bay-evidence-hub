@@ -106,13 +106,9 @@ export default {
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
-<<<<<<< HEAD
       const normalized = await normalizeCatastrophicSsrResponse(response);
-      return applySecurityHeaders(normalized, request);
-=======
-      const normalizedResponse = await normalizeCatastrophicSsrResponse(response);
-      return await normalizeSeoResponse(normalizedResponse, request);
->>>>>>> origin/main
+      const seoNormalized = await normalizeSeoResponse(normalized, request);
+      return applySecurityHeaders(seoNormalized, request);
     } catch (error) {
       console.error(error);
       const response = new Response(renderErrorPage(), {

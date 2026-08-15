@@ -1,9 +1,9 @@
-<<<<<<< HEAD
-import { CORPUS_RECORDS } from "@/lib/corpus-ledger";
+import { CORPUS_RECORDS, PUBLIC_CORPUS_RECORDS, type CorpusTier } from "@/lib/corpus-ledger";
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
 import { CLAIMS_EVIDENCE, QUESTION_PATHWAYS, UNKNOWN_REGISTRY } from "@/lib/research-architecture";
 import { REGIONAL_HELP_RESOURCES } from "@/lib/help-resources";
+import { HELP_RESOURCES } from "@/lib/help/resources";
 
 export type SearchItemType =
   | "EVIDENCE"
@@ -139,11 +139,7 @@ export function searchBayEvidence(query: string): SearchItem[] {
     .filter((entry) => entry.score > 0)
     .sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title))
     .map((entry) => entry.item);
-=======
-import { PUBLIC_CORPUS_RECORDS, type CorpusTier } from "@/lib/corpus-ledger";
-import { COUNTY_ROOMS } from "@/lib/county-rooms";
-import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
-import { HELP_RESOURCES } from "@/lib/help/resources";
+}
 
 export type SearchResultType =
   | "EVIDENCE"
@@ -180,7 +176,7 @@ function resultTypeForTier(tier: CorpusTier): SearchResultType {
   return "EVIDENCE";
 }
 
-function buildIndex(): SearchResult[] {
+function buildTypedSearchIndex(): SearchResult[] {
   const results: SearchResult[] = [];
 
   for (const record of PUBLIC_CORPUS_RECORDS) {
@@ -252,7 +248,7 @@ function buildIndex(): SearchResult[] {
   return results;
 }
 
-export const SEARCH_INDEX: SearchResult[] = buildIndex();
+export const TYPED_SEARCH_INDEX: SearchResult[] = buildTypedSearchIndex();
 
 export function searchIndex(query: string, maxResults = 30): SearchResult[] {
   const q = query.toLowerCase().trim();
@@ -262,7 +258,7 @@ export function searchIndex(query: string, maxResults = 30): SearchResult[] {
   const wordPattern = new RegExp(`\\b${escaped}`);
   const scored: Array<{ result: SearchResult; score: number }> = [];
 
-  for (const result of SEARCH_INDEX) {
+  for (const result of TYPED_SEARCH_INDEX) {
     const title = result.title.toLowerCase();
     let score = 0;
 
@@ -281,5 +277,4 @@ export function searchIndex(query: string, maxResults = 30): SearchResult[] {
     .sort((a, b) => b.score - a.score)
     .slice(0, maxResults)
     .map(({ result }) => result);
->>>>>>> origin/main
 }

@@ -18,6 +18,7 @@ import { Route as SweepsRouteImport } from './routes/sweeps'
 import { Route as SpendingRouteImport } from './routes/spending'
 import { Route as SourcesRouteImport } from './routes/sources'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SearchRouteImport } from './routes/search'
 import { Route as ResourcesRouteImport } from './routes/resources'
 import { Route as ResearchDomainsRouteImport } from './routes/research-domains'
 import { Route as ReportsRouteImport } from './routes/reports'
@@ -28,6 +29,7 @@ import { Route as PropertiesRouteImport } from './routes/properties'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as PeopleRouteImport } from './routes/people'
 import { Route as OrganizationsRouteImport } from './routes/organizations'
+import { Route as OaklandHousingVideoLibraryRouteImport } from './routes/oakland-housing-video-library'
 import { Route as Oak311RouteImport } from './routes/oak-311'
 import { Route as NewsRouteImport } from './routes/news'
 import { Route as MethodologyRouteImport } from './routes/methodology'
@@ -48,8 +50,10 @@ import { Route as CountiesRouteImport } from './routes/counties'
 import { Route as CorrectionsRouteImport } from './routes/corrections'
 import { Route as CorpusRouteImport } from './routes/corpus'
 import { Route as ContributeRouteImport } from './routes/contribute'
+import { Route as CommunityInputRouteImport } from './routes/community-input'
 import { Route as CollectionsRouteImport } from './routes/collections'
 import { Route as ClaimsEvidenceRouteImport } from './routes/claims-evidence'
+import { Route as CitizensTransparencyRouteImport } from './routes/citizens-transparency'
 import { Route as ChangesRouteImport } from './routes/changes'
 import { Route as AboutContactRouteImport } from './routes/about-contact'
 import { Route as IndexRouteImport } from './routes/index'
@@ -110,6 +114,11 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SearchRoute = SearchRouteImport.update({
+  id: '/search',
+  path: '/search',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResourcesRoute = ResourcesRouteImport.update({
   id: '/resources',
   path: '/resources',
@@ -160,6 +169,12 @@ const OrganizationsRoute = OrganizationsRouteImport.update({
   path: '/organizations',
   getParentRoute: () => rootRouteImport,
 } as any)
+const OaklandHousingVideoLibraryRoute =
+  OaklandHousingVideoLibraryRouteImport.update({
+    id: '/oakland-housing-video-library',
+    path: '/oakland-housing-video-library',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const Oak311Route = Oak311RouteImport.update({
   id: '/oak-311',
   path: '/oak-311',
@@ -260,6 +275,11 @@ const ContributeRoute = ContributeRouteImport.update({
   path: '/contribute',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CommunityInputRoute = CommunityInputRouteImport.update({
+  id: '/community-input',
+  path: '/community-input',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CollectionsRoute = CollectionsRouteImport.update({
   id: '/collections',
   path: '/collections',
@@ -268,6 +288,11 @@ const CollectionsRoute = CollectionsRouteImport.update({
 const ClaimsEvidenceRoute = ClaimsEvidenceRouteImport.update({
   id: '/claims-evidence',
   path: '/claims-evidence',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CitizensTransparencyRoute = CitizensTransparencyRouteImport.update({
+  id: '/citizens-transparency',
+  path: '/citizens-transparency',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ChangesRoute = ChangesRouteImport.update({
@@ -347,8 +372,10 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-contact': typeof AboutContactRoute
   '/changes': typeof ChangesRoute
+  '/citizens-transparency': typeof CitizensTransparencyRoute
   '/claims-evidence': typeof ClaimsEvidenceRoute
   '/collections': typeof CollectionsRouteWithChildren
+  '/community-input': typeof CommunityInputRoute
   '/contribute': typeof ContributeRoute
   '/corpus': typeof CorpusRoute
   '/corrections': typeof CorrectionsRoute
@@ -369,6 +396,7 @@ export interface FileRoutesByFullPath {
   '/methodology': typeof MethodologyRoute
   '/news': typeof NewsRoute
   '/oak-311': typeof Oak311Route
+  '/oakland-housing-video-library': typeof OaklandHousingVideoLibraryRoute
   '/organizations': typeof OrganizationsRoute
   '/people': typeof PeopleRoute
   '/privacy': typeof PrivacyRoute
@@ -379,6 +407,7 @@ export interface FileRoutesByFullPath {
   '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
+  '/search': typeof SearchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
@@ -404,8 +433,10 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about-contact': typeof AboutContactRoute
   '/changes': typeof ChangesRoute
+  '/citizens-transparency': typeof CitizensTransparencyRoute
   '/claims-evidence': typeof ClaimsEvidenceRoute
   '/collections': typeof CollectionsRouteWithChildren
+  '/community-input': typeof CommunityInputRoute
   '/contribute': typeof ContributeRoute
   '/corpus': typeof CorpusRoute
   '/corrections': typeof CorrectionsRoute
@@ -426,6 +457,7 @@ export interface FileRoutesByTo {
   '/methodology': typeof MethodologyRoute
   '/news': typeof NewsRoute
   '/oak-311': typeof Oak311Route
+  '/oakland-housing-video-library': typeof OaklandHousingVideoLibraryRoute
   '/organizations': typeof OrganizationsRoute
   '/people': typeof PeopleRoute
   '/privacy': typeof PrivacyRoute
@@ -436,6 +468,7 @@ export interface FileRoutesByTo {
   '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
+  '/search': typeof SearchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
@@ -462,8 +495,10 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about-contact': typeof AboutContactRoute
   '/changes': typeof ChangesRoute
+  '/citizens-transparency': typeof CitizensTransparencyRoute
   '/claims-evidence': typeof ClaimsEvidenceRoute
   '/collections': typeof CollectionsRouteWithChildren
+  '/community-input': typeof CommunityInputRoute
   '/contribute': typeof ContributeRoute
   '/corpus': typeof CorpusRoute
   '/corrections': typeof CorrectionsRoute
@@ -484,6 +519,7 @@ export interface FileRoutesById {
   '/methodology': typeof MethodologyRoute
   '/news': typeof NewsRoute
   '/oak-311': typeof Oak311Route
+  '/oakland-housing-video-library': typeof OaklandHousingVideoLibraryRoute
   '/organizations': typeof OrganizationsRoute
   '/people': typeof PeopleRoute
   '/privacy': typeof PrivacyRoute
@@ -494,6 +530,7 @@ export interface FileRoutesById {
   '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
   '/resources': typeof ResourcesRoute
+  '/search': typeof SearchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
@@ -521,8 +558,10 @@ export interface FileRouteTypes {
     | '/'
     | '/about-contact'
     | '/changes'
+    | '/citizens-transparency'
     | '/claims-evidence'
     | '/collections'
+    | '/community-input'
     | '/contribute'
     | '/corpus'
     | '/corrections'
@@ -543,6 +582,7 @@ export interface FileRouteTypes {
     | '/methodology'
     | '/news'
     | '/oak-311'
+    | '/oakland-housing-video-library'
     | '/organizations'
     | '/people'
     | '/privacy'
@@ -553,6 +593,7 @@ export interface FileRouteTypes {
     | '/reports'
     | '/research-domains'
     | '/resources'
+    | '/search'
     | '/sitemap.xml'
     | '/sources'
     | '/spending'
@@ -578,8 +619,10 @@ export interface FileRouteTypes {
     | '/'
     | '/about-contact'
     | '/changes'
+    | '/citizens-transparency'
     | '/claims-evidence'
     | '/collections'
+    | '/community-input'
     | '/contribute'
     | '/corpus'
     | '/corrections'
@@ -600,6 +643,7 @@ export interface FileRouteTypes {
     | '/methodology'
     | '/news'
     | '/oak-311'
+    | '/oakland-housing-video-library'
     | '/organizations'
     | '/people'
     | '/privacy'
@@ -610,6 +654,7 @@ export interface FileRouteTypes {
     | '/reports'
     | '/research-domains'
     | '/resources'
+    | '/search'
     | '/sitemap.xml'
     | '/sources'
     | '/spending'
@@ -635,8 +680,10 @@ export interface FileRouteTypes {
     | '/'
     | '/about-contact'
     | '/changes'
+    | '/citizens-transparency'
     | '/claims-evidence'
     | '/collections'
+    | '/community-input'
     | '/contribute'
     | '/corpus'
     | '/corrections'
@@ -657,6 +704,7 @@ export interface FileRouteTypes {
     | '/methodology'
     | '/news'
     | '/oak-311'
+    | '/oakland-housing-video-library'
     | '/organizations'
     | '/people'
     | '/privacy'
@@ -667,6 +715,7 @@ export interface FileRouteTypes {
     | '/reports'
     | '/research-domains'
     | '/resources'
+    | '/search'
     | '/sitemap.xml'
     | '/sources'
     | '/spending'
@@ -693,8 +742,10 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutContactRoute: typeof AboutContactRoute
   ChangesRoute: typeof ChangesRoute
+  CitizensTransparencyRoute: typeof CitizensTransparencyRoute
   ClaimsEvidenceRoute: typeof ClaimsEvidenceRoute
   CollectionsRoute: typeof CollectionsRouteWithChildren
+  CommunityInputRoute: typeof CommunityInputRoute
   ContributeRoute: typeof ContributeRoute
   CorpusRoute: typeof CorpusRoute
   CorrectionsRoute: typeof CorrectionsRoute
@@ -715,6 +766,7 @@ export interface RootRouteChildren {
   MethodologyRoute: typeof MethodologyRoute
   NewsRoute: typeof NewsRoute
   Oak311Route: typeof Oak311Route
+  OaklandHousingVideoLibraryRoute: typeof OaklandHousingVideoLibraryRoute
   OrganizationsRoute: typeof OrganizationsRoute
   PeopleRoute: typeof PeopleRoute
   PrivacyRoute: typeof PrivacyRoute
@@ -725,6 +777,7 @@ export interface RootRouteChildren {
   ReportsRoute: typeof ReportsRouteWithChildren
   ResearchDomainsRoute: typeof ResearchDomainsRoute
   ResourcesRoute: typeof ResourcesRoute
+  SearchRoute: typeof SearchRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SourcesRoute: typeof SourcesRoute
   SpendingRoute: typeof SpendingRoute
@@ -804,6 +857,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/search': {
+      id: '/search'
+      path: '/search'
+      fullPath: '/search'
+      preLoaderRoute: typeof SearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/resources': {
       id: '/resources'
       path: '/resources'
@@ -872,6 +932,13 @@ declare module '@tanstack/react-router' {
       path: '/organizations'
       fullPath: '/organizations'
       preLoaderRoute: typeof OrganizationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/oakland-housing-video-library': {
+      id: '/oakland-housing-video-library'
+      path: '/oakland-housing-video-library'
+      fullPath: '/oakland-housing-video-library'
+      preLoaderRoute: typeof OaklandHousingVideoLibraryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/oak-311': {
@@ -1014,6 +1081,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContributeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/community-input': {
+      id: '/community-input'
+      path: '/community-input'
+      fullPath: '/community-input'
+      preLoaderRoute: typeof CommunityInputRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/collections': {
       id: '/collections'
       path: '/collections'
@@ -1026,6 +1100,13 @@ declare module '@tanstack/react-router' {
       path: '/claims-evidence'
       fullPath: '/claims-evidence'
       preLoaderRoute: typeof ClaimsEvidenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/citizens-transparency': {
+      id: '/citizens-transparency'
+      path: '/citizens-transparency'
+      fullPath: '/citizens-transparency'
+      preLoaderRoute: typeof CitizensTransparencyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/changes': {
@@ -1188,8 +1269,10 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutContactRoute: AboutContactRoute,
   ChangesRoute: ChangesRoute,
+  CitizensTransparencyRoute: CitizensTransparencyRoute,
   ClaimsEvidenceRoute: ClaimsEvidenceRoute,
   CollectionsRoute: CollectionsRouteWithChildren,
+  CommunityInputRoute: CommunityInputRoute,
   ContributeRoute: ContributeRoute,
   CorpusRoute: CorpusRoute,
   CorrectionsRoute: CorrectionsRoute,
@@ -1210,6 +1293,7 @@ const rootRouteChildren: RootRouteChildren = {
   MethodologyRoute: MethodologyRoute,
   NewsRoute: NewsRoute,
   Oak311Route: Oak311Route,
+  OaklandHousingVideoLibraryRoute: OaklandHousingVideoLibraryRoute,
   OrganizationsRoute: OrganizationsRoute,
   PeopleRoute: PeopleRoute,
   PrivacyRoute: PrivacyRoute,
@@ -1220,6 +1304,7 @@ const rootRouteChildren: RootRouteChildren = {
   ReportsRoute: ReportsRouteWithChildren,
   ResearchDomainsRoute: ResearchDomainsRoute,
   ResourcesRoute: ResourcesRoute,
+  SearchRoute: SearchRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SourcesRoute: SourcesRoute,
   SpendingRoute: SpendingRoute,

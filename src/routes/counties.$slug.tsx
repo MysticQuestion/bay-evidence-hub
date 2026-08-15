@@ -1,14 +1,10 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
 import { countyRoomBySlug } from "@/lib/county-rooms";
-<<<<<<< HEAD
-import { CORPUS_RECORDS } from "@/lib/corpus-ledger";
 import { helpDirectoryForCounty } from "@/lib/help-resources";
-=======
 import { PUBLIC_CORPUS_RECORDS } from "@/lib/corpus-ledger";
 import { PIT_COUNTS } from "@/lib/data/pit-counts";
 import { local2026BySlug } from "@/lib/data/pit-local-2026";
->>>>>>> origin/main
 
 export const Route = createFileRoute("/counties/$slug")({
   loader: ({ params }) => {
@@ -40,7 +36,6 @@ function CountyPage() {
 
   return (
     <>
-<<<<<<< HEAD
       <PageHeader
         eyebrow="County data room"
         title={room.name}
@@ -51,15 +46,6 @@ function CountyPage() {
           <div className="bg-background p-6">
             <div className="evidence-stamp">OFFICIAL SOURCE</div>
             <h2 className="mt-3 font-serif text-2xl">{room.officialDataLabel}</h2>
-=======
-      <PageHeader eyebrow="Place" title={room.name} lede={room.geographyNote} />
-      <main className="mx-auto max-w-6xl space-y-12 px-6 py-10">
-        {/* Official data + methodology */}
-        <section className="grid gap-8 lg:grid-cols-2">
-          <div className="border border-border p-6">
-            <div className="small-caps text-xs text-brick">Official data</div>
-            <h2 className="mt-2 font-serif text-2xl">{room.officialDataLabel}</h2>
->>>>>>> origin/main
             <a
               href={room.officialDataUrl}
               target="_blank"
@@ -69,13 +55,8 @@ function CountyPage() {
               Open official source ↗
             </a>
           </div>
-<<<<<<< HEAD
           <div className="bg-background p-6">
             <div className="evidence-stamp">METHOD NOTE</div>
-=======
-          <div className="border border-border p-6">
-            <div className="small-caps text-xs text-brick">Reading the numbers</div>
->>>>>>> origin/main
             <p className="mt-3 text-sm leading-relaxed text-foreground/85">{room.methodologyNote}</p>
           </div>
           <div className="help-ribbon p-6">
