@@ -6,15 +6,14 @@ import { GlobalSearch } from "@/components/global-search";
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
 
 const NAV = [
-  { to: "/questions", label: "Questions" },
+  { to: "/desks", label: "Desks" },
   { to: "/library", label: "Evidence" },
   { to: "/data", label: "Data" },
-  { to: "/data/comparisons", label: "Compare" },
   { to: "/counties", label: "Places" },
   { to: "/follow-the-money", label: "Money" },
   { to: "/documents", label: "Documents" },
-  { to: "/timeline", label: "Chronology" },
   { to: "/reports", label: "Reports" },
+  { to: "/editorial-review", label: "Review" },
   { to: "/citizens-transparency", label: "CTI" },
   { to: "/changes", label: "Updates" },
 ] as const;
@@ -58,7 +57,7 @@ export function SiteHeader() {
               <i aria-hidden="true" />
               Bay Evidence
             </strong>
-            <small>Nine counties · Housing · Displacement · Public systems</small>
+            <small>Nine counties · Evidence · Money · Public systems</small>
           </Link>
           <div className="prime-actions">
             <GlobalSearch />
@@ -108,6 +107,9 @@ export function SiteFooter() {
           <div>
             <div className="font-mono text-[10px] uppercase tracking-[.16em]">Publication</div>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
+              <Link to="/desks">Editorial desks</Link>
+              <Link to="/editorial-review">Editorial review</Link>
+              <Link to="/media-library">Open media library</Link>
               <Link to="/citizens-transparency">Citizens Transparency Institute</Link>
               <Link to="/about-contact">About & contact</Link>
               <Link to="/methodology">Methodology</Link>
