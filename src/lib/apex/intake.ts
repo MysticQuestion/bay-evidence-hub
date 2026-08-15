@@ -1,13 +1,13 @@
-const TRACKING_PARAM_PREFIXES = ["utm_", "mc_"] as const;
+const TRACKING_PARAM_PREFIXES = ["utm_", "mc_", "_hs"] as const;
 const TRACKING_PARAMS = new Set([
   "fbclid",
   "gclid",
   "dclid",
   "msclkid",
   "igshid",
-  "ref",
-  "ref_src",
-  "source",
+  "mkt_tok",
+  "vero_conv",
+  "vero_id",
 ]);
 
 export interface ApexIntakeFingerprintInput {
@@ -35,6 +35,8 @@ function shouldDropQueryParam(name: string): boolean {
 /**
  * Normalizes a source URL for duplicate detection without pretending that
  * two pages are equivalent when their meaningful query parameters differ.
+ * Generic parameters such as `ref` and `source` are deliberately preserved
+ * because some public systems use them as record selectors rather than ads.
  */
 export function normalizeApexUrl(input: string): string {
   const url = new URL(input.trim());
