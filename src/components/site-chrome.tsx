@@ -6,17 +6,11 @@ import { GlobalSearch } from "@/components/global-search";
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
 
 const NAV = [
-  { to: "/questions", label: "Questions" },
-  { to: "/library", label: "Evidence" },
-  { to: "/data", label: "Data" },
-  { to: "/data/comparisons", label: "Compare" },
-  { to: "/counties", label: "Places" },
-  { to: "/follow-the-money", label: "Money" },
-  { to: "/documents", label: "Documents" },
-  { to: "/timeline", label: "Chronology" },
-  { to: "/reports", label: "Reports" },
-  { to: "/citizens-transparency", label: "CTI" },
-  { to: "/changes", label: "Updates" },
+  { to: "/coverage", label: "Coverage" },
+  { to: "/transparency", label: "Transparency" },
+  { to: "/newsroom", label: "Newsroom" },
+  { to: "/archive", label: "Archive" },
+  { to: "/investigations", label: "Investigations" },
 ] as const;
 
 export function SiteHeader() {
@@ -58,7 +52,7 @@ export function SiteHeader() {
               <i aria-hidden="true" />
               Bay Evidence
             </strong>
-            <small>Nine counties · Housing · Displacement · Public systems</small>
+            <small>Nine counties · Evidence · Investigations · Public accountability</small>
           </Link>
           <div className="prime-actions">
             <GlobalSearch />
@@ -98,8 +92,7 @@ export function SiteFooter() {
           <div>
             <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
-              Independent research and public information about housing, homelessness, displacement,
-              and public systems across the nine-county Bay Area.
+              Independent investigative research, public information, and evidence infrastructure about public power, public money, housing, homelessness, displacement, and institutional accountability across the nine-county Bay Area.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
               Eric-Michael Wilson II · Citizens Transparency Institute
