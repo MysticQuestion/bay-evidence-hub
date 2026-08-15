@@ -92,7 +92,9 @@ export function SiteFooter() {
           <div>
             <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
-              Independent investigative research, public information, and evidence infrastructure about public power, public money, housing, homelessness, displacement, and institutional accountability across the nine-county Bay Area.
+              Independent investigative research, public information, and evidence infrastructure
+              about public power, public money, housing, homelessness, displacement, and
+              institutional accountability across the nine-county Bay Area.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
               Eric-Michael Wilson II · Citizens Transparency Institute
@@ -100,7 +102,10 @@ export function SiteFooter() {
           </div>
           <div>
             <div className="font-mono text-[10px] uppercase tracking-[.16em]">Publication</div>
-            <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
+            <nav
+              className="prime-footer-muted mt-4 grid gap-2"
+              aria-label="Publication policies"
+            >
               <Link to="/citizens-transparency">Citizens Transparency Institute</Link>
               <Link to="/apex">SAGA APEX methodology</Link>
               <Link to="/about-contact">About & contact</Link>
