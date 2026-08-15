@@ -1,257 +1,148 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  PUBLIC_CORPUS_RECORDS,
-  PUBLIC_CORPUS_RECORD_COUNT,
-} from "@/lib/corpus-ledger";
-import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
+import { PUBLIC_CORPUS_RECORDS, PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
-import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
-import { EditorialImage } from "@/components/editorial-image";
+import { EDITORIAL_DESKS, EDITORIAL_REVIEW_QUEUE, OPEN_MEDIA } from "@/lib/editorial-desks";
 import { HomeResearchCarousel } from "@/components/home-research-carousel";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Bay Evidence" },
-      {
-        name: "description",
-        content: "Research, public data, records, and accountability reporting on housing, homelessness, displacement, and public systems across the San Francisco Bay Area.",
-      },
+      { title: "Bay Evidence · Bay Area Accountability Newsroom" },
+      { name: "description", content: "Evidence, public money, housing, land, government performance, institutional power, environment, infrastructure, records, and accountability reporting across the nine-county San Francisco Bay Area." },
       { property: "og:title", content: "Bay Evidence" },
-      { property: "og:description", content: "Housing · Homelessness · Displacement · Public Systems across the nine-county San Francisco Bay Area." },
+      { property: "og:description", content: "Documents, decisions, dollars, places, and public results across the Bay Area." },
     ],
   }),
   component: HomePage,
 });
 
-const CORE_PRODUCTS = [
-  ["Evidence Library", "/library", "Research, public records, journalism, audits, and official data in one searchable collection."],
-  ["Research Review", "/corpus", "A critical review of the strongest Bay Area and California homelessness research published since 2016."],
-  ["Data", "/data", "Counts, indicators, comparisons, downloads, and county-level data for understanding change over time."],
-  ["Places", "/counties", "County-by-county evidence on homelessness, housing pressure, public systems, and local change."],
-  ["Follow the Money", "/follow-the-money", "Track public spending from appropriation and contracts to capacity, outcomes, and long-term results."],
-  ["Primary Documents", "/documents", "Audits, count reports, court decisions, methodology documents, and government records."],
-  ["Updates", "/changes", "Important changes in law, funding, data, oversight, policy, and institutional performance."],
+const DIRECT_PATHS = [
+  ["Questions", "/questions", "Research pathways organized around consequential public questions."],
+  ["Evidence library", "/library", "Research, records, journalism, audits, and official data."],
+  ["Data explorer", "/data/explorer", "Indicators, comparisons, downloads, and county evidence."],
+  ["Primary documents", "/documents", "Audits, contracts, reports, decisions, and methodology files."],
+  ["Chronology", "/timeline", "Events, policy changes, releases, and institutional decisions in sequence."],
+  ["Reports", "/reports", "Long-form research, evidence briefs, and fiscal-accountability publications."],
+  ["Organizations", "/organizations", "Agencies, providers, contractors, committees, and institutional roles."],
+  ["Public spending", "/spending", "Tracked allocations, programs, source records, and missing outcomes."],
+  ["Get help", "/get-help", "Housing, legal, benefits, food, health, safety, and records-access resources."],
 ] as const;
-
-const DESK_LINKS = [
-  ["Research Reports", "/reports", "Long-form CTI research and analysis."],
-  ["Recent Research", "/evidence-brief", "New scholarship and policy analysis."],
-  ["Systems Review", "/systems-review", "Institutions, contracts, spending, and performance."],
-  ["Current Evidence", "/week-in-evidence", "The newest verified reports and records."],
-  ["Oakland Video Library", "/oakland-housing-video-library", "Curated reporting, public forums, and community accounts on Oakland housing."],
-] as const;
-
 
 function HomePage() {
   const latest = PUBLIC_CORPUS_RECORDS
     .filter((record) => record.year === 2026)
     .sort((a, b) => b.legacyId - a.legacyId)
-    .slice(0, 6);
+    .slice(0, 5);
+
+  const hero = OPEN_MEDIA[0];
 
   return (
-    <>
+    <main>
       <section className="mx-auto max-w-7xl px-6 pt-8 md:pt-12">
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-3 border-b border-border pb-2">
-          <div className="stone-category-label">Bay Area Housing & Homelessness</div>
-          <div className="stone-dateline">Nine counties · 2016–present</div>
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border pb-2">
+          <div className="stone-category-label">Bay Area accountability newsroom</div>
+          <div className="stone-dateline">Nine counties · Reviewed 15 Aug 2026</div>
         </div>
 
-        <div className="stone-editorial-grid">
-          <article className="stone-feature-lead">
-            <div>
-              <div className="stone-section-kicker">Regional focus</div>
-              <h1 className="stone-headline mt-5">What is driving homelessness across the Bay Area—and what is changing?</h1>
-              <p className="stone-subhead mt-6 max-w-3xl">
-                Research, public data, audits, official records, and accountability reporting on housing instability, homelessness, displacement, and the public systems responding to them.
-              </p>
-            </div>
-
-            <figure className="mt-8 border-t border-border pt-4">
-              <img
-                src={EDITORIAL_IMAGES.region.src}
-                alt={EDITORIAL_IMAGES.region.alt}
-                className="aspect-[16/7] w-full object-cover grayscale-[12%] contrast-[0.96] saturate-[0.86]"
-                style={{ objectPosition: EDITORIAL_IMAGES.region.position ?? "center" }}
-                fetchPriority="high"
-              />
-              <figcaption className="mt-2 font-serif text-xs italic leading-relaxed text-muted-foreground">{EDITORIAL_IMAGES.region.caption}</figcaption>
-            </figure>
-
-            <div className="mt-8">
-              <p className="stone-deck">
-                Start with the question: why people lose housing, how homelessness changes by place and time, where public money goes, which programs produce durable results, and what the public record still cannot answer.
-              </p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Link to="/questions" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Explore key questions</Link>
-                <Link to="/library" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Search the evidence library</Link>
-              </div>
+        <div className="grid gap-8 border-b-2 border-[var(--stone-ink)] py-8 lg:grid-cols-[1.35fr_.65fr] lg:py-12">
+          <article>
+            <h1 className="max-w-5xl font-serif text-5xl leading-[0.96] md:text-7xl">Documents, decisions, dollars, places, and public results.</h1>
+            <p className="mt-7 max-w-4xl font-serif text-xl leading-relaxed text-muted-foreground">
+              Bay Evidence investigates housing, displacement, public money, land, government performance, institutional power, environment, infrastructure, and surveillance across the San Francisco Bay Area.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link to="/desks" className="border border-primary bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground">Explore editorial desks</Link>
+              <Link to="/library" className="border border-primary px-5 py-3 text-sm font-semibold text-primary">Search {PUBLIC_CORPUS_RECORD_COUNT} sources</Link>
+              <Link to="/editorial-review" className="border border-primary px-5 py-3 text-sm font-semibold text-primary">Current reporting</Link>
             </div>
           </article>
 
-          <aside className="stone-side-column">
-            <div className="stone-category-label">New in 2026</div>
-            <div className="mt-3">
-              {latest.slice(0, 3).map((record) => (
-                <article key={record.legacyId} className="stone-mini-story">
-                  <div className="stone-dateline">{record.year} · {record.jurisdiction}</div>
-                  <a href={record.url} target="_blank" rel="noopener noreferrer" className="mt-2 block font-serif text-lg leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">
-                    {record.title} ↗
-                  </a>
-                  <div className="mt-2 text-xs text-muted-foreground">{record.publisher}</div>
-                </article>
-              ))}
-            </div>
-            <Link to="/timeline" className="mt-5 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">See the chronology →</Link>
-          </aside>
-
-          <aside>
-            <div className="stone-category-label">Read & Explore</div>
-            <div className="mt-3 divide-y divide-border border-t border-border">
-              {DESK_LINKS.map(([name, to, description]) => (
-                <article key={name} className="py-4">
-                  <Link to={to} className="font-serif text-lg leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">{name}</Link>
-                  <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{description}</p>
-                </article>
-              ))}
-            </div>
-          </aside>
+          <figure>
+            <a href={hero.sourceUrl} target="_blank" rel="noopener noreferrer" className="block overflow-hidden bg-muted">
+              <img src={hero.imageUrl} alt={hero.alt} fetchPriority="high" className="aspect-[4/3] h-full w-full object-cover grayscale-[10%]" />
+            </a>
+            <figcaption className="mt-2 text-xs leading-relaxed text-muted-foreground">
+              {hero.title}. {hero.creator}. <a href={hero.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline">{hero.license}</a>.
+            </figcaption>
+          </figure>
         </div>
-      </section>
-
-      <section aria-labelledby="featured-report-title" className="mx-auto max-w-7xl px-6 pt-8">
-        <article className="border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-6 py-7 md:grid md:grid-cols-[1fr_auto] md:items-end md:gap-10 md:px-8 md:py-9">
-          <div>
-            <div className="stone-section-kicker">New research report · July 2026</div>
-            <h2 id="featured-report-title" className="mt-4 max-w-4xl font-serif text-3xl leading-tight md:text-5xl">
-              California at the Edge of the American Housing Crisis
-            </h2>
-            <p className="mt-4 max-w-3xl font-serif text-lg leading-relaxed text-muted-foreground">
-              A literature review of poverty, housing insecurity, and homelessness in the United States, with California as a national stress test.
-            </p>
-            <p className="stone-dateline mt-4">Citizens Transparency Institute of the California San Francisco Bay Area</p>
-          </div>
-          <div className="mt-6 flex flex-col gap-3 md:mt-0 md:items-stretch">
-            <a
-              href="/reports/california-at-edge-of-the-american-housing-crisis"
-              className="inline-flex justify-center border border-primary bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90"
-            >
-              Read report online
-            </a>
-            <a
-              href="/reports/california-poverty-homelessness-literature-review-2026.pdf"
-              download
-              className="inline-flex justify-center border border-primary px-5 py-3 text-sm font-semibold text-primary hover:bg-primary hover:text-primary-foreground"
-            >
-              Download PDF
-            </a>
-          </div>
-        </article>
       </section>
 
       <section className="mx-auto max-w-7xl px-6">
         <div className="stone-metric-strip">
-          <Metric label="Verified source links" value={String(PUBLIC_CORPUS_RECORD_COUNT)} note="research, records, data, and reporting" />
-          <Metric label="Counties" value={String(COUNTY_ROOMS.length)} note="San Francisco Bay Area" />
-          <Metric label="Period covered" value="2016–26" note="historical and current evidence" />
-          <Metric label="CTI reports" value="01" note="long-form research series" />
+          <Metric label="Verified source links" value={String(PUBLIC_CORPUS_RECORD_COUNT)} note="records, research, data, and reporting" />
+          <Metric label="Editorial desks" value={String(EDITORIAL_DESKS.length)} note="permanent accountability coverage" />
+          <Metric label="Active reviews" value={String(EDITORIAL_REVIEW_QUEUE.length)} note="current reporting questions" />
+          <Metric label="Counties" value={String(COUNTY_ROOMS.length)} note="regional evidence rooms" />
         </div>
       </section>
 
-      <HomeResearchCarousel />
-
       <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-        <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <div className="stone-section-kicker">Questions that matter</div>
-            <h2 className="mt-3 font-serif text-4xl md:text-5xl">Begin with the question.</h2>
-          </div>
-          <p className="max-w-md font-serif text-base italic leading-relaxed text-muted-foreground">
-            Follow evidence across agencies, counties, years, and institutions without having to begin with a government acronym or program name.
-          </p>
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div><div className="stone-section-kicker">Coverage</div><h2 className="mt-3 font-serif text-4xl md:text-5xl">Editorial desks</h2></div>
+          <Link to="/desks" className="text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Desk directory →</Link>
         </div>
-
-        <div className="stone-question-grid">
-          {QUESTION_PATHWAYS.map((item, index) => (
-            <article key={item.slug} className="stone-question-card">
-              <div className="stone-dateline">Question {String(index + 1).padStart(2, "0")}</div>
-              <h3 className="mt-4 max-w-xl font-serif text-3xl leading-[1.06]">{item.question}</h3>
-              <p className="mt-5 text-xs leading-relaxed text-muted-foreground">{item.path.slice(0, 6).join(" → ")}</p>
-              <Link to="/questions" className="mt-6 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Explore the question →</Link>
-            </article>
+        <div className="mt-7 grid gap-px border border-border bg-border md:grid-cols-2 lg:grid-cols-3">
+          {EDITORIAL_DESKS.map((desk, index) => (
+            <Link key={desk.slug} to="/desks/$slug" params={{ slug: desk.slug }} className="group flex min-h-[24rem] flex-col bg-background p-6 hover:bg-[var(--stone-olive-soft)]">
+              <div className="font-mono text-xs text-muted-foreground">Desk {String(index + 1).padStart(2, "0")}</div>
+              <h3 className="mt-7 font-serif text-3xl leading-[1.04]">{desk.name}</h3>
+              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{desk.scope}</p>
+              <div className="mt-auto border-t border-border pt-4 text-sm font-semibold text-[var(--stone-olive-dark)] group-hover:underline">Open desk →</div>
+            </Link>
           ))}
         </div>
       </section>
 
       <section className="border-y border-border bg-[var(--stone-paper-light)]">
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-          <div className="stone-section-kicker">Explore Bay Evidence</div>
-          <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
-            <h2 className="font-serif text-4xl md:text-5xl">Research, data, records, and accountability.</h2>
-            <p className="max-w-md text-sm leading-relaxed text-muted-foreground">Move from regional patterns to county evidence, public spending, primary documents, and changes in policy or law.</p>
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div><div className="stone-section-kicker">Editorial review</div><h2 className="mt-3 font-serif text-4xl md:text-5xl">Reporting now</h2></div>
+            <Link to="/editorial-review" className="text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Full review queue →</Link>
           </div>
-
-          <div className="stone-department-grid mt-8">
-            {CORE_PRODUCTS.map(([name, to, description], index) => (
-              <article key={name} className="stone-department">
-                <div className="stone-number">{String(index + 1).padStart(2, "0")}</div>
-                <h3 className="mt-4 font-serif text-2xl leading-tight">{name}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{description}</p>
-                <Link to={to} className="mt-5 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Open →</Link>
-              </article>
-            ))}
+          <div className="mt-7 divide-y divide-border border-y border-border">
+            {EDITORIAL_REVIEW_QUEUE.slice(0, 4).map((review) => {
+              const desk = EDITORIAL_DESKS.find((item) => item.slug === review.desk)!;
+              return (
+                <Link key={review.id} to="/editorial-review" hash={review.id} className="group grid gap-3 py-6 md:grid-cols-[10rem_1fr_8rem] md:items-start">
+                  <div className="font-mono text-xs text-muted-foreground">{desk.shortName}<br />{review.status}</div>
+                  <div><h3 className="font-serif text-2xl leading-tight group-hover:text-[var(--stone-olive-dark)] group-hover:underline">{review.title}</h3><p className="mt-2 max-w-4xl text-sm leading-relaxed text-muted-foreground">{review.question}</p></div>
+                  <div className="font-mono text-xs text-muted-foreground md:text-right">{review.urgency} priority</div>
+                </Link>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-        <div className="stone-thesis-spread">
-          <article>
-            <div className="stone-section-kicker">A central distinction</div>
-            <h2 className="mt-5 max-w-4xl font-serif text-4xl leading-[1.02] md:text-6xl">Producing homelessness is not the same as managing homelessness.</h2>
-            <p className="mt-7 max-w-3xl font-serif text-lg leading-relaxed text-muted-foreground">
-              Housing affordability, income inadequacy, eviction, institutional discharge, violence, benefit interruption, and family-network exhaustion concern pathways into housing loss. Shelter, outreach, coordinated entry, encampment operations, enforcement, treatment, interim housing, permanent supportive housing, and contracting concern the systems that respond afterward. Evidence about one domain cannot automatically answer questions about the other.
-            </p>
-          </article>
+      <HomeResearchCarousel />
 
-          <aside className="bg-[var(--stone-olive-soft)]">
-            <EditorialImage image={EDITORIAL_IMAGES.bay} ratio="wide" className="mb-6" />
-            <div className="stone-category-label">Four major explanations</div>
-            <ol className="mt-4 divide-y divide-[var(--stone-rule)] border-y border-[var(--stone-rule)]">
-              {[
-                "Housing affordability and displacement",
-                "Behavioral health and addiction",
-                "Government capacity and accountability",
-                "Regional politics and burden shifting",
-              ].map((story, index) => (
-                <li key={story} className="grid grid-cols-[2.75rem_1fr] gap-3 py-4">
-                  <span className="font-mono text-xs text-[var(--stone-olive-dark)]">0{index + 1}</span>
-                  <span className="font-serif text-lg leading-snug">{story}</span>
-                </li>
-              ))}
-            </ol>
-            <Link to="/corpus" className="mt-6 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Read the literature review →</Link>
-          </aside>
+      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
+        <div className="stone-section-kicker">Direct access</div>
+        <h2 className="mt-3 font-serif text-4xl md:text-5xl">Research and public service</h2>
+        <div className="mt-7 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+          {DIRECT_PATHS.map(([name, to, description]) => (
+            <Link key={name} to={to} className="group bg-background p-6 hover:bg-[var(--stone-olive-soft)]">
+              <h3 className="font-serif text-2xl group-hover:underline">{name}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{description}</p>
+              <div className="mt-5 text-sm font-semibold text-[var(--stone-olive-dark)]">Open →</div>
+            </Link>
+          ))}
         </div>
       </section>
 
       <section className="border-y border-border bg-[var(--stone-paper-light)]">
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <div className="stone-section-kicker">Recently added</div>
-              <h2 className="mt-3 font-serif text-4xl md:text-5xl">New evidence and reporting</h2>
-            </div>
-            <Link to="/latest-intake" className="text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">See recent additions →</Link>
+            <div><div className="stone-section-kicker">2026 intake</div><h2 className="mt-3 font-serif text-4xl md:text-5xl">Recently added evidence</h2></div>
+            <Link to="/latest-intake" className="text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">All recent additions →</Link>
           </div>
-
-          <div className="mt-7">
+          <div className="mt-7 divide-y divide-border border-y border-border">
             {latest.map((record) => (
-              <article key={record.legacyId} className="stone-record-row">
-                <div className="font-mono text-xs text-[var(--stone-olive-dark)]">{record.year}</div>
+              <article key={record.legacyId} className="grid gap-3 py-5 md:grid-cols-[1fr_14rem_9rem]">
                 <a href={record.url} target="_blank" rel="noopener noreferrer" className="font-serif text-xl leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">{record.title} ↗</a>
                 <div className="text-sm text-muted-foreground">{record.publisher}</div>
-                <div className="text-xs text-muted-foreground">{record.jurisdiction}</div>
+                <div className="font-mono text-xs text-muted-foreground md:text-right">{record.jurisdiction}</div>
               </article>
             ))}
           </div>
@@ -259,26 +150,18 @@ function HomePage() {
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-        <div className="border-y-2 border-[var(--stone-ink)] py-8 text-center">
-          <div className="stone-category-label">Public service</div>
-          <h2 className="mx-auto mt-4 max-w-4xl font-serif text-4xl leading-tight md:text-5xl">Need assistance, or know something the public record is missing?</h2>
-          <div className="mt-7 flex flex-wrap justify-center gap-3">
-            <Link to="/get-help" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Get Help</Link>
-            <Link to="/contribute" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Contribute information</Link>
-            <Link to="/library" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Search the evidence</Link>
+        <div className="grid gap-8 border-y-2 border-[var(--stone-ink)] py-10 md:grid-cols-[1fr_auto] md:items-center">
+          <div><div className="stone-category-label">Public record</div><h2 className="mt-4 max-w-4xl font-serif text-4xl leading-tight md:text-5xl">Have a document, correction, lead, or unanswered question?</h2></div>
+          <div className="flex flex-wrap gap-3">
+            <Link to="/contribute" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Contribute information</Link>
+            <Link to="/corrections" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Request a correction</Link>
           </div>
         </div>
       </section>
-    </>
+    </main>
   );
 }
 
 function Metric({ label, value, note }: { label: string; value: string; note: string }) {
-  return (
-    <div>
-      <div className="small-caps text-xs">{label}</div>
-      <div className="metric-figure mt-1 text-4xl">{value}</div>
-      <div className="mt-1 text-xs text-muted-foreground">{note}</div>
-    </div>
-  );
+  return <div><div className="small-caps text-xs">{label}</div><div className="metric-figure mt-1 text-4xl">{value}</div><div className="mt-1 text-xs text-muted-foreground">{note}</div></div>;
 }
