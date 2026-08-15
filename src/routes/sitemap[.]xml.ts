@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
+import { INVESTIGATION_CASEFILES } from "@/lib/investigation-casefiles";
 import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
 import { PROGRAMS } from "@/lib/data/program-profiles";
 
@@ -17,6 +18,12 @@ interface SitemapEntry {
 // and internal/API paths.
 const STATIC_PATHS: SitemapEntry[] = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
+  { path: "/coverage", changefreq: "weekly", priority: "0.9" },
+  { path: "/transparency", changefreq: "weekly", priority: "0.9" },
+  { path: "/newsroom", changefreq: "daily", priority: "0.9" },
+  { path: "/archive", changefreq: "weekly", priority: "0.9" },
+  { path: "/investigations", changefreq: "weekly", priority: "0.9" },
+  { path: "/apex", changefreq: "monthly", priority: "0.6" },
   { path: "/changes", changefreq: "weekly", priority: "0.6" },
   { path: "/claims-evidence", changefreq: "monthly", priority: "0.7" },
   { path: "/collections", changefreq: "monthly", priority: "0.8" },
@@ -75,11 +82,31 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/citizens-transparency/resources", changefreq: "monthly", priority: "0.9" },
   { path: "/citizens-transparency/safety", changefreq: "monthly", priority: "0.8" },
   { path: "/citizens-transparency/institution-check", changefreq: "monthly", priority: "0.9" },
-  { path: "/citizens-transparency/projects/open-records-workbench", changefreq: "monthly", priority: "0.7" },
-  { path: "/citizens-transparency/projects/citizen-data-audit", changefreq: "monthly", priority: "0.7" },
-  { path: "/citizens-transparency/projects/open-source-verification-lab", changefreq: "monthly", priority: "0.7" },
-  { path: "/citizens-transparency/projects/accountability-casebook", changefreq: "monthly", priority: "0.7" },
-  { path: "/citizens-transparency/projects/oakland-public-assets-contracts", changefreq: "monthly", priority: "0.7" },
+  {
+    path: "/citizens-transparency/projects/open-records-workbench",
+    changefreq: "monthly",
+    priority: "0.7",
+  },
+  {
+    path: "/citizens-transparency/projects/citizen-data-audit",
+    changefreq: "monthly",
+    priority: "0.7",
+  },
+  {
+    path: "/citizens-transparency/projects/open-source-verification-lab",
+    changefreq: "monthly",
+    priority: "0.7",
+  },
+  {
+    path: "/citizens-transparency/projects/accountability-casebook",
+    changefreq: "monthly",
+    priority: "0.7",
+  },
+  {
+    path: "/citizens-transparency/projects/oakland-public-assets-contracts",
+    changefreq: "monthly",
+    priority: "0.7",
+  },
   { path: "/spending", changefreq: "monthly", priority: "0.6" },
   { path: "/sweeps", changefreq: "monthly", priority: "0.6" },
   { path: "/systems-review", changefreq: "monthly", priority: "0.6" },
@@ -105,6 +132,11 @@ export const Route = createFileRoute("/sitemap.xml")({
             path: `/programs/${p.slug}`,
             changefreq: "monthly" as const,
             priority: "0.6",
+          })),
+          ...INVESTIGATION_CASEFILES.map((caseFile) => ({
+            path: `/investigations/${caseFile.slug}`,
+            changefreq: "weekly" as const,
+            priority: "0.8",
           })),
         ];
 
