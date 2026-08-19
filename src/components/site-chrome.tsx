@@ -4,19 +4,15 @@ import { useEffect, useState } from "react";
 import { GlobalSearch } from "@/components/global-search";
 
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
+const EDITORIAL_EMAIL = "editor@bayevidence.com";
 
 const NAV = [
   { to: "/questions", label: "Questions" },
-  { to: "/library", label: "Evidence" },
+  { to: "/library", label: "Library" },
   { to: "/data", label: "Data" },
-  { to: "/data/comparisons", label: "Compare" },
   { to: "/counties", label: "Places" },
-  { to: "/follow-the-money", label: "Money" },
-  { to: "/documents", label: "Documents" },
-  { to: "/timeline", label: "Chronology" },
   { to: "/reports", label: "Reports" },
-  { to: "/citizens-transparency", label: "CTI" },
-  { to: "/changes", label: "Updates" },
+  { to: "/get-help", label: "Get Help" },
 ] as const;
 
 export function SiteHeader() {
@@ -58,13 +54,13 @@ export function SiteHeader() {
               <i aria-hidden="true" />
               Bay Evidence
             </strong>
-            <small>Nine counties · Housing · Displacement · Public systems</small>
+            <small>Alameda · San Francisco · Contra Costa</small>
           </Link>
           <div className="prime-actions">
             <GlobalSearch />
-            <Link to="/get-help" className="prime-utility">
-              <span className="prime-utility-label">Get help</span>
-            </Link>
+            <a className="prime-utility" href={`mailto:${EDITORIAL_EMAIL}`}>
+              <span className="prime-utility-label">Editorial desk</span>
+            </a>
             <button
               type="button"
               className="prime-theme"
@@ -99,28 +95,38 @@ export function SiteFooter() {
             <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
               Independent research and public information about housing, homelessness, displacement,
-              and public systems across the nine-county Bay Area.
+              and public systems, beginning with Alameda, San Francisco, and Contra Costa counties.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
-              Eric-Michael Wilson II · Citizens Transparency Institute
+              Independent research publication by Eric-Michael Wilson II
             </p>
+            <a className="mt-4 inline-block font-semibold" href={`mailto:${EDITORIAL_EMAIL}`}>
+              {EDITORIAL_EMAIL}
+            </a>
           </div>
           <div>
             <div className="font-mono text-[10px] uppercase tracking-[.16em]">Publication</div>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
-              <Link to="/citizens-transparency">Citizens Transparency Institute</Link>
               <Link to="/about-contact">About & contact</Link>
               <Link to="/methodology">Methodology</Link>
               <Link to="/corrections">Corrections</Link>
               <Link to="/privacy">Privacy</Link>
+              <Link to="/terms">Terms</Link>
               <Link to="/contribute">Contribute information</Link>
             </nav>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Coverage</div>
-            <p className="prime-footer-muted mt-4 leading-relaxed">
-              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo · Santa Clara ·
-              Solano · Sonoma
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Research desk</div>
+            <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Research desk links">
+              <Link to="/citizens-transparency">Citizens Transparency Institute</Link>
+              <Link to="/follow-the-money">Follow the Money · partial ledger</Link>
+              <Link to="/documents">Primary documents</Link>
+              <Link to="/timeline">Chronology</Link>
+              <Link to="/changes">Changes</Link>
+              <Link to="/news">News archive</Link>
+            </nav>
+            <p className="prime-footer-muted mt-5 leading-relaxed">
+              Core launch coverage: Alameda · San Francisco · Contra Costa. Broader Bay Area expansion follows as source depth becomes defensible.
             </p>
             <a
               className="mt-4 inline-block"
