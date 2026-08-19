@@ -4,17 +4,34 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
-  useRouterState,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import stonePaperCss from "../stone-paper.css?url";
 import ctiNoirCss from "../cti-noir.css?url";
-import { ORGANIZATION_SCHEMA, syncSeoHead } from "../lib/seo";
 import { SiteHeader, SiteFooter } from "../components/site-chrome";
+
+const PUBLICATION_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "NewsMediaOrganization",
+  name: "Bay Evidence",
+  url: "https://bayevidence.com",
+  logo: "https://bayevidence.com/og-bay-evidence.svg",
+  founder: {
+    "@type": "Person",
+    name: "Eric-Michael Wilson II",
+  },
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "editorial",
+    email: "editor@bayevidence.com",
+  },
+  description:
+    "Independent research and public information about housing, homelessness, displacement, and public systems, beginning with Alameda, San Francisco, and Contra Costa counties.",
+};
 
 function NotFoundComponent() {
   return (
@@ -22,9 +39,7 @@ function NotFoundComponent() {
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">Archive notice</div>
         <h1 className="mt-4 font-serif text-7xl text-foreground">404</h1>
-        <h2 className="mt-4 font-serif text-2xl text-foreground">
-          This record is not in the archive.
-        </h2>
+        <h2 className="mt-4 font-serif text-2xl text-foreground">This record is not in the archive.</h2>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The page may have moved, been corrected, or never existed at this address.
         </p>
@@ -48,9 +63,7 @@ function ErrorComponent({ reset }: { error: Error; reset: () => void }) {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">System notice</div>
-        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">
-          This page did not load.
-        </h1>
+        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">This page did not load.</h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           Try the route again or return to the front page. No finding should depend on a failed interface state.
         </p>
@@ -91,10 +104,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Independent research, public data, records, and accountability reporting on housing, homelessness, displacement, and public systems, beginning with Alameda, San Francisco, and Contra Costa counties.",
       },
       { name: "author", content: "Eric-Michael Wilson II · Bay Evidence" },
-      {
-        property: "og:title",
-        content: "Bay Evidence — Housing, homelessness, and public systems",
-      },
+      { property: "og:title", content: "Bay Evidence — Housing, homelessness, and public systems" },
       {
         property: "og:description",
         content:
@@ -102,10 +112,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      {
-        name: "twitter:title",
-        content: "Bay Evidence — Housing, homelessness, and public systems",
-      },
+      { name: "twitter:title", content: "Bay Evidence — Housing, homelessness, and public systems" },
       {
         name: "twitter:description",
         content:
@@ -129,7 +136,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
     ],
     scripts: [
-      { type: "application/ld+json", children: JSON.stringify(ORGANIZATION_SCHEMA) },
+      { type: "application/ld+json", children: JSON.stringify(PUBLICATION_SCHEMA) },
     ],
   }),
   shellComponent: RootShell,
@@ -158,22 +165,11 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
-function SeoHeadSync() {
-  const pathname = useRouterState({ select: (state) => state.location.pathname });
-
-  useEffect(() => {
-    syncSeoHead(pathname);
-  }, [pathname]);
-
-  return null;
-}
-
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
   return (
     <QueryClientProvider client={queryClient}>
-      <SeoHeadSync />
       <div className="flex min-h-screen flex-col">
         <SiteHeader />
         <main id="main-content" className="flex-1" tabIndex={-1}>
