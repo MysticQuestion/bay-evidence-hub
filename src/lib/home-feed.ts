@@ -22,6 +22,30 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-08-13-ebaldc-property-management-transition",
+    kind: "News",
+    publishedAt: "2026-08-13",
+    title: "Oakland affordable-housing nonprofit plans property-management transition affecting 81 workers",
+    publisher: "San Francisco Chronicle",
+    geography: "East Bay · Alameda + Contra Costa counties",
+    summary:
+      "Chronicle reporting based on a California layoff notice says East Bay Asian Local Development Corp. plans to transition property-management functions to WinnResidential, affecting 81 roles across 24 properties. Included as an operational-governance development; staffing continuity and resident impact require follow-up.",
+    url: "https://www.sfchronicle.com/bayarea/article/layoffs-oakland-housing-nonprofit-22387695.php",
+    fallbackImage: "housing",
+  },
+  {
+    id: "home-2026-07-23-contra-costa-homekey-plus",
+    kind: "News",
+    publishedAt: "2026-07-23",
+    title: "California awards $28.8 million in Homekey+ funding to Contra Costa supportive housing",
+    publisher: "Governor of California",
+    geography: "Contra Costa County",
+    summary:
+      "A primary state award announcement identifies $28.8 million for Choice in Aging, an 82-unit senior development with 62 Homekey+ units, including 30 reserved for veterans. This is a financing milestone, not evidence of completed or occupied housing.",
+    url: "https://www.gov.ca.gov/2026/07/23/governor-newsom-delivers-109-6-million-in-voter-approved-prop-1-funding-for-278-supportive-homes-including-housing-for-veterans/",
+    fallbackImage: "construction",
+  },
+  {
     id: "home-2026-08-11-la-count-method",
     kind: "Data",
     publishedAt: "2026-08-11",
