@@ -18,19 +18,21 @@ export const Route = createFileRoute("/news")({
       {
         name: "description",
         content:
-          "Automated Google News intake into the Bay Evidence archive, filtered by human relevance review. Bay Area homelessness, housing, and safety-net reporting organized by month, county, and article type.",
+          "Editor-reviewed public-source news intake on housing, homelessness, displacement, and public systems, organized by month, county, and article type.",
       },
       { property: "og:title", content: "News Archive · Bay Evidence" },
       {
         property: "og:description",
         content:
-          "Monthly archive of Bay Area homelessness and housing news ingested from Google News RSS and reviewed for regional relevance.",
+          "Editor-reviewed archive of relevant Bay Area housing and homelessness reporting with regional filters and source links.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "/news" }],
-
+    links: [
+      { rel: "canonical", href: "/news" },
+      { rel: "alternate", type: "application/rss+xml", title: "Bay Evidence News", href: "/news.xml" },
+    ],
   }),
   component: NewsArchivePage,
 });
@@ -80,32 +82,21 @@ function NewsArchivePage() {
       <PageHeader
         eyebrow="News Archive"
         title="News Archive"
-        lede="Automated Google News RSS intake into the Bay Evidence corpus, curated by human relevance review. Organized by month and filterable by county and article type."
+        lede="Editor-reviewed intake from public news sources, organized by month and filterable by geography and article type. Inclusion means relevance to the research record, not endorsement of an outlet or claim."
       />
 
       <main className="mx-auto max-w-6xl px-6 py-10">
         <MethodCallout title="How this archive is built">
-          Items arrive through an IFTTT → Google News RSS pipeline into the Bay
-          Evidence News Intake sheet, then pass a human relevance review to
-          remove obvious false positives (e.g. Oakland County, Michigan;
-          Richmond Hill, Ontario; hazmat shelter-in-place; Concord, New
-          Hampshire) and duplicated items. Inclusion here is a relevance
-          signal for the regional record; it does not constitute endorsement
-          of any outlet or claim. Deeper corroboration lives in{" "}
-          <a href="/library" className="underline">
-            Library
-          </a>{" "}
+          Public reporting is collected through a monitored news-feed pipeline and then reviewed by an
+          editor for regional relevance, obvious false positives, and duplicates. Inclusion here is a
+          relevance signal for the research record; it is not verification of every factual assertion
+          in the linked article. Deeper corroboration lives in{" "}
+          <a href="/library" className="underline">Library</a>{" "}
           and{" "}
-          <a href="/timeline" className="underline">
-            Chronology
-          </a>
-          .
+          <a href="/timeline" className="underline">Chronology</a>.
         </MethodCallout>
 
-        <section
-          aria-label="Filter the news archive"
-          className="rule-bottom mt-6 pb-6"
-        >
+        <section aria-label="Filter the news archive" className="rule-bottom mt-6 pb-6">
           <div className="grid gap-4 md:grid-cols-3">
             <label className="block">
               <span className="stone-category-label mb-1 block">Month</span>
@@ -116,27 +107,19 @@ function NewsArchivePage() {
               >
                 <option value="all">All months</option>
                 {months.map((m) => (
-                  <option key={m} value={m}>
-                    {formatNewsArchiveMonth(m)}
-                  </option>
+                  <option key={m} value={m}>{formatNewsArchiveMonth(m)}</option>
                 ))}
               </select>
             </label>
             <label className="block">
-              <span className="stone-category-label mb-1 block">
-                County / geography
-              </span>
+              <span className="stone-category-label mb-1 block">County / geography</span>
               <select
                 value={county}
                 onChange={(e) => setCounty(e.target.value)}
                 className="w-full border border-border bg-transparent px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
               >
-                <option value="all">All counties</option>
-                {NEWS_ARCHIVE_COUNTIES.map((c) => (
-                  <option key={c} value={c}>
-                    {c}
-                  </option>
-                ))}
+                <option value="all">All geographies</option>
+                {NEWS_ARCHIVE_COUNTIES.map((c) => <option key={c} value={c}>{c}</option>)}
               </select>
             </label>
             <label className="block">
@@ -147,57 +130,35 @@ function NewsArchivePage() {
                 className="w-full border border-border bg-transparent px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
               >
                 <option value="all">All types</option>
-                {NEWS_ARCHIVE_ARTICLE_TYPES.map((t) => (
-                  <option key={t} value={t}>
-                    {ARTICLE_TYPE_LABELS[t]}
-                  </option>
-                ))}
+                {NEWS_ARCHIVE_ARTICLE_TYPES.map((t) => <option key={t} value={t}>{ARTICLE_TYPE_LABELS[t]}</option>)}
               </select>
             </label>
           </div>
           <p className="mt-3 text-xs text-muted-foreground">
-            Showing {filtered.length} of {NEWS_ARCHIVE.length} archived items.
+            Showing {filtered.length} of {NEWS_ARCHIVE.length} archived items. Core launch coverage is Alameda, San Francisco, and Contra Costa; California and regional items remain available when they materially affect those counties.
           </p>
         </section>
 
         {byMonth.length === 0 ? (
-          <p className="mt-10 text-sm text-muted-foreground">
-            No archived items match the current filters.
-          </p>
+          <p className="mt-10 text-sm text-muted-foreground">No archived items match the current filters.</p>
         ) : (
           byMonth.map(([monthKey, items]) => (
-            <section
-              key={monthKey}
-              aria-labelledby={`month-${monthKey}`}
-              className="mt-10"
-            >
+            <section key={monthKey} aria-labelledby={`month-${monthKey}`} className="mt-10">
               <div className="mb-4 flex items-baseline justify-between border-t-2 border-[var(--stone-ink)] pt-3">
-                <h2
-                  id={`month-${monthKey}`}
-                  className="font-serif text-2xl md:text-3xl"
-                >
-                  {formatNewsArchiveMonth(monthKey)}
-                </h2>
-                <span className="stone-category-label">
-                  {items.length} item{items.length === 1 ? "" : "s"}
-                </span>
+                <h2 id={`month-${monthKey}`} className="font-serif text-2xl md:text-3xl">{formatNewsArchiveMonth(monthKey)}</h2>
+                <span className="stone-category-label">{items.length} item{items.length === 1 ? "" : "s"}</span>
               </div>
 
               <ul className="divide-y divide-border">
                 {items.map((item) => (
-                  <li key={item.id} className="py-4">
+                  <li key={item.id} id={item.id} className="scroll-mt-28 py-4">
                     <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
-                      <time dateTime={item.publishedAt} className="font-mono">
-                        {item.publishedAt}
-                      </time>
+                      <time dateTime={item.publishedAt} className="font-mono">{item.publishedAt}</time>
                       <span aria-hidden="true">·</span>
                       <span>{item.publisher}</span>
                       <span aria-hidden="true">·</span>
                       <span>{item.geography}</span>
-                      <span
-                        className="ml-auto border border-border px-2 py-0.5 font-mono uppercase tracking-wider"
-                        aria-label={`Article type: ${ARTICLE_TYPE_LABELS[item.articleType]}`}
-                      >
+                      <span className="ml-auto border border-border px-2 py-0.5 font-mono uppercase tracking-wider" aria-label={`Article type: ${ARTICLE_TYPE_LABELS[item.articleType]}`}>
                         {ARTICLE_TYPE_LABELS[item.articleType]}
                       </span>
                     </div>
@@ -207,19 +168,10 @@ function NewsArchivePage() {
                       rel="noopener noreferrer"
                       className="mt-1 block font-serif text-lg leading-snug underline decoration-transparent underline-offset-4 hover:decoration-[var(--stone-brick)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
                     >
-                      {item.title}{" "}
-                      <span aria-hidden="true" className="text-muted-foreground">
-                        ↗
-                      </span>
+                      {item.title} <span aria-hidden="true" className="text-muted-foreground">↗</span>
                     </a>
-                    <div className="mt-1 text-xs text-muted-foreground">
-                      Topic: {item.topic} · Intake: {item.intakeSource}
-                    </div>
-                    {item.editorNote ? (
-                      <p className="mt-1 text-xs italic text-muted-foreground">
-                        Editor note: {item.editorNote}
-                      </p>
-                    ) : null}
+                    <div className="mt-1 text-xs text-muted-foreground">Topic: {item.topic} · Editor-reviewed public-source intake</div>
+                    {item.editorNote ? <p className="mt-1 text-xs italic text-muted-foreground">Editor note: {item.editorNote}</p> : null}
                   </li>
                 ))}
               </ul>
