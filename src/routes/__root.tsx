@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
@@ -20,10 +21,7 @@ const PUBLICATION_SCHEMA = {
   name: "Bay Evidence",
   url: "https://bayevidence.com",
   logo: "https://bayevidence.com/og-bay-evidence.svg",
-  founder: {
-    "@type": "Person",
-    name: "Eric-Michael Wilson II",
-  },
+  founder: { "@type": "Person", name: "Eric-Michael Wilson II" },
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "editorial",
@@ -31,6 +29,28 @@ const PUBLICATION_SCHEMA = {
   },
   description:
     "Independent research and public information about housing, homelessness, displacement, and public systems, beginning with Alameda, San Francisco, and Contra Costa counties.",
+};
+
+const REPORT_METADATA: Record<
+  string,
+  { title: string; description: string; published: string; modified: string; pdf?: string }
+> = {
+  "/reports/2026-pit-demographic-divergence": {
+    title: "Beyond Visibility",
+    description:
+      "Reconciling San Francisco's 2026 Point-in-Time reductions with longitudinal housing retention.",
+    published: "2026-07-11",
+    modified: "2026-08-18",
+    pdf: "https://bayevidence.com/reports/beyond-visibility-july-2026.pdf",
+  },
+  "/reports/california-at-edge-of-the-american-housing-crisis": {
+    title: "California at the Edge of the American Housing Crisis",
+    description:
+      "A literature review of poverty, housing insecurity, and homelessness in the United States, with California as a national stress test.",
+    published: "2026-07-13",
+    modified: "2026-08-18",
+    pdf: "https://bayevidence.com/reports/california-poverty-homelessness-literature-review-2026.pdf",
+  },
 };
 
 function NotFoundComponent() {
@@ -44,10 +64,7 @@ function NotFoundComponent() {
           The page may have moved, been corrected, or never existed at this address.
         </p>
         <div className="mt-6">
-          <Link
-            to="/"
-            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-          >
+          <Link to="/" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">
             Return to Bay Evidence
           </Link>
         </div>
@@ -58,7 +75,6 @@ function NotFoundComponent() {
 
 function ErrorComponent({ reset }: { error: Error; reset: () => void }) {
   const router = useRouter();
-
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
@@ -73,16 +89,11 @@ function ErrorComponent({ reset }: { error: Error; reset: () => void }) {
               router.invalidate();
               reset();
             }}
-            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
           >
             Try again
           </button>
-          <a
-            href="/"
-            className="border border-primary px-4 py-2 text-sm font-semibold text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-          >
-            Go home
-          </a>
+          <a href="/" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Go home</a>
         </div>
       </div>
     </div>
@@ -128,16 +139,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "alternate", type: "application/rss+xml", title: "Bay Evidence News", href: "/news.xml" },
       { rel: "alternate", type: "application/rss+xml", title: "Bay Evidence Changes", href: "/changes.xml" },
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
-      },
     ],
-    scripts: [
-      { type: "application/ld+json", children: JSON.stringify(PUBLICATION_SCHEMA) },
-    ],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(PUBLICATION_SCHEMA) }],
   }),
   shellComponent: RootShell,
   component: RootComponent,
@@ -148,9 +151,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en" data-theme="light">
-      <head>
-        <HeadContent />
-      </head>
+      <head><HeadContent /></head>
       <body>
         <a
           href="#main-content"
@@ -165,16 +166,52 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+function ReportTrustBand() {
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const report = REPORT_METADATA[pathname];
+  if (!report) return null;
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    headline: report.title,
+    description: report.description,
+    author: { "@type": "Person", name: "Eric-Michael Wilson II" },
+    publisher: {
+      "@type": "Organization",
+      name: "Bay Evidence",
+      url: "https://bayevidence.com",
+    },
+    datePublished: report.published,
+    dateModified: report.modified,
+    mainEntityOfPage: `https://bayevidence.com${pathname}`,
+    url: `https://bayevidence.com${pathname}`,
+    ...(report.pdf ? { associatedMedia: { "@type": "MediaObject", contentUrl: report.pdf, encodingFormat: "application/pdf" } } : {}),
+  };
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <div className="border-b border-border bg-muted/20">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3 text-xs">
+          <div><strong>Author:</strong> Eric-Michael Wilson II · Bay Evidence</div>
+          <div className="font-mono text-[10px] uppercase tracking-[.12em] text-muted-foreground">
+            Published {report.published} · Updated {report.modified}
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
-
   return (
     <QueryClientProvider client={queryClient}>
       <div className="flex min-h-screen flex-col">
         <SiteHeader />
-        <main id="main-content" className="flex-1" tabIndex={-1}>
-          <Outlet />
-        </main>
+        <ReportTrustBand />
+        <main id="main-content" className="flex-1" tabIndex={-1}><Outlet /></main>
         <SiteFooter />
       </div>
     </QueryClientProvider>
