@@ -13,10 +13,8 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import stonePaperCss from "../stone-paper.css?url";
 import ctiNoirCss from "../cti-noir.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
 import { ORGANIZATION_SCHEMA, syncSeoHead } from "../lib/seo";
 import { SiteHeader, SiteFooter } from "../components/site-chrome";
-import { BreakingDevelopments } from "../components/breaking-developments";
 
 function NotFoundComponent() {
   return (
@@ -43,12 +41,8 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
-  console.error(error);
+function ErrorComponent({ reset }: { error: Error; reset: () => void }) {
   const router = useRouter();
-  useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
-  }, [error]);
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -58,7 +52,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
           This page did not load.
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          The evidence record is still protected. Try the route again or return to the front page.
+          Try the route again or return to the front page. No finding should depend on a failed interface state.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <button
@@ -87,60 +81,55 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Bay Evidence" },
+      {
+        title:
+          "Bay Evidence — Housing, homelessness, and public systems in Alameda, San Francisco, and Contra Costa",
+      },
       {
         name: "description",
         content:
-          "The Bay Area observatory for housing instability, homelessness, displacement, public systems, research evidence, data quality, accountability, and primary documents.",
+          "Independent research, public data, records, and accountability reporting on housing, homelessness, displacement, and public systems, beginning with Alameda, San Francisco, and Contra Costa counties.",
       },
+      { name: "author", content: "Eric-Michael Wilson II · Bay Evidence" },
       {
-        name: "author",
-        content: "Bay Evidence · Citizens Transparency Institute",
+        property: "og:title",
+        content: "Bay Evidence — Housing, homelessness, and public systems",
       },
-      { property: "og:title", content: "Bay Evidence" },
       {
         property: "og:description",
         content:
-          "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
+          "Independent evidence and accountability reporting beginning with Alameda, San Francisco, and Contra Costa counties.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Bay Evidence" },
+      {
+        name: "twitter:title",
+        content: "Bay Evidence — Housing, homelessness, and public systems",
+      },
       {
         name: "twitter:description",
         content:
-          "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
+          "Independent evidence and accountability reporting beginning with Alameda, San Francisco, and Contra Costa counties.",
       },
-      {
-        property: "og:image",
-        content: "https://bayevidence.com/og-bay-evidence.svg",
-      },
-      {
-        name: "twitter:image",
-        content: "https://bayevidence.com/og-bay-evidence.svg",
-      },
+      { property: "og:image", content: "https://bayevidence.com/og-bay-evidence.svg" },
+      { name: "twitter:image", content: "https://bayevidence.com/og-bay-evidence.svg" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: stonePaperCss },
       { rel: "stylesheet", href: ctiNoirCss },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "alternate", type: "application/rss+xml", title: "Bay Evidence News", href: "/news.xml" },
+      { rel: "alternate", type: "application/rss+xml", title: "Bay Evidence Changes", href: "/changes.xml" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      {
-        rel: "preconnect",
-        href: "https://fonts.gstatic.com",
-        crossOrigin: "anonymous",
-      },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
       },
     ],
     scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify(ORGANIZATION_SCHEMA),
-      },
+      { type: "application/ld+json", children: JSON.stringify(ORGANIZATION_SCHEMA) },
     ],
   }),
   shellComponent: RootShell,
@@ -156,6 +145,12 @@ function RootShell({ children }: { children: ReactNode }) {
         <HeadContent />
       </head>
       <body>
+        <a
+          href="#main-content"
+          className="fixed left-3 top-3 z-[100] -translate-y-24 border border-primary bg-background px-4 py-2 text-sm font-semibold text-foreground shadow-sm transition-transform focus:translate-y-0"
+        >
+          Skip to content
+        </a>
         {children}
         <Scripts />
       </body>
@@ -164,9 +159,7 @@ function RootShell({ children }: { children: ReactNode }) {
 }
 
 function SeoHeadSync() {
-  const pathname = useRouterState({
-    select: (state) => state.location.pathname,
-  });
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
 
   useEffect(() => {
     syncSeoHead(pathname);
@@ -183,10 +176,9 @@ function RootComponent() {
       <SeoHeadSync />
       <div className="flex min-h-screen flex-col">
         <SiteHeader />
-        <main className="flex-1">
+        <main id="main-content" className="flex-1" tabIndex={-1}>
           <Outlet />
         </main>
-        <BreakingDevelopments />
         <SiteFooter />
       </div>
     </QueryClientProvider>
