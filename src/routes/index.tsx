@@ -4,7 +4,6 @@ import {
   PUBLIC_CORPUS_RECORD_COUNT,
 } from "@/lib/corpus-ledger";
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
-import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { EditorialImage } from "@/components/editorial-image";
 import { HomeResearchCarousel } from "@/components/home-research-carousel";
@@ -12,14 +11,26 @@ import { HomeResearchCarousel } from "@/components/home-research-carousel";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Bay Evidence" },
+      {
+        title:
+          "Bay Evidence — Housing, homelessness, and public systems in Alameda, San Francisco, and Contra Costa",
+      },
       {
         name: "description",
-        content: "Research, public data, records, and accountability reporting on housing, homelessness, displacement, and public systems across the San Francisco Bay Area.",
+        content:
+          "Independent research, public data, records, and accountability reporting on housing, homelessness, displacement, and public systems, beginning with Alameda, San Francisco, and Contra Costa counties.",
       },
-      { property: "og:title", content: "Bay Evidence" },
-      { property: "og:description", content: "Housing · Homelessness · Displacement · Public Systems across the nine-county San Francisco Bay Area." },
+      {
+        property: "og:title",
+        content: "Bay Evidence — Housing, homelessness, and public systems",
+      },
+      {
+        property: "og:description",
+        content:
+          "Independent evidence and accountability reporting beginning with Alameda, San Francisco, and Contra Costa counties.",
+      },
     ],
+    links: [{ rel: "canonical", href: "/" }],
   }),
   component: HomePage,
 });
@@ -28,20 +39,19 @@ const CORE_PRODUCTS = [
   ["Evidence Library", "/library", "Research, public records, journalism, audits, and official data in one searchable collection."],
   ["Research Review", "/corpus", "A critical review of the strongest Bay Area and California homelessness research published since 2016."],
   ["Data", "/data", "Counts, indicators, comparisons, downloads, and county-level data for understanding change over time."],
-  ["Places", "/counties", "County-by-county evidence on homelessness, housing pressure, public systems, and local change."],
-  ["Follow the Money", "/follow-the-money", "Track public spending from appropriation and contracts to capacity, outcomes, and long-term results."],
+  ["Places", "/counties", "Evidence rooms for Alameda, San Francisco, and Contra Costa, with broader expansion deferred until source depth is sufficient."],
+  ["Follow the Money · partial ledger", "/follow-the-money", "A framework and partial ledger connecting appropriations, contracts, capacity, and documented outcomes without pretending the expenditure record is complete."],
   ["Primary Documents", "/documents", "Audits, count reports, court decisions, methodology documents, and government records."],
   ["Updates", "/changes", "Important changes in law, funding, data, oversight, policy, and institutional performance."],
 ] as const;
 
 const DESK_LINKS = [
-  ["Research Reports", "/reports", "Long-form CTI research and analysis."],
+  ["Research Reports", "/reports", "Long-form Bay Evidence research and analysis."],
   ["Recent Research", "/evidence-brief", "New scholarship and policy analysis."],
   ["Systems Review", "/systems-review", "Institutions, contracts, spending, and performance."],
   ["Current Evidence", "/week-in-evidence", "The newest verified reports and records."],
   ["Oakland Video Library", "/oakland-housing-video-library", "Curated reporting, public forums, and community accounts on Oakland housing."],
 ] as const;
-
 
 function HomePage() {
   const latest = PUBLIC_CORPUS_RECORDS
@@ -53,15 +63,15 @@ function HomePage() {
     <>
       <section className="mx-auto max-w-7xl px-6 pt-8 md:pt-12">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-3 border-b border-border pb-2">
-          <div className="stone-category-label">Bay Area Housing & Homelessness</div>
-          <div className="stone-dateline">Nine counties · 2016–present</div>
+          <div className="stone-category-label">Housing, Homelessness & Public Systems</div>
+          <div className="stone-dateline">Alameda · San Francisco · Contra Costa · 2016–present</div>
         </div>
 
         <div className="stone-editorial-grid">
           <article className="stone-feature-lead">
             <div>
-              <div className="stone-section-kicker">Regional focus</div>
-              <h1 className="stone-headline mt-5">What is driving homelessness across the Bay Area—and what is changing?</h1>
+              <div className="stone-section-kicker">Initial regional focus</div>
+              <h1 className="stone-headline mt-5">What is driving homelessness across Alameda, San Francisco, and Contra Costa—and what is changing?</h1>
               <p className="stone-subhead mt-6 max-w-3xl">
                 Research, public data, audits, official records, and accountability reporting on housing instability, homelessness, displacement, and the public systems responding to them.
               </p>
@@ -80,7 +90,7 @@ function HomePage() {
 
             <div className="mt-8">
               <p className="stone-deck">
-                Start with the question: why people lose housing, how homelessness changes by place and time, where public money goes, which programs produce durable results, and what the public record still cannot answer.
+                Start with the question: why people lose housing, how homelessness changes by place and time, where public money goes, which programs produce durable results, and what the public record still cannot answer. Broader Bay Area coverage will be added when the evidence base is strong enough to deserve it.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link to="/questions" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Explore key questions</Link>
@@ -122,14 +132,14 @@ function HomePage() {
       <section aria-labelledby="featured-report-title" className="mx-auto max-w-7xl px-6 pt-8">
         <article className="border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-6 py-7 md:grid md:grid-cols-[1fr_auto] md:items-end md:gap-10 md:px-8 md:py-9">
           <div>
-            <div className="stone-section-kicker">New research report · July 2026</div>
+            <div className="stone-section-kicker">Research report · July 2026</div>
             <h2 id="featured-report-title" className="mt-4 max-w-4xl font-serif text-3xl leading-tight md:text-5xl">
               California at the Edge of the American Housing Crisis
             </h2>
             <p className="mt-4 max-w-3xl font-serif text-lg leading-relaxed text-muted-foreground">
               A literature review of poverty, housing insecurity, and homelessness in the United States, with California as a national stress test.
             </p>
-            <p className="stone-dateline mt-4">Citizens Transparency Institute of the California San Francisco Bay Area</p>
+            <p className="stone-dateline mt-4">Eric-Michael Wilson II · Bay Evidence</p>
           </div>
           <div className="mt-6 flex flex-col gap-3 md:mt-0 md:items-stretch">
             <a
@@ -152,9 +162,9 @@ function HomePage() {
       <section className="mx-auto max-w-7xl px-6">
         <div className="stone-metric-strip">
           <Metric label="Verified source links" value={String(PUBLIC_CORPUS_RECORD_COUNT)} note="research, records, data, and reporting" />
-          <Metric label="Counties" value={String(COUNTY_ROOMS.length)} note="San Francisco Bay Area" />
+          <Metric label="Core counties" value="03" note="Alameda · San Francisco · Contra Costa" />
           <Metric label="Period covered" value="2016–26" note="historical and current evidence" />
-          <Metric label="CTI reports" value="01" note="long-form research series" />
+          <Metric label="Published reports" value="02" note="long-form research and evidence briefs" />
         </div>
       </section>
 
@@ -177,7 +187,13 @@ function HomePage() {
               <div className="stone-dateline">Question {String(index + 1).padStart(2, "0")}</div>
               <h3 className="mt-4 max-w-xl font-serif text-3xl leading-[1.06]">{item.question}</h3>
               <p className="mt-5 text-xs leading-relaxed text-muted-foreground">{item.path.slice(0, 6).join(" → ")}</p>
-              <Link to="/questions" className="mt-6 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Explore the question →</Link>
+              <Link
+                to="/questions/$slug"
+                params={{ slug: item.slug }}
+                className="mt-6 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline"
+              >
+                Explore the question →
+              </Link>
             </article>
           ))}
         </div>
@@ -188,7 +204,7 @@ function HomePage() {
           <div className="stone-section-kicker">Explore Bay Evidence</div>
           <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
             <h2 className="font-serif text-4xl md:text-5xl">Research, data, records, and accountability.</h2>
-            <p className="max-w-md text-sm leading-relaxed text-muted-foreground">Move from regional patterns to county evidence, public spending, primary documents, and changes in policy or law.</p>
+            <p className="max-w-md text-sm leading-relaxed text-muted-foreground">Move from three-county evidence to public spending, primary documents, and changes in policy or law.</p>
           </div>
 
           <div className="stone-department-grid mt-8">
