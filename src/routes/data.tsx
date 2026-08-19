@@ -1,16 +1,25 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
-import { EditorialImage } from "@/components/editorial-image";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
+import { EditorialImage } from "@/components/editorial-image";
 
 export const Route = createFileRoute("/data")({
-  head: () => ({ meta: [{ title: "Data · Bay Evidence" }] }),
+  head: () => ({
+    meta: [
+      { title: "Data · Bay Evidence" },
+      {
+        name: "description",
+        content:
+          "Counts, indicators, comparisons, source exploration, downloads, and data-quality guidance for Bay Evidence core coverage in Alameda, San Francisco, and Contra Costa.",
+      },
+    ],
+    links: [{ rel: "canonical", href: "/data" }],
+  }),
   component: DataPage,
 });
 
 const PRODUCTS = [
   ["Indicators", "/data/indicators", "Definitions, units, source systems, update frequency, and limits for the measures used across Bay Evidence."],
-  ["Maps", "/data/maps", "Geographic views across region, county, city, district, neighborhood, corridor, and facility."],
   ["Comparisons", "/data/comparisons", "Cross-county and cross-jurisdiction comparisons with clear warnings when measures are not directly comparable."],
   ["Source Explorer", "/data/explorer", "See how verified sources are distributed by year, publisher, geography, and broad source type."],
   ["Downloads", "/data/downloads", "Export the verified public source list as CSV or JSON for research and independent analysis."],
@@ -46,6 +55,10 @@ function DataPage() {
             </article>
           ))}
         </div>
+
+        <p className="mt-8 border-l-4 border-brick pl-4 text-sm leading-relaxed text-muted-foreground">
+          Geographic visualization will return only when Bay Evidence has an actual map product worth publishing. The former placeholder route now redirects here rather than presenting an unfinished room.
+        </p>
       </main>
     </>
   );
