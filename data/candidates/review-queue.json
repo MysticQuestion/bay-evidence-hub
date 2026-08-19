@@ -1,7 +1,396 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-18T13:28:35.494Z",
+  "updatedAt": "2026-08-19T13:30:03.364Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-c8b8634bcae15374",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMid0FVX3lxTFBFaGQyM2ZncGhnNFczLUVxUTktb05TRXBnMFYweTdDU0VvVzRHdEt2RkZWMnJGeFlvM01OZmZTVTNYZjJYemFjQVJaRnhqZVAwYUpBN2JOaFVyaUdGdXpkRVBNazE3Nm9kM3pueEcwa05MVENsRE5z?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area housing displacement public systems",
+      "title": "Coastal displacement and access to the local seafood system in Culebra, Puerto Rico - frontiersin.org",
+      "authors": [],
+      "publisher": "frontiersin.org",
+      "publisherUrl": "https://www.frontiersin.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFaGQyM2ZncGhnNFczLUVxUTktb05TRXBnMFYweTdDU0VvVzRHdEt2RkZWMnJGeFlvM01OZmZTVTNYZjJYemFjQVJaRnhqZVAwYUpBN2JOaFVyaUdGdXpkRVBNazE3Nm9kM3pueEcwa05MVENsRE5z?oc=5",
+      "publicationDate": "2026-08-17T07:00:00.000Z",
+      "retrievalDate": "2026-08-19T13:30:03.364Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-de93602201535c26",
+      "dedupeKey": "doi:10.1016/j.envc.2026.101611",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "An integrated DFMA, DFD, and CE framework for disaster shelter response: A case study of transitional shelter design in the Philippines",
+      "authors": [
+        "Cheryl Lyne C. Roxas",
+        "Bernardo A. Lejano"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.envc.2026.101611",
+      "canonicalUrl": "https://doi.org/10.1016/j.envc.2026.101611",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-08-19T13:30:03.364Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-aaa336a96396732d",
+      "dedupeKey": "doi:10.1016/j.jseaes.2026.107266",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Thermal stability of methyltrimethyltridecylchromans (MTTCs) in reservoired oils in the Miaoxi area, Bohai Bay Basin, East China",
+      "authors": [
+        "Xiaoyong Yang",
+        "Youjun Tang",
+        "Peng Sun",
+        "Yiming Hu",
+        "Haifeng Yang",
+        "Feilong Wang"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jseaes.2026.107266",
+      "canonicalUrl": "https://doi.org/10.1016/j.jseaes.2026.107266",
+      "publicationDate": "2026-11",
+      "retrievalDate": "2026-08-19T13:30:03.364Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b6eda625e8bf7db4",
+      "dedupeKey": "doi:10.1007/s00520-026-11125-8",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Expanding the lexicon: integrating medical rehabilitation and prehabilitation into “supportive care”",
+      "authors": [
+        "Saumya Dixit",
+        "Mahesh alias Vibhav M. Sanzgiri"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s00520-026-11125-8",
+      "canonicalUrl": "https://doi.org/10.1007/s00520-026-11125-8",
+      "publicationDate": "2026-08-19",
+      "retrievalDate": "2026-08-19T13:30:03.364Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6f433818626d514c",
+      "dedupeKey": "doi:10.1016/j.childyouth.2026.109236",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Applying the ADAPT-ITT framework to develop a team-based mental health support model for young adults transitioning from homelessness to housing",
+      "authors": [
+        "Sarah C. Narendorf",
+        "Brittney Singletary",
+        "Marcus Brown",
+        "Umaira Khan",
+        "Gregory Gomez",
+        "Prince Hayward",
+        "Daniel Herman",
+        "Diane Santa Maria",
+        "Maurice Gattis",
+        "Michelle R. Munson"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.childyouth.2026.109236",
+      "canonicalUrl": "https://doi.org/10.1016/j.childyouth.2026.109236",
+      "publicationDate": "2026-11",
+      "retrievalDate": "2026-08-19T13:30:03.364Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b6fd415dbda28e7f",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10539794/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Effects of nurse-led or nurse-coordinated post-discharge supportive care interventions on quality of life and recovery outcomes following surgery for esophageal or gastric cancer: a systematic review and meta-analysis",
+      "authors": [
+        "Qiyuan Liu",
+        "Jing Yao",
+        "Longxia Wei",
+        "Lingyun Zhou"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10539794/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10539794/v1",
+      "publicationDate": "2026-08-19",
+      "retrievalDate": "2026-08-19T13:30:03.364Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d577d86cdcc858bc",
+      "dedupeKey": "doi:10.1080/14635240.2026.2721199",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Homelessness: sustained political leadership is needed",
+      "authors": [
+        "Anne Whitcombe"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/14635240.2026.2721199",
+      "canonicalUrl": "https://doi.org/10.1080/14635240.2026.2721199",
+      "publicationDate": "2026-08-19",
+      "retrievalDate": "2026-08-19T13:30:03.364Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-57d7b04f9153346d",
+      "dedupeKey": "doi:10.1080/15555240.2026.2717570",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Life satisfaction of workers across employment sectors and occupational groups",
+      "authors": [
+        "Emel Mirza"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/15555240.2026.2717570",
+      "canonicalUrl": "https://doi.org/10.1080/15555240.2026.2717570",
+      "publicationDate": "2026-08-18",
+      "retrievalDate": "2026-08-19T13:30:03.364Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5a97e61072c7b180",
+      "dedupeKey": "doi:10.1080/09669582.2026.2718992",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "County-level electoral support for affordable housing policies in tourism-dependent economies: spatial variation of Proposition 123 in Colorado, USA",
+      "authors": [
+        "Bryan Breidenbach",
+        "Jamie Dahl",
+        "Sarah E. Walker"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/09669582.2026.2718992",
+      "canonicalUrl": "https://doi.org/10.1080/09669582.2026.2718992",
+      "publicationDate": "2026-08-18",
+      "retrievalDate": "2026-08-19T13:30:03.364Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-8a56d0170c13977f",
       "dedupeKey": "doi:10.1016/j.iliver.2026.100254",
