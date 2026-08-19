@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import stonePaperCss from "../stone-paper.css?url";
+import ctiNoirCss from "../cti-noir.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { ORGANIZATION_SCHEMA, syncSeoHead } from "../lib/seo";
 import { SiteHeader, SiteFooter } from "../components/site-chrome";
@@ -122,6 +123,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     links: [
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: stonePaperCss },
+      { rel: "stylesheet", href: ctiNoirCss },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       {
