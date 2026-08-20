@@ -1,7 +1,449 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-19T13:30:03.364Z",
+  "updatedAt": "2026-08-20T13:32:00.086Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-5a38852822b3cad4",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxhRW01bTRsTVc5dDk2VnZRQWZkaUU1cHBWZTZQS1Q2VlJOcmpxZzFSM29TWkF6aENDVTg2bWJCbExvNlRnOEJwb2xVM3BSbEZWYi1WMmRmT25ZeWY3azZwMUEwZHNkZEdDMXhlQUlyZlBPTzhvMzJBOXJHbUFiN2RGbnBkQ1d0Q1hxektPUGx0c19KaVljOW11T1VSZWdOdjI3aWppdnZqaDM1WmpJc1J3?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Contra Costa County housing shelter displacement",
+      "title": "Richmond Tiny House Village Farm & Garden set to open its gates - Richmond Standard",
+      "authors": [],
+      "publisher": "Richmond Standard",
+      "publisherUrl": "https://richmondstandard.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxhRW01bTRsTVc5dDk2VnZRQWZkaUU1cHBWZTZQS1Q2VlJOcmpxZzFSM29TWkF6aENDVTg2bWJCbExvNlRnOEJwb2xVM3BSbEZWYi1WMmRmT25ZeWY3azZwMUEwZHNkZEdDMXhlQUlyZlBPTzhvMzJBOXJHbUFiN2RGbnBkQ1d0Q1hxektPUGx0c19KaVljOW11T1VSZWdOdjI3aWppdnZqaDM1WmpJc1J3?oc=5",
+      "publicationDate": "2026-08-19T23:59:27.000Z",
+      "retrievalDate": "2026-08-20T13:32:00.086Z",
+      "referencePeriod": null,
+      "geographies": [
+        "Contra Costa County"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7d2971d8630e3d21",
+      "dedupeKey": "doi:10.1016/j.envres.2026.125433",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Associations between aromatic amines and oxidative stress biomarkers among pregnant women in the San Francisco Bay Area of California",
+      "authors": [
+        "Madeline Chandler",
+        "Tracey J. Woodruff",
+        "Rachel Morello-Frosch",
+        "Amy M. Padula",
+        "Kurunthachalam Kannan",
+        "Ginger L. Milne",
+        "Stephanie M. Eick"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.envres.2026.125433",
+      "canonicalUrl": "https://doi.org/10.1016/j.envres.2026.125433",
+      "publicationDate": "2026-10",
+      "retrievalDate": "2026-08-20T13:32:00.086Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-0a3bbd4ccf17838a",
+      "dedupeKey": "doi:10.1109/tcst.2026.3704140",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Congestion Pricing for Efficiency and Equity: Theory and Applications to the San Francisco Bay Area",
+      "authors": [
+        "Chinmay Maheshwari",
+        "Kshitij Kulkarni",
+        "Druv Pai",
+        "Yanling Sang",
+        "Rachel Yang",
+        "Manxi Wu",
+        "Shankar Sastry"
+      ],
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "doi": "10.1109/tcst.2026.3704140",
+      "canonicalUrl": "https://doi.org/10.1109/tcst.2026.3704140",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-08-20T13:32:00.086Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-da030cb76d3c5716",
+      "dedupeKey": "doi:10.1556/032.2026.00143",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Digital talent mobility and economic growth in greater bay area: Spatial moderation effect of artificial intelligence and population ageing",
+      "authors": [
+        "Yuanfang Chen"
+      ],
+      "publisher": "Akademiai Kiado Zrt.",
+      "doi": "10.1556/032.2026.00143",
+      "canonicalUrl": "https://doi.org/10.1556/032.2026.00143",
+      "publicationDate": "2026-08-19",
+      "retrievalDate": "2026-08-20T13:32:00.086Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b76d67024b029fc1",
+      "dedupeKey": "doi:10.56201/wjeds.v11.no5.2026.pg41.56",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Identifying Demand Gaps in Campus Digital Consumption among  University Students in the Guangdong–Hong Kong–Macao Greater  Bay Area: Evidence from the Critical Incident Technique",
+      "authors": [
+        "I-Ching Chen"
+      ],
+      "publisher": "IIARD Publication Co.",
+      "doi": "10.56201/wjeds.v11.no5.2026.pg41.56",
+      "canonicalUrl": "https://doi.org/10.56201/wjeds.v11.no5.2026.pg41.56",
+      "publicationDate": "2026-08-19",
+      "retrievalDate": "2026-08-20T13:32:00.086Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-eb411759afb8c08d",
+      "dedupeKey": "doi:10.1080/13676261.2026.2714079",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "The familisation of student finance: connecting housing, finance and inequality outcomes in higher education",
+      "authors": [
+        "Misa Izuhara",
+        "Marii Paskov"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/13676261.2026.2714079",
+      "canonicalUrl": "https://doi.org/10.1080/13676261.2026.2714079",
+      "publicationDate": "2026-08-19",
+      "retrievalDate": "2026-08-20T13:32:00.086Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-72e0be973ca58ffd",
+      "dedupeKey": "doi:10.1080/13504851.2026.2720567",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "To profit or not to profit? Evidence from Chile’s for-profit voucher schools",
+      "authors": [
+        "Bárbara Boggiano",
+        "Cristián Sánchez",
+        "Rocío Valdebenito"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/13504851.2026.2720567",
+      "canonicalUrl": "https://doi.org/10.1080/13504851.2026.2720567",
+      "publicationDate": "2026-08-20",
+      "retrievalDate": "2026-08-20T13:32:00.086Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b18a426ca335d03e",
+      "dedupeKey": "doi:10.1080/15555240.2026.2712360",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "An action-oriented framework for well-being",
+      "authors": [
+        "José Ferreira Pinto",
+        "José C. Alves"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/15555240.2026.2712360",
+      "canonicalUrl": "https://doi.org/10.1080/15555240.2026.2712360",
+      "publicationDate": "2026-08-19",
+      "retrievalDate": "2026-08-20T13:32:00.086Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a8946bebb5590642",
+      "dedupeKey": "doi:10.1080/07352166.2026.2699125",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Planning accessible housing for people with environmental illness: Lessons from three affordable housing projects",
+      "authors": [
+        "Justin D. Stern"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/07352166.2026.2699125",
+      "canonicalUrl": "https://doi.org/10.1080/07352166.2026.2699125",
+      "publicationDate": "2026-08-19",
+      "retrievalDate": "2026-08-20T13:32:00.086Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8b693bb9d44236bf",
+      "dedupeKey": "doi:10.1007/s10901-026-10334-1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Transformative transitional housing in post-war Syria: integrating vernacular spatial principles using sustainable and affordable materials and low-carbon earthen construction",
+      "authors": [
+        "Hiba Ajaj",
+        "Enes Yaşa",
+        "Selahattin Ersoy"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10901-026-10334-1",
+      "canonicalUrl": "https://doi.org/10.1007/s10901-026-10334-1",
+      "publicationDate": "2026-08-20",
+      "retrievalDate": "2026-08-20T13:32:00.086Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-c8b8634bcae15374",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMid0FVX3lxTFBFaGQyM2ZncGhnNFczLUVxUTktb05TRXBnMFYweTdDU0VvVzRHdEt2RkZWMnJGeFlvM01OZmZTVTNYZjJYemFjQVJaRnhqZVAwYUpBN2JOaFVyaUdGdXpkRVBNazE3Nm9kM3pueEcwa05MVENsRE5z?oc=5",
