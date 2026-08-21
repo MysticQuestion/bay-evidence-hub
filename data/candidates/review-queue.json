@@ -1,7 +1,223 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-20T13:32:00.086Z",
+  "updatedAt": "2026-08-21T13:30:44.309Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-752b6030825be572",
+      "dedupeKey": "doi:10.1080/12265934.2026.2715999",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Bidirectional impact of working from home on housing satisfaction during COVID-19: evidence from Seoul Metropolitan Area",
+      "authors": [
+        "Kiseong Jeong",
+        "Jaebin Lim"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/12265934.2026.2715999",
+      "canonicalUrl": "https://doi.org/10.1080/12265934.2026.2715999",
+      "publicationDate": "2026-08-20",
+      "retrievalDate": "2026-08-21T13:30:44.309Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-86b19b84be2d843f",
+      "dedupeKey": "doi:10.65582/gd.2026.009",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Modular Construction and Climate Change Mitigation: Lifecycle Carbon Impacts of Prefabricated Housing Systems",
+      "authors": [
+        "Benjamin Moral",
+        "Williams Idakwoji"
+      ],
+      "publisher": "Caravel Press",
+      "doi": "10.65582/gd.2026.009",
+      "canonicalUrl": "https://doi.org/10.65582/gd.2026.009",
+      "publicationDate": "2026-08-21",
+      "retrievalDate": "2026-08-21T13:30:44.309Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f3f0fb1ac3e08cae",
+      "dedupeKey": "doi:10.1111/ruso.70063",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Unincorporated and Unequal: Housing and Environmental Inequality Among Women Farmworkers in Rural California",
+      "authors": [
+        "Evelyn Pruneda"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1111/ruso.70063",
+      "canonicalUrl": "https://doi.org/10.1111/ruso.70063",
+      "publicationDate": "2026-08-20",
+      "retrievalDate": "2026-08-21T13:30:44.309Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-058437e776bf0404",
+      "dedupeKey": "doi:10.5206/ijoh.2026.2.24082",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Partnership in Data Exploration (PiDE) Framework: A Case Study for Community Partnerships using Linked Homelessness Data",
+      "authors": [
+        "Emily Gunn",
+        "Teale Masrani",
+        "Gina Dimitropoulos",
+        "Kat Main",
+        "Nicole Jackson",
+        "Sam Elliot",
+        "Geoffrey Messier"
+      ],
+      "publisher": "University of Western Ontario, Western Libraries",
+      "doi": "10.5206/ijoh.2026.2.24082",
+      "canonicalUrl": "https://doi.org/10.5206/ijoh.2026.2.24082",
+      "publicationDate": "2026-08-19",
+      "retrievalDate": "2026-08-21T13:30:44.309Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4375009e05997f56",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMilwFBVV95cUxNb1F3ODNlV1BxcFdjY09OZkFfc2dtaF9ncmN3YVc2YmhCa3VmaENuOFdQcEUtdUM1dVN4WF9IQUZEaldoc0ZHOW9vTmZJeG5GUnhxc2h0cmNlV2VCWjFnS19QNUd6UnBScmQtSjlYQm8yakpoSGZJT0xVMVlzRlpIRlNaa0Z3T0ItSFJBY3U0UDZ2OGxUdThv0gGXAUFVX3lxTE1vUXc4M2VXUHFwV2NjT05mQV9zZ21oX2dyY3dhVzZiaEJrdWZoQ244V1BwRS11QzV1U3hYX0hBRkRqV2hzRkc5b29OZkl4bkZSeHFzaHRyY2VXZUJaMWdLX1A1R3pScFJyZC1KOVhCbzJqSmhIZklPTFUxWXNGWkhGU1prRndPQi1IUkFjdTRQNnY4bFR1OG8?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Santa Clara County housing shelter displacement",
+      "title": "His rent is $0. A Bay Area affordable housing surge made it possible - East Bay Times",
+      "authors": [],
+      "publisher": "East Bay Times",
+      "publisherUrl": "https://www.eastbaytimes.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb1F3ODNlV1BxcFdjY09OZkFfc2dtaF9ncmN3YVc2YmhCa3VmaENuOFdQcEUtdUM1dVN4WF9IQUZEaldoc0ZHOW9vTmZJeG5GUnhxc2h0cmNlV2VCWjFnS19QNUd6UnBScmQtSjlYQm8yakpoSGZJT0xVMVlzRlpIRlNaa0Z3T0ItSFJBY3U0UDZ2OGxUdThv0gGXAUFVX3lxTE1vUXc4M2VXUHFwV2NjT05mQV9zZ21oX2dyY3dhVzZiaEJrdWZoQ244V1BwRS11QzV1U3hYX0hBRkRqV2hzRkc5b29OZkl4bkZSeHFzaHRyY2VXZUJaMWdLX1A1R3pScFJyZC1KOVhCbzJqSmhIZklPTFUxWXNGWkhGU1prRndPQi1IUkFjdTRQNnY4bFR1OG8?oc=5",
+      "publicationDate": "2026-08-21T11:01:58.000Z",
+      "retrievalDate": "2026-08-21T13:30:44.309Z",
+      "referencePeriod": null,
+      "geographies": [
+        "Santa Clara County"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-5a38852822b3cad4",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxhRW01bTRsTVc5dDk2VnZRQWZkaUU1cHBWZTZQS1Q2VlJOcmpxZzFSM29TWkF6aENDVTg2bWJCbExvNlRnOEJwb2xVM3BSbEZWYi1WMmRmT25ZeWY3azZwMUEwZHNkZEdDMXhlQUlyZlBPTzhvMzJBOXJHbUFiN2RGbnBkQ1d0Q1hxektPUGx0c19KaVljOW11T1VSZWdOdjI3aWppdnZqaDM1WmpJc1J3?oc=5",
