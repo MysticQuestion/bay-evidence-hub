@@ -1,7 +1,391 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-21T13:30:44.309Z",
+  "updatedAt": "2026-08-22T13:18:07.417Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-7015f59ff429ea1a",
+      "dedupeKey": "doi:10.63688/jj334j22",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Nivel de desarrollo de las competencias investigativas en estudiantes de Trabajo Social de la Universidad San Francisco Xavier de Chuquisaca, gestión 2025",
+      "authors": [
+        "Gloria Adela Villca Paniagua"
+      ],
+      "publisher": "Editorial JOGB",
+      "doi": "10.63688/jj334j22",
+      "canonicalUrl": "https://doi.org/10.63688/jj334j22",
+      "publicationDate": "2026-08-21",
+      "retrievalDate": "2026-08-22T13:18:07.417Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a9859f16e18bf29e",
+      "dedupeKey": "doi:10.4324/9781042028719-25",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Church of San Francisco Acatepec",
+      "authors": [
+        "Adam Nathaniel Furman",
+        "Kate Mazade"
+      ],
+      "publisher": "RIBA Publishing",
+      "doi": "10.4324/9781042028719-25",
+      "canonicalUrl": "https://doi.org/10.4324/9781042028719-25",
+      "publicationDate": "2026-08-21",
+      "retrievalDate": "2026-08-22T13:18:07.417Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8ec11b772c3a2e94",
+      "dedupeKey": "doi:10.1016/j.jhe.2026.102165",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Housing indivisibility, income risk, and cohort differences in tenure choice, housing leverage, and portfolio concentration",
+      "authors": [
+        "Diana Mok"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jhe.2026.102165",
+      "canonicalUrl": "https://doi.org/10.1016/j.jhe.2026.102165",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-08-22T13:18:07.417Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a7a5807f0624ea6b",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMifkFVX3lxTFBDcDRIaVNlRURheV9tWkxESU9VTTN3WHFrSmNISlljWmkwbFpDV0swSTl1aUpQQWFGTlBnWWFJWnVwV3lkT1RGTEo5aUFrdjg5REdZN19LWlBBalBLNTFIWTVRSnFodlhxdWxGUHhEWHJuVVJxS1VtUi03Q0s2d9IBfkFVX3lxTFBDcDRIaVNlRURheV9tWkxESU9VTTN3WHFrSmNISlljWmkwbFpDV0swSTl1aUpQQWFGTlBnWWFJWnVwV3lkT1RGTEo5aUFrdjg5REdZN19LWlBBalBLNTFIWTVRSnFodlhxdWxGUHhEWHJuVVJxS1VtUi03Q0s2dw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area housing displacement public systems",
+      "title": "Tupac Shakur’s historic Bay Area teenage home gets critical renovations - East Bay Times",
+      "authors": [],
+      "publisher": "East Bay Times",
+      "publisherUrl": "https://www.eastbaytimes.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDcDRIaVNlRURheV9tWkxESU9VTTN3WHFrSmNISlljWmkwbFpDV0swSTl1aUpQQWFGTlBnWWFJWnVwV3lkT1RGTEo5aUFrdjg5REdZN19LWlBBalBLNTFIWTVRSnFodlhxdWxGUHhEWHJuVVJxS1VtUi03Q0s2d9IBfkFVX3lxTFBDcDRIaVNlRURheV9tWkxESU9VTTN3WHFrSmNISlljWmkwbFpDV0swSTl1aUpQQWFGTlBnWWFJWnVwV3lkT1RGTEo5aUFrdjg5REdZN19LWlBBalBLNTFIWTVRSnFodlhxdWxGUHhEWHJuVVJxS1VtUi03Q0s2dw?oc=5",
+      "publicationDate": "2026-08-21T16:57:44.000Z",
+      "retrievalDate": "2026-08-22T13:18:07.417Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-bbde036bfa5e5b8f",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHVRVWNkSzgyaFBhYUlHUXNDYWs5OVpLM1dsM2p0em1pWFVuV3dHNXF6ZzYtcFhyaDd4VEl5U3pPcjRoSEtzLWlOOFYyRmx2cVpya2VoYlQ3U29NLUZvdm9nTXJ1b21mb0hrX0cxMF93VEF1X0NmdS0xTnh2Y200SUZWOUplcXRvS3F2S0VVVVFBaDQyUzBLYXU3ajljQXc?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area housing displacement public systems",
+      "title": "California set to spend $266.6M to renovate Tupac’s childhood home - New York Post",
+      "authors": [],
+      "publisher": "New York Post",
+      "publisherUrl": "https://nypost.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHVRVWNkSzgyaFBhYUlHUXNDYWs5OVpLM1dsM2p0em1pWFVuV3dHNXF6ZzYtcFhyaDd4VEl5U3pPcjRoSEtzLWlOOFYyRmx2cVpya2VoYlQ3U29NLUZvdm9nTXJ1b21mb0hrX0cxMF93VEF1X0NmdS0xTnh2Y200SUZWOUplcXRvS3F2S0VVVVFBaDQyUzBLYXU3ajljQXc?oc=5",
+      "publicationDate": "2026-08-21T13:30:00.000Z",
+      "retrievalDate": "2026-08-22T13:18:07.417Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e38f5289a4abd16d",
+      "dedupeKey": "doi:10.1002/ajs4.70128",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Rethinking Support Allocation: Mental Health and Patterns of Homelessness Support Utilisation",
+      "authors": [
+        "Godwin Kavaarpuo",
+        "Kathryn Daley"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/ajs4.70128",
+      "canonicalUrl": "https://doi.org/10.1002/ajs4.70128",
+      "publicationDate": "2026-08-21",
+      "retrievalDate": "2026-08-22T13:18:07.417Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-aefdf219b15f8d4c",
+      "dedupeKey": "doi:10.1186/s12982-026-02389-w",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Assessing the quality and effectiveness of isiXhosa translations in public health communication materials to advance health equity in Nelson Mandela Bay",
+      "authors": [
+        "Sinawo Siphosethu Lukubeni"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12982-026-02389-w",
+      "canonicalUrl": "https://doi.org/10.1186/s12982-026-02389-w",
+      "publicationDate": "2026-08-21",
+      "retrievalDate": "2026-08-22T13:18:07.417Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-896c6fbdae5ec123",
+      "dedupeKey": "doi:10.1177/00333549261469460",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Prevalence and Demographic Characteristics of Cataract Among People Experiencing Homelessness: A Systematic Review",
+      "authors": [
+        "Chisom N. Iwundu",
+        "Cheng Yin",
+        "Jennifer Rowe",
+        "Chassidy Miles",
+        "Colette Davis",
+        "Roberta McKean-Cowdin",
+        "Julia E. Heck"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/00333549261469460",
+      "canonicalUrl": "https://doi.org/10.1177/00333549261469460",
+      "publicationDate": "2026-08-20",
+      "retrievalDate": "2026-08-22T13:18:07.417Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-de3e2bafe97cac19",
+      "dedupeKey": "doi:10.17226/29538",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Updating Standards for Systematic Reviews",
+      "authors": [],
+      "publisher": "National Academies Press",
+      "doi": "10.17226/29538",
+      "canonicalUrl": "https://doi.org/10.17226/29538",
+      "publicationDate": "2026-08-20",
+      "retrievalDate": "2026-08-22T13:18:07.417Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-752b6030825be572",
       "dedupeKey": "doi:10.1080/12265934.2026.2715999",
