@@ -90,7 +90,7 @@ export function SiteFooter() {
   return (
     <footer className="prime-footer">
       <div className="mx-auto max-w-7xl px-6 py-12 text-sm">
-        <div className="grid gap-10 md:grid-cols-[1.2fr_.8fr_.8fr]">
+        <div className="grid gap-10 md:grid-cols-[1.1fr_.8fr_.8fr_.8fr]">
           <div>
             <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
@@ -116,6 +116,14 @@ export function SiteFooter() {
             </nav>
           </div>
           <div>
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Governance & funding</div>
+            <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Governance and funding links">
+              <Link to="/funding-readiness">Funding readiness</Link>
+              <a href="/documents/bay-evidence-governance-and-funding-packet-2026.pdf" download>Download policy packet (PDF)</a>
+              <a href="https://github.com/MysticQuestion/bay-evidence-hub/tree/main/docs/funding" target="_blank" rel="noopener noreferrer">Public policy files ↗</a>
+            </nav>
+          </div>
+          <div>
             <div className="font-mono text-[10px] uppercase tracking-[.16em]">Research desk</div>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Research desk links">
               <Link to="/citizens-transparency">Citizens Transparency Institute</Link>
@@ -134,7 +142,7 @@ export function SiteFooter() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Project support ↗
+              Buy me a coffee ↗
             </a>
           </div>
         </div>
