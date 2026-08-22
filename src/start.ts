@@ -28,7 +28,7 @@ const CSP_DIRECTIVES = [
   // happen server-side via the getOak311Encampments server function.
   "connect-src 'self'",
   // OG images hosted on Google Storage — allow image loading from there
-  "img-src 'self' data: https://storage.googleapis.com",
+  "img-src 'self' data: https://storage.googleapis.com https://images.unsplash.com",
   "frame-ancestors 'none'",
   "base-uri 'self'",
   "form-action 'self'",
