@@ -32,7 +32,14 @@ export function EditorialImage({
       </div>
       <figcaption className="mt-2 flex flex-wrap justify-between gap-x-4 gap-y-1 text-xs leading-relaxed text-muted-foreground">
         <span className="font-serif italic text-foreground/75">{image.caption}</span>
-        <span className="font-mono text-[10px] uppercase tracking-wider">{image.credit}</span>
+        <a
+          href={image.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-mono text-[10px] uppercase tracking-wider underline decoration-transparent underline-offset-4 hover:decoration-current"
+        >
+          {image.credit} · {image.license}
+        </a>
       </figcaption>
     </figure>
   );
