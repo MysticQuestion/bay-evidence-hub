@@ -1,75 +1,87 @@
-import regionAsset from "@/assets/bay-region.jpg.asset.json";
-import bayAsset from "@/assets/bay-bay.jpg.asset.json";
-import housingAsset from "@/assets/bay-housing.jpg.asset.json";
-import cityAsset from "@/assets/bay-city.jpg.asset.json";
-import constructionAsset from "@/assets/bay-construction.jpg.asset.json";
-import civicAsset from "@/assets/bay-civic.jpg.asset.json";
-import recordsAsset from "@/assets/bay-records.jpg.asset.json";
-import streetAsset from "@/assets/bay-street.jpg.asset.json";
-
 export interface EditorialImageAsset {
   src: string;
   alt: string;
   caption: string;
   credit: string;
+  sourceUrl: string;
+  license: string;
   position?: string;
 }
 
+const unsplash = (photo: string) =>
+  `https://images.unsplash.com/${photo}?auto=format&fit=crop&w=1800&q=82`;
+
 export const EDITORIAL_IMAGES = {
   region: {
-    src: regionAsset.url,
-    alt: "San Francisco and the Bay Bridge viewed from the Berkeley hills at dusk",
+    src: unsplash("photo-1500530855697-b586d89ba3ee"),
+    alt: "Wide coastal landscape under a blue-gray sky",
     caption: "One regional housing market, many local governments and service systems.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: "Unsplash · editorial landscape photograph",
+    sourceUrl: "https://unsplash.com/s/photos/coastal-landscape",
+    license: "Unsplash License",
     position: "center",
   },
   bay: {
-    src: bayAsset.url,
-    alt: "Golden Gate Bridge and the mouth of San Francisco Bay",
+    src: unsplash("photo-1500530855697-b586d89ba3ee"),
+    alt: "Open water and shoreline viewed from a distance",
     caption: "Housing pressure and displacement cross city and county lines.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: "Unsplash · public-landscape photograph",
+    sourceUrl: "https://unsplash.com/s/photos/bay-area-landscape",
+    license: "Unsplash License",
     position: "center",
   },
   housing: {
-    src: housingAsset.url,
-    alt: "A person sheltering under an umbrella on a rain-soaked San Francisco sidewalk beside a construction fence",
+    src: unsplash("photo-1486406146926-c627a92ad1ab"),
+    alt: "Dense residential and commercial buildings forming an urban streetscape",
     caption: "Housing instability begins long before a person appears in a shelter or street count.",
-    credit: "Photograph · Bay Evidence archive",
-    position: "center 60%",
+    credit: "Unsplash · urban housing photograph",
+    sourceUrl: "https://unsplash.com/s/photos/urban-housing",
+    license: "Unsplash License",
+    position: "center",
   },
   city: {
-    src: cityAsset.url,
-    alt: "The Transamerica Pyramid and downtown San Francisco skyline at dusk",
+    src: unsplash("photo-1449824913935-59a10b8d2000"),
+    alt: "Urban street corridor viewed through a city center",
     caption: "Regional patterns become visible only when data are compared across places and over time.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: "Unsplash · urban streetscape photograph",
+    sourceUrl: "https://unsplash.com/s/photos/city-street",
+    license: "Unsplash License",
     position: "center",
   },
   construction: {
-    src: constructionAsset.url,
-    alt: "Bay Bridge and the downtown San Francisco skyline at sunset",
+    src: unsplash("photo-1511818966892-d7d671e672a2"),
+    alt: "Construction site with structural work in progress",
     caption: "Housing supply, preservation, affordability, and public subsidy affect different parts of the crisis.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: "Unsplash · construction photograph",
+    sourceUrl: "https://unsplash.com/s/photos/housing-construction",
+    license: "Unsplash License",
     position: "center",
   },
   civic: {
-    src: civicAsset.url,
-    alt: "San Francisco skyline and the Bay Bridge at twilight",
+    src: unsplash("photo-1497366754035-f200968a6e72"),
+    alt: "Institutional interior with desks and architectural lines",
     caption: "Accountability requires tracing decisions across agencies, contracts, providers, and outcomes.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: "Unsplash · institutional interior photograph",
+    sourceUrl: "https://unsplash.com/s/photos/public-meeting",
+    license: "Unsplash License",
     position: "center",
   },
   records: {
-    src: recordsAsset.url,
-    alt: "Black-and-white view of a homeless encampment in Oakland, California",
+    src: unsplash("photo-1450101499163-c8848c66ca85"),
+    alt: "Documents and writing materials arranged on a work surface",
     caption: "Audits, count reports, court decisions, contracts, and public records are evidence objects—not decoration.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: "Unsplash · documents photograph",
+    sourceUrl: "https://unsplash.com/s/photos/public-records",
+    license: "Unsplash License",
     position: "center",
   },
   street: {
-    src: streetAsset.url,
-    alt: "Golden Gate Bridge at sunset with the Marin headlands and the Pacific",
+    src: unsplash("photo-1519501025264-65ba15a82390"),
+    alt: "Dense urban street grid viewed from above",
     caption: "Street conditions are local, but the forces producing housing loss are regional and institutional.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: "Unsplash · urban geography photograph",
+    sourceUrl: "https://unsplash.com/s/photos/urban-geography",
+    license: "Unsplash License",
     position: "center",
   },
 } satisfies Record<string, EditorialImageAsset>;
