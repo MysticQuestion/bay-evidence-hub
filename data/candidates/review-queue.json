@@ -1,7 +1,228 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-22T13:18:07.417Z",
+  "updatedAt": "2026-08-23T13:19:21.781Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-df5227a48c5448ab",
+      "dedupeKey": "doi:10.1080/10530789.2026.2721713",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Survival sex among people experiencing homelessness: a systematic review",
+      "authors": [
+        "Judith Velasco",
+        "Francisco J. Sanmartín"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2721713",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2721713",
+      "publicationDate": "2026-08-22",
+      "retrievalDate": "2026-08-23T13:19:21.781Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ad91456251d86625",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiekFVX3lxTFBVNG5tcWljQ28xOWIwX21zVmpBZkQ3eFo5X0NwUnllMG5yY1hUcUlUQ1I4WUNxdUhKTjdtdHA0RjFqUEF0RXdLMnRQa2NEZmo4WXRaY1pTME5NZEJ0Smd1ekxETjlwel9hQnJhTGZHa0JfT0RpZ3g4cFNn0gF_QVVfeXFMTlRUcnVxWVBoRVZTcEFUQTFobmRVdGEyMjhpd0dEcnlYLUpZTV9aZlplY2lUUjRRZmJnR1ZKeVN5VEduUGJsa3V1Ul9nMnl3eTk1TVFEbU5CSUtZNEwwSW5QS2FwbG9CNWhGTGlnZkVNMFA3eXVKZlMtQXdwaVdYaw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area housing displacement public systems",
+      "title": "Tupac Shakur’s historic Bay Area teenage home gets critical renovations - SiliconValley.com",
+      "authors": [],
+      "publisher": "SiliconValley.com",
+      "publisherUrl": "https://www.siliconvalley.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVNG5tcWljQ28xOWIwX21zVmpBZkQ3eFo5X0NwUnllMG5yY1hUcUlUQ1I4WUNxdUhKTjdtdHA0RjFqUEF0RXdLMnRQa2NEZmo4WXRaY1pTME5NZEJ0Smd1ekxETjlwel9hQnJhTGZHa0JfT0RpZ3g4cFNn0gF_QVVfeXFMTlRUcnVxWVBoRVZTcEFUQTFobmRVdGEyMjhpd0dEcnlYLUpZTV9aZlplY2lUUjRRZmJnR1ZKeVN5VEduUGJsa3V1Ul9nMnl3eTk1TVFEbU5CSUtZNEwwSW5QS2FwbG9CNWhGTGlnZkVNMFA3eXVKZlMtQXdwaVdYaw?oc=5",
+      "publicationDate": "2026-08-21T16:52:30.000Z",
+      "retrievalDate": "2026-08-23T13:19:21.781Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b73082d329f945c8",
+      "dedupeKey": "doi:10.4324/9781003781080-18",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Evaluating Criminal Justice Reforms in California",
+      "authors": [
+        "Mia Bird",
+        "Ryken Grattet",
+        "Viet Nguyen",
+        "Sonya Tafoya"
+      ],
+      "publisher": "Routledge",
+      "doi": "10.4324/9781003781080-18",
+      "canonicalUrl": "https://doi.org/10.4324/9781003781080-18",
+      "publicationDate": "2026-08-21",
+      "retrievalDate": "2026-08-23T13:19:21.781Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c7694889c488b500",
+      "dedupeKey": "doi:10.2196/90946",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "A Coordinated Approach to Perioperative Rehabilitation to Enhance Outcomes in Melanoma: Protocol for the CARE-Melanoma Pilot Randomized Controlled Trial",
+      "authors": [
+        "Jenna Smith-Turchyn",
+        "Jordon L Hvizd",
+        "Valerie Francescutti"
+      ],
+      "publisher": "JMIR Publications Inc.",
+      "doi": "10.2196/90946",
+      "canonicalUrl": "https://doi.org/10.2196/90946",
+      "publicationDate": "2026-08-21",
+      "retrievalDate": "2026-08-23T13:19:21.781Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-84015ff25aa4aa6d",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMihAFBVV95cUxPajdxLV9ETGJLUzRQUmxEbEFaUDNETktqaTVTTEFfU3pjekhYSE40dTFCaFMza1hZUmFDWUpIeWxlMk1lVlZHbm1IMzBZNE5KLXVfdHZpUGdYb1o5c09MYkpPVnNIUmFhSklYdm1ZSlVtMU0zenllTlAycW9NM3BsWWx4aGw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Alameda County housing shelter displacement",
+      "title": "California Counties Report Initial Drops in Homeless Counts for 2026 - asatunews.co.id",
+      "authors": [],
+      "publisher": "asatunews.co.id",
+      "publisherUrl": "https://www.asatunews.co.id",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPajdxLV9ETGJLUzRQUmxEbEFaUDNETktqaTVTTEFfU3pjekhYSE40dTFCaFMza1hZUmFDWUpIeWxlMk1lVlZHbm1IMzBZNE5KLXVfdHZpUGdYb1o5c09MYkpPVnNIUmFhSklYdm1ZSlVtMU0zenllTlAycW9NM3BsWWx4aGw?oc=5",
+      "publicationDate": "2026-08-22T11:09:58.000Z",
+      "retrievalDate": "2026-08-23T13:19:21.781Z",
+      "referencePeriod": null,
+      "geographies": [
+        "Alameda County"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-7015f59ff429ea1a",
       "dedupeKey": "doi:10.63688/jj334j22",
