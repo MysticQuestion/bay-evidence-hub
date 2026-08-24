@@ -1,7 +1,389 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-23T13:19:21.781Z",
+  "updatedAt": "2026-08-24T13:36:20.402Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-2676caabb3b97331",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMid0FVX3lxTE5ReFUxU0p0eGo4eXRwczFRdXJkMTFIeXV1Ym4zeHJLenI5Y01Da0Y2RnpZcWszRTRFN0YzckI3QVIwLWhwS0ZleE4zRUZkNHdNTUU4aEFseTlIOVZGZFJseUlCRVc2dXlYUHo3MC0zN2djd3NISjFJ0gF8QVVfeXFMTW96R1VyR05wRTI2V3JRNmJHMGJCM2RBSW96ZnBpUk5jbEVMNHV1TlA2cl9NN3VxMlJHYUpWSEJCMDllNUVoSURNZEtPYnFuWjNTMG9VN1JYVjFGR1VsR0dZWE13M1U3UWYyTmJhajFRTEFFam9Bc1FRVVZfSQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area housing displacement public systems",
+      "title": "Tupac Shakur’s historic Bay Area teenage home gets critical renovations - The Mercury News",
+      "authors": [],
+      "publisher": "The Mercury News",
+      "publisherUrl": "https://www.mercurynews.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ReFUxU0p0eGo4eXRwczFRdXJkMTFIeXV1Ym4zeHJLenI5Y01Da0Y2RnpZcWszRTRFN0YzckI3QVIwLWhwS0ZleE4zRUZkNHdNTUU4aEFseTlIOVZGZFJseUlCRVc2dXlYUHo3MC0zN2djd3NISjFJ0gF8QVVfeXFMTW96R1VyR05wRTI2V3JRNmJHMGJCM2RBSW96ZnBpUk5jbEVMNHV1TlA2cl9NN3VxMlJHYUpWSEJCMDllNUVoSURNZEtPYnFuWjNTMG9VN1JYVjFGR1VsR0dZWE13M1U3UWYyTmJhajFRTEFFam9Bc1FRVVZfSQ?oc=5",
+      "publicationDate": "2026-08-21T16:50:36.000Z",
+      "retrievalDate": "2026-08-24T13:36:20.402Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e549cf59305bdc0a",
+      "dedupeKey": "doi:10.1080/03670244.2026.2722384",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Faith, Food, and Health: Samoan Churches as Missed Health Communication Resources in the San Francisco Bay Area",
+      "authors": [
+        "Lia Faaleava",
+        "Claire Napawan"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/03670244.2026.2722384",
+      "canonicalUrl": "https://doi.org/10.1080/03670244.2026.2722384",
+      "publicationDate": "2026-08-23",
+      "retrievalDate": "2026-08-24T13:36:20.402Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-64d5c20bab6d4a67",
+      "dedupeKey": "doi:10.63688/j2432d13",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Necesidades académicas, pedagógicas e institucionales en la transición formativa hacia la Carrera de Derecho de la Universidad San Francisco Xavier",
+      "authors": [
+        "Alberto Durán Lomar"
+      ],
+      "publisher": "Editorial JOGB",
+      "doi": "10.63688/j2432d13",
+      "canonicalUrl": "https://doi.org/10.63688/j2432d13",
+      "publicationDate": "2026-08-23",
+      "retrievalDate": "2026-08-24T13:36:20.402Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-aacc5f9f929c5e66",
+      "dedupeKey": "doi:10.63688/j4432s33",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Articulación entre educación secundaria y universitaria en estudiantes de primer año de Derecho de la Universidad San Francisco Xavier de Chuquisaca",
+      "authors": [
+        "Alberto Durán Lomar"
+      ],
+      "publisher": "Editorial JOGB",
+      "doi": "10.63688/j4432s33",
+      "canonicalUrl": "https://doi.org/10.63688/j4432s33",
+      "publicationDate": "2026-08-23",
+      "retrievalDate": "2026-08-24T13:36:20.402Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4440a6882a7a7b7f",
+      "dedupeKey": "doi:10.56201/ijgem.vol.12.no5.2026.pg391.405",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Housing Affordability Crisis and Urban Inequality in Rapidly  Growing African Cities: Evidence from Lagos Metropolitan  Area\"",
+      "authors": [
+        "Iwuchukwu Umeano Okafor"
+      ],
+      "publisher": "IIARD Publication Co.",
+      "doi": "10.56201/ijgem.vol.12.no5.2026.pg391.405",
+      "canonicalUrl": "https://doi.org/10.56201/ijgem.vol.12.no5.2026.pg391.405",
+      "publicationDate": "2026-08-24",
+      "retrievalDate": "2026-08-24T13:36:20.402Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6639b2d4ffa51a32",
+      "dedupeKey": "doi:10.1080/14036096.2026.2722840",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Correction",
+      "authors": [],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/14036096.2026.2722840",
+      "canonicalUrl": "https://doi.org/10.1080/14036096.2026.2722840",
+      "publicationDate": "2026-08-23",
+      "retrievalDate": "2026-08-24T13:36:20.402Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-076af3f818b811d7",
+      "dedupeKey": "doi:10.1080/19491247.2026.2716704",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Elite informal housing and environmental sustainability: the case of forest 27 in Zambia",
+      "authors": [
+        "Joseph Phiri"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/19491247.2026.2716704",
+      "canonicalUrl": "https://doi.org/10.1080/19491247.2026.2716704",
+      "publicationDate": "2026-08-24",
+      "retrievalDate": "2026-08-24T13:36:20.402Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2e4e7376728b969a",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMizwFBVV95cUxQd002OGdhbWkyWDZiOElWRDNrZ3BfQURXMkhOek9NNFVyUVUzX09XUHdVaWNIQkNvckZwMDhxWF81REpvaWNCV0ZhTkhFSElGLTl3T2FMdXlkTm1JRXVTaTduSjFfdkkzLUFXOE5iblhWbUIwaTRrQkV2MFZxMzl0MEdEZ2JvUFdKelJxZFdubkQ2VDRyVUVmZ2FhWlhuZXFWenJ6eEdsR1NXSzI5NmoyZWduVjJKT1U1aVFpUGdrVGF5VGpEVFB5d2ItZS1ieEU?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Alameda County housing shelter displacement",
+      "title": "California reduces official homeless count - San Mateo Daily Journal",
+      "authors": [],
+      "publisher": "San Mateo Daily Journal",
+      "publisherUrl": "https://www.smdailyjournal.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd002OGdhbWkyWDZiOElWRDNrZ3BfQURXMkhOek9NNFVyUVUzX09XUHdVaWNIQkNvckZwMDhxWF81REpvaWNCV0ZhTkhFSElGLTl3T2FMdXlkTm1JRXVTaTduSjFfdkkzLUFXOE5iblhWbUIwaTRrQkV2MFZxMzl0MEdEZ2JvUFdKelJxZFdubkQ2VDRyVUVmZ2FhWlhuZXFWenJ6eEdsR1NXSzI5NmoyZWduVjJKT1U1aVFpUGdrVGF5VGpEVFB5d2ItZS1ieEU?oc=5",
+      "publicationDate": "2026-08-24T13:00:00.000Z",
+      "retrievalDate": "2026-08-24T13:36:20.402Z",
+      "referencePeriod": null,
+      "geographies": [
+        "Alameda County"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-bc30f0ec2b8c1191",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0c5aHlFOVg2b2pTeVg1YXVZX1NVdnJFbkEzbFdpLUNRTmd2Rks5dDRXWVlScFQ3di1Za3VfdWQ2OFpTZDdZX1lrcy1wbmJ2elZMRDVEUTN2YzdzSUNsSV9TUHRiRmNaR1U5N1pGdlBqelBvamhqLXowbzJ6OS02S1VjM1lFZV8zMnVDMTBiTlF3TWN0MFkyVm54VUExQm5CR2hmcVFubVlrMzJBYmhneXN30gG3AUFVX3lxTFBqZ1JWT001QkJyWFdpMlRtdjVUbTQ1cHNOR1hTMHBVcTk0SmwyTjEtQUpDRWhQQmt6dm05RE8wTFpPMDZCVkZ5cjBDWkdYOVlUODl0cmhHYVM1WXlQSEtiNXA4UVoxYUdLSHh2TGprWjg3QzJETzlfSldkMzNhTXlMX281TVVJSXBjN1ZGTk5NMnhUR0s2c0lmVjIxRl96VEhzd2ZDN3FjMDA4dENqM3dxdkp1THhNbw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "North Bay Voice: This city’s results prove there is a path out of homelessness - Marin Independent Journal",
+      "authors": [],
+      "publisher": "Marin Independent Journal",
+      "publisherUrl": "https://www.marinij.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0c5aHlFOVg2b2pTeVg1YXVZX1NVdnJFbkEzbFdpLUNRTmd2Rks5dDRXWVlScFQ3di1Za3VfdWQ2OFpTZDdZX1lrcy1wbmJ2elZMRDVEUTN2YzdzSUNsSV9TUHRiRmNaR1U5N1pGdlBqelBvamhqLXowbzJ6OS02S1VjM1lFZV8zMnVDMTBiTlF3TWN0MFkyVm54VUExQm5CR2hmcVFubVlrMzJBYmhneXN30gG3AUFVX3lxTFBqZ1JWT001QkJyWFdpMlRtdjVUbTQ1cHNOR1hTMHBVcTk0SmwyTjEtQUpDRWhQQmt6dm05RE8wTFpPMDZCVkZ5cjBDWkdYOVlUODl0cmhHYVM1WXlQSEtiNXA4UVoxYUdLSHh2TGprWjg3QzJETzlfSldkMzNhTXlMX281TVVJSXBjN1ZGTk5NMnhUR0s2c0lmVjIxRl96VEhzd2ZDN3FjMDA4dENqM3dxdkp1THhNbw?oc=5",
+      "publicationDate": "2026-08-23T21:16:08.000Z",
+      "retrievalDate": "2026-08-24T13:36:20.402Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-df5227a48c5448ab",
       "dedupeKey": "doi:10.1080/10530789.2026.2721713",
