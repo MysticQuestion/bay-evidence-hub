@@ -124,11 +124,24 @@ export function SiteFooter() {
             </nav>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Governance & funding</div>
-            <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Governance and funding links">
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Governance & funding
+            </div>
+            <nav
+              className="prime-footer-muted mt-4 grid gap-2"
+              aria-label="Governance and funding links"
+            >
               <Link to="/funding-readiness">Funding readiness</Link>
-              <a href="/documents/bay-evidence-governance-and-funding-packet-2026.pdf" download>Download policy packet (PDF)</a>
-              <a href="https://github.com/MysticQuestion/bay-evidence-hub/tree/main/docs/funding" target="_blank" rel="noopener noreferrer">Public policy files ↗</a>
+              <a href="/documents/bay-evidence-governance-and-funding-packet-2026.pdf" download>
+                Download policy packet (PDF)
+              </a>
+              <a
+                href="https://github.com/MysticQuestion/bay-evidence-hub/tree/main/docs/funding"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Public policy files ↗
+              </a>
             </nav>
           </div>
           <div>
@@ -145,7 +158,8 @@ export function SiteFooter() {
               <Link to="/news">News archive</Link>
             </nav>
             <p className="prime-footer-muted mt-5 leading-relaxed">
-              Core launch coverage: Alameda · San Francisco · Contra Costa. Broader Bay Area expansion follows as source depth becomes defensible.
+              Core launch coverage: Alameda · San Francisco · Contra Costa. Broader Bay Area
+              expansion follows as source depth becomes defensible.
             </p>
             <a
               className="mt-4 inline-block"
