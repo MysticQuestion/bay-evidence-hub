@@ -59,12 +59,17 @@ function NotFoundComponent() {
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">Archive notice</div>
         <h1 className="mt-4 font-serif text-7xl text-foreground">404</h1>
-        <h2 className="mt-4 font-serif text-2xl text-foreground">This record is not in the archive.</h2>
+        <h2 className="mt-4 font-serif text-2xl text-foreground">
+          This record is not in the archive.
+        </h2>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The page may have moved, been corrected, or never existed at this address.
         </p>
         <div className="mt-6">
-          <Link to="/" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">
+          <Link
+            to="/"
+            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
+          >
             Return to Bay Evidence
           </Link>
         </div>
@@ -79,9 +84,12 @@ function ErrorComponent({ reset }: { error: Error; reset: () => void }) {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">System notice</div>
-        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">This page did not load.</h1>
+        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">
+          This page did not load.
+        </h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          Try the route again or return to the front page. No finding should depend on a failed interface state.
+          Try the route again or return to the front page. No finding should depend on a failed
+          interface state.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <button
@@ -93,7 +101,12 @@ function ErrorComponent({ reset }: { error: Error; reset: () => void }) {
           >
             Try again
           </button>
-          <a href="/" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Go home</a>
+          <a
+            href="/"
+            className="border border-primary px-4 py-2 text-sm font-semibold text-primary"
+          >
+            Go home
+          </a>
         </div>
       </div>
     </div>
@@ -124,7 +137,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Bay Evidence — Housing, homelessness, and public systems" },
+      {
+        name: "twitter:title",
+        content: "Bay Evidence — Housing, homelessness, and public systems",
+      },
       {
         name: "twitter:description",
         content:
@@ -139,8 +155,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: ctiNoirCss },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "manifest", href: "/site.webmanifest" },
-      { rel: "alternate", type: "application/rss+xml", title: "Bay Evidence News", href: "/news.xml" },
-      { rel: "alternate", type: "application/rss+xml", title: "Bay Evidence Changes", href: "/changes.xml" },
+      {
+        rel: "alternate",
+        type: "application/rss+xml",
+        title: "Bay Evidence News",
+        href: "/news.xml",
+      },
+      {
+        rel: "alternate",
+        type: "application/rss+xml",
+        title: "Bay Evidence Changes",
+        href: "/changes.xml",
+      },
     ],
     scripts: [{ type: "application/ld+json", children: JSON.stringify(PUBLICATION_SCHEMA) }],
   }),
@@ -153,7 +179,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en" data-theme="dark">
-      <head><HeadContent /></head>
+      <head>
+        <HeadContent />
+      </head>
       <body>
         <a
           href="#main-content"
@@ -188,15 +216,28 @@ function ReportTrustBand() {
     dateModified: report.modified,
     mainEntityOfPage: `https://bayevidence.com${pathname}`,
     url: `https://bayevidence.com${pathname}`,
-    ...(report.pdf ? { associatedMedia: { "@type": "MediaObject", contentUrl: report.pdf, encodingFormat: "application/pdf" } } : {}),
+    ...(report.pdf
+      ? {
+          associatedMedia: {
+            "@type": "MediaObject",
+            contentUrl: report.pdf,
+            encodingFormat: "application/pdf",
+          },
+        }
+      : {}),
   };
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
       <div className="border-b border-border bg-muted/20">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3 text-xs">
-          <div><strong>Author:</strong> Eric-Michael Wilson II · Bay Evidence</div>
+          <div>
+            <strong>Author:</strong> Eric-Michael Wilson II · Bay Evidence
+          </div>
           <div className="font-mono text-[10px] uppercase tracking-[.12em] text-muted-foreground">
             Published {report.published} · Updated {report.modified}
           </div>
@@ -225,7 +266,9 @@ function RootComponent() {
       <div className="flex min-h-screen flex-col">
         <SiteHeader />
         <ReportTrustBand />
-        <main id="main-content" className="flex-1" tabIndex={-1}><Outlet /></main>
+        <main id="main-content" className="flex-1" tabIndex={-1}>
+          <Outlet />
+        </main>
         <SiteFooter />
       </div>
     </QueryClientProvider>

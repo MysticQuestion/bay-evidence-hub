@@ -5,6 +5,7 @@ import { GlobalSearch } from "@/components/global-search";
 
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
 const EDITORIAL_EMAIL = "editor@bayevidence.com";
+const FOR_THE_RECORD_HREF = "https://for-the-record-nu.vercel.app";
 
 const NAV = [
   { to: "/questions", label: "Questions" },
@@ -12,6 +13,7 @@ const NAV = [
   { to: "/data", label: "Data" },
   { to: "/counties", label: "Places" },
   { to: "/reports", label: "Reports" },
+  { href: FOR_THE_RECORD_HREF, label: "For-the-Record" },
   { to: "/get-help", label: "Get Help" },
 ] as const;
 
@@ -74,11 +76,17 @@ export function SiteHeader() {
         </div>
         <nav className="prime-nav" aria-label="Primary">
           <div className="prime-nav-scroll mx-auto max-w-7xl px-6">
-            {NAV.map((item) => (
-              <Link key={item.to} to={item.to} activeProps={{ "aria-current": "page" }}>
-                {item.label}
-              </Link>
-            ))}
+            {NAV.map((item) =>
+              "href" in item ? (
+                <a key={item.href} href={item.href} target="_blank" rel="noopener noreferrer">
+                  {item.label}
+                </a>
+              ) : (
+                <Link key={item.to} to={item.to} activeProps={{ "aria-current": "page" }}>
+                  {item.label}
+                </Link>
+              ),
+            )}
           </div>
         </nav>
       </header>
@@ -116,17 +124,33 @@ export function SiteFooter() {
             </nav>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Governance & funding</div>
-            <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Governance and funding links">
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Governance & funding
+            </div>
+            <nav
+              className="prime-footer-muted mt-4 grid gap-2"
+              aria-label="Governance and funding links"
+            >
               <Link to="/funding-readiness">Funding readiness</Link>
-              <a href="/documents/bay-evidence-governance-and-funding-packet-2026.pdf" download>Download policy packet (PDF)</a>
-              <a href="https://github.com/MysticQuestion/bay-evidence-hub/tree/main/docs/funding" target="_blank" rel="noopener noreferrer">Public policy files ↗</a>
+              <a href="/documents/bay-evidence-governance-and-funding-packet-2026.pdf" download>
+                Download policy packet (PDF)
+              </a>
+              <a
+                href="https://github.com/MysticQuestion/bay-evidence-hub/tree/main/docs/funding"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Public policy files ↗
+              </a>
             </nav>
           </div>
           <div>
             <div className="font-mono text-[10px] uppercase tracking-[.16em]">Research desk</div>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Research desk links">
               <Link to="/citizens-transparency">Citizens Transparency Institute</Link>
+              <a href={FOR_THE_RECORD_HREF} target="_blank" rel="noopener noreferrer">
+                For-the-Record
+              </a>
               <Link to="/follow-the-money">Follow the Money · partial ledger</Link>
               <Link to="/documents">Primary documents</Link>
               <Link to="/timeline">Chronology</Link>
@@ -134,7 +158,8 @@ export function SiteFooter() {
               <Link to="/news">News archive</Link>
             </nav>
             <p className="prime-footer-muted mt-5 leading-relaxed">
-              Core launch coverage: Alameda · San Francisco · Contra Costa. Broader Bay Area expansion follows as source depth becomes defensible.
+              Core launch coverage: Alameda · San Francisco · Contra Costa. Broader Bay Area
+              expansion follows as source depth becomes defensible.
             </p>
             <a
               className="mt-4 inline-block"
