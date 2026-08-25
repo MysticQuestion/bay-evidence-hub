@@ -5,7 +5,7 @@ import { GlobalSearch } from "@/components/global-search";
 
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
 const EDITORIAL_EMAIL = "editor@bayevidence.com";
-const FOR_THE_RECORD_HREF = "https://for-the-record-mysticquestions-projects.vercel.app";
+const FOR_THE_RECORD_HREF = "https://for-the-record-nu.vercel.app";
 
 const NAV = [
   { to: "/questions", label: "Questions" },
