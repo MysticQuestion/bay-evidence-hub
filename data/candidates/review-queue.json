@@ -1,7 +1,570 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-24T13:36:20.402Z",
+  "updatedAt": "2026-08-25T13:33:55.791Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-0a401ffe29d3482b",
+      "dedupeKey": "doi:10.1007/s44571-026-00001-9",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Spatial clustering of depression and self-harm related service utilization among transitional age youth in San Francisco",
+      "authors": [
+        "Abdullah Umer",
+        "Afroz Shamim"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s44571-026-00001-9",
+      "canonicalUrl": "https://doi.org/10.1007/s44571-026-00001-9",
+      "publicationDate": "2026-08-25",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-31a3ada478ebc7d8",
+      "dedupeKey": "doi:10.3389/fimmu.2026.1928879",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "IFITM3 at the viral fusion-pore checkpoint: membrane energetics and entry-route-dependent outcomes",
+      "authors": [
+        "Luyu Mao",
+        "Siqi Wang",
+        "Yang Bai",
+        "Shuchang Cheng",
+        "Kaili Gao",
+        "Yiming Chang",
+        "Lianmin Li",
+        "Yongli Guo",
+        "Mingchun Gao"
+      ],
+      "publisher": "Frontiers Media SA",
+      "doi": "10.3389/fimmu.2026.1928879",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.1928879",
+      "publicationDate": "2026-08-24",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c05ebf9b8a93c081",
+      "dedupeKey": "doi:10.5206/ijoh.2026.2.22661",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Preventing Discharge to No Fixed Address: Youth (NFA-Y): A Collaboration Between Hospital and Community Agencies to Prevent Discharge from Hospital to Homelessness for Youth",
+      "authors": [
+        "Braden Kralt",
+        "Cheryl Forchuk",
+        "Anne Peters",
+        "Boniface Harerimana"
+      ],
+      "publisher": "University of Western Ontario, Western Libraries",
+      "doi": "10.5206/ijoh.2026.2.22661",
+      "canonicalUrl": "https://doi.org/10.5206/ijoh.2026.2.22661",
+      "publicationDate": "2026-08-24",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6c8fd74f918464b2",
+      "dedupeKey": "doi:10.4324/9780429290145",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Confronting the Global Housing Affordability Crisis",
+      "authors": [
+        "Steffen Wetzstein"
+      ],
+      "publisher": "Routledge",
+      "doi": "10.4324/9780429290145",
+      "canonicalUrl": "https://doi.org/10.4324/9780429290145",
+      "publicationDate": "2026-08-25",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-30198e1d7db2e566",
+      "dedupeKey": "doi:10.4324/9780429290145-1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Introduction",
+      "authors": [
+        "Steffen Wetzstein"
+      ],
+      "publisher": "Routledge",
+      "doi": "10.4324/9780429290145-1",
+      "canonicalUrl": "https://doi.org/10.4324/9780429290145-1",
+      "publicationDate": "2026-08-25",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4e31087b2457b223",
+      "dedupeKey": "doi:10.4324/9780429290145-6",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Conclusion",
+      "authors": [
+        "Steffen Wetzstein"
+      ],
+      "publisher": "Routledge",
+      "doi": "10.4324/9780429290145-6",
+      "canonicalUrl": "https://doi.org/10.4324/9780429290145-6",
+      "publicationDate": "2026-08-25",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f19b74f74e0a0302",
+      "dedupeKey": "doi:10.4324/9780429290145-3",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Chronicle",
+      "authors": [
+        "Steffen Wetzstein"
+      ],
+      "publisher": "Routledge",
+      "doi": "10.4324/9780429290145-3",
+      "canonicalUrl": "https://doi.org/10.4324/9780429290145-3",
+      "publicationDate": "2026-08-25",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-42f1e59b4595978c",
+      "dedupeKey": "doi:10.4324/9780429290145-2",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Crisis Framing",
+      "authors": [
+        "Steffen Wetzstein"
+      ],
+      "publisher": "Routledge",
+      "doi": "10.4324/9780429290145-2",
+      "canonicalUrl": "https://doi.org/10.4324/9780429290145-2",
+      "publicationDate": "2026-08-25",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-cbc4df685896a158",
+      "dedupeKey": "doi:10.1186/s12942-026-00485-3",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Evaluation of a spatial microsimulation framework for small-area estimation of population health outcomes using the behavioral risk factor surveillance system",
+      "authors": [
+        "Emma Von Hoene",
+        "Aanya Gupta",
+        "Hamdi Kavak",
+        "Amira Roess",
+        "Taylor Anderson"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12942-026-00485-3",
+      "canonicalUrl": "https://doi.org/10.1186/s12942-026-00485-3",
+      "publicationDate": "2026-08-23",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-95af06cb7a05981a",
+      "dedupeKey": "doi:10.1111/jpm.70181",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Bridging Homelessness and Mental Health Crisis Care in Indonesia: A Nursing Response to Gilmore Et al.",
+      "authors": [
+        "Raup Padillah"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1111/jpm.70181",
+      "canonicalUrl": "https://doi.org/10.1111/jpm.70181",
+      "publicationDate": "2026-08-24",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-bf8fcb0b2590a61c",
+      "dedupeKey": "doi:10.3389/fenvh.2026.1917538",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Beyond covariates: an intersectional framework for housing conditions, disability, and health equity",
+      "authors": [
+        "Lutchmie Narine"
+      ],
+      "publisher": "Frontiers Media SA",
+      "doi": "10.3389/fenvh.2026.1917538",
+      "canonicalUrl": "https://doi.org/10.3389/fenvh.2026.1917538",
+      "publicationDate": "2026-08-24",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-309817ebf051e3d8",
+      "dedupeKey": "doi:10.1080/21642850.2026.2721026",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Social comparison target selections as health information preferences: exploring contextual influences among women in midlife with elevated risk for cardiovascular disease",
+      "authors": [
+        "Emmanuel Lapitan",
+        "Andrea F. Lobo",
+        "Danielle Arigo"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/21642850.2026.2721026",
+      "canonicalUrl": "https://doi.org/10.1080/21642850.2026.2721026",
+      "publicationDate": "2026-08-22",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5ba1d2a61b283eaf",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWxXdlhjeHJwdHhDa21aTGdZREgtZWtYUzhoUFl2RFRRaGxmQ3UyQU5kQXRDTlJUZ2R1UlQ3R1c3SmZVcW1KTk9qQ2VTQVBrbUdEYVRCMXRqZnR4VXZpUHhocVhmMnFoMVlzTnNERjZFaDRtOWItZUNCN29vS1h5cFcxVVQya0JIdnNrQkdMTzRXcEMwel9pRUM2Ui1XQkczTFpXSi10UFp3Q3E4RGZLZmdR?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Aurora's Sanctuary on Potomac Aims at Homelessness With 43 Homes, 3,000 on Waitlist - Hoodline",
+      "authors": [],
+      "publisher": "Hoodline",
+      "publisherUrl": "https://hoodline.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWxXdlhjeHJwdHhDa21aTGdZREgtZWtYUzhoUFl2RFRRaGxmQ3UyQU5kQXRDTlJUZ2R1UlQ3R1c3SmZVcW1KTk9qQ2VTQVBrbUdEYVRCMXRqZnR4VXZpUHhocVhmMnFoMVlzTnNERjZFaDRtOWItZUNCN29vS1h5cFcxVVQya0JIdnNrQkdMTzRXcEMwel9pRUM2Ui1XQkczTFpXSi10UFp3Q3E4RGZLZmdR?oc=5",
+      "publicationDate": "2026-08-24T22:11:41.000Z",
+      "retrievalDate": "2026-08-25T13:33:55.791Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-2676caabb3b97331",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMid0FVX3lxTE5ReFUxU0p0eGo4eXRwczFRdXJkMTFIeXV1Ym4zeHJLenI5Y01Da0Y2RnpZcWszRTRFN0YzckI3QVIwLWhwS0ZleE4zRUZkNHdNTUU4aEFseTlIOVZGZFJseUlCRVc2dXlYUHo3MC0zN2djd3NISjFJ0gF8QVVfeXFMTW96R1VyR05wRTI2V3JRNmJHMGJCM2RBSW96ZnBpUk5jbEVMNHV1TlA2cl9NN3VxMlJHYUpWSEJCMDllNUVoSURNZEtPYnFuWjNTMG9VN1JYVjFGR1VsR0dZWE13M1U3UWYyTmJhajFRTEFFam9Bc1FRVVZfSQ?oc=5",
