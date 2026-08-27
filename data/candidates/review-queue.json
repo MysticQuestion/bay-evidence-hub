@@ -1,7 +1,1024 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-26T13:39:43.265Z",
+  "updatedAt": "2026-08-27T22:35:48.543Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-8c81ce89ab6d9524",
+      "dedupeKey": "doi:10.22320/g8a27s04",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Gentrificación y turistificación en una ciudad patrimonio mundial",
+      "authors": [
+        "Aida Amine Casanova Rosado"
+      ],
+      "publisher": "Universidad del Bio Bio",
+      "doi": "10.22320/g8a27s04",
+      "canonicalUrl": "https://doi.org/10.22320/g8a27s04",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c7eb17f97e9c1396",
+      "dedupeKey": "doi:10.24148/wp2026-17",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "A Dual Mandate Can Support Price Stability",
+      "authors": [
+        "Brent Bundick",
+        "Nicolas Petrosky-Nadeau"
+      ],
+      "publisher": "Federal Reserve Bank of San Francisco",
+      "doi": "10.24148/wp2026-17",
+      "canonicalUrl": "https://doi.org/10.24148/wp2026-17",
+      "publicationDate": "2026-08-26",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2468d8a2ad1303ed",
+      "dedupeKey": "doi:10.1017/jfm.2026.11930",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Short-wave displacement instability of a helical vortex",
+      "authors": [
+        "Zhihan Xu",
+        "Mark C. Thompson",
+        "Stéphane Le Dizès",
+        "Thomas Leweke"
+      ],
+      "publisher": "Cambridge University Press (CUP)",
+      "doi": "10.1017/jfm.2026.11930",
+      "canonicalUrl": "https://doi.org/10.1017/jfm.2026.11930",
+      "publicationDate": "2026-08-27",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f76baca6d8470e89",
+      "dedupeKey": "doi:10.3390/buildings16173426",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Prosthetic Memory and Tectonic Continuity in the Sustainable Refurbishment of Healthcare Heritage: The San Francisco Javier Psychogeriatric Centre in Pamplona",
+      "authors": [
+        "Yago Vaillo-Usón",
+        "Anton Aluja-Olesti"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/buildings16173426",
+      "canonicalUrl": "https://doi.org/10.3390/buildings16173426",
+      "publicationDate": "2026-08-27",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-178d7778142f4ff7",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10628040/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Environmental Factors and Their Influence on Mangrove Forest Grouping in the Lembar Bay Area, Indonesia",
+      "authors": [
+        "Sukuryadi Sukuryadi",
+        "Harry Irawan Johari",
+        "Alfian Pujian Hadi"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10628040/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10628040/v1",
+      "publicationDate": "2026-08-27",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c10e92ee286733c3",
+      "dedupeKey": "doi:10.1201/9781042031283",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Medical Device Regulation in the Guangdong-Hong Kong-Macao Greater Bay Area",
+      "authors": [
+        "Jack Wong",
+        "Raymond Tong"
+      ],
+      "publisher": "Jenny Stanford Publishing",
+      "doi": "10.1201/9781042031283",
+      "canonicalUrl": "https://doi.org/10.1201/9781042031283",
+      "publicationDate": "2026-08-27",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-70ac0be0abbed65f",
+      "dedupeKey": "doi:10.1097/iae.0000000000004997",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Factors Associated with Matching into Retina Fellowship: A San Francisco Match Analysis",
+      "authors": [
+        "Anupam K. Garg",
+        "Muhammad Jehanzeb Khan",
+        "Zainab Rustam",
+        "Malik Muhammad Hamza Khan",
+        "Ambar Faridi",
+        "Adrienne Scott",
+        "Fasika A. Woreta"
+      ],
+      "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+      "doi": "10.1097/iae.0000000000004997",
+      "canonicalUrl": "https://doi.org/10.1097/iae.0000000000004997",
+      "publicationDate": "2026-08-26",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-cc527f0c50227ea2",
+      "dedupeKey": "doi:10.18574/nyu/9781479828517.003.0012",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "7. Local Rent-Regulated Housing and the Right to Shelter Mandate",
+      "authors": [],
+      "publisher": "New York University Press",
+      "doi": "10.18574/nyu/9781479828517.003.0012",
+      "canonicalUrl": "https://doi.org/10.18574/nyu/9781479828517.003.0012",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-86b586d4d2fbe658",
+      "dedupeKey": "doi:10.1016/j.jhydrol.2026.136254",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Economic impacts of saltwater intrusion on the Guangdong-Hong Kong-Macao Greater Bay Area under climate change scenarios",
+      "authors": [
+        "Yilin Chen",
+        "Zhihao Xu",
+        "Qian Dong",
+        "Zhifeng Yang"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jhydrol.2026.136254",
+      "canonicalUrl": "https://doi.org/10.1016/j.jhydrol.2026.136254",
+      "publicationDate": "2026-10",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-162907d8579ad7e4",
+      "dedupeKey": "doi:10.1061/9780784487006.072",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Infrastructure Investment and Its Link to Historic Housing Policies: An Analysis of Six Neighborhoods in the Denver Metropolitan Area",
+      "authors": [
+        "Mitali Vaidyanath",
+        "Rodolfo Valdes-Vasquez",
+        "Svetlana Olbina",
+        "Alexis R. Kennedy"
+      ],
+      "publisher": "American Society of Civil Engineers",
+      "doi": "10.1061/9780784487006.072",
+      "canonicalUrl": "https://doi.org/10.1061/9780784487006.072",
+      "publicationDate": "2026-08-27",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-179468a53decd8bb",
+      "dedupeKey": "doi:10.11129/9783955536923-001",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "WOHNEN HEUTE / HOUSING TODAY",
+      "authors": [
+        "Jeanette Kunsmann"
+      ],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923-001",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923-001",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-67db99a0431f1e14",
+      "dedupeKey": "doi:10.11129/9783955536923-026",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "WOHNANLAGE AUF IBIZA / HOUSING COMPLEX ON IBIZA",
+      "authors": [],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923-026",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923-026",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f6fc3930055d02a0",
+      "dedupeKey": "doi:10.11129/9783955536923-020",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "SOZIALER WOHNUNGSBAU MIT STROH / STRAW BALE SOCIAL HOUSING",
+      "authors": [],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923-020",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923-020",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3e3e6c0cf8107a56",
+      "dedupeKey": "doi:10.11129/9783955536923-015",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "SOZIALER WOHNUNGSBAU AUF IBIZA / SOCIAL HOUSING ON IBIZA",
+      "authors": [],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923-015",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923-015",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c733f52ac5cd5785",
+      "dedupeKey": "doi:10.1007/s12046-026-03285-4",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "A new robust and constraint model predictive speed control for Permanent Magnet Synchronous Motor drive systems",
+      "authors": [
+        "ZENGQIANG MA",
+        "DEYUE MENG",
+        "WEI LIU"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s12046-026-03285-4",
+      "canonicalUrl": "https://doi.org/10.1007/s12046-026-03285-4",
+      "publicationDate": "2026-08-27",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-793ffbe71a39bf8d",
+      "dedupeKey": "doi:10.11129/9783955536923-019",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "WOHNSIEDLUNG AUENWEIDE BEI WIEN / HOUSING COMPLEX AUENWEIDE NEAR VIENNA",
+      "authors": [],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923-019",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923-019",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f5ff05c47b08ef6f",
+      "dedupeKey": "doi:10.11129/9783955536923-018",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "GENOSSENSCHAFTSWOHNBAU BEI ROSENHEIM / COOPERATIVE HOUSING NEAR ROSENHEIM",
+      "authors": [
+        "Florian Nagler"
+      ],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923-018",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923-018",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e99873644a624ef4",
+      "dedupeKey": "doi:10.11129/9783955536923-002",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "WOHNSIEDLUNG RÖTIBODEN BEI ZÜRICH / HOUSING ESTATE RÖTIBODEN NEAR ZURICH",
+      "authors": [],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923-002",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923-002",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a66f056126616939",
+      "dedupeKey": "doi:10.11129/9783955536923-005",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "GENOSSENSCHAFTSBAU IN FRANKFURT AM MAIN / COOPERATIVE HOUSING IN FRANKFURT",
+      "authors": [],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923-005",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923-005",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-19f43f31893cd9ec",
+      "dedupeKey": "doi:10.11129/9783955536923-003",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "HIRTENWEG-SIEDLUNG BEI BASEL / HIRTENWEG HOUSING ESTATE NEAR BASEL",
+      "authors": [],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923-003",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923-003",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-57df68bb87488caa",
+      "dedupeKey": "doi:10.1007/s11127-026-01463-w",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Gubernatorial partisanship and housing outcomes: evidence from close elections",
+      "authors": [
+        "Louis Philippe Beland",
+        "Tonghui Tian"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s11127-026-01463-w",
+      "canonicalUrl": "https://doi.org/10.1007/s11127-026-01463-w",
+      "publicationDate": "2026-08-27",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-cd1a6617e5746af2",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10335417/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Predictive Influence of Pre‑Entry Examination Performance on Educational Outcomes among Certificate‑Level Trainees in Midwifery, Nursing, and Pharmacy in Uganda",
+      "authors": [
+        "Rogers Muhoozi",
+        "Victor Kalenzi",
+        "Peter Bala Akwu",
+        "Derrick Asiimwe",
+        "Noah Hussein",
+        "Johnson Nyeko Oloya"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10335417/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10335417/v1",
+      "publicationDate": "2026-08-27",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-42da998880892889",
+      "dedupeKey": "doi:10.35249/rche.52.3.26.07",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "The validity of the taxonomic investigation on deposited species in  entomological collections: correction regarding Sabethes (Sabethinus)  melanonymphe Dyar, 1924 (Diptera: Culicidae) voucher",
+      "authors": [
+        "Rafael Oliveira-Christe",
+        "Íttalo Luã Silva Medeiros",
+        "Mauro Toledo Marrelli"
+      ],
+      "publisher": "Sociedad Chilena de Entomologia",
+      "doi": "10.35249/rche.52.3.26.07",
+      "canonicalUrl": "https://doi.org/10.35249/rche.52.3.26.07",
+      "publicationDate": "2026-08-28",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-985390f245db9623",
+      "dedupeKey": "doi:10.1515/9780228027553-015",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "13 On COVID-19’s Other Impacts: Technology, Homelessness, Mental Health and Addiction, and Crime",
+      "authors": [
+        "Brock Mutic",
+        "Christopher Cotton"
+      ],
+      "publisher": "McGill-Queen's University Press",
+      "doi": "10.1515/9780228027553-015",
+      "canonicalUrl": "https://doi.org/10.1515/9780228027553-015",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-08-27T22:35:48.543Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-5f2e51c86d97c9ca",
       "dedupeKey": "doi:10.1080/10530789.2026.2721707",
