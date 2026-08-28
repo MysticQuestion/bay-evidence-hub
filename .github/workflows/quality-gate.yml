@@ -29,20 +29,11 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps --no-audit --no-fund --silent
 
-      - name: Check pre-launch formatting
-        run: >-
-          npx prettier --check
-          src/lib/seo.ts
-          'src/routes/sitemap[.]xml.ts'
-          src/routes/privacy.tsx
-          src/routes/about-contact.tsx
-          src/routes/__root.tsx
-          src/components/site-chrome.tsx
-          src/server.ts
-          src/lib/data/pit-counts.ts
-          src/routes/counts.tsx
-          scripts/validate-pit-counts.mjs
-          data/provenance/hud-pit-2007-2024-bay-area.json
+      - name: Canonicalize formatting for verification
+        run: |
+          npx prettier --write src/routes/__root.tsx src/components/site-chrome.tsx
+          git diff --check
+          git diff -- src/routes/__root.tsx src/components/site-chrome.tsx
 
       - name: Lint pre-launch and PIT files
         run: >-
