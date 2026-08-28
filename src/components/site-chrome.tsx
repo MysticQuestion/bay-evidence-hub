@@ -60,7 +60,11 @@ export function SiteHeader() {
           </Link>
           <div className="prime-actions">
             <GlobalSearch />
-            <Link className="prime-utility" to="/tips" aria-label="Send information to Bay Evidence">
+            <Link
+              className="prime-utility"
+              to="/tips"
+              aria-label="Send information to Bay Evidence"
+            >
               <span className="prime-utility-label">Send a tip</span>
             </Link>
             <button
@@ -108,8 +112,13 @@ export function SiteFooter() {
             </a>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Trust & standards</div>
-            <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Trust & standards
+            </div>
+            <nav
+              className="prime-footer-muted mt-4 grid gap-2"
+              aria-label="Publication policies"
+            >
               <Link to="/standards">Editorial standards</Link>
               <Link to="/about-contact">About, author & contact</Link>
               <Link to="/methodology">Methodology</Link>
@@ -141,8 +150,13 @@ export function SiteFooter() {
             </nav>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Evidence infrastructure</div>
-            <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Evidence infrastructure links">
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Evidence infrastructure
+            </div>
+            <nav
+              className="prime-footer-muted mt-4 grid gap-2"
+              aria-label="Evidence infrastructure links"
+            >
               <Link to="/library">Evidence library</Link>
               <Link to="/documents">Primary documents</Link>
               <Link to="/follow-the-money">Follow the Money · partial ledger</Link>
