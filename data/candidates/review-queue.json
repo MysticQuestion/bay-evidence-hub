@@ -1,7 +1,393 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-27T22:35:48.543Z",
+  "updatedAt": "2026-08-28T22:39:10.157Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-e3abff044548cb58",
+      "dedupeKey": "doi:10.24148/wp2026-18",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Quality, Inequality and Understanding Housing Markets",
+      "authors": [
+        "Schuyler Louie",
+        "John Mondragon",
+        "Rami Najjar",
+        "Johannes Wieland"
+      ],
+      "publisher": "Federal Reserve Bank of San Francisco",
+      "doi": "10.24148/wp2026-18",
+      "canonicalUrl": "https://doi.org/10.24148/wp2026-18",
+      "publicationDate": "2026-08-27",
+      "retrievalDate": "2026-08-28T22:39:10.157Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ff9e38435ccadd82",
+      "dedupeKey": "doi:10.2337/figshare.33080627.v2",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Housing Instability Associated with Cost-Related Nonadherence and Financial Toxicity in People with Uncontrolled Diabetes",
+      "authors": [
+        "Victoria H. Davis",
+        "Roshanak Mehdipanah",
+        "Minal R. Patel"
+      ],
+      "publisher": "American Diabetes Association",
+      "doi": "10.2337/figshare.33080627.v2",
+      "canonicalUrl": "https://doi.org/10.2337/figshare.33080627.v2",
+      "publicationDate": "2026-08-28",
+      "retrievalDate": "2026-08-28T22:39:10.157Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-da31449e1ac35165",
+      "dedupeKey": "doi:10.1016/j.marpolbul.2026.120299",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "From inner-bay preservation to offshore dissipation: Spatiotemporal patterns and tracing of pharmaceuticals in Shenzhen Bay of the greater bay area, South China",
+      "authors": [
+        "Guangyang Cheng",
+        "Haoshuai Li",
+        "Lei Xing",
+        "Yang Zhou",
+        "Danxu Guo",
+        "Zimin Wang",
+        "Siqi Zhao",
+        "Zongshan Zhao",
+        "Shuhong Fang",
+        "Fang Chen",
+        "Rui Bao"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.marpolbul.2026.120299",
+      "canonicalUrl": "https://doi.org/10.1016/j.marpolbul.2026.120299",
+      "publicationDate": "2026-12",
+      "retrievalDate": "2026-08-28T22:39:10.157Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-237d8131caff3538",
+      "dedupeKey": "doi:10.24148/wp2026-19",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Can Fiscal, AI, or Monetary News Explain the Rise in r∗?",
+      "authors": [
+        "Jens H. E. Christensen",
+        "Glenn D. Rudebusch"
+      ],
+      "publisher": "Federal Reserve Bank of San Francisco",
+      "doi": "10.24148/wp2026-19",
+      "canonicalUrl": "https://doi.org/10.24148/wp2026-19",
+      "publicationDate": "2026-08-27",
+      "retrievalDate": "2026-08-28T22:39:10.157Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4211ac28aa6b239d",
+      "dedupeKey": "doi:10.1186/s40352-026-00450-z",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Police drug market disruptions and number of drug sources among people who use drugs in San Francisco",
+      "authors": [
+        "Jamie Humphrey",
+        "Bradley Ray",
+        "Megan Lindstrom",
+        "Carine Megerian",
+        "Barrot Lambdin",
+        "Alex Kral"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s40352-026-00450-z",
+      "canonicalUrl": "https://doi.org/10.1186/s40352-026-00450-z",
+      "publicationDate": "2026-08-28",
+      "retrievalDate": "2026-08-28T22:39:10.157Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-870c0eda6bddfe95",
+      "dedupeKey": "doi:10.1016/j.chiabu.2026.108282",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Does state eviction protection policy buffer the effect of housing instability on foster care entry? Evidence from IPV-exposed families",
+      "authors": [
+        "Yinqi Chen",
+        "Katherine Marçal",
+        "Lijian Zhao",
+        "Kathryn Maguire-Jack"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.chiabu.2026.108282",
+      "canonicalUrl": "https://doi.org/10.1016/j.chiabu.2026.108282",
+      "publicationDate": "2026-11",
+      "retrievalDate": "2026-08-28T22:39:10.157Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-10f7861fe75bea87",
+      "dedupeKey": "doi:10.1192/bjo.2026.12071",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Housing status and emergency mental health outcomes in an inner-city emergency department: retrospective cohort study",
+      "authors": [
+        "Ailbhe Brennan",
+        "Ajinkya Mehta",
+        "Maia Springael",
+        "Kevin Kilbride",
+        "Anne M. Doherty"
+      ],
+      "publisher": "Royal College of Psychiatrists",
+      "doi": "10.1192/bjo.2026.12071",
+      "canonicalUrl": "https://doi.org/10.1192/bjo.2026.12071",
+      "publicationDate": "2026-08-28",
+      "retrievalDate": "2026-08-28T22:39:10.157Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d293cf6b6d7f6cbc",
+      "dedupeKey": "doi:10.5206/ijoh.2026.2.23582",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Negotiating Moral Experiences, Contested Relations, and Housed Futures in the Context of Health and Social Service Use by Persons Experiencing Homelessness",
+      "authors": [
+        "Amelie Perron",
+        "Chad Hammond",
+        "Brianna Hammond",
+        "Liquaa Wazni",
+        "Fiona Jager",
+        "Katharine Larose-Hébert",
+        "Jean Daniel Jacob",
+        "Dave Holmes"
+      ],
+      "publisher": "University of Western Ontario, Western Libraries",
+      "doi": "10.5206/ijoh.2026.2.23582",
+      "canonicalUrl": "https://doi.org/10.5206/ijoh.2026.2.23582",
+      "publicationDate": "2026-08-28",
+      "retrievalDate": "2026-08-28T22:39:10.157Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-8c81ce89ab6d9524",
       "dedupeKey": "doi:10.22320/g8a27s04",
