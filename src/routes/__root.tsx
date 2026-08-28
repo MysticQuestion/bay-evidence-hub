@@ -135,8 +135,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#1b2bd4" },
       {
-        title:
-          "Bay Evidence — Investigative research on homelessness, housing, and public systems",
+        title: "Bay Evidence — Investigative research on homelessness, housing, and public systems",
       },
       {
         name: "description",

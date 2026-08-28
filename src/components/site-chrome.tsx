@@ -115,10 +115,7 @@ export function SiteFooter() {
             <div className="font-mono text-[10px] uppercase tracking-[.16em]">
               Trust & standards
             </div>
-            <nav
-              className="prime-footer-muted mt-4 grid gap-2"
-              aria-label="Publication policies"
-            >
+            <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
               <Link to="/standards">Editorial standards</Link>
               <Link to="/about-contact">About, author & contact</Link>
               <Link to="/methodology">Methodology</Link>
