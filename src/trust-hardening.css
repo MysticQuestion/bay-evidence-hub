@@ -1,5 +1,5 @@
 /* Trust/readability refinements layered after the core visual system. */
-.prime-utility-label{white-space:nowrap;padding-inline:.6rem}.article-trust-links{display:flex;flex-wrap:wrap;gap:.65rem}.article-trust-links a{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}.article-trust-links a:hover{text-decoration:underline}
+#lovable-badge{display:none!important}.prime-utility-label{white-space:nowrap;padding-inline:.6rem}.article-trust-links{display:flex;flex-wrap:wrap;gap:.65rem}.article-trust-links a{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}.article-trust-links a:hover{text-decoration:underline}
 @media (max-width:760px){
   .prime-masthead{min-height:3.7rem;padding-left:1rem!important;padding-right:1rem!important;gap:.65rem}
   .prime-wordmark small{display:none}
