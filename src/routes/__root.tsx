@@ -13,6 +13,7 @@ import { type ReactNode, useEffect } from "react";
 import appCss from "../styles.css?url";
 import stonePaperCss from "../stone-paper.css?url";
 import ctiNoirCss from "../cti-noir.css?url";
+import trustHardeningCss from "../trust-hardening.css?url";
 import { SiteHeader, SiteFooter } from "../components/site-chrome";
 
 const PUBLICATION_SCHEMA = {
@@ -28,13 +29,21 @@ const PUBLICATION_SCHEMA = {
     email: "editor@bayevidence.com",
   },
   description:
-    "Independent research and public information about housing, homelessness, displacement, and public systems, beginning with Alameda, San Francisco, and Contra Costa counties.",
+    "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
 };
 
-const REPORT_METADATA: Record<
-  string,
-  { title: string; description: string; published: string; modified: string; pdf?: string }
-> = {
+type ReportMetadata = {
+  title: string;
+  description: string;
+  published: string;
+  modified: string;
+  pdf?: string;
+  bib?: string;
+  ris?: string;
+  kind: string;
+};
+
+const REPORT_METADATA: Record<string, ReportMetadata> = {
   "/reports/2026-pit-demographic-divergence": {
     title: "Beyond Visibility",
     description:
@@ -42,6 +51,9 @@ const REPORT_METADATA: Record<
     published: "2026-07-11",
     modified: "2026-08-18",
     pdf: "https://bayevidence.com/reports/beyond-visibility-july-2026.pdf",
+    bib: "/reports/beyond-visibility-2026.bib",
+    ris: "/reports/beyond-visibility-2026.ris",
+    kind: "Research · Original",
   },
   "/reports/california-at-edge-of-the-american-housing-crisis": {
     title: "California at the Edge of the American Housing Crisis",
@@ -50,6 +62,9 @@ const REPORT_METADATA: Record<
     published: "2026-07-13",
     modified: "2026-08-18",
     pdf: "https://bayevidence.com/reports/california-poverty-homelessness-literature-review-2026.pdf",
+    bib: "/reports/california-housing-crisis-2026.bib",
+    ris: "/reports/california-housing-crisis-2026.ris",
+    kind: "Research · Original",
   },
 };
 
@@ -120,31 +135,32 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#1b2bd4" },
       {
-        title:
-          "Bay Evidence — Housing, homelessness, and public systems in Alameda, San Francisco, and Contra Costa",
+        title: "Bay Evidence — Investigative research on homelessness, housing, and public systems",
       },
       {
         name: "description",
         content:
-          "Independent research, public data, records, and accountability reporting on housing, homelessness, displacement, and public systems, beginning with Alameda, San Francisco, and Contra Costa counties.",
+          "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
       },
       { name: "author", content: "Eric-Michael Wilson II · Bay Evidence" },
-      { property: "og:title", content: "Bay Evidence — Housing, homelessness, and public systems" },
+      {
+        property: "og:title",
+        content: "Bay Evidence — Homelessness, housing, and public systems",
+      },
       {
         property: "og:description",
         content:
-          "Independent evidence and accountability reporting beginning with Alameda, San Francisco, and Contra Costa counties.",
+          "Original research and accountability reporting backed by public records, data, explicit methods, and a public corrections record.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Bay Evidence — Housing, homelessness, and public systems",
+        content: "Bay Evidence — Homelessness, housing, and public systems",
       },
       {
         name: "twitter:description",
-        content:
-          "Independent evidence and accountability reporting beginning with Alameda, San Francisco, and Contra Costa counties.",
+        content: "Independent evidence and accountability reporting in the San Francisco Bay Area.",
       },
       { property: "og:image", content: "https://bayevidence.com/og-bay-evidence.svg" },
       { name: "twitter:image", content: "https://bayevidence.com/og-bay-evidence.svg" },
@@ -153,6 +169,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: stonePaperCss },
       { rel: "stylesheet", href: ctiNoirCss },
+      { rel: "stylesheet", href: trustHardeningCss },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "manifest", href: "/site.webmanifest" },
       {
@@ -236,7 +253,22 @@ function ReportTrustBand() {
       <div className="border-b border-border bg-muted/20">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3 text-xs">
           <div>
-            <strong>Author:</strong> Eric-Michael Wilson II · Bay Evidence
+            <strong>{report.kind}</strong> · Eric-Michael Wilson II
+          </div>
+          <div className="article-trust-links">
+            <Link to="/standards">Standards</Link>
+            <Link to="/corrections">Corrections</Link>
+            {report.pdf ? <a href={report.pdf}>PDF</a> : null}
+            {report.bib ? (
+              <a href={report.bib} download>
+                BibTeX
+              </a>
+            ) : null}
+            {report.ris ? (
+              <a href={report.ris} download>
+                RIS
+              </a>
+            ) : null}
           </div>
           <div className="font-mono text-[10px] uppercase tracking-[.12em] text-muted-foreground">
             Published {report.published} · Updated {report.modified}
@@ -257,7 +289,7 @@ function RootComponent() {
 
     removeLovableBadge();
     const observer = new MutationObserver(removeLovableBadge);
-    observer.observe(document.body, { childList: true });
+    observer.observe(document.body, { childList: true, subtree: true });
     return () => observer.disconnect();
   }, []);
 

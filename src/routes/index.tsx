@@ -13,21 +13,21 @@ export const Route = createFileRoute("/")({
     meta: [
       {
         title:
-          "Bay Evidence — Housing, homelessness, and public systems in Alameda, San Francisco, and Contra Costa",
+          "Bay Evidence — Investigative research on homelessness, housing, and public systems in the Bay Area",
       },
       {
         name: "description",
         content:
-          "Independent research, public data, records, and accountability reporting on housing, homelessness, displacement, and public systems, beginning with Alameda, San Francisco, and Contra Costa counties.",
+          "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
       },
       {
         property: "og:title",
-        content: "Bay Evidence — Housing, homelessness, and public systems",
+        content: "Bay Evidence — Investigative research on homelessness and public systems",
       },
       {
         property: "og:description",
         content:
-          "Independent evidence and accountability reporting beginning with Alameda, San Francisco, and Contra Costa counties.",
+          "Original research and accountability reporting backed by public records, data, explicit methods, and a public corrections record.",
       },
     ],
     links: [{ rel: "canonical", href: "/" }],
@@ -39,14 +39,14 @@ const CORE_PRODUCTS = [
   ["Evidence Library", "/library", "Research, public records, journalism, audits, and official data in one searchable collection."],
   ["Research Review", "/corpus", "A critical review of the strongest Bay Area and California homelessness research published since 2016."],
   ["Data", "/data", "Counts, indicators, comparisons, downloads, and county-level data for understanding change over time."],
-  ["Places", "/counties", "Evidence rooms for Alameda, San Francisco, and Contra Costa, with broader expansion deferred until source depth is sufficient."],
+  ["Places", "/counties", "Evidence rooms for Alameda, San Francisco, and Contra Costa, with coverage depth disclosed by place rather than implied to be uniform."],
   ["Follow the Money · partial ledger", "/follow-the-money", "A framework and partial ledger connecting appropriations, contracts, capacity, and documented outcomes without pretending the expenditure record is complete."],
   ["Primary Documents", "/documents", "Audits, count reports, court decisions, methodology documents, and government records."],
   ["Updates", "/changes", "Important changes in law, funding, data, oversight, policy, and institutional performance."],
 ] as const;
 
 const DESK_LINKS = [
-  ["Research Reports", "/reports", "Long-form Bay Evidence research and analysis."],
+  ["Investigations & Reports", "/reports", "Original Bay Evidence long-form research and accountability work."],
   ["Recent Research", "/evidence-brief", "New scholarship and policy analysis."],
   ["Systems Review", "/systems-review", "Institutions, contracts, spending, and performance."],
   ["Current Evidence", "/week-in-evidence", "The newest verified reports and records."],
@@ -63,17 +63,17 @@ function HomePage() {
     <>
       <section className="mx-auto max-w-7xl px-6 pt-8 md:pt-12">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-3 border-b border-border pb-2">
-          <div className="stone-category-label">Housing, Homelessness & Public Systems</div>
-          <div className="stone-dateline">Alameda · San Francisco · Contra Costa · 2016–present</div>
+          <div className="stone-category-label">Homelessness · Housing · Public Systems</div>
+          <div className="stone-dateline">Initial focus: Alameda · San Francisco · Contra Costa</div>
         </div>
 
         <div className="stone-editorial-grid">
           <article className="stone-feature-lead">
             <div>
-              <div className="stone-section-kicker">Initial regional focus</div>
-              <h1 className="stone-headline mt-5">What is driving homelessness across Alameda, San Francisco, and Contra Costa—and what is changing?</h1>
+              <div className="stone-section-kicker">Bay Evidence original research</div>
+              <h1 className="stone-headline mt-5">Beyond Visibility: what falling street counts can—and cannot—tell us about homelessness.</h1>
               <p className="stone-subhead mt-6 max-w-3xl">
-                Research, public data, audits, official records, and accountability reporting on housing instability, homelessness, displacement, and the public systems responding to them.
+                San Francisco can reduce visible unsheltered homelessness faster than it reduces homelessness itself. The analytical problem is separating measurement change, shelter movement, geographic movement, and durable housing outcomes.
               </p>
             </div>
 
@@ -89,26 +89,25 @@ function HomePage() {
             </figure>
 
             <div className="mt-8">
-              <p className="stone-deck">
-                Start with the question: why people lose housing, how homelessness changes by place and time, where public money goes, which programs produce durable results, and what the public record still cannot answer. Broader Bay Area coverage will be added when the evidence base is strong enough to deserve it.
-              </p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Link to="/questions" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Explore key questions</Link>
-                <Link to="/library" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Search the evidence library</Link>
+              <div className="font-mono text-[10px] uppercase tracking-[.14em] text-muted-foreground">Research · Original · Updated August 18, 2026</div>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <Link to="/reports/2026-pit-demographic-divergence" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Read Beyond Visibility</Link>
+                <Link to="/reports" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">All original reports</Link>
               </div>
             </div>
           </article>
 
           <aside className="stone-side-column">
-            <div className="stone-category-label">New in 2026</div>
+            <div className="stone-category-label">From other newsrooms</div>
+            <p className="mt-2 text-xs leading-relaxed text-muted-foreground">Curated for research value. These items are not Bay Evidence reporting.</p>
             <div className="mt-3">
               {latest.slice(0, 3).map((record) => (
                 <article key={record.legacyId} className="stone-mini-story">
-                  <div className="stone-dateline">{record.year} · {record.jurisdiction}</div>
+                  <div className="font-mono text-[9px] font-semibold uppercase tracking-[.14em] text-[var(--stone-olive-dark)]">External reporting</div>
+                  <div className="stone-dateline mt-1">{record.publisher} · {record.year} · {record.jurisdiction}</div>
                   <a href={record.url} target="_blank" rel="noopener noreferrer" className="mt-2 block font-serif text-lg leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">
                     {record.title} ↗
                   </a>
-                  <div className="mt-2 text-xs text-muted-foreground">{record.publisher}</div>
                 </article>
               ))}
             </div>
@@ -116,7 +115,7 @@ function HomePage() {
           </aside>
 
           <aside>
-            <div className="stone-category-label">Read & Explore</div>
+            <div className="stone-category-label">Research desk</div>
             <div className="mt-3 divide-y divide-border border-t border-border">
               {DESK_LINKS.map(([name, to, description]) => (
                 <article key={name} className="py-4">
@@ -132,14 +131,14 @@ function HomePage() {
       <section aria-labelledby="featured-report-title" className="mx-auto max-w-7xl px-6 pt-8">
         <article className="border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-6 py-7 md:grid md:grid-cols-[1fr_auto] md:items-end md:gap-10 md:px-8 md:py-9">
           <div>
-            <div className="stone-section-kicker">Research report · July 2026</div>
+            <div className="stone-section-kicker">Research · Original · Report No. 1</div>
             <h2 id="featured-report-title" className="mt-4 max-w-4xl font-serif text-3xl leading-tight md:text-5xl">
               California at the Edge of the American Housing Crisis
             </h2>
             <p className="mt-4 max-w-3xl font-serif text-lg leading-relaxed text-muted-foreground">
               A literature review of poverty, housing insecurity, and homelessness in the United States, with California as a national stress test.
             </p>
-            <p className="stone-dateline mt-4">Eric-Michael Wilson II · Bay Evidence</p>
+            <p className="stone-dateline mt-4">Eric-Michael Wilson II · Published July 2026 · Version 1.1</p>
           </div>
           <div className="mt-6 flex flex-col gap-3 md:mt-0 md:items-stretch">
             <a
@@ -161,10 +160,10 @@ function HomePage() {
 
       <section className="mx-auto max-w-7xl px-6">
         <div className="stone-metric-strip">
-          <Metric label="Verified source links" value={String(PUBLIC_CORPUS_RECORD_COUNT)} note="research, records, data, and reporting" />
-          <Metric label="Core counties" value="03" note="Alameda · San Francisco · Contra Costa" />
+          <Metric label="Evidence records" value={String(PUBLIC_CORPUS_RECORD_COUNT)} note="research, records, data, and reporting" />
+          <Metric label="Launch geography" value="03" note="county coverage depth varies; see Places" />
           <Metric label="Period covered" value="2016–26" note="historical and current evidence" />
-          <Metric label="Published reports" value="02" note="long-form research and evidence briefs" />
+          <Metric label="Published reports" value="02" note="original long-form research" />
         </div>
       </section>
 
@@ -204,7 +203,7 @@ function HomePage() {
           <div className="stone-section-kicker">Explore Bay Evidence</div>
           <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
             <h2 className="font-serif text-4xl md:text-5xl">Research, data, records, and accountability.</h2>
-            <p className="max-w-md text-sm leading-relaxed text-muted-foreground">Move from three-county evidence to public spending, primary documents, and changes in policy or law.</p>
+            <p className="max-w-md text-sm leading-relaxed text-muted-foreground">Move from county evidence to public spending, primary documents, and changes in policy or law.</p>
           </div>
 
           <div className="stone-department-grid mt-8">
@@ -255,8 +254,9 @@ function HomePage() {
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <div className="stone-section-kicker">Recently added</div>
-              <h2 className="mt-3 font-serif text-4xl md:text-5xl">New evidence and reporting</h2>
+              <div className="stone-section-kicker">External evidence intake</div>
+              <h2 className="mt-3 font-serif text-4xl md:text-5xl">New records, research, and reporting</h2>
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">Items below are evidence-library additions and may come from public agencies, researchers, or other newsrooms. They are not presented as Bay Evidence original reporting.</p>
             </div>
             <Link to="/latest-intake" className="text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">See recent additions →</Link>
           </div>
@@ -276,12 +276,13 @@ function HomePage() {
 
       <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
         <div className="border-y-2 border-[var(--stone-ink)] py-8 text-center">
-          <div className="stone-category-label">Public service</div>
+          <div className="stone-category-label">Public service & accountability</div>
           <h2 className="mx-auto mt-4 max-w-4xl font-serif text-4xl leading-tight md:text-5xl">Need assistance, or know something the public record is missing?</h2>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <Link to="/get-help" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Get Help</Link>
-            <Link to="/contribute" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Contribute information</Link>
+            <Link to="/tips" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Send a tip</Link>
             <Link to="/library" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Search the evidence</Link>
+            <Link to="/standards" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Editorial standards</Link>
           </div>
         </div>
       </section>

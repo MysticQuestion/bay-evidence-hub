@@ -8,12 +8,12 @@ const EDITORIAL_EMAIL = "editor@bayevidence.com";
 const FOR_THE_RECORD_HREF = "https://for-the-record-nu.vercel.app";
 
 const NAV = [
-  { to: "/questions", label: "Questions" },
-  { to: "/library", label: "Library" },
+  { to: "/changes", label: "Latest" },
+  { to: "/reports", label: "Investigations" },
+  { to: "/library", label: "Evidence" },
   { to: "/data", label: "Data" },
+  { to: "/documents", label: "Documents" },
   { to: "/counties", label: "Places" },
-  { to: "/reports", label: "Reports" },
-  { href: FOR_THE_RECORD_HREF, label: "For-the-Record" },
   { to: "/get-help", label: "Get Help" },
 ] as const;
 
@@ -56,13 +56,17 @@ export function SiteHeader() {
               <i aria-hidden="true" />
               Bay Evidence
             </strong>
-            <small>Alameda · San Francisco · Contra Costa</small>
+            <small>Investigative research · Bay Area public systems</small>
           </Link>
           <div className="prime-actions">
             <GlobalSearch />
-            <a className="prime-utility" href={`mailto:${EDITORIAL_EMAIL}`}>
-              <span className="prime-utility-label">Editorial desk</span>
-            </a>
+            <Link
+              className="prime-utility"
+              to="/tips"
+              aria-label="Send information to Bay Evidence"
+            >
+              <span className="prime-utility-label">Send a tip</span>
+            </Link>
             <button
               type="button"
               className="prime-theme"
@@ -76,17 +80,11 @@ export function SiteHeader() {
         </div>
         <nav className="prime-nav" aria-label="Primary">
           <div className="prime-nav-scroll mx-auto max-w-7xl px-6">
-            {NAV.map((item) =>
-              "href" in item ? (
-                <a key={item.href} href={item.href} target="_blank" rel="noopener noreferrer">
-                  {item.label}
-                </a>
-              ) : (
-                <Link key={item.to} to={item.to} activeProps={{ "aria-current": "page" }}>
-                  {item.label}
-                </Link>
-              ),
-            )}
+            {NAV.map((item) => (
+              <Link key={item.to} to={item.to} activeProps={{ "aria-current": "page" }}>
+                {item.label}
+              </Link>
+            ))}
           </div>
         </nav>
       </header>
@@ -102,25 +100,29 @@ export function SiteFooter() {
           <div>
             <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
-              Independent research and public information about housing, homelessness, displacement,
-              and public systems, beginning with Alameda, San Francisco, and Contra Costa counties.
+              Independent investigative research, public records, data, and accountability reporting
+              on homelessness, housing instability, displacement, and the public systems responding
+              to them in the San Francisco Bay Area.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
-              Independent research publication by Eric-Michael Wilson II
+              Published and edited by Eric-Michael Wilson II
             </p>
             <a className="mt-4 inline-block font-semibold" href={`mailto:${EDITORIAL_EMAIL}`}>
               {EDITORIAL_EMAIL}
             </a>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Publication</div>
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Trust & standards
+            </div>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
-              <Link to="/about-contact">About & contact</Link>
+              <Link to="/standards">Editorial standards</Link>
+              <Link to="/about-contact">About, author & contact</Link>
               <Link to="/methodology">Methodology</Link>
-              <Link to="/corrections">Corrections</Link>
+              <Link to="/corrections">Corrections & advisories</Link>
+              <Link to="/tips">Send a tip</Link>
               <Link to="/privacy">Privacy</Link>
               <Link to="/terms">Terms</Link>
-              <Link to="/contribute">Contribute information</Link>
             </nav>
           </div>
           <div>
@@ -145,21 +147,26 @@ export function SiteFooter() {
             </nav>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Research desk</div>
-            <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Research desk links">
-              <Link to="/citizens-transparency">Citizens Transparency Institute</Link>
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Evidence infrastructure
+            </div>
+            <nav
+              className="prime-footer-muted mt-4 grid gap-2"
+              aria-label="Evidence infrastructure links"
+            >
+              <Link to="/library">Evidence library</Link>
+              <Link to="/documents">Primary documents</Link>
+              <Link to="/follow-the-money">Follow the Money · partial ledger</Link>
+              <Link to="/timeline">Chronology</Link>
+              <Link to="/changes">Changes</Link>
+              <Link to="/citizens-transparency">Citizens Transparency project</Link>
               <a href={FOR_THE_RECORD_HREF} target="_blank" rel="noopener noreferrer">
                 For-the-Record
               </a>
-              <Link to="/follow-the-money">Follow the Money · partial ledger</Link>
-              <Link to="/documents">Primary documents</Link>
-              <Link to="/timeline">Chronology</Link>
-              <Link to="/changes">Changes</Link>
-              <Link to="/news">News archive</Link>
             </nav>
             <p className="prime-footer-muted mt-5 leading-relaxed">
-              Core launch coverage: Alameda · San Francisco · Contra Costa. Broader Bay Area
-              expansion follows as source depth becomes defensible.
+              Initial reporting geography: Alameda, San Francisco, and Contra Costa. Source depth
+              varies by county and is disclosed rather than implied to be uniform.
             </p>
             <a
               className="mt-4 inline-block"
@@ -167,13 +174,13 @@ export function SiteFooter() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Buy me a coffee ↗
+              Project support ↗
             </a>
           </div>
         </div>
         <div className="prime-footer-muted mt-10 flex flex-wrap justify-between gap-3 border-t border-current pt-5 font-mono text-[10px] uppercase tracking-[.12em]">
           <span>© {new Date().getFullYear()} Bay Evidence</span>
-          <span>Project support is not represented as tax-deductible</span>
+          <span>No display advertising · Project support is not represented as tax-deductible</span>
         </div>
       </div>
     </footer>
