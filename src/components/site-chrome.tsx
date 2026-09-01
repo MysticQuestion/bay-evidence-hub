@@ -155,6 +155,7 @@ export function SiteFooter() {
               aria-label="Evidence infrastructure links"
             >
               <Link to="/library">Evidence library</Link>
+              <Link to="/source-landscape">Source landscape</Link>
               <Link to="/documents">Primary documents</Link>
               <Link to="/follow-the-money">Follow the Money · partial ledger</Link>
               <Link to="/timeline">Chronology</Link>

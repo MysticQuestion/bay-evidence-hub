@@ -63,6 +63,7 @@ const STATIC_PATHS: SitemapEntry[] = [
   },
   { path: "/research-domains", changefreq: "monthly", priority: "0.5" },
   { path: "/resources", changefreq: "monthly", priority: "0.5" },
+  { path: "/source-landscape", changefreq: "monthly", priority: "0.8", lastmod: "2026-09-01" },
   { path: "/citizens-transparency", changefreq: "monthly", priority: "0.6", lastmod: "2026-08-18" },
   { path: "/citizens-transparency/records-request", changefreq: "monthly", priority: "0.6" },
   {
