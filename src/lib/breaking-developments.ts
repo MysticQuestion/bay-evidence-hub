@@ -733,4 +733,21 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     publishedAt: "2026-07-01",
     updatedAt: "2026-07-10T10:00:00-07:00",
   },
+  {
+    id: "BE-2026-08-22-041",
+    rank: 41,
+    status: "WATCH",
+    title: "Bay Area homelessness declines in several 2026 counts, but housing security remains unresolved",
+    summary:
+      "A May–August 2026 review of official Point-in-Time results, government releases, research, and reputable reporting finds meaningful declines in Alameda County and Oakland, with a broader regional decline across several reporting counties. The evidence is uneven: San Mateo and Napa rose, San Francisco changed its counting method and reported an increase in family homelessness, Berkeley sweep litigation foregrounded disability and property rights, Richmond continued temporary supportive housing, and Antioch rejected a major Homekey+ proposal. The synthesis concludes that the region is managing scarcity rather than ending it.",
+    whyItMatters:
+      "The headline change is visible homelessness, not proof that housing insecurity has been solved. The relevant accountability test is whether people move into durable housing, whether returns to homelessness fall, whether families and people with disabilities are protected during transitions, whether public funds produce completed and occupied units, and whether temporary programs become permanent exits.",
+    watch:
+      "Final 2026 PIT reports and methodology appendices for all nine counties; sheltered versus unsheltered changes; county HMIS inflow, exits, returns, and retention; permanent-housing and rental-assistance placements; encampment closure and displacement records; Berkeley litigation; Richmond temporary-housing expiration; Antioch’s alternative plan after rejecting Homekey+; and exposure to federal funding changes.",
+    geography: "Bay Area · nine-county regional relevance",
+    sourceClass: "Bay Evidence synthesis · official counts, government records, university research, and reputable journalism",
+    publishedAt: "2026-08-22",
+    updatedAt: "2026-08-22T20:00:00-07:00",
+    sourceUrl: "https://docs.google.com/document/d/1ZjnFMI58v63R69dqQ8cTdQLgU-exfHgnVI1fMvn8N5c/edit",
+  },
 ];

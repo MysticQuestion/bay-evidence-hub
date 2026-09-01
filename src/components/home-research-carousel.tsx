@@ -1,55 +1,17 @@
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useRef, useState } from "react";
-import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
-import {
-  HOME_RESEARCH_AND_REPORTING,
-  type HomeFeedItem,
-} from "@/lib/home-feed";
+import { HOME_RESEARCH_AND_REPORTING } from "@/lib/home-feed";
 
-function FeedImage({ item }: { item: HomeFeedItem }) {
-  const fallback = EDITORIAL_IMAGES[item.fallbackImage];
-  const [failed, setFailed] = useState(false);
-  const src = !failed && item.imageUrl ? item.imageUrl : fallback.src;
-  const alt = !failed && item.imageAlt ? item.imageAlt : fallback.alt;
-  const credit = !failed && item.imageCredit ? item.imageCredit : fallback.credit;
-
-  return (
-    <figure>
-      <div className="aspect-[16/10] overflow-hidden border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)]">
-        <img
-          src={src}
-          alt={alt}
-          loading="lazy"
-          className="h-full w-full object-cover contrast-[1.02] saturate-[.92]"
-          onError={() => setFailed(true)}
-        />
-      </div>
-      <figcaption className="mt-2 font-mono text-[9px] uppercase tracking-wider text-muted-foreground">
-        {credit}
-      </figcaption>
-    </figure>
-  );
-}
-
-function FeedLink({ item }: { item: HomeFeedItem }) {
+function FeedLink({ item }: { item: (typeof HOME_RESEARCH_AND_REPORTING)[number] }) {
   const className =
     "mt-auto inline-flex min-h-11 items-center pt-5 text-sm font-semibold text-[var(--stone-olive-dark)] underline decoration-transparent underline-offset-4 hover:decoration-current focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]";
 
   if (item.url.startsWith("/")) {
-    return (
-      <a href={item.url} className={className}>
-        Read report →
-      </a>
-    );
+    return <a href={item.url} className={className}>Read report →</a>;
   }
 
   return (
-    <a
-      href={item.url}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={className}
-    >
+    <a href={item.url} target="_blank" rel="noopener noreferrer" className={className}>
       Open source ↗
     </a>
   );
@@ -88,30 +50,20 @@ export function HomeResearchCarousel() {
   };
 
   return (
-    <section
-      aria-labelledby="new-research-reporting"
-      className="border-y border-border bg-[var(--stone-paper-light)]"
-    >
+    <section aria-labelledby="new-research-reporting" className="border-y border-border bg-[var(--stone-paper-light)]">
       <div className="mx-auto max-w-7xl px-6 py-12 md:py-16">
         <div className="flex flex-wrap items-end justify-between gap-5">
           <div>
             <div className="stone-section-kicker">Evidence desk selection</div>
-            <h2
-              id="new-research-reporting"
-              className="mt-3 font-serif text-4xl md:text-5xl"
-            >
+            <h2 id="new-research-reporting" className="mt-3 font-serif text-4xl md:text-5xl">
               New research &amp; reporting
             </h2>
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-              Material additions selected from current research and the human-reviewed
-              IFTTT intake. Repeated alerts and wrong-geography matches are excluded.
+              Editor-reviewed intake from public sources. Repeated alerts, wrong-geography matches, and items without a defensible source destination are excluded.
             </p>
           </div>
           <div className="flex items-center gap-2">
-            <span
-              aria-live="polite"
-              className="mr-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground"
-            >
+            <span aria-live="polite" className="mr-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
               {position} / {HOME_RESEARCH_AND_REPORTING.length}
             </span>
             <button
@@ -140,21 +92,21 @@ export function HomeResearchCarousel() {
           aria-label="New research and reporting carousel"
           className="-mx-2 mt-8 flex snap-x snap-mandatory gap-0 overflow-x-auto overscroll-x-contain px-2 pb-4 [scrollbar-width:thin]"
         >
-          {HOME_RESEARCH_AND_REPORTING.map((item) => (
+          {HOME_RESEARCH_AND_REPORTING.map((item, index) => (
             <article
               key={item.id}
-              className="flex min-w-0 shrink-0 basis-[88%] snap-start flex-col border-r border-border px-3 sm:basis-[48%] lg:basis-1/3"
+              className="flex min-w-0 shrink-0 basis-[88%] snap-start flex-col border-r border-border px-5 py-4 sm:basis-[48%] lg:basis-1/3"
             >
-              <FeedImage item={item} />
-              <div className="mt-4 flex items-center justify-between gap-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+              <div className="flex items-center justify-between border-t-2 border-[var(--stone-ink)] pt-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
                 <span>{item.kind}</span>
-                <time dateTime={item.publishedAt}>{item.publishedAt}</time>
+                <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
               </div>
-              <h3 className="mt-3 font-serif text-2xl leading-tight">{item.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                {item.summary}
-              </p>
-              <div className="mt-3 text-xs text-muted-foreground">
+              <time dateTime={item.publishedAt} className="mt-7 font-mono text-[10px] uppercase tracking-wider text-[var(--stone-olive-dark)]">
+                {item.publishedAt}
+              </time>
+              <h3 className="mt-3 font-serif text-3xl leading-[1.05]">{item.title}</h3>
+              <p className="mt-5 text-sm leading-relaxed text-muted-foreground">{item.summary}</p>
+              <div className="mt-5 border-t border-border pt-3 text-xs text-muted-foreground">
                 {item.publisher} · {item.geography}
               </div>
               <FeedLink item={item} />

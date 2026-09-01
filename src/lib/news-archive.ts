@@ -468,6 +468,157 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     editorNote:
       "Contributor commentary by former Newsom administration officials Mark Ghaly and Jason Elliott. Retained as an implementation argument and source of claims to test; not treated as an independent evaluation of Proposition 1 outcomes.",
   },
+
+  // ---------- REVIEWED FROM AUGUST 2026 IFTTT DIGESTS ----------
+  {
+    id: "NA-2026-08-31-034",
+    publishedAt: "2026-08-31",
+    title: "San Francisco overhauls how it contracts for homelessness services",
+    publisher: "Axios San Francisco",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Contract reprocurement · Outcomes-based contracting · Provider accountability",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.axios.com/local/san-francisco/2026/08/31/sf-homeless-services-funding-nonprofits-overhaul",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Reports the launch of a full HSH contract reprocurement through May 2029. Outcomes-based contracting is an announced policy direction, not evidence that outcomes have improved.",
+  },
+  {
+    id: "NA-2026-08-24-035",
+    publishedAt: "2026-08-24",
+    title: "Lurie rejects core reforms of homelessness oversight audit",
+    publisher: "The San Francisco Standard",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Civil grand jury · Contract oversight · Supportive-housing safety",
+    articleType: "reporting",
+    sourceUrl: "https://sfstandard.com/2026/08/24/lurie-homelessness-oversight/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Reporting on the mayor's formal response to a civil grand jury report. The underlying grand jury recommendations and city response are the controlling primary records.",
+  },
+  {
+    id: "NA-2026-08-21-036",
+    publishedAt: "2026-08-21",
+    title: "Cops say shelter staffers harbored a gunman; the nonprofit says they defused a standoff",
+    publisher: "The San Francisco Standard",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Navigation-center operations · Staff conduct · Public safety",
+    articleType: "reporting",
+    sourceUrl:
+      "https://sfstandard.com/2026/08/21/two-shelter-staffers-arrested-allegedly-harboring-man-who-shot-sfpd-officer/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "The employees were arrested and the operator disputes the police account. Allegations are not findings; retain for provider-governance and shelter-safety follow-up.",
+  },
+  {
+    id: "NA-2026-08-25-037",
+    publishedAt: "2026-08-25",
+    title: "Student homelessness increases 10% in California",
+    publisher: "UCLA Newsroom",
+    geography: "California statewide · Bay Area districts included",
+    county: "California",
+    topic: "Student homelessness · McKinney-Vento · Administrative data",
+    articleType: "analysis",
+    sourceUrl:
+      "https://newsroom.ucla.edu/releases/student-homelessness-increases-10-percent-california",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Research release based on California Department of Education administrative data. McKinney-Vento student homelessness includes doubled-up and motel situations and is not comparable to the HUD PIT definition.",
+  },
+  {
+    id: "NA-2026-08-14-038",
+    publishedAt: "2026-08-14",
+    title: "City must hit the streets to find homeless tent sites, judge says",
+    publisher: "The Berkeley Scanner",
+    geography: "Berkeley · Alameda County",
+    county: "Alameda",
+    topic: "Encampment litigation · Disability accommodation · Court-ordered process",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.berkeleyscanner.com/2026/08/15/community/berkeley-harrison-homeless-camp-tent-survey/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Procedural development in the Harrison Street litigation. The court-directed site search does not resolve the underlying merits or establish durable housing placements.",
+  },
+  {
+    id: "NA-2026-08-06-039",
+    publishedAt: "2026-08-06",
+    title: "Why did a judge halt Harrison encampment closure?",
+    publisher: "The Berkeley Scanner",
+    geography: "Berkeley · Alameda County",
+    county: "Alameda",
+    topic: "Encampment litigation · Fire safety · Disability accommodation",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.berkeleyscanner.com/2026/08/06/community/harrison-encampment-closure-update/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Earlier procedural stage of the same litigation, retained because it documents the factual and legal questions that preceded the August 14 court-directed process.",
+  },
+  {
+    id: "NA-2026-08-06-040",
+    publishedAt: "2026-08-06",
+    title: "The battle over People's Park is over. Berkeley hasn't yet kept its promise",
+    publisher: "The San Francisco Standard",
+    geography: "Berkeley · Alameda County",
+    county: "Alameda",
+    topic: "People's Park · Student housing · Supportive-housing commitment",
+    articleType: "reporting",
+    sourceUrl:
+      "https://sfstandard.com/2026/08/06/peoples-park-berkeley-dorm-unhoused/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Compares construction progress on the student dormitory with the status of separately promised supportive housing. A construction timetable is not an occupancy outcome.",
+  },
+  {
+    id: "NA-2026-08-11-041",
+    publishedAt: "2026-08-11",
+    title: "Report finds weak oversight may put San Francisco supportive housing residents at risk",
+    publisher: "ABC7 Bay Area",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Permanent supportive housing · Safety · Contract oversight",
+    articleType: "reporting",
+    sourceUrl:
+      "https://abc7news.com/post/san-francisco-grand-jury-report-raises-safety-concerns-supportive-housing-system/19625009/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Broadcast coverage of a San Francisco Civil Grand Jury report. Safety statistics and recommendations should be traced to the report and agency records before reuse as findings.",
+  },
+  {
+    id: "NA-2026-07-23-042",
+    publishedAt: "2026-07-23",
+    title: "Oakland revives controversial plan to pay unhoused residents to clean areas around encampments",
+    publisher: "ABC7 Bay Area",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Encampment sanitation · Paid work · Pilot program",
+    articleType: "reporting",
+    sourceUrl:
+      "https://abc7news.com/post/oakland-mayor-revives-controversial-sanitation-first-homeless-encampment-pilot-program/19558856/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Reports a planned pilot and anticipated announcement. Program launch, participant pay, sanitation outputs, displacement effects, and housing outcomes require implementation records.",
+  },
+  {
+    id: "NA-2026-07-28-043",
+    publishedAt: "2026-07-28",
+    title: "Governor Newsom expands statewide partnerships with additional cities to clean up encampments on highways",
+    publisher: "Governor of California",
+    geography: "California statewide",
+    county: "California",
+    topic: "Highway encampments · State-local agreements · Enforcement and services",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.gov.ca.gov/2026/07/28/governor-newsom-expands-statewide-partnerships-with-additional-cities-to-clean-up-encampments-on-highways/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Government announcement describing agreements and program activity. Cleanup counts and service contacts do not by themselves establish permanent-housing placements or retention.",
+  },
 ];
 
 

@@ -6,7 +6,17 @@ import { MONEY_CHAIN } from "@/lib/accountability-architecture";
 import { SPEND_ROWS, HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
 
 export const Route = createFileRoute("/follow-the-money")({
-  head: () => ({ meta: [{ title: "Follow the Money · Bay Evidence" }] }),
+  head: () => ({
+    meta: [
+      { title: "Follow the Money · Framework + Partial Ledger · Bay Evidence" },
+      {
+        name: "description",
+        content:
+          "A Bay Evidence fiscal-accountability framework and partial ledger connecting appropriations, expenditures, providers, capacity, people served, and durable outcomes where the public record permits.",
+      },
+    ],
+    links: [{ rel: "canonical", href: "/follow-the-money" }],
+  }),
   component: FollowMoneyPage,
 });
 
@@ -57,28 +67,25 @@ function FollowMoneyPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Fiscal Accountability"
+        eyebrow="Fiscal Accountability · Framework + Partial Ledger"
         title="Follow the money all the way to durable outcomes"
-        lede="A spending total does not show what was delivered or whether conditions improved. Public accountability requires connecting money to contracts, capacity, people served, housing outcomes, safety, retention, and returns to homelessness."
+        lede="This is a published method and a partial ledger, not yet a comprehensive expenditure-to-outcome database. A spending total does not show what was delivered or whether conditions improved."
       />
       <main className="mx-auto max-w-6xl space-y-12 px-6 py-10">
+        <section className="border-l-4 border-brick bg-muted/20 p-5 text-sm leading-relaxed text-foreground/85">
+          <strong>Current status:</strong> framework + partial ledger. The page is intentionally explicit about where the chain breaks. Rows are not described as complete unless appropriation, expenditure, delivery, people served, and durable outcome evidence can be matched for the same program and period.
+        </section>
+
         <EditorialImage image={EDITORIAL_IMAGES.civic} ratio="wide" />
 
         <section className="border border-border p-6">
-          <div className="small-caps text-xs text-brick">Equal track with Evidence Briefs</div>
+          <div className="small-caps text-xs text-brick">Publication track</div>
           <p className="mt-3 text-sm leading-relaxed text-foreground/85">
-            Follow the Money briefs are published on the same cadence as Evidence Briefs. Each is a
-            separate downloadable PDF under the Beyond Visibility publication system. One series asks
-            what the record shows; this series asks where the dollars went and what durable result is
-            documented.
+            Follow the Money briefs may be published alongside Evidence Briefs when the source record is strong enough. One series asks what the evidence record shows; this series asks where the dollars went and what durable result is documented. The on-site ledger remains partial until that chain can be demonstrated across more programs and jurisdictions.
           </p>
           <div className="mt-4 flex flex-wrap gap-4 text-sm">
-            <Link to="/reports" className="font-semibold text-brick hover:underline">
-              Reports archive →
-            </Link>
-            <Link to="/spending" className="text-muted-foreground hover:text-brick">
-              Program spending ledger →
-            </Link>
+            <Link to="/reports" className="font-semibold text-brick hover:underline">Reports archive →</Link>
+            <Link to="/spending" className="text-muted-foreground hover:text-brick">Program spending ledger →</Link>
           </div>
         </section>
 
@@ -87,14 +94,8 @@ function FollowMoneyPage() {
           <div className="mt-5 flex flex-wrap items-center gap-2">
             {MONEY_CHAIN.map((step, index) => (
               <span key={step} className="contents">
-                <span className="rounded-sm border border-border px-3 py-2 text-sm text-foreground/85">
-                  {step}
-                </span>
-                {index < MONEY_CHAIN.length - 1 && (
-                  <span aria-hidden="true" className="text-muted-foreground">
-                    →
-                  </span>
-                )}
+                <span className="rounded-sm border border-border px-3 py-2 text-sm text-foreground/85">{step}</span>
+                {index < MONEY_CHAIN.length - 1 && <span aria-hidden="true" className="text-muted-foreground">→</span>}
               </span>
             ))}
           </div>
@@ -105,18 +106,14 @@ function FollowMoneyPage() {
             <div className="small-caps text-xs text-brick">The weak question</div>
             <p className="mt-3 font-serif text-2xl">“How much did government spend?”</p>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Appropriation does not establish expenditure. Expenditure does not establish access.
-              Access does not establish a durable result.
+              Appropriation does not establish expenditure. Expenditure does not establish access. Access does not establish a durable result.
             </p>
           </div>
           <div className="border border-border p-6">
             <div className="small-caps text-xs text-brick">The stronger question</div>
-            <p className="mt-3 font-serif text-2xl">
-              “What did the money buy, who delivered it, who received it, and what happened next?”
-            </p>
+            <p className="mt-3 font-serif text-2xl">“What did the money buy, who delivered it, who received it, and what happened next?”</p>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              The answer should identify the population served, the time period, the outcome measured,
-              and whether the result lasted.
+              The answer should identify the population served, the time period, the outcome measured, and whether the result lasted.
             </p>
           </div>
         </section>
@@ -147,21 +144,17 @@ function FollowMoneyPage() {
         </section>
 
         <section>
-          <div className="small-caps text-xs text-brick">Verified anchors in the ledger</div>
+          <div className="small-caps text-xs text-brick">Verified anchors in the partial ledger</div>
           <h2 className="mt-2 font-serif text-3xl">What the public record currently shows</h2>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            Figures below are limited to primary allocation or adopted-budget sources already in the
-            spending ledger. Outcome cells remain empty where the awarding body has not published a
-            matching people-served or retention figure for the same row.
+            Figures below are limited to primary allocation or adopted-budget sources already in the spending ledger. Outcome cells remain empty where the awarding body has not published a matching people-served or retention figure for the same row.
           </p>
 
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <div className="border border-border p-5">
               <div className="small-caps text-xs text-brick">HHAP + Homekey (Bay Area)</div>
               <div className="mt-2 font-serif text-3xl">{usd(HHAP_HOMEKEY_TOTAL)}</div>
-              <p className="mt-2 text-xs text-muted-foreground">
-                Sum of tracked state program awards in the ledger. Allocated, not necessarily expended.
-              </p>
+              <p className="mt-2 text-xs text-muted-foreground">Sum of tracked state program awards in the ledger. Allocated, not necessarily expended.</p>
             </div>
             <div className="border border-border p-5">
               <div className="small-caps text-xs text-brick">San Francisco HSH adopted</div>
@@ -173,9 +166,7 @@ function FollowMoneyPage() {
                   </div>
                 ))}
               </div>
-              <p className="mt-3 text-xs text-muted-foreground">
-                Source: SF.gov adopted HSH budget reports. FY25-26 adopted July 2025.
-              </p>
+              <p className="mt-3 text-xs text-muted-foreground">Source: SF.gov adopted HSH budget reports. FY25-26 adopted July 2025.</p>
             </div>
           </div>
 
@@ -196,18 +187,9 @@ function FollowMoneyPage() {
                     <td className="px-4 py-3 font-serif">{r.program}</td>
                     <td className="px-4 py-3">{r.jurisdiction}</td>
                     <td className="px-4 py-3 text-right font-mono font-semibold">{usd(r.allocated)}</td>
-                    <td className="px-4 py-3 text-right font-mono">
-                      {r.unitsProduced?.toLocaleString() ?? "—"}
-                    </td>
+                    <td className="px-4 py-3 text-right font-mono">{r.unitsProduced?.toLocaleString() ?? "—"}</td>
                     <td className="px-4 py-3">
-                      <a
-                        href={r.sourceUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-brick hover:underline"
-                      >
-                        Open ↗
-                      </a>
+                      <a href={r.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-brick hover:underline">Open ↗</a>
                     </td>
                   </tr>
                 ))}
@@ -217,17 +199,11 @@ function FollowMoneyPage() {
         </section>
 
         <section className="rule-top pt-6 text-sm">
-          <Link to="/spending" className="font-semibold text-brick hover:underline">
-            Open the full spending evidence view →
-          </Link>
+          <Link to="/spending" className="font-semibold text-brick hover:underline">Open the full spending evidence view →</Link>
           <span className="mx-3 text-muted-foreground">·</span>
-          <Link to="/library" className="text-muted-foreground hover:text-brick">
-            Search audits and fiscal records →
-          </Link>
+          <Link to="/library" className="text-muted-foreground hover:text-brick">Search audits and fiscal records →</Link>
           <span className="mx-3 text-muted-foreground">·</span>
-          <Link to="/reports" className="text-muted-foreground hover:text-brick">
-            Reports archive →
-          </Link>
+          <Link to="/reports" className="text-muted-foreground hover:text-brick">Reports archive →</Link>
         </section>
       </main>
     </>

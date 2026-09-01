@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.0.0",
-  "lastReviewed": "2026-07-08",
+  "schemaVersion": "1.1.0",
+  "lastReviewed": "2026-08-19",
   "geographies": [
     "San Francisco Bay Area",
     "Alameda County",
@@ -12,6 +12,13 @@
     "Santa Clara County",
     "Solano County",
     "Sonoma County"
+  ],
+  "geographyExclusions": [
+    "Oakland County, Michigan",
+    "Richmond, British Columbia",
+    "Richmond Hill, Ontario",
+    "York Region, Ontario",
+    "New Zealand"
   ],
   "topics": [
     "housing instability",

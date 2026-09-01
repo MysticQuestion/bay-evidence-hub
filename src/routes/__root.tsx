@@ -8,14 +8,65 @@ import {
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { type ReactNode, useEffect } from "react";
 
 import appCss from "../styles.css?url";
 import stonePaperCss from "../stone-paper.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
-import { ORGANIZATION_SCHEMA, syncSeoHead } from "../lib/seo";
+import ctiNoirCss from "../cti-noir.css?url";
+import trustHardeningCss from "../trust-hardening.css?url";
 import { SiteHeader, SiteFooter } from "../components/site-chrome";
-import { BreakingDevelopments } from "../components/breaking-developments";
+
+const PUBLICATION_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "NewsMediaOrganization",
+  name: "Bay Evidence",
+  url: "https://bayevidence.com",
+  logo: "https://bayevidence.com/og-bay-evidence.svg",
+  founder: { "@type": "Person", name: "Eric-Michael Wilson II" },
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "editorial",
+    email: "editor@bayevidence.com",
+  },
+  description:
+    "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
+};
+
+type ReportMetadata = {
+  title: string;
+  description: string;
+  published: string;
+  modified: string;
+  pdf?: string;
+  bib?: string;
+  ris?: string;
+  kind: string;
+};
+
+const REPORT_METADATA: Record<string, ReportMetadata> = {
+  "/reports/2026-pit-demographic-divergence": {
+    title: "Beyond Visibility",
+    description:
+      "Reconciling San Francisco's 2026 Point-in-Time reductions with longitudinal housing retention.",
+    published: "2026-07-11",
+    modified: "2026-08-18",
+    pdf: "https://bayevidence.com/reports/beyond-visibility-july-2026.pdf",
+    bib: "/reports/beyond-visibility-2026.bib",
+    ris: "/reports/beyond-visibility-2026.ris",
+    kind: "Research · Original",
+  },
+  "/reports/california-at-edge-of-the-american-housing-crisis": {
+    title: "California at the Edge of the American Housing Crisis",
+    description:
+      "A literature review of poverty, housing insecurity, and homelessness in the United States, with California as a national stress test.",
+    published: "2026-07-13",
+    modified: "2026-08-18",
+    pdf: "https://bayevidence.com/reports/california-poverty-homelessness-literature-review-2026.pdf",
+    bib: "/reports/california-housing-crisis-2026.bib",
+    ris: "/reports/california-housing-crisis-2026.ris",
+    kind: "Research · Original",
+  },
+};
 
 function NotFoundComponent() {
   return (
@@ -32,7 +83,7 @@ function NotFoundComponent() {
         <div className="mt-6">
           <Link
             to="/"
-            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
           >
             Return to Bay Evidence
           </Link>
@@ -42,13 +93,8 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
-  console.error(error);
+function ErrorComponent({ reset }: { error: Error; reset: () => void }) {
   const router = useRouter();
-  useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
-  }, [error]);
-
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
@@ -57,7 +103,8 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
           This page did not load.
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          The evidence record is still protected. Try the route again or return to the front page.
+          Try the route again or return to the front page. No finding should depend on a failed
+          interface state.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <button
@@ -65,13 +112,13 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
               router.invalidate();
               reset();
             }}
-            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
           >
             Try again
           </button>
           <a
             href="/"
-            className="border border-primary px-4 py-2 text-sm font-semibold text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+            className="border border-primary px-4 py-2 text-sm font-semibold text-primary"
           >
             Go home
           </a>
@@ -86,60 +133,59 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Bay Evidence" },
+      { name: "theme-color", content: "#1b2bd4" },
+      {
+        title: "Bay Evidence — Investigative research on homelessness, housing, and public systems",
+      },
       {
         name: "description",
         content:
-          "The Bay Area observatory for housing instability, homelessness, displacement, public systems, research evidence, data quality, accountability, and primary documents.",
+          "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
       },
+      { name: "author", content: "Eric-Michael Wilson II · Bay Evidence" },
       {
-        name: "author",
-        content: "Bay Evidence · Citizens Transparency Institute",
+        property: "og:title",
+        content: "Bay Evidence — Homelessness, housing, and public systems",
       },
-      { property: "og:title", content: "Bay Evidence" },
       {
         property: "og:description",
         content:
-          "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
+          "Original research and accountability reporting backed by public records, data, explicit methods, and a public corrections record.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Bay Evidence" },
+      {
+        name: "twitter:title",
+        content: "Bay Evidence — Homelessness, housing, and public systems",
+      },
       {
         name: "twitter:description",
-        content:
-          "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
+        content: "Independent evidence and accountability reporting in the San Francisco Bay Area.",
       },
-      {
-        property: "og:image",
-        content: "https://bayevidence.com/og-bay-evidence.svg",
-      },
-      {
-        name: "twitter:image",
-        content: "https://bayevidence.com/og-bay-evidence.svg",
-      },
+      { property: "og:image", content: "https://bayevidence.com/og-bay-evidence.svg" },
+      { name: "twitter:image", content: "https://bayevidence.com/og-bay-evidence.svg" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: stonePaperCss },
+      { rel: "stylesheet", href: ctiNoirCss },
+      { rel: "stylesheet", href: trustHardeningCss },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "manifest", href: "/site.webmanifest" },
       {
-        rel: "preconnect",
-        href: "https://fonts.gstatic.com",
-        crossOrigin: "anonymous",
+        rel: "alternate",
+        type: "application/rss+xml",
+        title: "Bay Evidence News",
+        href: "/news.xml",
       },
       {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
-      },
-    ],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify(ORGANIZATION_SCHEMA),
+        rel: "alternate",
+        type: "application/rss+xml",
+        title: "Bay Evidence Changes",
+        href: "/changes.xml",
       },
     ],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(PUBLICATION_SCHEMA) }],
   }),
   shellComponent: RootShell,
   component: RootComponent,
@@ -149,11 +195,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" data-theme="light">
+    <html lang="en" data-theme="dark">
       <head>
         <HeadContent />
       </head>
       <body>
+        <a
+          href="#main-content"
+          className="fixed left-3 top-3 z-[100] -translate-y-24 border border-primary bg-background px-4 py-2 text-sm font-semibold text-foreground shadow-sm transition-transform focus:translate-y-0"
+        >
+          Skip to content
+        </a>
         {children}
         <Scripts />
       </body>
@@ -161,30 +213,94 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
-function SeoHeadSync() {
-  const pathname = useRouterState({
-    select: (state) => state.location.pathname,
-  });
+function ReportTrustBand() {
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const report = REPORT_METADATA[pathname];
+  if (!report) return null;
 
-  useEffect(() => {
-    syncSeoHead(pathname);
-  }, [pathname]);
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    headline: report.title,
+    description: report.description,
+    author: { "@type": "Person", name: "Eric-Michael Wilson II" },
+    publisher: {
+      "@type": "Organization",
+      name: "Bay Evidence",
+      url: "https://bayevidence.com",
+    },
+    datePublished: report.published,
+    dateModified: report.modified,
+    mainEntityOfPage: `https://bayevidence.com${pathname}`,
+    url: `https://bayevidence.com${pathname}`,
+    ...(report.pdf
+      ? {
+          associatedMedia: {
+            "@type": "MediaObject",
+            contentUrl: report.pdf,
+            encodingFormat: "application/pdf",
+          },
+        }
+      : {}),
+  };
 
-  return null;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <div className="border-b border-border bg-muted/20">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3 text-xs">
+          <div>
+            <strong>{report.kind}</strong> · Eric-Michael Wilson II
+          </div>
+          <div className="article-trust-links">
+            <Link to="/standards">Standards</Link>
+            <Link to="/corrections">Corrections</Link>
+            {report.pdf ? <a href={report.pdf}>PDF</a> : null}
+            {report.bib ? (
+              <a href={report.bib} download>
+                BibTeX
+              </a>
+            ) : null}
+            {report.ris ? (
+              <a href={report.ris} download>
+                RIS
+              </a>
+            ) : null}
+          </div>
+          <div className="font-mono text-[10px] uppercase tracking-[.12em] text-muted-foreground">
+            Published {report.published} · Updated {report.modified}
+          </div>
+        </div>
+      </div>
+    </>
+  );
 }
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
+  useEffect(() => {
+    const removeLovableBadge = () => {
+      document.getElementById("lovable-badge")?.remove();
+    };
+
+    removeLovableBadge();
+    const observer = new MutationObserver(removeLovableBadge);
+    observer.observe(document.body, { childList: true, subtree: true });
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <QueryClientProvider client={queryClient}>
-      <SeoHeadSync />
       <div className="flex min-h-screen flex-col">
         <SiteHeader />
-        <main className="flex-1">
+        <ReportTrustBand />
+        <main id="main-content" className="flex-1" tabIndex={-1}>
           <Outlet />
         </main>
-        <BreakingDevelopments />
         <SiteFooter />
       </div>
     </QueryClientProvider>

@@ -258,7 +258,12 @@ function ReportsArchivePage() {
           </ol>
         </section>
 
-        <section className="mt-14 grid gap-5 border-t border-border pt-8 md:grid-cols-3">
+        <section className="mt-14 grid gap-5 border-t border-border pt-8 md:grid-cols-2 lg:grid-cols-4">
+          <ArchiveLink
+            to="/source-landscape"
+            title="Source Landscape"
+            text="Review the principal national, California, research, advocacy, legal, service, and journalism sources by evidentiary role."
+          />
           <ArchiveLink
             to="/corpus"
             title="Literature Review"

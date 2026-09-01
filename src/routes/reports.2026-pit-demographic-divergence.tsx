@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 
 const PDF_URL = "/reports/beyond-visibility-july-2026.pdf";
 const REPORT_URL = "https://bayevidence.com/reports/2026-pit-demographic-divergence";
-const INSTITUTION = "Citizens Transparency Institute · Saga Solutions Research";
+const AUTHOR = "Eric-Michael Wilson II";
 const REPORT_TITLE = "Beyond Visibility";
 const REPORT_SUBTITLE =
   "Reconciling San Francisco's 2026 Point-in-Time Reductions with Longitudinal Housing Retention";
@@ -17,14 +17,15 @@ export const Route = createFileRoute("/reports/2026-pit-demographic-divergence")
           "An evidence brief connecting San Francisco's 2026 Point-in-Time reductions to shelter expansion, enforcement, HMIS performance, housing retention, and family homelessness.",
       },
       { name: "citation_title", content: REPORT_TITLE },
-      { name: "citation_author", content: INSTITUTION },
-      { name: "citation_publication_date", content: "2026/07" },
+      { name: "citation_author", content: AUTHOR },
+      { name: "citation_publication_date", content: "2026/07/11" },
       { name: "citation_pdf_url", content: `https://bayevidence.com${PDF_URL}` },
       { property: "og:title", content: REPORT_TITLE },
       { property: "og:description", content: REPORT_SUBTITLE },
       { property: "og:type", content: "article" },
       { property: "og:url", content: REPORT_URL },
     ],
+    links: [{ rel: "canonical", href: REPORT_URL }],
   }),
   component: ReportPage,
 });
@@ -50,8 +51,8 @@ const FINDINGS = [
     text: "Families are more likely to be living in vehicles, temporary doubled-up arrangements, or family shelter systems. Rent burdens, eviction risk, child-care costs, immigration-related instability, and the scarcity of family-sized subsidized units can intensify even while sidewalk encampments decline.",
   },
   {
-    title: "The Bay Area did not move as one system.",
-    text: "Alameda County reported declines in total, unsheltered, and family homelessness, while Contra Costa and San Mateo reported increases and Sonoma remained nearly flat. Local shelter supply, housing production, enforcement, and count methods materially shape the jurisdiction-level result.",
+    title: "Local systems did not move in lockstep.",
+    text: "San Francisco, Alameda County, Contra Costa County, and neighboring jurisdictions reported different directional changes. Local shelter supply, housing production, enforcement, and count methods materially shape each result.",
   },
   {
     title: "Methodology limits the strength of causal claims.",
@@ -112,18 +113,21 @@ const SOURCES = [
 function ReportPage() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Report",
-    name: REPORT_TITLE,
-    alternateName: REPORT_SUBTITLE,
-    datePublished: "2026-07",
-    author: { "@type": "Organization", name: INSTITUTION },
-    publisher: { "@type": "Organization", name: "Bay Evidence" },
+    "@type": "ScholarlyArticle",
+    headline: REPORT_TITLE,
+    alternativeHeadline: REPORT_SUBTITLE,
+    datePublished: "2026-07-11",
+    dateModified: "2026-08-18",
+    author: { "@type": "Person", name: AUTHOR },
+    publisher: { "@type": "Organization", name: "Bay Evidence", url: "https://bayevidence.com" },
     url: REPORT_URL,
-    encoding: {
+    mainEntityOfPage: REPORT_URL,
+    associatedMedia: {
       "@type": "MediaObject",
       contentUrl: `https://bayevidence.com${PDF_URL}`,
       encodingFormat: "application/pdf",
     },
+    citation: SOURCES.map(([title, url]) => ({ "@type": "CreativeWork", name: title, url })),
   };
 
   return (
@@ -168,9 +172,13 @@ function ReportPage() {
 
             <aside className="border-t-2 border-[var(--stone-ink)] pt-4">
               <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                Institutional credit
+                Author and publication
               </div>
-              <p className="mt-2 font-serif text-lg leading-relaxed">{INSTITUTION}</p>
+              <p className="mt-2 font-serif text-lg leading-relaxed">{AUTHOR}</p>
+              <p className="mt-1 text-sm text-muted-foreground">Bay Evidence · Independent research publication</p>
+              <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                Citizens Transparency Institute is the working name of the civic-accountability project housing Bay Evidence; formal legal and governance structure remains in development.
+              </p>
               <div className="mt-6 flex flex-col gap-3">
                 <a
                   href={PDF_URL}
@@ -200,8 +208,7 @@ function ReportPage() {
           </aside>
           <div>
             <p className="max-w-4xl font-serif text-3xl leading-[1.22] md:text-4xl">
-              San Francisco appears to have reduced visible street homelessness faster than it reduced
-              homelessness itself.
+              San Francisco appears to have reduced visible street homelessness faster than it reduced homelessness itself.
             </p>
             <p className="mt-6 max-w-4xl text-base leading-relaxed text-foreground/80">
               The strongest explanation is a combined effect: expanded shelter and interim capacity,
@@ -240,9 +247,7 @@ function ReportPage() {
                 <div className="font-serif text-3xl text-[var(--stone-olive-dark)]">0{index + 1}</div>
                 <div>
                   <h2 className="font-serif text-2xl leading-tight">{finding.title}</h2>
-                  <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-                    {finding.text}
-                  </p>
+                  <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">{finding.text}</p>
                 </div>
               </article>
             ))}
@@ -282,8 +287,7 @@ function ReportPage() {
             </p>
             <div className="mt-8 border-l-4 border-[var(--stone-olive-dark)] bg-[var(--stone-paper-light)] p-6">
               <p className="font-serif text-2xl leading-relaxed">
-                The available evidence supports a finding of real operational change, but not a claim
-                that San Francisco has reduced every form of homelessness by 22 percent.
+                The available evidence supports a finding of real operational change, but not a claim that San Francisco has reduced every form of homelessness by 22 percent.
               </p>
             </div>
           </div>
@@ -304,9 +308,7 @@ function ReportPage() {
                 className="grid gap-2 py-4 hover:text-[var(--stone-olive-dark)] md:grid-cols-[1fr_auto]"
               >
                 <span className="font-semibold">{title}</span>
-                <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                  Open source ↗
-                </span>
+                <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Open source ↗</span>
               </a>
             ))}
           </div>
@@ -316,12 +318,8 @@ function ReportPage() {
       <section className="mx-auto max-w-7xl px-6 py-12 md:py-16">
         <div className="flex flex-wrap items-center justify-between gap-6 border-t-2 border-[var(--stone-ink)] pt-8">
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-              Evidence Brief No. 2
-            </div>
-            <p className="mt-2 max-w-2xl font-serif text-2xl">
-              Read the complete analysis, references, methodology, and policy implications.
-            </p>
+            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Evidence Brief No. 2</div>
+            <p className="mt-2 max-w-2xl font-serif text-2xl">Read the complete analysis, references, methodology, and policy implications.</p>
           </div>
           <a
             href={PDF_URL}

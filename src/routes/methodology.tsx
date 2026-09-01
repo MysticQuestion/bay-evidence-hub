@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
 import { EVIDENCE_TIERS } from "@/lib/research-architecture";
 
@@ -39,6 +39,9 @@ export function MethodologyPage() {
           <h2 className="font-serif text-3xl">Evidence hierarchy</h2>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
             Tiers describe evidentiary role, not moral worth. Administrative data, scholarship, journalism, and lived-experience evidence answer different questions and should be triangulated rather than flattened into one credibility score. Evidence tier and source type are separate fields: a source can be Tier D and investigative journalism, or Tier A and a court order, without collapsing those concepts into one badge.
+          </p>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+            The <Link to="/source-landscape" className="font-semibold text-brick hover:underline">critical source landscape</Link> applies this rule to the federal, California, academic, advocacy, provider, legal, journalism, and international resources Bay Evidence monitors.
           </p>
           <div className="mt-6 divide-y divide-border border-y border-border">
             {EVIDENCE_TIERS.map((item) => (

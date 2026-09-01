@@ -1,0 +1,20 @@
+/* Trust/readability refinements layered after the core visual system. */
+#lovable-badge{display:none!important}.prime-utility-label{white-space:nowrap;padding-inline:.6rem}.article-trust-links{display:flex;flex-wrap:wrap;gap:.65rem}.article-trust-links a{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}.article-trust-links a:hover{text-decoration:underline}
+@media (max-width:760px){
+  .prime-masthead{min-height:3.7rem;padding-left:1rem!important;padding-right:1rem!important;gap:.65rem}
+  .prime-wordmark small{display:none}
+  .prime-wordmark strong{font-size:1.05rem}
+  .prime-actions{gap:.35rem}
+  .prime-utility-label{padding-inline:.35rem;font-size:.62rem}
+  .prime-nav-scroll{padding-left:1rem!important;padding-right:1rem!important;gap:1rem;scroll-snap-type:x proximity}
+  .prime-nav a{scroll-snap-align:start;font-size:.58rem}
+  .stone-editorial-grid{grid-template-columns:1fr}
+  .stone-feature-lead{min-height:auto}
+  .stone-metric-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stone-record-row{grid-template-columns:4.5rem minmax(0,1fr);gap:.5rem 1rem}
+  .stone-record-row>:nth-child(3),.stone-record-row>:nth-child(4){grid-column:2}
+}
+@media (max-width:420px){
+  .prime-utility-label{font-size:0}.prime-utility-label:after{content:"Tip";font-size:.62rem}
+  .stone-metric-strip{grid-template-columns:1fr}
+}

@@ -1,75 +1,80 @@
-import regionAsset from "@/assets/bay-region.jpg.asset.json";
-import bayAsset from "@/assets/bay-bay.jpg.asset.json";
-import housingAsset from "@/assets/bay-housing.jpg.asset.json";
-import cityAsset from "@/assets/bay-city.jpg.asset.json";
-import constructionAsset from "@/assets/bay-construction.jpg.asset.json";
-import civicAsset from "@/assets/bay-civic.jpg.asset.json";
-import recordsAsset from "@/assets/bay-records.jpg.asset.json";
-import streetAsset from "@/assets/bay-street.jpg.asset.json";
-
 export interface EditorialImageAsset {
   src: string;
   alt: string;
   caption: string;
   credit: string;
+  sourceUrl?: string;
+  license: string;
   position?: string;
 }
 
+const supplied = (file: string) => `/images/bay-evidence/${file}`;
+const suppliedCredit = "Bay Evidence · user-provided photograph";
+const suppliedLicense = "Provided for Bay Evidence site use";
+
 export const EDITORIAL_IMAGES = {
   region: {
-    src: regionAsset.url,
-    alt: "San Francisco and the Bay Bridge viewed from the Berkeley hills at dusk",
+    src: supplied("bay-bridge-view-night.jpg"),
+    alt: "San Francisco–Oakland Bay Bridge and surrounding Bay Area lights at night",
     caption: "One regional housing market, many local governments and service systems.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: suppliedCredit,
+    license: suppliedLicense,
     position: "center",
   },
   bay: {
-    src: bayAsset.url,
-    alt: "Golden Gate Bridge and the mouth of San Francisco Bay",
+    src: supplied("bay-bridge-day.webp"),
+    alt: "San Francisco–Oakland Bay Bridge crossing the Bay under a bright daytime sky",
     caption: "Housing pressure and displacement cross city and county lines.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: suppliedCredit,
+    license: suppliedLicense,
     position: "center",
   },
   housing: {
-    src: housingAsset.url,
-    alt: "A person sheltering under an umbrella on a rain-soaked San Francisco sidewalk beside a construction fence",
+    src: supplied("bay-bridge-view-night.jpg"),
+    alt: "Bay Area waterfront neighborhoods and the Bay Bridge viewed at night",
     caption: "Housing instability begins long before a person appears in a shelter or street count.",
-    credit: "Photograph · Bay Evidence archive",
-    position: "center 60%",
+    credit: suppliedCredit,
+    license: suppliedLicense,
+    position: "center",
   },
   city: {
-    src: cityAsset.url,
-    alt: "The Transamerica Pyramid and downtown San Francisco skyline at dusk",
+    src: supplied("bart-19th-street-oakland.jpg"),
+    alt: "BART trains at the 19th Street Oakland station",
     caption: "Regional patterns become visible only when data are compared across places and over time.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: suppliedCredit,
+    license: suppliedLicense,
     position: "center",
   },
   construction: {
-    src: constructionAsset.url,
-    alt: "Bay Bridge and the downtown San Francisco skyline at sunset",
+    src: supplied("bay-bridge-day.webp"),
+    alt: "Bay Bridge crossing and Bay Area infrastructure viewed from above",
     caption: "Housing supply, preservation, affordability, and public subsidy affect different parts of the crisis.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: suppliedCredit,
+    license: suppliedLicense,
     position: "center",
   },
   civic: {
-    src: civicAsset.url,
-    alt: "San Francisco skyline and the Bay Bridge at twilight",
+    src: supplied("bart-19th-street-oakland.jpg"),
+    alt: "Accessible BART platform and trains at 19th Street Oakland",
     caption: "Accountability requires tracing decisions across agencies, contracts, providers, and outcomes.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: suppliedCredit,
+    license: suppliedLicense,
     position: "center",
   },
   records: {
-    src: recordsAsset.url,
-    alt: "Black-and-white view of a homeless encampment in Oakland, California",
+    src: supplied("bay-bridge-night.jpg"),
+    alt: "Bay Bridge roadway and downtown San Francisco lights at night",
     caption: "Audits, count reports, court decisions, contracts, and public records are evidence objects—not decoration.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: suppliedCredit,
+    license: suppliedLicense,
     position: "center",
   },
   street: {
-    src: streetAsset.url,
-    alt: "Golden Gate Bridge at sunset with the Marin headlands and the Pacific",
+    src: supplied("bay-bridge-day.webp"),
+    alt: "Bay Bridge and surrounding water viewed from an aerial perspective",
     caption: "Street conditions are local, but the forces producing housing loss are regional and institutional.",
-    credit: "Photograph · Bay Evidence archive",
+    credit: suppliedCredit,
+    license: suppliedLicense,
     position: "center",
   },
 } satisfies Record<string, EditorialImageAsset>;

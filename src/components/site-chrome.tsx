@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { GlobalSearch } from "@/components/global-search";
 
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
+const EDITORIAL_EMAIL = "editor@bayevidence.com";
+const FOR_THE_RECORD_HREF = "https://for-the-record-nu.vercel.app";
 
 const NAV = [
   { to: "/coverage", label: "Coverage" },
@@ -56,8 +58,12 @@ export function SiteHeader() {
           </Link>
           <div className="prime-actions">
             <GlobalSearch />
-            <Link to="/get-help" className="prime-utility">
-              <span className="prime-utility-label">Get help</span>
+            <Link
+              className="prime-utility"
+              to="/tips"
+              aria-label="Send information to Bay Evidence"
+            >
+              <span className="prime-utility-label">Send a tip</span>
             </Link>
             <button
               type="button"
@@ -88,7 +94,7 @@ export function SiteFooter() {
   return (
     <footer className="prime-footer">
       <div className="mx-auto max-w-7xl px-6 py-12 text-sm">
-        <div className="grid gap-10 md:grid-cols-[1.2fr_.8fr_.8fr]">
+        <div className="grid gap-10 md:grid-cols-[1.1fr_.8fr_.8fr_.8fr]">
           <div>
             <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
@@ -97,26 +103,71 @@ export function SiteFooter() {
               institutional accountability across the nine-county Bay Area.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
-              Eric-Michael Wilson II · Citizens Transparency Institute
+              Published and edited by Eric-Michael Wilson II
             </p>
+            <a className="mt-4 inline-block font-semibold" href={`mailto:${EDITORIAL_EMAIL}`}>
+              {EDITORIAL_EMAIL}
+            </a>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Publication</div>
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Trust & standards
+            </div>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
               <Link to="/citizens-transparency">Citizens Transparency Institute</Link>
               <Link to="/apex">SAGA APEX methodology</Link>
-              <Link to="/about-contact">About & contact</Link>
+              <Link to="/standards">Editorial standards</Link>
+              <Link to="/about-contact">About, author & contact</Link>
               <Link to="/methodology">Methodology</Link>
-              <Link to="/corrections">Corrections</Link>
+              <Link to="/corrections">Corrections & advisories</Link>
+              <Link to="/tips">Send a tip</Link>
               <Link to="/privacy">Privacy</Link>
-              <Link to="/contribute">Contribute information</Link>
+              <Link to="/terms">Terms</Link>
             </nav>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">Coverage</div>
-            <p className="prime-footer-muted mt-4 leading-relaxed">
-              Alameda · Contra Costa · Marin · Napa · San Francisco · San Mateo · Santa Clara ·
-              Solano · Sonoma
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Governance & funding
+            </div>
+            <nav
+              className="prime-footer-muted mt-4 grid gap-2"
+              aria-label="Governance and funding links"
+            >
+              <Link to="/funding-readiness">Funding readiness</Link>
+              <a href="/documents/bay-evidence-governance-and-funding-packet-2026.pdf" download>
+                Download policy packet (PDF)
+              </a>
+              <a
+                href="https://github.com/MysticQuestion/bay-evidence-hub/tree/main/docs/funding"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Public policy files ↗
+              </a>
+            </nav>
+          </div>
+          <div>
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Evidence infrastructure
+            </div>
+            <nav
+              className="prime-footer-muted mt-4 grid gap-2"
+              aria-label="Evidence infrastructure links"
+            >
+              <Link to="/library">Evidence library</Link>
+              <Link to="/source-landscape">Source landscape</Link>
+              <Link to="/documents">Primary documents</Link>
+              <Link to="/follow-the-money">Follow the Money · partial ledger</Link>
+              <Link to="/timeline">Chronology</Link>
+              <Link to="/changes">Changes</Link>
+              <Link to="/citizens-transparency">Citizens Transparency project</Link>
+              <a href={FOR_THE_RECORD_HREF} target="_blank" rel="noopener noreferrer">
+                For-the-Record
+              </a>
+            </nav>
+            <p className="prime-footer-muted mt-5 leading-relaxed">
+              Initial reporting geography: Alameda, San Francisco, and Contra Costa. Source depth
+              varies by county and is disclosed rather than implied to be uniform.
             </p>
             <a
               className="mt-4 inline-block"
@@ -130,7 +181,7 @@ export function SiteFooter() {
         </div>
         <div className="prime-footer-muted mt-10 flex flex-wrap justify-between gap-3 border-t border-current pt-5 font-mono text-[10px] uppercase tracking-[.12em]">
           <span>© {new Date().getFullYear()} Bay Evidence</span>
-          <span>Project support is not represented as tax-deductible</span>
+          <span>No display advertising · Project support is not represented as tax-deductible</span>
         </div>
       </div>
     </footer>

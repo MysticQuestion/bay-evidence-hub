@@ -60,6 +60,7 @@ const RESOURCE_GROUPS: {
       "Critical literature review, specialized collections, methodology center, indicator definitions, data quality, and downloadable corpus records.",
     links: [
       { label: "Research Corpus", to: "/corpus" },
+      { label: "Critical source landscape", to: "/source-landscape" },
       { label: "Collections", to: "/collections" },
       { label: "Methodology", to: "/methodology" },
       { label: "Data Downloads", to: "/data/downloads" },
@@ -169,7 +170,7 @@ function ResourcesPage() {
               <h2 id="external-resources" className="mt-2 font-serif text-4xl">External help, providers, and research</h2>
             </div>
             <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-              Outbound links · verified 2026-07-11
+              Outbound links · source landscape reviewed 2026-09-01
             </div>
           </div>
           <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">

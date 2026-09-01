@@ -18,13 +18,19 @@ export function EditorialImage({
   eager?: boolean;
   className?: string;
 }) {
+  const attribution = (
+    <span className="font-mono text-[10px] uppercase tracking-wider">
+      {image.credit} · {image.license}
+    </span>
+  );
+
   return (
     <figure className={className}>
       <div className="overflow-hidden border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)]">
         <img
           src={image.src}
           alt={image.alt}
-          className={`${RATIO_CLASSES[ratio]} w-full object-cover contrast-[1.03] saturate-[1.08] brightness-[1.02]`}
+          className={`${RATIO_CLASSES[ratio]} w-full object-cover contrast-[1.08] saturate-[0.82] brightness-[0.72]`}
           style={{ objectPosition: image.position ?? "center" }}
           loading={eager ? "eager" : "lazy"}
           fetchPriority={eager ? "high" : "auto"}
@@ -32,7 +38,18 @@ export function EditorialImage({
       </div>
       <figcaption className="mt-2 flex flex-wrap justify-between gap-x-4 gap-y-1 text-xs leading-relaxed text-muted-foreground">
         <span className="font-serif italic text-foreground/75">{image.caption}</span>
-        <span className="font-mono text-[10px] uppercase tracking-wider">{image.credit}</span>
+        {image.sourceUrl ? (
+          <a
+            href={image.sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-mono text-[10px] uppercase tracking-wider underline decoration-transparent underline-offset-4 hover:decoration-current"
+          >
+            {image.credit} · {image.license}
+          </a>
+        ) : (
+          attribution
+        )}
       </figcaption>
     </figure>
   );
