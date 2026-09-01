@@ -1,7 +1,351 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-08-31T19:14:21.730Z",
+  "updatedAt": "2026-09-01T16:55:15.475Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-b4ddbe203faf4792",
+      "dedupeKey": "doi:10.9783/9781512830385-006",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "5. Chinatowns United Against Displacement",
+      "authors": [],
+      "publisher": "University of Pennsylvania Press",
+      "doi": "10.9783/9781512830385-006",
+      "canonicalUrl": "https://doi.org/10.9783/9781512830385-006",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-09-01T16:55:15.475Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d27d5596e0979196",
+      "dedupeKey": "doi:10.1093/pnasnexus/pgag275",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Civilianized safety practitioners reduce crime and disorder: Evidence from a quasiexperimental evaluation in San Francisco",
+      "authors": [
+        "Forrest Stuart",
+        "Caylin Louis Moore",
+        "Patrick Janulis"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "doi": "10.1093/pnasnexus/pgag275",
+      "canonicalUrl": "https://doi.org/10.1093/pnasnexus/pgag275",
+      "publicationDate": "2026-09-01",
+      "retrievalDate": "2026-09-01T16:55:15.475Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b58d890202359548",
+      "dedupeKey": "doi:10.1016/j.jmarsys.2026.104290",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Ecological connectivity of phytoplankton community in the Xincun Bay lagoon, Hainan Island",
+      "authors": [
+        "Jian Zou",
+        "Yayuan Xiao",
+        "Lin Lin",
+        "Peng Wu",
+        "Teng Wang",
+        "Yu Liu",
+        "Shannan Xu",
+        "Yong Liu"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jmarsys.2026.104290",
+      "canonicalUrl": "https://doi.org/10.1016/j.jmarsys.2026.104290",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-09-01T16:55:15.475Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-cc73b91a4c93c5a4",
+      "dedupeKey": "doi:10.1177/00943061261470661u",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Indefensible Spaces: Policing and the Struggle for Housing KurwaRahim. 2025. Indefensible Spaces: Policing and the Struggle for Housing. Oakland: University of California Press. 242 pp. ISBN: 9780520401754.",
+      "authors": [
+        "Korey Tillman"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/00943061261470661u",
+      "canonicalUrl": "https://doi.org/10.1177/00943061261470661u",
+      "publicationDate": "2026-09-01",
+      "retrievalDate": "2026-09-01T16:55:15.475Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-210ed9ca2c26cdc5",
+      "dedupeKey": "doi:10.11129/9783955536923-036",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "VEEMGEBOUW IN EINDHOVEN",
+      "authors": [],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923-036",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923-036",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-09-01T16:55:15.475Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-91d5ca0b98ee6c97",
+      "dedupeKey": "doi:10.11129/9783955536923",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "WOHNEN / HOUSING",
+      "authors": [],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923",
+      "publicationDate": "2026-10-30",
+      "retrievalDate": "2026-09-01T16:55:15.475Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-49dfe791548caa3b",
+      "dedupeKey": "doi:10.11129/9783955536923-041",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "ARCHITEKTINNEN UND ARCHITEKTEN / ARCHITECTS",
+      "authors": [],
+      "publisher": "DETAIL",
+      "doi": "10.11129/9783955536923-041",
+      "canonicalUrl": "https://doi.org/10.11129/9783955536923-041",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-09-01T16:55:15.475Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1d69a2fdfc829eb7",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMimwFBVV95cUxNenJMZXlLbGxqUW1aUU5DWmMxVjliUk1lLU94OS11cFV4OTZscmowXzIzZmdrNmlQQU1HNkgyMFhMMFp3MzF0NHo1ZlBITHd0S1YtdWRCbUhDc3M3LXl1Qkc5Vl9raHdGSmpIWE5wdllEbDRrSmx2ZFk4c21fSWN0QmdhUjc2RHhUQjhFTUhoaWRseEZhQ3U0UXY1QQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area shelter housing homelessness contract audit",
+      "title": "San Francisco to overhaul $500M in homelessness contracts in sweeping nonprofit clampdown - New York Post",
+      "authors": [],
+      "publisher": "New York Post",
+      "publisherUrl": "https://nypost.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenJMZXlLbGxqUW1aUU5DWmMxVjliUk1lLU94OS11cFV4OTZscmowXzIzZmdrNmlQQU1HNkgyMFhMMFp3MzF0NHo1ZlBITHd0S1YtdWRCbUhDc3M3LXl1Qkc5Vl9raHdGSmpIWE5wdllEbDRrSmx2ZFk4c21fSWN0QmdhUjc2RHhUQjhFTUhoaWRseEZhQ3U0UXY1QQ?oc=5",
+      "publicationDate": "2026-09-01T01:17:00.000Z",
+      "retrievalDate": "2026-09-01T16:55:15.475Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-2f43d91fe8c18202",
       "dedupeKey": "doi:10.1037/fam0001524",
