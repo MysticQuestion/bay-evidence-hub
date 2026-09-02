@@ -1,7 +1,228 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-01T16:55:15.475Z",
+  "updatedAt": "2026-09-02T16:51:29.344Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-1a2f12b6a4e9855c",
+      "dedupeKey": "doi:10.70165/cglobal.v11is1.675",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Entrepreneurial intention among students of public accounting and business administratio at the Universidad Francisco de Paula Santander in San José de Cúcuta",
+      "authors": [
+        "Luis Alexander Rojas Sánchez",
+        "Esther Adriana Maldonado Jauregui",
+        "Ana Milena García Mogollón"
+      ],
+      "publisher": "Centro de Investigaciones y Capacitaciones Interdisciplinares-CICI",
+      "doi": "10.70165/cglobal.v11is1.675",
+      "canonicalUrl": "https://doi.org/10.70165/cglobal.v11is1.675",
+      "publicationDate": "2026-09-01",
+      "retrievalDate": "2026-09-02T16:51:29.344Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3384f455bbe3dc09",
+      "dedupeKey": "doi:10.3390/su18179028",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "An Integrated Framework for Diagnosing Ecological Resilience Degradation in a High-Density Urban Agglomeration: Evidence from the Guangdong–Hong Kong–Macao Greater Bay Area",
+      "authors": [
+        "Jiayu Wang",
+        "Xu Du"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/su18179028",
+      "canonicalUrl": "https://doi.org/10.3390/su18179028",
+      "publicationDate": "2026-09-02",
+      "retrievalDate": "2026-09-02T16:51:29.344Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3e9b529ba8fd93f1",
+      "dedupeKey": "doi:10.1016/j.eswa.2026.134251",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "A multi-agent cooperative decision-support system for bus bay-stop departure in connected and automated vehicle environments",
+      "authors": [
+        "Huasheng Liu",
+        "Hairong Xie",
+        "Jin Li",
+        "Kui Dong"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.eswa.2026.134251",
+      "canonicalUrl": "https://doi.org/10.1016/j.eswa.2026.134251",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-09-02T16:51:29.344Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a1bcbf17002d6340",
+      "dedupeKey": "doi:10.65264/lcyd6207",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Article 16: From Emergency Re-entry Response to Coordinated Re-entry-Health Infrastructure: Lessons from Implementing a Cross-Sector Change Initiative in Illinois",
+      "authors": [
+        "Benjamin T. Osborne"
+      ],
+      "publisher": "International Corrections and Prisons Association",
+      "doi": "10.65264/lcyd6207",
+      "canonicalUrl": "https://doi.org/10.65264/lcyd6207",
+      "publicationDate": "2026-09-05",
+      "retrievalDate": "2026-09-02T16:51:29.344Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d2bf474c46405b06",
+      "dedupeKey": "doi:10.1080/08882746.2026.2721222",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "‘We create units, and then residents are on their own’: power in evaluation of Inclusionary Housing",
+      "authors": [
+        "Susan Halverson",
+        "Amie Thurber"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/08882746.2026.2721222",
+      "canonicalUrl": "https://doi.org/10.1080/08882746.2026.2721222",
+      "publicationDate": "2026-09-02",
+      "retrievalDate": "2026-09-02T16:51:29.344Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-b4ddbe203faf4792",
       "dedupeKey": "doi:10.9783/9781512830385-006",
