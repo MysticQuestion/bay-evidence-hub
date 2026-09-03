@@ -1,7 +1,170 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-02T16:51:29.344Z",
+  "updatedAt": "2026-09-03T12:54:05.698Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-4b841e6c19d33d85",
+      "dedupeKey": "doi:10.1109/mpel.2026.3714108",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "San Francisco Bay Area Council Chapter Making an Impact [Society News]",
+      "authors": [
+        "Rakshit Dambe Nayak"
+      ],
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "doi": "10.1109/mpel.2026.3714108",
+      "canonicalUrl": "https://doi.org/10.1109/mpel.2026.3714108",
+      "publicationDate": "2026-09",
+      "retrievalDate": "2026-09-03T12:54:05.698Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-380aab1465abd0a3",
+      "dedupeKey": "doi:10.9783/9781512830385-003",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "2. The Eviction Machine, Tenant Organizing, and Growing the Grassroots",
+      "authors": [],
+      "publisher": "University of Pennsylvania Press",
+      "doi": "10.9783/9781512830385-003",
+      "canonicalUrl": "https://doi.org/10.9783/9781512830385-003",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-09-03T12:54:05.698Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1446840f6f8bcf57",
+      "dedupeKey": "doi:10.51137/wrp.ijarbm.540",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "The Impact of Income Inequality on Affordable Housing in the United States",
+      "authors": [
+        "Ajibola Lasaki"
+      ],
+      "publisher": "Wohllebe & Ross Publishing",
+      "doi": "10.51137/wrp.ijarbm.540",
+      "canonicalUrl": "https://doi.org/10.51137/wrp.ijarbm.540",
+      "publicationDate": "2026-09-01",
+      "retrievalDate": "2026-09-03T12:54:05.698Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2c1876e96f5a7456",
+      "dedupeKey": "doi:10.56201/ijebm.vol.11.no3.2025.pg56.71",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Developing Integrated Project Management Models for Large- Scale Affordable Housing Initiatives",
+      "authors": [
+        "Tosin Samuel Oyetunji"
+      ],
+      "publisher": "IIARD Publication Co.",
+      "doi": "10.56201/ijebm.vol.11.no3.2025.pg56.71",
+      "canonicalUrl": "https://doi.org/10.56201/ijebm.vol.11.no3.2025.pg56.71",
+      "publicationDate": "2026-08-31",
+      "retrievalDate": "2026-09-03T12:54:05.698Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-1a2f12b6a4e9855c",
       "dedupeKey": "doi:10.70165/cglobal.v11is1.675",
