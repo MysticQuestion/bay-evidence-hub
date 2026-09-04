@@ -1,7 +1,244 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-03T12:54:05.698Z",
+  "updatedAt": "2026-09-04T12:53:15.245Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-f5d8f10ff57fa031",
+      "dedupeKey": "doi:10.1287/orms.2026.03.14",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "INFORMS Comes to San Francisco for the 2026 Annual Meeting",
+      "authors": [],
+      "publisher": "Institute for Operations Research and the Management Sciences (INFORMS)",
+      "doi": "10.1287/orms.2026.03.14",
+      "canonicalUrl": "https://doi.org/10.1287/orms.2026.03.14",
+      "publicationDate": "2026-09-03",
+      "retrievalDate": "2026-09-04T12:53:15.245Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-755c1d8533925539",
+      "dedupeKey": "doi:10.1002/smll.75654",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Complex Displacement Deposition: A Self‐Templating Mechanism for Forming High‐Surface‐Area Catalysts",
+      "authors": [
+        "Ariel Friedman",
+        "Stoyan Bliznakov",
+        "Leonard Bonville",
+        "Radenka Maric"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/smll.75654",
+      "canonicalUrl": "https://doi.org/10.1002/smll.75654",
+      "publicationDate": "2026-09-04",
+      "retrievalDate": "2026-09-04T12:53:15.245Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6bf9f5decb0558d8",
+      "dedupeKey": "doi:10.1016/j.childyouth.2026.109255",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "The experiences of unstable housing and homelessness among care leavers: A systematic review of current research knowledge",
+      "authors": [
+        "Mattias Bengtsson",
+        "Veronika Paulsen",
+        "Anne-Kirstine Mølholt",
+        "Eva Dögg Sigurðardóttir",
+        "Veera Niemi",
+        "Freydís Jóna Freysteinsdóttir",
+        "Alberte Alsø Dokkedal"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.childyouth.2026.109255",
+      "canonicalUrl": "https://doi.org/10.1016/j.childyouth.2026.109255",
+      "publicationDate": "2026-12",
+      "retrievalDate": "2026-09-04T12:53:15.245Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-01d68062c5761376",
+      "dedupeKey": "doi:10.21203/rs.3.rs-9989870/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Does the Morphological Evolution of Green Spaces Directly Influence Their Thermal Regulatory Capacity? Evidence from the Guangdong-Hong Kong-Macao Greater Bay Area",
+      "authors": [
+        "Jiangbo Wang",
+        "Zikang Shi",
+        "Yishu Li"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-9989870/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-9989870/v1",
+      "publicationDate": "2026-09-04",
+      "retrievalDate": "2026-09-04T12:53:15.245Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-27f16b2880da1357",
+      "dedupeKey": "doi:10.30564/re.v8i5.13457",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Evolutionary Game Analysis of Construction Suspension Supervision under Persistent Disasters in the Greater Bay Area",
+      "authors": [
+        "Hanxiang Gong",
+        "Jinghua Li",
+        "Xi Wang",
+        "Xuexian Fang"
+      ],
+      "publisher": "Bilingual Publishing Group",
+      "doi": "10.30564/re.v8i5.13457",
+      "canonicalUrl": "https://doi.org/10.30564/re.v8i5.13457",
+      "publicationDate": "2026-09-03",
+      "retrievalDate": "2026-09-04T12:53:15.245Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-4b841e6c19d33d85",
       "dedupeKey": "doi:10.1109/mpel.2026.3714108",
