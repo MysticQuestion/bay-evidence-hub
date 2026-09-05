@@ -1,7 +1,171 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-04T12:53:15.245Z",
+  "updatedAt": "2026-09-05T12:48:02.967Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-faec3256e65cfd10",
+      "dedupeKey": "doi:10.1016/j.mbs.2026.109799",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Permanent charge effects on current-voltage relations via classical Poisson-Nernst-Planck systems under relaxed electroneutrality boundary conditions",
+      "authors": [
+        "Yiwei Wang",
+        "Lijun Zhang"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.mbs.2026.109799",
+      "canonicalUrl": "https://doi.org/10.1016/j.mbs.2026.109799",
+      "publicationDate": "2026-11",
+      "retrievalDate": "2026-09-05T12:48:02.967Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8f3cb97ba408c558",
+      "dedupeKey": "doi:10.4324/9781003630333-28",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Affordable Housing and Economic Expansion",
+      "authors": [
+        "Agustinus Adib Abadi"
+      ],
+      "publisher": "Routledge",
+      "doi": "10.4324/9781003630333-28",
+      "canonicalUrl": "https://doi.org/10.4324/9781003630333-28",
+      "publicationDate": "2026-09-04",
+      "retrievalDate": "2026-09-05T12:48:02.967Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d8b176146297f773",
+      "dedupeKey": "doi:10.66563/nv8aea86",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "&lt;b&gt;Influence of Public Private Partnerships on the Delivery of Affordable Housing Projects in Kenya&lt;/b&gt;",
+      "authors": [
+        "Eric KIPKIRUI"
+      ],
+      "publisher": "The University of Nairobi",
+      "doi": "10.66563/nv8aea86",
+      "canonicalUrl": "https://doi.org/10.66563/nv8aea86",
+      "publicationDate": "2026-09-04",
+      "retrievalDate": "2026-09-05T12:48:02.967Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-98ad4c470ab8c7d2",
+      "dedupeKey": "doi:10.66506/essp.182",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Leveraging the potential of vacant and underoccupied buildings to create new affordable housing: from good practices to policy implementation",
+      "authors": [
+        "Laetitia Aumont",
+        "Sonja Leyvraz"
+      ],
+      "publisher": "European Council for an Energy Efficient Economy (ECEEE)",
+      "doi": "10.66506/essp.182",
+      "canonicalUrl": "https://doi.org/10.66506/essp.182",
+      "publicationDate": "2026-09-03",
+      "retrievalDate": "2026-09-05T12:48:02.967Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-f5d8f10ff57fa031",
       "dedupeKey": "doi:10.1287/orms.2026.03.14",
