@@ -1,7 +1,409 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-07T12:53:22.017Z",
+  "updatedAt": "2026-09-08T12:53:33.896Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-5d31493db30abd84",
+      "dedupeKey": "doi:10.1007/s44274-026-01034-2",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Spatiotemporal dynamics of ecological vulnerability and urbanization in the Greater Bay Area",
+      "authors": [
+        "Huiling Zheng",
+        "Wei Ma"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s44274-026-01034-2",
+      "canonicalUrl": "https://doi.org/10.1007/s44274-026-01034-2",
+      "publicationDate": "2026-09-08",
+      "retrievalDate": "2026-09-08T12:53:33.896Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-663d77eee8e51bf1",
+      "dedupeKey": "doi:10.1111/jfb.70626",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Spawning behaviour between endemic delta smelt (\n                    <i>Hypomesus transpacificus</i>\n                    ) and non‐native Wakasagi (\n                    <i>H. nipponensis</i>\n                    ) in the San Francisco estuary",
+      "authors": [
+        "Yi‐Jiun Jean Tsai",
+        "Luke Ellison",
+        "Amanda J. Finger",
+        "Evan W. Carson",
+        "Nann A. Fangue",
+        "Tien‐Chieh Hung"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1111/jfb.70626",
+      "canonicalUrl": "https://doi.org/10.1111/jfb.70626",
+      "publicationDate": "2026-09-08",
+      "retrievalDate": "2026-09-08T12:53:33.896Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-71b81c3f28a0f2ce",
+      "dedupeKey": "doi:10.1080/02673037.2026.2724837",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "International money transfers for housing investment: the case of golden visas",
+      "authors": [
+        "Sofia Gaspar",
+        "Yuelu He"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02673037.2026.2724837",
+      "canonicalUrl": "https://doi.org/10.1080/02673037.2026.2724837",
+      "publicationDate": "2026-09-08",
+      "retrievalDate": "2026-09-08T12:53:33.896Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2b23bc4e9bec3f53",
+      "dedupeKey": "doi:10.1080/02673037.2026.2727497",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "‘It’s messing with my head that I can’t be neat’: storage for permanent supportive housing dwellings",
+      "authors": [
+        "Christina S. Bollo"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02673037.2026.2727497",
+      "canonicalUrl": "https://doi.org/10.1080/02673037.2026.2727497",
+      "publicationDate": "2026-09-08",
+      "retrievalDate": "2026-09-08T12:53:33.896Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-51e1cf5d39043da4",
+      "dedupeKey": "doi:10.1007/s10901-026-10349-8",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Shelter in crisis: housing stratification and mental health trajectories among urban residents in Shanghai during and after the COVID-19 lockdown",
+      "authors": [
+        "Cheng Liao",
+        "Xiang Gao",
+        "Fei Sun",
+        "Jiang Chang",
+        "Dixiang Xie"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10901-026-10349-8",
+      "canonicalUrl": "https://doi.org/10.1007/s10901-026-10349-8",
+      "publicationDate": "2026-09-08",
+      "retrievalDate": "2026-09-08T12:53:33.896Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-24221608d22a2b74",
+      "dedupeKey": "doi:10.1080/14036096.2026.2724885",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "“It Wasn’t Just a Repair”: A Governance-Social-Building Approach for Understanding Processes and Outcomes of Owner-Led Condominium Renovation",
+      "authors": [
+        "Charles Gillon",
+        "Sandra Karina Löschke",
+        "Hazel Easthope"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/14036096.2026.2724885",
+      "canonicalUrl": "https://doi.org/10.1080/14036096.2026.2724885",
+      "publicationDate": "2026-09-07",
+      "retrievalDate": "2026-09-08T12:53:33.896Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5b9625219bed1b81",
+      "dedupeKey": "doi:10.1186/s12889-026-29141-y",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Use of food parcels among families experiencing homelessness: socio-ecological correlates and associations with children’s dietary patterns",
+      "authors": [
+        "Alexandra Descarpentrie",
+        "Stéphanie Vandentorren",
+        "Nicole Darmon",
+        "Caroline Mejean",
+        "Sandrine Lioret"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12889-026-29141-y",
+      "canonicalUrl": "https://doi.org/10.1186/s12889-026-29141-y",
+      "publicationDate": "2026-09-08",
+      "retrievalDate": "2026-09-08T12:53:33.896Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9d5d38785c49c561",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10387092/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Certified Community Behavioral Health Center Certification (CCBHC) and Mental Health Service Capacity in Federally Qualified Health Centers",
+      "authors": [
+        "Elizabeth B. Matthews",
+        "Victoria Stanhope",
+        "Yuanyuan Hu",
+        "Huangshu Xu",
+        "Anita Dos Santos"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10387092/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10387092/v1",
+      "publicationDate": "2026-09-08",
+      "retrievalDate": "2026-09-08T12:53:33.896Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-cd5156aab6eac243",
+      "dedupeKey": "doi:10.1080/02739615.2026.2729642",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Validity and reliability of the Turkish Parental self-efficacy scale for children’s physical activity: associations with objective pedometer-based activity data",
+      "authors": [
+        "Tuba Bay Kula",
+        "Ayşe Ergün"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02739615.2026.2729642",
+      "canonicalUrl": "https://doi.org/10.1080/02739615.2026.2729642",
+      "publicationDate": "2026-09-08",
+      "retrievalDate": "2026-09-08T12:53:33.896Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-6411108f598b5d69",
       "dedupeKey": "doi:10.3389/fmamm.2026.1888831",
