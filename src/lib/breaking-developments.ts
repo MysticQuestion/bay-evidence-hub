@@ -22,6 +22,75 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-08-045",
+    rank: 45,
+    status: "WATCH",
+    title: "Brisbane housing-law noncompliance shifts the Baylands debate toward enforcement",
+    summary:
+      "Brisbane is out of compliance with state housing law after delays adopting zoning for as many as 2,200 homes at the Baylands. Reporting says the city now faces possible penalties and builder's-remedy exposure ahead of an expected October vote.",
+    whyItMatters:
+      "The case tests whether housing-element enforcement changes local decisions on a major Bay Area site, not merely whether a plan is filed.",
+    watch:
+      "The October vote, HCD compliance correspondence, any builder's-remedy applications, environmental review, affordability requirements, permitting, and completed units.",
+    geography: "Brisbane · San Mateo County",
+    sourceClass: "Accountability journalism · city and state housing records required",
+    publishedAt: "2026-09-07",
+    updatedAt: "2026-09-08T09:00:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/brisbane-baylands-housing-22403565.php",
+  },
+  {
+    id: "BE-2026-09-08-044",
+    rank: 44,
+    status: "IMPLEMENTATION",
+    title: "San Francisco begins an outcomes-focused reset of homelessness-service contracts",
+    summary:
+      "San Francisco is recompeting homelessness-service contracts and says future awards will place greater weight on measurable results. Providers warn that the reset may also reduce funding or disrupt services.",
+    whyItMatters:
+      "A procurement reset can improve accountability or simply change vendors and paperwork. The public test is continuity of care, transparent measures, contract performance, and durable housing outcomes.",
+    watch:
+      "Solicitations, scoring criteria, awarded contracts, transition plans, staffing and service continuity, outcome definitions, provider appeals, and published performance data.",
+    geography: "San Francisco",
+    sourceClass: "Regional reporting · procurement and performance records required",
+    publishedAt: "2026-09-06",
+    updatedAt: "2026-09-08T08:50:00-07:00",
+    sourceUrl:
+      "https://localnewsmatters.org/2026/09/06/san-francisco-ties-homelessness-contracts-to-results-as-service-providers-worry-about-cuts/",
+  },
+  {
+    id: "BE-2026-09-08-043",
+    rank: 43,
+    status: "WATCH",
+    title: "Oakland modular-housing contracts surface again in the federal corruption case",
+    summary:
+      "Newly released recordings cited in a federal court filing concern alleged pressure tied to modular-housing contracts. The recordings add detail to reporting on the case but do not establish guilt; all defendants have pleaded not guilty.",
+    whyItMatters:
+      "The allegations place procurement safeguards, vendor influence, contract selection, and oversight of public homelessness spending under direct scrutiny.",
+    watch:
+      "Court filings and rulings, trial evidence, procurement records, scoring and conflict disclosures, contract performance, and any official audit or corrective action.",
+    geography: "Oakland · Alameda County",
+    sourceClass: "Court-based reporting · allegations not findings",
+    publishedAt: "2026-09-05",
+    updatedAt: "2026-09-08T08:40:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/eastbay/article/sheng-thao-phone-call-yacht-andy-duong-22418140.php",
+  },
+  {
+    id: "BE-2026-09-08-042",
+    rank: 42,
+    status: "WATCH",
+    title: "Marin's 2026 count rises slightly while chronic homelessness doubles",
+    summary:
+      "Marin County's 2026 Point-in-Time count reports a small overall increase and a doubling of chronic homelessness, while the reported numbers for veterans, youth, and families declined.",
+    whyItMatters:
+      "The split trend cautions against treating a single countywide total as a complete performance measure and raises questions about inflow, duration, and durable exits.",
+    watch:
+      "The final PIT methodology, sheltered and unsheltered detail, HMIS inflow and exits, returns to homelessness, housing retention, subgroup definitions, and year-to-year comparability.",
+    geography: "Marin County",
+    sourceClass: "Regional data reporting · county PIT and HMIS records required",
+    publishedAt: "2026-09-04",
+    updatedAt: "2026-09-08T08:30:00-07:00",
+    sourceUrl: "https://localnewsmatters.org/2026/09/04/marin-county-homelessness-2026/",
+  },
+  {
     id: "BE-2026-08-14-040",
     rank: 40,
     status: "WATCH",
@@ -662,24 +731,6 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     updatedAt: "2026-07-13T08:47:00-07:00",
     sourceUrl:
       "https://www.theguardian.com/us-news/2026/jul/10/housing-bill-becomes-law-without-trump-veto",
-  },
-  {
-    id: "BE-2026-07-10-004",
-    rank: 4,
-    status: "NEW",
-    title: "Federal executive power expands into election administration",
-    summary:
-      "President Trump dismissed the remaining members of the bipartisan Election Assistance Commission, leaving the commission without Senate-confirmed leadership. Reuters subsequently reported that administration officials had explored emergency and administrative routes to bypass the commission while seeking proof-of-citizenship and voting-system changes.",
-    whyItMatters:
-      "The EAC supports state and local election administrators, certifies voting systems, and administers election-security resources. The combination of leadership removal and reported bypass planning materially increases legal, operational, and democratic-risk concerns before the 2026 midterms.",
-    watch:
-      "Replacement nominations, litigation, emergency-power claims, voter-registration form changes, voting-system guidance, grant disbursement, and state contingency planning.",
-    geography: "United States · all Bay Area counties",
-    sourceClass: "National investigative journalism · federal governance",
-    publishedAt: "2026-07-10",
-    updatedAt: "2026-07-11T08:05:00-07:00",
-    sourceUrl:
-      "https://www.reuters.com/legal/government/trump-officials-sought-ways-sidestep-election-agency-before-firings-sources-say-2026-07-11/",
   },
   {
     id: "BE-2026-07-10-003",

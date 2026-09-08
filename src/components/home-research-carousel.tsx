@@ -1,5 +1,5 @@
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { HOME_RESEARCH_AND_REPORTING } from "@/lib/home-feed";
 
 function FeedLink({ item }: { item: (typeof HOME_RESEARCH_AND_REPORTING)[number] }) {
@@ -19,17 +19,36 @@ function FeedLink({ item }: { item: (typeof HOME_RESEARCH_AND_REPORTING)[number]
 
 export function HomeResearchCarousel() {
   const trackRef = useRef<HTMLDivElement>(null);
+  const pausedRef = useRef(false);
   const [position, setPosition] = useState(1);
 
-  const move = (direction: -1 | 1) => {
+  const move = useCallback((direction: -1 | 1) => {
     const track = trackRef.current;
     if (!track) return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (direction === 1 && track.scrollLeft + track.clientWidth >= track.scrollWidth - 24) {
+      track.scrollTo({ left: 0, behavior: reduced ? "auto" : "smooth" });
+      return;
+    }
+
     track.scrollBy({
       left: direction * Math.max(280, track.clientWidth * 0.82),
       behavior: reduced ? "auto" : "smooth",
     });
-  };
+  }, []);
+
+  useEffect(() => {
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (reducedMotion.matches) return;
+
+    const interval = window.setInterval(() => {
+      if (pausedRef.current || document.visibilityState !== "visible") return;
+      move(1);
+    }, 5500);
+
+    return () => window.clearInterval(interval);
+  }, [move]);
 
   const updatePosition = () => {
     const track = trackRef.current;
@@ -88,6 +107,12 @@ export function HomeResearchCarousel() {
         <div
           ref={trackRef}
           onScroll={updatePosition}
+          onPointerEnter={() => { pausedRef.current = true; }}
+          onPointerLeave={() => { pausedRef.current = false; }}
+          onFocusCapture={() => { pausedRef.current = true; }}
+          onBlurCapture={(event) => {
+            if (!event.currentTarget.contains(event.relatedTarget)) pausedRef.current = false;
+          }}
           tabIndex={0}
           aria-label="New research and reporting carousel"
           className="-mx-2 mt-8 flex snap-x snap-mandatory gap-0 overflow-x-auto overscroll-x-contain px-2 pb-4 [scrollbar-width:thin]"

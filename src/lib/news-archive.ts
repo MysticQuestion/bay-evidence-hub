@@ -10,21 +10,95 @@ export type NewsArchiveItem = {
   topic: string;
   articleType: NewsArticleType;
   sourceUrl: string;
-  intakeSource: "IFTTT · Google News RSS";
+  intakeSource: "IFTTT · Google News RSS" | "Manual editorial review";
   editorNote?: string;
 };
 
 /**
  * News Archive
  * -----------------------------------------------------------------
- * Automated intake from an IFTTT → Google News RSS pipeline into the
- * "Bay Evidence News Intake" sheet, then filtered by a human editor for
+ * Intake from an IFTTT → Google News RSS pipeline and manual editorial review,
+ * then filtered by a human editor for
  * regional relevance and obvious false positives (Oakland County MI,
  * Richmond Hill ON, hazmat shelter-in-place, Concord NH, and duplicate
  * CBS Antioch City Hall camp posts). Inclusion here is a relevance
  * signal, not an endorsement of the underlying reporting.
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
+  // ---------- SEPTEMBER 2026 ----------
+  {
+    id: "NA-2026-09-07-048",
+    publishedAt: "2026-09-07",
+    title: "This S.F. suburb lost control of its housing. What happens now?",
+    publisher: "San Francisco Chronicle",
+    geography: "Brisbane · San Mateo County",
+    county: "San Mateo",
+    topic: "Housing element compliance · Builder's remedy · Baylands",
+    articleType: "reporting",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/brisbane-baylands-housing-22403565.php",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Reports that Brisbane is out of compliance after delays adopting Baylands zoning for up to 2,200 homes. The October vote, state compliance records, and any builder's-remedy applications are the controlling evidence.",
+  },
+  {
+    id: "NA-2026-09-06-047",
+    publishedAt: "2026-09-06",
+    title: "San Francisco ties homelessness contracts to results as service providers worry about cuts",
+    publisher: "Bay City News / Local News Matters",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Contract reprocurement · Outcomes-based contracting · Provider continuity",
+    articleType: "reporting",
+    sourceUrl:
+      "https://localnewsmatters.org/2026/09/06/san-francisco-ties-homelessness-contracts-to-results-as-service-providers-worry-about-cuts/",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Supersedes the shorter August 31 archive item on the same reprocurement. Solicitation records, final awards, transition plans, and published outcomes will determine what changes in practice.",
+  },
+  {
+    id: "NA-2026-09-05-046",
+    publishedAt: "2026-09-05",
+    title: "‘She better start acting right’: Newly released recordings reveal more about Oakland corruption case",
+    publisher: "San Francisco Chronicle",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Public contracting · Modular housing · Federal corruption case",
+    articleType: "reporting",
+    sourceUrl: "https://www.sfchronicle.com/eastbay/article/sheng-thao-phone-call-yacht-andy-duong-22418140.php",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "The article describes recordings cited in a federal filing concerning alleged pressure tied to modular-housing contracts. Allegations are not findings; all defendants have pleaded not guilty.",
+  },
+  {
+    id: "NA-2026-09-04-045",
+    publishedAt: "2026-09-04",
+    title: "Marin County’s homelessness rises slightly as chronic homelessness doubles",
+    publisher: "Bay City News / Local News Matters",
+    geography: "Marin County",
+    county: "Marin",
+    topic: "Point-in-Time count · Chronic homelessness · Regional comparison",
+    articleType: "reporting",
+    sourceUrl: "https://localnewsmatters.org/2026/09/04/marin-county-homelessness-2026/",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "The PIT count is a one-night estimate, not a census or causal evaluation. Read the reported subgroup changes with Marin's methodology and HMIS trend data.",
+  },
+  {
+    id: "NA-2026-09-02-044",
+    publishedAt: "2026-09-02",
+    title: "A door that locks, a place to sleep: Designing tiny houses as a path out of homelessness",
+    publisher: "Bay City News / Local News Matters",
+    geography: "Bay Area",
+    county: "Regional",
+    topic: "Interim housing · Tiny houses · Program design",
+    articleType: "reporting",
+    sourceUrl:
+      "https://localnewsmatters.org/2026/09/02/a-door-that-locks-a-place-to-sleep-designing-tiny-houses-as-a-path-out-of-homelessness/",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Retained for regional program-design relevance. Interim-housing capacity should not be read as permanent-housing placement or retention without outcome data.",
+  },
+
   // ---------- JUNE 2026 ----------
   {
     id: "NA-2026-06-22-001",
@@ -39,72 +113,6 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb1pPLU96NVl4UjYwNXdjY0JRRFpHYkFMeUxTeHVWaGx6Sl9GQ1M4NXJlRXQ2V0FqNkY0ekZZQnhOQ2tweW9iUng0V0xTYnp3dmdJX3JTWVVxNm5RaW0waW9FUWhzdFotcEpwa3gxcjlwUVNQa1RaNVdCM21rUWRncnJBR21kY0M3aERXRWNKRU5xY005VEE?oc=5",
     intakeSource: "IFTTT · Google News RSS",
   },
-  {
-    id: "NA-2026-06-23-002",
-    publishedAt: "2026-06-23",
-    title: "More Drug Arrests At Concord Coalition To End Homelessness Apartment Building: Concord Police Log",
-    publisher: "Patch",
-    geography: "Concord · Contra Costa County",
-    county: "Contra Costa",
-    topic: "Supportive housing · Enforcement",
-    articleType: "reporting",
-    sourceUrl:
-      "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0hKMjY5dTBFU3EybTRXUkltTHdtQ0pYcHNBY2xHT1dfbXpYZi1PRUFXNjg1MjhfNWVycFFjajgxREYtUm9TRUlFbXlodmdJMUd2WVR6OFZLVFlfV3NfLXBBd3BtUk5nY0oxdDlUd3VjazZ0c1dVeks1RWhheGZJdFBabkE3WnRvZVdlY1BpUG0tUTJnNnpybUwta09rd0xLdHJOOUs2YVVqcGxlSmoxbzVTb2c?oc=5",
-    intakeSource: "IFTTT · Google News RSS",
-  },
-  {
-    id: "NA-2026-06-24-003",
-    publishedAt: "2026-06-24",
-    title: "Antioch City Council Punts HomeKey+ Decision, Schedule Study Session",
-    publisher: "Contra Costa News",
-    geography: "Antioch · Contra Costa County",
-    county: "Contra Costa",
-    topic: "Homekey+ · City council",
-    articleType: "reporting",
-    sourceUrl:
-      "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWFHbTRhcXZabjNuWWJYZzBVMnJYemltdlYwRmxFaVh4a2N2X182Y0ZObTNsZWtDWkFWNlc4eFlRaDQtQU95aVJUZmkwdVNIN1Y5VUhDTFdVVUhFb0I1Y3FXTXZzOW5GRXNhcV9wWERfTDZiTm1vSkxqaklDMzlTNDRHQ2h1T3BRN3pfY0liYnpEOE8tMmNkeHNsbXNpVmRqUjZGdnln?oc=5",
-    intakeSource: "IFTTT · Google News RSS",
-  },
-  {
-    id: "NA-2026-06-25-004",
-    publishedAt: "2026-06-25",
-    title: "New dog park opens in South Berkeley at site of former ‘Here There’ encampment",
-    publisher: "Berkeleyside",
-    geography: "Berkeley · Alameda County",
-    county: "Alameda",
-    topic: "Post-encampment site use",
-    articleType: "reporting",
-    sourceUrl:
-      "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGoyaWNlMjdEOVNoRk13UHFzTW1NVkNPZmhtSTBTV1ZNWnNZRlBYb2dtVnppR0hMTnBDT0I2NjJmU1lsdHZJVzBKOHB5Vm9TUVF6QVg3SXo3SkxGS3pkQnVtS1VqMzlkSk1kbUw0WDNqeGN2bUlvWEpmdFVBZVVkQV9zY1hNbEFnOGVGOHBaQUdpa2xGNUlrenlJX2lwRjNFOThlSnlla01qOFk5Vm42NzR3cldjLTg?oc=5",
-    intakeSource: "IFTTT · Google News RSS",
-  },
-  {
-    id: "NA-2026-06-25-005",
-    publishedAt: "2026-06-25",
-    title: "Concord makes concessions to push motel-to-homeless housing project ahead",
-    publisher: "The Mercury News",
-    geography: "Concord · Contra Costa County",
-    county: "Contra Costa",
-    topic: "Motel conversion · Supportive housing",
-    articleType: "reporting",
-    sourceUrl:
-      "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNkhyWmZvaVhxUm9oRGdzQzlIbWZtcWUtWWVMc0xpUDVwNHAyUTFQVW9HejBselMydFNDcDNOVTNXaEp3dV9FajVNb3VaR3UxVXNpMU16WWw5WVRPVEluTEdxbHBBQXc2QzhvWjZKNmEzVkxtTTdnb0FDZDdTLXVYU2duQdIBiAFBVV95cUxQR3RxdFFFZDRlTUw3V2s3eW5aWW14d2FvSEJyakJKeGtQTkVvcWtMZkVCSFpBV0N3ZnIzOVVFdXdBTnV0VVZQVUp4dkJJTU80SUdVTjhLZmR2c0xsRDVOWlctRWpiQWlldXZrcWstQ2RGeU9paDBycGJSYTBuVTFKNVZIU1piODI2?oc=5",
-    intakeSource: "IFTTT · Google News RSS",
-  },
-  {
-    id: "NA-2026-06-29-006",
-    publishedAt: "2026-06-29",
-    title: "Antioch to decide on Homekey grant in July in effort to help city’s homeless",
-    publisher: "The Mercury News",
-    geography: "Antioch · Contra Costa County",
-    county: "Contra Costa",
-    topic: "Homekey+ · Funding decision",
-    articleType: "reporting",
-    sourceUrl:
-      "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMC1zZTRoUzJPWjJqQkFYTEp2alhsN0UzSU04anYxZjY0TXJQS1NCWUV4Nzhwb3BMZ21HS1RwQi1Hc1VGM1FRaFlHMFdLYVJFaUpLTnFpZk1yRjZKVlBmbmd2WnpZaEotZ1RMSlh5MlNMZTRxRzZyNmpwX3gyMTc0amk2YVUxSDUxam5vWlNnNkFiS1JCRmk3THRSZWJXNE1YZnI0N1hLb3pjdDlZMjhZNVNVNU5ZZ9IBuwFBVV95cUxQaWxRc1VBdTAyTjNZQlJPTzd1Q1M2cDQwdHpfYk02cnNPOWJ4WE1ORzJyd3NEOUZqYng2QlhEbXo4M2dSU1k3aFNqWlZ5MTBtak5xZkUxdzkyNTFMaXpkNERpT0N5WDZZR25LRzFpUHVBUW9RZ1A2dURKcmdSbmw1Vl9UTmdMSE5EX2diTFdLYk9ReFJYOTh2WXRCODVmTzFrNDBiOXJueVdOT2F0alhlUUFmM0xueEhhY2dB?oc=5",
-    intakeSource: "IFTTT · Google News RSS",
-  },
-
   // ---------- JULY 2026 ----------
   {
     id: "NA-2026-07-02-007",
@@ -238,18 +246,6 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     intakeSource: "IFTTT · Google News RSS",
   },
   {
-    id: "NA-2026-07-16-017",
-    publishedAt: "2026-07-16",
-    title: "In Oakland, one nonprofit looks beyond the dog days",
-    publisher: "KALW",
-    geography: "Oakland · Alameda County",
-    county: "Alameda",
-    topic: "Nonprofit response",
-    articleType: "reporting",
-    sourceUrl: "https://www.kalw.org/2026-07-16/in-oakland-one-nonprofit-looks-beyond-the-dog-days",
-    intakeSource: "IFTTT · Google News RSS",
-  },
-  {
     id: "NA-2026-07-16-018",
     publishedAt: "2026-07-16",
     title: "Encampments cover sidewalks in East Oakland, leaving school kids to walk in the street",
@@ -260,19 +256,6 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     articleType: "reporting",
     sourceUrl:
       "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQkl0eHZSa0xMT3hMM21WbWV4VUMyQWZrX25BUk1PYWRWREl2SkRweWowUHM3Nms1cVdHcFE2eHJzY1NSVG0walB5Qjl3MFpvM3cySUwzUjdQdTMtcDExaENFZVRTMEEwekHSAW9BVV95cUxPZ0VKVVpZZGhTS0pWOUgwRk1saVlfTFpWQV9Vc0xnek9NX05XYTJsazE4ZTVSWHltWDItZXFfWmdTT0dqalI3T1QySkJIRjlZc0FUcUxDWFJpOHgwVm5XTnJIRE42S2g4Q3QyV3hhREU?oc=5",
-    intakeSource: "IFTTT · Google News RSS",
-  },
-  {
-    id: "NA-2026-07-17-019",
-    publishedAt: "2026-07-17",
-    title: "Student contempt exacerbates Berkeley’s lack of support for unhoused people",
-    publisher: "Daily Cal",
-    geography: "Berkeley · Alameda County",
-    county: "Alameda",
-    topic: "Campus attitudes · Commentary",
-    articleType: "commentary",
-    sourceUrl:
-      "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdE9qRjYyUHhGMmU3RlBWMzdnSndlY2Q0dHlSOVZXeTF4alV2d1hlMVNFMTNTcFkzN3ZEc1NFblgxRWhWbGVVY3o3NGM4S3NKaXhEemJYTW5CcEU2TmVVNUNocVNwV1lTM2NYRjc3QVJzWjlmSUE3SHlsVUo2N1JwRXNidE04SkdDbmhxYWhra0dlaWxwN2FHSWNkcnNfWnpQb3Q1aDhOSUZmUkdlT0xKVlk4aVNWQWxCMHNYWm1xaUs4dzFZSkNJZm1VcUFLREcxMlRDWDZwR01YbzJNb1BLR0xNSEhzeHpvaDRtN2V4OEtBNnA1ak4xdTJvWDl2MTQ?oc=5",
     intakeSource: "IFTTT · Google News RSS",
   },
   {
@@ -339,18 +322,6 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     sourceUrl: "https://housing.ca.gov/news/california-debuts-the-chha/",
     intakeSource: "IFTTT · Google News RSS",
     editorNote: "Government announcement; performance claims require independent verification.",
-  },
-  {
-    id: "NA-2026-06-29-025",
-    publishedAt: "2026-06-29",
-    title: "Nonprofit that runs Sacramento, CA homeless programs pays $3M settlement in fraud suit",
-    publisher: "Sacramento Bee",
-    geography: "California statewide",
-    county: "California",
-    topic: "Contractor oversight · Civil settlement · Homekey",
-    articleType: "reporting",
-    sourceUrl: "https://www.sacbee.com/news/local/article316152763.html",
-    intakeSource: "IFTTT · Google News RSS",
   },
   {
     id: "NA-2026-06-25-026",
@@ -439,21 +410,6 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
       "Video report on a council funding decision; confirm the adopted motion, vote, grant amount, and any application deadline in Antioch meeting records before presenting the outcome as a verified finding.",
   },
   {
-    id: "NA-2026-07-22-032",
-    publishedAt: "2026-07-22",
-    title: "Over 3 years, homeless nonprofit paid more than $1.7 million to companies owned by its chief executive",
-    publisher: "Los Angeles Times",
-    geography: "Los Angeles County · California contractor-oversight relevance",
-    county: "California",
-    topic: "Contractor oversight · Related-party transactions · Public funds",
-    articleType: "reporting",
-    sourceUrl:
-      "https://www.latimes.com/california/story/2026-07-22/over-3-years-homeless-nonprofit-paid-more-than-1-7-million-to-companies-owned-by-its-chief-executive",
-    intakeSource: "IFTTT · Google News RSS",
-    editorNote:
-      "Investigative reporting based on tax filings and internal records. The nonprofit disputed that the related-party food contracts harmed the organization; Los Angeles County required a formal conflict disclosure and repayment for separate unapproved work. Retained for contractor-governance comparison, not as evidence about Bay Area provider conduct.",
-  },
-  {
     id: "NA-2026-07-07-033",
     publishedAt: "2026-07-07",
     title: "California can move the needle on homelessness — if local governments deliver",
@@ -470,21 +426,6 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   },
 
   // ---------- REVIEWED FROM AUGUST 2026 IFTTT DIGESTS ----------
-  {
-    id: "NA-2026-08-31-034",
-    publishedAt: "2026-08-31",
-    title: "San Francisco overhauls how it contracts for homelessness services",
-    publisher: "Axios San Francisco",
-    geography: "San Francisco",
-    county: "San Francisco",
-    topic: "Contract reprocurement · Outcomes-based contracting · Provider accountability",
-    articleType: "reporting",
-    sourceUrl:
-      "https://www.axios.com/local/san-francisco/2026/08/31/sf-homeless-services-funding-nonprofits-overhaul",
-    intakeSource: "IFTTT · Google News RSS",
-    editorNote:
-      "Reports the launch of a full HSH contract reprocurement through May 2029. Outcomes-based contracting is an announced policy direction, not evidence that outcomes have improved.",
-  },
   {
     id: "NA-2026-08-24-035",
     publishedAt: "2026-08-24",

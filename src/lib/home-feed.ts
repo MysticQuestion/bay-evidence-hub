@@ -22,6 +22,66 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-07-brisbane-housing-compliance",
+    kind: "News",
+    publishedAt: "2026-09-07",
+    title: "Brisbane faces state penalties after Baylands housing-zoning delays",
+    publisher: "San Francisco Chronicle",
+    geography: "Brisbane · San Mateo County",
+    summary:
+      "Brisbane is out of compliance with state housing law after delays adopting zoning for as many as 2,200 homes at the Baylands. The next evidence point is the city’s October vote and any resulting enforcement or builder’s-remedy applications.",
+    url: "https://www.sfchronicle.com/bayarea/article/brisbane-baylands-housing-22403565.php",
+    fallbackImage: "construction",
+  },
+  {
+    id: "home-2026-09-06-sf-contract-reset",
+    kind: "News",
+    publishedAt: "2026-09-06",
+    title: "San Francisco ties homelessness contracts to results as providers brace for cuts",
+    publisher: "Bay City News / Local News Matters",
+    geography: "San Francisco",
+    summary:
+      "San Francisco is recompeting homelessness-service contracts and says future awards will emphasize measurable results. The announcement is a policy direction; solicitation records, awards, service continuity, and published outcomes will show what changes in practice.",
+    url: "https://localnewsmatters.org/2026/09/06/san-francisco-ties-homelessness-contracts-to-results-as-service-providers-worry-about-cuts/",
+    fallbackImage: "records",
+  },
+  {
+    id: "home-2026-09-05-oakland-contract-case",
+    kind: "Legal development",
+    publishedAt: "2026-09-05",
+    title: "New court filing adds detail to Oakland’s federal public-contracting case",
+    publisher: "San Francisco Chronicle",
+    geography: "Oakland · Alameda County",
+    summary:
+      "Newly released recordings cited in a federal filing concern alleged pressure tied to modular-housing contracts. These remain allegations, not findings; all defendants have pleaded not guilty.",
+    url: "https://www.sfchronicle.com/eastbay/article/sheng-thao-phone-call-yacht-andy-duong-22418140.php",
+    fallbackImage: "records",
+  },
+  {
+    id: "home-2026-09-04-marin-pit",
+    kind: "Data",
+    publishedAt: "2026-09-04",
+    title: "Marin’s homelessness estimate rises slightly as chronic homelessness doubles",
+    publisher: "Bay City News / Local News Matters",
+    geography: "Marin County",
+    summary:
+      "Marin’s 2026 Point-in-Time count reports a small overall increase and a doubling in chronic homelessness, while veteran, youth, and family homelessness declined. The count is a one-night estimate and should be read with its method and HMIS trend data.",
+    url: "https://localnewsmatters.org/2026/09/04/marin-county-homelessness-2026/",
+    fallbackImage: "region",
+  },
+  {
+    id: "home-2026-09-02-tiny-houses",
+    kind: "News",
+    publishedAt: "2026-09-02",
+    title: "Bay Area designers examine tiny houses as interim exits from the street",
+    publisher: "Bay City News / Local News Matters",
+    geography: "Bay Area",
+    summary:
+      "A regional look at privacy, safety, sanitation, and community design in tiny-house programs. The open question is whether interim placements lead to permanent housing and how consistently programs publish those outcomes.",
+    url: "https://localnewsmatters.org/2026/09/02/a-door-that-locks-a-place-to-sleep-designing-tiny-houses-as-a-path-out-of-homelessness/",
+    fallbackImage: "housing",
+  },
+  {
     id: "home-2026-08-13-ebaldc-property-management-transition",
     kind: "News",
     publishedAt: "2026-08-13",
@@ -32,66 +92,6 @@ export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
       "Chronicle reporting based on a California layoff notice says East Bay Asian Local Development Corp. plans to transition property-management functions to WinnResidential, affecting 81 roles across 24 properties. Included as an operational-governance development; staffing continuity and resident impact require follow-up.",
     url: "https://www.sfchronicle.com/bayarea/article/layoffs-oakland-housing-nonprofit-22387695.php",
     fallbackImage: "housing",
-  },
-  {
-    id: "home-2026-07-23-contra-costa-homekey-plus",
-    kind: "News",
-    publishedAt: "2026-07-23",
-    title: "California awards $28.8 million in Homekey+ funding to Contra Costa supportive housing",
-    publisher: "Governor of California",
-    geography: "Contra Costa County",
-    summary:
-      "A primary state award announcement identifies $28.8 million for Choice in Aging, an 82-unit senior development with 62 Homekey+ units, including 30 reserved for veterans. This is a financing milestone, not evidence of completed or occupied housing.",
-    url: "https://www.gov.ca.gov/2026/07/23/governor-newsom-delivers-109-6-million-in-voter-approved-prop-1-funding-for-278-supportive-homes-including-housing-for-veterans/",
-    fallbackImage: "construction",
-  },
-  {
-    id: "home-2026-08-11-la-count-method",
-    kind: "Data",
-    publishedAt: "2026-08-11",
-    title: "An accounting glitch caused nearly half of L.A.’s increase in the homeless count",
-    publisher: "Los Angeles Times",
-    geography: "California · methodology",
-    summary:
-      "A reporting-based examination of how inconsistent treatment of long-used shelter beds distorted year-over-year change. Included for its implications for count comparability, not as a Bay Evidence core-county population estimate.",
-    url: "https://www.latimes.com/california/story/2026-08-11/accounting-glitch-caused-nearly-half-of-l-a-s-increase-in-homeless-count",
-    fallbackImage: "city",
-  },
-  {
-    id: "home-2026-07-20-berkeley-class",
-    kind: "Legal development",
-    publishedAt: "2026-07-20",
-    title: "Court certifies a class of unhoused people with disabilities in Berkeley sweep litigation",
-    publisher: "Disability Rights Advocates",
-    geography: "Berkeley · Alameda County",
-    summary:
-      "A federal class-certification development concerning disability accommodation, property seizure, and vehicle-movement rules. The court order remains the controlling primary record.",
-    url: "https://dralegal.org/press/berkeley-encampment-sweeps-class-certification/",
-    fallbackImage: "records",
-  },
-  {
-    id: "home-2026-07-13-wood-street",
-    kind: "News",
-    publishedAt: "2026-07-13",
-    title: "In ‘Wood Street,’ encampment residents fight to remain",
-    publisher: "KQED",
-    geography: "West Oakland · Alameda County",
-    summary:
-      "Documentary reporting centered on residents’ experience of the Wood Street clearance, temporary shelter displacement, and the distance between nominal and deeply affordable housing.",
-    url: "https://www.kqed.org/arts/13991605/wood-street-oakland-documentary-caron-creighton",
-    fallbackImage: "housing",
-  },
-  {
-    id: "home-2026-07-13-ab179",
-    kind: "News",
-    publishedAt: "2026-07-13",
-    title: "Newsom signs housing legislation changing where California directs development financing",
-    publisher: "ABC7 Bay Area",
-    geography: "California · core-county implications",
-    summary:
-      "Reporting on AB 179 and changes intended to accelerate housing production. Statutory text, financing guidance, and project delivery will determine practical effect.",
-    url: "https://abc7news.com/post/california-governor-gavin-newsom-signs-affordable-housing-bill-changing-where-state-directs-financing-build-developments/19501847/",
-    fallbackImage: "construction",
   },
   {
     id: "home-2026-pit-demographic-divergence",

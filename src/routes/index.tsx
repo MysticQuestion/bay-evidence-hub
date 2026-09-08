@@ -7,6 +7,8 @@ import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { EditorialImage } from "@/components/editorial-image";
 import { HomeResearchCarousel } from "@/components/home-research-carousel";
+import { BreakingDevelopments } from "@/components/breaking-developments";
+import { HOME_RESEARCH_AND_REPORTING } from "@/lib/home-feed";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -54,7 +56,10 @@ const DESK_LINKS = [
 ] as const;
 
 function HomePage() {
-  const latest = PUBLIC_CORPUS_RECORDS
+  const latestNews = HOME_RESEARCH_AND_REPORTING
+    .filter((item) => item.kind !== "Research report")
+    .slice(0, 3);
+  const latestCorpus = PUBLIC_CORPUS_RECORDS
     .filter((record) => record.year === 2026)
     .sort((a, b) => b.legacyId - a.legacyId)
     .slice(0, 6);
@@ -101,10 +106,10 @@ function HomePage() {
             <div className="stone-category-label">From other newsrooms</div>
             <p className="mt-2 text-xs leading-relaxed text-muted-foreground">Curated for research value. These items are not Bay Evidence reporting.</p>
             <div className="mt-3">
-              {latest.slice(0, 3).map((record) => (
-                <article key={record.legacyId} className="stone-mini-story">
+              {latestNews.map((record) => (
+                <article key={record.id} className="stone-mini-story">
                   <div className="font-mono text-[9px] font-semibold uppercase tracking-[.14em] text-[var(--stone-olive-dark)]">External reporting</div>
-                  <div className="stone-dateline mt-1">{record.publisher} · {record.year} · {record.jurisdiction}</div>
+                  <div className="stone-dateline mt-1">{record.publisher} · {record.publishedAt} · {record.geography}</div>
                   <a href={record.url} target="_blank" rel="noopener noreferrer" className="mt-2 block font-serif text-lg leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">
                     {record.title} ↗
                   </a>
@@ -166,6 +171,8 @@ function HomePage() {
           <Metric label="Published reports" value="02" note="original long-form research" />
         </div>
       </section>
+
+      <BreakingDevelopments />
 
       <HomeResearchCarousel />
 
@@ -262,7 +269,7 @@ function HomePage() {
           </div>
 
           <div className="mt-7">
-            {latest.map((record) => (
+            {latestCorpus.map((record) => (
               <article key={record.legacyId} className="stone-record-row">
                 <div className="font-mono text-xs text-[var(--stone-olive-dark)]">{record.year}</div>
                 <a href={record.url} target="_blank" rel="noopener noreferrer" className="font-serif text-xl leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">{record.title} ↗</a>
