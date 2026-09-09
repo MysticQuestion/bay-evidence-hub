@@ -119,9 +119,95 @@ body:has(nav[aria-label="CTI section navigation"]) .text-brick {
   text-shadow: 0 0 20px oklch(0.7 0.15 250 / 0.12);
 }
 
+/* Official CTI identity. The full logo leads the primary CTI landing page;
+   the compact mark carries through guide, resource, OSINT, and project shells. */
+body:has(nav[aria-label="CTI section navigation"]) header > div::before {
+  content: "";
+  display: block;
+  width: clamp(8.5rem, 16vw, 12rem);
+  aspect-ratio: 880 / 360;
+  margin-bottom: 1.25rem;
+  border: 1px solid oklch(0.8 0.025 248 / 0.22);
+  background:
+    oklch(0.965 0.012 245)
+    url('/cti/cti-mark.svg') center / calc(100% - 1.1rem) auto no-repeat;
+  box-shadow:
+    0 14px 34px -24px oklch(0.7 0.13 250 / 0.5),
+    inset 0 0 0 1px oklch(1 0 0 / 0.35);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) header:has(h1) > div::before {
+  width: clamp(12rem, 23vw, 18rem);
+  aspect-ratio: 1200 / 760;
+  margin-bottom: 1.5rem;
+  background:
+    oklch(0.975 0.008 245)
+    url('/cti/cti-logo.svg') center / calc(100% - 1.4rem) auto no-repeat;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) main > section:first-child {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) main > section:first-child::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: clamp(-4rem, -2vw, -1rem);
+  bottom: -2.5rem;
+  width: clamp(15rem, 34vw, 32rem);
+  aspect-ratio: 880 / 360;
+  background: url('/cti/cti-mark.svg') center / contain no-repeat;
+  filter: brightness(0) invert(1);
+  opacity: 0.035;
+  pointer-events: none;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) footer > div::before {
+  content: "";
+  display: block;
+  width: clamp(6.5rem, 10vw, 8.5rem);
+  aspect-ratio: 880 / 360;
+  flex: 0 0 auto;
+  border: 1px solid oklch(0.76 0.03 248 / 0.2);
+  background:
+    oklch(0.965 0.012 245)
+    url('/cti/cti-mark.svg') center / calc(100% - .8rem) auto no-repeat;
+}
+
+@media (max-width: 640px) {
+  body:has(nav[aria-label="CTI section navigation"]) header > div::before {
+    width: 9.5rem;
+    margin-bottom: 1rem;
+  }
+
+  body:has(nav[aria-label="CTI section navigation"]) header:has(h1) > div::before {
+    width: 12.5rem;
+  }
+
+  body:has(nav[aria-label="CTI section navigation"]) main > section:first-child::after {
+    right: -7rem;
+    opacity: 0.025;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body:has(nav[aria-label="CTI section navigation"]) a,
+  body:has(nav[aria-label="CTI section navigation"]) button,
+  body:has(nav[aria-label="CTI section navigation"]) summary {
+    transition: none;
+  }
+}
+
 @media (prefers-contrast: more) {
   body:has(nav[aria-label="CTI section navigation"]) {
     --rule: oklch(0.62 0.025 250);
     --muted-foreground: oklch(0.82 0.018 250);
+  }
+
+  body:has(nav[aria-label="CTI section navigation"]) main > section:first-child::after {
+    display: none;
   }
 }
