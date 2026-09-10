@@ -21,7 +21,7 @@ const PUBLICATION_SCHEMA = {
   "@type": "NewsMediaOrganization",
   name: "Bay Evidence",
   url: "https://bayevidence.com",
-  logo: "https://bayevidence.com/og-bay-evidence.svg",
+  logo: "https://bayevidence.com/brand/bay-evidence-mark.webp",
   founder: { "@type": "Person", name: "Eric-Michael Wilson II" },
   contactPoint: {
     "@type": "ContactPoint",
@@ -171,6 +171,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: ctiNoirCss },
       { rel: "stylesheet", href: trustHardeningCss },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/brand/bay-evidence-mark.webp", type: "image/webp", sizes: "320x320" },
+      { rel: "apple-touch-icon", href: "/brand/bay-evidence-mark.webp", sizes: "320x320" },
       { rel: "manifest", href: "/site.webmanifest" },
       {
         rel: "alternate",

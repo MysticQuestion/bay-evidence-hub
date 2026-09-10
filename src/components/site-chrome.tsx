@@ -52,6 +52,13 @@ export function SiteHeader() {
       <header className={`prime-header ${tight ? "is-tight" : ""}`}>
         <div className="prime-masthead mx-auto max-w-7xl px-6">
           <Link to="/" aria-label="Bay Evidence home" className="prime-wordmark">
+            <img
+              src="/brand/bay-evidence-mark.webp"
+              alt=""
+              width={320}
+              height={320}
+              fetchPriority="high"
+            />
             <strong>
               <i aria-hidden="true" />
               Bay Evidence
@@ -98,6 +105,14 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-6 py-12 text-sm">
         <div className="grid gap-10 md:grid-cols-[1.1fr_.8fr_.8fr_.8fr]">
           <div>
+            <img
+              src="/brand/bay-evidence-mark.webp"
+              alt="Bay Evidence emblem"
+              width={320}
+              height={320}
+              loading="lazy"
+              className="prime-footer-mark"
+            />
             <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
               Independent investigative research, public records, data, and accountability reporting

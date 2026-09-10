@@ -30,10 +30,14 @@ export function EditorialImage({
         <img
           src={image.src}
           alt={image.alt}
-          className={`${RATIO_CLASSES[ratio]} w-full object-cover contrast-[1.08] saturate-[0.82] brightness-[0.72]`}
+          width={image.width}
+          height={image.height}
+          sizes={image.sizes ?? "(min-width: 1280px) 1152px, (min-width: 768px) calc(100vw - 3rem), calc(100vw - 3rem)"}
+          className={`${RATIO_CLASSES[ratio]} w-full object-cover contrast-[1.03] saturate-[0.96]`}
           style={{ objectPosition: image.position ?? "center" }}
           loading={eager ? "eager" : "lazy"}
           fetchPriority={eager ? "high" : "auto"}
+          decoding="async"
         />
       </div>
       <figcaption className="mt-2 flex flex-wrap justify-between gap-x-4 gap-y-1 text-xs leading-relaxed text-muted-foreground">

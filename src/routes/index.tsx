@@ -82,16 +82,7 @@ function HomePage() {
               </p>
             </div>
 
-            <figure className="mt-8 border-t border-border pt-4">
-              <img
-                src={EDITORIAL_IMAGES.region.src}
-                alt={EDITORIAL_IMAGES.region.alt}
-                className="aspect-[16/7] w-full object-cover grayscale-[12%] contrast-[0.96] saturate-[0.86]"
-                style={{ objectPosition: EDITORIAL_IMAGES.region.position ?? "center" }}
-                fetchPriority="high"
-              />
-              <figcaption className="mt-2 font-serif text-xs italic leading-relaxed text-muted-foreground">{EDITORIAL_IMAGES.region.caption}</figcaption>
-            </figure>
+            <EditorialImage image={EDITORIAL_IMAGES.region} ratio="wide" eager className="mt-8 border-t border-border pt-4" />
 
             <div className="mt-8">
               <div className="font-mono text-[10px] uppercase tracking-[.14em] text-muted-foreground">Research · Original · Updated August 18, 2026</div>
