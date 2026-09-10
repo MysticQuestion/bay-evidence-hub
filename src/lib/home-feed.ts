@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-10-oakland-homelessness-rfq",
+    kind: "News",
+    publishedAt: "2026-09-10",
+    title: "Oakland opens qualification process for 2026–28 homelessness-service providers",
+    publisher: "City of Oakland",
+    geography: "Oakland · Alameda County",
+    summary:
+      "A new city RFQ creates a qualified-provider pool across nine homelessness-service categories. Qualification only establishes eligibility for later contracting opportunities as funding becomes available; it does not award funds or demonstrate program results.",
+    url: "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+    fallbackImage: "records",
+  },
+  {
     id: "home-2026-09-07-brisbane-housing-compliance",
     kind: "News",
     publishedAt: "2026-09-07",

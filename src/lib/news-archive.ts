@@ -27,6 +27,21 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-10-049",
+    publishedAt: "2026-09-10",
+    title: "Request for Qualifications for Homelessness Services 2026–2028",
+    publisher: "City of Oakland",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Homelessness contracts · Provider qualification · Procurement",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary procurement notice. Qualification creates eligibility for later opportunities as funding becomes available; it is not a contract award or evidence of service outcomes. Questions are due September 18 and submissions October 13, 2026.",
+  },
+  {
     id: "NA-2026-09-07-048",
     publishedAt: "2026-09-07",
     title: "This S.F. suburb lost control of its housing. What happens now?",
