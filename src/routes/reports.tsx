@@ -10,7 +10,7 @@ export const Route = createFileRoute("/reports")({
       {
         name: "description",
         content:
-          "Evidence Briefs and Follow the Money Briefs published by the Citizens Transparency Institute and Saga Solutions Research through Bay Evidence.",
+          "Published Bay Evidence and Citizens Transparency Institute research, with scope, methods, sources, and available formats disclosed for each work.",
       },
     ],
   }),
@@ -57,7 +57,7 @@ const REPORTS = [
     subtitle:
       "Immigration Enforcement, Civil Liberties, and Human Rights in the United States, 2025–2026",
     description:
-      "A source-reviewed CTI analysis of immigration enforcement, detention, surveillance, use of force, political monitoring, private contracting, third-country removal, and the practical timing of constitutional remedies.",
+      "A CTI documented-claims analysis of immigration enforcement, detention, surveillance, use of force, political monitoring, private contracting, third-country removal, and the practical timing of constitutional remedies.",
     route: "/reports/administrative-exception-constitutional-erosion",
     pdf: null,
   },
@@ -79,58 +79,13 @@ const SERIES = [
   },
 ] as const;
 
-const PIPELINE = [
-  {
-    number: "P1",
-    title: "The Disappearing Homeless",
-    scope:
-      "Audit California's claimed decline in unsheltered homelessness across the nine Bay Area counties, separating housing placements from shelter expansion, enforcement, geographic displacement, and PIT-method changes.",
-    status: "Priority 1 · Scoping",
-  },
-  {
-    number: "P2",
-    title: "The Geography of Displacement",
-    scope:
-      "Trace encampment closures through 311 records, towing, enforcement, outreach, shelter offers, and where people or encampments reappear.",
-    status: "Priority 2 · Data design",
-  },
-  {
-    number: "P3",
-    title: "Where the Money Went",
-    scope:
-      "Compare major homelessness contracts, amendments, payments, promised deliverables, and durable outcomes across selected Bay Area counties.",
-    status: "Priority 3 · Records collection",
-  },
-  {
-    number: "P4",
-    title: "From Motel to Home",
-    scope:
-      "Evaluate Homekey, Homekey+, and motel conversions by cost per unit, opening delays, service models, occupancy, retention, and post-program affordability.",
-    status: "Priority 4 · Project inventory",
-  },
-  {
-    number: "P5",
-    title: "Hidden Family Homelessness",
-    scope:
-      "Examine vehicles, doubled-up households, school instability, shelter waiting lists, and the shortage of family-sized affordable units.",
-    status: "Priority 5 · Source development",
-  },
-  {
-    number: "P6",
-    title: "Beyond Placement",
-    scope:
-      "Track 30-, 90-, and 180-day housing retention, returns to homelessness, health and mortality indicators, benefit continuity, and housing quality after placement.",
-    status: "Priority 6 · Methodology",
-  },
-] as const;
-
 function ReportsArchivePage() {
   return (
     <>
       <PageHeader
         eyebrow="Citizens Transparency Institute · Saga Solutions Research"
         title="Research Reports"
-        lede="Two equal series: Evidence Briefs (what the record shows) and Follow the Money Briefs (where public dollars went and what durable result is documented)."
+        lede="Published research and evidence briefs, with scope, methods, sources, limitations, and available formats stated for each work."
       />
 
       <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
@@ -140,7 +95,7 @@ function ReportsArchivePage() {
           <div className="border-b-2 border-[var(--stone-ink)] pb-3">
             <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Publication system</div>
             <h2 id="series-title" className="mt-2 font-serif text-4xl">
-              Two equal tracks
+              Two recurring research formats
             </h2>
           </div>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
@@ -156,9 +111,7 @@ function ReportsArchivePage() {
             ))}
           </div>
           <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            Both series use the Beyond Visibility template, ship as separate downloadable PDFs, and
-            receive equal placement. See <span className="font-mono text-xs">REPORT_SERIES.md</span>{" "}
-            in the repository for production rules.
+            Each publication should identify its evidentiary status and provide only formats that are actually available. Internal production plans remain in the repository rather than on public pages.
           </p>
         </section>
 
@@ -218,62 +171,13 @@ function ReportsArchivePage() {
                     </a>
                   ) : (
                     <span className="border border-border px-4 py-2 text-center text-xs text-muted-foreground">
-                      PDF edition in production
+                      Online edition only
                     </span>
                   )}
                 </div>
               </article>
             ))}
           </div>
-        </section>
-
-        <section aria-labelledby="pipeline-title" className="mt-16">
-          <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
-            <div>
-              <div className="small-caps text-xs text-[var(--stone-olive-dark)]">In development</div>
-              <h2 id="pipeline-title" className="mt-2 font-serif text-4xl">
-                Research pipeline
-              </h2>
-            </div>
-            <div className="max-w-md font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-              Proposed and in-development investigations. Not yet published findings.
-            </div>
-          </div>
-
-          <p className="mt-6 max-w-3xl font-serif text-base italic leading-relaxed text-muted-foreground">
-            These priorities describe the questions Bay Evidence is preparing to investigate next. Scope,
-            data design, and methodology are being assembled ahead of publication. Nothing on this list
-            should be cited as a Bay Evidence finding.
-          </p>
-
-          <ol className="mt-8 divide-y divide-[var(--stone-rule)] border-y-2 border-[var(--stone-ink)]">
-            {PIPELINE.map((item) => (
-              <li
-                key={item.number}
-                className="grid gap-4 py-7 md:grid-cols-[5rem_1fr_14rem] md:items-start"
-              >
-                <div>
-                  <div className="font-serif text-3xl leading-none text-[var(--stone-olive-dark)]">
-                    {item.number}
-                  </div>
-                  <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                    Pipeline
-                  </div>
-                </div>
-                <div>
-                  <h3 className="font-serif text-2xl leading-tight">{item.title}</h3>
-                  <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/80">
-                    {item.scope}
-                  </p>
-                </div>
-                <div className="md:text-right">
-                  <span className="inline-block border border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-[var(--stone-ink)]">
-                    {item.status}
-                  </span>
-                </div>
-              </li>
-            ))}
-          </ol>
         </section>
 
         <section className="mt-14 grid gap-5 border-t border-border pt-8 md:grid-cols-2 lg:grid-cols-4">

@@ -12,10 +12,10 @@ export interface EditorialImageAsset {
 }
 
 const supplied = (file: string) => `/images/bay-evidence/${file}`;
-const suppliedCredit = "Bay Evidence documentary photograph";
-const suppliedLicense = "Publisher-supplied image";
-const archiveCredit = "Bay Evidence image archive";
-const archiveLicense = "Publisher-supplied image";
+const suppliedCredit = "Bay Evidence";
+const suppliedLicense = "Original documentary photograph";
+const archiveCredit = "Bay Evidence";
+const archiveLicense = "Original documentary photograph";
 
 export const EDITORIAL_IMAGES = {
   region: {
@@ -29,19 +29,19 @@ export const EDITORIAL_IMAGES = {
     height: 1030,
   },
   bay: {
-    src: supplied("bay-bridge-day.webp"),
-    alt: "San Francisco–Oakland Bay Bridge crossing the Bay under a bright daytime sky",
+    src: supplied("bay-bridge-night.jpg"),
+    alt: "Bay Bridge illuminated against the night sky",
     caption: "Housing pressure and displacement cross city and county lines.",
     credit: suppliedCredit,
     license: suppliedLicense,
     position: "center",
-    width: 1536,
-    height: 866,
+    width: 1025,
+    height: 1536,
   },
   housing: {
     src: supplied("west-oakland-sunset-dog.webp"),
     alt: "Dog beside packed belongings on a city sidewalk at sunset",
-    caption: "Housing instability is lived at street level; evidence should preserve human context without reducing people to a count.",
+    caption: "Documentary photography grounds Bay Evidence reporting in the places its records describe.",
     credit: suppliedCredit,
     license: suppliedLicense,
     position: "center 58%",

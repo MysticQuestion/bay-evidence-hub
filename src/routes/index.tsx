@@ -75,20 +75,20 @@ function HomePage() {
         <div className="stone-editorial-grid">
           <article className="stone-feature-lead">
             <div>
-              <div className="stone-section-kicker">Bay Evidence original research</div>
-              <h1 className="stone-headline mt-5">Beyond Visibility: what falling street counts can—and cannot—tell us about homelessness.</h1>
+              <div className="stone-section-kicker">Oakland · Public procurement</div>
+              <h1 className="stone-headline mt-5">Oakland opens its 2026–28 qualification pool for homelessness-service providers.</h1>
               <p className="stone-subhead mt-6 max-w-3xl">
-                San Francisco can reduce visible unsheltered homelessness faster than it reduces homelessness itself. The analytical problem is separating measurement change, shelter movement, geographic movement, and durable housing outcomes.
+                The city’s new solicitation covers nine service categories. Qualification establishes eligibility for possible later contracts; it does not award funding or demonstrate program results.
               </p>
             </div>
 
             <EditorialImage image={EDITORIAL_IMAGES.region} ratio="wide" eager className="mt-8 border-t border-border pt-4" />
 
             <div className="mt-8">
-              <div className="font-mono text-[10px] uppercase tracking-[.14em] text-muted-foreground">Research · Original · Updated August 18, 2026</div>
+              <div className="font-mono text-[10px] uppercase tracking-[.14em] text-muted-foreground">Primary record · Published September 10, 2026</div>
               <div className="mt-5 flex flex-wrap gap-3">
-                <Link to="/reports/2026-pit-demographic-divergence" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Read Beyond Visibility</Link>
-                <Link to="/reports" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">All original reports</Link>
+                <a href="https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028" target="_blank" rel="noopener noreferrer" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Read the city procurement notice ↗</a>
+                <Link to="/changes" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">See what changed</Link>
               </div>
             </div>
           </article>
@@ -99,7 +99,7 @@ function HomePage() {
             <div className="mt-3">
               {latestNews.map((record) => (
                 <article key={record.id} className="stone-mini-story">
-                  <div className="font-mono text-[9px] font-semibold uppercase tracking-[.14em] text-[var(--stone-olive-dark)]">External reporting</div>
+                  <div className="font-mono text-[9px] font-semibold uppercase tracking-[.14em] text-[var(--stone-olive-dark)]">{record.publisher === "City of Oakland" ? "Primary record" : "External reporting"}</div>
                   <div className="stone-dateline mt-1">{record.publisher} · {record.publishedAt} · {record.geography}</div>
                   <a href={record.url} target="_blank" rel="noopener noreferrer" className="mt-2 block font-serif text-lg leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">
                     {record.title} ↗
@@ -159,7 +159,7 @@ function HomePage() {
           <Metric label="Evidence records" value={String(PUBLIC_CORPUS_RECORD_COUNT)} note="research, records, data, and reporting" />
           <Metric label="Launch geography" value="03" note="county coverage depth varies; see Places" />
           <Metric label="Period covered" value="2016–26" note="historical and current evidence" />
-          <Metric label="Published reports" value="02" note="original long-form research" />
+          <Metric label="Report archive" value="03" note="two Bay Evidence reports and one CTI analysis" />
         </div>
       </section>
 

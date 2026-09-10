@@ -313,19 +313,6 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     editorNote: "Distinct critical review of the documentary, not a duplicate of the existing Oaklandside archive entry.",
   },
   {
-    id: "NA-2026-07-10-023",
-    publishedAt: "2026-07-10",
-    title: "How two California cities are reducing street homelessness",
-    publisher: "The Washington Post / City Journal",
-    geography: "San Francisco · San José",
-    county: "Regional",
-    topic: "PIT decline interpretation · Enforcement · Recovery policy",
-    articleType: "commentary",
-    sourceUrl: "https://www.washingtonpost.com/ripple/2026/07/07/san-francisco-san-jose-homeless-encampments/",
-    intakeSource: "IFTTT · Google News RSS",
-    editorNote: "Commentary arguing a causal interpretation; listed for debate tracking, not treated as a verified Bay Evidence finding.",
-  },
-  {
     id: "NA-2026-07-01-024",
     publishedAt: "2026-07-01",
     title: "California Debuts the California Housing and Homelessness Agency (CHHA)",
@@ -364,21 +351,6 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     editorNote: "Related to existing Top Development No. 24; archive as source coverage without creating a duplicate development.",
   },
   // ---------- REVIEWED FROM JULY 29–AUGUST 1 IFTTT DIGESTS ----------
-  {
-    id: "NA-2026-07-05-028",
-    publishedAt: "2026-07-05",
-    title: "Supreme Court ruling allows San Jose to penalize homeless people",
-    publisher: "San José Spotlight",
-    geography: "San José · Santa Clara County",
-    county: "Santa Clara",
-    topic: "Encampment enforcement · Grants Pass · Shelter capacity",
-    articleType: "reporting",
-    sourceUrl:
-      "https://sanjosespotlight.com/supreme-court-ruling-allows-san-jose-to-penalize-homeless-people/",
-    intakeSource: "IFTTT · Google News RSS",
-    editorNote:
-      "Reported policy review following City of Grants Pass v. Johnson; the Supreme Court decision permits enforcement of generally applicable public-camping laws but does not itself validate every local practice described.",
-  },
   {
     id: "NA-2026-07-06-029",
     publishedAt: "2026-07-06",
