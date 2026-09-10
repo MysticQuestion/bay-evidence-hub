@@ -7,9 +7,9 @@ Updated September 10, 2026.
 - `public/brand/bay-evidence-mark.webp` — current standalone Bay Evidence emblem; used with accessible “Bay Evidence” text.
 - `public/brand/bay-evidence-logo-full.webp` — retired from visible site chrome. The standalone emblem supersedes this treatment.
 
-## Publisher-supplied documentary photographs
+## Bay Evidence original documentary photographs
 
-The following repository files are compressed derivatives supplied for Bay Evidence publication use. No photographer identity is asserted. Their higher-resolution originals are not present and remain needed:
+The following repository files are Bay Evidence-owned original photographs. Public attribution should read simply **Bay Evidence**. The available files are compressed publication derivatives; higher-resolution originals are not currently present:
 
 - `oakland-night-moon.webp`
 - `oakland-wake-mural.webp`
@@ -17,7 +17,7 @@ The following repository files are compressed derivatives supplied for Bay Evide
 - `west-oakland-night-street.webp`
 - `west-oakland-sunset-dog.webp`
 
-These files have not been upscaled or presented as higher-resolution originals. They should be replaced in place only when the corresponding source files are supplied.
+These files have not been upscaled or presented as higher-resolution originals. Replace them in place only when the corresponding source files are supplied. Captions must describe only visible, documented context and must not imply homelessness or another condition that the image record does not establish.
 
 ## Higher-resolution archive photographs
 
@@ -26,4 +26,4 @@ These files have not been upscaled or presented as higher-resolution originals. 
 - `bay-bridge-night.jpg` — 1025 × 1536
 - `bay-bridge-view-night.jpg` — 1536 × 1030
 
-Use remains contextual; inclusion in the repository does not establish a photographer credit.
+These are also Bay Evidence-owned archive photographs. Public attribution should read **Bay Evidence**.
