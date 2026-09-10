@@ -156,7 +156,7 @@ function ReportPage() {
 
         <section className="mt-14 border-t-2 border-[var(--stone-ink)] pt-8">
           <p className="max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            The full publication PDF includes the complete narrative analysis, doctrinal and evidentiary crosswalk, and expanded source register. The source-reviewed master is maintained as a CTI research record.
+            This online edition is the currently available publication. Its source register distinguishes adjudicated findings, government records, institutional statements, reporting, and allegations; readers should follow the linked record for the status of each claim.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link to="/reports" className="border border-primary px-4 py-2 text-sm font-semibold text-primary hover:bg-primary hover:text-primary-foreground">Back to Research Reports</Link>
