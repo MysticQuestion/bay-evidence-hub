@@ -1,52 +1,55 @@
-# Pre-Launch Audit — Bay Evidence
+# Bay Evidence asset-led visual refresh
 
-## Current status (good news first)
+## Goal
+Refresh brand and editorial imagery using only assets already in the repository, without changing the site’s editorial design or content architecture.
 
-- Already published at `https://bay-evidence-hub.lovable.app`, visibility **public**.
-- **Security scan**: 0 findings (Supabase, connectors, MCP, supply chain).
-- **Dependencies**: 0 high/critical vulnerabilities.
-- **No placeholder content** left in `src/routes/index.tsx`.
-- 46 of 52 routes have per-route `<title>`.
-- Custom favicon present, root `og:image` set, Twitter card configured.
+## Implementation
+1. **Standardize the current emblem**
+   - Treat `public/brand/bay-evidence-mark.webp` as the current standalone Bay Evidence mark.
+   - Replace the obsolete footer full-lockup treatment with the standalone mark while retaining visible, accessible “Bay Evidence” text in both header and footer.
+   - Use an actual image element rather than decorative CSS so the mark has explicit alternative text, stable dimensions, and predictable loading.
+   - Update publication structured data, favicon/app-manifest contexts, and share-image metadata where the square emblem is technically appropriate. Preserve the existing editorial share artwork where it is the stronger social-preview format.
 
-## Blockers / must-fix before public launch
+2. **Rebuild the typed editorial image registry around existing assets**
+   - Add the larger BART and Bay Bridge photographs as distinct, context-specific registry entries.
+   - Preserve the five publisher-supplied documentary photographs with neutral attribution and no invented photographer identity.
+   - Remove duplicate semantic assignments where the same image currently fills unrelated roles.
+   - Improve captions, alt text, focal positions, intrinsic dimensions, and loading hints.
 
-1. **No `public/robots.txt`** — crawlers get a 404 and may deprioritize the site. Add a permissive robots that points at the sitemap.
-2. **No sitemap** — nothing at `/sitemap.xml`. Create a TanStack server route `src/routes/sitemap[.]xml.ts` that enumerates every public page (static routes + dynamic county, program, collection, and report slugs from their loaders).
-3. **6 routes missing any `head()` metadata** — inherit the root title/description, which is bad for share previews and search:
-   - `dashboards.tsx`, `organizations.tsx`, `people.tsx`, `properties.tsx`, `providers.tsx`, `sources.tsx`
-   Add page-specific `title`, `description`, `og:title`, `og:description`.
-4. **Only 2 routes set `og:url`, 0 routes set `canonical`** — social shares and search will attribute deep-linked pages to the homepage. Add `<link rel="canonical">` (leaf routes only) and matching `og:url` to every public route.
+3. **Correct image placement without redesigning routes**
+   - Keep the dog/belongings photograph on housing-crisis reporting where its human context is editorially relevant.
+   - Reserve the moon, industrial street, WAKE UP cabinet, and Union Machine Works photographs for matching place, records, accountability, or land-use contexts.
+   - Use the higher-resolution Bay Bridge and BART photographs for regional, transportation, data, or institutional surfaces where appropriate.
+   - Replace the repeated homepage image usage and refine crops while leaving route structure and copy unchanged.
 
-## Recommended before launch
+4. **Responsive delivery and styling**
+   - Update the shared image component to provide intrinsic sizing, responsive `sizes`, eager loading only for first-viewport imagery, and consistent neutral presentation.
+   - Remove dulling filters that unnecessarily suppress supplied photographs while retaining restrained editorial treatment.
+   - Keep all changes within the existing Civic Editorial Modernism system.
 
-5. **Route descriptions** — most routes with `head()` set only `title`; add a per-route `description` (SEO snippet) and matching `og:description` for share cards.
-6. **Leaf `og:image`** — the root `og:image` currently overrides every share. For hero pages (index, marquee reports like `reports.2026-pit-demographic-divergence`, `reports.california-at-edge-of-the-american-housing-crisis`, county pages), set a leaf-specific `og:image` so social previews match the page.
-7. **JSON-LD** — add `Organization` schema in `__root.tsx` (Citizens Transparency Institute) and `Article` schema on the two published reports for richer Google surfacing.
-8. **Accessibility sweep** — run an a11y pass on the header/footer nav and forms (Contribute, Get Help) for alt text, aria-labels on icon-only controls, focus-visible states, and heading order. No known blockers but not yet audited.
-9. **404 route sanity** — verify the custom `NotFoundComponent` renders for unknown deep links on the published site (occasional regression when `notFoundComponent` isn't set on leaf routes with loaders).
+5. **Asset condition ledger**
+   - Record which compressed documentary derivatives lack recoverable full-resolution originals and should be replaced when source files become available.
+   - Do not upscale, synthesize, or imply improved resolution.
 
-## Nice-to-have (not blocking)
+6. **Verification and release**
+   - Run lint, TypeScript validation, available data/tests, and the production build.
+   - Inspect affected pages at desktop and mobile sizes, including header/footer and representative home, reports, data, documents, counties, and journalism pages.
+   - Publish the verified revision through the project’s normal production workflow. Repository commit state is platform-managed; no manual Git commit command will be run.
 
-10. **SEO scan** — trigger a fresh `seo_chat` scan after fixes to catch anything else.
-11. **Analytics** — no analytics/telemetry snippet detected. Decide whether to add before launch.
-12. **Legal footer** — no Privacy, Terms, or Contact route linked from the footer. Consider adding a lightweight `/privacy` and `/about-contact` given the site publishes research and accepts community submissions.
-13. **Hide "Edit with Lovable" badge** if on a paid plan and you want a clean public presentation.
+## Expected files
+- `src/components/site-chrome.tsx`
+- `src/components/editorial-image.tsx`
+- `src/lib/editorial-images.ts`
+- `src/lib/seo.ts`
+- `src/routes/__root.tsx`
+- `src/routes/index.tsx`
+- `src/trust-hardening.css`
+- `public/site.webmanifest`
+- Existing icon asset files only if a repository-derived app icon is required
+- A concise image-source ledger document
 
-## Technical notes
-
-- Sitemap should read `FileRoutesByTo` implicitly (i.e. list static paths by hand + fetch dynamic slugs from the same sources the `$slug` loaders use: counties, programs, collections, reports).
-- Canonical/`og:url` base: `https://bay-evidence-hub.lovable.app`.
-- Do NOT put canonical in `__root.tsx` (TanStack concatenates `links` — duplicates).
-- Robots: `User-agent: *` / `Allow: /` / `Sitemap: https://bay-evidence-hub.lovable.app/sitemap.xml`.
-
-## Suggested execution order once approved
-
-1. Add `robots.txt` + sitemap server route.
-2. Add `head()` to the 6 missing routes.
-3. Backfill `description`, `og:url`, `canonical` across all public routes.
-4. Leaf `og:image` on hero pages + JSON-LD.
-5. A11y sweep + fixes.
-6. Re-run SEO scan and security scan; then re-publish.
-
-Reply with which items you want in the launch pass — I'd recommend items **1–4 minimum** before flipping the "go public" switch in your head, plus **5** if you want it truly polished.
+## Constraints
+- No new or generated documentary imagery.
+- No redesign and no unrelated editorial changes.
+- No invented photographer credit.
+- Existing compressed photographs remain explicitly identified as derivatives needing originals where applicable.
