@@ -22,6 +22,24 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-10-046",
+    rank: 46,
+    status: "IMPLEMENTATION",
+    title: "Oakland opens a 2026–28 qualification pool for homelessness-service providers",
+    summary:
+      "Oakland has issued a Request for Qualifications covering nine service categories, including shelter operations, rapid rehousing, permanent supportive housing services, outreach, health and hygiene, technical assistance, and housing-facility project management. Qualification makes a provider eligible for later opportunities as funding becomes available; it is not a contract award.",
+    whyItMatters:
+      "The procurement will shape which organizations may compete for future homelessness contracts and what evidence of capacity, equity practice, and performance the city requires at the gateway.",
+    watch:
+      "RFQ addenda, the qualified-provider list, later solicitations and scoring, award values, conflicts disclosures, service continuity, contract measures, housing placements, and retention outcomes.",
+    geography: "Oakland · Alameda County",
+    sourceClass: "Primary city procurement notice · future awards and outcomes not established",
+    publishedAt: "2026-09-10",
+    updatedAt: "2026-09-10T08:52:00-07:00",
+    sourceUrl:
+      "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+  },
+  {
     id: "BE-2026-09-08-045",
     rank: 45,
     status: "WATCH",
