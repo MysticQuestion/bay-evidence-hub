@@ -29,14 +29,14 @@ export const EDITORIAL_IMAGES = {
     height: 1030,
   },
   bay: {
-    src: supplied("bay-bridge-day.webp"),
-    alt: "San Francisco–Oakland Bay Bridge crossing the Bay under a bright daytime sky",
+    src: supplied("bay-bridge-night.jpg"),
+    alt: "Bay Bridge illuminated against the night sky",
     caption: "Housing pressure and displacement cross city and county lines.",
     credit: suppliedCredit,
     license: suppliedLicense,
     position: "center",
-    width: 1536,
-    height: 866,
+    width: 1025,
+    height: 1536,
   },
   housing: {
     src: supplied("west-oakland-sunset-dog.webp"),
