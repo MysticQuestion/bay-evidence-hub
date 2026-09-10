@@ -12,10 +12,10 @@ export interface EditorialImageAsset {
 }
 
 const supplied = (file: string) => `/images/bay-evidence/${file}`;
-const suppliedCredit = "Bay Evidence documentary photograph";
-const suppliedLicense = "Publisher-supplied image";
-const archiveCredit = "Bay Evidence image archive";
-const archiveLicense = "Publisher-supplied image";
+const suppliedCredit = "Bay Evidence";
+const suppliedLicense = "Original documentary photograph";
+const archiveCredit = "Bay Evidence";
+const archiveLicense = "Original documentary photograph";
 
 export const EDITORIAL_IMAGES = {
   region: {
@@ -41,7 +41,7 @@ export const EDITORIAL_IMAGES = {
   housing: {
     src: supplied("west-oakland-sunset-dog.webp"),
     alt: "Dog beside packed belongings on a city sidewalk at sunset",
-    caption: "Housing instability is lived at street level; evidence should preserve human context without reducing people to a count.",
+    caption: "Documentary photography grounds Bay Evidence reporting in the places its records describe.",
     credit: suppliedCredit,
     license: suppliedLicense,
     position: "center 58%",
