@@ -105,6 +105,16 @@ const publicFiles = [
   ...(await filesUnder(path.join(root, "public"))),
 ].filter((file) => /\.(html|js|jsx|ts|tsx|json|md|svg|xml|txt)$/.test(file));
 
+const trustCssSource = (await readFile(path.join(root, "src/trust-hardening.css"), "utf8"))
+  .replace(/\s+/g, "");
+if (
+  !trustCssSource.includes(
+    "htmlbody#lovable-badge{display:none!important;visibility:hidden!important;pointer-events:none!important;opacity:0!important}",
+  )
+) {
+  fail("High-specificity production Lovable badge suppression is missing");
+}
+
 for (const file of publicFiles) {
   const source = await readFile(file, "utf8");
   const relative = path.relative(root, file).split(path.sep).join("/");
@@ -140,5 +150,5 @@ if (failures.length) {
 }
 
 console.log(
-  `Editorial integrity validation passed: ${records.length} structured records, ${registeredPhotos.length} unique public photographs, no visible Lovable branding.`,
+  `Editorial integrity validation passed: ${records.length} structured records, ${registeredPhotos.length} unique public photographs, and hardened Lovable badge suppression.`,
 );
