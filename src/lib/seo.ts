@@ -1,6 +1,5 @@
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { PROGRAMS } from "@/lib/data/program-profiles";
-import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
 
 export const SITE_URL = "https://bayevidence.com";
@@ -25,7 +24,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Bay Evidence",
     description:
       "Independent research, public data, audits, records, and accountability reporting on housing, homelessness, displacement, and public systems across the nine-county Bay Area.",
-    image: EDITORIAL_IMAGES.region.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "daily",
     priority: 1,
   },
@@ -90,7 +89,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Bay Area Counties · Bay Evidence",
     description:
       "County evidence rooms for Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, and Sonoma.",
-    image: EDITORIAL_IMAGES.bay.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "weekly",
     priority: 0.9,
   },
@@ -107,7 +106,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Data Observatory · Bay Evidence",
     description:
       "Bay Area housing and homelessness indicators, comparisons, maps, downloads, data-quality notes, and public-system measures.",
-    image: EDITORIAL_IMAGES.city.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "weekly",
     priority: 0.9,
   },
@@ -164,7 +163,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Primary Documents · Bay Evidence",
     description:
       "Audits, contracts, count reports, court decisions, agency records, plans, and other primary documents relevant to Bay Area housing systems.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "weekly",
     priority: 0.9,
   },
@@ -181,7 +180,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Follow the Money · Bay Evidence",
     description:
       "Trace public appropriations, contracts, providers, program capacity, reported outcomes, audits, and accountability gaps.",
-    image: EDITORIAL_IMAGES.civic.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "weekly",
     priority: 0.9,
   },
@@ -206,7 +205,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Housing Gap · Bay Evidence",
     description:
       "Housing need, affordability, production, preservation, rent burden, and the structural gap between incomes and Bay Area housing costs.",
-    image: EDITORIAL_IMAGES.construction.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.8,
   },
@@ -231,7 +230,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Evidence Library · Bay Evidence",
     description:
       "Search verified research, public records, audits, datasets, journalism, and multimedia evidence across the nine-county Bay Area.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "daily",
     priority: 0.9,
   },
@@ -296,7 +295,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Demographic Divergence in the 2026 PIT Counts · Bay Evidence",
     description:
       "An analysis of San Francisco's reported decline in unsheltered homelessness and tents alongside a 15 percent increase in family homelessness.",
-    image: EDITORIAL_IMAGES.street.src,
+    image: DEFAULT_OG_IMAGE,
     type: "article",
     changefreq: "monthly",
     priority: 0.9,
@@ -307,7 +306,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "California at the Edge of the American Housing Crisis · Bay Evidence",
     description:
       "A research report on California's housing affordability emergency, homelessness, displacement, institutional systems, and policy choices.",
-    image: EDITORIAL_IMAGES.housing.src,
+    image: DEFAULT_OG_IMAGE,
     type: "article",
     changefreq: "monthly",
     priority: 0.9,
@@ -334,7 +333,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Citizens Transparency Institute · Bay Evidence",
     description:
       "A practical civic intelligence center for public records, OSINT, government data, credit reports, background files, courts, companies, property, money, and accountability.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.9,
   },
@@ -343,7 +342,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "CTI Projects · Citizens Transparency Institute",
     description:
       "The institutional register for Bay Evidence, the Open Records Workbench, Citizen Data Audit, Verification Lab, Accountability Casebook, and Oakland public-assets research.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.8,
   },
@@ -352,7 +351,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Public Records Request Workbench · CTI",
     description:
       "Build, track, review, and escalate California CPRA, federal FOIA, and other public-records requests.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.8,
   },
@@ -361,7 +360,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Open-Source Verification Method · CTI",
     description:
       "A lawful, reproducible OSINT method for testing public claims, resolving entities, preserving evidence, corroborating findings, and documenting uncertainty.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.8,
   },
@@ -370,7 +369,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Citizen Data Audit · CTI",
     description:
       "Find and dispute credit, tenant, employment, banking, identity, criminal-history, utility, and background-report files held about you.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.8,
   },
@@ -379,7 +378,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Transparency Resource Library · CTI",
     description:
       "Search verified government, public-records, OSINT, court, money, company, credit, identity, and background-report entry points.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.8,
   },
@@ -388,7 +387,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Research Safety, Privacy & Ethics · CTI",
     description:
       "Guidance for lawful access, data minimization, source protection, secure handling, fair publication, corrections, and anti-doxxing.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.8,
   },
@@ -397,7 +396,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Verify an Institution · CTI",
     description:
       "Trace legal identity, authority, public money, contracts, grants, property, influence, litigation, regulation, audits, and responsible officials.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.8,
   },
@@ -406,7 +405,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Open Records Workbench Project · CTI",
     description:
       "The CTI browser-local request builder, tracking method, production audit, and public-records escalation project.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.7,
   },
@@ -415,7 +414,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Citizen Data Audit Project · CTI",
     description:
       "The CTI self-audit project for consumer, screening, identity, income, and government files.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.7,
   },
@@ -424,7 +423,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Open-Source Verification Lab Project · CTI",
     description:
       "The CTI project for reproducible public-source research, provenance, corroboration, contradiction testing, and corrections.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.7,
   },
@@ -433,7 +432,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Accountability Casebook Project · CTI",
     description:
       "A developing public-document architecture connecting claims, appropriations, contracts, vendors, capacity, outcomes, audits, and unknowns.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.7,
   },
@@ -442,7 +441,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Oakland Public Assets & Contracts File · CTI",
     description:
       "A scoping project for Oakland procurement, grants, property transfers, public-private agreements, Coliseum records, and continuing obligations.",
-    image: EDITORIAL_IMAGES.records.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "monthly",
     priority: 0.7,
   },
@@ -459,7 +458,7 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     title: "Encampments and Sweeps · Bay Evidence",
     description:
       "Evidence on encampment closures, enforcement policy, displacement, property loss, health effects, shelter offers, and post-clearance outcomes.",
-    image: EDITORIAL_IMAGES.street.src,
+    image: DEFAULT_OG_IMAGE,
     changefreq: "weekly",
     priority: 0.8,
   },
@@ -507,13 +506,13 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
 
 const STATIC_ROUTE_BY_PATH = new Map(PUBLIC_STATIC_ROUTES.map((route) => [route.path, route]));
 const COUNTY_IMAGES = [
-  EDITORIAL_IMAGES.region.src,
-  EDITORIAL_IMAGES.bay.src,
-  EDITORIAL_IMAGES.city.src,
-  EDITORIAL_IMAGES.civic.src,
-  EDITORIAL_IMAGES.construction.src,
-  EDITORIAL_IMAGES.records.src,
-  EDITORIAL_IMAGES.street.src,
+  DEFAULT_OG_IMAGE,
+  DEFAULT_OG_IMAGE,
+  DEFAULT_OG_IMAGE,
+  DEFAULT_OG_IMAGE,
+  DEFAULT_OG_IMAGE,
+  DEFAULT_OG_IMAGE,
+  DEFAULT_OG_IMAGE,
 ];
 
 export function normalizePublicPath(pathname: string): string {
@@ -559,7 +558,7 @@ export function getSeoForPath(pathname: string): PublicRouteSeo {
         path,
         title: `${program.name} · Bay Evidence`,
         description: program.summary,
-        image: program.image?.url ?? EDITORIAL_IMAGES.civic.src,
+        image: program.image?.url ?? DEFAULT_OG_IMAGE,
         changefreq: "monthly",
         priority: 0.7,
       };
@@ -574,7 +573,7 @@ export function getSeoForPath(pathname: string): PublicRouteSeo {
         path,
         title: `${collection.title} · Bay Evidence`,
         description: collection.description,
-        image: EDITORIAL_IMAGES.records.src,
+        image: DEFAULT_OG_IMAGE,
         changefreq: "monthly",
         priority: 0.7,
       };
