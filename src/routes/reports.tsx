@@ -29,6 +29,7 @@ const REPORTS = [
     number: "01",
     series: "Literature Review",
     date: "July 2026",
+    status: "Published",
     title: "California at the Edge of the American Housing Crisis",
     subtitle:
       "A Literature Review of Poverty, Housing Insecurity, and Homelessness in the United States",
@@ -41,6 +42,7 @@ const REPORTS = [
     number: "02",
     series: "Evidence Brief",
     date: "July 2026",
+    status: "Published with limitations",
     title: "Beyond Visibility",
     subtitle:
       "Reconciling San Francisco's 2026 Point-in-Time Reductions with Longitudinal Housing Retention",
@@ -53,6 +55,7 @@ const REPORTS = [
     number: "03",
     series: "Research Report",
     date: "September 2026",
+    status: "Editorial hold",
     title: "Administrative Exception and Constitutional Erosion",
     subtitle:
       "Immigration Enforcement, Civil Liberties, and Human Rights in the United States, 2025–2026",
@@ -85,7 +88,7 @@ function ReportsArchivePage() {
       <PageHeader
         eyebrow="Citizens Transparency Institute · Saga Solutions Research"
         title="Research Reports"
-        lede="Published research and evidence briefs, with scope, methods, sources, limitations, and available formats stated for each work."
+        lede="Published research and evidence briefs are separated from documents still under editorial review, with status, scope, sources, limitations, and available formats stated for each work."
       />
 
       <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
@@ -120,7 +123,7 @@ function ReportsArchivePage() {
             <div>
               <div className="small-caps text-xs text-[var(--stone-olive-dark)]">2026</div>
               <h2 id="published-reports-title" className="mt-2 font-serif text-4xl">
-                Published reports
+                Report archive
               </h2>
             </div>
             <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
@@ -144,7 +147,7 @@ function ReportsArchivePage() {
                 </div>
                 <div>
                   <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                    {report.date}
+                    {report.date} · {report.status}
                   </div>
                   <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">{report.title}</h3>
                   <p className="mt-2 max-w-3xl font-serif text-lg italic leading-relaxed text-muted-foreground">
@@ -159,7 +162,7 @@ function ReportsArchivePage() {
                     href={report.route}
                     className="border border-primary bg-primary px-4 py-2 text-center text-sm font-semibold text-primary-foreground hover:opacity-90"
                   >
-                    Read report online
+                    {report.status === "Editorial hold" ? "View document under review" : "Read report online"}
                   </a>
                   {report.pdf ? (
                     <a
