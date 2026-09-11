@@ -218,15 +218,16 @@
     "litigation_judicial": [],
     "research_literature": [
       {
-        "id": "RES-EXT-2026-FRONTIERS-HOUSING-HEALTH-CORRECTION",
-        "title": "Correction: Housing and health inequalities: why is housing on the periphery of health and welfare policy?",
-        "publication_date": "2026-09-10",
-        "provenance": "External correction notice; not an independent research source",
-        "evidence_stage": "Correction text unavailable in accessible index; underlying perspective article carries the correction marker",
-        "status": "UNVERIFIED",
+        "id": "RES-EXT-2026-FRONTIERS-HOUSING-HEALTH-1770952",
+        "title": "Housing and health inequalities: why is housing on the periphery of health and welfare policy?",
+        "publication_date": "2026-03-04",
+        "provenance": "External perspective article; the publisher applied a correction dated September 10, 2026",
+        "evidence_stage": "Corrected version is marked on the publisher page; the correction detail was not accessible during this review",
+        "status": "PARTIALLY_VERIFIED",
         "limitations": [
+          "Perspective article rather than a systematic review",
           "Do not count the correction as a separate study",
-          "Do not reuse affected claims until the correction detail is inspected"
+          "Inspect the correction detail before reusing affected claims"
         ],
         "last_verified": "2026-09-11",
         "source_urls": [
@@ -235,7 +236,7 @@
         ],
         "relationships": [
           {
-            "type": "supersedes",
+            "type": "associated_with",
             "target": "CORR-EXT-2026-FRONTIERS-1981580"
           }
         ]
@@ -600,7 +601,7 @@
         "relationships": [
           {
             "type": "supersedes",
-            "target": "RES-EXT-2026-FRONTIERS-HOUSING-HEALTH-CORRECTION"
+            "target": "RES-EXT-2026-FRONTIERS-HOUSING-HEALTH-1770952"
           }
         ]
       }
