@@ -228,7 +228,6 @@ function HomePage() {
           </article>
 
           <aside className="bg-[var(--stone-olive-soft)]">
-            <EditorialImage image={EDITORIAL_IMAGES.bay} ratio="wide" className="mb-6" />
             <div className="stone-category-label">Four major explanations</div>
             <ol className="mt-4 divide-y divide-[var(--stone-rule)] border-y border-[var(--stone-rule)]">
               {[
