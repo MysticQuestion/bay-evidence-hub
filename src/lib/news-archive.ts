@@ -27,6 +27,36 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-10-051",
+    publishedAt: "2026-09-10",
+    title: "Mayor Lurie Unveils Sweeping Package With Immediate Actions to Address San Francisco’s Rent Emergency",
+    publisher: "City and County of San Francisco",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Tenant protections · Eviction prevention · Emergency Housing Vouchers",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary mayoral announcement. Six ordinances are proposed, not enacted. More than $30 million is described across counsel, voucher support, and education; verify legislative files, funding instruments, votes, effective dates, expenditure, households served, and housing-retention outcomes.",
+  },
+  {
+    id: "NA-2026-09-09-050",
+    publishedAt: "2026-09-09",
+    title: "$27 Million in Tax Credits Clears Path for Affordable Housing at Former Coast Guard Site",
+    publisher: "County of Marin",
+    geography: "Point Reyes Station · Marin County",
+    county: "Marin",
+    topic: "Affordable housing finance · LIHTC · Construction pipeline",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary county project announcement. The county says the award will generate approximately $27 million in equity for 54 permanently affordable homes. Verify the TCAC award and financial closing; construction is targeted for 2027 and occupancy for 2028.",
+  },
+  {
     id: "NA-2026-09-10-049",
     publishedAt: "2026-09-10",
     title: "Request for Qualifications for Homelessness Services 2026–2028",

@@ -22,6 +22,42 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-11-048",
+    rank: 48,
+    status: "WATCH",
+    title: "San Francisco proposes six-part tenant package as rents rise",
+    summary:
+      "Mayor Daniel Lurie announced six proposed ordinances and more than $30 million in planned tenant protections. The package includes $3 million for full-scope eviction counsel, legislation to unlock $27 million for approximately 650 households facing expiring federal voucher support, a $1 million rights campaign, higher Ellis Act relocation payments, a 10% annual cap on banked rent increases, and new tenant notices. The announcement does not itself enact the ordinances or establish expenditure or outcomes.",
+    whyItMatters:
+      "The proposals directly address eviction, sudden rent increases, and the risk that extremely low-income households lose rental assistance when federal Emergency Housing Voucher funding expires.",
+    watch:
+      "Board file numbers and operative text, committee hearings, votes, appropriations and funding source, mayoral signature, effective dates, eligibility rules, households actually served, eviction filings, subsidy transitions, displacement, and housing retention.",
+    geography: "San Francisco",
+    sourceClass: "Primary mayoral announcement · proposed legislation and planned investment; enactment and expenditure not established",
+    publishedAt: "2026-09-10",
+    updatedAt: "2026-09-11T08:56:00-07:00",
+    sourceUrl:
+      "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency",
+  },
+  {
+    id: "BE-2026-09-11-047",
+    rank: 47,
+    status: "IMPLEMENTATION",
+    title: "$27 million tax-credit award moves 54-home West Marin project toward construction",
+    summary:
+      "Marin County says Tamalko Homes, a partnership of Eden Housing and the Community Land Trust Association of West Marin, received low-income housing tax credits expected to generate approximately $27 million in project equity. The former Coast Guard site in Point Reyes Station is planned for 54 permanently affordable homes, with construction targeted for January 2027 and occupancy in 2028; no homes have yet been delivered.",
+    whyItMatters:
+      "The award supplies the project's reported final major financing piece and advances the largest affordable-housing development planned in West Marin, including homes intended for low-income households and agricultural workers.",
+    watch:
+      "The controlling TCAC award record, financial closing, final financing stack, permits, construction start and completion, income-restricted unit mix, lease-up, agricultural-worker set-asides, operating performance, and long-term affordability compliance.",
+    geography: "Point Reyes Station · Marin County",
+    sourceClass: "Primary county project announcement · tax-credit award reported; closing, construction, and occupancy pending",
+    publishedAt: "2026-09-09",
+    updatedAt: "2026-09-11T08:56:00-07:00",
+    sourceUrl:
+      "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site",
+  },
+  {
     id: "BE-2026-09-10-046",
     rank: 46,
     status: "IMPLEMENTATION",

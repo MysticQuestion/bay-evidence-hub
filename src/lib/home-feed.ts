@@ -22,6 +22,30 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-10-sf-rent-emergency-package",
+    kind: "News",
+    publishedAt: "2026-09-10",
+    title: "San Francisco proposes tenant protections and voucher backfill",
+    publisher: "City and County of San Francisco",
+    geography: "San Francisco",
+    summary:
+      "The mayor announced six proposed ordinances and more than $30 million in tenant protections, including planned support for approximately 650 households facing expiring federal vouchers. The announcement is not enactment; legislative files, votes, appropriations, and implementation remain to be verified.",
+    url: "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency",
+    fallbackImage: "city",
+  },
+  {
+    id: "home-2026-09-09-west-marin-tamalko-tax-credits",
+    kind: "News",
+    publishedAt: "2026-09-09",
+    title: "Tax-credit award advances 54 permanently affordable homes in West Marin",
+    publisher: "County of Marin",
+    geography: "Point Reyes Station · Marin County",
+    summary:
+      "The county says a low-income housing tax-credit award is expected to generate approximately $27 million in equity for Tamalko Homes. Construction is targeted for January 2027 and occupancy for 2028; the financing milestone is not a completed-home outcome.",
+    url: "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site",
+    fallbackImage: "construction",
+  },
+  {
     id: "home-2026-09-10-oakland-homelessness-rfq",
     kind: "News",
     publishedAt: "2026-09-10",

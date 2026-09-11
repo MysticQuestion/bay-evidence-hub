@@ -1,4 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { EditorialImage } from "@/components/editorial-image";
+import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 
 const PDF_URL = "/reports/beyond-visibility-july-2026.pdf";
 const REPORT_URL = "https://bayevidence.com/reports/2026-pit-demographic-divergence";
@@ -199,6 +201,15 @@ function ReportPage() {
             </aside>
           </div>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 pt-8 md:pt-10">
+        <EditorialImage
+          image={EDITORIAL_IMAGES.housing}
+          ratio="wide"
+          eager
+          className="mx-auto max-w-6xl"
+        />
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-12 md:py-16">

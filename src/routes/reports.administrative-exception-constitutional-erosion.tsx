@@ -8,8 +8,9 @@ export const Route = createFileRoute("/reports/administrative-exception-constitu
       {
         name: "description",
         content:
-          "A Citizens Transparency Institute research report on immigration enforcement, civil liberties, and human rights in the United States, 2025–2026.",
+          "A Citizens Transparency Institute document under editorial review concerning immigration enforcement, civil liberties, and human rights in the United States, 2025–2026.",
       },
+      { name: "robots", content: "noindex, nofollow" },
     ],
   }),
   component: ReportPage,
@@ -78,8 +79,23 @@ function ReportPage() {
         lede="Immigration Enforcement, Civil Liberties, and Human Rights in the United States, 2025–2026"
       />
       <main className="mx-auto max-w-5xl px-6 py-10 md:py-14">
+        <section
+          role="note"
+          aria-label="Editorial status"
+          className="mb-10 border-l-4 border-[var(--stone-brick)] bg-[var(--stone-paper-light)] p-6"
+        >
+          <div className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[var(--stone-brick)]">
+            Editorial hold · not an approved Bay Evidence report
+          </div>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/85">
+            This document remains accessible for review but is excluded from search indexing. Its
+            consequential claims require a claim-level ledger and more controlling court, contract,
+            and agency records; its direct Bay Area relevance also needs to be established before
+            publication approval.
+          </p>
+        </section>
         <div className="grid gap-6 border-y-2 border-[var(--stone-ink)] py-6 md:grid-cols-4">
-          <Meta label="Document class" value="Research Report" />
+          <Meta label="Document class" value="Editorial review draft" />
           <Meta label="Edition" value="September 2026" />
           <Meta label="Version" value="1.0" />
           <Meta label="Author" value="Eric-Michael Wilson II" />

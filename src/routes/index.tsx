@@ -55,6 +55,12 @@ const DESK_LINKS = [
   ["Oakland Video Library", "/oakland-housing-video-library", "Curated reporting, public forums, and community accounts on Oakland housing."],
 ] as const;
 
+const PRIMARY_SOURCE_PUBLISHERS = new Set([
+  "City of Oakland",
+  "City and County of San Francisco",
+  "County of Marin",
+]);
+
 function HomePage() {
   const latestNews = HOME_RESEARCH_AND_REPORTING
     .filter((item) => item.kind !== "Research report")
@@ -99,7 +105,7 @@ function HomePage() {
             <div className="mt-3">
               {latestNews.map((record) => (
                 <article key={record.id} className="stone-mini-story">
-                  <div className="font-mono text-[9px] font-semibold uppercase tracking-[.14em] text-[var(--stone-olive-dark)]">{record.publisher === "City of Oakland" ? "Primary record" : "External reporting"}</div>
+                  <div className="font-mono text-[9px] font-semibold uppercase tracking-[.14em] text-[var(--stone-olive-dark)]">{PRIMARY_SOURCE_PUBLISHERS.has(record.publisher) ? "Primary record" : "External reporting"}</div>
                   <div className="stone-dateline mt-1">{record.publisher} · {record.publishedAt} · {record.geography}</div>
                   <a href={record.url} target="_blank" rel="noopener noreferrer" className="mt-2 block font-serif text-lg leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">
                     {record.title} ↗
@@ -228,7 +234,6 @@ function HomePage() {
           </article>
 
           <aside className="bg-[var(--stone-olive-soft)]">
-            <EditorialImage image={EDITORIAL_IMAGES.bay} ratio="wide" className="mb-6" />
             <div className="stone-category-label">Four major explanations</div>
             <ol className="mt-4 divide-y divide-[var(--stone-rule)] border-y border-[var(--stone-rule)]">
               {[
