@@ -1,0 +1,609 @@
+{
+  "schema_version": "1.0",
+  "coverage_period": "2026-09",
+  "generated_through": "2026-09-11T08:56:00-07:00",
+  "geography_order": [
+    "Bay Area",
+    "California",
+    "United States"
+  ],
+  "verification_vocabulary": [
+    "VERIFIED",
+    "DOCUMENTED_CLAIM",
+    "PARTIALLY_VERIFIED",
+    "DISPUTED",
+    "UNVERIFIED",
+    "OUTDATED",
+    "SUPERSEDED"
+  ],
+  "relationship_vocabulary": [
+    "responds_to",
+    "implements",
+    "funds",
+    "litigates",
+    "evaluates",
+    "supersedes",
+    "contradicts",
+    "corroborates",
+    "follows_from",
+    "associated_with",
+    "affects"
+  ],
+  "publication_note": "Rolling internal evidence package. Inclusion is not publication approval. The prior-month digest is published only after source, arithmetic, chart, bibliography, and editorial review.",
+  "records": {
+    "developments": [
+      {
+        "id": "DEV-SF-2026-09-10-RENT-PACKAGE",
+        "headline": "San Francisco announces six proposed tenant-protection ordinances and more than $30 million in planned investments",
+        "date": "2026-09-10",
+        "geography": [
+          "San Francisco"
+        ],
+        "what_changed": "The mayor moved from general affordability messaging to a named package covering eviction counsel, expiring voucher support, tenant education, Ellis Act payments, nonpayment eviction thresholds, banked rent increases, and annual tenant notices.",
+        "authority": "Mayor of San Francisco with sponsoring supervisors and city departments",
+        "operative_stage": "PROPOSED_LEGISLATION_AND_ANNOUNCED_INVESTMENT",
+        "status": "DOCUMENTED_CLAIM",
+        "why_it_matters": "The package addresses near-term displacement and the risk that extremely low-income households lose rental assistance, but its legal and fiscal effects depend on introduced text, votes, appropriations, implementation, and uptake.",
+        "unresolved": [
+          "Board file numbers and operative text",
+          "Funding sources and appropriation instruments",
+          "Votes, signature, effective dates, eligibility and expenditure",
+          "Eviction and housing-retention outcomes"
+        ],
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-SF-2026-09-10-RENT-PACKAGE"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-SF-2026-09-10-TENANT-PACKAGE"
+          },
+          {
+            "type": "affects",
+            "target": "PROG-SF-2026-EHV-BRIDGE"
+          }
+        ]
+      },
+      {
+        "id": "DEV-MARIN-2026-09-09-TAMALKO-LIHTC",
+        "headline": "Marin announces a tax-credit award for the 54-home Tamalko project",
+        "date": "2026-09-09",
+        "geography": [
+          "Point Reyes Station",
+          "Marin County"
+        ],
+        "what_changed": "The county says the project obtained its final major financing component, moving the former Coast Guard housing redevelopment toward a January 2027 construction target.",
+        "authority": "California Tax Credit Allocation Committee award as reported by Marin County",
+        "operative_stage": "AWARD_REPORTED_FINANCIAL_CLOSE_PENDING",
+        "status": "PARTIALLY_VERIFIED",
+        "why_it_matters": "The financing milestone advances the largest affordable-housing development planned in West Marin, but an award is not financial closing, construction, occupancy, or long-term compliance.",
+        "unresolved": [
+          "Controlling TCAC award record",
+          "Financial closing and final capital stack",
+          "Permits and construction milestones",
+          "Lease-up, income mix, agricultural-worker set-asides and compliance"
+        ],
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "FUND-MARIN-2026-TAMALKO-LIHTC"
+          },
+          {
+            "type": "affects",
+            "target": "PROG-MARIN-TAMALKO-HOMES"
+          }
+        ]
+      },
+      {
+        "id": "DEV-OAK-2026-09-10-HOMELESSNESS-RFQ",
+        "headline": "Oakland opens a 2026–28 qualification process for homelessness-service providers",
+        "date": "2026-09-10",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "what_changed": "The city opened a two-year qualification process across nine service categories.",
+        "authority": "City of Oakland",
+        "operative_stage": "QUALIFICATION_OPEN_NO_AWARD",
+        "status": "VERIFIED",
+        "why_it_matters": "The process will determine which providers may compete for later contracts, but qualification does not award money or demonstrate performance.",
+        "unresolved": [
+          "Addenda",
+          "Qualified-provider list",
+          "Later solicitations and scores",
+          "Awards, expenditure, outputs and durable outcomes"
+        ],
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "PROG-OAK-2026-28-HOMELESSNESS-RFQ"
+          }
+        ]
+      }
+    ],
+    "laws_policies_initiatives": [
+      {
+        "id": "POL-SF-2026-09-10-RENT-PACKAGE",
+        "name": "San Francisco rent-emergency tenant package",
+        "jurisdiction": "San Francisco",
+        "legal_status": "Six proposals announced; enacted text not yet established",
+        "components": [
+          "Expanded full-scope eviction counsel",
+          "Emergency Housing Voucher bridge support",
+          "Know Your Rights campaign",
+          "Higher Ellis Act relocation payments",
+          "Nonpayment eviction threshold",
+          "10% annual cap on banked increases",
+          "Annual tenant notifications"
+        ],
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-SF-2026-09-10-RENT-PACKAGE"
+          }
+        ]
+      }
+    ],
+    "funding_contracts": [
+      {
+        "id": "FUND-SF-2026-09-10-TENANT-PACKAGE",
+        "name": "San Francisco tenant-protection package funding",
+        "amounts": [
+          {
+            "amount_usd": 27000000,
+            "stage": "PROPOSED_LEGISLATIVE_UNLOCK",
+            "purpose": "Rental subsidies for approximately 650 extremely low-income households facing expiring Emergency Housing Voucher funding"
+          },
+          {
+            "amount_usd": 3000000,
+            "stage": "PROPOSED_ADDITIONAL_FUNDING",
+            "purpose": "Full-scope eviction representation for approximately 400 households"
+          },
+          {
+            "amount_usd": 1000000,
+            "stage": "ANNOUNCED_INVESTMENT",
+            "purpose": "Tenant Know Your Rights campaign"
+          }
+        ],
+        "authorized_vs_spent": "Announcement establishes neither full appropriation detail nor expenditure.",
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "PROG-SF-2026-EHV-BRIDGE"
+          }
+        ]
+      },
+      {
+        "id": "FUND-MARIN-2026-TAMALKO-LIHTC",
+        "name": "Tamalko Homes low-income housing tax-credit award",
+        "amount_usd_approximate": 27000000,
+        "stage": "AWARD_REPORTED_EQUITY_EXPECTED",
+        "authorized_vs_spent": "Marin County reports an award expected to generate equity; controlling award, closing, investor pricing and expenditure remain to be verified.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "PROG-MARIN-TAMALKO-HOMES"
+          }
+        ]
+      }
+    ],
+    "litigation_judicial": [],
+    "research_literature": [
+      {
+        "id": "RES-EXT-2026-FRONTIERS-HOUSING-HEALTH-CORRECTION",
+        "title": "Correction: Housing and health inequalities: why is housing on the periphery of health and welfare policy?",
+        "publication_date": "2026-09-10",
+        "provenance": "External correction notice; not an independent research source",
+        "evidence_stage": "Correction text unavailable in accessible index; underlying perspective article carries the correction marker",
+        "status": "UNVERIFIED",
+        "limitations": [
+          "Do not count the correction as a separate study",
+          "Do not reuse affected claims until the correction detail is inspected"
+        ],
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://doi.org/10.3389/fenvh.2026.1981580",
+          "https://doi.org/10.3389/fenvh.2026.1770952"
+        ],
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "CORR-EXT-2026-FRONTIERS-1981580"
+          }
+        ]
+      }
+    ],
+    "data_releases_metrics": [],
+    "programs_interventions": [
+      {
+        "id": "PROG-SF-2026-EHV-BRIDGE",
+        "name": "San Francisco Emergency Housing Voucher transition support",
+        "geography": [
+          "San Francisco"
+        ],
+        "population": "Approximately 650 extremely low-income households, according to the city announcement",
+        "implementation_status": "Legislation announced; eligibility, appropriation, enrollment and expenditure pending",
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "FUND-SF-2026-09-10-TENANT-PACKAGE"
+          }
+        ]
+      },
+      {
+        "id": "PROG-MARIN-TAMALKO-HOMES",
+        "name": "Tamalko Homes",
+        "geography": [
+          "Point Reyes Station",
+          "Marin County"
+        ],
+        "capacity": "54 planned permanently affordable homes",
+        "income_scope": "Households at or below 60% of area median income, with a subset at or below 30%, according to Marin County",
+        "implementation_status": "Tax-credit award reported; construction targeted for January 2027; occupancy targeted for 2028",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "FUND-MARIN-2026-TAMALKO-LIHTC"
+          }
+        ]
+      },
+      {
+        "id": "PROG-OAK-2026-28-HOMELESSNESS-RFQ",
+        "name": "Oakland homelessness-services qualified-provider pool",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "implementation_status": "RFQ open; no providers qualified and no contracts awarded in the reviewed record",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-09-10-HOMELESSNESS-RFQ"
+          }
+        ]
+      }
+    ],
+    "claims_verification": [
+      {
+        "id": "CLM-SF-2026-RENT-PACKAGE-STAGE",
+        "claim": "The September 10 announcement enacted immediate tenant protections.",
+        "assessment": "Available evidence shows six proposed ordinances and announced investments; it does not establish enactment of the full package.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-SF-2026-09-10-RENT-PACKAGE"
+          }
+        ]
+      },
+      {
+        "id": "CLM-MARIN-2026-TAMALKO-AWARD",
+        "claim": "Tamalko Homes received tax credits expected to generate approximately $27 million in equity.",
+        "assessment": "Documented by Marin County; the controlling TCAC award record and financial closing were not independently available in this review.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-MARIN-2026-09-09-TAMALKO-LIHTC"
+          }
+        ]
+      }
+    ],
+    "organizations_agencies": [
+      {
+        "id": "ORG-SF-MAYOR",
+        "name": "Office of the Mayor, City and County of San Francisco",
+        "type": "Local government",
+        "geography": [
+          "San Francisco"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.sf.gov/departments/office-mayor"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-09-10-RENT-PACKAGE"
+          }
+        ]
+      },
+      {
+        "id": "ORG-SF-HSH",
+        "name": "San Francisco Department of Homelessness and Supportive Housing",
+        "type": "Local government department",
+        "geography": [
+          "San Francisco"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.sf.gov/departments/homelessness-and-supportive-housing"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-SF-2026-EHV-BRIDGE"
+          }
+        ]
+      },
+      {
+        "id": "ORG-MARIN-CDA",
+        "name": "Marin County Community Development Agency",
+        "type": "County agency",
+        "geography": [
+          "Marin County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.marincounty.gov/departments/cda"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-MARIN-2026-09-09-TAMALKO-LIHTC"
+          }
+        ]
+      },
+      {
+        "id": "ORG-TCAC",
+        "name": "California Tax Credit Allocation Committee",
+        "type": "State financing authority",
+        "geography": [
+          "California"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.treasurer.ca.gov/ctcac/"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "PROG-MARIN-TAMALKO-HOMES"
+          }
+        ]
+      }
+    ],
+    "journalists_contributors": [
+      {
+        "id": "JRN-UWA-EDE-OSIFO",
+        "name": "Uwa Ede-Osifo",
+        "outlet": "The Guardian US",
+        "public_role": "Breaking news reporter, west coast",
+        "geography": [
+          "California",
+          "United States West Coast"
+        ],
+        "topics": [
+          "Breaking news",
+          "Housing affordability"
+        ],
+        "indexed_articles": [
+          {
+            "title": "San Francisco mayor declares rent emergency as housing costs soar amid AI boom",
+            "published_at": "2026-09-10",
+            "url": "https://www.theguardian.com/us-news/2026/sep/10/san-francisco-mayor-declares-rent-emergency"
+          }
+        ],
+        "public_profile_url": "https://www.theguardian.com/profile/uwa-ede-osifo",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://www.theguardian.com/profile/uwa-ede-osifo"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-09-10-RENT-PACKAGE"
+          }
+        ]
+      }
+    ],
+    "photo_media_assets": [
+      {
+        "id": "PHOTO-REGION",
+        "asset_key": "region",
+        "path": "public/images/bay-evidence/bay-bridge-view-night.jpg",
+        "dimensions": "1536x1030",
+        "credit": "Bay Evidence",
+        "current_use": "src/routes/index.tsx",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [],
+        "relationships": []
+      },
+      {
+        "id": "PHOTO-BAY",
+        "asset_key": "bay",
+        "path": "public/images/bay-evidence/bay-bridge-night.jpg",
+        "dimensions": "1025x1536",
+        "credit": "Bay Evidence",
+        "current_use": "src/routes/watch-listen.tsx",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [],
+        "relationships": []
+      },
+      {
+        "id": "PHOTO-HOUSING",
+        "asset_key": "housing",
+        "path": "public/images/bay-evidence/west-oakland-sunset-dog.webp",
+        "dimensions": "640x480",
+        "credit": "Bay Evidence",
+        "current_use": "src/routes/reports.2026-pit-demographic-divergence.tsx",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [],
+        "relationships": []
+      },
+      {
+        "id": "PHOTO-CITY",
+        "asset_key": "city",
+        "path": "public/images/bay-evidence/bart-19th-street-oakland.jpg",
+        "dimensions": "1536x749",
+        "credit": "Bay Evidence",
+        "current_use": "src/routes/data.tsx",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [],
+        "relationships": []
+      },
+      {
+        "id": "PHOTO-CONSTRUCTION",
+        "asset_key": "construction",
+        "path": "public/images/bay-evidence/oakland-wake-mural.webp",
+        "dimensions": "640x480",
+        "credit": "Bay Evidence",
+        "current_use": "src/routes/reports.tsx",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [],
+        "relationships": []
+      },
+      {
+        "id": "PHOTO-CIVIC",
+        "asset_key": "civic",
+        "path": "public/images/bay-evidence/union-machine-works.webp",
+        "dimensions": "640x480",
+        "credit": "Bay Evidence",
+        "current_use": "src/routes/follow-the-money.tsx",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [],
+        "relationships": []
+      },
+      {
+        "id": "PHOTO-RECORDS",
+        "asset_key": "records",
+        "path": "public/images/bay-evidence/west-oakland-night-street.webp",
+        "dimensions": "640x480",
+        "credit": "Bay Evidence",
+        "current_use": "src/routes/documents.tsx",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [],
+        "relationships": []
+      },
+      {
+        "id": "PHOTO-STREET",
+        "asset_key": "street",
+        "path": "public/images/bay-evidence/oakland-night-moon.webp",
+        "dimensions": "640x480",
+        "credit": "Bay Evidence",
+        "current_use": "src/routes/journalism.tsx",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [],
+        "relationships": []
+      }
+    ],
+    "monthly_digests": [
+      {
+        "id": "DIGEST-2026-09",
+        "period": "2026-09",
+        "status": "ROLLING_INTERNAL_INTAKE",
+        "public_url": null,
+        "download_urls": [],
+        "completeness_note": "Initialized September 11 with source-backed records; not publication-ready until the month closes and chart, table, source, bibliography, correction, and editorial checks pass.",
+        "last_verified": "2026-09-11",
+        "source_urls": [],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-09-10-RENT-PACKAGE"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-MARIN-2026-09-09-TAMALKO-LIHTC"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-09-10-HOMELESSNESS-RFQ"
+          }
+        ]
+      }
+    ],
+    "corrections_supersessions": [
+      {
+        "id": "CORR-EXT-2026-FRONTIERS-1981580",
+        "subject": "Housing and health inequalities: why is housing on the periphery of health and welfare policy?",
+        "correction_publication_date": "2026-09-10",
+        "action": "Treat correction and original as one underlying work; inspect corrected text before reusing claims.",
+        "status": "UNVERIFIED",
+        "last_verified": "2026-09-11",
+        "source_urls": [
+          "https://doi.org/10.3389/fenvh.2026.1981580",
+          "https://doi.org/10.3389/fenvh.2026.1770952"
+        ],
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "RES-EXT-2026-FRONTIERS-HOUSING-HEALTH-CORRECTION"
+          }
+        ]
+      }
+    ]
+  }
+}
