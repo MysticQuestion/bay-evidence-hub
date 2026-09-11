@@ -1,5 +1,10 @@
 /* Trust/readability refinements layered after the core visual system. */
-#lovable-badge{display:none!important}.prime-utility-label{white-space:nowrap;padding-inline:.6rem}.article-trust-links{display:flex;flex-wrap:wrap;gap:.65rem}.article-trust-links a{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}.article-trust-links a:hover{text-decoration:underline}
+/*
+ * Lovable may append its badge stylesheet and markup after the application head.
+ * The higher-specificity rule wins even when that injected rule appears later;
+ * the root MutationObserver then removes the element after hydration.
+ */
+html body #lovable-badge{display:none!important;visibility:hidden!important;pointer-events:none!important;opacity:0!important}.prime-utility-label{white-space:nowrap;padding-inline:.6rem}.article-trust-links{display:flex;flex-wrap:wrap;gap:.65rem}.article-trust-links a{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}.article-trust-links a:hover{text-decoration:underline}
 
 /* Bay Evidence brand identity. The current standalone emblem appears with accessible text. */
 .prime-wordmark{position:relative;min-height:2.75rem;justify-content:center;padding-left:3.35rem}
