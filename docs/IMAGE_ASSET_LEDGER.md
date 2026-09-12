@@ -1,32 +1,34 @@
 # Bay Evidence image asset ledger
 
-Updated September 11, 2026.
+Updated September 12, 2026.
 
-The machine-readable registry is maintained in `data/editorial-intelligence/2026-09.json`. Public attribution for every listed photograph is **Bay Evidence**. The production build runs `scripts/validate-editorial-integrity.mjs` and fails when a registered editorial photograph is rendered on more than one route.
+The machine-readable registry is maintained in `data/editorial-intelligence/2026-09.json`. Current public editorial photography in this registry is by **Stu Berman / @stuinsf** and is used with permission. The production build runs `scripts/validate-editorial-integrity.mjs` and fails when a registered editorial photograph is rendered on more than one route.
 
 ## Current brand assets
 
 | Asset | Status | Public use | Verification note |
 | --- | --- | --- | --- |
-| `public/brand/bay-evidence-mark.webp` | Current emblem | Header, footer and app identity | Use with accessible “Bay Evidence” text. The repository does not contain a confirmed transparent SVG source, so destructive background removal or vector reconstruction is deferred rather than altering the approved mark. |
+| `public/brand/bay-evidence-mark.webp` | Current emblem | Header, footer and app identity | Use with accessible “Bay Evidence” text. |
 | `public/brand/bay-evidence-logo-full.webp` | Retired from visible chrome | None | The standalone emblem supersedes this treatment. |
-| `public/og-bay-evidence.svg` | Current social-preview artwork | Page metadata | Brand artwork replaces documentary photographs in social metadata so photographs retain one public editorial use. |
+| `public/og-bay-evidence.svg` | Current social-preview artwork | Page metadata | Brand artwork remains separate from editorial photography. |
 
-## Public documentary-photo registry
+## Public editorial-photo registry
 
-| Stable ID | Registry key | File | Dimensions | Current public use | Duplicate flag |
-| --- | --- | --- | ---: | --- | --- |
-| PHOTO-REGION | `region` | `bay-bridge-view-night.jpg` | 1536 × 1030 | `src/routes/index.tsx` | false |
-| PHOTO-BAY | `bay` | `bay-bridge-night.jpg` | 1025 × 1536 | `src/routes/watch-listen.tsx` | false |
-| PHOTO-HOUSING | `housing` | `west-oakland-sunset-dog.webp` | 640 × 480 | `src/routes/reports.2026-pit-demographic-divergence.tsx` | false |
-| PHOTO-CITY | `city` | `bart-19th-street-oakland.jpg` | 1536 × 749 | `src/routes/data.tsx` | false |
-| PHOTO-CONSTRUCTION | `construction` | `oakland-wake-mural.webp` | 640 × 480 | `src/routes/reports.tsx` | false |
-| PHOTO-CIVIC | `civic` | `union-machine-works.webp` | 640 × 480 | `src/routes/follow-the-money.tsx` | false |
-| PHOTO-RECORDS | `records` | `west-oakland-night-street.webp` | 640 × 480 | `src/routes/documents.tsx` | false |
-| PHOTO-STREET | `street` | `oakland-night-moon.webp` | 640 × 480 | `src/routes/journalism.tsx` | false |
+| Stable ID | Registry key | File | Dimensions | Current public use |
+| --- | --- | --- | ---: | --- |
+| PHOTO-REGION | `region` | `san-francisco-sunset-panorama.jpg` | 1228 × 1536 | `src/routes/index.tsx` |
+| PHOTO-BAY | `bay` | `bay-bridge-solar-alignment.jpg` | 1229 × 1536 | `src/routes/watch-listen.tsx` |
+| PHOTO-HOUSING | `housing` | `san-francisco-fog-skyline.jpg` | 1229 × 1536 | `src/routes/reports.2026-pit-demographic-divergence.tsx` |
+| PHOTO-CITY | `city` | `san-francisco-crimson-skyline.jpg` | 1138 × 1536 | `src/routes/data.tsx` |
+| PHOTO-CONSTRUCTION | `construction` | `golden-gate-west-tower.jpg` | 1229 × 1536 | `src/routes/reports.tsx` |
+| PHOTO-CIVIC | `civic` | `alcatraz-rainbow-aerial.jpg` | 1536 × 1023 | `src/routes/follow-the-money.tsx` |
+| PHOTO-RECORDS | `records` | `golden-gate-fog-study.jpg` | 1536 × 1229 | `src/routes/documents.tsx` |
+| PHOTO-STREET | `street` | `golden-gate-moonrise.jpg` | 1229 × 1536 | `src/routes/journalism.tsx` |
 
-## Provenance and quality limits
+## Additional supplied photographs
 
-The five 640 × 480 WebP files are compressed publication derivatives of Bay Evidence-owned original photographs. Higher-resolution originals are not present in this repository. They have not been upscaled or represented as higher-resolution source files. Replace a derivative in place only when its corresponding original is supplied and visually verified.
+The source collection also includes `golden-gate-moon-clouds.jpg` and `san-francisco-crimson-skyline-reddit.jpg`. The latter retains a visible Reddit attribution strip and is not used in production layouts while a clean original is unavailable.
 
-The BART and Bay Bridge files are higher-resolution Bay Evidence archive photographs. Captions and alt text describe visible or documented context only. They must not imply that a depicted person, animal, property or set of belongings establishes homelessness, criminality, ownership, intent or another unverified condition.
+## Rights and editorial use
+
+Credit public uses as “Photograph by Stu Berman / @stuinsf. Used with permission.” Permission documented in the supplied Reddit correspondence supports attributed reuse. It does not, by itself, establish a transferable stock license, merchandise rights, or unrestricted permission for substantial alteration. Article-specific charts, maps, records, video thumbnails, and evidentiary images remain unchanged because they carry factual meaning that scenic photography cannot replace.
