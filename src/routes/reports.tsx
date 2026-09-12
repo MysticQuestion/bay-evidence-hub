@@ -50,6 +50,8 @@ const REPORTS = [
       "An evidence brief connecting San Francisco's 2026 Point-in-Time reductions to shelter expansion, enforcement, HMIS system performance, housing retention, and the rise in family homelessness.",
     route: "/reports/2026-pit-demographic-divergence",
     pdf: "/reports/beyond-visibility-july-2026.pdf",
+    disclosure:
+      "PDF note: this edition includes an image asset whose embedded metadata marks it as trained algorithmic media.",
   },
   {
     number: "03",
@@ -162,6 +164,11 @@ function ReportsArchivePage() {
                   <p className="mt-5 max-w-3xl text-sm leading-relaxed text-foreground/80">
                     {report.description}
                   </p>
+                  {"disclosure" in report && report.disclosure ? (
+                    <p className="mt-3 max-w-3xl text-xs leading-relaxed text-muted-foreground">
+                      {report.disclosure}
+                    </p>
+                  ) : null}
                 </div>
                 <div className="flex flex-col gap-3 md:items-stretch">
                   <a

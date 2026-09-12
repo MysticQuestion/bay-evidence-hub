@@ -8,6 +8,8 @@ const AUTHOR = "Eric-Michael Wilson II";
 const REPORT_TITLE = "Beyond Visibility";
 const REPORT_SUBTITLE =
   "Reconciling San Francisco's 2026 Point-in-Time Reductions with Longitudinal Housing Retention";
+const PDF_DISCLOSURE =
+  "PDF disclosure: this edition includes an image asset whose embedded metadata marks it as trained algorithmic media.";
 
 export const Route = createFileRoute("/reports/2026-pit-demographic-divergence")({
   head: () => ({
@@ -214,6 +216,7 @@ function ReportPage() {
                   Open PDF in browser
                 </a>
               </div>
+              <p className="mt-3 text-xs leading-relaxed text-muted-foreground">{PDF_DISCLOSURE}</p>
             </aside>
           </div>
         </div>
@@ -381,6 +384,9 @@ function ReportPage() {
           >
             Download PDF
           </a>
+          <p className="max-w-2xl text-xs leading-relaxed text-muted-foreground">
+            {PDF_DISCLOSURE}
+          </p>
         </div>
       </section>
     </main>
