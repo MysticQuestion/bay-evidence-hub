@@ -181,7 +181,8 @@ export function CtiOsintLibrary({ compact = false }: { compact?: boolean }) {
   const tools = useMemo(() => {
     const needle = query.trim().toLowerCase();
     return CTI_OSINT_TOOLS.filter((tool) => {
-      const haystack = `${tool.name} ${tool.summary} ${tool.category} ${tool.surface} ${tool.access} ${tool.risk} ${tool.start} ${tool.example} ${tool.note || ""}`.toLowerCase();
+      const haystack =
+        `${tool.name} ${tool.summary} ${tool.category} ${tool.surface} ${tool.access} ${tool.risk} ${tool.start} ${tool.example} ${tool.note || ""}`.toLowerCase();
       return (
         (!needle || haystack.includes(needle)) &&
         (category === "All" || tool.category === category) &&
@@ -196,13 +197,20 @@ export function CtiOsintLibrary({ compact = false }: { compact?: boolean }) {
       <div className="mx-auto max-w-7xl px-6 py-14 sm:py-18">
         <div className="grid gap-8 border-b border-border pb-8 lg:grid-cols-[.65fr_1.35fr]">
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.2em] text-brick">CTI / OSINT field manual</div>
-            <div className="mt-4 font-mono text-xs text-muted-foreground">{CTI_OSINT_TOOLS.length} indexed tools · instructions included</div>
+            <div className="font-mono text-[10px] uppercase tracking-[.2em] text-brick">
+              CTI / OSINT field manual
+            </div>
+            <div className="mt-4 font-mono text-xs text-muted-foreground">
+              {CTI_OSINT_TOOLS.length} indexed tools · instructions included
+            </div>
           </div>
           <div>
             <h2 className="font-serif text-4xl sm:text-5xl">The tool is never the finding.</h2>
             <p className="mt-5 max-w-3xl leading-relaxed text-muted-foreground">
-              Every entry begins with the proper starting identifier, gives a worked example, and then lays out a reproducible sequence for collection, corroboration, evidence preservation, and safe use. Availability, pricing, APIs, and platform access can change; CTI treats status as something to verify at the time of use.
+              Every entry begins with the proper starting identifier, gives a worked example, and
+              then lays out a reproducible sequence for collection, corroboration, evidence
+              preservation, and safe use. Availability, pricing, APIs, and platform access can
+              change; CTI treats status as something to verify at the time of use.
             </p>
           </div>
         </div>
@@ -210,17 +218,47 @@ export function CtiOsintLibrary({ compact = false }: { compact?: boolean }) {
         <div className="mt-7 grid gap-3 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <label className="relative">
             <span className="sr-only">Search OSINT tools</span>
-            <Search size={16} className="absolute left-3 top-3.5 text-muted-foreground" aria-hidden="true" />
-            <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search tool, identifier, task, or example…" className="min-h-11 w-full border border-border bg-background pl-10 pr-3 text-sm" />
+            <Search
+              size={16}
+              className="absolute left-3 top-3.5 text-muted-foreground"
+              aria-hidden="true"
+            />
+            <input
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="Search tool, identifier, task, or example…"
+              className="min-h-11 w-full border border-border bg-background pl-10 pr-3 text-sm"
+            />
           </label>
-          <select aria-label="OSINT category" value={category} onChange={(event) => setCategory(event.target.value)} className="min-h-11 border border-border bg-background px-3 text-sm">
-            {CTI_OSINT_CATEGORIES.map((item) => <option key={item}>{item}</option>)}
+          <select
+            aria-label="OSINT category"
+            value={category}
+            onChange={(event) => setCategory(event.target.value)}
+            className="min-h-11 border border-border bg-background px-3 text-sm"
+          >
+            {CTI_OSINT_CATEGORIES.map((item) => (
+              <option key={item}>{item}</option>
+            ))}
           </select>
-          <select aria-label="Tool interface" value={surface} onChange={(event) => setSurface(event.target.value)} className="min-h-11 border border-border bg-background px-3 text-sm">
-            {["All", "Web", "CLI", "Desktop", "API", "Mixed", "Browser extension"].map((item) => <option key={item}>{item}</option>)}
+          <select
+            aria-label="Tool interface"
+            value={surface}
+            onChange={(event) => setSurface(event.target.value)}
+            className="min-h-11 border border-border bg-background px-3 text-sm"
+          >
+            {["All", "Web", "CLI", "Desktop", "API", "Mixed", "Browser extension"].map((item) => (
+              <option key={item}>{item}</option>
+            ))}
           </select>
-          <select aria-label="Risk class" value={risk} onChange={(event) => setRisk(event.target.value)} className="min-h-11 border border-border bg-background px-3 text-sm">
-            {["All", "Passive", "Sensitive", "Authorized-active"].map((item) => <option key={item}>{item}</option>)}
+          <select
+            aria-label="Risk class"
+            value={risk}
+            onChange={(event) => setRisk(event.target.value)}
+            className="min-h-11 border border-border bg-background px-3 text-sm"
+          >
+            {["All", "Passive", "Sensitive", "Authorized-active"].map((item) => (
+              <option key={item}>{item}</option>
+            ))}
           </select>
         </div>
 
@@ -235,42 +273,76 @@ export function CtiOsintLibrary({ compact = false }: { compact?: boolean }) {
             return (
               <details key={`${tool.name}-${tool.category}`} className="group py-6">
                 <summary className="grid cursor-pointer list-none gap-4 md:grid-cols-[3rem_1fr_auto] md:items-start">
-                  <div className="font-mono text-xs text-brick">{String(index + 1).padStart(3, "0")}</div>
+                  <div className="font-mono text-xs text-brick">
+                    {String(index + 1).padStart(3, "0")}
+                  </div>
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
                       <h3 className="font-serif text-2xl sm:text-3xl">{tool.name}</h3>
-                      <span className="border border-border px-2 py-1 font-mono text-[9px] uppercase tracking-[.1em] text-muted-foreground">{tool.surface}</span>
-                      <span className={`border px-2 py-1 font-mono text-[9px] uppercase tracking-[.1em] ${tool.risk === "Authorized-active" ? "border-amber-500/40 text-amber-300" : tool.risk === "Sensitive" ? "border-blue-400/35 text-blue-200" : "border-border text-muted-foreground"}`}>{tool.risk}</span>
+                      <span className="border border-border px-2 py-1 font-mono text-[9px] uppercase tracking-[.1em] text-muted-foreground">
+                        {tool.surface}
+                      </span>
+                      <span
+                        className={`border px-2 py-1 font-mono text-[9px] uppercase tracking-[.1em] ${tool.risk === "Authorized-active" ? "border-amber-500/40 text-amber-300" : tool.risk === "Sensitive" ? "border-blue-400/35 text-blue-200" : "border-border text-muted-foreground"}`}
+                      >
+                        {tool.risk}
+                      </span>
                     </div>
-                    <p className="mt-2 max-w-4xl text-sm leading-relaxed text-muted-foreground">{tool.summary}</p>
-                    <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[9px] uppercase tracking-[.1em] text-brick"><span>{tool.category}</span><span>{tool.access}</span></div>
+                    <p className="mt-2 max-w-4xl text-sm leading-relaxed text-muted-foreground">
+                      {tool.summary}
+                    </p>
+                    <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[9px] uppercase tracking-[.1em] text-brick">
+                      <span>{tool.category}</span>
+                      <span>{tool.access}</span>
+                    </div>
                   </div>
-                  <div className="font-mono text-[10px] uppercase tracking-[.12em] text-muted-foreground group-open:text-brick">Open procedure +</div>
+                  <div className="font-mono text-[10px] uppercase tracking-[.12em] text-muted-foreground group-open:text-brick">
+                    Open procedure +
+                  </div>
                 </summary>
 
                 <div className="ml-0 mt-6 grid gap-6 border-l border-border pl-5 md:ml-12 lg:grid-cols-[.75fr_1.25fr] lg:pl-8">
                   <div>
-                    <div className="font-mono text-[10px] uppercase tracking-[.14em] text-brick">Start with</div>
+                    <div className="font-mono text-[10px] uppercase tracking-[.14em] text-brick">
+                      Start with
+                    </div>
                     <p className="mt-2 text-sm leading-relaxed">{tool.start}</p>
 
-                    <div className="mt-6 font-mono text-[10px] uppercase tracking-[.14em] text-brick">Worked example</div>
-                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{tool.example}</p>
+                    <div className="mt-6 font-mono text-[10px] uppercase tracking-[.14em] text-brick">
+                      Worked example
+                    </div>
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                      {tool.example}
+                    </p>
 
-                    {tool.note && <p className="mt-6 border-l-2 border-brick pl-4 text-xs leading-relaxed text-muted-foreground"><strong className="text-foreground">Status note:</strong> {tool.note}</p>}
+                    {tool.note && (
+                      <p className="mt-6 border-l-2 border-brick pl-4 text-xs leading-relaxed text-muted-foreground">
+                        <strong className="text-foreground">Status note:</strong> {tool.note}
+                      </p>
+                    )}
 
                     {tool.url && (
-                      <a href={tool.url} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-2 border border-border px-4 py-2 text-xs font-semibold hover:border-brick hover:text-brick">
+                      <a
+                        href={tool.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-6 inline-flex min-h-11 items-center gap-2 border border-border px-4 py-2 text-xs font-semibold hover:border-brick hover:text-brick"
+                      >
                         Open official/project site <ExternalLink size={14} aria-hidden="true" />
                       </a>
                     )}
                   </div>
 
                   <div>
-                    <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[.14em] text-brick"><ShieldCheck size={14} aria-hidden="true" /> Step-by-step use</div>
+                    <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[.14em] text-brick">
+                      <ShieldCheck size={14} aria-hidden="true" /> Step-by-step use
+                    </div>
                     <ol className="mt-3 divide-y divide-border border-y border-border">
                       {steps.map((step, stepIndex) => (
                         <li key={step} className="grid gap-3 py-4 sm:grid-cols-[2.5rem_1fr]">
-                          <span className="font-mono text-[10px] text-brick">{String(stepIndex + 1).padStart(2, "0")}</span>
+                          <span className="font-mono text-[10px] text-brick">
+                            {String(stepIndex + 1).padStart(2, "0")}
+                          </span>
                           <p className="text-sm leading-relaxed text-muted-foreground">{step}</p>
                         </li>
                       ))}
@@ -285,13 +357,23 @@ export function CtiOsintLibrary({ compact = false }: { compact?: boolean }) {
         {tools.length === 0 && (
           <div className="py-16 text-center">
             <h3 className="font-serif text-2xl">No matching tool</h3>
-            <p className="mt-2 text-sm text-muted-foreground">Broaden the search or clear one of the filters.</p>
+            <p className="mt-2 text-sm text-muted-foreground">
+              Broaden the search or clear one of the filters.
+            </p>
           </div>
         )}
 
         <div className="mt-10 grid gap-5 border border-border bg-background/60 p-5 text-sm leading-relaxed text-muted-foreground md:grid-cols-2">
-          <p><strong className="text-foreground">Evidence rule.</strong> A tool output is normally a lead or analytical aid. Preserve the originating webpage, filing, post, transaction, map layer, file, or other primary material whenever the claim matters.</p>
-          <p><strong className="text-foreground">Safety rule.</strong> “Authorized-active” tools require explicit scope. Sensitive identity, breach, people-search, face-search, phone, and dark-web tools require heightened necessity, minimization, and publication judgment.</p>
+          <p>
+            <strong className="text-foreground">Evidence rule.</strong> A tool output is normally a
+            lead or analytical aid. Preserve the originating webpage, filing, post, transaction, map
+            layer, file, or other primary material whenever the claim matters.
+          </p>
+          <p>
+            <strong className="text-foreground">Safety rule.</strong> “Authorized-active” tools
+            require explicit scope. Sensitive identity, breach, people-search, face-search, phone,
+            and dark-web tools require heightened necessity, minimization, and publication judgment.
+          </p>
         </div>
       </div>
     </section>

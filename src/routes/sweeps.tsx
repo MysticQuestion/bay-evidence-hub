@@ -7,9 +7,17 @@ export const Route = createFileRoute("/sweeps")({
   head: () => ({
     meta: [
       { title: "Encampment Sweeps Tracker · BAHEC" },
-      { name: "description", content: "Chronological record of major Bay Area encampment resolutions, with dates, agencies involved, displaced counts, and news links." },
+      {
+        name: "description",
+        content:
+          "Chronological record of major Bay Area encampment resolutions, with dates, agencies involved, displaced counts, and news links.",
+      },
       { property: "og:title", content: "Encampment Sweeps Tracker · BAHEC" },
-      { property: "og:description", content: "A dated, source-linked record of major SF, Oakland, and San Jose encampment resolutions." },
+      {
+        property: "og:description",
+        content:
+          "A dated, source-linked record of major SF, Oakland, and San Jose encampment resolutions.",
+      },
     ],
   }),
   component: SweepsPage,
@@ -19,7 +27,10 @@ function SweepsPage() {
   const [city, setCity] = useState("");
   const cities = Array.from(new Set(SWEEPS.map((s) => s.city))).sort();
   const filtered = useMemo(
-    () => SWEEPS.filter((s) => (city ? s.city === city : true)).sort((a, b) => b.date.localeCompare(a.date)),
+    () =>
+      SWEEPS.filter((s) => (city ? s.city === city : true)).sort((a, b) =>
+        b.date.localeCompare(a.date),
+      ),
     [city],
   );
   const byYear = new Map<string, typeof SWEEPS>();
@@ -41,12 +52,15 @@ function SweepsPage() {
         <aside className="border-l-4 border-brick bg-brick-soft/40 p-4 text-sm">
           <div className="small-caps mb-1 text-xs text-brick">Live 311 context · Oakland</div>
           <p className="max-w-3xl leading-relaxed text-foreground/90">
-            Oakland residents file encampment reports through OAK 311 (SeeClickFix). BAHEC
-            indexes those reports live alongside this sweeps log so the enforcement record
-            and the complaint record can be read together.
+            Oakland residents file encampment reports through OAK 311 (SeeClickFix). BAHEC indexes
+            those reports live alongside this sweeps log so the enforcement record and the complaint
+            record can be read together.
           </p>
           <div className="mt-3 flex flex-wrap gap-3 text-xs">
-            <Link to="/oak-311" className="rounded-sm border border-border bg-background px-2 py-1 font-semibold text-brick hover:border-brick">
+            <Link
+              to="/oak-311"
+              className="rounded-sm border border-border bg-background px-2 py-1 font-semibold text-brick hover:border-brick"
+            >
               Open live 311 feed →
             </Link>
             <a
@@ -66,11 +80,17 @@ function SweepsPage() {
           </div>
           <div className="catalog-card">
             <div className="small-caps text-xs text-brick">Reported displaced</div>
-            <div className="mt-2 font-serif text-3xl font-semibold">{totalDisplaced.toLocaleString()}+</div>
-            <div className="mt-1 text-xs text-muted-foreground">Only where the source reported a figure.</div>
+            <div className="mt-2 font-serif text-3xl font-semibold">
+              {totalDisplaced.toLocaleString()}+
+            </div>
+            <div className="mt-1 text-xs text-muted-foreground">
+              Only where the source reported a figure.
+            </div>
           </div>
           <div className="catalog-card">
-            <label className="small-caps text-xs text-brick" htmlFor="city">Filter by city</label>
+            <label className="small-caps text-xs text-brick" htmlFor="city">
+              Filter by city
+            </label>
             <select
               id="city"
               value={city}
@@ -79,7 +99,9 @@ function SweepsPage() {
             >
               <option value="">All cities</option>
               {cities.map((c) => (
-                <option key={c} value={c}>{c}</option>
+                <option key={c} value={c}>
+                  {c}
+                </option>
               ))}
             </select>
           </div>
@@ -106,7 +128,9 @@ function SweepsPage() {
                     </div>
                     {s.displaced !== undefined && (
                       <div>
-                        <span className="small-caps text-muted-foreground">Reported displaced · </span>
+                        <span className="small-caps text-muted-foreground">
+                          Reported displaced ·{" "}
+                        </span>
                         <span className="font-mono">{s.displaced.toLocaleString()}</span>
                       </div>
                     )}

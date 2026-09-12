@@ -19,13 +19,18 @@ function ResearchDomainsPage() {
         <ol className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {RESEARCH_DOMAINS.map((domain, index) => (
             <li key={domain} className="flex min-h-24 gap-4 bg-background p-5">
-              <span className="font-mono text-xs text-muted-foreground">{String(index + 1).padStart(2, "0")}</span>
+              <span className="font-mono text-xs text-muted-foreground">
+                {String(index + 1).padStart(2, "0")}
+              </span>
               <span className="font-serif text-lg leading-snug text-foreground">{domain}</span>
             </li>
           ))}
         </ol>
         <p className="mt-6 max-w-4xl text-sm leading-relaxed text-muted-foreground">
-          This registry is an analytical taxonomy, not a claim that all 59 domains currently have complete regional data. It exists to structure evidence discovery, indicator development, public-record targets, research gaps, and future dashboard work without allowing the most visible or politically convenient questions to define the entire research agenda.
+          This registry is an analytical taxonomy, not a claim that all 59 domains currently have
+          complete regional data. It exists to structure evidence discovery, indicator development,
+          public-record targets, research gaps, and future dashboard work without allowing the most
+          visible or politically convenient questions to define the entire research agenda.
         </p>
       </main>
     </>

@@ -1,9 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader, MethodCallout } from "@/components/editorial";
-import {
-  OAKLAND_HOUSING_VIDEOS,
-  type OaklandVideoCategory,
-} from "@/lib/oakland-housing-videos";
+import { OAKLAND_HOUSING_VIDEOS, type OaklandVideoCategory } from "@/lib/oakland-housing-videos";
 
 export const Route = createFileRoute("/oakland-housing-video-library")({
   head: () => ({
@@ -52,9 +49,9 @@ function OaklandHousingVideoLibrary() {
 
       <main className="mx-auto max-w-6xl px-6 py-10">
         <MethodCallout title="How to use video evidence">
-          Video can document conditions, preserve testimony, explain institutions, and
-          show consequences that administrative tables omit. It is not automatically an
-          outcome evaluation. Pair these sources with{" "}
+          Video can document conditions, preserve testimony, explain institutions, and show
+          consequences that administrative tables omit. It is not automatically an outcome
+          evaluation. Pair these sources with{" "}
           <Link to="/documents" className="underline">
             primary records
           </Link>
@@ -85,9 +82,7 @@ function OaklandHousingVideoLibrary() {
         </nav>
 
         {CATEGORY_ORDER.map((category) => {
-          const items = OAKLAND_HOUSING_VIDEOS.filter(
-            (item) => item.category === category,
-          );
+          const items = OAKLAND_HOUSING_VIDEOS.filter((item) => item.category === category);
           return (
             <section
               key={category}
@@ -96,10 +91,7 @@ function OaklandHousingVideoLibrary() {
               className="scroll-mt-24 pt-12"
             >
               <div className="flex items-baseline justify-between gap-4 border-t-2 border-[var(--stone-ink)] pt-3">
-                <h2
-                  id={`${slug(category)}-title`}
-                  className="font-serif text-3xl md:text-4xl"
-                >
+                <h2 id={`${slug(category)}-title`} className="font-serif text-3xl md:text-4xl">
                   {category}
                 </h2>
                 <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">

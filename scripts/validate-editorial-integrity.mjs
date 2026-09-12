@@ -105,8 +105,10 @@ const publicFiles = [
   ...(await filesUnder(path.join(root, "public"))),
 ].filter((file) => /\.(html|js|jsx|ts|tsx|json|md|svg|xml|txt)$/.test(file));
 
-const trustCssSource = (await readFile(path.join(root, "src/trust-hardening.css"), "utf8"))
-  .replace(/\s+/g, "");
+const trustCssSource = (await readFile(path.join(root, "src/trust-hardening.css"), "utf8")).replace(
+  /\s+/g,
+  "",
+);
 if (
   !trustCssSource.includes(
     "htmlbody#lovable-badge{display:none!important;visibility:hidden!important;pointer-events:none!important;opacity:0!important}",

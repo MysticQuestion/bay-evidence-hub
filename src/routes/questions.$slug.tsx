@@ -26,22 +26,54 @@ const DESTINATIONS: Record<string, Array<[string, string, string]>> = {
   "how-many-people": [
     ["Data", "/data", "Counts, indicators, comparisons, and methodology-aware trend work."],
     ["Places", "/counties", "County-level evidence for Alameda, San Francisco, and Contra Costa."],
-    ["Library", "/library", "Count reports, HMIS/PIT material, research, audits, and source documents."],
+    [
+      "Library",
+      "/library",
+      "Count reports, HMIS/PIT material, research, audits, and source documents.",
+    ],
   ],
   "where-money-goes": [
-    ["Follow the Money", "/follow-the-money", "Framework + partial ledger for appropriations, contracts, vendors, capacity, and outcomes."],
+    [
+      "Follow the Money",
+      "/follow-the-money",
+      "Framework + partial ledger for appropriations, contracts, vendors, capacity, and outcomes.",
+    ],
     ["Primary documents", "/documents", "Budgets, contracts, audits, grants, and agency records."],
-    ["Reports", "/reports", "Published analysis connecting expenditures to documented outcomes and unresolved questions."],
+    [
+      "Reports",
+      "/reports",
+      "Published analysis connecting expenditures to documented outcomes and unresolved questions.",
+    ],
   ],
   "why-people-become-homeless": [
-    ["Research review", "/corpus", "Evidence on affordability, displacement, income shocks, disability, violence, and institutional pathways."],
+    [
+      "Research review",
+      "/corpus",
+      "Evidence on affordability, displacement, income shocks, disability, violence, and institutional pathways.",
+    ],
     ["Library", "/library", "Search the underlying research, data, audits, and journalism."],
-    ["Places", "/counties", "Test structural explanations against local housing and system conditions."],
+    [
+      "Places",
+      "/counties",
+      "Test structural explanations against local housing and system conditions.",
+    ],
   ],
   "what-happens-in-system": [
-    ["Data", "/data", "Flow, exits, returns, shelter/interim housing, and system performance where data exists."],
-    ["Methodology", "/methodology", "Why placements, exits, retention, and returns cannot be collapsed into one success measure."],
-    ["Library", "/library", "Underlying system-performance reports, evaluations, and public records."],
+    [
+      "Data",
+      "/data",
+      "Flow, exits, returns, shelter/interim housing, and system performance where data exists.",
+    ],
+    [
+      "Methodology",
+      "/methodology",
+      "Why placements, exits, retention, and returns cannot be collapsed into one success measure.",
+    ],
+    [
+      "Library",
+      "/library",
+      "Underlying system-performance reports, evaluations, and public records.",
+    ],
   ],
 };
 
@@ -65,7 +97,9 @@ function ResearchQuestionPage() {
           <ol className="mt-5 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
             {item.path.map((step, index) => (
               <li key={step} className="bg-background p-5">
-                <div className="font-mono text-[10px] text-brick">{String(index + 1).padStart(2, "0")}</div>
+                <div className="font-mono text-[10px] text-brick">
+                  {String(index + 1).padStart(2, "0")}
+                </div>
                 <div className="mt-3 font-serif text-xl">{step}</div>
               </li>
             ))}
@@ -79,7 +113,10 @@ function ResearchQuestionPage() {
               <article key={to} className="border-t-2 border-foreground pt-4">
                 <h2 className="font-serif text-2xl">{label}</h2>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{description}</p>
-                <Link to={to} className="mt-5 inline-block text-sm font-semibold text-brick hover:underline">
+                <Link
+                  to={to}
+                  className="mt-5 inline-block text-sm font-semibold text-brick hover:underline"
+                >
                   Open →
                 </Link>
               </article>

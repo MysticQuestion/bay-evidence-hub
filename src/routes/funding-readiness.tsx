@@ -34,8 +34,8 @@ function FundingReadinessPage() {
       </h1>
       <p className="mt-6 max-w-3xl font-serif text-xl leading-relaxed text-muted-foreground">
         Bay Evidence is building an independent Bay Area newsroom focused on housing insecurity,
-        homelessness, displacement, public spending, and institutional performance. This page
-        makes its editorial safeguards, proposed budget, reporting plan, and measurement standards
+        homelessness, displacement, public spending, and institutional performance. This page makes
+        its editorial safeguards, proposed budget, reporting plan, and measurement standards
         available for review.
       </p>
 
@@ -75,7 +75,9 @@ function FundingReadinessPage() {
               className="flex items-center justify-between gap-4 py-4 font-serif text-xl hover:text-[var(--stone-brick)]"
             >
               <span>{label}</span>
-              <span aria-hidden="true" className="font-mono text-sm">↗</span>
+              <span aria-hidden="true" className="font-mono text-sm">
+                ↗
+              </span>
             </a>
           ))}
         </div>
@@ -83,9 +85,9 @@ function FundingReadinessPage() {
 
       <section className="mt-12 max-w-3xl border-t border-border pt-6 text-sm leading-relaxed text-muted-foreground">
         <p>
-          These documents are planning and governance materials. They do not represent funds
-          already raised, audience figures not yet measured, or completed reporting that has not
-          been published. Material revisions will be dated in the repository.
+          These documents are planning and governance materials. They do not represent funds already
+          raised, audience figures not yet measured, or completed reporting that has not been
+          published. Material revisions will be dated in the repository.
         </p>
       </section>
     </main>

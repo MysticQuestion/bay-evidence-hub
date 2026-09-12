@@ -9,22 +9,26 @@ export const Route = createFileRoute("/collections/$slug")({
     if (!collection) throw notFound();
     return { collection };
   },
-  head: ({ loaderData }) => ({ meta: [{ title: `${loaderData?.collection.title ?? "Collection"} · Bay Evidence` }] }),
+  head: ({ loaderData }) => ({
+    meta: [{ title: `${loaderData?.collection.title ?? "Collection"} · Bay Evidence` }],
+  }),
   component: CollectionPage,
 });
 
 function CollectionPage() {
   const { collection } = Route.useLoaderData();
-  const records = PUBLIC_CORPUS_RECORDS
-    .filter((record) => {
-      const haystack = `${record.title} ${record.publisher} ${record.jurisdiction}`.toLowerCase();
-      return collection.keywords.some((keyword: string) => haystack.includes(keyword.toLowerCase()));
-    })
-    .sort((a, b) => b.year - a.year || a.legacyId - b.legacyId);
+  const records = PUBLIC_CORPUS_RECORDS.filter((record) => {
+    const haystack = `${record.title} ${record.publisher} ${record.jurisdiction}`.toLowerCase();
+    return collection.keywords.some((keyword: string) => haystack.includes(keyword.toLowerCase()));
+  }).sort((a, b) => b.year - a.year || a.legacyId - b.legacyId);
 
   return (
     <>
-      <PageHeader eyebrow="Research Collection" title={collection.title} lede={collection.description} />
+      <PageHeader
+        eyebrow="Research Collection"
+        title={collection.title}
+        lede={collection.description}
+      />
       <main className="mx-auto max-w-6xl space-y-10 px-6 py-10">
         <section className="border-l-4 border-brick pl-5">
           <div className="small-caps text-xs text-brick">Research question</div>
@@ -44,24 +48,38 @@ function CollectionPage() {
             {records.map((record) => (
               <article key={record.legacyId} className="grid gap-3 py-5 md:grid-cols-[1fr_10rem]">
                 <div>
-                  <a href={record.url} target="_blank" rel="noopener noreferrer" className="font-serif text-lg leading-snug hover:text-brick hover:underline">{record.title} ↗</a>
-                  <div className="mt-1 text-xs text-muted-foreground">{record.publisher} · {record.year} · {record.jurisdiction}</div>
+                  <a
+                    href={record.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-serif text-lg leading-snug hover:text-brick hover:underline"
+                  >
+                    {record.title} ↗
+                  </a>
+                  <div className="mt-1 text-xs text-muted-foreground">
+                    {record.publisher} · {record.year} · {record.jurisdiction}
+                  </div>
                 </div>
                 <div className="text-sm text-muted-foreground">{sourceTypeLabel(record.tier)}</div>
               </article>
             ))}
             {records.length === 0 && (
               <div className="py-8 text-sm text-muted-foreground">
-                No verified source is currently listed for this collection. Search the full evidence library for additional material.
+                No verified source is currently listed for this collection. Search the full evidence
+                library for additional material.
               </div>
             )}
           </div>
         </section>
 
         <section className="rule-top pt-6 text-sm">
-          <Link to="/collections" className="font-semibold text-brick hover:underline">← All collections</Link>
+          <Link to="/collections" className="font-semibold text-brick hover:underline">
+            ← All collections
+          </Link>
           <span className="mx-3 text-muted-foreground">·</span>
-          <Link to="/library" className="text-muted-foreground hover:text-brick">Search the evidence library →</Link>
+          <Link to="/library" className="text-muted-foreground hover:text-brick">
+            Search the evidence library →
+          </Link>
         </section>
       </main>
     </>

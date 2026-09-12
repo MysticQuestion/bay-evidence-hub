@@ -31,7 +31,12 @@ export const Route = createFileRoute("/news")({
     ],
     links: [
       { rel: "canonical", href: "/news" },
-      { rel: "alternate", type: "application/rss+xml", title: "Bay Evidence News", href: "/news.xml" },
+      {
+        rel: "alternate",
+        type: "application/rss+xml",
+        title: "Bay Evidence News",
+        href: "/news.xml",
+      },
     ],
   }),
   component: NewsArchivePage,
@@ -87,13 +92,18 @@ function NewsArchivePage() {
 
       <main className="mx-auto max-w-6xl px-6 py-10">
         <MethodCallout title="How this archive is built">
-          Public reporting is collected through a monitored news-feed pipeline and then reviewed by an
-          editor for regional relevance, obvious false positives, and duplicates. Inclusion here is a
-          relevance signal for the research record; it is not verification of every factual assertion
-          in the linked article. Deeper corroboration lives in{" "}
-          <a href="/library" className="underline">Library</a>{" "}
+          Public reporting is collected through a monitored news-feed pipeline and then reviewed by
+          an editor for regional relevance, obvious false positives, and duplicates. Inclusion here
+          is a relevance signal for the research record; it is not verification of every factual
+          assertion in the linked article. Deeper corroboration lives in{" "}
+          <a href="/library" className="underline">
+            Library
+          </a>{" "}
           and{" "}
-          <a href="/timeline" className="underline">Chronology</a>.
+          <a href="/timeline" className="underline">
+            Chronology
+          </a>
+          .
         </MethodCallout>
 
         <section aria-label="Filter the news archive" className="rule-bottom mt-6 pb-6">
@@ -107,7 +117,9 @@ function NewsArchivePage() {
               >
                 <option value="all">All months</option>
                 {months.map((m) => (
-                  <option key={m} value={m}>{formatNewsArchiveMonth(m)}</option>
+                  <option key={m} value={m}>
+                    {formatNewsArchiveMonth(m)}
+                  </option>
                 ))}
               </select>
             </label>
@@ -119,7 +131,11 @@ function NewsArchivePage() {
                 className="w-full border border-border bg-transparent px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
               >
                 <option value="all">All geographies</option>
-                {NEWS_ARCHIVE_COUNTIES.map((c) => <option key={c} value={c}>{c}</option>)}
+                {NEWS_ARCHIVE_COUNTIES.map((c) => (
+                  <option key={c} value={c}>
+                    {c}
+                  </option>
+                ))}
               </select>
             </label>
             <label className="block">
@@ -130,35 +146,52 @@ function NewsArchivePage() {
                 className="w-full border border-border bg-transparent px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
               >
                 <option value="all">All types</option>
-                {NEWS_ARCHIVE_ARTICLE_TYPES.map((t) => <option key={t} value={t}>{ARTICLE_TYPE_LABELS[t]}</option>)}
+                {NEWS_ARCHIVE_ARTICLE_TYPES.map((t) => (
+                  <option key={t} value={t}>
+                    {ARTICLE_TYPE_LABELS[t]}
+                  </option>
+                ))}
               </select>
             </label>
           </div>
           <p className="mt-3 text-xs text-muted-foreground">
-            Showing {filtered.length} of {NEWS_ARCHIVE.length} archived items. Core launch coverage is Alameda, San Francisco, and Contra Costa; California and regional items remain available when they materially affect those counties.
+            Showing {filtered.length} of {NEWS_ARCHIVE.length} archived items. Core launch coverage
+            is Alameda, San Francisco, and Contra Costa; California and regional items remain
+            available when they materially affect those counties.
           </p>
         </section>
 
         {byMonth.length === 0 ? (
-          <p className="mt-10 text-sm text-muted-foreground">No archived items match the current filters.</p>
+          <p className="mt-10 text-sm text-muted-foreground">
+            No archived items match the current filters.
+          </p>
         ) : (
           byMonth.map(([monthKey, items]) => (
             <section key={monthKey} aria-labelledby={`month-${monthKey}`} className="mt-10">
               <div className="mb-4 flex items-baseline justify-between border-t-2 border-[var(--stone-ink)] pt-3">
-                <h2 id={`month-${monthKey}`} className="font-serif text-2xl md:text-3xl">{formatNewsArchiveMonth(monthKey)}</h2>
-                <span className="stone-category-label">{items.length} item{items.length === 1 ? "" : "s"}</span>
+                <h2 id={`month-${monthKey}`} className="font-serif text-2xl md:text-3xl">
+                  {formatNewsArchiveMonth(monthKey)}
+                </h2>
+                <span className="stone-category-label">
+                  {items.length} item{items.length === 1 ? "" : "s"}
+                </span>
               </div>
 
               <ul className="divide-y divide-border">
                 {items.map((item) => (
                   <li key={item.id} id={item.id} className="scroll-mt-28 py-4">
                     <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
-                      <time dateTime={item.publishedAt} className="font-mono">{item.publishedAt}</time>
+                      <time dateTime={item.publishedAt} className="font-mono">
+                        {item.publishedAt}
+                      </time>
                       <span aria-hidden="true">·</span>
                       <span>{item.publisher}</span>
                       <span aria-hidden="true">·</span>
                       <span>{item.geography}</span>
-                      <span className="ml-auto border border-border px-2 py-0.5 font-mono uppercase tracking-wider" aria-label={`Article type: ${ARTICLE_TYPE_LABELS[item.articleType]}`}>
+                      <span
+                        className="ml-auto border border-border px-2 py-0.5 font-mono uppercase tracking-wider"
+                        aria-label={`Article type: ${ARTICLE_TYPE_LABELS[item.articleType]}`}
+                      >
                         {ARTICLE_TYPE_LABELS[item.articleType]}
                       </span>
                     </div>
@@ -168,10 +201,19 @@ function NewsArchivePage() {
                       rel="noopener noreferrer"
                       className="mt-1 block font-serif text-lg leading-snug underline decoration-transparent underline-offset-4 hover:decoration-[var(--stone-brick)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
                     >
-                      {item.title} <span aria-hidden="true" className="text-muted-foreground">↗</span>
+                      {item.title}{" "}
+                      <span aria-hidden="true" className="text-muted-foreground">
+                        ↗
+                      </span>
                     </a>
-                    <div className="mt-1 text-xs text-muted-foreground">Topic: {item.topic} · Editor-reviewed public-source intake</div>
-                    {item.editorNote ? <p className="mt-1 text-xs italic text-muted-foreground">Editor note: {item.editorNote}</p> : null}
+                    <div className="mt-1 text-xs text-muted-foreground">
+                      Topic: {item.topic} · Editor-reviewed public-source intake
+                    </div>
+                    {item.editorNote ? (
+                      <p className="mt-1 text-xs italic text-muted-foreground">
+                        Editor note: {item.editorNote}
+                      </p>
+                    ) : null}
                   </li>
                 ))}
               </ul>

@@ -33,7 +33,8 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     watch:
       "Board file numbers and operative text, committee hearings, votes, appropriations and funding source, mayoral signature, effective dates, eligibility rules, households actually served, eviction filings, subsidy transitions, displacement, and housing retention.",
     geography: "San Francisco",
-    sourceClass: "Primary mayoral announcement · proposed legislation and planned investment; enactment and expenditure not established",
+    sourceClass:
+      "Primary mayoral announcement · proposed legislation and planned investment; enactment and expenditure not established",
     publishedAt: "2026-09-10",
     updatedAt: "2026-09-11T08:56:00-07:00",
     sourceUrl:
@@ -51,7 +52,8 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     watch:
       "The controlling TCAC award record, financial closing, final financing stack, permits, construction start and completion, income-restricted unit mix, lease-up, agricultural-worker set-asides, operating performance, and long-term affordability compliance.",
     geography: "Point Reyes Station · Marin County",
-    sourceClass: "Primary county project announcement · tax-credit award reported; closing, construction, and occupancy pending",
+    sourceClass:
+      "Primary county project announcement · tax-credit award reported; closing, construction, and occupancy pending",
     publishedAt: "2026-09-09",
     updatedAt: "2026-09-11T08:56:00-07:00",
     sourceUrl:
@@ -125,7 +127,8 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     sourceClass: "Court-based reporting · allegations not findings",
     publishedAt: "2026-09-05",
     updatedAt: "2026-09-08T08:40:00-07:00",
-    sourceUrl: "https://www.sfchronicle.com/eastbay/article/sheng-thao-phone-call-yacht-andy-duong-22418140.php",
+    sourceUrl:
+      "https://www.sfchronicle.com/eastbay/article/sheng-thao-phone-call-yacht-andy-duong-22418140.php",
   },
   {
     id: "BE-2026-09-08-042",
@@ -177,8 +180,7 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     sourceClass: "Legal development · organizational release linking to federal court records",
     publishedAt: "2026-07-20",
     updatedAt: "2026-08-14T07:50:00-07:00",
-    sourceUrl:
-      "https://dralegal.org/press/berkeley-encampment-sweeps-class-certification/",
+    sourceUrl: "https://dralegal.org/press/berkeley-encampment-sweeps-class-certification/",
   },
   {
     id: "BE-2026-08-14-038",
@@ -195,8 +197,7 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     sourceClass: "Documentary journalism · first-person and contextual evidence",
     publishedAt: "2026-07-13",
     updatedAt: "2026-08-14T07:40:00-07:00",
-    sourceUrl:
-      "https://www.kqed.org/arts/13991605/wood-street-oakland-documentary-caron-creighton",
+    sourceUrl: "https://www.kqed.org/arts/13991605/wood-street-oakland-documentary-caron-creighton",
   },
   {
     id: "BE-2026-08-14-037",
@@ -673,7 +674,8 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
       "Business and technology journalism · analytical watch requiring primary-data corroboration",
     publishedAt: "2026-07-16",
     updatedAt: "2026-07-16T08:32:00-07:00",
-    sourceUrl: "https://www.businessinsider.com/san-francisco-billionaires-anthropic-openai-wealth-gap-2026-7",
+    sourceUrl:
+      "https://www.businessinsider.com/san-francisco-billionaires-anthropic-openai-wealth-gap-2026-7",
   },
   {
     id: "BE-2026-07-15-010",
@@ -842,7 +844,8 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     id: "BE-2026-08-22-041",
     rank: 41,
     status: "WATCH",
-    title: "Bay Area homelessness declines in several 2026 counts, but housing security remains unresolved",
+    title:
+      "Bay Area homelessness declines in several 2026 counts, but housing security remains unresolved",
     summary:
       "A May–August 2026 review of official Point-in-Time results, government releases, research, and reputable reporting finds meaningful declines in Alameda County and Oakland, with a broader regional decline across several reporting counties. The evidence is uneven: San Mateo and Napa rose, San Francisco changed its counting method and reported an increase in family homelessness, Berkeley sweep litigation foregrounded disability and property rights, Richmond continued temporary supportive housing, and Antioch rejected a major Homekey+ proposal. The synthesis concludes that the region is managing scarcity rather than ending it.",
     whyItMatters:
@@ -850,9 +853,11 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     watch:
       "Final 2026 PIT reports and methodology appendices for all nine counties; sheltered versus unsheltered changes; county HMIS inflow, exits, returns, and retention; permanent-housing and rental-assistance placements; encampment closure and displacement records; Berkeley litigation; Richmond temporary-housing expiration; Antioch’s alternative plan after rejecting Homekey+; and exposure to federal funding changes.",
     geography: "Bay Area · nine-county regional relevance",
-    sourceClass: "Bay Evidence synthesis · official counts, government records, university research, and reputable journalism",
+    sourceClass:
+      "Bay Evidence synthesis · official counts, government records, university research, and reputable journalism",
     publishedAt: "2026-08-22",
     updatedAt: "2026-08-22T20:00:00-07:00",
-    sourceUrl: "https://docs.google.com/document/d/1ZjnFMI58v63R69dqQ8cTdQLgU-exfHgnVI1fMvn8N5c/edit",
+    sourceUrl:
+      "https://docs.google.com/document/d/1ZjnFMI58v63R69dqQ8cTdQLgU-exfHgnVI1fMvn8N5c/edit",
   },
 ];

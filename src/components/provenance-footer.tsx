@@ -4,11 +4,7 @@
 
 import type { Source } from "@/lib/sources";
 import { POSITION_LABEL } from "@/lib/sources";
-import {
-  FRESHNESS_LABEL,
-  QUALITY_LABEL,
-  computeFreshness,
-} from "@/lib/evidence/freshness";
+import { FRESHNESS_LABEL, QUALITY_LABEL, computeFreshness } from "@/lib/evidence/freshness";
 import { registryEntry, resolveGovernance } from "@/lib/evidence/registry";
 import { EvidenceBadge } from "./evidence-badge";
 
@@ -37,10 +33,7 @@ export function ProvenanceFooter({ source }: { source: Source }) {
   const registry = source.registryId ? registryEntry(source.registryId) : undefined;
 
   return (
-    <section
-      className="rule-top mt-6 pt-4"
-      aria-label={`Provenance for ${source.title}`}
-    >
+    <section className="rule-top mt-6 pt-4" aria-label={`Provenance for ${source.title}`}>
       <div className="mb-3 flex flex-wrap items-center gap-3">
         <span className="small-caps text-xs text-brick">Provenance</span>
         <EvidenceBadge source={source} size="md" />
@@ -71,13 +64,13 @@ export function ProvenanceFooter({ source }: { source: Source }) {
         </Row>
         <Row label="Published">{gov.publishedAt ?? DASH}</Row>
         <Row label="Retrieved">{source.retrievedAt ?? DASH}</Row>
-        <Row label="Expected cadence">{gov.expectedCadence ?? registry?.expectedCadence ?? DASH}</Row>
+        <Row label="Expected cadence">
+          {gov.expectedCadence ?? registry?.expectedCadence ?? DASH}
+        </Row>
         <Row label="Last reviewed">{source.lastReviewedAt ?? DASH}</Row>
         <Row label="Freshness">{FRESHNESS_LABEL[freshness]}</Row>
         <Row label="Evidence quality">{QUALITY_LABEL[quality]}</Row>
-        <Row label="Methodology">
-          {source.methodologyNote ?? DASH}
-        </Row>
+        <Row label="Methodology">{source.methodologyNote ?? DASH}</Row>
         <Row label="Limitations">{source.limitations ?? DASH}</Row>
         <Row label="Supersedes">
           {source.supersedes?.length ? source.supersedes.join(", ") : DASH}

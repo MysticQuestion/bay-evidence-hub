@@ -58,7 +58,8 @@ function ComparisonsPage() {
   const first = PIT_COUNTS.find((row) => row.county === county && row.year === fromYear);
   const second = PIT_COUNTS.find((row) => row.county === county && row.year === toYear);
   const sameYear = fromYear === toYear;
-  const partial = first?.countType === "Sheltered-Only Count" || second?.countType === "Sheltered-Only Count";
+  const partial =
+    first?.countType === "Sheltered-Only Count" || second?.countType === "Sheltered-Only Count";
   const hasBoth = Boolean(first && second);
   const change = first && second ? ((second.total - first.total) / first.total) * 100 : null;
   const caution = sameYear || partial || !hasBoth;
@@ -164,8 +165,8 @@ function ComparisonsPage() {
 
           <LimitsCard>
             <p>
-              This check establishes whether the selected values share the retained HUD series,
-              CoC geography, and full-count coverage label. It does not prove that local enumeration,
+              This check establishes whether the selected values share the retained HUD series, CoC
+              geography, and full-count coverage label. It does not prove that local enumeration,
               outreach, weather, participation, or field practice was identical between years.
             </p>
           </LimitsCard>
@@ -218,7 +219,9 @@ function Select({
       {label}
       <select value={value} onChange={(event) => onChange(event.target.value)}>
         {options.map((option) => (
-          <option key={option} value={option}>{option}</option>
+          <option key={option} value={option}>
+            {option}
+          </option>
         ))}
       </select>
     </label>

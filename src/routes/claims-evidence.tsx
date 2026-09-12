@@ -28,16 +28,25 @@ function ClaimsEvidencePage() {
             <tbody>
               {CLAIMS_EVIDENCE.map((item, index) => (
                 <tr key={item.claim} className="border-b border-border align-top">
-                  <td className="py-5 pr-5 font-mono text-xs text-muted-foreground">C{index + 1}</td>
-                  <td className="py-5 pr-8 font-serif text-xl leading-snug text-foreground">“{item.claim}”</td>
-                  <td className="py-5 text-sm leading-relaxed text-foreground/85">{item.evidenceNeeded}</td>
+                  <td className="py-5 pr-5 font-mono text-xs text-muted-foreground">
+                    C{index + 1}
+                  </td>
+                  <td className="py-5 pr-8 font-serif text-xl leading-snug text-foreground">
+                    “{item.claim}”
+                  </td>
+                  <td className="py-5 text-sm leading-relaxed text-foreground/85">
+                    {item.evidenceNeeded}
+                  </td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
         <p className="mt-6 max-w-3xl text-sm text-muted-foreground">
-          A claim may be politically popular, emotionally compelling, or partly true and still require narrower definitions, a valid comparison group, consistent denominators, longitudinal follow-up, and source provenance before it can support a defensible conclusion.
+          A claim may be politically popular, emotionally compelling, or partly true and still
+          require narrower definitions, a valid comparison group, consistent denominators,
+          longitudinal follow-up, and source provenance before it can support a defensible
+          conclusion.
         </p>
       </main>
     </>

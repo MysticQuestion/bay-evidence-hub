@@ -103,11 +103,7 @@ function DownloadsPage() {
             <button
               type="button"
               onClick={() =>
-                download(
-                  "bay-evidence-source-ledger.csv",
-                  sourcesCsv(),
-                  "text/csv;charset=utf-8",
-                )
+                download("bay-evidence-source-ledger.csv", sourcesCsv(), "text/csv;charset=utf-8")
               }
               className="mt-5 border border-brick px-4 py-2 text-sm font-semibold text-brick hover:bg-brick hover:text-white"
             >
@@ -119,26 +115,42 @@ function DownloadsPage() {
         <section className="mt-8 border-y border-border py-6">
           <div className="small-caps text-xs text-brick">Data dictionary</div>
           <dl className="mt-4 grid gap-4 text-sm sm:grid-cols-2">
-            <Field label="id" value="Stable Bay Evidence source identifier derived from the internal ledger ID." />
-            <Field label="publisher" value="Publisher or issuing institution currently recorded in the ledger." />
-            <Field label="geography" value="Jurisdiction or geographic relevance recorded for the source." />
-            <Field label="evidence_tier" value="A–E evidentiary role under the published Bay Evidence methodology." />
-            <Field label="access_status" value="Current link-audit state; it is not a quality score for the source's claims." />
+            <Field
+              label="id"
+              value="Stable Bay Evidence source identifier derived from the internal ledger ID."
+            />
+            <Field
+              label="publisher"
+              value="Publisher or issuing institution currently recorded in the ledger."
+            />
+            <Field
+              label="geography"
+              value="Jurisdiction or geographic relevance recorded for the source."
+            />
+            <Field
+              label="evidence_tier"
+              value="A–E evidentiary role under the published Bay Evidence methodology."
+            />
+            <Field
+              label="access_status"
+              value="Current link-audit state; it is not a quality score for the source's claims."
+            />
             <Field label="url" value="Current public destination recorded for the source." />
           </dl>
         </section>
 
         <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted-foreground">
           <p>
-            The current ledger does not yet contain verified author, DOI, archive URL, retrieval date,
-            paywall state, or a source-type field independent of evidence tier. Those fields will be
-            added only after record-level bibliographic verification; this export does not infer them.
+            The current ledger does not yet contain verified author, DOI, archive URL, retrieval
+            date, paywall state, or a source-type field independent of evidence tier. Those fields
+            will be added only after record-level bibliographic verification; this export does not
+            infer them.
           </p>
           <p>
             To the extent Bay Evidence holds rights in the original compilation and metadata, that
             material is made available under Creative Commons Attribution 4.0 International (CC BY
-            4.0). Underlying publications, datasets, images, and third-party content remain subject to
-            the rights and terms of their original publishers.
+            4.0). Underlying publications, datasets, images, and third-party content remain subject
+            to the rights and terms of their original publishers.
           </p>
         </div>
       </main>

@@ -32,7 +32,10 @@ export function EditorialImage({
           alt={image.alt}
           width={image.width}
           height={image.height}
-          sizes={image.sizes ?? "(min-width: 1280px) 1152px, (min-width: 768px) calc(100vw - 3rem), calc(100vw - 3rem)"}
+          sizes={
+            image.sizes ??
+            "(min-width: 1280px) 1152px, (min-width: 768px) calc(100vw - 3rem), calc(100vw - 3rem)"
+          }
           className={`${RATIO_CLASSES[ratio]} w-full object-cover contrast-[1.03] saturate-[0.96]`}
           style={{ objectPosition: image.position ?? "center" }}
           loading={eager ? "eager" : "lazy"}

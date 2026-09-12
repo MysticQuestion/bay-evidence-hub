@@ -50,12 +50,7 @@ export type HelpCounty =
 export type ResourceStatus =
   "VERIFIED" | "UNVERIFIED" | "NEEDS_UPDATE" | "INACTIVE" | "PENDING_VERIFICATION";
 
-export type AccessMethod =
-  | "walk-in"
-  | "referral"
-  | "call-first"
-  | "call-or-email"
-  | "varies";
+export type AccessMethod = "walk-in" | "referral" | "call-first" | "call-or-email" | "varies";
 
 export interface HelpResource {
   /** Stable resource ID. Format: HELP-{COUNTY_CODE}-{NNNN} */
@@ -394,12 +389,7 @@ export const HELP_RESOURCES: HelpResource[] = [
     program: "Hedco Wellness Center — Hayward",
     categories: ["behavioral-health", "housing-crisis", "employment", "navigation"],
     counties: ["Alameda"],
-    serviceTypes: [
-      "Behavioral health",
-      "Employment",
-      "Housing resources",
-      "Peer groups",
-    ],
+    serviceTypes: ["Behavioral health", "Employment", "Housing resources", "Peer groups"],
     phone: "510-247-8235",
     website: "https://bayareacs.org/alameda-county/",
     address: "590 B Street, Hayward, CA",
@@ -447,8 +437,7 @@ export const HELP_RESOURCES: HelpResource[] = [
     website: "https://bayareacs.org/alameda-county/",
     serviceArea: "Alameda County",
     accessMethod: "referral",
-    referralRequirement:
-      "Referral by email to referrals@bayareacs.org. No walk-ins accepted.",
+    referralRequirement: "Referral by email to referrals@bayareacs.org. No walk-ins accepted.",
     lastVerified: "2026-07-27",
     verificationSource: "https://bayareacs.org/alameda-county/",
     status: "VERIFIED",
@@ -465,8 +454,7 @@ export const HELP_RESOURCES: HelpResource[] = [
     website: "https://bayareacs.org/alameda-county/",
     serviceArea: "Alameda County",
     accessMethod: "referral",
-    referralRequirement:
-      "Referral by a hospital case manager or social worker. No walk-ins.",
+    referralRequirement: "Referral by a hospital case manager or social worker. No walk-ins.",
     lastVerified: "2026-07-27",
     verificationSource: "https://bayareacs.org/alameda-county/",
     status: "VERIFIED",
@@ -601,13 +589,7 @@ export const HELP_RESOURCES: HelpResource[] = [
     id: "HELP-ALA-0013",
     organization: "Building Opportunities for Self-Sufficiency (BOSS)",
     program: "Main office and housing information",
-    categories: [
-      "housing-crisis",
-      "navigation",
-      "behavioral-health",
-      "reentry",
-      "employment",
-    ],
+    categories: ["housing-crisis", "navigation", "behavioral-health", "reentry", "employment"],
     counties: ["Alameda"],
     serviceTypes: [
       "Shelter (network)",
@@ -743,8 +725,7 @@ export const HELP_RESOURCES: HelpResource[] = [
     website: "https://lifemoves.org",
     serviceArea: "San Mateo and Santa Clara counties",
     accessMethod: "referral",
-    referralRequirement:
-      "Access typically through Coordinated Entry, county referral, or 211.",
+    referralRequirement: "Access typically through Coordinated Entry, county referral, or 211.",
     lastVerified: "2026-07-27",
     verificationSource: "https://lifemoves.org",
     status: "VERIFIED",
@@ -778,7 +759,12 @@ export const HELP_RESOURCES: HelpResource[] = [
     categories: ["at-risk", "legal", "navigation"],
     counties: ["Alameda"],
     serviceArea: "Oakland",
-    serviceTypes: ["Eviction prevention", "Tenant legal services", "Housing stabilization", "Supportive services"],
+    serviceTypes: [
+      "Eviction prevention",
+      "Tenant legal services",
+      "Housing stabilization",
+      "Supportive services",
+    ],
     phone: "510-899-9289",
     email: "KeepOaklandHoused@bayareacs.org",
     website: "https://www.keepoaklandhoused.org/howtogethelp",
@@ -796,12 +782,18 @@ export const HELP_RESOURCES: HelpResource[] = [
     categories: ["at-risk", "legal", "domestic-violence"],
     counties: ["Alameda"],
     serviceArea: "Alameda County and the Bay Area",
-    serviceTypes: ["Tenant legal advice", "Housing preservation", "Consumer protection", "Domestic-violence legal assistance"],
+    serviceTypes: [
+      "Tenant legal advice",
+      "Housing preservation",
+      "Consumer protection",
+      "Domestic-violence legal assistance",
+    ],
     phone: "1-800-551-5554",
     website: "https://baylegal.org/",
     accessMethod: "call-first",
     lastVerified: "2026-08-14",
-    verificationSource: "https://www.oaklandcityattorney.org/about/community-initiatives/neighborhood-law-corps/find-legal-assistance/",
+    verificationSource:
+      "https://www.oaklandcityattorney.org/about/community-initiatives/neighborhood-law-corps/find-legal-assistance/",
     status: "VERIFIED",
     notes:
       "The Oakland City Attorney’s legal-assistance directory identifies Bay Area Legal Aid and its Legal Advice Line. Call for current intake hours and case eligibility.",
@@ -814,7 +806,12 @@ export const HELP_RESOURCES: HelpResource[] = [
     counties: ["Alameda"],
     serviceArea: "Oakland and the East Bay",
     populations: ["Low-income tenants", "Immigrant communities", "Workers"],
-    serviceTypes: ["Tenant rights", "Housing legal services", "Immigration legal services", "Workers' rights"],
+    serviceTypes: [
+      "Tenant rights",
+      "Housing legal services",
+      "Immigration legal services",
+      "Workers' rights",
+    ],
     phone: "510-437-1554",
     email: "cctr@centrolegal.org",
     website: "https://www.centrolegal.org/",
@@ -833,7 +830,12 @@ export const HELP_RESOURCES: HelpResource[] = [
     counties: ["Alameda"],
     serviceArea: "Oakland and Alameda County",
     populations: ["Individual adults", "Families with children", "Young adults"],
-    serviceTypes: ["Emergency housing", "Transitional support", "Family programs", "Housing navigation"],
+    serviceTypes: [
+      "Emergency housing",
+      "Transitional support",
+      "Family programs",
+      "Housing navigation",
+    ],
     website: "https://www.eocp.net/residential-services/",
     accessMethod: "call-first",
     lastVerified: "2026-08-14",
@@ -864,11 +866,26 @@ export const HELP_RESOURCES: HelpResource[] = [
     id: "HELP-ALA-0106",
     organization: "Covenant House California",
     program: "Oakland shelter and support for young adults",
-    categories: ["youth", "housing-crisis", "health", "behavioral-health", "employment", "legal", "lgbtq"],
+    categories: [
+      "youth",
+      "housing-crisis",
+      "health",
+      "behavioral-health",
+      "employment",
+      "legal",
+      "lgbtq",
+    ],
     counties: ["Alameda"],
     serviceArea: "Oakland",
     populations: ["Young people ages 18–24", "LGBTQ+ young people"],
-    serviceTypes: ["Emergency shelter", "Drop-in services", "Transitional housing", "Healthcare", "Education and employment", "Case management"],
+    serviceTypes: [
+      "Emergency shelter",
+      "Drop-in services",
+      "Transitional housing",
+      "Healthcare",
+      "Education and employment",
+      "Case management",
+    ],
     phone: "510-379-1010",
     website: "https://www.covenanthouse.org/homeless-shelters/oakland-california",
     address: "200 Harrison Street, Oakland, CA 94607",
@@ -885,11 +902,25 @@ export const HELP_RESOURCES: HelpResource[] = [
     id: "HELP-ALA-0107",
     organization: "Swords to Plowshares",
     program: "Oakland Veterans Center",
-    categories: ["veterans", "housing-crisis", "at-risk", "legal", "employment", "behavioral-health", "navigation"],
+    categories: [
+      "veterans",
+      "housing-crisis",
+      "at-risk",
+      "legal",
+      "employment",
+      "behavioral-health",
+      "navigation",
+    ],
     counties: ["Alameda"],
     serviceArea: "Oakland and the East Bay",
     populations: ["Veterans"],
-    serviceTypes: ["Housing assistance", "Benefits and legal support", "Employment", "Case management", "Wellness services"],
+    serviceTypes: [
+      "Housing assistance",
+      "Benefits and legal support",
+      "Employment",
+      "Case management",
+      "Wellness services",
+    ],
     phone: "510-844-7500",
     website: "https://www.swords-to-plowshares.org/",
     address: "330 Franklin Street, Suite 100, Oakland, CA 94607",

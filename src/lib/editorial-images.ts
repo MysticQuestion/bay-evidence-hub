@@ -19,7 +19,8 @@ export const EDITORIAL_IMAGES = {
   region: {
     src: supplied("san-francisco-sunset-panorama.jpg"),
     alt: "San Francisco skyline and Bay Bridge beneath an expansive orange and violet sunset",
-    caption: "Regional systems connect neighborhoods, cities, public institutions, and infrastructure across the Bay.",
+    caption:
+      "Regional systems connect neighborhoods, cities, public institutions, and infrastructure across the Bay.",
     credit: photographerCredit,
     license: photographerLicense,
     position: "center 44%",
@@ -29,7 +30,8 @@ export const EDITORIAL_IMAGES = {
   bay: {
     src: supplied("bay-bridge-solar-alignment.jpg"),
     alt: "Sun aligned above the Bay Bridge tower between downtown San Francisco buildings",
-    caption: "The Bay's transportation systems structure daily movement across jurisdictional lines.",
+    caption:
+      "The Bay's transportation systems structure daily movement across jurisdictional lines.",
     credit: photographerCredit,
     license: photographerLicense,
     position: "center 48%",
@@ -39,7 +41,8 @@ export const EDITORIAL_IMAGES = {
   housing: {
     src: supplied("san-francisco-fog-skyline.jpg"),
     alt: "San Francisco towers rising above a dense bank of fog",
-    caption: "Housing conditions become legible through the relationship between land, buildings, public decisions, and lived experience.",
+    caption:
+      "Housing conditions become legible through the relationship between land, buildings, public decisions, and lived experience.",
     credit: photographerCredit,
     license: photographerLicense,
     position: "center 42%",
@@ -59,7 +62,8 @@ export const EDITORIAL_IMAGES = {
   construction: {
     src: supplied("golden-gate-west-tower.jpg"),
     alt: "Golden Gate Bridge western tower illuminated against the Marin Headlands",
-    caption: "Infrastructure records reveal the long-term public choices embedded in the region's physical form.",
+    caption:
+      "Infrastructure records reveal the long-term public choices embedded in the region's physical form.",
     credit: photographerCredit,
     license: photographerLicense,
     position: "center",
@@ -69,7 +73,8 @@ export const EDITORIAL_IMAGES = {
   civic: {
     src: supplied("alcatraz-rainbow-aerial.jpg"),
     alt: "Rainbow spanning the northern San Francisco waterfront with Alcatraz centered beyond the marina",
-    caption: "Public accountability joins institutions, property, infrastructure, and the geography they govern.",
+    caption:
+      "Public accountability joins institutions, property, infrastructure, and the geography they govern.",
     credit: photographerCredit,
     license: photographerLicense,
     position: "center 48%",
@@ -89,7 +94,8 @@ export const EDITORIAL_IMAGES = {
   street: {
     src: supplied("golden-gate-moonrise.jpg"),
     alt: "Full moon positioned above the Golden Gate Bridge tower and waterfront",
-    caption: "Documentary observation preserves the local setting in which regional policy is experienced.",
+    caption:
+      "Documentary observation preserves the local setting in which regional policy is experienced.",
     credit: photographerCredit,
     license: photographerLicense,
     position: "center 42%",

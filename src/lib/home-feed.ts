@@ -121,7 +121,8 @@ export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
     id: "home-2026-08-13-ebaldc-property-management-transition",
     kind: "News",
     publishedAt: "2026-08-13",
-    title: "Oakland affordable-housing nonprofit plans property-management transition affecting 81 workers",
+    title:
+      "Oakland affordable-housing nonprofit plans property-management transition affecting 81 workers",
     publisher: "San Francisco Chronicle",
     geography: "East Bay · Alameda + Contra Costa counties",
     summary:

@@ -50,6 +50,8 @@ const REPORTS = [
       "An evidence brief connecting San Francisco's 2026 Point-in-Time reductions to shelter expansion, enforcement, HMIS system performance, housing retention, and the rise in family homelessness.",
     route: "/reports/2026-pit-demographic-divergence",
     pdf: "/reports/beyond-visibility-july-2026.pdf",
+    disclosure:
+      "PDF note: this edition includes an image asset whose embedded metadata marks it as trained algorithmic media.",
   },
   {
     number: "03",
@@ -96,7 +98,9 @@ function ReportsArchivePage() {
 
         <section aria-labelledby="series-title" className="mb-16">
           <div className="border-b-2 border-[var(--stone-ink)] pb-3">
-            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Publication system</div>
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">
+              Publication system
+            </div>
             <h2 id="series-title" className="mt-2 font-serif text-4xl">
               Two recurring research formats
             </h2>
@@ -114,7 +118,9 @@ function ReportsArchivePage() {
             ))}
           </div>
           <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            Each publication should identify its evidentiary status and provide only formats that are actually available. Internal production plans remain in the repository rather than on public pages.
+            Each publication should identify its evidentiary status and provide only formats that
+            are actually available. Internal production plans remain in the repository rather than
+            on public pages.
           </p>
         </section>
 
@@ -149,20 +155,29 @@ function ReportsArchivePage() {
                   <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
                     {report.date} · {report.status}
                   </div>
-                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">{report.title}</h3>
+                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">
+                    {report.title}
+                  </h3>
                   <p className="mt-2 max-w-3xl font-serif text-lg italic leading-relaxed text-muted-foreground">
                     {report.subtitle}
                   </p>
                   <p className="mt-5 max-w-3xl text-sm leading-relaxed text-foreground/80">
                     {report.description}
                   </p>
+                  {"disclosure" in report && report.disclosure ? (
+                    <p className="mt-3 max-w-3xl text-xs leading-relaxed text-muted-foreground">
+                      {report.disclosure}
+                    </p>
+                  ) : null}
                 </div>
                 <div className="flex flex-col gap-3 md:items-stretch">
                   <a
                     href={report.route}
                     className="border border-primary bg-primary px-4 py-2 text-center text-sm font-semibold text-primary-foreground hover:opacity-90"
                   >
-                    {report.status === "Editorial hold" ? "View document under review" : "Read report online"}
+                    {report.status === "Editorial hold"
+                      ? "View document under review"
+                      : "Read report online"}
                   </a>
                   {report.pdf ? (
                     <a

@@ -6,6 +6,7 @@ import { GlobalSearch } from "@/components/global-search";
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
 const EDITORIAL_EMAIL = "editor@bayevidence.com";
 const FOR_THE_RECORD_HREF = "https://for-the-record-nu.vercel.app";
+const SUPPORT_QR_PATH = "/bay-evidence-support-qr.svg";
 
 const NAV = [
   { to: "/changes", label: "Latest" },
@@ -103,7 +104,7 @@ export function SiteFooter() {
   return (
     <footer className="prime-footer">
       <div className="mx-auto max-w-7xl px-6 py-12 text-sm">
-        <div className="grid gap-10 md:grid-cols-[1.1fr_.8fr_.8fr_.8fr]">
+        <div className="grid gap-10 xl:grid-cols-[1.1fr_.8fr_.8fr_.8fr_.9fr]">
           <div>
             <img
               src="/brand/bay-evidence-mark.webp"
@@ -192,6 +193,32 @@ export function SiteFooter() {
             >
               Project support ↗
             </a>
+          </div>
+          <div>
+            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
+              Support independent research
+            </div>
+            <p className="prime-footer-muted mt-4 max-w-xs leading-relaxed">
+              Bay Evidence remains freely available through direct reader support.
+            </p>
+            <figure className="mt-4 max-w-[11rem]">
+              <a
+                className="block rounded-sm bg-white p-3 shadow-sm ring-1 ring-white/85 transition-transform duration-200 ease-out hover:-translate-y-0.5 hover:shadow-md motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+                href={SUPPORT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src={SUPPORT_QR_PATH}
+                  alt="QR code to support Bay Evidence with a contribution"
+                  className="h-auto w-full object-contain"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption className="prime-footer-muted mt-2 text-xs">
+                Scan to support Bay Evidence.
+              </figcaption>
+            </figure>
           </div>
         </div>
         <div className="prime-footer-muted mt-10 flex flex-wrap justify-between gap-3 border-t border-current pt-5 font-mono text-[10px] uppercase tracking-[.12em]">

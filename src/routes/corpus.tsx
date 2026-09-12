@@ -127,38 +127,65 @@ function CorpusPage() {
       <main className="mx-auto max-w-5xl px-6 py-10 space-y-16">
         <section className="rule-bottom pb-10">
           <p className="font-serif text-2xl leading-relaxed text-foreground">
-            Over the past decade, Bay Area research has moved from describing visible street homelessness toward a more complete account of housing scarcity, poverty, aging, disability, behavioral health, racial inequality, institutional discharge, regional governance, and the performance of public systems.
+            Over the past decade, Bay Area research has moved from describing visible street
+            homelessness toward a more complete account of housing scarcity, poverty, aging,
+            disability, behavioral health, racial inequality, institutional discharge, regional
+            governance, and the performance of public systems.
           </p>
           <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
-            Geographic frame: Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, and Sonoma Counties.
+            Geographic frame: Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa
+            Clara, Solano, and Sonoma Counties.
           </p>
           <div className="mt-6 flex flex-wrap gap-4 text-sm">
-            <Link to="/library" className="font-semibold text-brick hover:underline">Search the evidence library →</Link>
-            <Link to="/source-landscape" className="font-semibold text-brick hover:underline">Open the national and California source landscape →</Link>
-            <Link to="/reports" className="text-muted-foreground hover:text-brick">Read CTI research reports →</Link>
+            <Link to="/library" className="font-semibold text-brick hover:underline">
+              Search the evidence library →
+            </Link>
+            <Link to="/source-landscape" className="font-semibold text-brick hover:underline">
+              Open the national and California source landscape →
+            </Link>
+            <Link to="/reports" className="text-muted-foreground hover:text-brick">
+              Read CTI research reports →
+            </Link>
           </div>
         </section>
 
         <section className="border-l-4 border-brick pl-6">
           <div className="small-caps text-xs text-brick">A crucial counting distinction</div>
-          <h2 className="mt-2 font-serif text-3xl">A PIT count is not the number of people who experience homelessness during a year.</h2>
+          <h2 className="mt-2 font-serif text-3xl">
+            A PIT count is not the number of people who experience homelessness during a year.
+          </h2>
           <p className="mt-4 text-sm leading-relaxed text-foreground/85">
-            A Point-in-Time count is a single-night estimate. Unsheltered estimates are sensitive to weather, volunteer capacity, geographic coverage, survey design, classification practices, enumeration timing, and local methodology. Annual HMIS or ONE System data measure a different population: people interacting with participating services over a longer period. Point-in-time stock, annual service flow, inflow, and durable exits answer different questions.
+            A Point-in-Time count is a single-night estimate. Unsheltered estimates are sensitive to
+            weather, volunteer capacity, geographic coverage, survey design, classification
+            practices, enumeration timing, and local methodology. Annual HMIS or ONE System data
+            measure a different population: people interacting with participating services over a
+            longer period. Point-in-time stock, annual service flow, inflow, and durable exits
+            answer different questions.
           </p>
         </section>
 
         <section>
           <h2 className="font-serif text-3xl">Twenty important starting points</h2>
-          <p className="mt-3 max-w-3xl text-sm text-muted-foreground">A concise starting library for understanding the region's research, policy, and accountability record.</p>
+          <p className="mt-3 max-w-3xl text-sm text-muted-foreground">
+            A concise starting library for understanding the region's research, policy, and
+            accountability record.
+          </p>
           <ol className="mt-6 divide-y divide-border border-y border-border">
             {CORE_LIBRARY.map((item, index) => (
               <li key={item} className="grid grid-cols-[3rem_1fr] gap-3 py-4">
-                <span className="font-mono text-xs text-muted-foreground">{String(index + 1).padStart(2, "0")}</span>
+                <span className="font-mono text-xs text-muted-foreground">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
                 <span className="font-serif text-lg leading-snug">{item}</span>
               </li>
             ))}
           </ol>
-          <Link to="/library" className="mt-5 inline-block text-sm font-semibold text-brick hover:underline">Search titles and open source links →</Link>
+          <Link
+            to="/library"
+            className="mt-5 inline-block text-sm font-semibold text-brick hover:underline"
+          >
+            Search titles and open source links →
+          </Link>
         </section>
 
         <section>
@@ -189,16 +216,26 @@ function CorpusPage() {
         <section className="grid gap-6 md:grid-cols-2">
           <div className="border border-border p-6">
             <div className="small-caps text-xs text-brick">Producing homelessness</div>
-            <p className="mt-3 text-sm leading-relaxed text-foreground/85">Housing affordability, income inadequacy, eviction, benefit interruption, institutional discharge, family-network exhaustion, violence, and other pathways that produce or precipitate housing loss.</p>
+            <p className="mt-3 text-sm leading-relaxed text-foreground/85">
+              Housing affordability, income inadequacy, eviction, benefit interruption,
+              institutional discharge, family-network exhaustion, violence, and other pathways that
+              produce or precipitate housing loss.
+            </p>
           </div>
           <div className="border border-border p-6">
             <div className="small-caps text-xs text-brick">Managing homelessness</div>
-            <p className="mt-3 text-sm leading-relaxed text-foreground/85">Shelter, outreach, coordinated entry, encampment operations, policing, treatment, interim housing, permanent supportive housing, nonprofit contracting, and administrative performance after homelessness occurs.</p>
+            <p className="mt-3 text-sm leading-relaxed text-foreground/85">
+              Shelter, outreach, coordinated entry, encampment operations, policing, treatment,
+              interim housing, permanent supportive housing, nonprofit contracting, and
+              administrative performance after homelessness occurs.
+            </p>
           </div>
         </section>
 
         <section>
-          <h2 className="font-serif text-3xl">Four major explanations the evidence must hold together</h2>
+          <h2 className="font-serif text-3xl">
+            Four major explanations the evidence must hold together
+          </h2>
           <ol className="mt-6 grid gap-px border border-border bg-border md:grid-cols-2">
             {[
               "Housing affordability and displacement",
@@ -216,7 +253,9 @@ function CorpusPage() {
 
         <section>
           <h2 className="font-serif text-3xl">Major research gaps</h2>
-          <p className="mt-3 text-sm text-muted-foreground">Important questions that remain unresolved across the regional evidence base.</p>
+          <p className="mt-3 text-sm text-muted-foreground">
+            Important questions that remain unresolved across the regional evidence base.
+          </p>
           <div className="mt-6 divide-y divide-border border-y border-border">
             {UNKNOWN_REGISTRY.map((item) => (
               <div key={item.question} className="py-5">
@@ -230,10 +269,17 @@ function CorpusPage() {
         <section className="rule-top pt-8">
           <h2 className="font-serif text-3xl">Final assessment</h2>
           <p className="mt-4 font-serif text-2xl leading-relaxed text-foreground">
-            The decade's literature leads to a more difficult conclusion than either major political camp usually permits: the Bay Area does not have one homelessness crisis.
+            The decade's literature leads to a more difficult conclusion than either major political
+            camp usually permits: the Bay Area does not have one homelessness crisis.
           </p>
           <p className="mt-5 text-[15px] leading-7 text-foreground/85">
-            The region has constructed a highly stratified housing market that continually exposes low-income people to severe housing instability, while a divided homelessness system struggles to distinguish, treat, shelter, house, and support populations with very different needs. Once people become homeless, homelessness itself compounds illness, injury, isolation, victimization, substance use, and institutional dependency. Political systems frequently measure the visibility of the crisis more effectively than durable resolution.
+            The region has constructed a highly stratified housing market that continually exposes
+            low-income people to severe housing instability, while a divided homelessness system
+            struggles to distinguish, treat, shelter, house, and support populations with very
+            different needs. Once people become homeless, homelessness itself compounds illness,
+            injury, isolation, victimization, substance use, and institutional dependency. Political
+            systems frequently measure the visibility of the crisis more effectively than durable
+            resolution.
           </p>
         </section>
       </main>

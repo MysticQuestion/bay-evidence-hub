@@ -66,6 +66,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport } from './routes/reports.california-at-edge-of-the-american-housing-crisis'
+import { Route as ReportsAdministrativeExceptionConstitutionalErosionRouteImport } from './routes/reports.administrative-exception-constitutional-erosion'
 import { Route as Reports2026PitDemographicDivergenceRouteImport } from './routes/reports.2026-pit-demographic-divergence'
 import { Route as QuestionsSlugRouteImport } from './routes/questions.$slug'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
@@ -368,6 +369,12 @@ const ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute =
     path: '/california-at-edge-of-the-american-housing-crisis',
     getParentRoute: () => ReportsRoute,
   } as any)
+const ReportsAdministrativeExceptionConstitutionalErosionRoute =
+  ReportsAdministrativeExceptionConstitutionalErosionRouteImport.update({
+    id: '/administrative-exception-constitutional-erosion',
+    path: '/administrative-exception-constitutional-erosion',
+    getParentRoute: () => ReportsRoute,
+  } as any)
 const Reports2026PitDemographicDivergenceRoute =
   Reports2026PitDemographicDivergenceRouteImport.update({
     id: '/2026-pit-demographic-divergence',
@@ -513,6 +520,7 @@ export interface FileRoutesByFullPath {
   '/programs/$slug': typeof ProgramsSlugRoute
   '/questions/$slug': typeof QuestionsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
+  '/reports/administrative-exception-constitutional-erosion': typeof ReportsAdministrativeExceptionConstitutionalErosionRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs/': typeof ProgramsIndexRoute
   '/citizens-transparency/projects/$project': typeof CitizensTransparencyProjectsProjectRoute
@@ -586,6 +594,7 @@ export interface FileRoutesByTo {
   '/programs/$slug': typeof ProgramsSlugRoute
   '/questions/$slug': typeof QuestionsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
+  '/reports/administrative-exception-constitutional-erosion': typeof ReportsAdministrativeExceptionConstitutionalErosionRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs': typeof ProgramsIndexRoute
   '/citizens-transparency/projects/$project': typeof CitizensTransparencyProjectsProjectRoute
@@ -660,6 +669,7 @@ export interface FileRoutesById {
   '/programs/$slug': typeof ProgramsSlugRoute
   '/questions/$slug': typeof QuestionsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
+  '/reports/administrative-exception-constitutional-erosion': typeof ReportsAdministrativeExceptionConstitutionalErosionRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs/': typeof ProgramsIndexRoute
   '/citizens-transparency/projects/$project': typeof CitizensTransparencyProjectsProjectRoute
@@ -735,6 +745,7 @@ export interface FileRouteTypes {
     | '/programs/$slug'
     | '/questions/$slug'
     | '/reports/2026-pit-demographic-divergence'
+    | '/reports/administrative-exception-constitutional-erosion'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs/'
     | '/citizens-transparency/projects/$project'
@@ -808,6 +819,7 @@ export interface FileRouteTypes {
     | '/programs/$slug'
     | '/questions/$slug'
     | '/reports/2026-pit-demographic-divergence'
+    | '/reports/administrative-exception-constitutional-erosion'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs'
     | '/citizens-transparency/projects/$project'
@@ -881,6 +893,7 @@ export interface FileRouteTypes {
     | '/programs/$slug'
     | '/questions/$slug'
     | '/reports/2026-pit-demographic-divergence'
+    | '/reports/administrative-exception-constitutional-erosion'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs/'
     | '/citizens-transparency/projects/$project'
@@ -1348,6 +1361,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport
       parentRoute: typeof ReportsRoute
     }
+    '/reports/administrative-exception-constitutional-erosion': {
+      id: '/reports/administrative-exception-constitutional-erosion'
+      path: '/administrative-exception-constitutional-erosion'
+      fullPath: '/reports/administrative-exception-constitutional-erosion'
+      preLoaderRoute: typeof ReportsAdministrativeExceptionConstitutionalErosionRouteImport
+      parentRoute: typeof ReportsRoute
+    }
     '/reports/2026-pit-demographic-divergence': {
       id: '/reports/2026-pit-demographic-divergence'
       path: '/2026-pit-demographic-divergence'
@@ -1521,12 +1541,15 @@ const QuestionsRouteWithChildren = QuestionsRoute._addFileChildren(
 
 interface ReportsRouteChildren {
   Reports2026PitDemographicDivergenceRoute: typeof Reports2026PitDemographicDivergenceRoute
+  ReportsAdministrativeExceptionConstitutionalErosionRoute: typeof ReportsAdministrativeExceptionConstitutionalErosionRoute
   ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute: typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
 }
 
 const ReportsRouteChildren: ReportsRouteChildren = {
   Reports2026PitDemographicDivergenceRoute:
     Reports2026PitDemographicDivergenceRoute,
+  ReportsAdministrativeExceptionConstitutionalErosionRoute:
+    ReportsAdministrativeExceptionConstitutionalErosionRoute,
   ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute:
     ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute,
 }

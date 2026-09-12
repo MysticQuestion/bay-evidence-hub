@@ -29,7 +29,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-09-10-051",
     publishedAt: "2026-09-10",
-    title: "Mayor Lurie Unveils Sweeping Package With Immediate Actions to Address San Francisco’s Rent Emergency",
+    title:
+      "Mayor Lurie Unveils Sweeping Package With Immediate Actions to Address San Francisco’s Rent Emergency",
     publisher: "City and County of San Francisco",
     geography: "San Francisco",
     county: "San Francisco",
@@ -44,7 +45,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-09-09-050",
     publishedAt: "2026-09-09",
-    title: "$27 Million in Tax Credits Clears Path for Affordable Housing at Former Coast Guard Site",
+    title:
+      "$27 Million in Tax Credits Clears Path for Affordable Housing at Former Coast Guard Site",
     publisher: "County of Marin",
     geography: "Point Reyes Station · Marin County",
     county: "Marin",
@@ -88,7 +90,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-09-06-047",
     publishedAt: "2026-09-06",
-    title: "San Francisco ties homelessness contracts to results as service providers worry about cuts",
+    title:
+      "San Francisco ties homelessness contracts to results as service providers worry about cuts",
     publisher: "Bay City News / Local News Matters",
     geography: "San Francisco",
     county: "San Francisco",
@@ -103,13 +106,15 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-09-05-046",
     publishedAt: "2026-09-05",
-    title: "‘She better start acting right’: Newly released recordings reveal more about Oakland corruption case",
+    title:
+      "‘She better start acting right’: Newly released recordings reveal more about Oakland corruption case",
     publisher: "San Francisco Chronicle",
     geography: "Oakland · Alameda County",
     county: "Alameda",
     topic: "Public contracting · Modular housing · Federal corruption case",
     articleType: "reporting",
-    sourceUrl: "https://www.sfchronicle.com/eastbay/article/sheng-thao-phone-call-yacht-andy-duong-22418140.php",
+    sourceUrl:
+      "https://www.sfchronicle.com/eastbay/article/sheng-thao-phone-call-yacht-andy-duong-22418140.php",
     intakeSource: "Manual editorial review",
     editorNote:
       "The article describes recordings cited in a federal filing concerning alleged pressure tied to modular-housing contracts. Allegations are not findings; all defendants have pleaded not guilty.",
@@ -131,7 +136,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-09-02-044",
     publishedAt: "2026-09-02",
-    title: "A door that locks, a place to sleep: Designing tiny houses as a path out of homelessness",
+    title:
+      "A door that locks, a place to sleep: Designing tiny houses as a path out of homelessness",
     publisher: "Bay City News / Local News Matters",
     geography: "Bay Area",
     county: "Regional",
@@ -190,7 +196,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-07-06-009",
     publishedAt: "2026-07-06",
-    title: "Berkeley slashes 2 safety net programs — a mental health crisis team and a homeless shelter",
+    title:
+      "Berkeley slashes 2 safety net programs — a mental health crisis team and a homeless shelter",
     publisher: "Berkeleyside",
     geography: "Berkeley · Alameda County",
     county: "Alameda",
@@ -241,7 +248,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-07-13-013",
     publishedAt: "2026-07-13",
-    title: "Berkeley zoning board approves Shattuck mixed-use development, debates waiving affordable housing requirement",
+    title:
+      "Berkeley zoning board approves Shattuck mixed-use development, debates waiving affordable housing requirement",
     publisher: "Daily Cal",
     geography: "Berkeley · Alameda County",
     county: "Alameda",
@@ -280,7 +288,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-07-15-016",
     publishedAt: "2026-07-15",
-    title: "Alameda County supervisors approve sale of East Oakland property for affordable housing",
+    title:
+      "Alameda County supervisors approve sale of East Oakland property for affordable housing",
     publisher: "Local News Matters",
     geography: "Oakland · Alameda County",
     county: "Alameda",
@@ -304,10 +313,10 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     intakeSource: "IFTTT · Google News RSS",
   },
   {
-
     id: "NA-2026-07-20-020",
     publishedAt: "2026-07-20",
-    title: "Court Certifies Class of Unhoused People with Disabilities in Lawsuit Challenging Berkeley's Encampment Sweep Practices",
+    title:
+      "Court Certifies Class of Unhoused People with Disabilities in Lawsuit Challenging Berkeley's Encampment Sweep Practices",
     publisher: "Disability Rights Advocates",
     geography: "Berkeley · Alameda County",
     county: "Alameda",
@@ -315,7 +324,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     articleType: "reporting",
     sourceUrl: "https://dralegal.org/press/berkeley-encampment-sweeps-class-certification/",
     intakeSource: "IFTTT · Google News RSS",
-    editorNote: "Advocacy press release; class certification is procedural and not a merits judgment.",
+    editorNote:
+      "Advocacy press release; class certification is procedural and not a merits judgment.",
   },
   {
     id: "NA-2026-07-14-021",
@@ -326,7 +336,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     county: "California",
     topic: "Student homelessness · State budget · Identification",
     articleType: "reporting",
-    sourceUrl: "https://edsource.org/2026/california-schools-allocate-dedicated-funding-to-identify-homeless-students/762013",
+    sourceUrl:
+      "https://edsource.org/2026/california-schools-allocate-dedicated-funding-to-identify-homeless-students/762013",
     intakeSource: "IFTTT · Google News RSS",
   },
   {
@@ -340,7 +351,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     articleType: "analysis",
     sourceUrl: "https://www.kqed.org/arts/13991605/wood-street-oakland-documentary-caron-creighton",
     intakeSource: "IFTTT · Google News RSS",
-    editorNote: "Distinct critical review of the documentary, not a duplicate of the existing Oaklandside archive entry.",
+    editorNote:
+      "Distinct critical review of the documentary, not a duplicate of the existing Oaklandside archive entry.",
   },
   {
     id: "NA-2026-07-01-024",
@@ -358,27 +370,32 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-06-25-026",
     publishedAt: "2026-06-25",
-    title: "What is the California Legislature doing about homelessness this year? These are the bills to watch",
+    title:
+      "What is the California Legislature doing about homelessness this year? These are the bills to watch",
     publisher: "CalMatters",
     geography: "California statewide",
     county: "California",
     topic: "State legislation · Prevention · Sober housing · Reporting",
     articleType: "analysis",
-    sourceUrl: "https://calmatters.org/housing/homelessness/2026/06/legislature-homelessness-bills-2026/",
+    sourceUrl:
+      "https://calmatters.org/housing/homelessness/2026/06/legislature-homelessness-bills-2026/",
     intakeSource: "IFTTT · Google News RSS",
   },
   {
     id: "NA-2026-06-25-027",
     publishedAt: "2026-06-25",
-    title: "San Rafael's city-sanctioned homeless encampment closes; council takes steps to prevent new arrivals",
+    title:
+      "San Rafael's city-sanctioned homeless encampment closes; council takes steps to prevent new arrivals",
     publisher: "Northern California Public Media / Bay City News",
     geography: "San Rafael · Marin County",
     county: "Marin",
     topic: "Sanctioned encampment · Interim cabins · Camping restrictions",
     articleType: "reporting",
-    sourceUrl: "https://norcalpublicmedia.org/20260625101344/news-feed/san-rafaels-city-sanctioned-homeless-encampment-closes-council-takes-steps-to-prevent-new-arrivals",
+    sourceUrl:
+      "https://norcalpublicmedia.org/20260625101344/news-feed/san-rafaels-city-sanctioned-homeless-encampment-closes-council-takes-steps-to-prevent-new-arrivals",
     intakeSource: "IFTTT · Google News RSS",
-    editorNote: "Related to existing Top Development No. 24; archive as source coverage without creating a duplicate development.",
+    editorNote:
+      "Related to existing Top Development No. 24; archive as source coverage without creating a duplicate development.",
   },
   // ---------- REVIEWED FROM JULY 29–AUGUST 1 IFTTT DIGESTS ----------
   {
@@ -405,8 +422,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     county: "California",
     topic: "Point-in-time counts · Sheltered and unsheltered trends · HHAP",
     articleType: "analysis",
-    sourceUrl:
-      "https://www.ppic.org/blog/homelessness-in-california-declined-in-2025/",
+    sourceUrl: "https://www.ppic.org/blog/homelessness-in-california-declined-in-2025/",
     intakeSource: "IFTTT · Google News RSS",
     editorNote:
       "Secondary analysis of federal PIT data. County counts reflect local PIT methodologies and are not a causal evaluation of state spending or enforcement policy.",
@@ -460,7 +476,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-08-21-036",
     publishedAt: "2026-08-21",
-    title: "Cops say shelter staffers harbored a gunman; the nonprofit says they defused a standoff",
+    title:
+      "Cops say shelter staffers harbored a gunman; the nonprofit says they defused a standoff",
     publisher: "The San Francisco Standard",
     geography: "San Francisco",
     county: "San Francisco",
@@ -526,8 +543,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     county: "Alameda",
     topic: "People's Park · Student housing · Supportive-housing commitment",
     articleType: "reporting",
-    sourceUrl:
-      "https://sfstandard.com/2026/08/06/peoples-park-berkeley-dorm-unhoused/",
+    sourceUrl: "https://sfstandard.com/2026/08/06/peoples-park-berkeley-dorm-unhoused/",
     intakeSource: "IFTTT · Google News RSS",
     editorNote:
       "Compares construction progress on the student dormitory with the status of separately promised supportive housing. A construction timetable is not an occupancy outcome.",
@@ -550,7 +566,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-07-23-042",
     publishedAt: "2026-07-23",
-    title: "Oakland revives controversial plan to pay unhoused residents to clean areas around encampments",
+    title:
+      "Oakland revives controversial plan to pay unhoused residents to clean areas around encampments",
     publisher: "ABC7 Bay Area",
     geography: "Oakland · Alameda County",
     county: "Alameda",
@@ -565,7 +582,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-07-28-043",
     publishedAt: "2026-07-28",
-    title: "Governor Newsom expands statewide partnerships with additional cities to clean up encampments on highways",
+    title:
+      "Governor Newsom expands statewide partnerships with additional cities to clean up encampments on highways",
     publisher: "Governor of California",
     geography: "California statewide",
     county: "California",
@@ -578,7 +596,6 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
       "Government announcement describing agreements and program activity. Cleanup counts and service contacts do not by themselves establish permanent-housing placements or retention.",
   },
 ];
-
 
 export const NEWS_ARCHIVE_COUNTIES = Array.from(
   new Set(NEWS_ARCHIVE.map((item) => item.county)),

@@ -4,7 +4,13 @@ import type {} from "@tanstack/react-start";
 import { NEWS_ARCHIVE } from "@/lib/news-archive";
 
 const BASE_URL = "https://bayevidence.com";
-const CORE_GEOGRAPHIES = new Set(["Alameda", "San Francisco", "Contra Costa", "California", "Regional"]);
+const CORE_GEOGRAPHIES = new Set([
+  "Alameda",
+  "San Francisco",
+  "Contra Costa",
+  "California",
+  "Regional",
+]);
 
 function xml(value: string): string {
   return value
@@ -23,8 +29,7 @@ export const Route = createFileRoute("/news.xml")({
   server: {
     handlers: {
       GET: async () => {
-        const items = NEWS_ARCHIVE
-          .filter((item) => CORE_GEOGRAPHIES.has(item.county))
+        const items = NEWS_ARCHIVE.filter((item) => CORE_GEOGRAPHIES.has(item.county))
           .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
           .slice(0, 100);
 

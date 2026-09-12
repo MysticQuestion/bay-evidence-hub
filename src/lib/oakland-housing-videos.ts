@@ -19,8 +19,7 @@ export interface OaklandVideoRecord {
   thumbnailUrl: string;
 }
 
-const youtubeThumbnail = (id: string) =>
-  `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+const youtubeThumbnail = (id: string) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 
 export const OAKLAND_HOUSING_VIDEOS: OaklandVideoRecord[] = [
   {

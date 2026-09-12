@@ -7,7 +7,11 @@ function FeedLink({ item }: { item: (typeof HOME_RESEARCH_AND_REPORTING)[number]
     "mt-auto inline-flex min-h-11 items-center pt-5 text-sm font-semibold text-[var(--stone-olive-dark)] underline decoration-transparent underline-offset-4 hover:decoration-current focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]";
 
   if (item.url.startsWith("/")) {
-    return <a href={item.url} className={className}>Read report →</a>;
+    return (
+      <a href={item.url} className={className}>
+        Read report →
+      </a>
+    );
   }
 
   return (
@@ -69,7 +73,10 @@ export function HomeResearchCarousel() {
   };
 
   return (
-    <section aria-labelledby="new-research-reporting" className="border-y border-border bg-[var(--stone-paper-light)]">
+    <section
+      aria-labelledby="new-research-reporting"
+      className="border-y border-border bg-[var(--stone-paper-light)]"
+    >
       <div className="mx-auto max-w-7xl px-6 py-12 md:py-16">
         <div className="flex flex-wrap items-end justify-between gap-5">
           <div>
@@ -78,11 +85,15 @@ export function HomeResearchCarousel() {
               New research &amp; reporting
             </h2>
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-              Editor-reviewed intake from public sources. Repeated alerts, wrong-geography matches, and items without a defensible source destination are excluded.
+              Editor-reviewed intake from public sources. Repeated alerts, wrong-geography matches,
+              and items without a defensible source destination are excluded.
             </p>
           </div>
           <div className="flex items-center gap-2">
-            <span aria-live="polite" className="mr-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+            <span
+              aria-live="polite"
+              className="mr-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground"
+            >
               {position} / {HOME_RESEARCH_AND_REPORTING.length}
             </span>
             <button
@@ -107,9 +118,15 @@ export function HomeResearchCarousel() {
         <div
           ref={trackRef}
           onScroll={updatePosition}
-          onPointerEnter={() => { pausedRef.current = true; }}
-          onPointerLeave={() => { pausedRef.current = false; }}
-          onFocusCapture={() => { pausedRef.current = true; }}
+          onPointerEnter={() => {
+            pausedRef.current = true;
+          }}
+          onPointerLeave={() => {
+            pausedRef.current = false;
+          }}
+          onFocusCapture={() => {
+            pausedRef.current = true;
+          }}
           onBlurCapture={(event) => {
             if (!event.currentTarget.contains(event.relatedTarget)) pausedRef.current = false;
           }}
@@ -126,7 +143,10 @@ export function HomeResearchCarousel() {
                 <span>{item.kind}</span>
                 <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
               </div>
-              <time dateTime={item.publishedAt} className="mt-7 font-mono text-[10px] uppercase tracking-wider text-[var(--stone-olive-dark)]">
+              <time
+                dateTime={item.publishedAt}
+                className="mt-7 font-mono text-[10px] uppercase tracking-wider text-[var(--stone-olive-dark)]"
+              >
                 {item.publishedAt}
               </time>
               <h3 className="mt-3 font-serif text-3xl leading-[1.05]">{item.title}</h3>

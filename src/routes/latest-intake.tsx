@@ -8,9 +8,9 @@ export const Route = createFileRoute("/latest-intake")({
 });
 
 function RecentAdditionsPage() {
-  const recent = PUBLIC_CORPUS_RECORDS
-    .filter((record) => record.year >= 2025)
-    .sort((a, b) => b.year - a.year || b.legacyId - a.legacyId);
+  const recent = PUBLIC_CORPUS_RECORDS.filter((record) => record.year >= 2025).sort(
+    (a, b) => b.year - a.year || b.legacyId - a.legacyId,
+  );
 
   return (
     <>
@@ -22,7 +22,10 @@ function RecentAdditionsPage() {
       <main className="mx-auto max-w-6xl px-6 py-10">
         <div className="divide-y divide-border border-y border-border">
           {recent.map((record) => (
-            <article key={record.legacyId} className="grid gap-4 py-6 md:grid-cols-[7rem_1fr_16rem]">
+            <article
+              key={record.legacyId}
+              className="grid gap-4 py-6 md:grid-cols-[7rem_1fr_16rem]"
+            >
               <div className="font-mono text-xs text-muted-foreground">{record.year}</div>
               <div>
                 <a

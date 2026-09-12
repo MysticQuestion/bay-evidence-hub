@@ -1,11 +1,7 @@
 import type { ReactNode } from "react";
 
 export type QualityState =
-  | "CURRENT"
-  | "PROVISIONAL"
-  | "METHOD BREAK"
-  | "PENDING REVIEW"
-  | "SUPERSEDED";
+  "CURRENT" | "PROVISIONAL" | "METHOD BREAK" | "PENDING REVIEW" | "SUPERSEDED";
 
 type ProvenanceStripProps = {
   recordId: string;
@@ -43,14 +39,16 @@ export function ProvenanceStrip({
     <div className="provenance-strip" aria-label="Source provenance">
       <span className="provenance-pill provenance-id">{recordId}</span>
       <span className="provenance-pill provenance-tier">
-        Tier {tier}{tierLabel ? ` · ${tierLabel}` : ""}
+        Tier {tier}
+        {tierLabel ? ` · ${tierLabel}` : ""}
       </span>
       {sourceType ? <span className="provenance-pill">{sourceType}</span> : null}
       <span className="provenance-pill">{publisher}</span>
       <span className="provenance-pill">Published {publishedDate}</span>
       <span className="provenance-pill">Retrieved {retrievedDate}</span>
       <span className={`provenance-pill ${caution ? "provenance-caution" : ""}`}>
-        {caution ? "▲ " : ""}{qualityState}
+        {caution ? "▲ " : ""}
+        {qualityState}
       </span>
     </div>
   );
@@ -101,7 +99,9 @@ export function ComparabilityMatrix({
           <h2>Which observations can be compared</h2>
           <p>PIT count coverage · nine Bay Area Continuums of Care</p>
         </div>
-        <span>{verifiedCount} of {counties.length} rows verified</span>
+        <span>
+          {verifiedCount} of {counties.length} rows verified
+        </span>
       </header>
       <div className="evidence-figure-body">
         <svg
@@ -126,7 +126,9 @@ export function ComparabilityMatrix({
             return (
               <g key={county.county}>
                 <text
-                  className={county.verified ? "matrix-county" : "matrix-county matrix-unverified-label"}
+                  className={
+                    county.verified ? "matrix-county" : "matrix-county matrix-unverified-label"
+                  }
                   x={labelWidth - 12}
                   y={y + 4}
                   textAnchor="end"
@@ -137,20 +139,38 @@ export function ComparabilityMatrix({
                 {years.map((year, columnIndex) => {
                   const state = county.cells[year] ?? "unverified";
                   const x = labelWidth + columnIndex * cellWidth + cellWidth / 2;
-                  const label = state === "methodBreak"
-                    ? "method break; comparison unsafe"
-                    : state === "partial"
-                      ? "no full count or partial coverage"
-                      : state === "comparable"
-                        ? "published full-count observation"
-                        : "not yet verified; no claim made";
+                  const label =
+                    state === "methodBreak"
+                      ? "method break; comparison unsafe"
+                      : state === "partial"
+                        ? "no full count or partial coverage"
+                        : state === "comparable"
+                          ? "published full-count observation"
+                          : "not yet verified; no claim made";
                   return (
                     <g key={year} className="matrix-cell">
-                      <title>{county.county} · {year} · {label}</title>
-                      {state === "comparable" ? <circle className="matrix-comparable" cx={x} cy={y} r={4} /> : null}
-                      {state === "partial" ? <circle className="matrix-partial" cx={x} cy={y} r={5} /> : null}
-                      {state === "methodBreak" ? <rect className="matrix-break" x={x - 9} y={y - 3} width={18} height={6} rx={3} /> : null}
-                      {state === "unverified" ? <line className="matrix-unverified" x1={x - 7} x2={x + 7} y1={y} y2={y} /> : null}
+                      <title>
+                        {county.county} · {year} · {label}
+                      </title>
+                      {state === "comparable" ? (
+                        <circle className="matrix-comparable" cx={x} cy={y} r={4} />
+                      ) : null}
+                      {state === "partial" ? (
+                        <circle className="matrix-partial" cx={x} cy={y} r={5} />
+                      ) : null}
+                      {state === "methodBreak" ? (
+                        <rect
+                          className="matrix-break"
+                          x={x - 9}
+                          y={y - 3}
+                          width={18}
+                          height={6}
+                          rx={3}
+                        />
+                      ) : null}
+                      {state === "unverified" ? (
+                        <line className="matrix-unverified" x1={x - 7} x2={x + 7} y1={y} y2={y} />
+                      ) : null}
                     </g>
                   );
                 })}
@@ -159,15 +179,28 @@ export function ComparabilityMatrix({
           })}
         </svg>
         <div className="matrix-legend" aria-label="Matrix legend">
-          <span><i className="legend-comparable" />Published full count</span>
-          <span><i className="legend-partial" />Partial coverage</span>
-          <span><i className="legend-break" />Method break</span>
-          <span><i className="legend-unverified" />Not verified</span>
+          <span>
+            <i className="legend-comparable" />
+            Published full count
+          </span>
+          <span>
+            <i className="legend-partial" />
+            Partial coverage
+          </span>
+          <span>
+            <i className="legend-break" />
+            Method break
+          </span>
+          <span>
+            <i className="legend-unverified" />
+            Not verified
+          </span>
         </div>
       </div>
       <figcaption className="evidence-figure-foot">
         A published observation is not automatically proof of trend comparability. The utility below
-        checks source series, reporting geography, coverage, and the selected years before returning a verdict.
+        checks source series, reporting geography, coverage, and the selected years before returning
+        a verdict.
       </figcaption>
     </figure>
   );

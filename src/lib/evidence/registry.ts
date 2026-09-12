@@ -5,11 +5,7 @@
 
 import registryJson from "../../../data/source-registry.json";
 import type { Source } from "@/lib/sources";
-import type {
-  ExpectedCadence,
-  FreshnessState,
-  QualityState,
-} from "./freshness";
+import type { ExpectedCadence, FreshnessState, QualityState } from "./freshness";
 
 export interface RegistryEntry {
   id: string;
@@ -34,9 +30,7 @@ interface RegistryFile {
 
 const REGISTRY = registryJson as RegistryFile;
 
-const BY_ID = new Map<string, RegistryEntry>(
-  REGISTRY.sources.map((entry) => [entry.id, entry]),
-);
+const BY_ID = new Map<string, RegistryEntry>(REGISTRY.sources.map((entry) => [entry.id, entry]));
 
 export function registryEntry(id: string): RegistryEntry | undefined {
   return BY_ID.get(id);
@@ -57,8 +51,7 @@ export function resolveGovernance(source: Source): {
   return {
     publishedAt: source.publishedAt ?? (source.date ? source.date : undefined),
     expectedCadence:
-      source.expectedCadence ??
-      (registry ? normalizeCadence(registry.expectedCadence) : undefined),
+      source.expectedCadence ?? (registry ? normalizeCadence(registry.expectedCadence) : undefined),
     freshnessOverride: source.freshness ?? registry?.freshnessState,
     quality: source.quality ?? registry?.evidenceQualityState,
     supersededBy: source.supersededBy,

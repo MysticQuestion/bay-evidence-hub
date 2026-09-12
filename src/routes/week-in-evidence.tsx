@@ -8,21 +8,24 @@ export const Route = createFileRoute("/week-in-evidence")({
 });
 
 function CurrentEvidencePage() {
-  const current = PUBLIC_CORPUS_RECORDS
-    .filter((record) => record.year === 2026)
-    .sort((a, b) => b.legacyId - a.legacyId);
+  const current = PUBLIC_CORPUS_RECORDS.filter((record) => record.year === 2026).sort(
+    (a, b) => b.legacyId - a.legacyId,
+  );
 
   return (
     <>
       <PageHeader
         eyebrow="Current Evidence"
         title="What the newest evidence says"
-        lede="Recent research, official reports, public records, and accountability reporting from 2026, presented as direct source material rather than an internal review queue."
+        lede="Recent research, official reports, public records, and accountability reporting from 2026, presented as direct source material."
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
         <div className="divide-y divide-border border-y border-border">
           {current.map((record) => (
-            <article key={record.legacyId} className="grid gap-4 py-6 md:grid-cols-[1fr_15rem_10rem]">
+            <article
+              key={record.legacyId}
+              className="grid gap-4 py-6 md:grid-cols-[1fr_15rem_10rem]"
+            >
               <div>
                 <a
                   href={record.url}

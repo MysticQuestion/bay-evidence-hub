@@ -50,9 +50,7 @@ function LibraryPage() {
       if (tier && record.tier !== tier) return false;
       if (
         needle &&
-        !`${record.title} ${record.publisher} ${record.jurisdiction}`
-          .toLowerCase()
-          .includes(needle)
+        !`${record.title} ${record.publisher} ${record.jurisdiction}`.toLowerCase().includes(needle)
       )
         return false;
       return true;
@@ -113,9 +111,13 @@ function LibraryPage() {
           </div>
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3 text-xs leading-relaxed text-muted-foreground">
             <span>
-              Showing <span className="font-mono text-foreground">{filtered.length}</span> of {PUBLIC_CORPUS_RECORD_COUNT} public records whose current link-ledger state is <span className="font-mono text-foreground">live</span>.
+              Showing <span className="font-mono text-foreground">{filtered.length}</span> of{" "}
+              {PUBLIC_CORPUS_RECORD_COUNT} public records whose current link-ledger state is{" "}
+              <span className="font-mono text-foreground">live</span>.
             </span>
-            <span className="font-mono">Page {safePage} of {totalPages}</span>
+            <span className="font-mono">
+              Page {safePage} of {totalPages}
+            </span>
           </div>
         </section>
 
@@ -138,9 +140,15 @@ function LibraryPage() {
                   {record.title} ↗
                 </a>
                 <div className="mt-2 flex flex-wrap gap-2 font-mono text-[9px] uppercase tracking-wide">
-                  <span className="border border-brick px-1.5 py-0.5 text-brick">Tier {record.tier}</span>
-                  <span className="border border-border px-1.5 py-0.5 text-muted-foreground">{TIER_LABELS[record.tier]}</span>
-                  <span className="border border-border px-1.5 py-0.5 text-muted-foreground">Link: {record.auditStatus}</span>
+                  <span className="border border-brick px-1.5 py-0.5 text-brick">
+                    Tier {record.tier}
+                  </span>
+                  <span className="border border-border px-1.5 py-0.5 text-muted-foreground">
+                    {TIER_LABELS[record.tier]}
+                  </span>
+                  <span className="border border-border px-1.5 py-0.5 text-muted-foreground">
+                    Link: {record.auditStatus}
+                  </span>
                 </div>
               </div>
               <div className="text-sm text-muted-foreground">{record.publisher}</div>
@@ -149,12 +157,17 @@ function LibraryPage() {
             </article>
           ))}
           {visible.length === 0 && (
-            <div className="py-12 text-center text-sm text-muted-foreground">No records match the current filters.</div>
+            <div className="py-12 text-center text-sm text-muted-foreground">
+              No records match the current filters.
+            </div>
           )}
         </div>
 
         {totalPages > 1 && (
-          <nav aria-label="Evidence library pages" className="mt-6 flex flex-wrap items-center justify-between gap-3">
+          <nav
+            aria-label="Evidence library pages"
+            className="mt-6 flex flex-wrap items-center justify-between gap-3"
+          >
             <button
               type="button"
               disabled={safePage === 1}
@@ -163,7 +176,10 @@ function LibraryPage() {
             >
               ← Previous 25
             </button>
-            <div className="font-mono text-xs text-muted-foreground">Records {start + 1}–{Math.min(start + PAGE_SIZE, filtered.length)} of {filtered.length}</div>
+            <div className="font-mono text-xs text-muted-foreground">
+              Records {start + 1}–{Math.min(start + PAGE_SIZE, filtered.length)} of{" "}
+              {filtered.length}
+            </div>
             <button
               type="button"
               disabled={safePage === totalPages}
@@ -176,7 +192,10 @@ function LibraryPage() {
         )}
 
         <section className="mt-8 border-l-4 border-brick pl-5 text-sm leading-relaxed text-muted-foreground">
-          <strong className="text-foreground">Metadata policy.</strong> Bay Evidence displays bibliographic fields only when they can be supported by the source record. Missing author, DOI, archive, retrieval, paywall, or source-type fields are left absent rather than inferred.
+          <strong className="text-foreground">Metadata policy.</strong> Bay Evidence displays
+          bibliographic fields only when they can be supported by the source record. Missing author,
+          DOI, archive, retrieval, paywall, or source-type fields are left absent rather than
+          inferred.
         </section>
       </main>
     </>
@@ -205,7 +224,9 @@ function Select({
         className="mt-2 min-h-11 w-full rounded-sm border border-border bg-background px-2 py-2 text-sm focus:border-brick focus:outline-none"
       >
         {options.map((option) => (
-          <option key={option || "all"} value={option}>{option || allLabel}</option>
+          <option key={option || "all"} value={option}>
+            {option || allLabel}
+          </option>
         ))}
       </select>
     </label>

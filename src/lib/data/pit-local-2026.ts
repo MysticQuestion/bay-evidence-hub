@@ -52,8 +52,7 @@ export const PIT_LOCAL_2026: LocalPit2026Note[] = [
     status: "released",
     total: 2260,
     priorComparator: "~2,120 (2025 low); peak near 3,100 in 2022",
-    directionNote:
-      "Remained below the 2022 peak but rose from the 2025 low.",
+    directionNote: "Remained below the 2022 peak but rose from the 2025 low.",
     methodologyNote:
       "Single-night January count. Local release; not yet standardized into the HUD CoC series.",
     sourceLabel: "SF Chronicle synthesis of Contra Costa County release",
@@ -95,8 +94,7 @@ export const PIT_LOCAL_2026: LocalPit2026Note[] = [
     status: "released",
     total: 1951,
     priorComparator: "1,952 (2025); ~2,890 (2022)",
-    directionNote:
-      "Essentially flat from 2025 after a larger multi-year decline.",
+    directionNote: "Essentially flat from 2025 after a larger multi-year decline.",
     methodologyNote:
       "Single-night January count. Local release; not yet standardized into the HUD CoC series.",
     sourceLabel: "SF Chronicle synthesis of Sonoma County release",
@@ -159,14 +157,7 @@ export function local2026BySlug(slug: string): LocalPit2026Note | undefined {
 export const REGIONAL_2026_SYNTHESIS = {
   totalApprox: 23000,
   priorApprox: 25700,
-  countiesIncluded: [
-    "Alameda",
-    "Contra Costa",
-    "Napa",
-    "San Francisco",
-    "San Mateo",
-    "Sonoma",
-  ],
+  countiesIncluded: ["Alameda", "Contra Costa", "Napa", "San Francisco", "San Mateo", "Sonoma"],
   asOf: "2026-07-24",
   sourceUrl:
     "https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php",

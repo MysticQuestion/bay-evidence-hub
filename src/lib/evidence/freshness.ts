@@ -2,12 +2,7 @@
 // framework imports. Safe on the server, in the browser, and in Node scripts.
 
 export type FreshnessState =
-  | "CURRENT"
-  | "DUE_SOON"
-  | "OVERDUE"
-  | "SUPERSEDED"
-  | "HISTORICAL"
-  | "UNKNOWN_CADENCE";
+  "CURRENT" | "DUE_SOON" | "OVERDUE" | "SUPERSEDED" | "HISTORICAL" | "UNKNOWN_CADENCE";
 
 export type QualityState =
   | "VERIFIED"
@@ -59,10 +54,7 @@ export interface FreshnessInput {
  *   - < 1.25 × cadence → DUE_SOON
  *   - ≥ 1.25 × cadence → OVERDUE
  */
-export function computeFreshness(
-  input: FreshnessInput,
-  now: Date = new Date(),
-): FreshnessState {
+export function computeFreshness(input: FreshnessInput, now: Date = new Date()): FreshnessState {
   if (input.supersededBy) return "SUPERSEDED";
   if (input.isHistorical) return "HISTORICAL";
   if (!input.publishedAt || !input.expectedCadence) return "UNKNOWN_CADENCE";
@@ -79,10 +71,7 @@ export function computeFreshness(
   return "OVERDUE";
 }
 
-export function freshnessRatio(
-  input: FreshnessInput,
-  now: Date = new Date(),
-): number | null {
+export function freshnessRatio(input: FreshnessInput, now: Date = new Date()): number | null {
   if (!input.publishedAt || !input.expectedCadence) return null;
   const cadence = CADENCE_DAYS[input.expectedCadence];
   if (cadence == null) return null;

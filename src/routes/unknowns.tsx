@@ -20,8 +20,12 @@ function UnknownsPage() {
           {UNKNOWN_REGISTRY.map((item, index) => (
             <article key={item.question} className="rule-bottom pb-8">
               <div className="flex flex-wrap items-center gap-3">
-                <span className="font-mono text-xs text-muted-foreground">UNK-{String(index + 1).padStart(2, "0")}</span>
-                <span className="rounded-sm border border-border px-2 py-1 font-mono text-[10px] text-brick">{item.priority}</span>
+                <span className="font-mono text-xs text-muted-foreground">
+                  UNK-{String(index + 1).padStart(2, "0")}
+                </span>
+                <span className="rounded-sm border border-border px-2 py-1 font-mono text-[10px] text-brick">
+                  {item.priority}
+                </span>
               </div>
               <h2 className="mt-3 max-w-4xl font-serif text-2xl leading-snug">{item.question}</h2>
               <dl className="mt-5 grid gap-5 md:grid-cols-2">

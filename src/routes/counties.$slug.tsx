@@ -19,7 +19,8 @@ export const Route = createFileRoute("/counties/$slug")({
       { title: `${loaderData?.room.name ?? "County"} · Bay Evidence` },
       {
         name: "description",
-        content: loaderData?.room.geographyNote ?? "Bay Evidence county research and public records.",
+        content:
+          loaderData?.room.geographyNote ?? "Bay Evidence county research and public records.",
       },
     ],
     links: loaderData?.room
@@ -32,9 +33,9 @@ export const Route = createFileRoute("/counties/$slug")({
 function CountyPage() {
   const { room } = Route.useLoaderData();
   const needle = room.name.replace(" County", "").toLowerCase();
-  const records = PUBLIC_CORPUS_RECORDS
-    .filter((record) => record.jurisdiction.toLowerCase().includes(needle))
-    .sort((a, b) => b.year - a.year || a.legacyId - b.legacyId);
+  const records = PUBLIC_CORPUS_RECORDS.filter((record) =>
+    record.jurisdiction.toLowerCase().includes(needle),
+  ).sort((a, b) => b.year - a.year || a.legacyId - b.legacyId);
 
   const historical = PIT_COUNTS.filter(
     (row) =>
@@ -63,7 +64,9 @@ function CountyPage() {
           </div>
           <div className="border border-border p-6">
             <div className="small-caps text-xs text-brick">Reading the numbers</div>
-            <p className="mt-3 text-sm leading-relaxed text-foreground/85">{room.methodologyNote}</p>
+            <p className="mt-3 text-sm leading-relaxed text-foreground/85">
+              {room.methodologyNote}
+            </p>
           </div>
         </section>
 
@@ -73,8 +76,8 @@ function CountyPage() {
             <h2 className="mt-1 font-serif text-2xl">Point-in-Time person counts</h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
               Historical figures are taken from HUD's Continuum of Care Point-in-Time workbook.
-              Local 2026 releases are shown only where an official figure has been publicly reported;
-              they are not automatically comparable with earlier standardized series.
+              Local 2026 releases are shown only where an official figure has been publicly
+              reported; they are not automatically comparable with earlier standardized series.
             </p>
           </div>
 
@@ -95,8 +98,12 @@ function CountyPage() {
                     <tr key={row.year} className="border-b border-border last:border-0">
                       <td className="px-6 py-3 font-mono text-xs">{row.year}</td>
                       <td className="px-6 py-3 metric-figure">{row.sheltered.toLocaleString()}</td>
-                      <td className="px-6 py-3 metric-figure">{row.unsheltered.toLocaleString()}</td>
-                      <td className="px-6 py-3 metric-figure font-semibold">{row.total.toLocaleString()}</td>
+                      <td className="px-6 py-3 metric-figure">
+                        {row.unsheltered.toLocaleString()}
+                      </td>
+                      <td className="px-6 py-3 metric-figure font-semibold">
+                        {row.total.toLocaleString()}
+                      </td>
                       <td className="px-6 py-3 text-xs text-muted-foreground">{row.countType}</td>
                     </tr>
                   ))}
@@ -111,11 +118,15 @@ function CountyPage() {
               {local2026.status === "released" && local2026.total != null ? (
                 <div className="mt-2 flex flex-wrap items-baseline gap-x-6 gap-y-2">
                   <div>
-                    <span className="metric-figure text-3xl">{local2026.total.toLocaleString()}</span>
+                    <span className="metric-figure text-3xl">
+                      {local2026.total.toLocaleString()}
+                    </span>
                     <span className="ml-2 text-sm text-muted-foreground">reported total</span>
                   </div>
                   {local2026.priorComparator && (
-                    <div className="text-sm text-muted-foreground">Prior comparator: {local2026.priorComparator}</div>
+                    <div className="text-sm text-muted-foreground">
+                      Prior comparator: {local2026.priorComparator}
+                    </div>
                   )}
                 </div>
               ) : (
@@ -127,11 +138,18 @@ function CountyPage() {
                 <p className="mt-2 text-sm text-foreground/85">{local2026.directionNote}</p>
               )}
               {local2026.methodologyNote && (
-                <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{local2026.methodologyNote}</p>
+                <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                  {local2026.methodologyNote}
+                </p>
               )}
               <p className="mt-3 provenance-line">
                 Source: {local2026.sourceLabel} · as of {local2026.asOf} ·{" "}
-                <a href={local2026.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-brick hover:underline">
+                <a
+                  href={local2026.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-brick hover:underline"
+                >
                   open report ↗
                 </a>
               </p>
@@ -160,14 +178,18 @@ function CountyPage() {
                   >
                     {record.title} ↗
                   </a>
-                  <div className="mt-1 text-xs text-muted-foreground">{record.publisher} · {record.year}</div>
+                  <div className="mt-1 text-xs text-muted-foreground">
+                    {record.publisher} · {record.year}
+                  </div>
                 </div>
                 <div className="text-sm text-muted-foreground">{sourceTypeLabel(record.tier)}</div>
               </article>
             ))}
             {records.length === 0 && (
               <div className="py-8 text-sm text-muted-foreground">
-                No verified county-specific source is currently listed. This room remains active only because it is part of the initial three-county scope; the gap is visible rather than padded with generic regional material.
+                No verified county-specific source is currently listed. This room remains active
+                only because it is part of the initial three-county scope; the gap is visible rather
+                than padded with generic regional material.
               </div>
             )}
           </div>
@@ -177,21 +199,33 @@ function CountyPage() {
           <div>
             <h2 className="font-serif text-2xl">Questions needing better evidence</h2>
             <ul className="mt-4 divide-y divide-border border-y border-border">
-              {room.coverageGaps.map((gap: string) => <li key={gap} className="py-3 text-sm text-foreground/85">{gap}</li>)}
+              {room.coverageGaps.map((gap: string) => (
+                <li key={gap} className="py-3 text-sm text-foreground/85">
+                  {gap}
+                </li>
+              ))}
             </ul>
           </div>
           <div>
             <h2 className="font-serif text-2xl">Records worth obtaining</h2>
             <ul className="mt-4 divide-y divide-border border-y border-border">
-              {room.publicRecordTargets.map((target: string) => <li key={target} className="py-3 text-sm text-foreground/85">{target}</li>)}
+              {room.publicRecordTargets.map((target: string) => (
+                <li key={target} className="py-3 text-sm text-foreground/85">
+                  {target}
+                </li>
+              ))}
             </ul>
           </div>
         </section>
 
         <section className="rule-top pt-6 text-sm">
-          <Link to="/counties" className="font-semibold text-brick hover:underline">← Core places</Link>
+          <Link to="/counties" className="font-semibold text-brick hover:underline">
+            ← Core places
+          </Link>
           <span className="mx-3 text-muted-foreground">·</span>
-          <Link to="/library" className="text-muted-foreground hover:text-brick">Search the evidence library →</Link>
+          <Link to="/library" className="text-muted-foreground hover:text-brick">
+            Search the evidence library →
+          </Link>
         </section>
       </main>
     </>

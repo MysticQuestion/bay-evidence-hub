@@ -1,9 +1,6 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useMemo } from "react";
-import {
-  BREAKING_DEVELOPMENTS,
-  type BreakingDevelopment,
-} from "@/lib/breaking-developments";
+import { BREAKING_DEVELOPMENTS, type BreakingDevelopment } from "@/lib/breaking-developments";
 
 const STATUS_LABELS = {
   NEW: "New",
@@ -51,9 +48,9 @@ export function BreakingDevelopments() {
         </ol>
 
         <p className="mt-4 max-w-3xl text-xs leading-relaxed text-muted-foreground">
-          Automated discovery is only an intake signal. Bay Evidence removes duplicate
-          alerts, rejects wrong-geography matches, and distinguishes reporting from
-          controlling primary records before publication.
+          Automated discovery is only an intake signal. Bay Evidence removes duplicate alerts,
+          rejects wrong-geography matches, and distinguishes reporting from controlling primary
+          records before publication.
         </p>
       </div>
     </section>

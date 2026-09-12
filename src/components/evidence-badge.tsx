@@ -27,13 +27,7 @@ function base(size: Size) {
   ].join(" ");
 }
 
-export function TierPill({
-  tier,
-  size = "sm",
-}: {
-  tier: EvidenceTier;
-  size?: Size;
-}) {
+export function TierPill({ tier, size = "sm" }: { tier: EvidenceTier; size?: Size }) {
   return (
     <span
       className={`${base(size)} text-tier-${tier.toLowerCase()}`}
@@ -45,13 +39,7 @@ export function TierPill({
   );
 }
 
-export function FreshnessPill({
-  state,
-  size = "sm",
-}: {
-  state: FreshnessState;
-  size?: Size;
-}) {
+export function FreshnessPill({ state, size = "sm" }: { state: FreshnessState; size?: Size }) {
   const cls = `freshness-${state.toLowerCase().replace(/_/g, "-")}`;
   return (
     <span
@@ -64,13 +52,7 @@ export function FreshnessPill({
   );
 }
 
-export function QualityPill({
-  state,
-  size = "sm",
-}: {
-  state: QualityState;
-  size?: Size;
-}) {
+export function QualityPill({ state, size = "sm" }: { state: QualityState; size?: Size }) {
   const cls = `quality-${state.toLowerCase().replace(/_/g, "-")}`;
   return (
     <span

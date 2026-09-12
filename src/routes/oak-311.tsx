@@ -74,9 +74,8 @@ function Oak311Page() {
       <div className="mx-auto max-w-7xl px-6 py-10 space-y-10">
         {data.error && (
           <MethodCallout title="Live feed unavailable">
-            The SeeClickFix API request failed on the last fetch: {data.error}. Historical
-            data from the OAK 311 dataset on data.oaklandca.gov (see sources below) is not
-            affected.
+            The SeeClickFix API request failed on the last fetch: {data.error}. Historical data from
+            the OAK 311 dataset on data.oaklandca.gov (see sources below) is not affected.
           </MethodCallout>
         )}
 
@@ -118,7 +117,11 @@ function Oak311Page() {
                 />
                 <YAxis tick={{ fontSize: 11 }} allowDecimals={false} />
                 <Tooltip
-                  contentStyle={{ background: "hsl(var(--background))", border: "1px solid hsl(var(--border))", fontSize: 12 }}
+                  contentStyle={{
+                    background: "hsl(var(--background))",
+                    border: "1px solid hsl(var(--border))",
+                    fontSize: 12,
+                  }}
                   labelFormatter={(v) => `Week of ${v}`}
                 />
                 <Bar dataKey="count" fill="hsl(var(--brick))" />
@@ -126,8 +129,8 @@ function Oak311Page() {
             </ResponsiveContainer>
           </div>
           <p className="mt-2 text-xs text-muted-foreground">
-            Counts encampment-related reports by the Monday of the week they were opened.
-            Latest bucket includes the current partial week.
+            Counts encampment-related reports by the Monday of the week they were opened. Latest
+            bucket includes the current partial week.
           </p>
         </section>
 
@@ -159,8 +162,8 @@ function Oak311Page() {
             </div>
           </div>
           <p className="mb-4 text-xs text-muted-foreground">
-            Showing the 50 most recent encampment-related reports matching the status
-            filter. Reports opened in the last {days} days: {recent.length.toLocaleString()}.
+            Showing the 50 most recent encampment-related reports matching the status filter.
+            Reports opened in the last {days} days: {recent.length.toLocaleString()}.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -289,7 +292,9 @@ function StatusBadge({ status }: { status: Oak311Status }) {
     archived: "bg-muted text-muted-foreground",
   };
   return (
-    <span className={`inline-block rounded-sm px-2 py-0.5 text-[10px] uppercase tracking-wider ${map[status]}`}>
+    <span
+      className={`inline-block rounded-sm px-2 py-0.5 text-[10px] uppercase tracking-wider ${map[status]}`}
+    >
       {status}
     </span>
   );

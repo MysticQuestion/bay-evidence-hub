@@ -38,9 +38,7 @@ export function SourceCard({ source }: { source: Source }) {
         </span>
       </header>
 
-      <h3 className="mt-3 font-serif text-lg leading-snug text-foreground">
-        {source.title}
-      </h3>
+      <h3 className="mt-3 font-serif text-lg leading-snug text-foreground">{source.title}</h3>
       <div className="mt-1 text-sm text-muted-foreground">
         {source.publisher}
         {source.institution && source.institution !== source.publisher
@@ -48,9 +46,7 @@ export function SourceCard({ source }: { source: Source }) {
           : ""}
       </div>
 
-      <p className="mt-3 text-sm leading-relaxed text-foreground/85">
-        {source.annotation}
-      </p>
+      <p className="mt-3 text-sm leading-relaxed text-foreground/85">{source.annotation}</p>
 
       <div className="mt-3">
         <EvidenceBadge source={source} />
@@ -66,7 +62,10 @@ export function SourceCard({ source }: { source: Source }) {
         </div>
         <div className="flex flex-wrap gap-1">
           {source.topics.map((t) => (
-            <span key={t} className="rounded border border-border px-1.5 py-0.5 text-muted-foreground">
+            <span
+              key={t}
+              className="rounded border border-border px-1.5 py-0.5 text-muted-foreground"
+            >
               {TOPIC_LABEL[t]}
             </span>
           ))}

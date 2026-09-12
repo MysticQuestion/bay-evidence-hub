@@ -20,7 +20,11 @@ const ledgerPath = resolve("data/corpus/bahec-source-ledger.md");
 const manifestPath = resolve("data/corpus/integrity-manifest.json");
 
 const markdown = await readFile(ledgerPath, "utf8");
-const idMatches = [...markdown.matchAll(/^(\d+)\. \[[^\]]+\]\(https?:\/\/[^)]+\) — \*\*[^*]+\*\*, \d{4}\. Jurisdiction: .+\. Status: `(?:live|platform-unverified|fetch-limited|moved-or-unconfirmed)`\.$/gm)];
+const idMatches = [
+  ...markdown.matchAll(
+    /^(\d+)\. \[[^\]]+\]\(https?:\/\/[^)]+\) — \*\*[^*]+\*\*, \d{4}\. Jurisdiction: .+\. Status: `(?:live|platform-unverified|fetch-limited|moved-or-unconfirmed)`\.$/gm,
+  ),
+];
 const ids = idMatches.map((match) => Number(match[1]));
 const unique = new Set(ids);
 const duplicates = [...new Set(ids.filter((id, index) => ids.indexOf(id) !== index))];
@@ -31,7 +35,9 @@ if (duplicates.length) console.error(`Duplicate IDs: ${duplicates.join(", ")}`);
 if (missing.length) console.error(`Missing IDs: ${missing.join(", ")}`);
 
 if (ids.length !== 127 || unique.size !== 127 || duplicates.length || missing.length) {
-  console.error("Corpus completeness gate failed. Bay Evidence requires all 127 audited historical records.");
+  console.error(
+    "Corpus completeness gate failed. Bay Evidence requires all 127 audited historical records.",
+  );
   process.exit(1);
 }
 
@@ -40,7 +46,12 @@ console.log("Corpus completeness gate passed: all 127 audited historical records
 // Tier + audit-status parity: mirror src/lib/corpus-ledger.ts parsing exactly.
 const RECORD_RE =
   /^(\d+)\. \[([^\]]+)\]\((https?:\/\/[^)]+)\) — \*\*([^*]+)\*\*, (\d{4})\. Jurisdiction: (.+)\. Status: `([^`]+)`\.$/;
-const ALLOWED_STATUS = new Set(["live", "platform-unverified", "fetch-limited", "moved-or-unconfirmed"]);
+const ALLOWED_STATUS = new Set([
+  "live",
+  "platform-unverified",
+  "fetch-limited",
+  "moved-or-unconfirmed",
+]);
 const tierCounts = {};
 const statusCounts = {};
 let tier = null;
@@ -72,7 +83,8 @@ console.log(`Tier distribution: ${JSON.stringify(tierCounts)}`);
 console.log(`Audit-status distribution: ${JSON.stringify(statusCounts)}`);
 
 if (tiered !== 127 || untiered.length || badStatus.length) {
-  if (untiered.length) console.error(`Records outside any Tier A–E heading: ${untiered.join(", ")}`);
+  if (untiered.length)
+    console.error(`Records outside any Tier A–E heading: ${untiered.join(", ")}`);
   if (badStatus.length) console.error(`Unknown audit statuses: ${badStatus.join(", ")}`);
   console.error(
     `Tier/status parity gate failed: ${tiered} tier-attributed records (expected 127). ` +
@@ -81,7 +93,9 @@ if (tiered !== 127 || untiered.length || badStatus.length) {
   process.exit(1);
 }
 
-console.log("Tier/status parity gate passed: every record carries a Tier A–E and a known audit status.");
+console.log(
+  "Tier/status parity gate passed: every record carries a Tier A–E and a known audit status.",
+);
 
 // Integrity manifest verification.
 let manifest;

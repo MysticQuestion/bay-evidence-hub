@@ -9,6 +9,9 @@ on:
       - "scripts/**"
       - "package.json"
       - ".github/workflows/quality-gate.yml"
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -61,11 +64,5 @@ jobs:
       - name: Validate PIT data against HUD provenance
         run: npm run data:validate
 
-      - name: Verify 127-record historical corpus
-        run: npm run corpus:validate
-
-      - name: Production build and route generation
-        run: npm run build
-
-      - name: Typecheck generated route graph
-        run: npx tsc --noEmit
+      - name: Run launch hardening checks
+        run: npm run launch:check
