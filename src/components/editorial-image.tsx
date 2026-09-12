@@ -22,6 +22,8 @@ export function EditorialImage({
   treatment?: "editorial" | "immersive";
 }) {
   const credit = `${image.credit} · ${image.license}`;
+  const creditClassName =
+    "font-mono text-[9px] uppercase tracking-[.14em]";
 
   if (treatment === "immersive") {
     return (
@@ -38,15 +40,18 @@ export function EditorialImage({
           fetchPriority={eager ? "high" : "auto"}
           decoding="async"
         />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
-        <figcaption className="absolute inset-x-0 bottom-0 flex flex-col gap-2 p-5 text-white md:flex-row md:items-end md:justify-between md:gap-8 md:p-7">
-          <span className="max-w-2xl font-serif text-base italic leading-snug text-white/95 md:text-lg">{image.caption}</span>
+        <figcaption className="absolute bottom-0 right-0 bg-black/65 px-3 py-2 text-white backdrop-blur-sm">
           {image.sourceUrl ? (
-            <a href={image.sourceUrl} target="_blank" rel="noopener noreferrer" className="relative z-10 shrink-0 font-mono text-[9px] uppercase tracking-[.14em] text-white/75 hover:text-white">
+            <a
+              href={image.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${creditClassName} text-white/80 hover:text-white`}
+            >
               {credit}
             </a>
           ) : (
-            <span className="shrink-0 font-mono text-[9px] uppercase tracking-[.14em] text-white/75">{credit}</span>
+            <span className={`${creditClassName} text-white/80`}>{credit}</span>
           )}
         </figcaption>
       </figure>
@@ -69,9 +74,19 @@ export function EditorialImage({
           decoding="async"
         />
       </div>
-      <figcaption className="grid gap-1 border-b border-border py-3 text-xs leading-relaxed text-muted-foreground md:grid-cols-[minmax(0,1fr)_auto] md:items-baseline md:gap-8">
-        <span className="font-serif italic text-foreground/75">{image.caption}</span>
-        <span className="font-mono text-[9px] uppercase tracking-[.14em]">{credit}</span>
+      <figcaption className="flex justify-end border-b border-border py-2 text-muted-foreground">
+        {image.sourceUrl ? (
+          <a
+            href={image.sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`${creditClassName} hover:text-foreground`}
+          >
+            {credit}
+          </a>
+        ) : (
+          <span className={creditClassName}>{credit}</span>
+        )}
       </figcaption>
     </figure>
   );
