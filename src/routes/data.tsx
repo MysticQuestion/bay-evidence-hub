@@ -35,7 +35,7 @@ function DataPage() {
         lede="Use public data carefully. A count, rate, service total, spending figure, or housing outcome means little without its definition, geography, time period, and method."
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
-        <EditorialImage image={EDITORIAL_IMAGES.city} ratio="wide" className="mb-10" />
+        <EditorialImage image={EDITORIAL_IMAGES.city} ratio="wide" treatment="immersive" className="mb-10" />
 
         <section className="mb-10 grid gap-6 border-y border-border py-7 md:grid-cols-[1fr_20rem]">
           <p className="font-serif text-2xl leading-relaxed">

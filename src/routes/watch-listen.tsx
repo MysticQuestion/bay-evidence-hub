@@ -34,7 +34,7 @@ function WatchListenPage() {
         lede="Films, broadcasts, interviews, and first-person accounts that illuminate daily conditions, institutional encounters, public conflict, and life after housing loss."
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
-        <EditorialImage image={EDITORIAL_IMAGES.bay} ratio="wide" className="mb-10" />
+        <EditorialImage image={EDITORIAL_IMAGES.bay} ratio="wide" treatment="immersive" className="mb-10" />
 
         <section className="mb-10 border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-5 py-6 md:grid md:grid-cols-[1fr_auto] md:items-center md:gap-8">
           <div>

@@ -92,7 +92,7 @@ function ReportsArchivePage() {
       />
 
       <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
-        <EditorialImage image={EDITORIAL_IMAGES.construction} ratio="wide" className="mb-12" />
+        <EditorialImage image={EDITORIAL_IMAGES.construction} ratio="wide" treatment="immersive" className="mb-12" />
 
         <section aria-labelledby="series-title" className="mb-16">
           <div className="border-b-2 border-[var(--stone-ink)] pb-3">

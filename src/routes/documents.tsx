@@ -47,7 +47,7 @@ function DocumentsPage() {
         lede="Search official reports, audits, count materials, methodology documents, court decisions, and other primary records related to homelessness and housing policy in California and the Bay Area."
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
-        <EditorialImage image={EDITORIAL_IMAGES.records} ratio="wide" className="mb-10" />
+        <EditorialImage image={EDITORIAL_IMAGES.records} ratio="wide" treatment="immersive" className="mb-10" />
 
         <section className="rule-bottom pb-6">
           <div className="grid gap-3 md:grid-cols-[1fr_18rem]">

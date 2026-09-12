@@ -86,6 +86,16 @@ export const EDITORIAL_IMAGES = {
     width: 1536,
     height: 1229,
   },
+  interlude: {
+    src: supplied("golden-gate-moon-clouds.jpg"),
+    alt: "Full moon rising above clouds and the Golden Gate Bridge",
+    caption: "Geography is not decoration: land, water, weather, infrastructure, and jurisdiction shape every public system the newsroom follows.",
+    credit: photographerCredit,
+    license: photographerLicense,
+    position: "center 34%",
+    width: 1536,
+    height: 1229,
+  },
   street: {
     src: supplied("golden-gate-moonrise.jpg"),
     alt: "Full moon positioned above the Golden Gate Bridge tower and waterfront",

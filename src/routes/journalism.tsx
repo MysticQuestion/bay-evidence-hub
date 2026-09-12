@@ -35,7 +35,7 @@ function JournalismPage() {
         lede="Accountability reporting, explanatory journalism, legal coverage, fiscal scrutiny, encampment reporting, and regional trend analysis across the Bay Area."
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
-        <EditorialImage image={EDITORIAL_IMAGES.street} ratio="wide" className="mb-10" />
+        <EditorialImage image={EDITORIAL_IMAGES.street} ratio="wide" treatment="immersive" className="mb-10" />
 
         <section className="rule-bottom pb-6">
           <div className="grid gap-3 md:grid-cols-2">

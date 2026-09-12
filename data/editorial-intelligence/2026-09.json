@@ -566,6 +566,20 @@
         "source_urls": [],
         "relationships": [],
         "license": "Used with permission"
+      },
+      {
+        "id": "PHOTO-INTERLUDE",
+        "asset_key": "interlude",
+        "path": "public/images/bay-evidence/golden-gate-moon-clouds.jpg",
+        "dimensions": "1536x1229",
+        "credit": "Stu Berman / @stuinsf",
+        "current_use": "src/routes/index.tsx",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-09-12",
+        "source_urls": [],
+        "relationships": [],
+        "license": "Used with permission"
       }
     ],
     "monthly_digests": [

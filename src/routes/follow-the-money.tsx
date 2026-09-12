@@ -76,7 +76,7 @@ function FollowMoneyPage() {
           <strong>Current status:</strong> framework + partial ledger. The page is intentionally explicit about where the chain breaks. Rows are not described as complete unless appropriation, expenditure, delivery, people served, and durable outcome evidence can be matched for the same program and period.
         </section>
 
-        <EditorialImage image={EDITORIAL_IMAGES.civic} ratio="wide" />
+        <EditorialImage image={EDITORIAL_IMAGES.civic} ratio="wide" treatment="immersive" />
 
         <section className="border border-border p-6">
           <div className="small-caps text-xs text-brick">Publication track</div>

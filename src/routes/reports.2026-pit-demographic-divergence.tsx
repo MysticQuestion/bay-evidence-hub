@@ -207,6 +207,7 @@ function ReportPage() {
         <EditorialImage
           image={EDITORIAL_IMAGES.housing}
           ratio="wide"
+          treatment="immersive"
           eager
           className="mx-auto max-w-6xl"
         />

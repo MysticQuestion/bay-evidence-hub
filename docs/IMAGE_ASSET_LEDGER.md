@@ -23,11 +23,11 @@ The machine-readable registry is maintained in `data/editorial-intelligence/2026
 | PHOTO-CONSTRUCTION | `construction` | `golden-gate-west-tower.jpg` | 1229 × 1536 | `src/routes/reports.tsx` |
 | PHOTO-CIVIC | `civic` | `alcatraz-rainbow-aerial.jpg` | 1536 × 1023 | `src/routes/follow-the-money.tsx` |
 | PHOTO-RECORDS | `records` | `golden-gate-fog-study.jpg` | 1536 × 1229 | `src/routes/documents.tsx` |
-| PHOTO-STREET | `street` | `golden-gate-moonrise.jpg` | 1229 × 1536 | `src/routes/journalism.tsx` |
+| PHOTO-STREET | `street` | `golden-gate-moonrise.jpg` | 1229 × 1536 | `src/routes/journalism.tsx` |\n| PHOTO-INTERLUDE | `interlude` | `golden-gate-moon-clouds.jpg` | 1536 × 1229 | `src/routes/index.tsx` |
 
 ## Additional supplied photographs
 
-The source collection also includes `golden-gate-moon-clouds.jpg` and `san-francisco-crimson-skyline-reddit.jpg`. The latter retains a visible Reddit attribution strip and is not used in production layouts while a clean original is unavailable.
+The source collection also includes `san-francisco-crimson-skyline-reddit.jpg`, which retains a visible Reddit attribution strip and is not used in production layouts while a clean original is unavailable.
 
 ## Rights and editorial use
 

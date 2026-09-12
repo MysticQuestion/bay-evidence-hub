@@ -78,6 +78,14 @@ function HomePage() {
           <div className="stone-dateline">Initial focus: Alameda · San Francisco · Contra Costa</div>
         </div>
 
+        <EditorialImage
+          image={EDITORIAL_IMAGES.region}
+          ratio="cinematic"
+          treatment="immersive"
+          eager
+          className="mb-8 shadow-[0_24px_80px_-52px_rgba(0,0,0,.75)]"
+        />
+
         <div className="stone-editorial-grid">
           <article className="stone-feature-lead">
             <div>
@@ -87,8 +95,6 @@ function HomePage() {
                 The city’s new solicitation covers nine service categories. Qualification establishes eligibility for possible later contracts; it does not award funding or demonstrate program results.
               </p>
             </div>
-
-            <EditorialImage image={EDITORIAL_IMAGES.region} ratio="wide" eager className="mt-8 border-t border-border pt-4" />
 
             <div className="mt-8">
               <div className="font-mono text-[10px] uppercase tracking-[.14em] text-muted-foreground">Primary record · Published September 10, 2026</div>
@@ -167,6 +173,15 @@ function HomePage() {
           <Metric label="Period covered" value="2016–26" note="historical and current evidence" />
           <Metric label="Report archive" value="03" note="two Bay Evidence reports and one CTI analysis" />
         </div>
+      </section>
+
+      <section aria-label="Bay Area in view" className="mx-auto max-w-7xl px-6 pt-10 md:pt-14">
+        <EditorialImage
+          image={EDITORIAL_IMAGES.interlude}
+          ratio="cinematic"
+          treatment="immersive"
+          className="shadow-[0_24px_80px_-52px_rgba(0,0,0,.75)]"
+        />
       </section>
 
       <BreakingDevelopments />
