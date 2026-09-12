@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "checkedAt": "2026-09-12T13:18:43.186Z",
+  "summary": {
+    "checked": 2,
+    "changed": 0,
+    "broken": 2,
+    "newlyBroken": 0
+  },
+  "results": [
+    {
+      "sourceId": "SRC-HUD-AHAR",
+      "name": "HUD Annual Homelessness Assessment Report data and reports",
+      "publisher": "U.S. Department of Housing and Urban Development",
+      "url": "https://www.huduser.gov/portal/datasets/ahar.html",
+      "checkedAt": "2026-09-12T13:18:43.186Z",
+      "durationMs": 28,
+      "status": null,
+      "finalUrl": "https://www.huduser.gov/portal/datasets/ahar.html",
+      "changed": false,
+      "recovered": false,
+      "newlyBroken": false,
+      "error": "fetch failed"
+    },
+    {
+      "sourceId": "SRC-CA-HDIS",
+      "name": "California Homeless Data Integration System",
+      "publisher": "California Interagency Council on Homelessness",
+      "url": "https://www.bcsh.ca.gov/calich/hdis.html",
+      "checkedAt": "2026-09-12T13:18:43.186Z",
+      "durationMs": 2,
+      "status": null,
+      "finalUrl": "https://www.bcsh.ca.gov/calich/hdis.html",
+      "changed": false,
+      "recovered": false,
+      "newlyBroken": false,
+      "error": "fetch failed"
+    }
+  ]
+}
