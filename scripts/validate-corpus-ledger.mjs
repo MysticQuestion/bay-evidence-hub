@@ -43,6 +43,60 @@ if (ids.length !== 127 || unique.size !== 127 || duplicates.length || missing.le
 
 console.log("Corpus completeness gate passed: all 127 audited historical records are present.");
 
+// Tier + audit-status parity: mirror src/lib/corpus-ledger.ts parsing exactly.
+const RECORD_RE =
+  /^(\d+)\. \[([^\]]+)\]\((https?:\/\/[^)]+)\) — \*\*([^*]+)\*\*, (\d{4})\. Jurisdiction: (.+)\. Status: `([^`]+)`\.$/;
+const ALLOWED_STATUS = new Set([
+  "live",
+  "platform-unverified",
+  "fetch-limited",
+  "moved-or-unconfirmed",
+]);
+const tierCounts = {};
+const statusCounts = {};
+let tier = null;
+let tiered = 0;
+const untiered = [];
+const badStatus = [];
+
+for (const rawLine of markdown.split(/\r?\n/)) {
+  const line = rawLine.trim();
+  const tierMatch = line.match(/^## Tier ([A-E])$/);
+  if (tierMatch) {
+    tier = tierMatch[1];
+    continue;
+  }
+  const match = line.match(RECORD_RE);
+  if (!match) continue;
+  if (!tier) {
+    untiered.push(Number(match[1]));
+    continue;
+  }
+  tiered += 1;
+  tierCounts[tier] = (tierCounts[tier] ?? 0) + 1;
+  const status = match[7];
+  statusCounts[status] = (statusCounts[status] ?? 0) + 1;
+  if (!ALLOWED_STATUS.has(status)) badStatus.push(`${match[1]}:${status}`);
+}
+
+console.log(`Tier distribution: ${JSON.stringify(tierCounts)}`);
+console.log(`Audit-status distribution: ${JSON.stringify(statusCounts)}`);
+
+if (tiered !== 127 || untiered.length || badStatus.length) {
+  if (untiered.length)
+    console.error(`Records outside any Tier A–E heading: ${untiered.join(", ")}`);
+  if (badStatus.length) console.error(`Unknown audit statuses: ${badStatus.join(", ")}`);
+  console.error(
+    `Tier/status parity gate failed: ${tiered} tier-attributed records (expected 127). ` +
+      "The app parser in src/lib/corpus-ledger.ts would expose a different set.",
+  );
+  process.exit(1);
+}
+
+console.log(
+  "Tier/status parity gate passed: every record carries a Tier A–E and a known audit status.",
+);
+
 // Integrity manifest verification.
 let manifest;
 try {

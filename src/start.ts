@@ -27,8 +27,8 @@ const CSP_DIRECTIVES = [
   // No connect-src needed for browser-direct XHR since all SeeClickFix calls
   // happen server-side via the getOak311Encampments server function.
   "connect-src 'self'",
-  // OG images hosted on Google Storage — allow image loading from there
-  "img-src 'self' data: https://storage.googleapis.com",
+  // Editorial images plus YouTube thumbnails used by the video library
+  "img-src 'self' data: https://storage.googleapis.com https://images.unsplash.com https://i.ytimg.com https://img.youtube.com",
   "frame-ancestors 'none'",
   "base-uri 'self'",
   "form-action 'self'",

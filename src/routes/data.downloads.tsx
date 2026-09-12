@@ -24,28 +24,42 @@ function escapeCsv(value: string | number) {
   return `"${text.replaceAll('"', '""')}"`;
 }
 
-function sourcesCsv() {
-  const header = ["title", "publisher", "year", "sourceType", "jurisdiction", "url"];
-  const rows = PUBLIC_CORPUS_RECORDS.map((record) => [
-    record.title,
-    record.publisher,
-    record.year,
-    sourceTypeLabel(record.tier),
-    record.jurisdiction,
-    record.url,
-  ]);
-  return [header, ...rows].map((row) => row.map(escapeCsv).join(",")).join("\n");
-}
-
 function publicRecords() {
   return PUBLIC_CORPUS_RECORDS.map((record) => ({
+    id: `BE-SRC-${String(record.legacyId).padStart(3, "0")}`,
     title: record.title,
     publisher: record.publisher,
     year: record.year,
-    sourceType: sourceTypeLabel(record.tier),
-    jurisdiction: record.jurisdiction,
+    geography: record.jurisdiction,
+    evidence_tier: record.tier,
     url: record.url,
+    access_status: record.auditStatus,
   }));
+}
+
+function sourcesCsv() {
+  const records = publicRecords();
+  const header = [
+    "id",
+    "title",
+    "publisher",
+    "year",
+    "geography",
+    "evidence_tier",
+    "url",
+    "access_status",
+  ];
+  const rows = records.map((record) => [
+    record.id,
+    record.title,
+    record.publisher,
+    record.year,
+    record.geography,
+    record.evidence_tier,
+    record.url,
+    record.access_status,
+  ]);
+  return [header, ...rows].map((row) => row.map(escapeCsv).join(",")).join("\n");
 }
 
 function DownloadsPage() {
@@ -53,23 +67,23 @@ function DownloadsPage() {
     <>
       <PageHeader
         eyebrow="Downloads"
-        title="Download the source list"
-        lede="Export Bay Evidence's verified source list in JSON or CSV format for research, analysis, citation management, or independent review."
+        title="Download the public source ledger"
+        lede="Export the current Bay Evidence public source ledger in JSON or CSV format for research, analysis, citation management, or independent review."
       />
       <main className="mx-auto max-w-5xl px-6 py-10">
         <div className="grid gap-px border border-border bg-border md:grid-cols-2">
           <section className="bg-background p-7">
             <div className="font-mono text-xs text-brick">JSON</div>
-            <h2 className="mt-2 font-serif text-2xl">Source list</h2>
+            <h2 className="mt-2 font-serif text-2xl">Public source ledger</h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Machine-readable list of verified source titles, publishers, dates, source types,
-              places, and direct URLs.
+              Machine-readable source IDs, titles, publishers, years, geographies, evidence tiers,
+              direct URLs, and current link-audit states.
             </p>
             <button
               type="button"
               onClick={() =>
                 download(
-                  "bay-evidence-sources-2016-2026.json",
+                  "bay-evidence-source-ledger.json",
                   JSON.stringify(publicRecords(), null, 2),
                   "application/json",
                 )
@@ -84,16 +98,12 @@ function DownloadsPage() {
             <div className="font-mono text-xs text-brick">CSV</div>
             <h2 className="mt-2 font-serif text-2xl">Spreadsheet format</h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Tabular export for filtering, sorting, comparison, and spreadsheet analysis.
+              Tabular export for filtering, sorting, joins, comparison, and spreadsheet analysis.
             </p>
             <button
               type="button"
               onClick={() =>
-                download(
-                  "bay-evidence-sources-2016-2026.csv",
-                  sourcesCsv(),
-                  "text/csv;charset=utf-8",
-                )
+                download("bay-evidence-source-ledger.csv", sourcesCsv(), "text/csv;charset=utf-8")
               }
               className="mt-5 border border-brick px-4 py-2 text-sm font-semibold text-brick hover:bg-brick hover:text-white"
             >
@@ -102,20 +112,57 @@ function DownloadsPage() {
           </section>
         </div>
 
-        <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-          The downloads contain the same verified public source records used in the evidence
-          library. Source titles and URLs should be rechecked before formal publication because
-          external publishers can move or retire pages.
-        </p>
+        <section className="mt-8 border-y border-border py-6">
+          <div className="small-caps text-xs text-brick">Data dictionary</div>
+          <dl className="mt-4 grid gap-4 text-sm sm:grid-cols-2">
+            <Field
+              label="id"
+              value="Stable Bay Evidence source identifier derived from the internal ledger ID."
+            />
+            <Field
+              label="publisher"
+              value="Publisher or issuing institution currently recorded in the ledger."
+            />
+            <Field
+              label="geography"
+              value="Jurisdiction or geographic relevance recorded for the source."
+            />
+            <Field
+              label="evidence_tier"
+              value="A–E evidentiary role under the published Bay Evidence methodology."
+            />
+            <Field
+              label="access_status"
+              value="Current link-audit state; it is not a quality score for the source's claims."
+            />
+            <Field label="url" value="Current public destination recorded for the source." />
+          </dl>
+        </section>
+
+        <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted-foreground">
+          <p>
+            The current ledger does not yet contain verified author, DOI, archive URL, retrieval
+            date, paywall state, or a source-type field independent of evidence tier. Those fields
+            will be added only after record-level bibliographic verification; this export does not
+            infer them.
+          </p>
+          <p>
+            To the extent Bay Evidence holds rights in the original compilation and metadata, that
+            material is made available under Creative Commons Attribution 4.0 International (CC BY
+            4.0). Underlying publications, datasets, images, and third-party content remain subject
+            to the rights and terms of their original publishers.
+          </p>
+        </div>
       </main>
     </>
   );
 }
 
-function sourceTypeLabel(tier: string) {
-  if (tier === "A") return "Official records and audits";
-  if (tier === "B") return "Peer-reviewed research";
-  if (tier === "C") return "Institutional research";
-  if (tier === "D") return "Journalism";
-  return "Film, audio, and first-person accounts";
+function Field({ label, value }: { label: string; value: string }) {
+  return (
+    <div>
+      <dt className="font-mono text-[10px] uppercase tracking-wide text-brick">{label}</dt>
+      <dd className="mt-1 leading-relaxed text-foreground/80">{value}</dd>
+    </div>
+  );
 }

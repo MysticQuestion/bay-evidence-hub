@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0.0",
-  "checkedAt": "2026-07-11T14:33:32.974Z",
+  "checkedAt": "2026-09-12T13:14:43.107Z",
   "sources": {
     "SRC-HUD-AHAR": {
-      "status": 202,
+      "status": null,
       "finalUrl": "https://www.huduser.gov/portal/datasets/ahar.html",
       "etag": null,
       "lastModified": null,
-      "contentLength": 2407,
-      "sha256": "893257933055e98ceff4b3f8e45cf978f4026b1a5f9f8f2eac8d20fed059509c",
-      "checkedAt": "2026-07-11T14:33:32.974Z"
+      "contentLength": null,
+      "sha256": null,
+      "checkedAt": "2026-09-12T13:14:43.107Z"
     },
     "SRC-CA-HDIS": {
       "status": null,
@@ -18,7 +18,7 @@
       "lastModified": null,
       "contentLength": null,
       "sha256": null,
-      "checkedAt": "2026-07-11T14:33:32.974Z"
+      "checkedAt": "2026-09-12T13:14:43.107Z"
     }
   }
 }

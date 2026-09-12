@@ -49,37 +49,38 @@
   --radius: 0.25rem;
 
   /* Editorial palette */
-  --paper: oklch(0.972 0.012 85); /* warm off-white */
-  --ink: oklch(0.24 0.015 60); /* charcoal */
+  --paper: oklch(0.982 0.018 82);        /* warm cream */
+  --ink: oklch(0.24 0.015 60);           /* charcoal */
   --graphite: oklch(0.42 0.012 60);
-  --rule: oklch(0.86 0.012 75); /* hairline rule */
-  --brick: oklch(0.48 0.13 35); /* rust / brick accent */
-  --brick-soft: oklch(0.92 0.04 40);
-  --slate-blue: oklch(0.48 0.035 245); /* muted blue-gray */
-  --slate-blue-soft: oklch(0.93 0.015 245);
+  --rule: oklch(0.86 0.014 75);          /* hairline rule */
+  --brick: oklch(0.52 0.15 35);          /* rust / brick accent */
+  --brick-soft: oklch(0.93 0.05 40);
+  --slate-blue: oklch(0.50 0.045 245);   /* muted blue-gray */
+  --slate-blue-soft: oklch(0.94 0.02 245);
 
   /* Evidence tiers (subtle chroma; muted-by-default) */
-  --tier-a: oklch(0.42 0.1 155);
+  --tier-a: oklch(0.42 0.10 155);
   --tier-b: oklch(0.44 0.09 235);
   --tier-c: oklch(0.46 0.09 45);
   --tier-d: oklch(0.48 0.08 65);
-  --tier-e: oklch(0.5 0.04 60);
+  --tier-e: oklch(0.50 0.04 60);
 
   /* Freshness states */
-  --freshness-current: oklch(0.44 0.1 155);
+  --freshness-current: oklch(0.44 0.10 155);
   --freshness-due: oklch(0.55 0.13 80);
-  --freshness-overdue: oklch(0.5 0.16 30);
-  --freshness-superseded: oklch(0.5 0.05 260);
+  --freshness-overdue: oklch(0.50 0.16 30);
+  --freshness-superseded: oklch(0.50 0.05 260);
   --freshness-historical: oklch(0.48 0.02 60);
   --freshness-unknown: oklch(0.55 0.01 60);
 
   /* Quality states */
-  --quality-verified: oklch(0.44 0.1 155);
+  --quality-verified: oklch(0.44 0.10 155);
   --quality-partial: oklch(0.55 0.13 80);
-  --quality-contested: oklch(0.5 0.16 30);
+  --quality-contested: oklch(0.50 0.16 30);
   --quality-incomplete: oklch(0.55 0.01 60);
   --quality-retracted: oklch(0.45 0.18 25);
   --quality-pending: oklch(0.55 0.01 60);
+
 
   --background: var(--paper);
   --foreground: var(--ink);
@@ -131,59 +132,32 @@
 }
 
 @layer base {
-  * {
-    border-color: var(--color-border);
-  }
-  html {
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-  }
+  * { border-color: var(--color-border); }
+  html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
     font-feature-settings: "ss01", "cv11";
   }
-  h1,
-  h2,
-  h3,
-  h4 {
-    font-family: var(--font-serif);
-    letter-spacing: -0.01em;
-  }
-  h1 {
-    font-weight: 600;
-  }
-  h2,
-  h3 {
-    font-weight: 600;
-  }
-  ::selection {
-    background: var(--brick-soft);
-    color: var(--ink);
-  }
+  h1, h2, h3, h4 { font-family: var(--font-serif); letter-spacing: -0.01em; }
+  h1 { font-weight: 600; }
+  h2, h3 { font-weight: 600; }
+  ::selection { background: var(--brick-soft); color: var(--ink); }
 }
 
-@utility rule-top {
-  border-top: 1px solid var(--color-rule);
-}
-@utility rule-bottom {
-  border-bottom: 1px solid var(--color-rule);
-}
+@utility rule-top { border-top: 1px solid var(--color-rule); }
+@utility rule-bottom { border-bottom: 1px solid var(--color-rule); }
 @utility catalog-card {
   background: var(--color-card);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   padding: 1.25rem;
-  transition:
-    border-color 120ms ease,
-    box-shadow 120ms ease;
+  transition: border-color 120ms ease, box-shadow 120ms ease;
 }
 @utility catalog-card-hover {
   border-color: color-mix(in oklab, var(--color-brick) 50%, var(--color-border));
-  box-shadow:
-    0 1px 0 0 var(--color-rule),
-    0 8px 24px -20px color-mix(in oklab, var(--color-brick) 40%, transparent);
+  box-shadow: 0 1px 0 0 var(--color-rule), 0 8px 24px -20px color-mix(in oklab, var(--color-brick) 40%, transparent);
 }
 @utility small-caps {
   font-variant-caps: all-small-caps;
@@ -210,21 +184,11 @@
 }
 
 /* Evidence tier text colors. */
-@utility text-tier-a {
-  color: var(--tier-a);
-}
-@utility text-tier-b {
-  color: var(--tier-b);
-}
-@utility text-tier-c {
-  color: var(--tier-c);
-}
-@utility text-tier-d {
-  color: var(--tier-d);
-}
-@utility text-tier-e {
-  color: var(--tier-e);
-}
+@utility text-tier-a { color: var(--tier-a); }
+@utility text-tier-b { color: var(--tier-b); }
+@utility text-tier-c { color: var(--tier-c); }
+@utility text-tier-d { color: var(--tier-d); }
+@utility text-tier-e { color: var(--tier-e); }
 
 /* Freshness pill variants: colored border + text, subtle background. */
 @utility freshness-current {
@@ -291,9 +255,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
+  *, *::before, *::after {
     animation-duration: 0.001ms !important;
     transition-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
@@ -322,4 +284,82 @@
     opacity: 0.6;
     cursor: not-allowed;
   }
+}
+
+
+/* ---------------------------------------------------------------------------
+   Print sheet — used by the /get-help "Print / download directory" action.
+   Screen keeps the interactive directory; print swaps in a clean, ink-cheap
+   one-column sheet of the current filtered results.
+--------------------------------------------------------------------------- */
+.print-sheet {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 14mm 12mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  /* Hide the entire app shell, then reveal only the print sheet. */
+  body * {
+    visibility: hidden !important;
+  }
+  .print-sheet,
+  .print-sheet * {
+    visibility: visible !important;
+  }
+  header,
+  footer,
+  .no-print,
+  .print-hidden {
+    display: none !important;
+  }
+  .print-sheet {
+    display: block !important;
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    font-size: 10pt;
+    line-height: 1.35;
+    color: #000;
+  }
+  .print-sheet a {
+    color: #000 !important;
+    text-decoration: none;
+  }
+  .print-sheet .print-entry {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-bottom: 1px solid #bbb;
+    padding: 6pt 0;
+  }
+  .print-sheet .print-head {
+    border-bottom: 2pt solid #000;
+    padding-bottom: 6pt;
+    margin-bottom: 8pt;
+  }
+  .print-sheet .print-note {
+    border: 1pt solid #000;
+    padding: 5pt 7pt;
+    margin-bottom: 8pt;
+  }
+}
+
+
+/* Editorial safety: long page titles must wrap instead of clipping. */
+@layer base {
+  h1, h2, h3, h4, .stone-headline, .page-title {
+    max-width: 100%;
+    overflow: visible;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    hyphens: auto;
+  }
+  h1 { font-size: clamp(2rem, 5.5vw, 4.5rem); line-height: 0.98; }
+  h2 { font-size: clamp(1.45rem, 3.4vw, 2.5rem); line-height: 1.08; }
 }

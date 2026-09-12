@@ -1,25 +1,35 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PUBLIC_CORPUS_RECORDS, PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
-import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
+import { EditorialImage } from "@/components/editorial-image";
+import { HomeResearchCarousel } from "@/components/home-research-carousel";
+import { BreakingDevelopments } from "@/components/breaking-developments";
+import { HOME_RESEARCH_AND_REPORTING } from "@/lib/home-feed";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Bay Evidence" },
+      {
+        title:
+          "Bay Evidence — Investigative research on homelessness, housing, and public systems in the Bay Area",
+      },
       {
         name: "description",
         content:
-          "Research, public data, records, and accountability reporting on housing, homelessness, displacement, and public systems across the San Francisco Bay Area.",
+          "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
       },
-      { property: "og:title", content: "Bay Evidence" },
+      {
+        property: "og:title",
+        content: "Bay Evidence — Investigative research on homelessness and public systems",
+      },
       {
         property: "og:description",
         content:
-          "Housing · Homelessness · Displacement · Public Systems across the nine-county San Francisco Bay Area.",
+          "Original research and accountability reporting backed by public records, data, explicit methods, and a public corrections record.",
       },
     ],
+    links: [{ rel: "canonical", href: "/" }],
   }),
   component: HomePage,
 });
@@ -43,12 +53,12 @@ const CORE_PRODUCTS = [
   [
     "Places",
     "/counties",
-    "County-by-county evidence on homelessness, housing pressure, public systems, and local change.",
+    "Evidence rooms for Alameda, San Francisco, and Contra Costa, with coverage depth disclosed by place rather than implied to be uniform.",
   ],
   [
-    "Follow the Money",
+    "Follow the Money · partial ledger",
     "/follow-the-money",
-    "Track public spending from appropriation and contracts to capacity, outcomes, and long-term results.",
+    "A framework and partial ledger connecting appropriations, contracts, capacity, and documented outcomes without pretending the expenditure record is complete.",
   ],
   [
     "Primary Documents",
@@ -63,27 +73,32 @@ const CORE_PRODUCTS = [
 ] as const;
 
 const DESK_LINKS = [
-  ["Research Reports", "/reports", "Long-form CTI research and analysis."],
+  [
+    "Investigations & Reports",
+    "/reports",
+    "Original Bay Evidence long-form research and accountability work.",
+  ],
   ["Recent Research", "/evidence-brief", "New scholarship and policy analysis."],
   ["Systems Review", "/systems-review", "Institutions, contracts, spending, and performance."],
   ["Current Evidence", "/week-in-evidence", "The newest verified reports and records."],
+  [
+    "Oakland Video Library",
+    "/oakland-housing-video-library",
+    "Curated reporting, public forums, and community accounts on Oakland housing.",
+  ],
 ] as const;
 
-const HOME_IMAGES = {
-  landscape: {
-    src: "https://images.unsplash.com/photo-1534050359320-02900022671e?auto=format&fit=crop&w=1400&q=85",
-    alt: "Golden Gate Bridge rising above the Bay Area landscape",
-    caption:
-      "The Bay Area operates as one housing and labor market across many separate local governments and service systems.",
-  },
-  bay: {
-    src: "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1000&q=85",
-    alt: "Golden Gate Bridge above San Francisco Bay",
-  },
-} as const;
+const PRIMARY_SOURCE_PUBLISHERS = new Set([
+  "City of Oakland",
+  "City and County of San Francisco",
+  "County of Marin",
+]);
 
 function HomePage() {
-  const latest = PUBLIC_CORPUS_RECORDS.filter((record) => record.year === 2026)
+  const latestNews = HOME_RESEARCH_AND_REPORTING.filter(
+    (item) => item.kind !== "Research report",
+  ).slice(0, 3);
+  const latestCorpus = PUBLIC_CORPUS_RECORDS.filter((record) => record.year === 2026)
     .sort((a, b) => b.legacyId - a.legacyId)
     .slice(0, 6);
 
@@ -91,67 +106,71 @@ function HomePage() {
     <>
       <section className="mx-auto max-w-7xl px-6 pt-8 md:pt-12">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-3 border-b border-border pb-2">
-          <div className="stone-category-label">Bay Area Housing & Homelessness</div>
-          <div className="stone-dateline">Nine counties · 2016–present</div>
+          <div className="stone-category-label">Homelessness · Housing · Public Systems</div>
+          <div className="stone-dateline">
+            Initial focus: Alameda · San Francisco · Contra Costa
+          </div>
         </div>
 
         <div className="stone-editorial-grid">
           <article className="stone-feature-lead">
             <div>
-              <div className="stone-section-kicker">Regional focus</div>
+              <div className="stone-section-kicker">Oakland · Public procurement</div>
               <h1 className="stone-headline mt-5">
-                What is driving homelessness across the Bay Area—and what is changing?
+                Oakland opens its 2026–28 qualification pool for homelessness-service providers.
               </h1>
               <p className="stone-subhead mt-6 max-w-3xl">
-                Research, public data, audits, official records, and accountability reporting on
-                housing instability, homelessness, displacement, and the public systems responding
-                to them.
+                The city’s new solicitation covers nine service categories. Qualification
+                establishes eligibility for possible later contracts; it does not award funding or
+                demonstrate program results.
               </p>
             </div>
 
-            <figure className="mt-8 border-t border-border pt-4">
-              <img
-                src={EDITORIAL_IMAGES.region.src}
-                alt={EDITORIAL_IMAGES.region.alt}
-                className="aspect-[16/7] w-full object-cover grayscale-[12%] contrast-[0.96] saturate-[0.86]"
-                style={{ objectPosition: EDITORIAL_IMAGES.region.position ?? "center" }}
-                fetchPriority="high"
-              />
-              <figcaption className="mt-2 font-serif text-xs italic leading-relaxed text-muted-foreground">
-                {EDITORIAL_IMAGES.region.caption}
-              </figcaption>
-            </figure>
+            <EditorialImage
+              image={EDITORIAL_IMAGES.region}
+              ratio="wide"
+              eager
+              className="mt-8 border-t border-border pt-4"
+            />
 
             <div className="mt-8">
-              <p className="stone-deck">
-                Start with the question: why people lose housing, how homelessness changes by place
-                and time, where public money goes, which programs produce durable results, and what
-                the public record still cannot answer.
-              </p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Link
-                  to="/questions"
+              <div className="font-mono text-[10px] uppercase tracking-[.14em] text-muted-foreground">
+                Primary record · Published September 10, 2026
+              </div>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <a
+                  href="https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
                 >
-                  Explore key questions
-                </Link>
+                  Read the city procurement notice ↗
+                </a>
                 <Link
-                  to="/library"
+                  to="/changes"
                   className="border border-primary px-4 py-2 text-sm font-semibold text-primary"
                 >
-                  Search the evidence library
+                  See what changed
                 </Link>
               </div>
             </div>
           </article>
 
           <aside className="stone-side-column">
-            <div className="stone-category-label">New in 2026</div>
+            <div className="stone-category-label">From other newsrooms</div>
+            <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+              Curated for research value. These items are not Bay Evidence reporting.
+            </p>
             <div className="mt-3">
-              {latest.slice(0, 3).map((record) => (
-                <article key={record.legacyId} className="stone-mini-story">
-                  <div className="stone-dateline">
-                    {record.year} · {record.jurisdiction}
+              {latestNews.map((record) => (
+                <article key={record.id} className="stone-mini-story">
+                  <div className="font-mono text-[9px] font-semibold uppercase tracking-[.14em] text-[var(--stone-olive-dark)]">
+                    {PRIMARY_SOURCE_PUBLISHERS.has(record.publisher)
+                      ? "Primary record"
+                      : "External reporting"}
+                  </div>
+                  <div className="stone-dateline mt-1">
+                    {record.publisher} · {record.publishedAt} · {record.geography}
                   </div>
                   <a
                     href={record.url}
@@ -161,7 +180,6 @@ function HomePage() {
                   >
                     {record.title} ↗
                   </a>
-                  <div className="mt-2 text-xs text-muted-foreground">{record.publisher}</div>
                 </article>
               ))}
             </div>
@@ -174,7 +192,7 @@ function HomePage() {
           </aside>
 
           <aside>
-            <div className="stone-category-label">Read & Explore</div>
+            <div className="stone-category-label">Research desk</div>
             <div className="mt-3 divide-y divide-border border-t border-border">
               {DESK_LINKS.map(([name, to, description]) => (
                 <article key={name} className="py-4">
@@ -197,7 +215,7 @@ function HomePage() {
       <section aria-labelledby="featured-report-title" className="mx-auto max-w-7xl px-6 pt-8">
         <article className="border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-6 py-7 md:grid md:grid-cols-[1fr_auto] md:items-end md:gap-10 md:px-8 md:py-9">
           <div>
-            <div className="stone-section-kicker">New research report · July 2026</div>
+            <div className="stone-section-kicker">Research · Original · Report No. 1</div>
             <h2
               id="featured-report-title"
               className="mt-4 max-w-4xl font-serif text-3xl leading-tight md:text-5xl"
@@ -209,16 +227,16 @@ function HomePage() {
               States, with California as a national stress test.
             </p>
             <p className="stone-dateline mt-4">
-              Citizens Transparency Institute of the California San Francisco Bay Area
+              Eric-Michael Wilson II · Published July 2026 · Version 1.1
             </p>
           </div>
           <div className="mt-6 flex flex-col gap-3 md:mt-0 md:items-stretch">
-            <Link
-              to="/reports/california-at-edge-of-the-american-housing-crisis"
+            <a
+              href="/reports/california-at-edge-of-the-american-housing-crisis"
               className="inline-flex justify-center border border-primary bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90"
             >
-              Read the report
-            </Link>
+              Read report online
+            </a>
             <a
               href="/reports/california-poverty-homelessness-literature-review-2026.pdf"
               download
@@ -233,19 +251,27 @@ function HomePage() {
       <section className="mx-auto max-w-7xl px-6">
         <div className="stone-metric-strip">
           <Metric
-            label="Verified source links"
+            label="Evidence records"
             value={String(PUBLIC_CORPUS_RECORD_COUNT)}
             note="research, records, data, and reporting"
           />
           <Metric
-            label="Counties"
-            value={String(COUNTY_ROOMS.length)}
-            note="San Francisco Bay Area"
+            label="Launch geography"
+            value="03"
+            note="county coverage depth varies; see Places"
           />
           <Metric label="Period covered" value="2016–26" note="historical and current evidence" />
-          <Metric label="CTI reports" value="01" note="long-form research series" />
+          <Metric
+            label="Report archive"
+            value="03"
+            note="two Bay Evidence reports and one CTI analysis"
+          />
         </div>
       </section>
+
+      <BreakingDevelopments />
+
+      <HomeResearchCarousel />
 
       <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
@@ -268,7 +294,8 @@ function HomePage() {
                 {item.path.slice(0, 6).join(" → ")}
               </p>
               <Link
-                to="/questions"
+                to="/questions/$slug"
+                params={{ slug: item.slug }}
                 className="mt-6 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline"
               >
                 Explore the question →
@@ -286,8 +313,8 @@ function HomePage() {
               Research, data, records, and accountability.
             </h2>
             <p className="max-w-md text-sm leading-relaxed text-muted-foreground">
-              Move from regional patterns to county evidence, public spending, primary documents,
-              and changes in policy or law.
+              Move from county evidence to public spending, primary documents, and changes in policy
+              or law.
             </p>
           </div>
 
@@ -327,12 +354,6 @@ function HomePage() {
           </article>
 
           <aside className="bg-[var(--stone-olive-soft)]">
-            <img
-              src={HOME_IMAGES.bay.src}
-              alt={HOME_IMAGES.bay.alt}
-              className="mb-6 aspect-[16/9] w-full object-cover grayscale-[18%]"
-              loading="lazy"
-            />
             <div className="stone-category-label">Four major explanations</div>
             <ol className="mt-4 divide-y divide-[var(--stone-rule)] border-y border-[var(--stone-rule)]">
               {[
@@ -363,8 +384,15 @@ function HomePage() {
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <div className="stone-section-kicker">Recently added</div>
-              <h2 className="mt-3 font-serif text-4xl md:text-5xl">New evidence and reporting</h2>
+              <div className="stone-section-kicker">External evidence intake</div>
+              <h2 className="mt-3 font-serif text-4xl md:text-5xl">
+                New records, research, and reporting
+              </h2>
+              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+                Items below are evidence-library additions and may come from public agencies,
+                researchers, or other newsrooms. They are not presented as Bay Evidence original
+                reporting.
+              </p>
             </div>
             <Link
               to="/latest-intake"
@@ -375,7 +403,7 @@ function HomePage() {
           </div>
 
           <div className="mt-7">
-            {latest.map((record) => (
+            {latestCorpus.map((record) => (
               <article key={record.legacyId} className="stone-record-row">
                 <div className="font-mono text-xs text-[var(--stone-olive-dark)]">
                   {record.year}
@@ -398,7 +426,7 @@ function HomePage() {
 
       <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
         <div className="border-y-2 border-[var(--stone-ink)] py-8 text-center">
-          <div className="stone-category-label">Public service</div>
+          <div className="stone-category-label">Public service & accountability</div>
           <h2 className="mx-auto mt-4 max-w-4xl font-serif text-4xl leading-tight md:text-5xl">
             Need assistance, or know something the public record is missing?
           </h2>
@@ -410,16 +438,22 @@ function HomePage() {
               Get Help
             </Link>
             <Link
-              to="/contribute"
+              to="/tips"
               className="border border-primary px-4 py-2 text-sm font-semibold text-primary"
             >
-              Contribute information
+              Send a tip
             </Link>
             <Link
               to="/library"
               className="border border-primary px-4 py-2 text-sm font-semibold text-primary"
             >
               Search the evidence
+            </Link>
+            <Link
+              to="/standards"
+              className="border border-primary px-4 py-2 text-sm font-semibold text-primary"
+            >
+              Editorial standards
             </Link>
           </div>
         </div>

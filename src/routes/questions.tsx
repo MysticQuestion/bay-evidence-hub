@@ -3,7 +3,17 @@ import { PageHeader } from "@/components/editorial";
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 
 export const Route = createFileRoute("/questions")({
-  head: () => ({ meta: [{ title: "Questions · Bay Evidence" }] }),
+  head: () => ({
+    meta: [
+      { title: "Research Questions · Bay Evidence" },
+      {
+        name: "description",
+        content:
+          "Four durable Bay Evidence research questions connecting homelessness counts, public spending, pathways into homelessness, and what happens after people enter public systems.",
+      },
+    ],
+    links: [{ rel: "canonical", href: "/questions" }],
+  }),
   component: QuestionsPage,
 });
 
@@ -37,12 +47,16 @@ function QuestionsPage() {
                   </span>
                 ))}
               </div>
-              <div className="mt-5 flex gap-4 text-sm">
-                <Link to="/library" className="font-semibold text-brick hover:underline">
-                  Search the evidence library →
+              <div className="mt-5 flex flex-wrap gap-4 text-sm">
+                <Link
+                  to="/questions/$slug"
+                  params={{ slug: item.slug }}
+                  className="font-semibold text-brick hover:underline"
+                >
+                  Open this research question →
                 </Link>
-                <Link to="/timeline" className="text-muted-foreground hover:text-brick">
-                  See the chronology →
+                <Link to="/library" className="text-muted-foreground hover:text-brick">
+                  Search the evidence library →
                 </Link>
               </div>
             </section>

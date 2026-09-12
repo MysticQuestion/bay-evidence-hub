@@ -2,11 +2,29 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
 
 export const Route = createFileRoute("/changes")({
-  head: () => ({ meta: [{ title: "What Changed? · Bay Evidence" }] }),
+  head: () => ({
+    meta: [
+      { title: "What Changed? · Bay Evidence" },
+      {
+        name: "description",
+        content:
+          "A dated Bay Evidence ledger of important changes in homelessness data, methodology, law, oversight, funding, institutions, and policy.",
+      },
+    ],
+    links: [
+      { rel: "canonical", href: "/changes" },
+      {
+        rel: "alternate",
+        type: "application/rss+xml",
+        title: "Bay Evidence Changes",
+        href: "/changes.xml",
+      },
+    ],
+  }),
   component: ChangesPage,
 });
 
-const CHANGES = [
+export const CHANGES = [
   {
     date: "2026",
     subject: "San Francisco PIT count cycle",

@@ -1,6 +1,8 @@
 // State and local homelessness program spending with public outcome data.
 // HHAP rounds from BCSH allocation notices; Homekey rounds from HCD awards.
 // County line items sourced from adopted budgets and public dashboards.
+// Only include figures that appear in primary public records. Leave outcome
+// fields empty when the awarding body does not publish them.
 
 export interface ProgramSpendRow {
   id: string;
@@ -87,16 +89,24 @@ export const SPEND_ROWS: ProgramSpendRow[] = [
     sourceUrl: "https://bcsh.ca.gov/calich/hhap_program.html",
   },
 
-  // County / city general fund homelessness lines (adopted budgets)
+  // County / city homelessness lines (adopted budgets)
   {
     id: "sf-hsh-2425",
     program: "HSH Department Budget FY24-25",
     jurisdiction: "San Francisco",
-    allocated: 846000000,
-    peopleServed: 15000,
+    allocated: 846300000,
     reportingDate: "2024-07",
-    sourceUrl: "https://hsh.sfgov.org/about/budget/",
-    note: "Adopted operating budget for the Department of Homelessness and Supportive Housing.",
+    sourceUrl: "https://www.sf.gov/reports--september-2024--hsh-budget-fiscal-year-2024-2026",
+    note: "Adopted operating budget. Official figure $846.3 million.",
+  },
+  {
+    id: "sf-hsh-2526",
+    program: "HSH Department Budget FY25-26",
+    jurisdiction: "San Francisco",
+    allocated: 785600000,
+    reportingDate: "2025-07",
+    sourceUrl: "https://www.sf.gov/reports--december-2024--hsh-budget-fiscal-year-2025-2027",
+    note: "Adopted July 2025. Two-year package also includes $705.2M for FY26-27. Housing is the largest program category in the two-year total ($818.1M housing across both years).",
   },
   {
     id: "alameda-2425",

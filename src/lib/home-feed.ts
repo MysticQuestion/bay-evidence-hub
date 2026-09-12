@@ -1,0 +1,157 @@
+export type HomeFeedKind = "Research report" | "News" | "Legal development" | "Data";
+
+export interface HomeFeedItem {
+  id: string;
+  kind: HomeFeedKind;
+  publishedAt: string;
+  title: string;
+  publisher: string;
+  geography: string;
+  summary: string;
+  url: string;
+  imageUrl?: string;
+  imageAlt?: string;
+  imageCredit?: string;
+  fallbackImage: "region" | "housing" | "records" | "civic" | "city" | "construction";
+}
+
+/**
+ * Curated, editor-reviewed front-page feed.
+ * Automated discovery is not publication: duplicates, wrong-geography matches,
+ * and records without a verified destination URL are excluded.
+ */
+export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
+  {
+    id: "home-2026-09-10-sf-rent-emergency-package",
+    kind: "News",
+    publishedAt: "2026-09-10",
+    title: "San Francisco proposes tenant protections and voucher backfill",
+    publisher: "City and County of San Francisco",
+    geography: "San Francisco",
+    summary:
+      "The mayor announced six proposed ordinances and more than $30 million in tenant protections, including planned support for approximately 650 households facing expiring federal vouchers. The announcement is not enactment; legislative files, votes, appropriations, and implementation remain to be verified.",
+    url: "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency",
+    fallbackImage: "city",
+  },
+  {
+    id: "home-2026-09-09-west-marin-tamalko-tax-credits",
+    kind: "News",
+    publishedAt: "2026-09-09",
+    title: "Tax-credit award advances 54 permanently affordable homes in West Marin",
+    publisher: "County of Marin",
+    geography: "Point Reyes Station · Marin County",
+    summary:
+      "The county says a low-income housing tax-credit award is expected to generate approximately $27 million in equity for Tamalko Homes. Construction is targeted for January 2027 and occupancy for 2028; the financing milestone is not a completed-home outcome.",
+    url: "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site",
+    fallbackImage: "construction",
+  },
+  {
+    id: "home-2026-09-10-oakland-homelessness-rfq",
+    kind: "News",
+    publishedAt: "2026-09-10",
+    title: "Oakland opens qualification process for 2026–28 homelessness-service providers",
+    publisher: "City of Oakland",
+    geography: "Oakland · Alameda County",
+    summary:
+      "A new city RFQ creates a qualified-provider pool across nine homelessness-service categories. Qualification only establishes eligibility for later contracting opportunities as funding becomes available; it does not award funds or demonstrate program results.",
+    url: "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+    fallbackImage: "records",
+  },
+  {
+    id: "home-2026-09-07-brisbane-housing-compliance",
+    kind: "News",
+    publishedAt: "2026-09-07",
+    title: "Brisbane faces state penalties after Baylands housing-zoning delays",
+    publisher: "San Francisco Chronicle",
+    geography: "Brisbane · San Mateo County",
+    summary:
+      "Brisbane is out of compliance with state housing law after delays adopting zoning for as many as 2,200 homes at the Baylands. The next evidence point is the city’s October vote and any resulting enforcement or builder’s-remedy applications.",
+    url: "https://www.sfchronicle.com/bayarea/article/brisbane-baylands-housing-22403565.php",
+    fallbackImage: "construction",
+  },
+  {
+    id: "home-2026-09-06-sf-contract-reset",
+    kind: "News",
+    publishedAt: "2026-09-06",
+    title: "San Francisco ties homelessness contracts to results as providers brace for cuts",
+    publisher: "Bay City News / Local News Matters",
+    geography: "San Francisco",
+    summary:
+      "San Francisco is recompeting homelessness-service contracts and says future awards will emphasize measurable results. The announcement is a policy direction; solicitation records, awards, service continuity, and published outcomes will show what changes in practice.",
+    url: "https://localnewsmatters.org/2026/09/06/san-francisco-ties-homelessness-contracts-to-results-as-service-providers-worry-about-cuts/",
+    fallbackImage: "records",
+  },
+  {
+    id: "home-2026-09-05-oakland-contract-case",
+    kind: "Legal development",
+    publishedAt: "2026-09-05",
+    title: "New court filing adds detail to Oakland’s federal public-contracting case",
+    publisher: "San Francisco Chronicle",
+    geography: "Oakland · Alameda County",
+    summary:
+      "Newly released recordings cited in a federal filing concern alleged pressure tied to modular-housing contracts. These remain allegations, not findings; all defendants have pleaded not guilty.",
+    url: "https://www.sfchronicle.com/eastbay/article/sheng-thao-phone-call-yacht-andy-duong-22418140.php",
+    fallbackImage: "records",
+  },
+  {
+    id: "home-2026-09-04-marin-pit",
+    kind: "Data",
+    publishedAt: "2026-09-04",
+    title: "Marin’s homelessness estimate rises slightly as chronic homelessness doubles",
+    publisher: "Bay City News / Local News Matters",
+    geography: "Marin County",
+    summary:
+      "Marin’s 2026 Point-in-Time count reports a small overall increase and a doubling in chronic homelessness, while veteran, youth, and family homelessness declined. The count is a one-night estimate and should be read with its method and HMIS trend data.",
+    url: "https://localnewsmatters.org/2026/09/04/marin-county-homelessness-2026/",
+    fallbackImage: "region",
+  },
+  {
+    id: "home-2026-09-02-tiny-houses",
+    kind: "News",
+    publishedAt: "2026-09-02",
+    title: "Bay Area designers examine tiny houses as interim exits from the street",
+    publisher: "Bay City News / Local News Matters",
+    geography: "Bay Area",
+    summary:
+      "A regional look at privacy, safety, sanitation, and community design in tiny-house programs. The open question is whether interim placements lead to permanent housing and how consistently programs publish those outcomes.",
+    url: "https://localnewsmatters.org/2026/09/02/a-door-that-locks-a-place-to-sleep-designing-tiny-houses-as-a-path-out-of-homelessness/",
+    fallbackImage: "housing",
+  },
+  {
+    id: "home-2026-08-13-ebaldc-property-management-transition",
+    kind: "News",
+    publishedAt: "2026-08-13",
+    title:
+      "Oakland affordable-housing nonprofit plans property-management transition affecting 81 workers",
+    publisher: "San Francisco Chronicle",
+    geography: "East Bay · Alameda + Contra Costa counties",
+    summary:
+      "Chronicle reporting based on a California layoff notice says East Bay Asian Local Development Corp. plans to transition property-management functions to WinnResidential, affecting 81 roles across 24 properties. Included as an operational-governance development; staffing continuity and resident impact require follow-up.",
+    url: "https://www.sfchronicle.com/bayarea/article/layoffs-oakland-housing-nonprofit-22387695.php",
+    fallbackImage: "housing",
+  },
+  {
+    id: "home-2026-pit-demographic-divergence",
+    kind: "Research report",
+    publishedAt: "2026-07-30",
+    title: "PIT demographic divergence across the Bay Area",
+    publisher: "Bay Evidence",
+    geography: "San Francisco + regional comparison",
+    summary:
+      "A Bay Evidence report comparing who appears in local counts, where demographic patterns diverge, and which apparent differences require methodological caution.",
+    url: "/reports/2026-pit-demographic-divergence",
+    fallbackImage: "region",
+  },
+  {
+    id: "home-2026-housing-crisis-review",
+    kind: "Research report",
+    publishedAt: "2026-07-21",
+    title: "California at the edge of the American housing crisis",
+    publisher: "Bay Evidence",
+    geography: "California · United States",
+    summary:
+      "A literature review of poverty, housing insecurity, and homelessness, with California treated as a national stress test rather than an isolated exception.",
+    url: "/reports/california-at-edge-of-the-american-housing-crisis",
+    fallbackImage: "civic",
+  },
+];

@@ -1,49 +1,74 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
 
 export const Route = createFileRoute("/corrections")({
-  head: () => ({ meta: [{ title: "Corrections · Bay Evidence" }] }),
+  head: () => ({
+    meta: [
+      { title: "Corrections & Method Advisories · Bay Evidence" },
+      {
+        name: "description",
+        content:
+          "Bay Evidence public corrections ledger and standing methodological advisories for interpreting homelessness, housing, spending, and administrative data.",
+      },
+    ],
+    links: [{ rel: "canonical", href: "/corrections" }],
+  }),
   component: CorrectionsPage,
 });
 
 const CORRECTIONS = [
   {
     id: "COR-001",
+    date: "2026",
     subject: "City of Grants Pass v. Johnson",
     correction: "The U.S. Supreme Court issued the decision on June 28, 2024.",
-    caution:
-      "The holding should be characterized narrowly: enforcement of generally applicable laws regulating camping on public property does not constitute cruel and unusual punishment under the Eighth Amendment. The decision did not establish that every encampment operation is lawful under every constitutional, statutory, disability, property, due-process, or state-law doctrine.",
+    note: "The holding should be characterized narrowly: enforcement of generally applicable laws regulating camping on public property does not constitute cruel and unusual punishment under the Eighth Amendment. The decision did not establish that every encampment operation is lawful under every constitutional, statutory, disability, property, due-process, or state-law doctrine.",
   },
   {
     id: "COR-002",
+    date: "2026",
     subject: "San Francisco Proposition C",
     correction: "Proposition C should not be characterized as a real-estate transfer tax.",
-    caution:
-      "The 2018 measure used tax mechanisms directed at large businesses to raise dedicated homelessness funding. Contemporaneous political reporting should be read alongside authoritative descriptions of the measure's actual tax structure.",
+    note: "The 2018 measure used tax mechanisms directed at large businesses to raise dedicated homelessness funding. Contemporaneous political reporting should be read alongside authoritative descriptions of the measure's actual tax structure.",
   },
   {
     id: "COR-003",
-    subject: "CASPEH methodology",
+    date: "2026-08-10",
+    subject: "Research Report No. 1 · Version 1.1",
     correction:
-      "The California Statewide Study of People Experiencing Homelessness is representative cross-sectional research, not a longitudinal cohort study.",
-    caution:
+      "The report was reissued to remove Appendix A, which publicly cataloged candidate bibliography entries that were excluded because they could not be verified as written.",
+    note: "The authoritative bibliography now contains only sources retained for publication. The bibliographic-verification rule is a standing methodology control, and Eric-Michael Wilson II is identified as the report author. The removed appendix was an editorial audit trail, not evidence supporting the report's findings.",
+  },
+] as const;
+
+const ADVISORIES = [
+  {
+    id: "ADV-001",
+    subject: "CASPEH methodology",
+    rule: "The California Statewide Study of People Experiencing Homelessness is representative cross-sectional research, not a longitudinal cohort study.",
+    reason:
       "Interpretation of behavioral-health prevalence must retain the study's duration-bias warning: cross-sectional sampling is more likely to capture people whose homelessness episodes are long than people whose episodes are brief.",
   },
   {
-    id: "COR-004",
-    subject: "2024 and 2026 PIT cycles",
-    correction:
-      "Do not blend 2024 and 2026 point-in-time count figures without explicit year labels and methodology notes.",
-    caution:
-      "Methodological changes can compromise direct longitudinal comparability. A reported change should not be interpreted as a clean population change until counting conditions, definitions, timing, and coverage are examined.",
+    id: "ADV-002",
+    subject: "Point-in-Time count comparability",
+    rule: "Do not blend PIT figures across years without explicit year labels and methodology notes.",
+    reason:
+      "Changes in counting conditions, timing, definitions, geography, outreach, or enumeration methods can compromise direct longitudinal comparison. A reported percentage change is not automatically a clean population change.",
   },
   {
-    id: "COR-005",
+    id: "ADV-003",
     subject: "Observed homelessness versus housing outcomes",
-    correction:
-      "A decrease in observed homelessness, tents, or a PIT estimate is not automatically equivalent to an increase in permanent housing placements.",
-    caution:
-      "People can enter shelter, move to another geography, shift into vehicles, become institutionalized, disengage from services, or otherwise disappear from a measurement system. Durable housing outcomes require direct placement and retention evidence.",
+    rule: "A decrease in tents, observed street homelessness, or a PIT estimate is not automatically an increase in permanent housing placements.",
+    reason:
+      "People can enter shelter, move to another geography, shift into vehicles, become institutionalized, disengage from services, or disappear from a measurement system. Durable housing outcomes require direct placement and retention evidence.",
+  },
+  {
+    id: "ADV-004",
+    subject: "Appropriation, expenditure, and outcome",
+    rule: "An appropriation is not an expenditure; an expenditure is not a service count; a service count is not a durable outcome.",
+    reason:
+      "Fiscal accountability should preserve each stage separately so that budget authority, actual spending, people served, housing exits, retention, and returns to homelessness are not collapsed into one success claim.",
   },
 ] as const;
 
@@ -51,33 +76,85 @@ function CorrectionsPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Public correction ledger"
-        title="Corrections, method cautions, and interpretation rules"
-        lede="Bay Evidence treats correction as part of evidence governance. Errors are repaired publicly, and recurring interpretation risks are documented so they are not reproduced in later reporting."
+        eyebrow="Public accountability record"
+        title="Corrections & Method Advisories"
+        lede="Bay Evidence separates actual publication errors from recurring interpretation risks. Corrections repair the record; advisories preserve analytical cautions that apply across multiple stories and datasets."
       />
-      <main className="mx-auto max-w-5xl px-6 py-10">
-        <div className="divide-y divide-border border-y border-border">
-          {CORRECTIONS.map((item) => (
-            <article key={item.id} className="py-8">
-              <div className="font-mono text-xs text-muted-foreground">{item.id}</div>
-              <h2 className="mt-2 font-serif text-2xl text-foreground">{item.subject}</h2>
-              <div className="mt-5 grid gap-5 md:grid-cols-2">
-                <div>
-                  <div className="small-caps text-xs text-brick">Correction</div>
-                  <p className="mt-2 text-sm leading-relaxed text-foreground/90">
-                    {item.correction}
-                  </p>
+      <main className="mx-auto max-w-5xl space-y-14 px-6 py-10">
+        <section>
+          <div className="small-caps text-xs text-brick">Corrections ledger</div>
+          <h2 className="mt-3 font-serif text-3xl">Material errors and revisions</h2>
+          <p className="mt-3 max-w-4xl text-sm leading-relaxed text-muted-foreground">
+            A correction is used when Bay Evidence published a materially inaccurate fact,
+            characterization, attribution, citation, or presentation. Routine copy edits that do not
+            change meaning are not entered here. Substantive updates should carry an update note on
+            the affected work.
+          </p>
+          <div className="mt-6 divide-y divide-border border-y border-border">
+            {CORRECTIONS.map((item) => (
+              <article key={item.id} className="py-8">
+                <div className="flex flex-wrap items-center justify-between gap-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                  <span>{item.id}</span>
+                  <span>{item.date}</span>
                 </div>
-                <div>
-                  <div className="small-caps text-xs text-muted-foreground">
-                    Interpretation caution
+                <h3 className="mt-2 font-serif text-2xl text-foreground">{item.subject}</h3>
+                <div className="mt-5 grid gap-5 md:grid-cols-2">
+                  <div>
+                    <div className="small-caps text-xs text-brick">Correction</div>
+                    <p className="mt-2 text-sm leading-relaxed text-foreground/90">
+                      {item.correction}
+                    </p>
                   </div>
-                  <p className="mt-2 text-sm leading-relaxed text-foreground/80">{item.caution}</p>
+                  <div>
+                    <div className="small-caps text-xs text-muted-foreground">Editorial note</div>
+                    <p className="mt-2 text-sm leading-relaxed text-foreground/80">{item.note}</p>
+                  </div>
                 </div>
-              </div>
-            </article>
-          ))}
-        </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section>
+          <div className="small-caps text-xs text-brick">Standing methodological advisories</div>
+          <h2 className="mt-3 font-serif text-3xl">
+            Interpretation rules that should travel with the evidence
+          </h2>
+          <div className="mt-6 divide-y divide-border border-y border-border">
+            {ADVISORIES.map((item) => (
+              <article key={item.id} className="py-8">
+                <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                  {item.id}
+                </div>
+                <h3 className="mt-2 font-serif text-2xl text-foreground">{item.subject}</h3>
+                <p className="mt-4 text-sm font-semibold leading-relaxed text-foreground/90">
+                  {item.rule}
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.reason}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="border-t border-border pt-8">
+          <div className="small-caps text-xs text-brick">Request a correction</div>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/80">
+            Identify the exact page and statement, explain what is wrong, and include the strongest
+            available source. Bay Evidence will distinguish disagreement from factual error and will
+            not remove accurate material merely because it is inconvenient to a subject of coverage.
+          </p>
+          <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold">
+            <a
+              href="mailto:editor@bayevidence.com?subject=Correction%20request"
+              className="text-brick hover:underline"
+            >
+              Email a correction request →
+            </a>
+            <Link to="/standards" className="text-brick hover:underline">
+              Read editorial standards →
+            </Link>
+          </div>
+        </section>
       </main>
     </>
   );

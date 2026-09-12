@@ -1,0 +1,34 @@
+{
+  "retrievalDate": "2026-07-15",
+  "status": "UNREVIEWED",
+  "promotionRule": "Do not promote any item in this file to VERIFIED without source review and corroboration where noted.",
+  "items": [
+    {
+      "provisionalId": "BE-INTAKE-2026-07-15-SF-DRUG-FREE-PSH-001",
+      "title": "San Francisco approves drug-free rules for newly city-funded permanent supportive housing",
+      "publisher": "San Francisco Chronicle",
+      "author": "Not captured in automated intake",
+      "url": "https://www.sfchronicle.com/sf/article/drug-free-policy-city-funded-supportive-housing-22344024.php",
+      "publicationDate": "2026-07-15",
+      "retrievalDate": "2026-07-15",
+      "geography": ["San Francisco"],
+      "topicTags": ["permanent supportive housing", "substance-use policy", "eviction", "recovery housing", "Housing First", "homelessness"],
+      "systemTags": ["San Francisco Board of Supervisors", "Department of Homelessness and Supportive Housing", "behavioral health", "city-funded supportive housing"],
+      "sourceClass": "LOCAL_POLICY_JOURNALISM",
+      "evidenceTier": "TIER_2_JOURNALISM_WITH_PRIMARY_RECORD_TARGETS",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "CORROBORATION_REQUIRED",
+      "summary": "Reporting states that the San Francisco Board of Supervisors approved, by a 7-4 vote, legislation requiring newly city-funded permanent supportive-housing facilities to adopt drug-free policies. The amended measure reportedly permits eviction after repeated illicit-drug use while excluding a single relapse and requiring alternative-resource offers. The policy does not govern most state-funded supportive housing.",
+      "methodologicalLimitations": "The intake is based on journalism. The enacted legislative file, final amendments, mayoral action, effective date, implementing guidance, affected-site inventory, due-process rules, alternative-placement capacity, eviction outcomes, and resident-level impacts must be established from primary records. The reporting does not demonstrate whether the policy reduces relapse, improves housing retention, or increases returns to homelessness.",
+      "suggestedRelatedRecords": [
+        "San Francisco Board of Supervisors legislative file, final ordinance text, amendments, roll-call vote, and committee materials",
+        "Mayoral signature or veto record and effective date",
+        "Department of Homelessness and Supportive Housing implementation guidance and list of affected city-funded sites",
+        "Supportive-housing lease and grievance procedures governing alleged drug-policy violations",
+        "Eviction, transfer, shelter-placement, housing-retention, overdose, and relapse metrics before and after implementation",
+        "California rules governing state-funded supportive housing and Housing First compliance"
+      ],
+      "reviewPriority": "URGENT"
+    }
+  ]
+}

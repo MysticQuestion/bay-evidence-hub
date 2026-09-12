@@ -2,8 +2,10 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 
 const PDF_URL = "/reports/california-poverty-homelessness-literature-review-2026.pdf";
 const REPORT_URL =
-  "https://bay-evidence-hub.lovable.app/reports/california-at-edge-of-the-american-housing-crisis";
-const INSTITUTION = "Citizens Transparency Institute of the California San Francisco Bay Area";
+  "https://bayevidence.com/reports/california-at-edge-of-the-american-housing-crisis";
+const AUTHOR = "Eric-Michael Wilson II";
+const INSTITUTION = "Bay Evidence · Citizens Transparency Institute";
+const REPORT_VERSION = "Version 1.1 · August 10, 2026";
 
 export const Route = createFileRoute("/reports/california-at-edge-of-the-american-housing-crisis")({
   head: () => ({
@@ -15,14 +17,13 @@ export const Route = createFileRoute("/reports/california-at-edge-of-the-america
           "A 2026 literature review of poverty, housing insecurity, and homelessness in the United States, with California as a microcosm and magnifier.",
       },
       { name: "citation_title", content: "California at the Edge of the American Housing Crisis" },
-      { name: "citation_author", content: INSTITUTION },
+      { name: "citation_author", content: AUTHOR },
       { name: "citation_publication_date", content: "2026/07" },
-      { name: "citation_pdf_url", content: `https://bay-evidence-hub.lovable.app${PDF_URL}` },
+      { name: "citation_pdf_url", content: `https://bayevidence.com${PDF_URL}` },
       { property: "og:title", content: "California at the Edge of the American Housing Crisis" },
       {
         property: "og:description",
-        content:
-          "Research Report No. 1 from the Citizens Transparency Institute of the California San Francisco Bay Area.",
+        content: "Research Report No. 1 from Bay Evidence and Citizens Transparency Institute.",
       },
       { property: "og:type", content: "article" },
       { property: "og:url", content: REPORT_URL },
@@ -93,12 +94,13 @@ function ReportPage() {
     alternateName:
       "A Literature Review of Poverty, Housing Insecurity, and Homelessness in the United States",
     datePublished: "2026-07",
-    author: { "@type": "Organization", name: INSTITUTION },
-    publisher: { "@type": "Organization", name: INSTITUTION },
+    dateModified: "2026-08-10",
+    author: { "@type": "Person", name: AUTHOR },
+    publisher: { "@type": "Organization", name: "Bay Evidence" },
     url: REPORT_URL,
     encoding: {
       "@type": "MediaObject",
-      contentUrl: `https://bay-evidence-hub.lovable.app${PDF_URL}`,
+      contentUrl: `https://bayevidence.com${PDF_URL}`,
       encodingFormat: "application/pdf",
     },
   };
@@ -109,6 +111,14 @@ function ReportPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
+      <div className="mx-auto max-w-7xl px-6 pt-6">
+        <a
+          href="/reports"
+          className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-wider text-[var(--stone-olive-dark)] hover:underline"
+        >
+          ← Back to all reports
+        </a>
+      </div>
 
       <section className="border-b border-border bg-[var(--stone-paper-light)]">
         <div className="mx-auto max-w-7xl px-6 py-10 md:py-16">
@@ -120,13 +130,13 @@ function ReportPage() {
             <span>Report No. 1</span>
             <span>·</span>
             <span>July 2026</span>
+            <span>·</span>
+            <span>{REPORT_VERSION}</span>
           </div>
 
           <div className="mt-6 grid gap-10 lg:grid-cols-[1fr_19rem] lg:items-end">
             <div>
-              <div className="stone-section-kicker">
-                Citizens Transparency Institute publication series
-              </div>
+              <div className="stone-section-kicker">Bay Evidence research publication</div>
               <h1 className="mt-5 max-w-5xl font-serif text-5xl leading-[0.98] tracking-[-0.035em] md:text-7xl">
                 California at the Edge of the American Housing Crisis
               </h1>
@@ -143,9 +153,13 @@ function ReportPage() {
 
             <aside className="border-t-2 border-[var(--stone-ink)] pt-4">
               <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                Institutional credit
+                Author
               </div>
-              <p className="mt-2 font-serif text-lg leading-relaxed">{INSTITUTION}</p>
+              <p className="mt-2 font-serif text-xl leading-relaxed">{AUTHOR}</p>
+              <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{INSTITUTION}</p>
+              <p className="mt-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                {REPORT_VERSION}
+              </p>
               <div className="mt-6 flex flex-col gap-3">
                 <a
                   href={PDF_URL}
@@ -162,6 +176,12 @@ function ReportPage() {
                 >
                   Open PDF in browser
                 </a>
+                <Link
+                  to="/corrections"
+                  className="text-center text-xs font-semibold text-brick hover:underline"
+                >
+                  Version and correction record →
+                </Link>
               </div>
             </aside>
           </div>
@@ -355,31 +375,33 @@ function ReportPage() {
           <div className="grid gap-10 lg:grid-cols-[16rem_1fr]">
             <aside>
               <div className="small-caps text-xs text-[var(--stone-olive-dark)]">
-                Bibliographic integrity
+                Bibliographic verification
               </div>
             </aside>
             <div>
-              <h2 className="font-serif text-4xl">A source audit is part of the publication.</h2>
+              <h2 className="font-serif text-4xl">
+                Citation verification is a prepublication control.
+              </h2>
               <p className="mt-5 max-w-4xl text-base leading-relaxed text-foreground/80">
-                The supplied bibliography contained verified publications, projected releases that
-                had since become real publications, and several citations that could not be located
-                under the titles, authorship, journals, dates, or institutional imprints provided.
-                The report does not silently repeat those entries as authoritative sources. Appendix
-                A records their status, and the main bibliography uses verified replacements where
-                available.
+                Citations used in Bay Evidence research are checked against stable publisher,
+                journal, court, agency, or institutional records before publication. Candidate
+                citations that cannot be verified as written are excluded from the authoritative
+                bibliography and are not used to support claims. Version 1.1 removed an editorial
+                bibliography-audit appendix from the public report and moved the standing
+                verification rule into the publication methodology.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
-                <a
-                  href={PDF_URL}
-                  className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
-                >
-                  Read Appendix A in the PDF
-                </a>
                 <Link
                   to="/methodology"
+                  className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
+                >
+                  Review methodology
+                </Link>
+                <Link
+                  to="/corrections"
                   className="border border-primary px-4 py-2 text-sm font-semibold text-primary"
                 >
-                  Review site methodology
+                  Read the correction record
                 </Link>
               </div>
             </div>
@@ -396,17 +418,13 @@ function ReportPage() {
           </aside>
           <div className="space-y-6">
             <CitationBlock
-              label="APA-style institutional citation"
-              text={`${INSTITUTION}. (2026). California at the edge of the American housing crisis: A literature review of poverty, housing insecurity, and homelessness in the United States. Bay Evidence.`}
+              label="APA-style citation"
+              text={`${AUTHOR}. (2026). California at the edge of the American housing crisis: A literature review of poverty, housing insecurity, and homelessness in the United States. Bay Evidence / Citizens Transparency Institute.`}
             />
             <CitationBlock
-              label="Chicago-style institutional citation"
-              text={`${INSTITUTION}. California at the Edge of the American Housing Crisis: A Literature Review of Poverty, Housing Insecurity, and Homelessness in the United States. Research Report No. 1. Bay Evidence, July 2026.`}
+              label="Chicago-style citation"
+              text={`${AUTHOR}. California at the Edge of the American Housing Crisis: A Literature Review of Poverty, Housing Insecurity, and Homelessness in the United States. Research Report No. 1. Bay Evidence / Citizens Transparency Institute, July 2026. Version 1.1, August 10, 2026.`}
             />
-            <p className="text-xs leading-relaxed text-muted-foreground">
-              Institutional authorship and credit should remain exactly as listed above. The report
-              does not credit an individual author.
-            </p>
           </div>
         </div>
       </section>

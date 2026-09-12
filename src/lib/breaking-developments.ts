@@ -22,6 +22,736 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-11-048",
+    rank: 48,
+    status: "WATCH",
+    title: "San Francisco proposes six-part tenant package as rents rise",
+    summary:
+      "Mayor Daniel Lurie announced six proposed ordinances and more than $30 million in planned tenant protections. The package includes $3 million for full-scope eviction counsel, legislation to unlock $27 million for approximately 650 households facing expiring federal voucher support, a $1 million rights campaign, higher Ellis Act relocation payments, a 10% annual cap on banked rent increases, and new tenant notices. The announcement does not itself enact the ordinances or establish expenditure or outcomes.",
+    whyItMatters:
+      "The proposals directly address eviction, sudden rent increases, and the risk that extremely low-income households lose rental assistance when federal Emergency Housing Voucher funding expires.",
+    watch:
+      "Board file numbers and operative text, committee hearings, votes, appropriations and funding source, mayoral signature, effective dates, eligibility rules, households actually served, eviction filings, subsidy transitions, displacement, and housing retention.",
+    geography: "San Francisco",
+    sourceClass:
+      "Primary mayoral announcement · proposed legislation and planned investment; enactment and expenditure not established",
+    publishedAt: "2026-09-10",
+    updatedAt: "2026-09-11T08:56:00-07:00",
+    sourceUrl:
+      "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency",
+  },
+  {
+    id: "BE-2026-09-11-047",
+    rank: 47,
+    status: "IMPLEMENTATION",
+    title: "$27 million tax-credit award moves 54-home West Marin project toward construction",
+    summary:
+      "Marin County says Tamalko Homes, a partnership of Eden Housing and the Community Land Trust Association of West Marin, received low-income housing tax credits expected to generate approximately $27 million in project equity. The former Coast Guard site in Point Reyes Station is planned for 54 permanently affordable homes, with construction targeted for January 2027 and occupancy in 2028; no homes have yet been delivered.",
+    whyItMatters:
+      "The award supplies the project's reported final major financing piece and advances the largest affordable-housing development planned in West Marin, including homes intended for low-income households and agricultural workers.",
+    watch:
+      "The controlling TCAC award record, financial closing, final financing stack, permits, construction start and completion, income-restricted unit mix, lease-up, agricultural-worker set-asides, operating performance, and long-term affordability compliance.",
+    geography: "Point Reyes Station · Marin County",
+    sourceClass:
+      "Primary county project announcement · tax-credit award reported; closing, construction, and occupancy pending",
+    publishedAt: "2026-09-09",
+    updatedAt: "2026-09-11T08:56:00-07:00",
+    sourceUrl:
+      "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site",
+  },
+  {
+    id: "BE-2026-09-10-046",
+    rank: 46,
+    status: "IMPLEMENTATION",
+    title: "Oakland opens a 2026–28 qualification pool for homelessness-service providers",
+    summary:
+      "Oakland has issued a Request for Qualifications covering nine service categories, including shelter operations, rapid rehousing, permanent supportive housing services, outreach, health and hygiene, technical assistance, and housing-facility project management. Qualification makes a provider eligible for later opportunities as funding becomes available; it is not a contract award.",
+    whyItMatters:
+      "The procurement will shape which organizations may compete for future homelessness contracts and what evidence of capacity, equity practice, and performance the city requires at the gateway.",
+    watch:
+      "RFQ addenda, the qualified-provider list, later solicitations and scoring, award values, conflicts disclosures, service continuity, contract measures, housing placements, and retention outcomes.",
+    geography: "Oakland · Alameda County",
+    sourceClass: "Primary city procurement notice · future awards and outcomes not established",
+    publishedAt: "2026-09-10",
+    updatedAt: "2026-09-10T08:52:00-07:00",
+    sourceUrl:
+      "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+  },
+  {
+    id: "BE-2026-09-08-045",
+    rank: 45,
+    status: "WATCH",
+    title: "Brisbane housing-law noncompliance shifts the Baylands debate toward enforcement",
+    summary:
+      "Brisbane is out of compliance with state housing law after delays adopting zoning for as many as 2,200 homes at the Baylands. Reporting says the city now faces possible penalties and builder's-remedy exposure ahead of an expected October vote.",
+    whyItMatters:
+      "The case tests whether housing-element enforcement changes local decisions on a major Bay Area site, not merely whether a plan is filed.",
+    watch:
+      "The October vote, HCD compliance correspondence, any builder's-remedy applications, environmental review, affordability requirements, permitting, and completed units.",
+    geography: "Brisbane · San Mateo County",
+    sourceClass: "Accountability journalism · city and state housing records required",
+    publishedAt: "2026-09-07",
+    updatedAt: "2026-09-08T09:00:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/brisbane-baylands-housing-22403565.php",
+  },
+  {
+    id: "BE-2026-09-08-044",
+    rank: 44,
+    status: "IMPLEMENTATION",
+    title: "San Francisco begins an outcomes-focused reset of homelessness-service contracts",
+    summary:
+      "San Francisco is recompeting homelessness-service contracts and says future awards will place greater weight on measurable results. Providers warn that the reset may also reduce funding or disrupt services.",
+    whyItMatters:
+      "A procurement reset can improve accountability or simply change vendors and paperwork. The public test is continuity of care, transparent measures, contract performance, and durable housing outcomes.",
+    watch:
+      "Solicitations, scoring criteria, awarded contracts, transition plans, staffing and service continuity, outcome definitions, provider appeals, and published performance data.",
+    geography: "San Francisco",
+    sourceClass: "Regional reporting · procurement and performance records required",
+    publishedAt: "2026-09-06",
+    updatedAt: "2026-09-08T08:50:00-07:00",
+    sourceUrl:
+      "https://localnewsmatters.org/2026/09/06/san-francisco-ties-homelessness-contracts-to-results-as-service-providers-worry-about-cuts/",
+  },
+  {
+    id: "BE-2026-09-08-043",
+    rank: 43,
+    status: "WATCH",
+    title: "Oakland modular-housing contracts surface again in the federal corruption case",
+    summary:
+      "Newly released recordings cited in a federal court filing concern alleged pressure tied to modular-housing contracts. The recordings add detail to reporting on the case but do not establish guilt; all defendants have pleaded not guilty.",
+    whyItMatters:
+      "The allegations place procurement safeguards, vendor influence, contract selection, and oversight of public homelessness spending under direct scrutiny.",
+    watch:
+      "Court filings and rulings, trial evidence, procurement records, scoring and conflict disclosures, contract performance, and any official audit or corrective action.",
+    geography: "Oakland · Alameda County",
+    sourceClass: "Court-based reporting · allegations not findings",
+    publishedAt: "2026-09-05",
+    updatedAt: "2026-09-08T08:40:00-07:00",
+    sourceUrl:
+      "https://www.sfchronicle.com/eastbay/article/sheng-thao-phone-call-yacht-andy-duong-22418140.php",
+  },
+  {
+    id: "BE-2026-09-08-042",
+    rank: 42,
+    status: "WATCH",
+    title: "Marin's 2026 count rises slightly while chronic homelessness doubles",
+    summary:
+      "Marin County's 2026 Point-in-Time count reports a small overall increase and a doubling of chronic homelessness, while the reported numbers for veterans, youth, and families declined.",
+    whyItMatters:
+      "The split trend cautions against treating a single countywide total as a complete performance measure and raises questions about inflow, duration, and durable exits.",
+    watch:
+      "The final PIT methodology, sheltered and unsheltered detail, HMIS inflow and exits, returns to homelessness, housing retention, subgroup definitions, and year-to-year comparability.",
+    geography: "Marin County",
+    sourceClass: "Regional data reporting · county PIT and HMIS records required",
+    publishedAt: "2026-09-04",
+    updatedAt: "2026-09-08T08:30:00-07:00",
+    sourceUrl: "https://localnewsmatters.org/2026/09/04/marin-county-homelessness-2026/",
+  },
+  {
+    id: "BE-2026-08-14-040",
+    rank: 40,
+    status: "WATCH",
+    title: "Los Angeles count revision exposes a broader longitudinal-comparability risk",
+    summary:
+      "Los Angeles Times reporting found that inconsistent treatment of long-used shelter beds accounted for nearly half of the city’s reported 2026 increase. The Bay Area implication is methodological: a change in counting practice can be mistaken for a change in population.",
+    whyItMatters:
+      "PIT and shelter totals are used to describe trends, allocate attention, and judge performance. Comparisons fail when bed inventories, inclusion rules, or counting procedures change without a clearly disclosed bridge between years.",
+    watch:
+      "LAHSA correction files, revised historical series, methodological memoranda, and whether Bay Area continuums publish comparable change logs for local count revisions.",
+    geography: "California · statewide methodology relevance",
+    sourceClass: "Accountability journalism · primary count files required",
+    publishedAt: "2026-08-11",
+    updatedAt: "2026-08-14T08:00:00-07:00",
+    sourceUrl:
+      "https://www.latimes.com/california/story/2026-08-11/accounting-glitch-caused-nearly-half-of-l-a-s-increase-in-homeless-count",
+  },
+  {
+    id: "BE-2026-08-14-039",
+    rank: 39,
+    status: "WATCH",
+    title: "Federal court certifies disability class in Berkeley encampment-sweep litigation",
+    summary:
+      "A federal judge certified a class of unhoused people with disabilities challenging Berkeley’s accommodation, property-seizure, and vehicle-movement practices. Disability Rights Advocates published the development and links to the underlying case record.",
+    whyItMatters:
+      "Class certification does not decide the merits, but it materially changes the scale of the litigation and foregrounds whether municipal sweep systems can accommodate disability without destroying essential property or imposing impossible movement rules.",
+    watch:
+      "The certification order, merits briefing, settlement activity, Berkeley policy revisions, accommodation records, property-storage practices, and outcomes for the vehicle subclass.",
+    geography: "Berkeley · Alameda County",
+    sourceClass: "Legal development · organizational release linking to federal court records",
+    publishedAt: "2026-07-20",
+    updatedAt: "2026-08-14T07:50:00-07:00",
+    sourceUrl: "https://dralegal.org/press/berkeley-encampment-sweeps-class-certification/",
+  },
+  {
+    id: "BE-2026-08-14-038",
+    rank: 38,
+    status: "NEW",
+    title: "Wood Street documentary centers the consequences of clearance and temporary placement",
+    summary:
+      "KQED reporting on Caron Creighton’s documentary follows Wood Street residents through organizing, eviction, and subsequent displacement from temporary housing. It is retained as documentary and lived-experience evidence, not as an official program evaluation.",
+    whyItMatters:
+      "Administrative records can count offers and placements without showing what repeated displacement does to documents, health, property, social support, and prospects for durable housing. Documentary evidence identifies questions that outcome data should answer.",
+    watch:
+      "Resident housing destinations, duration of placements, returns to homelessness, shelter closures, the affordability of housing built near the former site, and city or county outcome records.",
+    geography: "West Oakland · Alameda County",
+    sourceClass: "Documentary journalism · first-person and contextual evidence",
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-08-14T07:40:00-07:00",
+    sourceUrl: "https://www.kqed.org/arts/13991605/wood-street-oakland-documentary-caron-creighton",
+  },
+  {
+    id: "BE-2026-08-14-037",
+    rank: 37,
+    status: "IMPLEMENTATION",
+    title: "AB 179 changes California’s affordable-housing finance and approval environment",
+    summary:
+      "ABC7 Bay Area reported on Governor Newsom’s signing of AB 179, a budget trailer bill containing housing provisions intended to redirect financing and reduce development delays. The article is an intake source; statutory text and implementation guidance control.",
+    whyItMatters:
+      "Financing rules can change which projects advance, where state resources flow, and how quickly units reach occupancy. Enactment is only the first step in an accountability chain ending with completed, income-restricted, occupied homes.",
+    watch:
+      "Final statutory text, agency guidance, funding notices, geographic allocation, income targeting, project selection, groundbreaking and completion dates, and unit occupancy.",
+    geography: "California · Bay Area implications",
+    sourceClass: "Local broadcast journalism · enacted legislation and agency records required",
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-08-14T07:30:00-07:00",
+    sourceUrl:
+      "https://abc7news.com/post/california-governor-gavin-newsom-signs-affordable-housing-bill-changing-where-state-directs-financing-build-developments/19501847/",
+  },
+  {
+    id: "BE-2026-08-10-034",
+    rank: 34,
+    status: "WATCH",
+    title:
+      "California Policy Lab causal study finds Rapid Re-Housing reduces subsequent homeless-service use, with stronger persistence for families",
+    summary:
+      "California Policy Lab researchers Brian Blackwell and Max Gross report causal estimates using linked Los Angeles County administrative data comparing Rapid Re-Housing enrollees who successfully leased up with otherwise similar enrollees who did not. Participants who leased up received an average subsidy of about $1,500 per month for seven months. Lease-up reduced homeless-service use over four years by about 30% for individuals and 25% for families. Effects persisted for families but faded for individuals after about three years. The study also reports improvements in health and criminal-justice outcomes and higher public-assistance income for families, but not individuals, and finds no evidence of reduced employment or earnings. Treat this as strong program-level evidence from Los Angeles County, not proof that every Bay Area RRH program will produce the same effects.",
+    whyItMatters:
+      "Bay Area homelessness systems spend heavily on rental assistance and time-limited subsidies, yet local public reporting often emphasizes placements or dollars spent rather than counterfactual impact, durability, and subgroup differences. This study gives the Hub a stronger benchmark for asking whether Bay Area RRH programs reduce subsequent homelessness, for whom, for how long, and at what cost relative to alternatives.",
+    watch:
+      "Bay Area RRH program designs and subsidy levels; lease-up rates; comparison-group or quasi-experimental evaluations; individual-versus-family outcomes; HMIS returns to homelessness at 12, 24, 36, and 48 months; housing retention after subsidy expiration; employment and earnings; health and criminal-justice utilization; landlord participation; cost per durable housing outcome; and whether local results replicate or diverge from Los Angeles County.",
+    geography: "California statewide · Los Angeles County evidence · Bay Area policy relevance",
+    sourceClass:
+      "Peer-reviewed causal policy research · Los Angeles County administrative data · Bay Area transferability unproven",
+    publishedAt: "2026-07-09",
+    updatedAt: "2026-08-10T12:29:00-07:00",
+    sourceUrl: "https://capolicylab.org/does-rapid-re-housing-reduce-homelessness/",
+  },
+  {
+    id: "BE-2026-08-07-033",
+    rank: 33,
+    status: "IMPLEMENTATION",
+    title:
+      "California enacts 2026–27 housing finance reforms and another $900 million HHAP round with new local conditions",
+    summary:
+      "On July 13, California announced the 2026–27 housing budget package and AB 179 housing trailer legislation. The package includes reforms intended to coordinate state housing-finance programs through a One-Stop Shop framework, $900 million for another Homeless Housing, Assistance and Prevention round with new local accountability conditions, $500 million in enhanced state low-income housing tax credits, and $200 million for the Multifamily Housing Program. Treat the announcement as a primary record of enacted state policy and appropriations, not evidence that the reforms have yet produced units, reduced homelessness, or improved housing retention.",
+    whyItMatters:
+      "Bay Area counties and cities depend heavily on state housing and homelessness finance, so changes in eligibility, matching expectations, Prohousing requirements, application sequencing, and funding administration can materially affect local pipelines. The evidentiary question is implementation: which Bay Area jurisdictions qualify, what they receive, what projects and programs the money supports, and whether appropriations translate into completed housing and durable exits from homelessness.",
+    watch:
+      "Final HHAP guidance and award schedule; Bay Area jurisdiction applications and allocations; local matching and Prohousing compliance requirements; One-Stop Shop rules and timelines; tax-credit and Multifamily Housing Program awards; project-level financing stacks; permitting and construction milestones; contracted capacity; occupancy; permanent-housing exits; housing retention; returns to homelessness; and state/local audit findings.",
+    geography: "California statewide · Bay Area funding and implementation relevance",
+    sourceClass:
+      "Primary state legislation and budget implementation · local allocations and delivery outcomes required",
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-08-07T17:06:00-07:00",
+    sourceUrl:
+      "https://www.gov.ca.gov/2026/07/13/more-housing-faster-governor-newsom-signs-historic-housing-affordability-reforms/",
+  },
+  {
+    id: "BE-2026-08-07-032",
+    rank: 32,
+    status: "WATCH",
+    title:
+      "Antioch rejects roughly $35 million Homekey+ grant for an 85-unit supportive-housing conversion",
+    summary:
+      "Antioch's City Council rejected a proposed Homekey+ project that would have used roughly $35 million in state funding to convert the former Comfort Inn into supportive housing for up to 85 people. Reporting says the city would have faced an operating contribution of roughly $1.2 million annually for 15 years while its general-fund budget is under significant pressure. The vote establishes that this proposal did not proceed; reporting alone does not establish that the city's fiscal assumptions were the only viable assumptions or that an alternative homelessness strategy will produce equivalent housing capacity.",
+    whyItMatters:
+      "The decision creates a concrete local accountability question: Antioch declined a major state capital investment because of projected long-term operating exposure. The relevant comparison is not simply grant accepted versus grant rejected, but the cost, capacity, population served, fiscal risk, implementation timeline, and durable housing outcomes of whatever alternative the city pursues.",
+    watch:
+      "Official council minutes and staff report; Homekey+ award and withdrawal/reallocation records; the city's 15-year operating-cost assumptions; any revised financing or service-provider proposal; state disposition of the approximately $35 million; Antioch shelter and supportive-housing capacity; unsheltered homelessness and encampment trends; alternative city spending; placements into permanent housing; retention; and cost per durable outcome.",
+    geography: "Antioch · Contra Costa County",
+    sourceClass:
+      "Local broadcast journalism · council minutes, state award records, operating projections, and alternative-plan documents required",
+    publishedAt: "2026-07-30",
+    updatedAt: "2026-08-07T17:05:00-07:00",
+    sourceUrl: "https://www.nbcbayarea.com/news/local/antioch-rejects-homeless-housing/4120524/",
+  },
+  {
+    id: "BE-2026-07-24-031",
+    rank: 31,
+    status: "WATCH",
+    title:
+      "Regional 2026 counts show homelessness declining across most reporting Bay Area counties, with important exceptions and comparability limits",
+    summary:
+      "Alameda County reported the largest 2026 Point-in-Time decline among Bay Area counties that had released data by July 24, and drives most of the regional change. New regional reporting synthesizes results from six counties, which together counted approximately 23,000 people experiencing homelessness, down from roughly 25,700 in the comparable 2024 effort. San Mateo and Napa increased slightly; Contra Costa remained below its 2022 peak but rose from 2025; and Sonoma was essentially flat from 2025 after a larger multiyear decline. The reporting also warns that proposed federal shifts away from permanent-housing funding could reverse recent gains. These are PIT estimates on differing county schedules and methods, not a complete census or causal evaluation, and San Francisco changed its 2026 enumeration procedures.",
+    whyItMatters:
+      "The regional decline is potentially consequential, but it cannot be interpreted responsibly without separating permanent-housing placements, shelter expansion, rental assistance, enforcement and displacement, migration, mortality, and methodology changes. County count schedules and methods differ, and San Francisco changed its 2026 enumeration procedures. The development creates a concrete evidence agenda for determining whether reported reductions represent durable housing outcomes or a temporary and partly methodological change.",
+    watch:
+      "Final 2026 PIT reports and methodology appendices for all nine counties; release of Marin, Solano, and Santa Clara results; sheltered versus unsheltered changes; county HMIS inflow, exits, returns to homelessness, and housing-retention measures; housing inventory and shelter-bed changes; rental-assistance and permanent-supportive-housing placements; encampment closure, towing, citation, outreach, and shelter-offer records; San Francisco's methodology reconciliation; HUD Continuum of Care award inventories; and county exposure to proposed federal permanent-housing funding reductions.",
+    geography: "Bay Area · nine-county regional relevance",
+    sourceClass:
+      "Regional data journalism · county PIT reports, HMIS outcomes, methodology records, and federal funding documents required",
+    publishedAt: "2026-07-24",
+    updatedAt: "2026-07-24T15:30:00-07:00",
+    sourceUrl:
+      "https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php",
+  },
+  {
+    id: "BE-2026-07-22-030",
+    rank: 30,
+    status: "WATCH",
+    title:
+      "San Francisco declines to renew four HomeRise supportive-services contracts and begins provider transition",
+    summary:
+      "The San Francisco Department of Homelessness and Supportive Housing reportedly declined to renew four expiring supportive-services contracts with HomeRise that the city had contemplated extending for three years at a combined value of approximately $39 million. The affected portfolio houses more than 400 residents, roughly one-third of HomeRise's roughly 1,500 residents. The city plans temporary extensions through the end of 2026 while seeking replacement providers; HomeRise retains other supportive-services contracts reported at approximately $22.6 million and separate property-related funding administered by the Mayor's Office of Housing and Community Development. This is a reported administrative decision and allegations, not a final determination of contract performance, monitoring findings, or provider fault.",
+    whyItMatters:
+      "Continuity-of-care and resident stability are at risk whenever a large supportive-services provider transitions, even when the change is driven by accountability concerns. The watch question is whether the city can replace providers without displacing residents, losing case-management continuity, or worsening housing retention, eviction, overdose, and mortality outcomes.",
+    watch:
+      "Executed contracts and formal nonrenewal notices; temporary-extension documents through December 2026; HSH corrective-action plans, monitoring reports, and fiscal findings; the San Francisco Controller audit and any City Attorney investigation records disclosable; replacement-provider solicitation, scoring, selection, and transition documents; property-level staffing ratios and case-management vacancies; wellness-check and incident protocols; resident notices, grievance procedures, continuity-of-care plans, and language-access materials; housing retention, eviction, hospitalization, overdose, death, transfer, and vacancy outcomes during and after transition; and remaining HomeRise agreements and MOHCD property funding.",
+    geography: "San Francisco",
+    sourceClass:
+      "Investigative journalism · city contract and oversight records required · allegations and administrative action distinguished",
+    publishedAt: "2026-07-22",
+    updatedAt: "2026-07-23T08:45:00-07:00",
+    sourceUrl:
+      "https://www.sfchronicle.com/bayarea/article/homerise-homeless-housing-san-francisco-22348377.php",
+  },
+  {
+    id: "BE-2026-07-22-029",
+    rank: 29,
+    status: "NEW",
+    title:
+      "Federal court certifies classes challenging Berkeley encampment sweeps and disability-accommodation practices",
+    summary:
+      "On July 14, U.S. District Judge Edward M. Chen granted class certification in part in Prado v. City of Berkeley. The court certified an unhoused-people class for claims challenging seizure and destruction of property under the Fourth and Fourteenth Amendments and California Constitution, and a vehicle-resident subclass challenging Berkeley's categorical denial of disability accommodations from the 72-hour parking rule under Title II of the ADA. Certification was denied for the proposed state-created-danger class. This is a procedural ruling, not a judgment on the merits.",
+    whyItMatters:
+      "Class certification converts parts of the case from individual disputes into classwide claims capable of producing injunctive relief affecting encampment notice, property handling, vehicle enforcement, and disability accommodations. The result could shape Berkeley policy and provide a litigation model for other Bay Area jurisdictions, but the underlying allegations still must be proven.",
+    watch:
+      "Merits rulings; motions for preliminary or permanent injunction; any appeal of class certification; settlement discussions; Berkeley policy revisions; records on property storage and destruction; individualized ADA-accommodation procedures; vehicle citations and towing; and whether the city begins publishing compliance data.",
+    geography: "Berkeley · Alameda County",
+    sourceClass: "Federal court order · civil-rights litigation · merits unresolved",
+    publishedAt: "2026-07-14",
+    updatedAt: "2026-07-22T13:27:00-07:00",
+    sourceUrl:
+      "https://docs.justia.com/cases/federal/district-courts/california/candce/3%3A2023cv04537/417854/261",
+  },
+  {
+    id: "BE-2026-07-22-028",
+    rank: 28,
+    status: "IMPLEMENTATION",
+    title:
+      "California dedicates $116 million over three years to identify and support students experiencing homelessness",
+    summary:
+      "California's 2026-27 budget establishes a one-time, three-year competitive grant program totaling $116 million to help schools identify and support students experiencing homelessness. Reporting based on state data says nearly 300,000 California students were identified as homeless in 2024-25, while advocates warn that the total remains an undercount. The investment is the state's first funding stream dedicated specifically to this identification-and-support function.",
+    whyItMatters:
+      "School data capture forms one of the clearest windows into hidden family and youth homelessness, including students living doubled up, in motels, vehicles, shelters, or unstable arrangements that PIT counts routinely miss. Better identification can unlock transportation, enrollment protections, and other services, but a one-time grant may not create durable local capacity.",
+    watch:
+      "California Department of Education grant guidance; eligible uses and match requirements; county and district awards; staffing of McKinney-Vento liaisons; annual housing-questionnaire completion; changes in identified-student counts; transportation and attendance outcomes; service connections; geographic equity; spending reports; and whether funding becomes ongoing after three years.",
+    geography: "California statewide · Bay Area school districts",
+    sourceClass:
+      "Education journalism · state budget implementation · district-level outcomes required",
+    publishedAt: "2026-07-14",
+    updatedAt: "2026-07-22T13:27:00-07:00",
+    sourceUrl:
+      "https://edsource.org/2026/california-schools-allocate-dedicated-funding-to-identify-homeless-students/762013",
+  },
+  {
+    id: "BE-2026-07-22-027",
+    rank: 27,
+    status: "IMPLEMENTATION",
+    title:
+      "California launches a cabinet-level Housing and Homelessness Agency under Secretary Tomiquia Moss",
+    summary:
+      "California formally launched the California Housing and Homelessness Agency on July 1, with Tomiquia Moss as secretary. The new cabinet-level structure coordinates the Civil Rights Department, Department of Housing and Community Development, California Housing Finance Agency, California Interagency Council on Homelessness, and the new Housing Development and Finance Committee under one agency framework.",
+    whyItMatters:
+      "The restructuring changes where responsibility sits for affordable-housing finance, homelessness programs, civil-rights enforcement, and statewide performance reporting. Centralization could reduce fragmented oversight, but only if the agency publishes clear authority lines, common outcome measures, enforceable accountability, and transparent interagency data.",
+    watch:
+      "Final organizational chart and delegated authority; 2026-27 appropriations; agency-wide strategic plan; public dashboards; Cal ICH and HCD reporting changes; Housing Development and Finance Committee rules; civil-rights review of housing and encampment policy; Bay Area grant allocations; audit findings; and whether duplicated programs or reporting systems are consolidated.",
+    geography: "California statewide · Bay Area governance relevance",
+    sourceClass:
+      "Primary state announcement · administrative restructuring · implementation evidence required",
+    publishedAt: "2026-07-01",
+    updatedAt: "2026-07-22T13:27:00-07:00",
+    sourceUrl: "https://housing.ca.gov/news/california-debuts-the-chha/",
+  },
+  {
+    id: "BE-2026-07-22-026",
+    rank: 26,
+    status: "WATCH",
+    title:
+      "Major California homelessness contractor pays $3 million settlement tied to housing funds for projects that were not built",
+    summary:
+      "Step Up on Second agreed to repay $3 million in a partial settlement of a state civil-fraud lawsuit concerning money intended for new homeless housing in Salinas that was not constructed. The California Attorney General's lawsuit also names development partner Shangri-La Industries; Step Up says it was itself a victim of the partner's conduct. Sacramento reporting separately notes that Step Up has received nearly $20 million from that city and has faced audit questions involving data, staffing, and expenditures. The remaining allegations have not been finally adjudicated.",
+    whyItMatters:
+      "The case connects development finance, nonprofit contracting, and program-performance oversight. It illustrates why Bay Evidence should track not only awards and ribbon cuttings but also land control, construction milestones, disbursements, subcontractors, service staffing, client outcomes, recoveries, and consequences when promised housing is not delivered.",
+    watch:
+      "Executed settlement agreement; state recovery of funds; remaining claims against Step Up, Shangri-La, and related entities; bankruptcy proceedings; HCD grant controls; status of the Salinas projects; Sacramento contract renewals; audit corrective actions; staffing and case-management records; permanent-housing exits; and whether other jurisdictions review Step Up contracts.",
+    geography: "California statewide · contractor-accountability relevance",
+    sourceClass:
+      "Investigative local journalism · state civil litigation · allegations and settlement distinguished",
+    publishedAt: "2026-06-29",
+    updatedAt: "2026-07-22T13:27:00-07:00",
+    sourceUrl: "https://www.sacbee.com/news/local/article316152763.html",
+  },
+  {
+    id: "BE-2026-07-20-025",
+    rank: 25,
+    status: "IMPLEMENTATION",
+    title:
+      "Santa Clara commits up to $6.59 million to a 30-apartment interim housing community for families",
+    summary:
+      "The Santa Clara City Council unanimously approved an amended agreement committing up to $6.59 million in state Permanent Local Housing Allocation and local housing funds toward seven years of operations for the Santa Clara Family Community near Lawrence Expressway and Benton Street. The Homekey project is planned as 30 apartments with 90 bedrooms, serving up to 36 families with minor children, with 24-hour staffing and quarterly reporting. First occupancy is anticipated in 2027 after remaining permitting and environmental work.",
+    whyItMatters:
+      "The project adds family-specific interim capacity in a county where families face long shelter waits, but its value depends on whether families actually move through the program into permanent housing rather than cycling through temporary placements. The substantial operating commitment and revised family-only design also create clear accountability measures.",
+    watch:
+      "Executed amended agreement; building permits and environmental clearance; construction start and completion; final capital and operating budget; quarterly occupancy and demographic reports; average length of stay; exits to permanent housing; returns to homelessness; staffing levels; neighborhood meeting records; and whether the first families enter in 2027.",
+    geography: "Santa Clara · Santa Clara County",
+    sourceClass: "Local nonprofit journalism · city agreement and Homekey records required",
+    publishedAt: "2026-07-16",
+    updatedAt: "2026-07-20T00:46:00-07:00",
+    sourceUrl:
+      "https://sanjosespotlight.com/santa-clara-approves-plans-for-temporary-homeless-housing/",
+  },
+  {
+    id: "BE-2026-07-20-024",
+    rank: 24,
+    status: "WATCH",
+    title:
+      "San Rafael pairs a sanctioned-encampment closure with 65 interim cabins and a broader camping ban",
+    summary:
+      "San Rafael is preparing to move 53 residents of the Mahon Creek Path sanctioned encampment, together with eligible people camping along Andersen Drive, into 65 private cabins at 350 Merrydale Road this fall. At the same time, the City Council prohibited new camping along Andersen Drive and expanded camping restrictions around public properties. Reporting places the interim project cost at about $12.5 million, including $8 million from Marin County, while the existing sanctioned site was supported by a $6 million Encampment Resolution Fund grant.",
+    whyItMatters:
+      "This is a test of whether an encampment-resolution strategy produces durable indoor placements or simply combines a limited placement opportunity with expanded exclusion zones. The planned cabins offer heat, power, services and private space, but the program is temporary and the site is scheduled to close by June 30, 2029, with an 80-unit affordable-housing redevelopment contemplated afterward.",
+    watch:
+      "Verified resident census and eligibility list; number of people actually offered and accepting cabins; treatment of people excluded from the original list; opening date and occupancy; service-provider contract; program exits and housing retention; enforcement and property-handling records under the expanded camping ban; the June 2029 closure plan; and entitlements, financing and delivery of the proposed 80 permanent affordable units.",
+    geography: "San Rafael · Marin County",
+    sourceClass:
+      "Bay City News reporting · city, county and Encampment Resolution Fund records required",
+    publishedAt: "2026-06-25",
+    updatedAt: "2026-07-20T00:46:00-07:00",
+    sourceUrl:
+      "https://localnewsmatters.org/2026/06/25/san-rafael-bans-new-camping-ahead-of-homeless-relocation/",
+  },
+  {
+    id: "BE-2026-07-19-023",
+    rank: 23,
+    status: "WATCH",
+    title:
+      "East Oakland encampment blocks sidewalks near a school, exposing gap between complaints and verified service response",
+    summary:
+      "Local broadcast reporting describes an East Oakland encampment obstructing sidewalks along a route to school, forcing children into the roadway. Residents and school families raise pedestrian-safety and public-health concerns; city outreach, shelter offers, and housing outcomes for the people living at the site are not yet independently documented.",
+    whyItMatters:
+      "The evidence question is whether the city's response translates complaints into measurable outreach contacts, shelter offers actually accepted, and housing placements — or only into clearances that displace the encampment down the street. Sidewalk obstruction near a school is a legitimate safety concern; it does not, on its own, establish what happened to the people involved.",
+    watch:
+      "Route-to-school pedestrian counts and incident reports, OPD and Oakland Public Works service tickets at the location, HSD outreach logs, shelter and safe-parking offers and acceptances, subsequent encampment locations, and any Homekey/PSH placements attributable to this site.",
+    geography: "East Oakland · Alameda County",
+    sourceClass: "Local broadcast journalism · service and outcome records required",
+    publishedAt: "2026-07-16",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQkl0eHZSa0xMT3hMM21WbWV4VUMyQWZrX25BUk1PYWRWREl2SkRweWowUHM3Nms1cVdHcFE2eHJzY1NSVG0walB5Qjl3MFpvM3cySUwzUjdQdTMtcDExaENFZVRTMEEwekHSAW9BVV95cUxPZ0VKVVpZZGhTS0pWOUgwRk1saVlfTFpWQV9Vc0xnek9NX05XYTJsazE4ZTVSWHltWDItZXFfWmdTT0dqalI3T1QySkJIRjlZc0FUcUxDWFJpOHgwVm5XTnJIRE42S2g4Q3QyV3hhREU?oc=5",
+  },
+  {
+    id: "BE-2026-07-19-022",
+    rank: 22,
+    status: "IMPLEMENTATION",
+    title:
+      "Governor signs AB 179 in Oakland, restructuring California affordable-housing finance and extending HHAP",
+    summary:
+      "Broadcast reporting from the Oakland signing describes AB 179 as an affordable-housing finance reform expected to reduce per-unit costs by a reported $60,000–$70,000, seed a $100 million disaster rebuilding fund, and extend the Homeless Housing, Assistance and Prevention (HHAP) program by approximately $900 million in FY2026-27. Primary statutory and budget text is still required to verify scope and definitions.",
+    whyItMatters:
+      "If enacted as reported, AB 179 shifts both the cost structure of affordable-housing production and the near-term funding runway for county homelessness responses. The evidence question is whether reported per-unit savings and HHAP extension survive the enrolled bill, appropriation schedules, and HCD/CalHFA implementing rules — and whether savings translate into more units delivered to lower-income households, not just lower nominal costs.",
+    watch:
+      "Enrolled AB 179 text and chaptered date, FY2026-27 Budget Act line items for HHAP and disaster rebuilding, HCD and CalHFA implementing guidance, per-unit cost baselines and methodology, county HHAP round terms, and independent LAO or nonpartisan analysis of the cost-reduction claim.",
+    geography: "California · Oakland signing",
+    sourceClass:
+      "Local broadcast journalism · state law · primary statute and budget verification required",
+    publishedAt: "2026-07-14",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://www.nbcbayarea.com/news/local/newsom-affordable-housing-bill-oakland/4113424/",
+  },
+  {
+    id: "BE-2026-07-19-021",
+    rank: 21,
+    status: "IMPLEMENTATION",
+    title:
+      "Alameda County transfers 8215 MacArthur Blvd. to Black Cultural Zone CDC for $10 for affordable housing",
+    summary:
+      "The Alameda County Board of Supervisors approved the sale of a surplus East Oakland property at 8215 MacArthur Blvd. to Black Cultural Zone Community Development Corporation for a nominal $10, framed as an affordable-housing and community-wealth-building transfer. Deed restrictions, financing plan, unit count, affordability mix, and delivery timeline remain to be documented.",
+    whyItMatters:
+      "Public-property transfers at nominal consideration are a durable tool for community-controlled housing, but the public benefit depends on binding deed restrictions, enforceable affordability terms, capital stack feasibility, and delivery. Without those, a $10 sale can become a long-dormant parcel rather than housing.",
+    watch:
+      "Executed grant deed and deed restrictions, purchase-and-sale conditions, term of affordability, unit mix by AMI, financing sources (LIHTC, HCD, Alameda County A1, city funds), construction and occupancy timeline, community-benefit agreement, and reversion or clawback provisions.",
+    geography: "East Oakland · Alameda County",
+    sourceClass: "Local nonprofit journalism · county surplus-property records required",
+    publishedAt: "2026-07-15",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://localnewsmatters.org/2026/07/15/alameda-county-supervisors-approve-sale-of-east-oakland-property-for-affordable-housing/",
+  },
+  {
+    id: "BE-2026-07-19-020",
+    rank: 20,
+    status: "WATCH",
+    title:
+      "Concord Valley Motel conversion advances: 12 supportive units for at least ten years, then 13 multifamily units",
+    summary:
+      "The Concord Planning Commission is considering conversion of the Valley Motel into permanent supportive housing. As reported, the project would operate as 12 supportive-housing units for a minimum of ten years and then convert to 13 multifamily units. Operator identity, service model, staffing, funding stack, and affordability terms after year ten require primary-record verification.",
+    whyItMatters:
+      "Motel conversions have become a core Bay Area strategy, but their durability depends on operator capacity, funded services, enforceable affordability covenants past the initial term, and honest accounting of per-unit cost escalation and fee waivers. The ten-year supportive-housing horizon and subsequent multifamily conversion make the year-ten transition a key accountability moment.",
+    watch:
+      "Planning Commission staff report and approved entitlements, operator agreement and service scope, capital funding sources and per-unit costs, entitlement and impact-fee waivers, occupancy and length-of-stay metrics, retention and exit outcomes, and the year-ten conversion terms and tenant protections.",
+    geography: "Concord · Contra Costa County",
+    sourceClass: "Local journalism · planning and operating records required",
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://contracosta.news/2026/07/13/valley-motel-conversion-into-homeless-housing-heads-to-concord-planning-commission/",
+  },
+  {
+    id: "BE-2026-07-19-019",
+    rank: 19,
+    status: "WATCH",
+    title:
+      "Antioch weighs Homekey+ decision as residents describe City Hall and railroad-track displacement cycle",
+    summary:
+      "Members of Antioch's unhoused community urged the City Council to approve a pending Homekey+ housing project after recent clearances at City Hall and along nearby railroad rights-of-way. Reporting describes short-notice clearings, personal-property loss, limited shelter offers, and reappearance of encampments in adjacent locations.",
+    whyItMatters:
+      "The Homekey+ decision is the concrete accountability moment for whether Antioch converts a rolling displacement cycle into a durable placement pipeline. Evidence must separate what the city announces from what people who were displaced actually receive: notice, storage, shelter offers accepted, and housing placements.",
+    watch:
+      "Council vote and staff report on the Homekey+ application, HCD award status, notice and property-handling logs for City Hall and railroad clearances, shelter and outreach records, subsequent encampment locations, and post-project occupancy and retention metrics.",
+    geography: "Antioch · Contra Costa County",
+    sourceClass: "Local broadcast journalism · city and HCD records required",
+    publishedAt: "2026-07-02",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://www.nbcbayarea.com/news/local/unhoused-urge-antioch-housing-project/4108274/",
+  },
+  {
+    id: "BE-2026-07-19-018",
+    rank: 18,
+    status: "NEW",
+    title:
+      "Antioch use-of-force incident during encampment clearing prompts body-camera and review questions",
+    summary:
+      "Broadcast reporting includes video of an Antioch police officer striking an unhoused woman during an encampment-related interaction; the department states the officer was bitten before the strike. The account, the video, and the departmental record are not yet reconciled in a public review record.",
+    whyItMatters:
+      "Encampment enforcement can escalate into use-of-force events whose review determines both individual accountability and the operating rules for future clearings. The evidence question is not who tells the more sympathetic story but what the body-worn camera, arrest paperwork, medical records, and independent review actually establish about notice, force options considered, and mental-health response availability.",
+    watch:
+      "Full body-worn camera footage release, arrest and booking records, Antioch Police Department use-of-force review and any independent oversight review, prosecutor charging decisions, civil claims, encampment clearance notice and property protocols, and mental-health response availability at the time of the incident.",
+    geography: "Antioch · Contra Costa County",
+    sourceClass: "Local broadcast journalism · police and oversight records required",
+    publishedAt: "2026-07-07",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl: "https://www.nbcbayarea.com/news/local/antioch-cop-punches-unhoused-woman/4110372/",
+  },
+  {
+    id: "BE-2026-07-19-017",
+    rank: 17,
+    status: "IMPLEMENTATION",
+    title: "Covenant House California expands Oakland youth capacity from 40 to 60 beds",
+    summary:
+      "Covenant House California opened 20 additional youth-housing beds at its Oakland site, expanding capacity from 40 to 60 for people ages 18–24. Program reporting emphasizes youth-specific case management; independent occupancy, length-of-stay, and exit-to-permanent-housing outcomes are the accountability evidence.",
+    whyItMatters:
+      "Transitional-age youth are chronically undercounted in PIT counts and underserved in mainstream shelter systems. Additional beds matter only if they are actually filled, retained, and paired with placements into permanent housing — and if LGBTQ+ youth, who are overrepresented in youth homelessness, experience safe and equitable outcomes on-site.",
+    watch:
+      "Nightly occupancy and utilization, average length of stay, exits to permanent housing versus returns to homelessness, youth-specific funding share (federal RHY, HHAP youth set-aside, county general fund), LGBTQ+ safety and outcome metrics, and staffing ratios.",
+    geography: "Oakland · Alameda County",
+    sourceClass: "LGBTQ+ community journalism · provider and county youth-system records required",
+    publishedAt: "2026-07-08",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://www.ebar.com/story/168105/News/Amid%20youth%20homelessness%20crisis%2C%20Covenant%20House%20California%20in%20Oakland%20opens%2020%20new%20beds",
+  },
+  {
+    id: "BE-2026-07-19-016",
+    rank: 16,
+    status: "WATCH",
+    title: "Berkeley budget cuts affect a mental-health crisis team and a homeless shelter",
+    summary:
+      "Local reporting states that Berkeley's adopted budget reduces two safety-net programs: a mental-health crisis response team and a homeless shelter. Specific dollar amounts, program end dates, and replacement capacity are not established in the headline reporting and require verification against the adopted budget and departmental records.",
+    whyItMatters:
+      "Crisis response and shelter capacity are load-bearing pieces of the visible homelessness system. Cutting them without documented replacement capacity typically shifts costs onto police response, hospital emergency departments, and street conditions, rather than reducing need.",
+    watch:
+      "Adopted FY2026-27 Berkeley budget line items, program end dates and staffing reductions, replacement capacity (alternative crisis responders, county behavioral-health capacity), estimated calls diverted or unserved, shelter-bed loss and any offsetting bed additions, and any council reconsideration.",
+    geography: "Berkeley · Alameda County",
+    sourceClass: "Local journalism · adopted-budget and departmental records required",
+    publishedAt: "2026-07-06",
+    updatedAt: "2026-07-19T04:30:00-07:00",
+    sourceUrl:
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSzBCNE1fUldoSGxYMkxCMHlQcWJaZi1ZVjhMV0NMc3BORFdUNXQ2LV9LNW91Y3dSR3JIcnNpbHB1QWMzTlc3TWhlRzJQZXMyRzJudFpWMGFISzdRZ1FqdUFSamZxYlh3ZE1FZk5yOHlHaS02ZDR5V1NpUlpQczc2ZlVLQXJZV0pKLTNuLVJ3NlNaVmN0UXc?oc=5",
+  },
+  {
+    id: "BE-2026-07-18-015",
+    rank: 15,
+    status: "WATCH",
+    title:
+      "Half Moon Bay sets rezoning hearing and short compliance timeline after state housing lawsuit",
+    summary:
+      "New reporting adds Half Moon Bay's response to California's housing-element enforcement action. The city says it has built 144 homes during the current planning cycle, expects to complete required compliance work within roughly 45 days, and has scheduled an August 5 Planning Commission hearing on rezoning measures.",
+    whyItMatters:
+      "The dispute has shifted from a one-sided enforcement announcement to a testable implementation timeline. The central evidence questions are whether the proposed rezonings satisfy HCD, whether identified sites are economically and legally feasible, and whether claimed production and future capacity translate into homes affordable to lower-income workers and residents facing displacement.",
+    watch:
+      "The August 5 Planning Commission agenda and staff report, rezoning maps and parcel assumptions, HCD correspondence, the filed petition and case docket, the city's 144-unit production claim by affordability level, builder's-remedy applications, settlement terms, and any court-ordered milestones or penalties.",
+    geography: "Half Moon Bay · San Mateo County · Bay Area",
+    sourceClass:
+      "Local journalism · material update to authoritative state enforcement action · city and court records required",
+    publishedAt: "2026-07-18",
+    updatedAt: "2026-07-18T08:56:53-07:00",
+    sourceUrl: "https://www.sfgate.com/local/article/half-moon-bay-sued-state-22349394.php",
+  },
+  {
+    id: "BE-2026-07-16-014",
+    rank: 14,
+    status: "WATCH",
+    title:
+      "San Francisco downtown recovery group expands into office-to-housing conversion strategy",
+    summary:
+      "The privately funded San Francisco Downtown Development Corp. hired housing-finance specialist Geeta Rao to lead real-estate work focused on converting obsolete offices into housing and other uses. The initiative is framed as a response to persistent downtown vacancy, slow conversion economics, regional affordability pressure, and the need for early demonstration projects.",
+    whyItMatters:
+      "Office conversion is often presented as a housing-supply solution, but its relevance to homelessness and displacement depends on affordability levels, subsidy requirements, unit delivery, tenant protections, and whether public or philanthropic support produces housing accessible to people with very low incomes. The organization's private funding and close relationship with city government also warrant transparency about project selection and public benefit.",
+    watch:
+      "Specific conversion sites, financing structures, affordability covenants, public subsidies, development agreements, permitting timelines, acquisition costs, unit counts by income level, displacement protections, and the role of corporate and philanthropic donors in setting priorities.",
+    geography: "San Francisco · Bay Area",
+    sourceClass:
+      "Local real-estate journalism · strategic housing-supply watch requiring project-level records",
+    publishedAt: "2026-07-16",
+    updatedAt: "2026-07-16T13:15:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/realestate/article/sf-downtown-housing-22348056.php",
+  },
+  {
+    id: "BE-2026-07-16-013",
+    rank: 13,
+    status: "NEW",
+    title:
+      "Pacifica seeks overnight parking restrictions at Linda Mar amid vehicle-habitation and sanitation dispute",
+    summary:
+      "Residents urged Pacifica to close Linda Mar Beach parking lots overnight, citing long-term vehicle habitation, parking congestion, sanitation conditions, and testing that identified human waste as a source of bacterial contamination. The city plans to seek California Coastal Commission authorization, while advocates warn that closure without adequate alternatives may displace people living in vehicles.",
+    whyItMatters:
+      "The dispute joins coastal access, public-health enforcement, safe-parking capacity, vehicle residency, and displacement into one local policy decision. Closing a public lot can alter where people sleep without reducing homelessness, while contamination findings require careful verification of source, sampling methods, and remedial responsibility.",
+    watch:
+      "Pacifica's Coastal Commission application and emergency-permit request, water-quality laboratory records, parking-enforcement plans, Safe Parking Permit capacity and eligibility, outreach and relocation offers, vehicle displacement patterns, complaints, citations, towing, and San Mateo County homelessness data.",
+    geography: "Pacifica · San Mateo County",
+    sourceClass:
+      "Local journalism · public-health, coastal-permit, and enforcement records required",
+    publishedAt: "2026-07-16",
+    updatedAt: "2026-07-16T13:15:00-07:00",
+    sourceUrl: "https://www.sfgate.com/local/article/linda-mar-parking-closure-22346829.php",
+  },
+  {
+    id: "BE-2026-07-14-012",
+    rank: 12,
+    status: "WATCH",
+    title: "San Francisco advances a two-year homelessness and supportive-housing spending plan",
+    summary:
+      "San Francisco supervisors considered a Department of Homelessness and Supportive Housing expenditure plan totaling approximately $23.1 million for 2026–27 and $23.4 million for the following year. Reporting states that portions of the plan may support more than 1,200 additional supportive-housing units and related services.",
+    whyItMatters:
+      "The headline allocation does not by itself establish how many units will be newly created, leased, preserved, repaired, or occupied. The plan should be evaluated through appropriation schedules, funding sources, unit definitions, implementation dates, service contracts, placement timelines, and measurable housing-retention outcomes.",
+    watch:
+      "Final Board action, Department of Homelessness and Supportive Housing expenditure schedules, General Fund contributions, project and provider allocations, definitions behind the 1,200-unit estimate, unit opening dates, occupancy, placement duration, service levels, and housing-retention outcomes.",
+    geography: "San Francisco",
+    sourceClass:
+      "Local broadcast journalism · budget, legislative, and departmental records required",
+    publishedAt: "2026-07-14",
+    updatedAt: "2026-07-16T13:15:00-07:00",
+    sourceUrl:
+      "https://www.nbcbayarea.com/news/local/san-francisco-homelessness-supportive-housing-spending-plan/4113399/",
+  },
+  {
+    id: "BE-2026-07-16-011",
+    rank: 11,
+    status: "WATCH",
+    title:
+      "Concentrated AI wealth creates a new San Francisco displacement and fiscal-policy watch",
+    summary:
+      "New reporting examines how anticipated OpenAI and Anthropic liquidity events could concentrate extraordinary employee wealth in San Francisco while rents and home prices rise and broader technology employment remains below earlier boom levels. The article presents both displacement warnings and cautions against attributing current housing-market changes to AI alone.",
+    whyItMatters:
+      "A narrow wealth boom can increase housing demand and political influence without producing broad employment growth or equivalent municipal revenue. The evidence question is whether San Francisco is entering a distinct AI-driven displacement cycle, a post-pandemic market recovery, or some combination of both.",
+    watch:
+      "Official technology employment and wage data, rent and sale-price distributions, eviction notices, migration and rent-burden measures, business-tax receipts, company liquidity events, philanthropic commitments, and research separating AI-sector effects from broader housing-market recovery.",
+    geography: "San Francisco · Bay Area",
+    sourceClass:
+      "Business and technology journalism · analytical watch requiring primary-data corroboration",
+    publishedAt: "2026-07-16",
+    updatedAt: "2026-07-16T08:32:00-07:00",
+    sourceUrl:
+      "https://www.businessinsider.com/san-francisco-billionaires-anthropic-openai-wealth-gap-2026-7",
+  },
+  {
+    id: "BE-2026-07-15-010",
+    rank: 10,
+    status: "NEW",
+    title: "San Francisco approves drug-free rules for newly city-funded supportive housing",
+    summary:
+      "The San Francisco Board of Supervisors approved legislation requiring newly city-funded permanent supportive-housing facilities to adopt drug-free policies. Reporting states that the amended measure allows eviction after repeated illicit-drug use, excludes a single relapse, and requires offers of alternative resources.",
+    whyItMatters:
+      "The policy creates a consequential local test of recovery-oriented housing inside a system historically governed by Housing First principles. Its practical effects will depend on due process, alternative-placement capacity, implementation rules, and whether residents retain housing or return to homelessness after enforcement.",
+    watch:
+      "Final ordinance text, mayoral action, effective date, implementing guidance, affected-site inventory, lease and grievance procedures, eviction and transfer outcomes, shelter placements, housing retention, overdose and relapse indicators, and compatibility with state-funded supportive-housing rules.",
+    geography: "San Francisco",
+    sourceClass: "Local policy journalism · legislative file and implementation records required",
+    publishedAt: "2026-07-15",
+    updatedAt: "2026-07-15T08:34:00-07:00",
+    sourceUrl:
+      "https://www.sfchronicle.com/sf/article/drug-free-policy-city-funded-supportive-housing-22344024.php",
+  },
+  {
+    id: "BE-2026-07-14-009",
+    rank: 9,
+    status: "NEW",
+    title:
+      "Oakland finalizes a seller-financed Coliseum transaction with long-tail fiscal and redevelopment risk",
+    summary:
+      "Oakland finalized a $125 million sale structure for its Coliseum interest. Reporting indicates $50 million is due up front, while $60 million for the stadium and a $15 million permit-linked payment are deferred over seven years with interest; operating responsibility is expected to transfer at closing.",
+    whyItMatters:
+      "The transaction changes Oakland's near-term budget position and transfers a major East Oakland public asset into a long redevelopment process. Deferred consideration, permit contingencies, maintenance savings, community-benefit obligations, housing commitments, and default protections will determine whether the deal produces durable public value.",
+    watch:
+      "Executed purchase agreements, closing documents, payment security, interest terms, default and reversion clauses, permit milestones, affordable-housing commitments, community-benefit agreements, environmental review, infrastructure obligations, and Coliseum Authority records.",
+    geography: "Oakland · Alameda County · East Oakland",
+    sourceClass: "Local journalism · executed agreements and public records required",
+    publishedAt: "2026-07-14",
+    updatedAt: "2026-07-14T08:29:00-07:00",
+    sourceUrl:
+      "https://www.sfchronicle.com/bayarea/article/coliseum-sale-catch-delayed-payments-22343254.php",
+  },
+  {
+    id: "BE-2026-07-09-008",
+    rank: 8,
+    status: "WATCH",
+    title: "Multistate litigation challenges HUD's shift away from permanent-housing funding",
+    summary:
+      "A coalition of states filed suit alleging that HUD unlawfully redirected a $1.3 billion funding opportunity toward transitional housing and supportive services after Congress protected existing permanent-housing projects from an earlier proposed restriction.",
+    whyItMatters:
+      "Continuum of Care systems across California depend on federal funding architecture that has historically supported permanent supportive housing. A judicial ruling or administrative reversal could affect renewal stability, project design, provider planning, and the balance between permanent housing, transitional programs, and services-only awards.",
+    watch:
+      "The filed complaint, participating states, venue and docket, preliminary-injunction motions, HUD's funding notice and amendments, California participation, Bay Area CoC exposure, renewal protections, and award timelines.",
+    geography: "United States · California and Bay Area Continuums of Care",
+    sourceClass: "Legal development reported by journalism · complaint and HUD notice required",
+    publishedAt: "2026-07-09",
+    updatedAt: "2026-07-14T08:29:00-07:00",
+    sourceUrl:
+      "https://www.myjournalcourier.com/news/article/illinois-sues-us-department-permanent-housing-22337225.php",
+  },
+  {
+    id: "BE-2026-07-12-007",
+    rank: 7,
+    status: "NEW",
+    title:
+      "Alameda County budget intervention averts safety-net layoffs and preserves behavioral-health capacity",
+    summary:
+      "Alameda County allocated $19.3 million in its 2026–27 budget to Alameda Health System, prompting the system to cancel 92 planned layoffs and temporarily preserve a behavioral-health program that had been scheduled to close.",
+    whyItMatters:
+      "The intervention exposes the direct operational link between county budgeting, federal Medicaid pressure, safety-net staffing, and behavioral-health capacity. It also creates a near-term accountability question because the reported program extension runs only through October 31.",
+    watch:
+      "Final adopted budget schedules, Alameda Health System board materials, program-level staffing and service metrics, the October 31 continuation deadline, Medicaid revenue assumptions, and any renewed reductions or restructuring proposals.",
+    geography: "Alameda County · Oakland · East Bay",
+    sourceClass: "Local journalism · county budget and health-system records required",
+    publishedAt: "2026-07-10",
+    updatedAt: "2026-07-12T08:37:00-07:00",
+    sourceUrl:
+      "https://www.sfchronicle.com/health/article/alameda-health-layoffs-averted-22338195.php",
+  },
+  {
     id: "BE-2026-07-11-006",
     rank: 6,
     status: "NEW",
@@ -42,37 +772,21 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
     id: "BE-2026-07-10-005",
     rank: 5,
-    status: "NEW",
-    title: "Major federal housing bill advances through an unusual presidential standoff",
+    status: "IMPLEMENTATION",
+    title: "21st Century ROAD to Housing Act becomes law after presidential non-signature",
     summary:
-      "The 21st Century ROAD to Housing Act cleared Congress. President Trump declined to sign it while protesting Congress's failure to enact his preferred voter-identification legislation; the measure is expected to become law through the constitutional presentment process.",
+      "The 21st Century ROAD to Housing Act became law on July 11, 2026, after President Trump neither signed nor vetoed the measure within the constitutional presentment period. The enacted package combines housing-supply, permitting, manufactured-housing, financing, and institutional-investor provisions.",
     whyItMatters:
-      "Housing policy is being entangled with election-administration demands. Implementation, rulemaking, appropriations, and executive compliance now deserve close scrutiny.",
+      "The policy question has shifted from enactment to execution. HUD guidance, appropriations, rulemaking, grant design, and treatment of controversial institutional-investor provisions will determine the law's practical effect on housing production, renters, and affordability.",
     watch:
-      "Final effective date, HUD rulemaking, appropriations, implementation guidance, and any administrative delay.",
-    geography: "United States · California implications",
-    sourceClass: "National journalism · legislative development",
-    publishedAt: "2026-07-10",
-    updatedAt: "2026-07-10T12:00:00-07:00",
-    sourceUrl: "https://apnews.com/article/e31c6ff72583f4e810d6d6750eb603d2",
-  },
-  {
-    id: "BE-2026-07-10-004",
-    rank: 4,
-    status: "NEW",
-    title: "Federal executive power expands into election administration",
-    summary:
-      "President Trump dismissed the remaining members of the bipartisan Election Assistance Commission, leaving the commission without Senate-confirmed leadership. Reuters subsequently reported that administration officials had explored emergency and administrative routes to bypass the commission while seeking proof-of-citizenship and voting-system changes.",
-    whyItMatters:
-      "The EAC supports state and local election administrators, certifies voting systems, and administers election-security resources. The combination of leadership removal and reported bypass planning materially increases legal, operational, and democratic-risk concerns before the 2026 midterms.",
-    watch:
-      "Replacement nominations, litigation, emergency-power claims, voter-registration form changes, voting-system guidance, grant disbursement, and state contingency planning.",
-    geography: "United States · all Bay Area counties",
-    sourceClass: "National investigative journalism · federal governance",
-    publishedAt: "2026-07-10",
-    updatedAt: "2026-07-11T08:05:00-07:00",
+      "Official public-law publication, HUD implementation guidance, appropriations, rulemaking, grant notices, litigation, and any administrative delay or narrowing of the enacted provisions.",
+    geography: "United States · California and Bay Area implications",
+    sourceClass:
+      "National journalism · enacted federal legislation · official public-law text still required",
+    publishedAt: "2026-07-11",
+    updatedAt: "2026-07-13T08:47:00-07:00",
     sourceUrl:
-      "https://www.reuters.com/legal/government/trump-officials-sought-ways-sidestep-election-agency-before-firings-sources-say-2026-07-11/",
+      "https://www.theguardian.com/us-news/2026/jul/10/housing-bill-becomes-law-without-trump-veto",
   },
   {
     id: "BE-2026-07-10-003",
@@ -125,5 +839,25 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     sourceClass: "State policy · county implementation watch",
     publishedAt: "2026-07-01",
     updatedAt: "2026-07-10T10:00:00-07:00",
+  },
+  {
+    id: "BE-2026-08-22-041",
+    rank: 41,
+    status: "WATCH",
+    title:
+      "Bay Area homelessness declines in several 2026 counts, but housing security remains unresolved",
+    summary:
+      "A May–August 2026 review of official Point-in-Time results, government releases, research, and reputable reporting finds meaningful declines in Alameda County and Oakland, with a broader regional decline across several reporting counties. The evidence is uneven: San Mateo and Napa rose, San Francisco changed its counting method and reported an increase in family homelessness, Berkeley sweep litigation foregrounded disability and property rights, Richmond continued temporary supportive housing, and Antioch rejected a major Homekey+ proposal. The synthesis concludes that the region is managing scarcity rather than ending it.",
+    whyItMatters:
+      "The headline change is visible homelessness, not proof that housing insecurity has been solved. The relevant accountability test is whether people move into durable housing, whether returns to homelessness fall, whether families and people with disabilities are protected during transitions, whether public funds produce completed and occupied units, and whether temporary programs become permanent exits.",
+    watch:
+      "Final 2026 PIT reports and methodology appendices for all nine counties; sheltered versus unsheltered changes; county HMIS inflow, exits, returns, and retention; permanent-housing and rental-assistance placements; encampment closure and displacement records; Berkeley litigation; Richmond temporary-housing expiration; Antioch’s alternative plan after rejecting Homekey+; and exposure to federal funding changes.",
+    geography: "Bay Area · nine-county regional relevance",
+    sourceClass:
+      "Bay Evidence synthesis · official counts, government records, university research, and reputable journalism",
+    publishedAt: "2026-08-22",
+    updatedAt: "2026-08-22T20:00:00-07:00",
+    sourceUrl:
+      "https://docs.google.com/document/d/1ZjnFMI58v63R69dqQ8cTdQLgU-exfHgnVI1fMvn8N5c/edit",
   },
 ];

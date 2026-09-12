@@ -83,7 +83,9 @@ function validateLegacyRows(sourceText) {
     warnings,
     summary: [
       `Parsed ${rows.length} PIT records using the legacy county-source schema.`,
-      latestYear === undefined ? "Latest year represented: unavailable." : `Latest year represented: ${latestYear}.`,
+      latestYear === undefined
+        ? "Latest year represented: unavailable."
+        : `Latest year represented: ${latestYear}.`,
     ],
     successMessage: "PIT arithmetic and record integrity checks passed.",
     warningHeading: "Warnings:",

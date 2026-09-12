@@ -1,0 +1,156 @@
+import { readFile, readdir } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const ledgerPath = path.join(root, "data/editorial-intelligence/2026-09.json");
+const expectedCollections = [
+  "developments",
+  "laws_policies_initiatives",
+  "funding_contracts",
+  "litigation_judicial",
+  "research_literature",
+  "data_releases_metrics",
+  "programs_interventions",
+  "claims_verification",
+  "organizations_agencies",
+  "journalists_contributors",
+  "photo_media_assets",
+  "monthly_digests",
+  "corrections_supersessions",
+];
+
+async function filesUnder(directory) {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const nested = await Promise.all(
+    entries.map(async (entry) => {
+      const full = path.join(directory, entry.name);
+      return entry.isDirectory() ? filesUnder(full) : [full];
+    }),
+  );
+  return nested.flat();
+}
+
+const failures = [];
+const fail = (message) => failures.push(message);
+const ledger = JSON.parse(await readFile(ledgerPath, "utf8"));
+
+for (const collection of expectedCollections) {
+  if (!Array.isArray(ledger.records?.[collection])) {
+    fail(`Missing editorial-intelligence collection: ${collection}`);
+  }
+}
+
+const records = expectedCollections.flatMap((collection) =>
+  (ledger.records?.[collection] ?? []).map((record) => ({ ...record, collection })),
+);
+const ids = new Set();
+for (const record of records) {
+  if (!record.id) {
+    fail(`Record in ${record.collection} is missing an id`);
+    continue;
+  }
+  if (ids.has(record.id)) fail(`Duplicate editorial-intelligence id: ${record.id}`);
+  ids.add(record.id);
+  if (!record.status) fail(`${record.id} is missing a verification or workflow status`);
+  if (!record.last_verified) fail(`${record.id} is missing last_verified`);
+  if (!Array.isArray(record.source_urls)) fail(`${record.id} is missing source_urls`);
+}
+
+for (const record of records) {
+  for (const relationship of record.relationships ?? []) {
+    if (!ledger.relationship_vocabulary.includes(relationship.type)) {
+      fail(`${record.id} uses unknown relationship type: ${relationship.type}`);
+    }
+    if (!ids.has(relationship.target)) {
+      fail(`${record.id} points to missing relationship target: ${relationship.target}`);
+    }
+  }
+}
+
+const routeDir = path.join(root, "src/routes");
+const routeFiles = (await filesUnder(routeDir)).filter((file) => /\.(tsx|ts)$/.test(file));
+const photoUses = new Map();
+for (const file of routeFiles) {
+  const source = await readFile(file, "utf8");
+  for (const match of source.matchAll(/EDITORIAL_IMAGES\.([A-Za-z0-9_]+)/g)) {
+    const relative = path.relative(root, file).split(path.sep).join("/");
+    const uses = photoUses.get(match[1]) ?? [];
+    uses.push(relative);
+    photoUses.set(match[1], uses);
+  }
+}
+
+const registeredPhotos = ledger.records?.photo_media_assets ?? [];
+for (const photo of registeredPhotos) {
+  const uses = photoUses.get(photo.asset_key) ?? [];
+  if (uses.length !== 1 || uses[0] !== photo.current_use) {
+    fail(
+      `Photo ${photo.asset_key} must have one registered public use (${photo.current_use}); found ${uses.join(", ") || "none"}`,
+    );
+  }
+  if (photo.duplicate_use_flag !== false) {
+    fail(`Photo ${photo.asset_key} has a duplicate-use flag`);
+  }
+}
+for (const [key, uses] of photoUses) {
+  if (!registeredPhotos.some((photo) => photo.asset_key === key)) {
+    fail(`Unregistered editorial photo key ${key} used in ${uses.join(", ")}`);
+  }
+  if (uses.length > 1) fail(`Editorial photo ${key} is reused across: ${uses.join(", ")}`);
+}
+
+const publicFiles = [
+  ...(await filesUnder(path.join(root, "src"))),
+  ...(await filesUnder(path.join(root, "public"))),
+].filter((file) => /\.(html|js|jsx|ts|tsx|json|md|svg|xml|txt)$/.test(file));
+
+const trustCssSource = (await readFile(path.join(root, "src/trust-hardening.css"), "utf8")).replace(
+  /\s+/g,
+  "",
+);
+if (
+  !trustCssSource.includes(
+    "htmlbody#lovable-badge{display:none!important;visibility:hidden!important;pointer-events:none!important;opacity:0!important}",
+  )
+) {
+  fail("High-specificity production Lovable badge suppression is missing");
+}
+
+for (const file of publicFiles) {
+  const source = await readFile(file, "utf8");
+  const relative = path.relative(root, file).split(path.sep).join("/");
+  if (/made\s+with\s+lovable/i.test(source)) {
+    fail(`Visible Lovable badge copy found in ${relative}`);
+  }
+  if (/href=["'][^"']*lovable\.(?:app|dev)[^"']*["']/i.test(source)) {
+    fail(`Public Lovable destination found in ${relative}`);
+  }
+  if (/href=["']#["']/.test(source)) {
+    fail(`Placeholder href found in ${relative}`);
+  }
+}
+
+for (const relative of [
+  "src/lib/breaking-developments.ts",
+  "src/lib/home-feed.ts",
+  "src/lib/news-archive.ts",
+]) {
+  const source = await readFile(path.join(root, relative), "utf8");
+  const itemIds = [...source.matchAll(/\bid:\s*"([^"]+)"/g)].map((match) => match[1]);
+  const seen = new Set();
+  for (const id of itemIds) {
+    if (seen.has(id)) fail(`Duplicate stable id ${id} in ${relative}`);
+    seen.add(id);
+  }
+}
+
+if (failures.length) {
+  console.error("Editorial integrity validation failed:");
+  for (const failure of failures) console.error(`- ${failure}`);
+  process.exit(1);
+}
+
+console.log(
+  `Editorial integrity validation passed: ${records.length} structured records, ${registeredPhotos.length} unique public photographs, and hardened Lovable badge suppression.`,
+);

@@ -1,0 +1,213 @@
+/* Citizens Transparency Institute visual system
+   Noir + chrome, retaining Bay Evidence blue/white institutional continuity.
+   Scoped by the CTI section navigation so Bay Evidence remains unchanged. */
+
+body:has(nav[aria-label="CTI section navigation"]) {
+  --paper: oklch(0.115 0.014 258);
+  --ink: oklch(0.955 0.012 248);
+  --graphite: oklch(0.68 0.018 250);
+  --rule: oklch(0.32 0.025 250 / 0.72);
+  --brick: oklch(0.73 0.115 248);
+  --brick-soft: oklch(0.28 0.055 248);
+  --slate-blue: oklch(0.66 0.11 250);
+  --slate-blue-soft: oklch(0.21 0.04 252);
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: oklch(0.155 0.018 258);
+  --card-foreground: var(--ink);
+  --popover: oklch(0.15 0.018 258);
+  --popover-foreground: var(--ink);
+  --primary: oklch(0.7 0.135 252);
+  --primary-foreground: oklch(0.985 0.004 250);
+  --secondary: oklch(0.2 0.04 252);
+  --secondary-foreground: var(--ink);
+  --muted: oklch(0.17 0.019 258);
+  --muted-foreground: oklch(0.73 0.025 250);
+  --accent: oklch(0.23 0.055 252);
+  --accent-foreground: var(--ink);
+  --border: var(--rule);
+  --input: oklch(0.34 0.028 250);
+  --ring: oklch(0.73 0.115 248);
+  --stone-ink: oklch(0.085 0.016 260);
+  --stone-paper: oklch(0.965 0.012 245);
+  --stone-rust-light: oklch(0.77 0.11 246);
+  background:
+    radial-gradient(circle at 78% 0%, color-mix(in oklab, var(--slate-blue) 10%, transparent), transparent 32rem),
+    linear-gradient(180deg, oklch(0.105 0.018 260), oklch(0.115 0.014 258) 32rem);
+  color: var(--foreground);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) ::selection {
+  background: oklch(0.63 0.16 250 / 0.45);
+  color: white;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) nav[aria-label="CTI section navigation"] {
+  background: color-mix(in oklab, oklch(0.095 0.018 260) 92%, transparent) !important;
+  border-color: oklch(0.48 0.04 248 / 0.28) !important;
+  box-shadow: 0 12px 36px -28px oklch(0.75 0.13 250 / 0.55);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) nav[aria-label="CTI section navigation"] a {
+  color: oklch(0.78 0.025 248);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) nav[aria-label="CTI section navigation"] a:hover {
+  color: oklch(0.96 0.02 245);
+  background: oklch(0.25 0.045 250 / 0.46);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) header {
+  background:
+    linear-gradient(120deg, oklch(0.07 0.016 260), oklch(0.12 0.035 250) 58%, oklch(0.07 0.015 260)) !important;
+  border-color: oklch(0.52 0.045 250 / 0.28) !important;
+  box-shadow: inset 0 -1px 0 oklch(0.82 0.04 245 / 0.08);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) header h1 {
+  background-image: linear-gradient(
+    105deg,
+    oklch(0.72 0.015 250) 0%,
+    oklch(0.98 0.008 245) 17%,
+    oklch(0.69 0.045 250) 37%,
+    oklch(0.98 0.006 245) 53%,
+    oklch(0.72 0.09 247) 76%,
+    oklch(0.93 0.02 245) 100%
+  ) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 32px oklch(0.72 0.12 250 / 0.11);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) .bg-background {
+  background-color: var(--background);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) .bg-muted\/20,
+body:has(nav[aria-label="CTI section navigation"]) .bg-muted\/30,
+body:has(nav[aria-label="CTI section navigation"]) .bg-muted\/35,
+body:has(nav[aria-label="CTI section navigation"]) .bg-muted\/40,
+body:has(nav[aria-label="CTI section navigation"]) .bg-muted\/45,
+body:has(nav[aria-label="CTI section navigation"]) .bg-muted\/60 {
+  backdrop-filter: blur(12px);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) details {
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) details[open] {
+  background: linear-gradient(90deg, oklch(0.19 0.032 252 / 0.45), transparent 70%);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) input,
+body:has(nav[aria-label="CTI section navigation"]) select,
+body:has(nav[aria-label="CTI section navigation"]) textarea {
+  color-scheme: dark;
+  box-shadow: inset 0 0 0 1px oklch(0.75 0.08 250 / 0.02);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) a,
+body:has(nav[aria-label="CTI section navigation"]) button,
+body:has(nav[aria-label="CTI section navigation"]) summary {
+  transition: color 140ms ease, border-color 140ms ease, background-color 140ms ease, box-shadow 140ms ease;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) .text-brick {
+  text-shadow: 0 0 20px oklch(0.7 0.15 250 / 0.12);
+}
+
+/* Official CTI identity. The full logo leads the primary CTI landing page;
+   the compact mark carries through guide, resource, OSINT, and project shells. */
+body:has(nav[aria-label="CTI section navigation"]) header > div::before {
+  content: "";
+  display: block;
+  width: clamp(8.5rem, 16vw, 12rem);
+  aspect-ratio: 880 / 360;
+  margin-bottom: 1.25rem;
+  border: 1px solid oklch(0.8 0.025 248 / 0.22);
+  background:
+    oklch(0.965 0.012 245)
+    url('/cti/cti-mark.svg') center / calc(100% - 1.1rem) auto no-repeat;
+  box-shadow:
+    0 14px 34px -24px oklch(0.7 0.13 250 / 0.5),
+    inset 0 0 0 1px oklch(1 0 0 / 0.35);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) header:has(h1) > div::before {
+  width: clamp(12rem, 23vw, 18rem);
+  aspect-ratio: 1200 / 760;
+  margin-bottom: 1.5rem;
+  background:
+    oklch(0.975 0.008 245)
+    url('/cti/cti-logo.svg') center / calc(100% - 1.4rem) auto no-repeat;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) main > section:first-child {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) main > section:first-child::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: clamp(-4rem, -2vw, -1rem);
+  bottom: -2.5rem;
+  width: clamp(15rem, 34vw, 32rem);
+  aspect-ratio: 880 / 360;
+  background: url('/cti/cti-mark.svg') center / contain no-repeat;
+  filter: brightness(0) invert(1);
+  opacity: 0.035;
+  pointer-events: none;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) footer > div::before {
+  content: "";
+  display: block;
+  width: clamp(6.5rem, 10vw, 8.5rem);
+  aspect-ratio: 880 / 360;
+  flex: 0 0 auto;
+  border: 1px solid oklch(0.76 0.03 248 / 0.2);
+  background:
+    oklch(0.965 0.012 245)
+    url('/cti/cti-mark.svg') center / calc(100% - .8rem) auto no-repeat;
+}
+
+@media (max-width: 640px) {
+  body:has(nav[aria-label="CTI section navigation"]) header > div::before {
+    width: 9.5rem;
+    margin-bottom: 1rem;
+  }
+
+  body:has(nav[aria-label="CTI section navigation"]) header:has(h1) > div::before {
+    width: 12.5rem;
+  }
+
+  body:has(nav[aria-label="CTI section navigation"]) main > section:first-child::after {
+    right: -7rem;
+    opacity: 0.025;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body:has(nav[aria-label="CTI section navigation"]) a,
+  body:has(nav[aria-label="CTI section navigation"]) button,
+  body:has(nav[aria-label="CTI section navigation"]) summary {
+    transition: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  body:has(nav[aria-label="CTI section navigation"]) {
+    --rule: oklch(0.62 0.025 250);
+    --muted-foreground: oklch(0.82 0.018 250);
+  }
+
+  body:has(nav[aria-label="CTI section navigation"]) main > section:first-child::after {
+    display: none;
+  }
+}

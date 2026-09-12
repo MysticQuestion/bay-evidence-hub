@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
 import { EVIDENCE_TIERS } from "@/lib/research-architecture";
 
@@ -64,7 +64,17 @@ export function MethodologyPage() {
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
             Tiers describe evidentiary role, not moral worth. Administrative data, scholarship,
             journalism, and lived-experience evidence answer different questions and should be
-            triangulated rather than flattened into one credibility score.
+            triangulated rather than flattened into one credibility score. Evidence tier and source
+            type are separate fields: a source can be Tier D and investigative journalism, or Tier A
+            and a court order, without collapsing those concepts into one badge.
+          </p>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+            The{" "}
+            <Link to="/source-landscape" className="font-semibold text-brick hover:underline">
+              critical source landscape
+            </Link>{" "}
+            applies this rule to the federal, California, academic, advocacy, provider, legal,
+            journalism, and international resources Bay Evidence monitors.
           </p>
           <div className="mt-6 divide-y divide-border border-y border-border">
             {EVIDENCE_TIERS.map((item) => (
@@ -115,6 +125,36 @@ export function MethodologyPage() {
               architecture, not merely an editorial inconvenience.
             </p>
           </div>
+        </section>
+
+        <section>
+          <h2 className="font-serif text-3xl">Bibliographic verification</h2>
+          <div className="mt-4 max-w-4xl space-y-3 text-sm leading-relaxed text-foreground/85">
+            <p>
+              Every citation used in original Bay Evidence research is checked against a stable
+              publisher, journal, court, agency, or institutional record before publication.
+              Candidate citations that cannot be verified as written are excluded from the
+              authoritative bibliography and are not used to support published claims.
+            </p>
+            <p>
+              Editorial verification notes belong to the research process, not automatically to the
+              finished publication. If a citation is corrected, replaced, or removed after
+              publication, the material change is dated in the public corrections ledger and the
+              affected report version is incremented.
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2 className="font-serif text-3xl">Evidence Desk inclusion rule</h2>
+          <p className="mt-4 max-w-4xl text-sm leading-relaxed text-foreground/85">
+            A development belongs in the Bay Evidence Desk only when it materially bears on housing
+            loss, homelessness response, displacement, or the fiscal, legal, administrative, health,
+            or service systems governing those issues in the nine-county Bay Area. Broader state or
+            federal developments are included only when the Bay Area relevance is explicit and
+            documentable. General political news does not enter the Desk solely because it concerns
+            government power or public administration.
+          </p>
         </section>
 
         <section>

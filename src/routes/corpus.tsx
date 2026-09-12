@@ -140,6 +140,9 @@ function CorpusPage() {
             <Link to="/library" className="font-semibold text-brick hover:underline">
               Search the evidence library →
             </Link>
+            <Link to="/source-landscape" className="font-semibold text-brick hover:underline">
+              Open the national and California source landscape →
+            </Link>
             <Link to="/reports" className="text-muted-foreground hover:text-brick">
               Read CTI research reports →
             </Link>
