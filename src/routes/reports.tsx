@@ -51,19 +51,6 @@ const REPORTS = [
     route: "/reports/2026-pit-demographic-divergence",
     pdf: "/reports/beyond-visibility-july-2026.pdf",
   },
-  {
-    number: "03",
-    series: "Research Report",
-    date: "September 2026",
-    status: "Editorial hold",
-    title: "Administrative Exception and Constitutional Erosion",
-    subtitle:
-      "Immigration Enforcement, Civil Liberties, and Human Rights in the United States, 2025–2026",
-    description:
-      "A CTI documented-claims analysis of immigration enforcement, detention, surveillance, use of force, political monitoring, private contracting, third-country removal, and the practical timing of constitutional remedies.",
-    route: "/reports/administrative-exception-constitutional-erosion",
-    pdf: null,
-  },
 ] as const;
 
 const SERIES = [
