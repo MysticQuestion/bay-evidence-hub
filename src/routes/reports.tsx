@@ -149,7 +149,7 @@ function ReportsArchivePage() {
                     href={report.route}
                     className="border border-primary bg-primary px-4 py-2 text-center text-sm font-semibold text-primary-foreground hover:opacity-90"
                   >
-                    {report.status === "Editorial hold" ? "View document under review" : "Read report online"}
+                    Read report online
                   </a>
                   {report.pdf ? (
                     <a
