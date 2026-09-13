@@ -18,16 +18,28 @@ export const Route = createFileRoute("/corrections")({
 
 const CORRECTIONS = [
   {
+    id: "COR-004",
+    date: "2026-09-13",
+    subject: "Beyond Visibility evidence status",
+    sourceUrl: "/reports/2026-pit-demographic-divergence",
+    correction:
+      "The public presentation now identifies the work as a descriptive evidence brief under a method advisory. It does not treat visible street reductions as demonstrated longitudinal housing retention.",
+    note:
+      "Point-in-Time counts are cross-sectional snapshots. The brief does not contain person-level retention data, cannot attribute category changes to specific interventions, and should not be cited as evidence of durable housing exits. The downloadable July PDF retains its original subtitle while the interpretive framing is under revision.",
+  },
+  {
     id: "COR-001",
-    date: "2026",
+    date: "2026-07-10",
     subject: "City of Grants Pass v. Johnson",
+    sourceUrl: "https://www.supremecourt.gov/opinions/23pdf/23-175_19m2.pdf",
     correction: "The U.S. Supreme Court issued the decision on June 28, 2024.",
     note: "The holding should be characterized narrowly: enforcement of generally applicable laws regulating camping on public property does not constitute cruel and unusual punishment under the Eighth Amendment. The decision did not establish that every encampment operation is lawful under every constitutional, statutory, disability, property, due-process, or state-law doctrine.",
   },
   {
     id: "COR-002",
-    date: "2026",
+    date: "2026-07-10",
     subject: "San Francisco Proposition C",
+    sourceUrl: "https://sftreasurer.org/business/taxes-fees/homelessness-gross-receipts-tax-hgr",
     correction: "Proposition C should not be characterized as a real-estate transfer tax.",
     note: "The 2018 measure used tax mechanisms directed at large businesses to raise dedicated homelessness funding. Contemporaneous political reporting should be read alongside authoritative descriptions of the measure's actual tax structure.",
   },
@@ -35,6 +47,7 @@ const CORRECTIONS = [
     id: "COR-003",
     date: "2026-08-10",
     subject: "Research Report No. 1 · Version 1.1",
+    sourceUrl: "/reports/california-at-edge-of-the-american-housing-crisis",
     correction: "The report was reissued to remove Appendix A, which publicly cataloged candidate bibliography entries that were excluded because they could not be verified as written.",
     note: "The authoritative bibliography now contains only sources retained for publication. The bibliographic-verification rule is a standing methodology control, and Eric-Michael Wilson II is identified as the report author. The removed appendix was an editorial audit trail, not evidence supporting the report's findings.",
   },
@@ -100,6 +113,14 @@ function CorrectionsPage() {
                   <div>
                     <div className="small-caps text-xs text-muted-foreground">Editorial note</div>
                     <p className="mt-2 text-sm leading-relaxed text-foreground/80">{item.note}</p>
+                    <a
+                      href={item.sourceUrl}
+                      target={item.sourceUrl.startsWith("http") ? "_blank" : undefined}
+                      rel={item.sourceUrl.startsWith("http") ? "noopener noreferrer" : undefined}
+                      className="mt-3 inline-block text-sm font-semibold text-brick hover:underline"
+                    >
+                      Inspect the supporting record {item.sourceUrl.startsWith("http") ? "↗" : "→"}
+                    </a>
                   </div>
                 </div>
               </article>

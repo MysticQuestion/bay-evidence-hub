@@ -1,8 +1,200 @@
-import { createFileRoute, redirect } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
+import { PageHeader } from "@/components/editorial";
 
 export const Route = createFileRoute("/people")({
-  beforeLoad: () => {
-    throw redirect({ to: "/systems-review" });
-  },
-  component: () => null,
+  head: () => ({
+    meta: [
+      { title: "Journalist Directory · Bay Evidence" },
+      {
+        name: "description",
+        content:
+          "A source-linked directory of journalists whose public work contributes substantive reporting on homelessness and housing insecurity.",
+      },
+    ],
+    links: [{ rel: "canonical", href: "/people" }],
+  }),
+  component: JournalistDirectoryPage,
 });
+
+const JOURNALISTS = [
+  {
+    id: "JRN-MARISA-KENDALL",
+    name: "Marisa Kendall",
+    outlet: "CalMatters",
+    role: "Homelessness reporter",
+    geographies: ["California", "Bay Area"],
+    topics: ["Homelessness policy", "Federal funding", "Point-in-Time counts"],
+    profile: "https://calmatters.org/author/marisa-kendall/",
+    lastVerified: "September 13, 2026",
+    articles: [
+      {
+        title: "California's homeless population is shifting. Here is what the latest counts show",
+        date: "2026-08-21",
+        url: "https://calmatters.org/housing/homelessness/2026/08/pit-counts-2026/",
+      },
+      {
+        title: "Judge blocks Trump administration changes to homelessness funding",
+        date: "2026-07-02",
+        url: "https://calmatters.org/housing/homelessness/2026/07/trump-homeless-funding-judge/",
+      },
+    ],
+  },
+  {
+    id: "JRN-ANNA-BAUMAN",
+    name: "Anna Bauman",
+    outlet: "San Francisco Chronicle",
+    role: "Reporter covering breaking news and enterprise",
+    geographies: ["San Francisco", "Bay Area"],
+    topics: ["Homelessness policy", "Local government", "Public contracting"],
+    profile: "https://www.sfchronicle.com/author/anna-bauman/",
+    lastVerified: "September 13, 2026",
+    articles: [
+      {
+        title: "A conservative policy group's growing influence on San Francisco homelessness policy",
+        date: "2026-09-13",
+        url: "https://www.sfchronicle.com/bayarea/article/cicero-institute-homeless-san-francisco-22416361.php",
+      },
+    ],
+  },
+  {
+    id: "JRN-UWA-EDE-OSIFO",
+    name: "Uwa Ede-Osifo",
+    outlet: "The Guardian US",
+    role: "Breaking news reporter, west coast",
+    geographies: ["California", "United States West Coast"],
+    topics: ["Breaking news", "Housing affordability"],
+    profile: "https://www.theguardian.com/profile/uwa-ede-osifo",
+    lastVerified: "September 13, 2026",
+    articles: [
+      {
+        title: "San Francisco mayor declares rent emergency as housing costs soar amid AI boom",
+        date: "2026-09-10",
+        url: "https://www.theguardian.com/us-news/2026/sep/10/san-francisco-mayor-declares-rent-emergency",
+      },
+    ],
+  },
+] as const;
+
+const FILTERS = {
+  geography: ["All", "Bay Area", "California", "San Francisco", "United States West Coast"],
+  outlet: ["All", ...Array.from(new Set(JOURNALISTS.map((journalist) => journalist.outlet)))],
+  topic: ["All", ...Array.from(new Set(JOURNALISTS.flatMap((journalist) => journalist.topics)))],
+  year: ["All", "2026"],
+} as const;
+
+function JournalistDirectoryPage() {
+  const [geography, setGeography] = useState("All");
+  const [outlet, setOutlet] = useState("All");
+  const [topic, setTopic] = useState("All");
+  const [year, setYear] = useState("All");
+
+  const filtered = JOURNALISTS.filter(
+    (journalist) =>
+      (geography === "All" || (journalist.geographies as readonly string[]).includes(geography)) &&
+      (outlet === "All" || journalist.outlet === outlet) &&
+      (topic === "All" || (journalist.topics as readonly string[]).includes(topic)) &&
+      (year === "All" || journalist.articles.some((article) => article.date.startsWith(year))),
+  );
+
+  return (
+    <>
+      <PageHeader
+        eyebrow="Public professional directory"
+        title="Journalists covering housing insecurity"
+        lede="A selective, source-linked index of reporters whose published work helps document homelessness, housing insecurity, public spending, and institutional decisions. Inclusion records relevant work; it is not an endorsement or a claim of completeness."
+      />
+      <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
+        <section aria-labelledby="directory-filters" className="border-y border-border py-6">
+          <h2 id="directory-filters" className="font-serif text-2xl">Filter the directory</h2>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              ["Geography", geography, setGeography, FILTERS.geography],
+              ["Outlet", outlet, setOutlet, FILTERS.outlet],
+              ["Topic", topic, setTopic, FILTERS.topic],
+              ["Year", year, setYear, FILTERS.year],
+            ].map(([label, value, setter, options]) => (
+              <label key={label as string} className="grid gap-2 text-sm">
+                <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">{label as string}</span>
+                <select
+                  value={value as string}
+                  onChange={(event) => (setter as (value: string) => void)(event.target.value)}
+                  className="border border-border bg-background px-3 py-2 text-foreground"
+                >
+                  {(options as readonly string[]).map((option) => (
+                    <option key={option}>{option}</option>
+                  ))}
+                </select>
+              </label>
+            ))}
+          </div>
+        </section>
+
+        <div className="divide-y divide-border border-b border-border">
+          {filtered.map((journalist) => (
+            <article key={journalist.id} className="grid gap-6 py-9 lg:grid-cols-[14rem_1fr]">
+              <div>
+                <h2 className="font-serif text-3xl">{journalist.name}</h2>
+                <p className="mt-2 text-sm font-semibold">{journalist.outlet}</p>
+                <p className="mt-1 text-sm text-muted-foreground">{journalist.role}</p>
+                <a
+                  href={journalist.profile}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 inline-block text-sm font-semibold text-brick hover:underline"
+                >
+                  Public profile ↗
+                </a>
+              </div>
+              <div>
+                <dl className="grid gap-4 text-sm sm:grid-cols-2">
+                  <div>
+                    <dt className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Geography</dt>
+                    <dd className="mt-1">{journalist.geographies.join(" · ")}</dd>
+                  </div>
+                  <div>
+                    <dt className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Topics</dt>
+                    <dd className="mt-1">{journalist.topics.join(" · ")}</dd>
+                  </div>
+                </dl>
+                <h3 className="mt-6 font-serif text-xl">Indexed reporting</h3>
+                <ul className="mt-3 space-y-3">
+                  {journalist.articles
+                    .filter((article) => year === "All" || article.date.startsWith(year))
+                    .map((article) => (
+                      <li key={article.url} className="border-l border-border pl-4">
+                        <a
+                          href={article.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-semibold hover:text-brick hover:underline"
+                        >
+                          {article.title} ↗
+                        </a>
+                        <div className="mt-1 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                          {article.date}
+                        </div>
+                      </li>
+                    ))}
+                </ul>
+                <p className="mt-5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                  Professional details last verified {journalist.lastVerified}
+                </p>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        {filtered.length === 0 && (
+          <p className="py-12 text-center text-sm text-muted-foreground">
+            No indexed journalist matches all four filters.
+          </p>
+        )}
+
+        <p className="mt-8 max-w-4xl text-sm leading-relaxed text-muted-foreground">
+          The directory uses public professional information only. Bay Evidence does not publish private contact information. Article links are indexed as reporting sources and are assessed independently in the evidence ledger.
+        </p>
+      </main>
+    </>
+  );
+}

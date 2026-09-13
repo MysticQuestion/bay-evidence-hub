@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-11-052",
+    publishedAt: "2026-09-11",
+    title: "Continuum of Care Program: Request for Information on Incentives and Competitive Bonuses",
+    publisher: "U.S. Department of Housing and Urban Development",
+    geography: "United States · direct Bay Area funding relevance",
+    county: "Regional",
+    topic: "Continuum of Care · Federal funding · Rulemaking · Homelessness policy",
+    articleType: "analysis",
+    sourceUrl: "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary Federal Register notice, 91 FR 57901–57915, docket FR-6628-N-01. Comments are due October 13, 2026. The notice proposes future incentives but expressly does not create a new CoC component, eligible activity, award, or current grant change. HUD's claims about program effects remain agency determinations requiring independent appraisal.",
+  },
+  {
     id: "NA-2026-09-10-051",
     publishedAt: "2026-09-10",
     title: "Mayor Lurie Unveils Sweeping Package With Immediate Actions to Address San Francisco’s Rent Emergency",

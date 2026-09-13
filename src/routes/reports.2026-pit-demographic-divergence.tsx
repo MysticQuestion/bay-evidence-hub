@@ -16,7 +16,7 @@ export const Route = createFileRoute("/reports/2026-pit-demographic-divergence")
       {
         name: "description",
         content:
-          "An evidence brief connecting San Francisco's 2026 Point-in-Time reductions to shelter expansion, enforcement, HMIS performance, housing retention, and family homelessness.",
+          "A descriptive synthesis of San Francisco's 2026 Point-in-Time results. The brief does not contain person-level longitudinal housing-retention data or establish causal effects.",
       },
       { name: "citation_title", content: REPORT_TITLE },
       { name: "citation_author", content: AUTHOR },
@@ -115,11 +115,11 @@ const SOURCES = [
 function ReportPage() {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "ScholarlyArticle",
+    "@type": "Report",
     headline: REPORT_TITLE,
     alternativeHeadline: REPORT_SUBTITLE,
     datePublished: "2026-07-11",
-    dateModified: "2026-08-18",
+    dateModified: "2026-09-13",
     author: { "@type": "Person", name: AUTHOR },
     publisher: { "@type": "Organization", name: "Bay Evidence", url: "https://bayevidence.com" },
     url: REPORT_URL,
@@ -166,9 +166,17 @@ function ReportPage() {
                 {REPORT_SUBTITLE}
               </p>
               <p className="mt-6 max-w-3xl text-base leading-relaxed text-foreground/80">
-                The 2026 results do not describe one uniform improvement. They describe a redistribution
-                across categories: fewer people visible in tents and on sidewalks, more people inside
-                shelters or interim settings, and a growing number of families without stable housing.
+                The 2026 results do not describe one uniform improvement. They show different movements
+                across cross-sectional measurement categories: fewer people observed in tents and on
+                sidewalks, more people counted in sheltered settings, and more families without stable housing.
+                The records do not establish that the same people moved between those categories.
+              </p>
+              <p className="mt-5 max-w-3xl border-l-2 border-brick pl-4 text-sm leading-relaxed text-foreground/85">
+                <strong>Evidence status · updated September 13, 2026:</strong> This brief does not contain
+                person-level longitudinal housing-retention data. It cannot establish that visible street
+                reductions produced durable housing exits or isolate the effect of shelter expansion,
+                enforcement, mobility, or count-method changes. The downloadable July PDF retains its original
+                subtitle while this interpretive framing is under revision.
               </p>
             </div>
 
@@ -177,7 +185,7 @@ function ReportPage() {
                 Author and publication
               </div>
               <p className="mt-2 font-serif text-lg leading-relaxed">{AUTHOR}</p>
-              <p className="mt-1 text-sm text-muted-foreground">Bay Evidence · Independent research publication</p>
+              <p className="mt-1 text-sm text-muted-foreground">Bay Evidence · Descriptive evidence brief</p>
               <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
                 Citizens Transparency Institute is the working name of the civic-accountability project housing Bay Evidence; formal legal and governance structure remains in development.
               </p>
@@ -223,10 +231,10 @@ function ReportPage() {
               San Francisco appears to have reduced visible street homelessness faster than it reduced homelessness itself.
             </p>
             <p className="mt-6 max-w-4xl text-base leading-relaxed text-foreground/80">
-              The strongest explanation is a combined effect: expanded shelter and interim capacity,
-              intensive encampment and vehicle interventions, continued barriers to permanent housing,
-              and severe economic pressure on families. Because the city changed elements of its count,
-              the precise size of the improvement remains uncertain.
+              One plausible interpretation combines expanded shelter and interim capacity, encampment and
+              vehicle interventions, continued barriers to permanent housing, severe economic pressure on
+              families, and count-method changes. The available records do not isolate the contribution of
+              each factor or show that visible street reductions produced durable housing retention.
             </p>
           </div>
         </div>

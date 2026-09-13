@@ -105,6 +105,27 @@ const publicFiles = [
   ...(await filesUnder(path.join(root, "public"))),
 ].filter((file) => /\.(html|js|jsx|ts|tsx|json|md|svg|xml|txt)$/.test(file));
 
+const siteChromeSource = await readFile(path.join(root, "src/components/site-chrome.tsx"), "utf8");
+for (const requiredFooterLink of [
+  '<Link to="/week-in-evidence">Monthly Evidence Digest</Link>',
+  '<Link to="/people">Journalist Directory</Link>',
+]) {
+  if (!siteChromeSource.includes(requiredFooterLink)) {
+    fail(`Missing permanent footer link: ${requiredFooterLink}`);
+  }
+}
+if (/for-the-record-nu\.vercel\.app/i.test(siteChromeSource)) {
+  fail("Unreviewed For-the-Record external footer destination is present");
+}
+if (!siteChromeSource.includes("/brand/bay-evidence-mark-transparent.svg")) {
+  fail("Transparent Bay Evidence mark is not used in site chrome");
+}
+
+const imageLedgerSource = await readFile(path.join(root, "docs/IMAGE_ASSET_LEDGER.md"), "utf8");
+if (imageLedgerSource.includes("\\n|")) {
+  fail("Image asset ledger contains a literal escaped newline inside a table");
+}
+
 const trustCssSource = (await readFile(path.join(root, "src/trust-hardening.css"), "utf8"))
   .replace(/\s+/g, "");
 if (

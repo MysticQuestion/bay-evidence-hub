@@ -15,7 +15,7 @@ export const Route = createFileRoute("/source-landscape")({
       {
         name: "description",
         content:
-          "A critical literature and source review of the principal U.S., California, research, advocacy, legal, service, journalism, and international resources used to study homelessness.",
+          "A curated source map of U.S., California, research, advocacy, legal, service, journalism, and international resources used to study homelessness.",
       },
     ],
   }),
@@ -69,7 +69,7 @@ function SourceLandscapePage() {
   return (
     <>
       <PageHeader
-        eyebrow="Critical literature and source review · September 2026"
+        eyebrow="Curated source map · September 2026"
         title="The homelessness evidence landscape"
         lede="A source map for answering different questions without collapsing a one-night count, a year of service records, a representative survey, an advocacy claim, a provider report, and an investigation into the same kind of evidence."
       />
@@ -94,7 +94,7 @@ function SourceLandscapePage() {
           <aside className="border border-border bg-muted/20 p-6 text-sm leading-relaxed">
             <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Audit note</div>
             <p className="mt-4">
-              This review covers the principal sections and materially relevant subpages of every named resource below. It is not a representation that every URL published anywhere on each external domain has been read. External pages move, paywalls change, and dashboards revise data; constrained or moved pages remain labeled rather than silently discarded.
+              This is a curated source map, not a systematic literature review or a claim that every linked page has been independently audited. Inclusion criteria, retrieval dates, link status, and source depth vary. External pages move, paywalls change, and dashboards revise data; constrained or moved pages remain labeled rather than silently discarded.
             </p>
             <dl className="mt-6 grid gap-4 border-t border-border pt-5">
               <div><dt className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Resources mapped</dt><dd className="mt-1 font-serif text-3xl">{LANDSCAPE_SOURCES.length}</dd></div>

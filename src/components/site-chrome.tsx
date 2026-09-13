@@ -5,7 +5,6 @@ import { GlobalSearch } from "@/components/global-search";
 
 const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
 const EDITORIAL_EMAIL = "editor@bayevidence.com";
-const FOR_THE_RECORD_HREF = "https://for-the-record-nu.vercel.app";
 
 const NAV = [
   { to: "/changes", label: "Latest" },
@@ -53,7 +52,7 @@ export function SiteHeader() {
         <div className="prime-masthead mx-auto max-w-7xl px-6">
           <Link to="/" aria-label="Bay Evidence home" className="prime-wordmark">
             <img
-              src="/brand/bay-evidence-mark.webp"
+              src="/brand/bay-evidence-mark-transparent.svg"
               alt=""
               width={320}
               height={320}
@@ -106,7 +105,7 @@ export function SiteFooter() {
         <div className="grid gap-10 md:grid-cols-[1.1fr_.8fr_.8fr_.8fr]">
           <div>
             <img
-              src="/brand/bay-evidence-mark.webp"
+              src="/brand/bay-evidence-mark-transparent.svg"
               alt="Bay Evidence emblem"
               width={320}
               height={320}
@@ -169,16 +168,15 @@ export function SiteFooter() {
               className="prime-footer-muted mt-4 grid gap-2"
               aria-label="Evidence infrastructure links"
             >
+              <Link to="/week-in-evidence">Monthly Evidence Digest</Link>
+              <Link to="/people">Journalist Directory</Link>
               <Link to="/library">Evidence library</Link>
-              <Link to="/source-landscape">Source landscape</Link>
+              <Link to="/source-landscape">Public source map</Link>
               <Link to="/documents">Primary documents</Link>
               <Link to="/follow-the-money">Follow the Money · partial ledger</Link>
               <Link to="/timeline">Chronology</Link>
               <Link to="/changes">Changes</Link>
               <Link to="/citizens-transparency">Citizens Transparency project</Link>
-              <a href={FOR_THE_RECORD_HREF} target="_blank" rel="noopener noreferrer">
-                For-the-Record
-              </a>
             </nav>
             <p className="prime-footer-muted mt-5 leading-relaxed">
               Initial reporting geography: Alameda, San Francisco, and Contra Costa. Source depth

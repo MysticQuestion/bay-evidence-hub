@@ -22,6 +22,23 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-13-049",
+    rank: 49,
+    status: "WATCH",
+    title: "HUD proposes new CoC incentives after courts halted similar FY 2026 set-asides",
+    summary:
+      "A September 11 Federal Register notice proposes incentives or competitive bonuses in future Continuum of Care funding opportunities for transitional housing, employment and behavioral-health services, individualized service agreements, sober housing, and first-responder coordination. The notice opens a comment process; it does not create a new eligible CoC component, award money, or change current grants by itself.",
+    whyItMatters:
+      "Bay Area Continuums of Care depend on federal awards. If HUD later adopts the proposal in a funding notice, scoring incentives could change which local project models are competitive and how providers document service participation.",
+    watch:
+      "Comments due October 13, HUD's final response, future CoC funding notices, Bay Area project scoring, statutory challenges, renewed litigation, award mix, service conditions, housing placements, and retention outcomes.",
+    geography: "United States · direct Bay Area funding relevance",
+    sourceClass: "Primary Federal Register notice · proposed funding incentives; no current award or program change",
+    publishedAt: "2026-09-11",
+    updatedAt: "2026-09-13T08:10:00-07:00",
+    sourceUrl: "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm",
+  },
+  {
     id: "BE-2026-09-11-048",
     rank: 48,
     status: "WATCH",

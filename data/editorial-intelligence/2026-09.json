@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-12T06:00:00-07:00",
+  "generated_through": "2026-09-13T08:10:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -29,7 +29,7 @@
     "associated_with",
     "affects"
   ],
-  "publication_note": "Rolling internal evidence package. Inclusion is not publication approval. The prior-month digest is published only after source, arithmetic, chart, bibliography, and editorial review.",
+  "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
       {
@@ -132,6 +132,50 @@
             "target": "PROG-OAK-2026-28-HOMELESSNESS-RFQ"
           }
         ]
+      },
+      {
+        "id": "DEV-US-HUD-2026-09-11-COC-INCENTIVE-NOTICE",
+        "headline": "HUD opens comment on proposed incentives and competitive bonuses for future Continuum of Care funding opportunities",
+        "date": "2026-09-11",
+        "geography": [
+          "United States",
+          "California",
+          "Bay Area"
+        ],
+        "what_changed": "Following August 7 federal court orders that halted similar FY 2026 CoC and YHDP set-asides, HUD published a formal request for information and proposed incentive framework in the Federal Register.",
+        "authority": "U.S. Department of Housing and Urban Development",
+        "operative_stage": "PROPOSED_FUTURE_FUNDING_INCENTIVES_AND_PUBLIC_COMMENT",
+        "status": "VERIFIED",
+        "why_it_matters": "Bay Area Continuums of Care rely on federal funding competitions. If HUD later adopts the proposal in a funding notice, project scoring and the relative competitiveness of housing and service models could change.",
+        "unresolved": [
+          "HUD's response to comments due October 13, 2026",
+          "Whether and how a future CoC funding notice adopts the proposal",
+          "Statutory authority and renewed litigation",
+          "Bay Area project-level scoring and award effects",
+          "Housing placement, retention, service-access and equity outcomes"
+        ],
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-US-HUD-2026-COC-INCENTIVE-NOTICE"
+          },
+          {
+            "type": "responds_to",
+            "target": "JUD-US-DRI-2026-08-07-COC-NOFO-ORDERS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-US-HUD-2026-COC-EVIDENCE-NOTICE"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -158,6 +202,39 @@
           {
             "type": "follows_from",
             "target": "DEV-SF-2026-09-10-RENT-PACKAGE"
+          }
+        ]
+      },
+      {
+        "id": "POL-US-HUD-2026-COC-INCENTIVE-NOTICE",
+        "name": "HUD proposed Continuum of Care incentives and competitive bonuses",
+        "jurisdiction": "United States",
+        "legal_status": "Request for information and proposed incentive framework; comments due October 13, 2026; no final rule or funding notice adopted",
+        "components": [
+          "Transitional housing paired with employment or behavioral-health supports",
+          "Supportive services addressing income, health, substance use, mental illness and housing barriers",
+          "Individualized service-participation agreements",
+          "Drug-free or sober housing with onsite recovery support",
+          "Coordination with law enforcement and first responders"
+        ],
+        "authority_boundary": "The notice states that it does not create a new CoC component or eligible activity and would require implementation through a future funding opportunity.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "JUD-US-DRI-2026-08-07-COC-NOFO-ORDERS"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-11-COC-INCENTIVE-NOTICE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
           }
         ]
       }
@@ -215,7 +292,33 @@
         ]
       }
     ],
-    "litigation_judicial": [],
+    "litigation_judicial": [
+      {
+        "id": "JUD-US-DRI-2026-08-07-COC-NOFO-ORDERS",
+        "case_names": [
+          "Washington State Coalition Against Domestic Violence v. U.S. Department of Housing and Urban Development, No. 1:26-cv-00436",
+          "National Alliance to End Homelessness v. U.S. Department of Housing and Urban Development, No. 1:26-cv-00439"
+        ],
+        "court": "U.S. District Court for the District of Rhode Island",
+        "decision_date": "2026-08-07",
+        "holding_or_stage": "HUD's Federal Register notice states that the court held the agency could not implement specified FY 2026 CoC and YHDP transitional-housing and supportive-services-only set-asides without notice and comment. The controlling orders require separate review.",
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-11-COC-INCENTIVE-NOTICE"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-US-HUD-2026-COC-INCENTIVE-NOTICE"
+          }
+        ]
+      }
+    ],
     "research_literature": [
       {
         "id": "RES-EXT-2026-FRONTIERS-HOUSING-HEALTH-1770952",
@@ -240,6 +343,83 @@
             "target": "CORR-EXT-2026-FRONTIERS-1981580"
           }
         ]
+      },
+      {
+        "id": "RES-US-HUD-2026-COC-EVIDENCE-NOTICE",
+        "title": "Continuum of Care Program: Request for Information on Incentives and Competitive Bonuses",
+        "publication_date": "2026-09-11",
+        "provenance": "HUD agency rulemaking record and evidence compilation, not an independent systematic review",
+        "design": "Narrative synthesis of statutes, program research, agency experience, stakeholder submissions and policy claims",
+        "geography": [
+          "United States"
+        ],
+        "evidence_stage": "Public comment record open through October 13, 2026",
+        "status": "DOCUMENTED_CLAIM",
+        "limitations": [
+          "Agency-selected evidence and policy interpretation",
+          "Some cited materials are observational, qualitative, advocacy or institutional sources",
+          "The notice does not independently establish causal effects for proposed incentives",
+          "Bay Area project effects are not estimated"
+        ],
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm"
+        ],
+        "relationships": [
+          {
+            "type": "evaluates",
+            "target": "POL-US-HUD-2026-COC-INCENTIVE-NOTICE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
+          }
+        ]
+      },
+      {
+        "id": "RES-US-2026-JECH-ALCOHOL-INPATIENT-HOMELESSNESS",
+        "title": "Homelessness and alcohol-related inpatient diagnoses across intersecting social positions in the United States, 2016–2023",
+        "publication_date": "2026-09-10",
+        "provenance": "External peer-reviewed research; publisher metadata and abstract reviewed",
+        "design": "Bayesian multilevel logistic regression using adult inpatient discharge records from 18 states",
+        "sample": "91,709,874 adult inpatient discharges; discharge records are not unique people",
+        "geography": [
+          "United States",
+          "18-state sample; exact state coverage requires full-text confirmation"
+        ],
+        "evidence_stage": "Abstract-level appraisal; full methods, state list and sensitivity analyses pending",
+        "status": "PARTIALLY_VERIFIED",
+        "findings_boundary": "The study reports associations between homelessness coding and alcohol-related diagnoses. Administrative coding undercaptures homelessness, hospital discharges are a selected population, and the design does not establish that homelessness caused the diagnoses.",
+        "limitations": [
+          "No Bay Area estimate",
+          "Administrative discharge records are not person-level prevalence estimates",
+          "Homelessness identified through diagnosis coding",
+          "Associational design with possible residual confounding",
+          "Full state coverage and model diagnostics require review"
+        ],
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://doi.org/10.1136/jech-2026-226672"
+        ],
+        "relationships": []
+      },
+      {
+        "id": "RES-US-2026-IJOH-HOMELESS-COURTS",
+        "title": "Homeless Court Programs in the United States",
+        "publication_date": "2026-09-10",
+        "provenance": "External scholarly article; bibliographic metadata reviewed",
+        "evidence_stage": "Source needed before public findings can be summarized",
+        "status": "UNVERIFIED",
+        "limitations": [
+          "Accessible metadata did not establish sample, methods or outcomes",
+          "No Bay Area applicability established",
+          "A title and DOI are not evidence of program effectiveness"
+        ],
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://doi.org/10.5206/ijoh.2026.2.25543"
+        ],
+        "relationships": []
       }
     ],
     "data_releases_metrics": [],
@@ -339,6 +519,46 @@
             "target": "DEV-MARIN-2026-09-09-TAMALKO-LIHTC"
           }
         ]
+      },
+      {
+        "id": "CLM-HUD-2026-COC-NOTICE-LEGAL-EFFECT",
+        "claim": "HUD's September 11 notice immediately changes current Continuum of Care eligibility, awards or grant conditions.",
+        "assessment": "The notice expressly states that it does not create a new CoC component or eligible activity. It seeks comment on incentives that HUD may later include in future funding opportunities.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-US-HUD-2026-09-11-COC-INCENTIVE-NOTICE"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-US-HUD-2026-COC-INCENTIVE-NOTICE"
+          }
+        ]
+      },
+      {
+        "id": "CLM-HUD-2026-COC-HOUSING-FIRST-EVIDENCE",
+        "claim": "HUD's notice establishes that Housing First caused the outcomes and costs the agency describes.",
+        "assessment": "The notice documents HUD's policy position and selected evidentiary basis. The cited evidence is heterogeneous and does not, as a single record, establish every causal or cost claim for every population or jurisdiction.",
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "RES-US-HUD-2026-COC-EVIDENCE-NOTICE"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-US-HUD-2026-COC-INCENTIVE-NOTICE"
+          }
+        ]
       }
     ],
     "organizations_agencies": [
@@ -417,6 +637,29 @@
             "target": "PROG-MARIN-TAMALKO-HOMES"
           }
         ]
+      },
+      {
+        "id": "ORG-US-HUD",
+        "name": "U.S. Department of Housing and Urban Development",
+        "type": "Federal agency",
+        "geography": [
+          "United States"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://www.hud.gov/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-11-COC-INCENTIVE-NOTICE"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-US-HUD-2026-COC-INCENTIVE-NOTICE"
+          }
+        ]
       }
     ],
     "journalists_contributors": [
@@ -442,7 +685,7 @@
         ],
         "public_profile_url": "https://www.theguardian.com/profile/uwa-ede-osifo",
         "status": "VERIFIED",
-        "last_verified": "2026-09-11",
+        "last_verified": "2026-09-13",
         "source_urls": [
           "https://www.theguardian.com/profile/uwa-ede-osifo"
         ],
@@ -452,6 +695,69 @@
             "target": "DEV-SF-2026-09-10-RENT-PACKAGE"
           }
         ]
+      },
+      {
+        "id": "JRN-MARISA-KENDALL",
+        "name": "Marisa Kendall",
+        "outlet": "CalMatters",
+        "public_role": "Homelessness reporter",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "topics": [
+          "Homelessness policy",
+          "Federal funding",
+          "Point-in-Time counts"
+        ],
+        "indexed_articles": [
+          {
+            "title": "California's homeless population is shifting. Here is what the latest counts show",
+            "published_at": "2026-08-21",
+            "url": "https://calmatters.org/housing/homelessness/2026/08/pit-counts-2026/"
+          },
+          {
+            "title": "Judge blocks Trump administration changes to homelessness funding",
+            "published_at": "2026-07-02",
+            "url": "https://calmatters.org/housing/homelessness/2026/07/trump-homeless-funding-judge/"
+          }
+        ],
+        "public_profile_url": "https://calmatters.org/author/marisa-kendall/",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://calmatters.org/author/marisa-kendall/"
+        ],
+        "relationships": []
+      },
+      {
+        "id": "JRN-ANNA-BAUMAN",
+        "name": "Anna Bauman",
+        "outlet": "San Francisco Chronicle",
+        "public_role": "Reporter covering breaking news and enterprise",
+        "geography": [
+          "San Francisco",
+          "Bay Area"
+        ],
+        "topics": [
+          "Homelessness policy",
+          "Local government",
+          "Public contracting"
+        ],
+        "indexed_articles": [
+          {
+            "title": "A conservative policy group's growing influence on San Francisco homelessness policy",
+            "published_at": "2026-09-13",
+            "url": "https://www.sfchronicle.com/bayarea/article/cicero-institute-homeless-san-francisco-22416361.php"
+          }
+        ],
+        "public_profile_url": "https://www.sfchronicle.com/author/anna-bauman/",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://www.sfchronicle.com/author/anna-bauman/"
+        ],
+        "relationships": []
       }
     ],
     "photo_media_assets": [
@@ -464,7 +770,7 @@
         "current_use": "src/routes/index.tsx",
         "duplicate_use_flag": false,
         "status": "VERIFIED",
-        "last_verified": "2026-09-12",
+        "last_verified": "2026-09-13",
         "source_urls": [],
         "relationships": [],
         "license": "Used with permission"
@@ -478,7 +784,7 @@
         "current_use": "src/routes/watch-listen.tsx",
         "duplicate_use_flag": false,
         "status": "VERIFIED",
-        "last_verified": "2026-09-12",
+        "last_verified": "2026-09-13",
         "source_urls": [],
         "relationships": [],
         "license": "Used with permission"
@@ -492,7 +798,7 @@
         "current_use": "src/routes/reports.2026-pit-demographic-divergence.tsx",
         "duplicate_use_flag": false,
         "status": "VERIFIED",
-        "last_verified": "2026-09-12",
+        "last_verified": "2026-09-13",
         "source_urls": [],
         "relationships": [],
         "license": "Used with permission"
@@ -506,7 +812,7 @@
         "current_use": "src/routes/data.tsx",
         "duplicate_use_flag": false,
         "status": "VERIFIED",
-        "last_verified": "2026-09-12",
+        "last_verified": "2026-09-13",
         "source_urls": [],
         "relationships": [],
         "license": "Used with permission"
@@ -520,7 +826,7 @@
         "current_use": "src/routes/reports.tsx",
         "duplicate_use_flag": false,
         "status": "VERIFIED",
-        "last_verified": "2026-09-12",
+        "last_verified": "2026-09-13",
         "source_urls": [],
         "relationships": [],
         "license": "Used with permission"
@@ -534,7 +840,7 @@
         "current_use": "src/routes/follow-the-money.tsx",
         "duplicate_use_flag": false,
         "status": "VERIFIED",
-        "last_verified": "2026-09-12",
+        "last_verified": "2026-09-13",
         "source_urls": [],
         "relationships": [],
         "license": "Used with permission"
@@ -548,7 +854,7 @@
         "current_use": "src/routes/documents.tsx",
         "duplicate_use_flag": false,
         "status": "VERIFIED",
-        "last_verified": "2026-09-12",
+        "last_verified": "2026-09-13",
         "source_urls": [],
         "relationships": [],
         "license": "Used with permission"
@@ -562,7 +868,7 @@
         "current_use": "src/routes/journalism.tsx",
         "duplicate_use_flag": false,
         "status": "VERIFIED",
-        "last_verified": "2026-09-12",
+        "last_verified": "2026-09-13",
         "source_urls": [],
         "relationships": [],
         "license": "Used with permission"
@@ -576,7 +882,7 @@
         "current_use": "src/routes/index.tsx",
         "duplicate_use_flag": false,
         "status": "VERIFIED",
-        "last_verified": "2026-09-12",
+        "last_verified": "2026-09-13",
         "source_urls": [],
         "relationships": [],
         "license": "Used with permission"
@@ -586,11 +892,11 @@
       {
         "id": "DIGEST-2026-09",
         "period": "2026-09",
-        "status": "ROLLING_INTERNAL_INTAKE",
-        "public_url": null,
+        "status": "ROLLING_PUBLIC_REGISTER",
+        "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Initialized September 11 with source-backed records; not publication-ready until the month closes and chart, table, source, bibliography, correction, and editorial checks pass.",
-        "last_verified": "2026-09-11",
+        "completeness_note": "Public month-to-date evidence register updated through September 13. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "last_verified": "2026-09-13",
         "source_urls": [],
         "relationships": [
           {
@@ -604,6 +910,18 @@
           {
             "type": "associated_with",
             "target": "DEV-OAK-2026-09-10-HOMELESSNESS-RFQ"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-11-COC-INCENTIVE-NOTICE"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-US-2026-JECH-ALCOHOL-INPATIENT-HOMELESSNESS"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-US-2026-IJOH-HOMELESS-COURTS"
           }
         ]
       }
@@ -626,6 +944,18 @@
             "target": "RES-EXT-2026-FRONTIERS-HOUSING-HEALTH-1770952"
           }
         ]
+      },
+      {
+        "id": "CORR-BE-2026-09-13-BEYOND-VISIBILITY-STATUS",
+        "subject": "Beyond Visibility evidence brief",
+        "correction_publication_date": "2026-09-13",
+        "action": "The public presentation now identifies the work as a descriptive evidence brief under a method advisory. The brief does not contain person-level longitudinal housing-retention data and cannot establish that visible street reductions produced durable housing exits.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-13",
+        "source_urls": [
+          "https://bayevidence.com/reports/2026-pit-demographic-divergence"
+        ],
+        "relationships": []
       }
     ]
   }
