@@ -142,18 +142,6 @@ export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
     fallbackImage: "housing",
   },
   {
-    id: "home-2026-pit-demographic-divergence",
-    kind: "Research report",
-    publishedAt: "2026-07-11",
-    title: "Beyond Visibility · descriptive evidence brief",
-    publisher: "Bay Evidence",
-    geography: "San Francisco + regional comparison",
-    summary:
-      "A descriptive Bay Evidence synthesis of 2026 Point-in-Time results and competing explanations for visible street reductions. Method advisory: the brief does not contain person-level longitudinal housing-retention data, so it cannot establish durable exits or causal effects.",
-    url: "/reports/2026-pit-demographic-divergence",
-    fallbackImage: "region",
-  },
-  {
     id: "home-2026-housing-crisis-review",
     kind: "Research report",
     publishedAt: "2026-07-21",
@@ -164,5 +152,17 @@ export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
       "A literature review of poverty, housing insecurity, and homelessness, with California treated as a national stress test rather than an isolated exception.",
     url: "/reports/california-at-edge-of-the-american-housing-crisis",
     fallbackImage: "civic",
+  },
+  {
+    id: "home-2026-pit-demographic-divergence",
+    kind: "Research report",
+    publishedAt: "2026-07-11",
+    title: "Beyond Visibility · descriptive evidence brief",
+    publisher: "Bay Evidence",
+    geography: "San Francisco + regional comparison",
+    summary:
+      "A descriptive Bay Evidence synthesis of 2026 Point-in-Time results and competing explanations for visible street reductions. Method advisory: the brief does not contain person-level longitudinal housing-retention data, so it cannot establish durable exits or causal effects.",
+    url: "/reports/2026-pit-demographic-divergence",
+    fallbackImage: "region",
   },
 ];
