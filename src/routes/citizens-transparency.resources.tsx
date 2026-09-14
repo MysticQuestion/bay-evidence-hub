@@ -62,7 +62,7 @@ function CtiResourcesPage() {
       <nav className="sticky top-0 z-30 border-b border-border bg-background/95 backdrop-blur" aria-label="CTI section navigation">
         <div className="mx-auto flex max-w-7xl gap-2 overflow-x-auto px-6 py-2">
           {CTI_NAV.map(([label, to]) => (
-            <Link key={to} to={to} className="inline-flex min-h-11 shrink-0 items-center px-3 font-mono text-[10px] uppercase tracking-[.11em] hover:bg-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brick">{label}</Link>
+            <a key={to} href={to} className="inline-flex min-h-11 shrink-0 items-center px-3 font-mono text-[10px] uppercase tracking-[.11em] hover:bg-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brick">{label}</a>
           ))}
         </div>
       </nav>
