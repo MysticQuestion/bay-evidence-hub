@@ -222,7 +222,7 @@ function ReportTrustBand() {
 
   const schema = {
     "@context": "https://schema.org",
-    "@type": "ScholarlyArticle",
+    "@type": "Report",
     headline: report.title,
     description: report.description,
     author: { "@type": "Person", name: "Eric-Michael Wilson II" },

@@ -42,19 +42,19 @@ const METRICS = [
 const FINDINGS = [
   {
     title: "The street decline is larger than the overall decline.",
-    text: "The 22 percent reduction in unsheltered homelessness occurred while total homelessness fell only 4 percent. Much of the divergence therefore reflects movement into shelters, interim placements, vehicles, or other categories rather than a proportional end to homelessness.",
+    text: "The 22 percent reduction in unsheltered homelessness occurred while total homelessness fell only 4 percent. That aggregate divergence is compatible with different sheltered, unsheltered, vehicle, and other category patterns, but the PIT tables do not track individual movement or explain why the categories changed.",
   },
   {
     title: "Tent disappearance is not the same measure as housing resolution.",
-    text: "The roughly 85 percent decline in people identified in tents is consistent with more shelter capacity and much more aggressive encampment enforcement. The available public data do not establish that every removed tent produced a durable housing exit.",
+    text: "The roughly 85 percent decline in people identified in tents occurred during a period of added shelter capacity and increased encampment enforcement. Available public data do not identify the contribution of either factor or establish that a removed tent produced a durable housing exit.",
   },
   {
     title: "Family homelessness follows a different economic pathway.",
-    text: "Families are more likely to be living in vehicles, temporary doubled-up arrangements, or family shelter systems. Rent burdens, eviction risk, child-care costs, immigration-related instability, and the scarcity of family-sized subsidized units can intensify even while sidewalk encampments decline.",
+    text: "Families can appear in vehicle, doubled-up, or family-shelter settings that differ from visible sidewalk encampments. Broader research identifies rent burden, eviction risk, child-care costs, immigration-related instability, and scarce family-sized subsidized units as plausible pressures; the PIT tables do not establish which pressure drove the 2026 increase.",
   },
   {
     title: "Local systems did not move in lockstep.",
-    text: "San Francisco, Alameda County, Contra Costa County, and neighboring jurisdictions reported different directional changes. Local shelter supply, housing production, enforcement, and count methods materially shape each result.",
+    text: "San Francisco, Alameda County, Contra Costa County, and neighboring jurisdictions reported different directional changes. Shelter supply, housing production, enforcement, and count methods may contribute, but the published counts do not isolate their effects.",
   },
   {
     title: "Methodology limits the strength of causal claims.",
@@ -65,19 +65,19 @@ const FINDINGS = [
 const FACTORS = [
   [
     "Shelter expansion",
-    "San Francisco added net shelter and interim capacity, increasing the number of people counted as sheltered rather than unsheltered.",
+    "City records document added shelter and interim capacity during the comparison period. The PIT tables do not establish how much that change contributed to the sheltered or unsheltered totals.",
   ],
   [
     "Encampment enforcement",
-    "Post-Grants Pass enforcement made tents and sidewalk encampments less durable and less visible, with uncertain effects on regional displacement.",
+    "Encampment enforcement increased after Grants Pass during the comparison period. That sequence is documented, but available records do not establish that enforcement caused the tent decline or quantify regional displacement.",
   ],
   [
     "Permanent-housing bottlenecks",
-    "Housing placements did not rise at the same pace as visible street reductions, leaving a gap between temporary placement and durable exit.",
+    "Available placement totals do not show an increase commensurate with the visible street reduction. Comparable person-level retention data are needed before characterizing the difference as a durable-exit gap.",
   ],
   [
     "Family housing economics",
-    "Extremely high rents, low vacancy, income volatility, and limited family-sized affordable units continue to generate new family homelessness.",
+    "High rents, low vacancy, income volatility, and limited family-sized affordable units are plausible upstream pressures identified in broader evidence. The 2026 PIT tables do not attribute new family homelessness to any one factor.",
   ],
   [
     "Vehicle homelessness",
@@ -113,28 +113,8 @@ const SOURCES = [
 ] as const;
 
 function ReportPage() {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "Report",
-    headline: REPORT_TITLE,
-    alternativeHeadline: REPORT_SUBTITLE,
-    datePublished: "2026-07-11",
-    dateModified: "2026-09-13",
-    author: { "@type": "Person", name: AUTHOR },
-    publisher: { "@type": "Organization", name: "Bay Evidence", url: "https://bayevidence.com" },
-    url: REPORT_URL,
-    mainEntityOfPage: REPORT_URL,
-    associatedMedia: {
-      "@type": "MediaObject",
-      contentUrl: `https://bayevidence.com${PDF_URL}`,
-      encodingFormat: "application/pdf",
-    },
-    citation: SOURCES.map(([title, url]) => ({ "@type": "CreativeWork", name: title, url })),
-  };
-
   return (
     <main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="mx-auto max-w-7xl px-6 pt-6">
         <a
           href="/reports"
