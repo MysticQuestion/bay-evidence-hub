@@ -8,13 +8,11 @@ const EDITORIAL_EMAIL = "editor@bayevidence.com";
 const FOR_THE_RECORD_HREF = "https://for-the-record-nu.vercel.app";
 
 const NAV = [
-  { to: "/changes", label: "Latest" },
-  { to: "/reports", label: "Investigations" },
-  { to: "/library", label: "Evidence" },
-  { to: "/data", label: "Data" },
-  { to: "/documents", label: "Documents" },
-  { to: "/counties", label: "Places" },
-  { to: "/get-help", label: "Get Help" },
+  { to: "/coverage", label: "Coverage" },
+  { to: "/transparency", label: "Transparency" },
+  { to: "/newsroom", label: "Newsroom" },
+  { to: "/archive", label: "Archive" },
+  { to: "/investigations", label: "Investigations" },
 ] as const;
 
 export function SiteHeader() {
@@ -63,7 +61,7 @@ export function SiteHeader() {
               <i aria-hidden="true" />
               Bay Evidence
             </strong>
-            <small>Investigative research · Bay Area public systems</small>
+            <small>Nine counties · Evidence · Investigations · Public accountability</small>
           </Link>
           <div className="prime-actions">
             <GlobalSearch />
@@ -115,9 +113,9 @@ export function SiteFooter() {
             />
             <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
-              Independent investigative research, public records, data, and accountability reporting
-              on homelessness, housing instability, displacement, and the public systems responding
-              to them in the San Francisco Bay Area.
+              Independent investigative research, public information, and evidence infrastructure
+              about public power, public money, housing, homelessness, displacement, and
+              institutional accountability across the nine-county Bay Area.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
               Published and edited by Eric-Michael Wilson II
@@ -131,6 +129,8 @@ export function SiteFooter() {
               Trust & standards
             </div>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
+              <Link to="/citizens-transparency">Citizens Transparency Institute</Link>
+              <Link to="/apex">SAGA APEX methodology</Link>
               <Link to="/standards">Editorial standards</Link>
               <Link to="/about-contact">About, author & contact</Link>
               <Link to="/methodology">Methodology</Link>
