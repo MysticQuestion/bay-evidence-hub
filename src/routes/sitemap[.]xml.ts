@@ -43,6 +43,7 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/methodology", changefreq: "monthly", priority: "0.8" },
   { path: "/news", changefreq: "daily", priority: "0.8" },
   { path: "/oakland-housing-video-library", changefreq: "monthly", priority: "0.6" },
+  { path: "/people", changefreq: "monthly", priority: "0.6", lastmod: "2026-09-13" },
   { path: "/oak-311", changefreq: "monthly", priority: "0.5" },
   { path: "/privacy", changefreq: "monthly", priority: "0.7", lastmod: "2026-08-18" },
   { path: "/terms", changefreq: "yearly", priority: "0.5", lastmod: "2026-08-18" },
@@ -53,7 +54,7 @@ const STATIC_PATHS: SitemapEntry[] = [
     path: "/reports/2026-pit-demographic-divergence",
     changefreq: "monthly",
     priority: "0.9",
-    lastmod: "2026-07-11",
+    lastmod: "2026-09-13",
   },
   {
     path: "/reports/california-at-edge-of-the-american-housing-crisis",
@@ -63,7 +64,7 @@ const STATIC_PATHS: SitemapEntry[] = [
   },
   { path: "/research-domains", changefreq: "monthly", priority: "0.5" },
   { path: "/resources", changefreq: "monthly", priority: "0.5" },
-  { path: "/source-landscape", changefreq: "monthly", priority: "0.8", lastmod: "2026-09-01" },
+  { path: "/source-landscape", changefreq: "monthly", priority: "0.8", lastmod: "2026-09-13" },
   { path: "/citizens-transparency", changefreq: "monthly", priority: "0.6", lastmod: "2026-08-18" },
   { path: "/citizens-transparency/records-request", changefreq: "monthly", priority: "0.6" },
   {
@@ -85,6 +86,7 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/sweeps", changefreq: "monthly", priority: "0.6" },
   { path: "/systems-review", changefreq: "monthly", priority: "0.6" },
   { path: "/timeline", changefreq: "monthly", priority: "0.6" },
+  { path: "/week-in-evidence", changefreq: "daily", priority: "0.8", lastmod: "2026-09-13" },
 ];
 
 export const Route = createFileRoute("/sitemap.xml")({

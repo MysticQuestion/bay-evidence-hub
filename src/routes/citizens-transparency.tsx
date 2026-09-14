@@ -271,9 +271,9 @@ function CitizensTransparencyHome() {
               <p className="font-serif text-xl leading-relaxed text-[var(--stone-paper)]/85">
                 A public-interest civic intelligence center for people who need evidence, procedural leverage, and a reliable starting point.
               </p>
-              <Link to="/citizens-transparency/projects" className="mt-7 inline-flex min-h-11 items-center gap-2 border border-[var(--stone-paper)] px-4 py-2 text-sm font-semibold hover:bg-[var(--stone-paper)] hover:text-[var(--stone-ink)]">
+              <a href="/citizens-transparency/projects" className="mt-7 inline-flex min-h-11 items-center gap-2 border border-[var(--stone-paper)] px-4 py-2 text-sm font-semibold hover:bg-[var(--stone-paper)] hover:text-[var(--stone-ink)]">
                 Choose a path <ArrowRight size={16} aria-hidden="true" />
-              </Link>
+              </a>
             </div>
           </div>
         </div>
@@ -282,12 +282,12 @@ function CitizensTransparencyHome() {
       <nav className="border-b border-border bg-background" aria-label="CTI section navigation">
         <div className="mx-auto flex max-w-7xl gap-6 overflow-x-auto px-6 py-3 font-mono text-[10px] uppercase tracking-[.13em]">
           <Link to="/citizens-transparency">Start</Link>
-          <Link to="/citizens-transparency/projects">Projects</Link>
-          <Link to="/citizens-transparency/records-request">Records request</Link>
+          <a href="/citizens-transparency/projects">Projects</a>
+          <a href="/citizens-transparency/records-request">Records request</a>
           <Link to="/citizens-transparency/osint">OSINT method</Link>
-          <Link to="/citizens-transparency/your-data">Your data</Link>
+          <a href="/citizens-transparency/your-data">Your data</a>
           <Link to="/citizens-transparency/resources">Resource library</Link>
-          <Link to="/citizens-transparency/safety">Safety & ethics</Link>
+          <a href="/citizens-transparency/safety">Safety & ethics</a>
         </div>
       </nav>
 
@@ -306,7 +306,7 @@ function CitizensTransparencyHome() {
             {PATHS.map((path, index) => {
               const Icon = path.icon;
               return (
-                <Link key={path.title} to={path.href} className={`group min-h-[19rem] border-border p-6 hover:bg-muted/60 ${index < PATHS.length - 1 ? "border-b md:border-r xl:border-b-0" : ""}`}>
+                <a key={path.title} href={path.href} className={`group min-h-[19rem] border-border p-6 hover:bg-muted/60 ${index < PATHS.length - 1 ? "border-b md:border-r xl:border-b-0" : ""}`}>
                   <div className="flex items-start justify-between">
                     <Icon size={28} strokeWidth={1.4} aria-hidden="true" />
                     <span className="font-mono text-xs text-muted-foreground">{path.number}</span>
@@ -316,7 +316,7 @@ function CitizensTransparencyHome() {
                   <div className="mt-6 flex items-center gap-1 text-sm font-semibold text-brick">
                     Open pathway <ChevronRight className="transition-transform group-hover:translate-x-1" size={15} aria-hidden="true" />
                   </div>
-                </Link>
+                </a>
               );
             })}
           </div>
@@ -344,7 +344,7 @@ function CitizensTransparencyHome() {
                       </>
                     );
                     return project.internal ? (
-                      <Link key={project.title} to={project.href} className="grid gap-4 py-6 hover:bg-background md:grid-cols-[9rem_1fr_auto] md:items-start">{content}</Link>
+                      <a key={project.title} href={project.href} className="grid gap-4 py-6 hover:bg-background md:grid-cols-[9rem_1fr_auto] md:items-start">{content}</a>
                     ) : (
                       <a key={project.title} href={project.href} className="grid gap-4 py-6 hover:bg-background md:grid-cols-[9rem_1fr_auto] md:items-start">{content}</a>
                     );

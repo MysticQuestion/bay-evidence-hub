@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-11-hud-coc-incentive-notice",
+    kind: "Legal development",
+    publishedAt: "2026-09-11",
+    title: "HUD opens comment on proposed CoC funding incentives",
+    publisher: "U.S. Department of Housing and Urban Development",
+    geography: "United States · Bay Area CoCs",
+    summary:
+      "HUD proposes future funding incentives for specified transitional-housing, service-participation, recovery-housing, and public-safety approaches after federal courts halted similar FY 2026 set-asides. Comments are due October 13; the notice itself changes neither current grant awards nor eligible CoC activities.",
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm",
+    fallbackImage: "records",
+  },
+  {
     id: "home-2026-09-10-sf-rent-emergency-package",
     kind: "News",
     publishedAt: "2026-09-10",
@@ -132,12 +144,12 @@ export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
     id: "home-2026-pit-demographic-divergence",
     kind: "Research report",
-    publishedAt: "2026-07-30",
-    title: "PIT demographic divergence across the Bay Area",
+    publishedAt: "2026-07-11",
+    title: "Beyond Visibility · descriptive evidence brief",
     publisher: "Bay Evidence",
     geography: "San Francisco + regional comparison",
     summary:
-      "A Bay Evidence report comparing who appears in local counts, where demographic patterns diverge, and which apparent differences require methodological caution.",
+      "A descriptive Bay Evidence synthesis of 2026 Point-in-Time results and competing explanations for visible street reductions. Method advisory: the brief does not contain person-level longitudinal housing-retention data, so it cannot establish durable exits or causal effects.",
     url: "/reports/2026-pit-demographic-divergence",
     fallbackImage: "region",
   },

@@ -21,7 +21,7 @@ const PUBLICATION_SCHEMA = {
   "@type": "NewsMediaOrganization",
   name: "Bay Evidence",
   url: "https://bayevidence.com",
-  logo: "https://bayevidence.com/brand/bay-evidence-mark.webp",
+  logo: "https://bayevidence.com/brand/bay-evidence-mark-transparent.svg",
   founder: { "@type": "Person", name: "Eric-Michael Wilson II" },
   contactPoint: {
     "@type": "ContactPoint",
@@ -47,13 +47,13 @@ const REPORT_METADATA: Record<string, ReportMetadata> = {
   "/reports/2026-pit-demographic-divergence": {
     title: "Beyond Visibility",
     description:
-      "Reconciling San Francisco's 2026 Point-in-Time reductions with longitudinal housing retention.",
+      "A descriptive synthesis of San Francisco's 2026 Point-in-Time results; the brief does not contain person-level longitudinal housing-retention data.",
     published: "2026-07-11",
-    modified: "2026-08-18",
+    modified: "2026-09-13",
     pdf: "https://bayevidence.com/reports/beyond-visibility-july-2026.pdf",
     bib: "/reports/beyond-visibility-2026.bib",
     ris: "/reports/beyond-visibility-2026.ris",
-    kind: "Research · Original",
+    kind: "Evidence brief · Descriptive synthesis",
   },
   "/reports/california-at-edge-of-the-american-housing-crisis": {
     title: "California at the Edge of the American Housing Crisis",

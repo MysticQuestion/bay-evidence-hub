@@ -42,12 +42,12 @@ const REPORTS = [
     number: "02",
     series: "Evidence Brief",
     date: "July 2026",
-    status: "Published with limitations",
+    status: "Published · method advisory",
     title: "Beyond Visibility",
     subtitle:
       "Reconciling San Francisco's 2026 Point-in-Time Reductions with Longitudinal Housing Retention",
     description:
-      "An evidence brief connecting San Francisco's 2026 Point-in-Time reductions to shelter expansion, enforcement, HMIS system performance, housing retention, and the rise in family homelessness.",
+      "A descriptive synthesis of San Francisco's 2026 Point-in-Time results and competing explanations for visible street reductions. It does not contain person-level longitudinal housing-retention data or establish causal effects.",
     route: "/reports/2026-pit-demographic-divergence",
     pdf: "/reports/beyond-visibility-july-2026.pdf",
   },
@@ -149,7 +149,7 @@ function ReportsArchivePage() {
                     href={report.route}
                     className="border border-primary bg-primary px-4 py-2 text-center text-sm font-semibold text-primary-foreground hover:opacity-90"
                   >
-                    {report.status === "Editorial hold" ? "View document under review" : "Read report online"}
+                    Read report online
                   </a>
                   {report.pdf ? (
                     <a

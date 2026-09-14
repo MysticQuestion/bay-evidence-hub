@@ -1,13 +1,90 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
 import { PUBLIC_CORPUS_RECORDS } from "@/lib/corpus-ledger";
 
 export const Route = createFileRoute("/week-in-evidence")({
-  head: () => ({ meta: [{ title: "Current Evidence · Bay Evidence" }] }),
-  component: CurrentEvidencePage,
+  head: () => ({
+    meta: [
+      { title: "Monthly Evidence Digest · Bay Evidence" },
+      {
+        name: "description",
+        content:
+          "Bay Evidence's rolling, source-linked register for the September 2026 Monthly Evidence Digest.",
+      },
+    ],
+    links: [{ rel: "canonical", href: "/week-in-evidence" }],
+  }),
+  component: MonthlyEvidenceDigestPage,
 });
 
-function CurrentEvidencePage() {
+const DEVELOPMENTS = [
+  {
+    status: "DOCUMENTED CLAIM",
+    date: "September 10",
+    geography: "San Francisco",
+    title: "Tenant package announced; legislation and spending remain pending",
+    changed:
+      "The mayor announced six proposed ordinances and more than $30 million across eviction counsel, voucher support, tenant education, Ellis Act payments, nonpayment rules, banked increases, and notices.",
+    boundary:
+      "The announcement does not establish enacted ordinances, appropriations, expenditure, households served, or housing retention.",
+    source:
+      "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency",
+  },
+  {
+    status: "VERIFIED",
+    date: "September 10",
+    geography: "Oakland · Alameda County",
+    title: "Oakland opened a qualification process for homelessness-service providers",
+    changed:
+      "A city RFQ now covers nine service categories for a 2026–28 qualified-provider pool.",
+    boundary:
+      "Qualification establishes eligibility for later opportunities; it is not a contract award, expenditure, placement, or outcome.",
+    source:
+      "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+  },
+  {
+    status: "DOCUMENTED CLAIM",
+    date: "September 9",
+    geography: "Point Reyes Station · Marin County",
+    title: "A tax-credit award advanced 54 planned affordable homes",
+    changed:
+      "Marin County reported that low-income housing tax credits are expected to generate approximately $27 million in equity for Tamalko Homes.",
+    boundary:
+      "The county announcement is not financial closing, construction, occupancy, or evidence of completed housing outcomes.",
+    source:
+      "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site",
+  },
+  {
+    status: "VERIFIED",
+    date: "September 11",
+    geography: "United States · Bay Area CoCs",
+    title: "HUD opened comment on proposed CoC funding incentives",
+    changed:
+      "After federal court orders halted similar FY 2026 set-asides, HUD published a notice proposing incentives or bonuses in future Continuum of Care funding competitions.",
+    boundary:
+      "The notice does not create a new CoC component, eligible activity, current grant condition, or award. Comments are due October 13.",
+    source: "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm",
+  },
+] as const;
+
+const LITERATURE_WATCH = [
+  {
+    status: "PARTIALLY VERIFIED",
+    title: "Homelessness and alcohol-related inpatient diagnoses across intersecting social positions in the United States, 2016–2023",
+    note:
+      "A national administrative-discharge analysis reports a substantially higher predicted prevalence of alcohol-related diagnoses among records coded for homelessness. Discharges are not people; homelessness is undercaptured by diagnosis codes; the design is associational; the 18-state sample and full methods require review.",
+    source: "https://doi.org/10.1136/jech-2026-226672",
+  },
+  {
+    status: "SOURCE NEEDED",
+    title: "Homeless Court Programs in the United States",
+    note:
+      "The bibliographic record is relevant to court-system responses to homelessness, but accessible metadata did not establish the program sample, methods, outcomes, or Bay Area applicability. No public findings are stated here.",
+    source: "https://doi.org/10.5206/ijoh.2026.2.25543",
+  },
+] as const;
+
+function MonthlyEvidenceDigestPage() {
   const current = PUBLIC_CORPUS_RECORDS
     .filter((record) => record.year === 2026)
     .sort((a, b) => b.legacyId - a.legacyId);
@@ -15,30 +92,113 @@ function CurrentEvidencePage() {
   return (
     <>
       <PageHeader
-        eyebrow="Current Evidence"
-        title="What the newest evidence says"
-        lede="Recent research, official reports, public records, and accountability reporting from 2026, presented as direct source material rather than an internal review queue."
+        eyebrow="September 2026 · Month-to-date register"
+        title="Monthly Evidence Digest"
+        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 13, not the final September issue."
       />
-      <main className="mx-auto max-w-6xl px-6 py-10">
-        <div className="divide-y divide-border border-y border-border">
-          {current.map((record) => (
-            <article key={record.legacyId} className="grid gap-4 py-6 md:grid-cols-[1fr_15rem_10rem]">
-              <div>
+      <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
+        <section aria-labelledby="development-register">
+          <div className="border-b-2 border-[var(--stone-ink)] pb-3">
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">What changed</div>
+            <h2 id="development-register" className="mt-2 font-serif text-4xl">Verified and attributed developments</h2>
+          </div>
+          <div className="divide-y divide-border border-b border-border">
+            {DEVELOPMENTS.map((item) => (
+              <article key={item.source} className="grid gap-4 py-7 md:grid-cols-[9rem_1fr]">
+                <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                  <div>{item.status}</div>
+                  <div className="mt-2">{item.date}</div>
+                  <div className="mt-2">{item.geography}</div>
+                </div>
+                <div>
+                  <h3 className="font-serif text-2xl">{item.title}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-foreground/90">{item.changed}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                    <strong className="text-foreground">Evidence boundary:</strong> {item.boundary}
+                  </p>
+                  <a
+                    href={item.source}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-3 inline-block text-sm font-semibold text-brick hover:underline"
+                  >
+                    Inspect the primary record ↗
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section aria-labelledby="literature-watch">
+          <div className="border-b-2 border-[var(--stone-ink)] pb-3">
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Literature watch</div>
+            <h2 id="literature-watch" className="mt-2 font-serif text-4xl">Research awaiting complete appraisal</h2>
+          </div>
+          <div className="mt-6 grid gap-6 md:grid-cols-2">
+            {LITERATURE_WATCH.map((item) => (
+              <article key={item.source} className="border-t border-border pt-5">
+                <div className="font-mono text-[10px] uppercase tracking-wider text-brick">{item.status}</div>
+                <h3 className="mt-2 font-serif text-2xl">{item.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.note}</p>
                 <a
-                  href={record.url}
+                  href={item.source}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-serif text-xl leading-snug hover:text-brick hover:underline"
+                  className="mt-3 inline-block text-sm font-semibold text-brick hover:underline"
                 >
-                  {record.title} ↗
+                  Publisher record ↗
                 </a>
-                <div className="mt-2 text-xs text-muted-foreground">{record.jurisdiction}</div>
-              </div>
-              <div className="text-sm text-muted-foreground">{record.publisher}</div>
-              <div className="font-mono text-xs text-muted-foreground">2026</div>
-            </article>
-          ))}
-        </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section aria-labelledby="method">
+          <div className="border-b-2 border-[var(--stone-ink)] pb-3">
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Method and publication status</div>
+            <h2 id="method" className="mt-2 font-serif text-4xl">How the final issue will differ</h2>
+          </div>
+          <div className="mt-5 max-w-4xl space-y-4 text-sm leading-relaxed text-foreground/85">
+            <p>
+              The month-to-date register is updated as primary records are verified. The final September digest will be issued only after the month closes and its chronology, monetary stages, legal status, source ledger, bibliography, corrections, arithmetic, chart units, labels, and denominators have been checked.
+            </p>
+            <p>
+              No September download is offered yet because a partial month should not be represented as a completed monthly publication. Prior and final issues will remain available from this permanent page.
+            </p>
+            <div className="flex flex-wrap gap-x-6 gap-y-3 pt-2 font-semibold">
+              <Link to="/news" className="text-brick hover:underline">Browse the news archive →</Link>
+              <Link to="/library" className="text-brick hover:underline">Inspect the evidence library →</Link>
+              <Link to="/corrections" className="text-brick hover:underline">Review corrections and advisories →</Link>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="source-register">
+          <div className="border-b-2 border-[var(--stone-ink)] pb-3">
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Source register</div>
+            <h2 id="source-register" className="mt-2 font-serif text-4xl">Recent 2026 evidence already indexed</h2>
+          </div>
+          <div className="divide-y divide-border border-b border-border">
+            {current.map((record) => (
+              <article key={record.legacyId} className="grid gap-4 py-6 md:grid-cols-[1fr_15rem_10rem]">
+                <div>
+                  <a
+                    href={record.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-serif text-xl leading-snug hover:text-brick hover:underline"
+                  >
+                    {record.title} ↗
+                  </a>
+                  <div className="mt-2 text-xs text-muted-foreground">{record.jurisdiction}</div>
+                </div>
+                <div className="text-sm text-muted-foreground">{record.publisher}</div>
+                <div className="font-mono text-xs text-muted-foreground">2026</div>
+              </article>
+            ))}
+          </div>
+        </section>
       </main>
     </>
   );
