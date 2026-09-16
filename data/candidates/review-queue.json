@@ -1,7 +1,601 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-15T12:53:57.824Z",
+  "updatedAt": "2026-09-16T12:55:25.254Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-d5b29cafbd8853f4",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnluVFhZOEZsNmh1b2YyVEJKUGo2S2VIT2lfeWp0QTNaZWZvVl9sRkdGZDgteVFSaDJoUkczODJXMXJ4b1AwcGFEVzdJYlhtUmRCRDcxSmVBa3F6Y2ktRjJNYlY5endDQnZZU2p2RmxWWFpENWVDSjNPbWRKcTVzcmhhY1FpdDNrbWd4TllsZ3loSGRqdHk1dW85YlpieFU?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area housing displacement public systems",
+      "title": "Family of 4 displaced in Rohnert Park house fire Sunday night - KRON4",
+      "authors": [],
+      "publisher": "KRON4",
+      "publisherUrl": "https://www.kron4.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnluVFhZOEZsNmh1b2YyVEJKUGo2S2VIT2lfeWp0QTNaZWZvVl9sRkdGZDgteVFSaDJoUkczODJXMXJ4b1AwcGFEVzdJYlhtUmRCRDcxSmVBa3F6Y2ktRjJNYlY5endDQnZZU2p2RmxWWFpENWVDSjNPbWRKcTVzcmhhY1FpdDNrbWd4TllsZ3loSGRqdHk1dW85YlpieFU?oc=5",
+      "publicationDate": "2026-09-14T16:29:50.000Z",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-860a887b5f503cbb",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiogFBVV95cUxOYTI0Qm42djZsUFlZdEM2R3hqMVRJYUdid1VnTUJMN1RHSEN0OWlNNG1NWmNhU2NKUzcwcjI2QzAtdHp4RVREMkIydlF6YklScXVYMEMwb25Ic2tfYUhzd1RMWk1RT292UV9STmMyYUZLN1FWYVBOanlrSXV5eklKaGNjbzVEcUtPTjY2RGlsejlUVkk1VFVGd3hwR1ctTzhiYlE?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "A plan that promises progress, not miracles, in the plight to end homelessness - The Washington Post",
+      "authors": [],
+      "publisher": "The Washington Post",
+      "publisherUrl": "https://www.washingtonpost.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYTI0Qm42djZsUFlZdEM2R3hqMVRJYUdid1VnTUJMN1RHSEN0OWlNNG1NWmNhU2NKUzcwcjI2QzAtdHp4RVREMkIydlF6YklScXVYMEMwb25Ic2tfYUhzd1RMWk1RT292UV9STmMyYUZLN1FWYVBOanlrSXV5eklKaGNjbzVEcUtPTjY2RGlsejlUVkk1VFVGd3hwR1ctTzhiYlE?oc=5",
+      "publicationDate": "2026-09-15T12:14:17.000Z",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7ef13cfe60a8d76a",
+      "dedupeKey": "doi:10.32866/001c.168778",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Who Super-Commutes in the Largest Western US Metros? A Latent Class Analysis of the San Francisco Bay Area and Greater Los Angeles",
+      "authors": [
+        "Fariba Siddiq",
+        "Audrey Aaltonen",
+        "Brian D. Taylor"
+      ],
+      "publisher": "Network Design Lab - Transport Findings",
+      "doi": "10.32866/001c.168778",
+      "canonicalUrl": "https://doi.org/10.32866/001c.168778",
+      "publicationDate": "2026-09-15",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-deb2b0582517f203",
+      "dedupeKey": "doi:10.24933/horizontes.v44i1.2316",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Estratégias de governo para infância órfã: moralidade e disciplina no asilo de São Francisco de Assis (1890-1940)",
+      "authors": [
+        "Fabiana Inácia da Silva Assunção",
+        "Paula Cristina David Guimarães"
+      ],
+      "publisher": "Casa de Nossa Senhora da Paz A.S.F",
+      "doi": "10.24933/horizontes.v44i1.2316",
+      "canonicalUrl": "https://doi.org/10.24933/horizontes.v44i1.2316",
+      "publicationDate": "2026-09-14",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e3f267e5ce6ac886",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10855139/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Interventions to improve coordinated care outcomes after psychiatric hospitalization in the United States: A component taxonomy and systematic review",
+      "authors": [
+        "Ashley G Kimbrough",
+        "Hannah C Smith",
+        "Matthew L Gordon",
+        "Corinne N Kacmarek"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10855139/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10855139/v1",
+      "publicationDate": "2026-09-16",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d46015e4d8e3cae7",
+      "dedupeKey": "doi:10.1080/10530789.2026.2721694",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Identifying barriers to oral health care access for unhoused individuals",
+      "authors": [
+        "Aravind Krishnan",
+        "Neha Shetty",
+        "Aurora Yuan",
+        "Connie Ni",
+        "Thrusha Puttaraju",
+        "Manav Parikh",
+        "Roopali Kulkarni"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2721694",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2721694",
+      "publicationDate": "2026-09-15",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c6da7907b6e65df9",
+      "dedupeKey": "doi:10.1111/phn.70174",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Public Health Nursing as Connective Infrastructure: A Health Policy Perspective on Family Homelessness and Health Equity",
+      "authors": [
+        "Kate Frazer",
+        "Anne McDonald",
+        "Jacqueline Austin"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1111/phn.70174",
+      "canonicalUrl": "https://doi.org/10.1111/phn.70174",
+      "publicationDate": "2026-09-15",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-54a8a3e87aa077bd",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10803202/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Homelessness among psychiatric inpatients: Prevalence, clinical characteristics, and patterns of inpatient care in a multiyear electronic health record cohort",
+      "authors": [
+        "Sonia Lech",
+        "Samuel Yelnosky",
+        "Camille Guinemer",
+        "Fabian Prasser",
+        "Malek Bajbouj",
+        "Stefanie Schreiter"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10803202/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10803202/v1",
+      "publicationDate": "2026-09-15",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-0933a24618fe1826",
+      "dedupeKey": "doi:10.1007/s11414-026-10020-8",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Appreciation to Reviewers",
+      "authors": [],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s11414-026-10020-8",
+      "canonicalUrl": "https://doi.org/10.1007/s11414-026-10020-8",
+      "publicationDate": "2026-09-15",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9cfdc78054932eb1",
+      "dedupeKey": "doi:10.1542/9781610029223-ch3",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Perfectionism",
+      "authors": [],
+      "publisher": "American Academy of PediatricsItasca, IL",
+      "doi": "10.1542/9781610029223-ch3",
+      "canonicalUrl": "https://doi.org/10.1542/9781610029223-ch3",
+      "publicationDate": "2026-09-14",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9381de14057567fc",
+      "dedupeKey": "doi:10.1542/9781610029223-app",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Appendix",
+      "authors": [],
+      "publisher": "American Academy of PediatricsItasca, IL",
+      "doi": "10.1542/9781610029223-app",
+      "canonicalUrl": "https://doi.org/10.1542/9781610029223-app",
+      "publicationDate": "2026-09-14",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2d9399474575c60d",
+      "dedupeKey": "doi:10.1542/9781610029223-ch2",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Separation Anxiety",
+      "authors": [],
+      "publisher": "American Academy of PediatricsItasca, IL",
+      "doi": "10.1542/9781610029223-ch2",
+      "canonicalUrl": "https://doi.org/10.1542/9781610029223-ch2",
+      "publicationDate": "2026-09-14",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-eb26aec0e79b5b29",
+      "dedupeKey": "doi:10.1542/9781610029223-ch4",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Substance Use",
+      "authors": [],
+      "publisher": "American Academy of PediatricsItasca, IL",
+      "doi": "10.1542/9781610029223-ch4",
+      "canonicalUrl": "https://doi.org/10.1542/9781610029223-ch4",
+      "publicationDate": "2026-09-14",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4dc280c4d093f487",
+      "dedupeKey": "doi:10.1542/9781610029223-ch7",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Irritable Mood",
+      "authors": [],
+      "publisher": "American Academy of PediatricsItasca, IL",
+      "doi": "10.1542/9781610029223-ch7",
+      "canonicalUrl": "https://doi.org/10.1542/9781610029223-ch7",
+      "publicationDate": "2026-09-14",
+      "retrievalDate": "2026-09-16T12:55:25.254Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-db95fd370d6a3ebd",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnluVFhZOEZsNmh1b2YyVEJKUGo2S2VIT2lfeWp0QTNaZWZvVl9sRkdGZDgteVFSaDJoUkczODJXMXJ4b1AwcGFEVzdJYlhtUmRCRDcxSmVBa3F6Y2ktRjJNYlY5endDQnZZU2p2RmxWWFpENWVDSjNPbWRKcTVzcmhhY1FpdDNrbWd4TllsZ3loSGRqdHk1dW85YlpieFXSAaQBQVVfeXFMT254RVdEY3QwZ1NZdjEwQmV2NlpGRzRLSHNJdC1BVzhnMnMwbVV4Ukt6TWhQLXhCRmI4cEJURWNGTTZXX0M5Rm5maUpfMFJaYnRGVjdVQXNha3UtTjBVUm1sTEM2aXlmVGlOZjI3STB2QnhaRFl4R2hLV2hJM0tGVzg0NElpRFU3MGNZOWI5aDFQSW5QN3JudmUtMDZXUnpRTEZLZXY?oc=5",
