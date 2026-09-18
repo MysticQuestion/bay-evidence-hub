@@ -1,7 +1,409 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-17T12:54:48.167Z",
+  "updatedAt": "2026-09-18T12:53:07.801Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-b366126b5369e4ff",
+      "dedupeKey": "doi:10.1111/1468-2427.70139",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "WORKING THE GREY AREA: Street‑Level Refugee Housing Governance in Sweden",
+      "authors": [
+        "Nicolina Ewards Öberg"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1111/1468-2427.70139",
+      "canonicalUrl": "https://doi.org/10.1111/1468-2427.70139",
+      "publicationDate": "2026-09-18",
+      "retrievalDate": "2026-09-18T12:53:07.801Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-71012f962b551a01",
+      "dedupeKey": "doi:10.1016/j.jand.2026.156735",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Plate Waste Study of Inpatient Dining Using Traditional Food Service Model at Two San Francisco Community Hospitals",
+      "authors": [
+        "E. Traynor",
+        "S. Park",
+        "A. Patel"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jand.2026.156735",
+      "canonicalUrl": "https://doi.org/10.1016/j.jand.2026.156735",
+      "publicationDate": "2026-10",
+      "retrievalDate": "2026-09-18T12:53:07.801Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-96057b2b1616d1db",
+      "dedupeKey": "doi:10.64898/2026.09.13.26362810",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Regional Disparities in Undiagnosed Hypertension Among South Asian Adults in the Bay Area and Central Valley: The PRANA Heart Study",
+      "authors": [
+        "Vivek Nalluri",
+        "Dilsi Jignesh Bhagat",
+        "Shreyaa Gunasekar",
+        "Billy Zeng",
+        "Seema Policepatil",
+        "Winston Tseng"
+      ],
+      "publisher": "openRxiv",
+      "doi": "10.64898/2026.09.13.26362810",
+      "canonicalUrl": "https://doi.org/10.64898/2026.09.13.26362810",
+      "publicationDate": "2026-09-17",
+      "retrievalDate": "2026-09-18T12:53:07.801Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a8d478145819ade2",
+      "dedupeKey": "doi:10.1080/10530789.2026.2730612",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "A respiratory illness surveillance pilot project among people experiencing homelessness – Anchorage, Alaska, 2023–2024",
+      "authors": [
+        "Rieza H. Soelaeman",
+        "Kathleen M. Tatti",
+        "Kara Norby",
+        "Shelly Budde",
+        "Carolynn DeByle",
+        "Brenna Simons",
+        "Michael G. Bruce",
+        "Emily Mosites",
+        "Hannah L. Kirking",
+        "Melissa Rolfes",
+        "Scott Santibañez",
+        "Jessica N. Ricaldi"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2730612",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2730612",
+      "publicationDate": "2026-09-17",
+      "retrievalDate": "2026-09-18T12:53:07.801Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco Bay Area",
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-072be4894e97aa5d",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMigwFBVV95cUxOWnlGYklCUWFKb2c2WVJuOUJKUUs5OS1obGJBMXlwcUtrSkRaME8tc2JsYUhXaF94cXR3YUNPQTZqYVl3OTFWbnZhUHEzZWJKQkdyaE9GZVk3TlFJdlo3X1hzbkhCUDRrdDRsV1oyQkRDWi1hemhVMzMyWUVkUDNxOTFVaw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "VA Housing Grant Funding Targets Homeless Veterans in Texas for 2027 - Hoodline",
+      "authors": [],
+      "publisher": "Hoodline",
+      "publisherUrl": "https://hoodline.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWnlGYklCUWFKb2c2WVJuOUJKUUs5OS1obGJBMXlwcUtrSkRaME8tc2JsYUhXaF94cXR3YUNPQTZqYVl3OTFWbnZhUHEzZWJKQkdyaE9GZVk3TlFJdlo3X1hzbkhCUDRrdDRsV1oyQkRDWi1hemhVMzMyWUVkUDNxOTFVaw?oc=5",
+      "publicationDate": "2026-09-15T17:04:10.000Z",
+      "retrievalDate": "2026-09-18T12:53:07.801Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5a694c749512b73a",
+      "dedupeKey": "doi:10.1007/s11293-026-09859-1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "The Effect of Source of Income Policies on Recipients of Non-Voucher Categories of Protected Income",
+      "authors": [
+        "Taylor Mackay"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s11293-026-09859-1",
+      "canonicalUrl": "https://doi.org/10.1007/s11293-026-09859-1",
+      "publicationDate": "2026-09-18",
+      "retrievalDate": "2026-09-18T12:53:07.801Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-706e39900dfec9d7",
+      "dedupeKey": "doi:10.1080/08870446.2026.2734871",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Feasibility studies and pilot trials in behavioral intervention research",
+      "authors": [
+        "Kenneth E. Freedland"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/08870446.2026.2734871",
+      "canonicalUrl": "https://doi.org/10.1080/08870446.2026.2734871",
+      "publicationDate": "2026-09-18",
+      "retrievalDate": "2026-09-18T12:53:07.801Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-50296f455f613b5c",
+      "dedupeKey": "doi:10.24167/joda.v6i1.16015",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "DIGITAL ARCHITECTURAL STRATEGIES FOR AFFORDABLE AND CLIMATE-RESPONSIVE HOUSING IN SOUTH AFRICA",
+      "authors": [
+        "Cosmas Lloyd",
+        "Amahle Khumalo"
+      ],
+      "publisher": "Soegijapranata Catholic University",
+      "doi": "10.24167/joda.v6i1.16015",
+      "canonicalUrl": "https://doi.org/10.24167/joda.v6i1.16015",
+      "publicationDate": "2026-09-18",
+      "retrievalDate": "2026-09-18T12:53:07.801Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-14334ca88dafe0ca",
+      "dedupeKey": "doi:10.24167/joda.v6i1.16022",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Editorial Paper: From Digital Tools To Contextual Performance: An Editorial Perspective On Parametric Modeling, Environmental Simulation, Affordable Housing, Landscape Design, And Architectural Identity",
+      "authors": [
+        "L.M.F Purwanto"
+      ],
+      "publisher": "Soegijapranata Catholic University",
+      "doi": "10.24167/joda.v6i1.16022",
+      "canonicalUrl": "https://doi.org/10.24167/joda.v6i1.16022",
+      "publicationDate": "2026-09-18",
+      "retrievalDate": "2026-09-18T12:53:07.801Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-779cb4c6dfe3a774",
       "dedupeKey": "doi:10.1007/s10901-026-10345-y",
