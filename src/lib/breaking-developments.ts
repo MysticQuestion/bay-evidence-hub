@@ -22,6 +22,74 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-16-053",
+    rank: 53,
+    status: "WATCH",
+    title: "Appeals court lets HUD resume FY 2026 CoC set-aside while appeal proceeds",
+    summary:
+      "On September 16, the First Circuit stayed the operative effect of a lower-court judgment while HUD appeals. The order lets HUD implement the FY 2026 Continuum of Care notice's $1.3 billion set-aside for transitional-housing and supportive-services-only projects for now; it is not a final merits ruling, a grant award, or evidence of program results.",
+    whyItMatters:
+      "Santa Clara County is a plaintiff, and Bay Area Continuums of Care face a December 1 federal award deadline. The interim order changes the current legal and funding posture without resolving the challenge.",
+    watch:
+      "Merits briefing, any request for further review, HUD implementation guidance, December 1 awards, Bay Area project-level gains or losses, service conditions, housing placements, and retention outcomes.",
+    geography: "United States · Santa Clara County and Bay Area CoCs",
+    sourceClass: "Primary federal appellate order · interim stay pending appeal",
+    publishedAt: "2026-09-16",
+    updatedAt: "2026-09-19T08:37:00-07:00",
+    sourceUrl: "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
+  },
+  {
+    id: "BE-2026-09-15-052",
+    rank: 52,
+    status: "IMPLEMENTATION",
+    title: "Berkeley begins Eighth-and-Harrison closure under disability accommodations",
+    summary:
+      "Berkeley began clearing the first block of the Eighth-and-Harrison encampment on September 15 after notice and reported court-ordered accommodations for residents with documented disabilities. Reporting described roughly 80 residents; available records do not establish permanent-housing placements or final closure outcomes.",
+    whyItMatters:
+      "The operation affects one of Berkeley's largest encampments. A June city health memo also draws an important boundary: two severe human leptospirosis cases occurred in a rat-infested RV about one mile away, not at Harrison, and testing found no evidence of human cases or rat-to-dog transmission at the Harrison site.",
+    watch:
+      "Compliance with disability accommodations, property storage, shelter and housing offers, displacement, sanitation conditions, remaining blocks, court filings, complaints, and durable housing outcomes.",
+    geography: "Berkeley · Alameda County",
+    sourceClass: "Local reporting cross-checked against a City of Berkeley public-health memorandum",
+    publishedAt: "2026-09-15",
+    updatedAt: "2026-09-19T08:37:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/berkeley-encampment-closure-22433480.php",
+  },
+  {
+    id: "BE-2026-09-14-051",
+    rank: 51,
+    status: "IMPLEMENTATION",
+    title: "California adds notice and data-error safeguards to 2027 Medi-Cal work rules",
+    summary:
+      "Chaptered on September 14, AB 2161 updates California's implementation of federally required community-engagement rules for specified Medi-Cal expansion adults. It requires confirmation of conflicting data before adverse action, notices in multiple formats, continued coverage during a 30-day verification period, review of other eligibility pathways, and good cause when a beneficiary attests that a notice was missed.",
+    whyItMatters:
+      "The federal requirement may affect adults with unstable housing, irregular work, or unreliable mail and digital access. The state law adds procedural safeguards but does not repeal the federal rule, appropriate implementation money, or establish how many people will retain or lose coverage.",
+    watch:
+      "Federal approvals, systems readiness, implementation no earlier than January 1, 2027, appropriations, exemptions, notices, administrative errors, appeals, terminations, reinstatements, and housing-status impacts.",
+    geography: "California · direct Bay Area Medi-Cal relevance",
+    sourceClass: "Primary chaptered statute · Chapter 209, Statutes of 2026",
+    publishedAt: "2026-09-14",
+    updatedAt: "2026-09-19T08:37:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2161",
+  },
+  {
+    id: "BE-2026-09-14-050",
+    rank: 50,
+    status: "IMPLEMENTATION",
+    title: "California expands campus-housing protections for students with homelessness or foster-care histories",
+    summary:
+      "AB 2766, chaptered September 14, requires California Community Colleges that maintain student housing to prioritize eligible current and former homeless and foster youth, defer or waive upfront housing payments until financial aid is disbursed, and protect housing applications from cancellation solely for nonpayment before disbursement. CSU requirements continue; UC provisions depend on a Regents resolution.",
+    whyItMatters:
+      "Upfront deposits and academic-break closures can destabilize students without family housing. The statute changes application and payment protections where campus housing exists, but it creates no new beds, makes no appropriation, and does not erase the ultimate housing charge.",
+    watch:
+      "Campus notices and applications, UC Regents action, financial-aid timing, break housing, denials and cancellations, complaints, available bed counts, appropriations, and student housing stability.",
+    geography: "California · Bay Area public colleges and universities",
+    sourceClass: "Primary chaptered statute · Chapter 216, Statutes of 2026",
+    publishedAt: "2026-09-14",
+    updatedAt: "2026-09-19T08:37:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2766",
+  },
+  {
     id: "BE-2026-09-13-049",
     rank: 49,
     status: "WATCH",
