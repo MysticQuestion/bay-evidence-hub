@@ -20,6 +20,7 @@ const existingKeys = new Set(
   queue.candidates.map((item) => item.dedupeKey).filter(Boolean),
 );
 const discovered = [];
+const rejected = { irrelevant: 0, excludedType: 0, futureDated: 0 };
 
 function hash(value) {
   return createHash("sha256").update(value).digest("hex").slice(0, 16);
@@ -44,14 +45,49 @@ function xmlValue(block, tag) {
   return decodeXml(match?.[1] || "");
 }
 
+function normalize(value = "") {
+  return value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+function includesPhrase(text, phrase) {
+  return normalize(text).includes(normalize(phrase));
+}
+
+function isLikelyRelevant(text) {
+  const excluded = (config.titleExclusions || []).some((phrase) =>
+    includesPhrase(text, phrase),
+  );
+  if (excluded) return false;
+
+  const geographyCollision = (config.geographyExclusions || []).some((place) =>
+    includesPhrase(text, place),
+  );
+  const foreignGreaterBayCollision = /guangdong|hong kong|macao|shenzhen|china/i.test(text);
+  if (foreignGreaterBayCollision) return false;
+
+  const localJurisdictionSignal = /san francisco|alameda|contra costa|marin|napa|san mateo|santa clara|solano|sonoma|oakland|berkeley/i.test(text);
+  if (geographyCollision && !localJurisdictionSignal) return false;
+
+  return (config.relevanceTerms || []).some((term) =>
+    includesPhrase(text, term),
+  );
+}
+
+function isFutureDate(dateParts = []) {
+  if (!dateParts.length) return false;
+  const [year, month = 1, day = 1] = dateParts;
+  const candidate = new Date(Date.UTC(year, month - 1, day));
+  const retrievalDayEnd = new Date(`${retrievedAt.slice(0, 10)}T23:59:59Z`);
+  return candidate > retrievalDayEnd;
+}
+
 function inferTags(text) {
-  const haystack = text.toLowerCase();
+  const haystack = normalize(text);
   const geographies = config.geographies.filter((item) =>
-    haystack.includes(item.toLowerCase()),
+    haystack.includes(normalize(item)),
   );
   const topics = config.topics.filter((item) =>
-    item
-      .toLowerCase()
+    normalize(item)
       .split(/\s+/)
       .some((term) => term.length > 5 && haystack.includes(term)),
   );
@@ -94,13 +130,25 @@ async function discoverCrossref() {
       const title = work.title?.[0]?.trim();
       if (!title || !url) continue;
 
-      const tagText = `${title} ${(work.subject || []).join(" ")} ${query}`;
+      const tagText = `${title} ${(work.subject || []).join(" ")}`;
+      if ((config.excludedCrossrefTypes || []).includes(work.type)) {
+        rejected.excludedType += 1;
+        continue;
+      }
+      if (!isLikelyRelevant(tagText)) {
+        rejected.irrelevant += 1;
+        continue;
+      }
       const { geographies, topics } = inferTags(tagText);
       const dateParts =
         work["published-online"]?.["date-parts"]?.[0] ||
         work["published-print"]?.["date-parts"]?.[0] ||
         work.published?.["date-parts"]?.[0] ||
         [];
+      if (isFutureDate(dateParts)) {
+        rejected.futureDated += 1;
+        continue;
+      }
       const publicationDate = dateParts.length
         ? dateParts.map((value) => String(value).padStart(2, "0")).join("-")
         : null;
@@ -176,8 +224,13 @@ async function discoverNewsLeads() {
       const publisherUrl = sourceMatch?.[1] || null;
       if (!title || !discoveryUrl) continue;
 
+      const leadText = `${title} ${publisher || ""}`;
+      if (!isLikelyRelevant(leadText)) {
+        rejected.irrelevant += 1;
+        continue;
+      }
       const dedupeKey = `url:${discoveryUrl}`;
-      const { geographies, topics } = inferTags(`${title} ${query}`);
+      const { geographies, topics } = inferTags(leadText);
 
       addCandidate({
         provisionalId: `BE-CAND-${hash(dedupeKey)}`,
@@ -231,3 +284,6 @@ await writeFile(queuePath, `${JSON.stringify(queue, null, 2)}\n`);
 
 console.log(`Discovery completed at ${retrievedAt}.`);
 console.log(`New candidates: ${discovered.length}. Queue size: ${queue.candidates.length}.`);
+console.log(
+  `Rejected before queue: ${rejected.irrelevant} irrelevant or collision, ${rejected.excludedType} excluded publication type, ${rejected.futureDated} future-dated.`,
+);

@@ -22,6 +22,54 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-16-first-circuit-coc-stay",
+    kind: "Legal development",
+    publishedAt: "2026-09-16",
+    title: "First Circuit permits HUD's FY 2026 CoC set-aside during appeal",
+    publisher: "U.S. Court of Appeals for the First Circuit",
+    geography: "United States · Santa Clara County and Bay Area CoCs",
+    summary:
+      "An interim stay lets HUD proceed for now with a $1.3 billion set-aside in the FY 2026 Continuum of Care notice. The order is not a final merits decision, a grant award, or evidence of program results.",
+    url: "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
+    fallbackImage: "records",
+  },
+  {
+    id: "home-2026-09-15-berkeley-harrison-closure",
+    kind: "News",
+    publishedAt: "2026-09-15",
+    title: "Berkeley begins Eighth-and-Harrison encampment closure",
+    publisher: "San Francisco Chronicle",
+    geography: "Berkeley · Alameda County",
+    summary:
+      "Berkeley began clearing the first block under reported disability accommodations. Available records do not yet establish permanent-housing placements; a city health memo says the two severe human leptospirosis cases occurred about one mile away, not at Harrison.",
+    url: "https://www.sfchronicle.com/bayarea/article/berkeley-encampment-closure-22433480.php",
+    fallbackImage: "city",
+  },
+  {
+    id: "home-2026-09-14-ab2161-medi-cal",
+    kind: "Legal development",
+    publishedAt: "2026-09-14",
+    title: "California adds safeguards to 2027 Medi-Cal work-rule implementation",
+    publisher: "California Legislative Information",
+    geography: "California · Bay Area",
+    summary:
+      "Chaptered AB 2161 requires data confirmation before adverse action, multi-format notices, a 30-day verification period with continued coverage, and review of other eligibility pathways. It does not repeal the federal rule or establish its effects.",
+    url: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2161",
+    fallbackImage: "records",
+  },
+  {
+    id: "home-2026-09-14-ab2766-campus-housing",
+    kind: "Legal development",
+    publishedAt: "2026-09-14",
+    title: "California expands campus-housing protections for homeless and foster youth",
+    publisher: "California Legislative Information",
+    geography: "California · Bay Area public colleges and universities",
+    summary:
+      "Chaptered AB 2766 expands priority, payment-timing, and break-housing protections where campus housing exists. It creates no new beds or appropriation, and UC provisions require Regents action.",
+    url: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2766",
+    fallbackImage: "housing",
+  },
+  {
     id: "home-2026-09-11-hud-coc-incentive-notice",
     kind: "Legal development",
     publishedAt: "2026-09-11",

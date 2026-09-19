@@ -19,6 +19,45 @@ export const Route = createFileRoute("/people")({
 
 const JOURNALISTS = [
   {
+    id: "JRN-SARAH-BRAGER",
+    name: "Sarah Brager",
+    outlet: "San Francisco Chronicle",
+    role: "Staff writer and Hearst Fellow covering breaking news",
+    geographies: ["Berkeley", "East Bay", "Bay Area"],
+    topics: ["Homelessness", "Encampment policy", "Local government"],
+    profile: "https://www.sfchronicle.com/author/sarah-brager/",
+    lastVerified: "September 19, 2026",
+    articles: [
+      {
+        title: "Berkeley begins clearing massive Eighth and Harrison homeless encampment",
+        date: "2026-09-15",
+        url: "https://www.sfchronicle.com/bayarea/article/berkeley-encampment-closure-22433480.php",
+      },
+    ],
+  },
+  {
+    id: "JRN-NATE-RAYMOND",
+    name: "Nate Raymond",
+    outlet: "Reuters",
+    role: "Reporter covering the federal judiciary and litigation",
+    geographies: ["United States", "California"],
+    topics: ["Federal courts", "Homelessness policy", "Administrative law"],
+    profile: "https://www.reuters.com/authors/nate-raymond/",
+    lastVerified: "September 19, 2026",
+    articles: [
+      {
+        title: "Trump administration can proceed with homelessness program overhaul, US court says",
+        date: "2026-09-16",
+        url: "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/",
+      },
+      {
+        title: "US appeals court weighs legality of Trump's dismantling of federal agencies",
+        date: "2026-09-16",
+        url: "https://www.reuters.com/legal/government/us-appeals-court-weighs-legality-trumps-dismantling-federal-agencies-2026-09-16/",
+      },
+    ],
+  },
+  {
     id: "JRN-MARISA-KENDALL",
     name: "Marisa Kendall",
     outlet: "CalMatters",

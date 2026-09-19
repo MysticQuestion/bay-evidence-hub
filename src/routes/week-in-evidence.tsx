@@ -19,6 +19,54 @@ export const Route = createFileRoute("/week-in-evidence")({
 
 const DEVELOPMENTS = [
   {
+    status: "VERIFIED",
+    date: "September 16",
+    geography: "United States · Santa Clara County and Bay Area CoCs",
+    title: "First Circuit changed the operative posture of HUD's FY 2026 CoC set-aside",
+    changed:
+      "A stay pending appeal lets HUD implement a $1.3 billion set-aside for transitional-housing and supportive-services-only projects while the appeal proceeds.",
+    boundary:
+      "The order is interim. It is not a final merits decision, a grant award, an expenditure, or evidence that the funded models improve housing outcomes.",
+    source:
+      "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
+  },
+  {
+    status: "PARTIALLY VERIFIED",
+    date: "September 15",
+    geography: "Berkeley · Alameda County",
+    title: "Berkeley began the Eighth-and-Harrison closure",
+    changed:
+      "Reporting documented work on the first block after notice and under disability accommodations. A city health memo separately shifted its response from geographic zones to conditions-based sanitation, vector-control, and outreach work.",
+    boundary:
+      "Available records do not establish permanent-housing placements. The city memo locates two severe human leptospirosis cases about one mile away and reports no human cases at Harrison.",
+    source:
+      "https://www.sfchronicle.com/bayarea/article/berkeley-encampment-closure-22433480.php",
+  },
+  {
+    status: "VERIFIED",
+    date: "September 14",
+    geography: "California",
+    title: "AB 2161 added safeguards to Medi-Cal work-rule implementation",
+    changed:
+      "The chaptered statute requires data confirmation before adverse action, multi-format notice, continued coverage during a 30-day verification period, review of other eligibility bases, and specified good cause.",
+    boundary:
+      "It does not repeal the federal requirement, appropriate implementation money, or establish who will retain or lose coverage when implementation begins no sooner than January 1, 2027.",
+    source:
+      "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2161",
+  },
+  {
+    status: "VERIFIED",
+    date: "September 14",
+    geography: "California",
+    title: "AB 2766 expanded campus-housing protections",
+    changed:
+      "The chaptered statute expands priority, application, payment-timing, and break-housing protections for eligible students where campus housing exists.",
+    boundary:
+      "It creates no beds or appropriation, does not forgive the ultimate charge, and applies specified UC provisions only if the Regents act.",
+    source:
+      "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2766",
+  },
+  {
     status: "DOCUMENTED CLAIM",
     date: "September 10",
     geography: "San Francisco",
@@ -69,6 +117,20 @@ const DEVELOPMENTS = [
 
 const LITERATURE_WATCH = [
   {
+    status: "VERIFIED",
+    title: "Who Super-Commutes in the Largest Western U.S. Metros?",
+    note:
+      "A September 15 latent-class analysis of 2019 American Community Survey microdata identifies four distinct types of workers with one-way commutes of at least 90 minutes in the Bay Area and Greater Los Angeles. The study is descriptive, predates the pandemic, and does not establish that housing costs caused a commute pattern.",
+    source: "https://doi.org/10.32866/001c.168778",
+  },
+  {
+    status: "PARTIALLY VERIFIED",
+    title: "The Effect of Source of Income Policies on Recipients of Non-Voucher Categories of Protected Income",
+    note:
+      "An accepted article using 2006–2021 ACS PUMA-year event studies reports estimates close to zero for mobility, rent, household size, and crowding among likely affected nonvoucher recipients. The publisher's final methods and tables remain to be reviewed before treating the result as conclusive.",
+    source: "https://doi.org/10.1007/s11293-026-09859-1",
+  },
+  {
     status: "PARTIALLY VERIFIED",
     title: "Homelessness and alcohol-related inpatient diagnoses across intersecting social positions in the United States, 2016–2023",
     note:
@@ -94,7 +156,7 @@ function MonthlyEvidenceDigestPage() {
       <PageHeader
         eyebrow="September 2026 · Month-to-date register"
         title="Monthly Evidence Digest"
-        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 13, not the final September issue."
+        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 19, not the final September issue."
       />
       <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
         <section aria-labelledby="development-register">
