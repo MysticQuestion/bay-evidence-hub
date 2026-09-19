@@ -27,6 +27,62 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-16-056",
+    publishedAt: "2026-09-16",
+    title: "Order granting HUD's motion for a stay pending appeal in FY 2026 Continuum of Care litigation",
+    publisher: "U.S. Court of Appeals for the First Circuit",
+    geography: "United States · Santa Clara County and Bay Area CoCs",
+    county: "Regional",
+    topic: "Continuum of Care · Federal funding · Litigation · Homelessness policy",
+    articleType: "analysis",
+    sourceUrl: "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary interim order in Nos. 26-1922 and 26-1923. It stays the operative effect of the district court judgment while appeal proceeds and lets HUD implement the $1.3 billion set-aside for now. It is not a final merits ruling, grant award, expenditure, or program evaluation.",
+  },
+  {
+    id: "NA-2026-09-15-055",
+    publishedAt: "2026-09-15",
+    title: "Berkeley begins clearing massive Eighth and Harrison homeless encampment",
+    publisher: "San Francisco Chronicle",
+    geography: "Berkeley · Alameda County",
+    county: "Alameda",
+    topic: "Encampment closure · Disability accommodations · Public health · Housing outcomes",
+    articleType: "reporting",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/berkeley-encampment-closure-22433480.php",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Reporting documents the first day of closure and court-ordered disability accommodations. It does not establish permanent-housing placements. Berkeley's June 10 public-health memo says two severe human leptospirosis cases occurred in a rat-infested RV about one mile away, not at Harrison, and reports no evidence of human cases or rat-to-dog transmission at Harrison.",
+  },
+  {
+    id: "NA-2026-09-14-054",
+    publishedAt: "2026-09-14",
+    title: "AB 2161: Health care coverage",
+    publisher: "California Legislative Information",
+    geography: "California · direct Bay Area Medi-Cal relevance",
+    county: "California",
+    topic: "Medi-Cal · Coverage safeguards · Community-engagement rules · Housing instability",
+    articleType: "analysis",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2161",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary chaptered statute, Chapter 209. The law adds data-confirmation, notice, verification-period, good-cause, and alternative-eligibility safeguards for implementation of a federal rule no sooner than January 1, 2027. It does not repeal the federal requirement, appropriate implementation money, or establish enrollment outcomes.",
+  },
+  {
+    id: "NA-2026-09-14-053",
+    publishedAt: "2026-09-14",
+    title: "AB 2766: Postsecondary education: students experiencing homelessness",
+    publisher: "California Legislative Information",
+    geography: "California · Bay Area public colleges and universities",
+    county: "California",
+    topic: "Student homelessness · Campus housing · Foster youth · Financial aid",
+    articleType: "analysis",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2766",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary chaptered statute, Chapter 216. It changes priority, application, payment-timing, and break-housing protections where campus housing exists. It creates no new beds, makes no appropriation, and applies specified UC provisions only if the Regents adopt a resolution.",
+  },
+  {
     id: "NA-2026-09-11-052",
     publishedAt: "2026-09-11",
     title: "Continuum of Care Program: Request for Information on Incentives and Competitive Bonuses",
