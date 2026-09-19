@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-13T08:10:00-07:00",
+  "generated_through": "2026-09-19T08:37:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,157 @@
   "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-US-1C-2026-09-16-COC-STAY",
+        "headline": "First Circuit stays lower-court judgment and permits HUD to implement FY 2026 CoC set-aside during appeal",
+        "date": "2026-09-16",
+        "geography": [
+          "United States",
+          "Santa Clara County",
+          "Bay Area Continuums of Care"
+        ],
+        "what_changed": "The operative posture changed from a district-court judgment blocking specified set-asides to an appellate stay that lets HUD implement a $1.3 billion set-aside while the appeal proceeds.",
+        "authority": "U.S. Court of Appeals for the First Circuit",
+        "operative_stage": "INTERIM_STAY_PENDING_APPEAL",
+        "status": "VERIFIED",
+        "why_it_matters": "Santa Clara County is a plaintiff and Bay Area Continuums of Care face a December 1 award deadline; the order can change which local project models remain competitive without finally deciding the merits.",
+        "unresolved": [
+          "Merits disposition and any further review",
+          "HUD implementation instructions",
+          "Project-level Bay Area award changes",
+          "Housing placement and retention outcomes"
+        ],
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
+          "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/"
+        ],
+        "relationships": [
+          {
+            "type": "litigates",
+            "target": "JUD-US-1C-2026-09-16-COC-STAY"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-US-HUD-2026-COC-SET-ASIDE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
+          }
+        ]
+      },
+      {
+        "id": "DEV-BERKELEY-2026-09-15-EIGHTH-HARRISON",
+        "headline": "Berkeley begins first block of Eighth-and-Harrison encampment closure",
+        "date": "2026-09-15",
+        "geography": [
+          "Berkeley",
+          "Alameda County"
+        ],
+        "what_changed": "The city moved from notice, litigation and pre-closure planning to physical clearance of the first block under reported disability accommodations.",
+        "authority": "City of Berkeley, with accommodations described in court-related reporting",
+        "operative_stage": "IMPLEMENTATION_IN_PROGRESS",
+        "status": "PARTIALLY_VERIFIED",
+        "why_it_matters": "The closure affects one of Berkeley's largest encampments, but removal from a block is not evidence of shelter acceptance, permanent placement or housing retention.",
+        "unresolved": [
+          "Controlling court order and accommodation compliance",
+          "Offers, acceptances and permanent placements",
+          "Property storage and displacement",
+          "Completion date and post-closure conditions"
+        ],
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://www.sfchronicle.com/bayarea/article/berkeley-encampment-closure-22433480.php",
+          "https://berkeleyca.gov/sites/default/files/2026-06/2026-06-10%20Public%20Health%20Update%20Addressing%20Leptospirosis%20at%20Harrison%20Street%20Encampments%20and%20Clinical%20Guidance%20for%20City%20of%20Berkeley%20Medical%20Providers.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-BERKELEY-2026-HARRISON-CLOSURE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-BERKELEY-CITY"
+          }
+        ]
+      },
+      {
+        "id": "DEV-CA-2026-09-14-AB2161",
+        "headline": "California chapters AB 2161 with procedural safeguards for Medi-Cal community-engagement implementation",
+        "date": "2026-09-14",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "what_changed": "A chaptered statute now requires confirmation of conflicting data before adverse action, multi-format notice, continued coverage during a 30-day verification period, review of all other eligibility bases and specified good cause.",
+        "authority": "California Legislature and Governor",
+        "operative_stage": "CHAPTERED_IMPLEMENTATION_NO_EARLIER_THAN_2027_01_01",
+        "status": "VERIFIED",
+        "why_it_matters": "People with unstable work, housing or communications may face elevated administrative risk under the federal requirement; the state safeguards may reduce erroneous loss but their performance is untested.",
+        "unresolved": [
+          "Federal approvals and systems readiness",
+          "Appropriation and operational guidance",
+          "Exemption and good-cause use",
+          "Terminations, appeals, reinstatements and housing-status effects"
+        ],
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2161"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-CA-AB2161-MEDI-CAL-SAFEGUARDS"
+          },
+          {
+            "type": "affects",
+            "target": "PROG-CA-MEDI-CAL-COMMUNITY-ENGAGEMENT"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-DHCS"
+          }
+        ]
+      },
+      {
+        "id": "DEV-CA-2026-09-14-AB2766",
+        "headline": "California chapters AB 2766 expanding campus-housing protections for eligible homeless and foster youth",
+        "date": "2026-09-14",
+        "geography": [
+          "California",
+          "Bay Area public colleges and universities"
+        ],
+        "what_changed": "A chaptered statute expands priority, application, payment-timing and academic-break protections at institutions that maintain student housing.",
+        "authority": "California Legislature and Governor",
+        "operative_stage": "CHAPTERED_CAMPUS_IMPLEMENTATION_PENDING",
+        "status": "VERIFIED",
+        "why_it_matters": "Upfront payments and break closures can destabilize students without family housing, though the law neither creates beds nor guarantees a placement.",
+        "unresolved": [
+          "Campus implementation instructions",
+          "UC Regents resolution",
+          "Bed capacity and waitlists",
+          "Denials, cancellations, complaints and housing stability"
+        ],
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2766"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-CA-AB2766-STUDENT-HOUSING"
+          },
+          {
+            "type": "affects",
+            "target": "PROG-CA-STUDENT-HOUSING-PRIORITY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-PUBLIC-HIGHER-ED"
+          }
+        ]
+      },
       {
         "id": "DEV-SF-2026-09-10-RENT-PACKAGE",
         "headline": "San Francisco announces six proposed tenant-protection ordinances and more than $30 million in planned investments",
@@ -180,6 +331,64 @@
     ],
     "laws_policies_initiatives": [
       {
+        "id": "POL-CA-AB2161-MEDI-CAL-SAFEGUARDS",
+        "name": "AB 2161 Medi-Cal community-engagement implementation safeguards",
+        "jurisdiction": "California",
+        "legal_status": "Chapter 209, Statutes of 2026; implementation no sooner than January 1, 2027 and dependent on federal approvals, systems and specified funding conditions",
+        "components": [
+          "Confirm conflicting data before adverse action",
+          "Provide notices in multiple formats",
+          "Continue coverage during a 30-day verification period",
+          "Assess every other eligibility basis before termination",
+          "Accept specified missed-notice self-attestation as good cause"
+        ],
+        "authority_boundary": "The statute implements procedural safeguards around a federal requirement; it does not repeal that requirement or itself appropriate implementation funds.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2161"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-14-AB2161"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-MEDI-CAL-COMMUNITY-ENGAGEMENT"
+          }
+        ]
+      },
+      {
+        "id": "POL-CA-AB2766-STUDENT-HOUSING",
+        "name": "AB 2766 postsecondary housing protections for homeless and foster youth",
+        "jurisdiction": "California",
+        "legal_status": "Chapter 216, Statutes of 2026; specified UC duties are contingent on a Regents resolution",
+        "components": [
+          "Priority for eligible students where campus housing exists",
+          "Application identification of eligibility",
+          "Deferral or waiver of upfront payments until aid disbursement",
+          "No cancellation solely for pre-disbursement nonpayment",
+          "Priority for available year-round housing without added break charges"
+        ],
+        "authority_boundary": "The statute does not create housing beds, appropriate construction or operating funds, or forgive the ultimate housing charge.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2766"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-14-AB2766"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-STUDENT-HOUSING-PRIORITY"
+          }
+        ]
+      },
+      {
         "id": "POL-SF-2026-09-10-RENT-PACKAGE",
         "name": "San Francisco rent-emergency tenant package",
         "jurisdiction": "San Francisco",
@@ -241,6 +450,29 @@
     ],
     "funding_contracts": [
       {
+        "id": "FUND-US-HUD-2026-COC-SET-ASIDE",
+        "name": "FY 2026 Continuum of Care transitional-housing and supportive-services-only set-aside",
+        "amount_usd": 1300000000,
+        "stage": "SET_ASIDE_IN_FUNDING_NOTICE_INTERIM_LITIGATION",
+        "authorized_vs_spent": "The appellate stay permits implementation while appeal proceeds. It is not a project award, obligation, expenditure or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
+          "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "JUD-US-1C-2026-09-16-COC-STAY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
+          }
+        ]
+      },
+      {
         "id": "FUND-SF-2026-09-10-TENANT-PACKAGE",
         "name": "San Francisco tenant-protection package funding",
         "amounts": [
@@ -294,6 +526,37 @@
     ],
     "litigation_judicial": [
       {
+        "id": "JUD-US-1C-2026-09-16-COC-STAY",
+        "case_names": [
+          "Washington State Coalition Against Domestic Violence v. U.S. Department of Housing and Urban Development, No. 26-1922",
+          "National Alliance to End Homelessness v. U.S. Department of Housing and Urban Development, No. 26-1923"
+        ],
+        "court": "U.S. Court of Appeals for the First Circuit",
+        "decision_date": "2026-09-16",
+        "holding_or_stage": "The panel granted HUD a stay pending appeal, permitting implementation of the challenged FY 2026 CoC set-aside for now. It concluded HUD was likely to succeed on the narrow notice-and-comment question and cited the December 1 award deadline.",
+        "authority_boundary": "Interim stay only; no final merits judgment, grant award or program-effect finding.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
+          "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/"
+        ],
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "JUD-US-DRI-2026-08-07-COC-NOFO-ORDERS"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-US-HUD-2026-COC-SET-ASIDE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
+          }
+        ]
+      },
+      {
         "id": "JUD-US-DRI-2026-08-07-COC-NOFO-ORDERS",
         "case_names": [
           "Washington State Coalition Against Domestic Violence v. U.S. Department of Housing and Urban Development, No. 1:26-cv-00436",
@@ -303,9 +566,10 @@
         "decision_date": "2026-08-07",
         "holding_or_stage": "HUD's Federal Register notice states that the court held the agency could not implement specified FY 2026 CoC and YHDP transitional-housing and supportive-services-only set-asides without notice and comment. The controlling orders require separate review.",
         "status": "DOCUMENTED_CLAIM",
-        "last_verified": "2026-09-13",
+        "last_verified": "2026-09-19",
         "source_urls": [
-          "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm"
+          "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm",
+          "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf"
         ],
         "relationships": [
           {
@@ -316,10 +580,61 @@
             "type": "associated_with",
             "target": "POL-US-HUD-2026-COC-INCENTIVE-NOTICE"
           }
-        ]
+        ],
+        "current_effect": "The First Circuit stayed the operative effect of the district-court judgment on September 16, 2026 while the appeal proceeds."
       }
     ],
     "research_literature": [
+      {
+        "id": "RES-BAY-2026-SUPERCOMMUTE-LCA",
+        "title": "Who Super-Commutes in the Largest Western U.S. Metros? A Latent Class Analysis of the San Francisco Bay Area and Greater Los Angeles",
+        "publication_date": "2026-09-15",
+        "provenance": "External peer-reviewed open research article",
+        "design": "Latent-class analysis of 2019 American Community Survey Public Use Microdata; super-commute defined as at least 90 minutes one way",
+        "sample": "5,573 unweighted super-commuters: 1,765 Bay Area and 3,808 Greater Los Angeles",
+        "geography": [
+          "San Francisco Bay Area",
+          "Greater Los Angeles"
+        ],
+        "evidence_stage": "Published article and methods reviewed",
+        "status": "VERIFIED",
+        "limitations": [
+          "Descriptive, not causal",
+          "2019 pre-pandemic data",
+          "PUMA geography cannot resolve every local jurisdiction",
+          "Housing costs are not established as the cause of commute class membership"
+        ],
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://findingspress.org/article/168778-who-super-commutes-in-the-largest-western-us-metros-a-latent-class-analysis-of-the-san-francisco-bay-area-and-greater-los-angeles",
+          "https://doi.org/10.32866/001c.168778"
+        ],
+        "relationships": []
+      },
+      {
+        "id": "RES-US-2026-SOURCE-INCOME-NONVOUCHER",
+        "title": "The Effect of Source of Income Policies on Recipients of Non-Voucher Categories of Protected Income",
+        "publication_date": "2026-09-18",
+        "provenance": "External accepted journal article; author summary accessible, final publisher methods pending review",
+        "design": "2006–2021 ACS PUMA-year event-study analysis, according to the author record",
+        "geography": [
+          "United States"
+        ],
+        "evidence_stage": "Canonical DOI and author summary verified; final article tables not reviewed",
+        "status": "PARTIALLY_VERIFIED",
+        "limitations": [
+          "Intent-to-treat estimates do not establish individual exposure or compliance",
+          "Likely affected nonvoucher groups are constructed from survey data",
+          "Final publisher methods, robustness checks and jurisdiction coding remain to be reviewed",
+          "No Bay Area estimate was verified"
+        ],
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://doi.org/10.1007/s11293-026-09859-1",
+          "https://tmackay.io/research/"
+        ],
+        "relationships": []
+      },
       {
         "id": "RES-EXT-2026-FRONTIERS-HOUSING-HEALTH-1770952",
         "title": "Housing and health inequalities: why is housing on the periphery of health and welfare policy?",
@@ -425,6 +740,80 @@
     "data_releases_metrics": [],
     "programs_interventions": [
       {
+        "id": "PROG-BERKELEY-2026-HARRISON-CLOSURE",
+        "name": "Berkeley Eighth-and-Harrison closure and conditions-based public-health response",
+        "geography": [
+          "Berkeley",
+          "Alameda County"
+        ],
+        "population": "Residents of the Eighth-and-Harrison encampment; reporting estimated approximately 80 people before closure",
+        "implementation_status": "First block closure began September 15; disability accommodations and final housing outcomes remain to be documented",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://www.sfchronicle.com/bayarea/article/berkeley-encampment-closure-22433480.php",
+          "https://berkeleyca.gov/sites/default/files/2026-06/2026-06-10%20Public%20Health%20Update%20Addressing%20Leptospirosis%20at%20Harrison%20Street%20Encampments%20and%20Clinical%20Guidance%20for%20City%20of%20Berkeley%20Medical%20Providers.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BERKELEY-2026-09-15-EIGHTH-HARRISON"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-BERKELEY-CITY"
+          }
+        ]
+      },
+      {
+        "id": "PROG-CA-MEDI-CAL-COMMUNITY-ENGAGEMENT",
+        "name": "California implementation of federal Medicaid community-engagement requirements",
+        "geography": [
+          "California"
+        ],
+        "population": "Specified Medicaid expansion adults ages 19–64, subject to federal and state eligibility rules and exemptions",
+        "implementation_status": "Statutory safeguards chaptered; implementation no sooner than January 1, 2027 and contingent on approvals and systems",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2161"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "POL-CA-AB2161-MEDI-CAL-SAFEGUARDS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-DHCS"
+          }
+        ]
+      },
+      {
+        "id": "PROG-CA-STUDENT-HOUSING-PRIORITY",
+        "name": "California campus-housing priority and payment protections for eligible homeless and foster youth",
+        "geography": [
+          "California"
+        ],
+        "population": "Eligible current and former homeless and foster youth under statutory definitions",
+        "implementation_status": "Chaptered; campus implementation pending; specified UC provisions contingent on Regents action",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2766"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "POL-CA-AB2766-STUDENT-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-PUBLIC-HIGHER-ED"
+          }
+        ]
+      },
+      {
         "id": "PROG-SF-2026-EHV-BRIDGE",
         "name": "San Francisco Emergency Housing Voucher transition support",
         "geography": [
@@ -488,6 +877,86 @@
       }
     ],
     "claims_verification": [
+      {
+        "id": "CLM-US-HUD-2026-COC-STAY-INTERIM",
+        "claim": "The September 16 order finally validated HUD's FY 2026 CoC overhaul.",
+        "assessment": "The First Circuit granted an interim stay pending appeal and assessed likelihood of success on a narrow procedural question. The merits remain unresolved and no award or program outcome follows from the order alone.",
+        "status": "DISPUTED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "JUD-US-1C-2026-09-16-COC-STAY"
+          }
+        ]
+      },
+      {
+        "id": "CLM-BERKELEY-2026-LEPTOSPIROSIS-LOCATION",
+        "claim": "The severe human leptospirosis cases occurred at the Eighth-and-Harrison encampment.",
+        "assessment": "Berkeley's June 10 memorandum states that the two severe human cases occurred in a rat-infested RV about one mile away. It reports no human cases at Harrison and no evidence of rat-to-dog transmission there.",
+        "status": "DISPUTED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://berkeleyca.gov/sites/default/files/2026-06/2026-06-10%20Public%20Health%20Update%20Addressing%20Leptospirosis%20at%20Harrison%20Street%20Encampments%20and%20Clinical%20Guidance%20for%20City%20of%20Berkeley%20Medical%20Providers.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-BERKELEY-2026-09-15-EIGHTH-HARRISON"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-AB2161-OUTCOME",
+        "claim": "AB 2161 prevents Medi-Cal coverage losses under the federal community-engagement rule.",
+        "assessment": "The statute creates procedural safeguards. No implementation data yet establish whether they prevent erroneous or total coverage losses.",
+        "status": "UNVERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2161"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "POL-CA-AB2161-MEDI-CAL-SAFEGUARDS"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-AB2766-CAPACITY",
+        "claim": "AB 2766 creates new campus-housing capacity for students experiencing homelessness.",
+        "assessment": "The statute changes priority and payment protections where housing exists; it does not create beds or appropriate construction funding.",
+        "status": "DISPUTED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2766"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "POL-CA-AB2766-STUDENT-HOUSING"
+          }
+        ]
+      },
+      {
+        "id": "CLM-BAY-2026-SUPERCOMMUTE-CAUSE",
+        "claim": "Bay Area housing costs caused the super-commute patterns reported in the September study.",
+        "assessment": "The latent-class analysis describes types of super-commuters in 2019 data. It does not identify housing costs as a causal mechanism.",
+        "status": "UNVERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://doi.org/10.32866/001c.168778"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "RES-BAY-2026-SUPERCOMMUTE-LCA"
+          }
+        ]
+      },
       {
         "id": "CLM-SF-2026-RENT-PACKAGE-STAGE",
         "claim": "The September 10 announcement enacted immediate tenant protections.",
@@ -562,6 +1031,85 @@
       }
     ],
     "organizations_agencies": [
+      {
+        "id": "ORG-US-FIRST-CIRCUIT",
+        "name": "U.S. Court of Appeals for the First Circuit",
+        "type": "Federal appellate court",
+        "geography": [
+          "United States"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://www.ca1.uscourts.gov/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "JUD-US-1C-2026-09-16-COC-STAY"
+          }
+        ]
+      },
+      {
+        "id": "ORG-BERKELEY-CITY",
+        "name": "City of Berkeley",
+        "type": "Local government",
+        "geography": [
+          "Berkeley",
+          "Alameda County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://berkeleyca.gov/"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-BERKELEY-2026-HARRISON-CLOSURE"
+          }
+        ]
+      },
+      {
+        "id": "ORG-CA-DHCS",
+        "name": "California Department of Health Care Services",
+        "type": "State agency",
+        "geography": [
+          "California"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://www.dhcs.ca.gov/"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-CA-MEDI-CAL-COMMUNITY-ENGAGEMENT"
+          }
+        ]
+      },
+      {
+        "id": "ORG-CA-PUBLIC-HIGHER-ED",
+        "name": "California public higher-education systems",
+        "type": "Public education systems",
+        "geography": [
+          "California"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://www.cccco.edu/",
+          "https://www.calstate.edu/",
+          "https://www.universityofcalifornia.edu/"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-CA-STUDENT-HOUSING-PRIORITY"
+          }
+        ]
+      },
       {
         "id": "ORG-SF-MAYOR",
         "name": "Office of the Mayor, City and County of San Francisco",
@@ -663,6 +1211,80 @@
       }
     ],
     "journalists_contributors": [
+      {
+        "id": "JRN-SARAH-BRAGER",
+        "name": "Sarah Brager",
+        "outlet": "San Francisco Chronicle",
+        "public_role": "Staff writer and Hearst Fellow covering breaking news",
+        "geography": [
+          "Berkeley",
+          "East Bay",
+          "Bay Area"
+        ],
+        "topics": [
+          "Homelessness",
+          "Encampment policy",
+          "Local government"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Berkeley begins clearing massive Eighth and Harrison homeless encampment",
+            "published_at": "2026-09-15",
+            "url": "https://www.sfchronicle.com/bayarea/article/berkeley-encampment-closure-22433480.php"
+          }
+        ],
+        "public_profile_url": "https://www.sfchronicle.com/author/sarah-brager/",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://www.sfchronicle.com/author/sarah-brager/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-BERKELEY-2026-09-15-EIGHTH-HARRISON"
+          }
+        ]
+      },
+      {
+        "id": "JRN-NATE-RAYMOND",
+        "name": "Nate Raymond",
+        "outlet": "Reuters",
+        "public_role": "Reporter covering the federal judiciary and litigation",
+        "geography": [
+          "United States",
+          "California"
+        ],
+        "topics": [
+          "Federal courts",
+          "Administrative law",
+          "Homelessness policy"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Trump administration can proceed with homelessness program overhaul, US court says",
+            "published_at": "2026-09-16",
+            "url": "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/"
+          },
+          {
+            "title": "US appeals court weighs legality of Trump's dismantling of federal agencies",
+            "published_at": "2026-09-16",
+            "url": "https://www.reuters.com/legal/government/us-appeals-court-weighs-legality-trumps-dismantling-federal-agencies-2026-09-16/"
+          }
+        ],
+        "public_profile_url": "https://www.reuters.com/authors/nate-raymond/",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://www.reuters.com/authors/nate-raymond/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-US-1C-2026-09-16-COC-STAY"
+          }
+        ]
+      },
       {
         "id": "JRN-UWA-EDE-OSIFO",
         "name": "Uwa Ede-Osifo",
@@ -895,8 +1517,8 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 13. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
-        "last_verified": "2026-09-13",
+        "completeness_note": "Public month-to-date evidence register updated through September 19. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "last_verified": "2026-09-19",
         "source_urls": [],
         "relationships": [
           {
@@ -922,11 +1544,69 @@
           {
             "type": "associated_with",
             "target": "RES-US-2026-IJOH-HOMELESS-COURTS"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-US-1C-2026-09-16-COC-STAY"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-BERKELEY-2026-09-15-EIGHTH-HARRISON"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-14-AB2161"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-14-AB2766"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-BAY-2026-SUPERCOMMUTE-LCA"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-US-2026-SOURCE-INCOME-NONVOUCHER"
           }
         ]
       }
     ],
     "corrections_supersessions": [
+      {
+        "id": "CORR-US-2026-09-16-COC-OPERATIVE-POSTURE",
+        "subject": "FY 2026 Continuum of Care set-aside litigation",
+        "correction_publication_date": "2026-09-16",
+        "action": "Update references that describe the district-court block as currently operative. The First Circuit stayed the judgment while appeal proceeds; this is not a final merits resolution.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "JUD-US-DRI-2026-08-07-COC-NOFO-ORDERS"
+          }
+        ]
+      },
+      {
+        "id": "CORR-BERKELEY-2026-HARRISON-LEPTOSPIROSIS",
+        "subject": "Location of severe human leptospirosis cases discussed in Berkeley's Harrison Street response",
+        "correction_publication_date": "2026-09-19",
+        "action": "Do not attribute the two severe human cases to the Eighth-and-Harrison encampment. The city memorandum locates them in a rat-infested RV about one mile away and reports no human cases at Harrison.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-19",
+        "source_urls": [
+          "https://berkeleyca.gov/sites/default/files/2026-06/2026-06-10%20Public%20Health%20Update%20Addressing%20Leptospirosis%20at%20Harrison%20Street%20Encampments%20and%20Clinical%20Guidance%20for%20City%20of%20Berkeley%20Medical%20Providers.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "CLM-BERKELEY-2026-LEPTOSPIROSIS-LOCATION"
+          }
+        ]
+      },
       {
         "id": "CORR-EXT-2026-FRONTIERS-1981580",
         "subject": "Housing and health inequalities: why is housing on the periphery of health and welfare policy?",
