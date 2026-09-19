@@ -1,7 +1,137 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-18T12:53:07.801Z",
+  "updatedAt": "2026-09-19T12:48:57.474Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-9d68f68505cf180f",
+      "dedupeKey": "doi:10.4337/9781035362066.00147",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Responses to transit homelessness",
+      "authors": [
+        "Anastasia Loukaitou-Sideris",
+        "Jacob L. Wasserman"
+      ],
+      "publisher": "Edward Elgar Publishing",
+      "doi": "10.4337/9781035362066.00147",
+      "canonicalUrl": "https://doi.org/10.4337/9781035362066.00147",
+      "publicationDate": "2026-09-22",
+      "retrievalDate": "2026-09-19T12:48:57.474Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-57e3f31a7ef73ab5",
+      "dedupeKey": "doi:10.4337/9781035362066.00059",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Homelessness in transit settings",
+      "authors": [
+        "Jacob L. Wasserman",
+        "Anastasia Loukaitou-Sideris"
+      ],
+      "publisher": "Edward Elgar Publishing",
+      "doi": "10.4337/9781035362066.00059",
+      "canonicalUrl": "https://doi.org/10.4337/9781035362066.00059",
+      "publicationDate": "2026-09-22",
+      "retrievalDate": "2026-09-19T12:48:57.474Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "coordinated entry",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-fe1f8a6aa7c66aff",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSUNnTzlzcGNRQzE0Q0FJaUZiWW9zQVNsVVcyTThKRGVYSWdiU0JPNElLc0RvN0ZaN3NhRWJRYk9tUmN4emh5c2tsMThzVEY5b21DeEMyLWlmeXhBZVJFM0dqdEZENnBBc09pUUV5N1dZNHVLdC12SWFNbFlCYUlEVW82OFZVTVlWdFR1Wk5GVVM5V2s2U3ZzSS1wV19VOTVjNlNIOURJa3huRFlsQmZLTDRUcEQ2Tk5WX3BVMkZ6amw5OF9tTjFSQTZvemhDZmQ1RzR0SHVEektyeDlEUFFtOFZPZ2pjcmFDY2c5X1NNbjZuLTg?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "San Mateo County housing shelter displacement",
+      "title": "Nepal holds a day of mourning after floods kill at least 1,300 people - San Mateo Daily Journal",
+      "authors": [],
+      "publisher": "San Mateo Daily Journal",
+      "publisherUrl": "https://www.smdailyjournal.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSUNnTzlzcGNRQzE0Q0FJaUZiWW9zQVNsVVcyTThKRGVYSWdiU0JPNElLc0RvN0ZaN3NhRWJRYk9tUmN4emh5c2tsMThzVEY5b21DeEMyLWlmeXhBZVJFM0dqdEZENnBBc09pUUV5N1dZNHVLdC12SWFNbFlCYUlEVW82OFZVTVlWdFR1Wk5GVVM5V2s2U3ZzSS1wV19VOTVjNlNIOURJa3huRFlsQmZLTDRUcEQ2Tk5WX3BVMkZ6amw5OF9tTjFSQTZvemhDZmQ1RzR0SHVEektyeDlEUFFtOFZPZ2pjcmFDY2c5X1NNbjZuLTg?oc=5",
+      "publicationDate": "2026-09-19T00:30:00.000Z",
+      "retrievalDate": "2026-09-19T12:48:57.474Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Mateo County"
+      ],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-b366126b5369e4ff",
       "dedupeKey": "doi:10.1111/1468-2427.70139",
