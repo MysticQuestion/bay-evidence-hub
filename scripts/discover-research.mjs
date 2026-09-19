@@ -62,8 +62,11 @@ function isLikelyRelevant(text) {
   const geographyCollision = (config.geographyExclusions || []).some((place) =>
     includesPhrase(text, place),
   );
-  const bayAreaSignal = /san francisco|bay area|alameda|contra costa|marin|napa|san mateo|santa clara|solano|sonoma|oakland|berkeley/i.test(text);
-  if (geographyCollision && !bayAreaSignal) return false;
+  const foreignGreaterBayCollision = /guangdong|hong kong|macao|shenzhen|china/i.test(text);
+  if (foreignGreaterBayCollision) return false;
+
+  const localJurisdictionSignal = /san francisco|alameda|contra costa|marin|napa|san mateo|santa clara|solano|sonoma|oakland|berkeley/i.test(text);
+  if (geographyCollision && !localJurisdictionSignal) return false;
 
   return (config.relevanceTerms || []).some((term) =>
     includesPhrase(text, term),
