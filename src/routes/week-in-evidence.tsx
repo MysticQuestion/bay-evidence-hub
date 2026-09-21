@@ -31,6 +31,18 @@ const DEVELOPMENTS = [
       "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
   },
   {
+    status: "VERIFIED",
+    date: "September 15",
+    geography: "Oakland · Alameda County",
+    title: "Oakland accepted and appropriated $1 million for a work-and-housing pilot",
+    changed:
+      "Resolution 91319 C.M.S. funds setup of an approximately 20-person pilot pairing paid part-time work with interim housing and services, and authorizes acceptance of up to $2 million in later outside funding.",
+    boundary:
+      "The additional authority is not an award. The estimated $2.50 million budget is not fully financed, and final design, provider selection, enrollment, expenditure, employment, and permanent-housing outcomes remain pending.",
+    source:
+      "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search=",
+  },
+  {
     status: "PARTIALLY VERIFIED",
     date: "September 15",
     geography: "Berkeley · Alameda County",
@@ -117,6 +129,13 @@ const DEVELOPMENTS = [
 
 const LITERATURE_WATCH = [
   {
+    status: "VERIFIED ASSOCIATION",
+    title: "Examining the Relation Between Intimate Partner Violence and Housing Instability by Gender",
+    note:
+      "A September 21 cross-sectional analysis of 163,284 adult electronic health records found that each measured form of intimate-partner violence was associated with recorded homelessness. The design cannot establish temporal order or causation, the single-system sample limits generalization, model sensitivity was poor for some outcomes, and no Bay Area estimate was reported.",
+    source: "https://doi.org/10.1007/s10896-026-01162-6",
+  },
+  {
     status: "VERIFIED",
     title: "Who Super-Commutes in the Largest Western U.S. Metros?",
     note:
@@ -156,7 +175,7 @@ function MonthlyEvidenceDigestPage() {
       <PageHeader
         eyebrow="September 2026 · Month-to-date register"
         title="Monthly Evidence Digest"
-        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 19, not the final September issue."
+        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 21, not the final September issue."
       />
       <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
         <section aria-labelledby="development-register">
