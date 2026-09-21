@@ -41,6 +41,20 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
       "Primary interim order in Nos. 26-1922 and 26-1923. It stays the operative effect of the district court judgment while appeal proceeds and lets HUD implement the $1.3 billion set-aside for now. It is not a final merits ruling, grant award, expenditure, or program evaluation.",
   },
   {
+    id: "NA-2026-09-15-057",
+    publishedAt: "2026-09-15",
+    title: "$1M Grant for Workforce Development and Interim Housing Pilot Project",
+    publisher: "City of Oakland",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Workforce development · Interim housing · Philanthropic grant · Program design",
+    articleType: "analysis",
+    sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search=",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary adopted resolution and staff report. Resolution 91319 C.M.S. accepts and appropriates up to $1 million for an approximately 20-person pilot and authorizes acceptance of up to $2 million more. The additional authority is not an award. The estimated $2.50 million budget is not fully financed, and final design, partner awards, enrollment, expenditure, employment, and housing outcomes remain pending.",
+  },
+  {
     id: "NA-2026-09-15-055",
     publishedAt: "2026-09-15",
     title: "Berkeley begins clearing massive Eighth and Harrison homeless encampment",
