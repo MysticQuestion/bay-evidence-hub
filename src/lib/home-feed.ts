@@ -34,6 +34,18 @@ export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
     fallbackImage: "records",
   },
   {
+    id: "home-2026-09-15-oakland-work-housing-pilot",
+    kind: "News",
+    publishedAt: "2026-09-15",
+    title: "Oakland funds setup of a work-and-interim-housing pilot",
+    publisher: "City of Oakland",
+    geography: "Oakland · Alameda County",
+    summary:
+      "Resolution 91319 accepts and appropriates a $1 million no-match grant for an approximately 20-person pilot. The estimated $2.50 million budget is not fully financed, and final design, provider awards, enrollment, and housing outcomes remain pending.",
+    url: "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search=",
+    fallbackImage: "civic",
+  },
+  {
     id: "home-2026-09-15-berkeley-harrison-closure",
     kind: "News",
     publishedAt: "2026-09-15",
