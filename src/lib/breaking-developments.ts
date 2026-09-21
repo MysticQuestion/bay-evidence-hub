@@ -22,6 +22,23 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-15-054",
+    rank: 54,
+    status: "IMPLEMENTATION",
+    title: "Oakland appropriates $1 million for work-and-interim-housing pilot",
+    summary:
+      "Resolution 91319 C.M.S. accepts and appropriates a no-match grant of up to $1 million for an approximately 20-person pilot running October 2026 through September 2028. The proposed model pairs paid part-time work with interim housing, case management, job training, and housing navigation. The council also authorized acceptance of up to $2 million in later private or philanthropic funding; that additional money is not yet an award.",
+    whyItMatters:
+      "Oakland is moving a combined employment-and-housing model from proposal to funded setup. The staff report estimates a $2.50 million project budget, says full financing is incomplete, and requires the final design and implementation-partner process to return to council.",
+    watch:
+      "Final program design, public engagement, partner selection and contracts, remaining financing, eligibility and participant protections, enrollment, wages and work transitions, interim-housing placements, permanent-housing exits, retention, expenditure, and evaluation results.",
+    geography: "Oakland · Alameda County",
+    sourceClass: "Primary adopted city resolution and staff report · funding accepted; design, contracting, enrollment, and outcomes pending",
+    publishedAt: "2026-09-15",
+    updatedAt: "2026-09-21T08:56:00-07:00",
+    sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search=",
+  },
+  {
     id: "BE-2026-09-16-053",
     rank: 53,
     status: "WATCH",
