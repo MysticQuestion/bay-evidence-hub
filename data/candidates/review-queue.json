@@ -1,7 +1,48 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-20T12:50:01.199Z",
+  "updatedAt": "2026-09-21T12:52:24.422Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-51c612b633058db1",
+      "dedupeKey": "doi:10.1007/s10896-026-01162-6",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Examining the Relation Between Intimate Partner Violence and Housing Instability by Gender",
+      "authors": [
+        "Ashley Withrow",
+        "Laura Voith",
+        "Elizabeth Pfoh"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10896-026-01162-6",
+      "canonicalUrl": "https://doi.org/10.1007/s10896-026-01162-6",
+      "publicationDate": "2026-09-21",
+      "retrievalDate": "2026-09-21T12:52:24.422Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-9d68f68505cf180f",
       "dedupeKey": "doi:10.4337/9781035362066.00147",
