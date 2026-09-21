@@ -644,7 +644,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
       "https://abc7news.com/post/oakland-mayor-revives-controversial-sanitation-first-homeless-encampment-pilot-program/19558856/",
     intakeSource: "IFTTT · Google News RSS",
     editorNote:
-      "Reports a planned pilot and anticipated announcement. Program launch, participant pay, sanitation outputs, displacement effects, and housing outcomes require implementation records.",
+      "Reports the July proposal and anticipated announcement. Superseded on program stage by Oakland Resolution 91319 C.M.S., passed September 15: the city has now accepted and appropriated up to $1 million for setup, while final design, partner awards, enrollment, expenditure, displacement effects, employment, and housing outcomes remain pending.",
   },
   {
     id: "NA-2026-07-28-043",
