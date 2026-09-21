@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-19T08:37:00-07:00",
+  "generated_through": "2026-09-21T08:56:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,47 @@
   "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-OAK-2026-09-15-WDIH-PILOT",
+        "headline": "Oakland accepts and appropriates $1 million for a workforce-development and interim-housing pilot",
+        "date": "2026-09-15",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "what_changed": "Resolution 91319 C.M.S. moved the proposal into an accepted-and-appropriated grant stage for October 1, 2026 through September 30, 2028. The resolution also authorizes the City Administrator to accept and appropriate up to $2 million in later private or philanthropic funding.",
+        "authority": "Oakland City Council, Resolution 91319 C.M.S.",
+        "operative_stage": "GRANT_ACCEPTED_AND_APPROPRIATED_PROGRAM_DESIGN_PENDING",
+        "status": "VERIFIED",
+        "why_it_matters": "The approximately 20-person pilot would pair paid part-time work with interim housing, case management, job training and housing navigation. It directly tests a combined employment-and-housing model in Oakland, but has not yet enrolled participants or produced outcomes.",
+        "unresolved": [
+          "Final program design and return to City Council",
+          "Selection and contracts for community-based implementation partners",
+          "Full financing for the estimated $2.50 million project budget",
+          "Eligibility, wage, work-hour, housing-subsidy and participant-protection rules",
+          "Enrollment, expenditure, job transitions, permanent-housing placements and retention",
+          "Evaluation design and public reporting"
+        ],
+        "last_verified": "2026-09-21",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search=",
+          "https://www.oaklandca.gov/News-Releases/Mayor-Babara-Lee/Mayor-Lee-announces-1-million-Kaiser-Permanente-grant-to-launch-pilot-program"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-OAK-2026-WDIH-PILOT"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-OAK-2026-WDIH-PILOT"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-OAK-CITY"
+          }
+        ]
+      },
       {
         "id": "DEV-US-1C-2026-09-16-COC-STAY",
         "headline": "First Circuit stays lower-court judgment and permits HUD to implement FY 2026 CoC set-aside during appeal",
@@ -331,6 +372,39 @@
     ],
     "laws_policies_initiatives": [
       {
+        "id": "POL-OAK-2026-WDIH-PILOT",
+        "name": "Oakland Workforce Development and Interim Housing Pilot authorization",
+        "jurisdiction": "Oakland",
+        "legal_status": "Resolution 91319 C.M.S. passed September 15, 2026; grant accepted and appropriated, with final program design and partner-award process still pending a return to City Council",
+        "components": [
+          "Approximately 20 participants over an approximately 18-month program",
+          "Part-time paid work of approximately 20 hours per week with a pathway to full-time employment",
+          "Interim housing and subsidies equivalent to one year of housing support",
+          "Case management, job training, supportive services and housing navigation",
+          "Authority to accept and appropriate up to $2 million in later philanthropic or private funding"
+        ],
+        "authority_boundary": "The resolution accepts funding and authorizes setup. It does not approve a final implementation plan, select providers, obligate the additional $2 million, enroll participants or establish effectiveness.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-21",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-OAK-2026-09-15-WDIH-PILOT"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-OAK-2026-WDIH-PILOT"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-OAK-CITY"
+          }
+        ]
+      },
+      {
         "id": "POL-CA-AB2161-MEDI-CAL-SAFEGUARDS",
         "name": "AB 2161 Medi-Cal community-engagement implementation safeguards",
         "jurisdiction": "California",
@@ -449,6 +523,34 @@
       }
     ],
     "funding_contracts": [
+      {
+        "id": "FUND-OAK-2026-WDIH-PILOT",
+        "name": "Oakland Workforce Development and Interim Housing Pilot financing",
+        "amount_usd": 1000000,
+        "estimated_project_budget_usd": 2501774.4,
+        "additional_acceptance_authority_usd": 2000000,
+        "stage": "GRANT_ACCEPTED_AND_APPROPRIATED_ADDITIONAL_FINANCING_INCOMPLETE",
+        "authorized_vs_spent": "The council accepted and appropriated a no-match grant of up to $1 million. Staff reported approximately $1.502 million in other revenue needed for the estimated two-year budget, with $150,000 already raised. Authority to accept up to $2 million more is not an award, obligation or expenditure.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-21",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "PROG-OAK-2026-WDIH-PILOT"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-EBCF"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-KP-NCBF"
+          }
+        ]
+      },
       {
         "id": "FUND-US-HUD-2026-COC-SET-ASIDE",
         "name": "FY 2026 Continuum of Care transitional-housing and supportive-services-only set-aside",
@@ -585,6 +687,40 @@
       }
     ],
     "research_literature": [
+      {
+        "id": "RES-US-2026-IPV-HOUSING-INSTABILITY-GENDER",
+        "title": "Examining the Relation Between Intimate Partner Violence and Housing Instability by Gender",
+        "publication_date": "2026-09-21",
+        "provenance": "External peer-reviewed open-access research article",
+        "design": "Cross-sectional secondary analysis of electronic health records using complete-case logistic regression",
+        "sample": "163,284 adult patients with healthcare appointments from November 2019 through August 2023 in one large U.S. healthcare system",
+        "geography": [
+          "United States; health-system location not treated as Bay Area evidence"
+        ],
+        "evidence_stage": "Full publisher article, methods, results and limitations reviewed",
+        "status": "VERIFIED",
+        "findings": [
+          "7.09% of the analyzed sample had at least one recorded housing-instability indicator and 2.41% reported at least one measured form of intimate-partner violence",
+          "All four measured IPV forms were associated with reported homelessness; adjusted odds ratios ranged from 1.60 for fear to 2.11 for physical violence",
+          "Each additional reported IPV type was associated with higher odds of homelessness, frequent moves and difficulty paying rent or mortgage",
+          "The gender interaction was statistically significant only for difficulty paying rent or mortgage"
+        ],
+        "limitations": [
+          "Cross-sectional records cannot establish whether IPV preceded housing instability or caused it",
+          "Single, largely privately insured and relatively low-deprivation health-system sample limits generalization",
+          "Nonbinary patients were excluded from gender-stratified analysis because of the small recorded group",
+          "Complete-case analysis may introduce selection bias",
+          "Homelessness and frequent-move models had very low sensitivity despite high specificity",
+          "No Bay Area estimate or intervention effect was reported"
+        ],
+        "funding_and_conflicts": "Funded by the Case Western Reserve University Social Justice Institute; authors reported no relevant financial or non-financial conflicts",
+        "last_verified": "2026-09-21",
+        "source_urls": [
+          "https://link.springer.com/article/10.1007/s10896-026-01162-6",
+          "https://doi.org/10.1007/s10896-026-01162-6"
+        ],
+        "relationships": []
+      },
       {
         "id": "RES-BAY-2026-SUPERCOMMUTE-LCA",
         "title": "Who Super-Commutes in the Largest Western U.S. Metros? A Latent Class Analysis of the San Francisco Bay Area and Greater Los Angeles",
@@ -740,6 +876,35 @@
     "data_releases_metrics": [],
     "programs_interventions": [
       {
+        "id": "PROG-OAK-2026-WDIH-PILOT",
+        "name": "Oakland Workforce Development and Interim Housing Pilot Project",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "population": "Proposed initial cohort of approximately 20 low-acuity people experiencing homelessness; final eligibility rules remain pending",
+        "implementation_status": "Grant accepted and appropriated for October 1, 2026 through September 30, 2028; detailed program design, public engagement and community-partner awards must return to City Council",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-21",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "POL-OAK-2026-WDIH-PILOT"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-OAK-2026-WDIH-PILOT"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-OAK-CITY"
+          }
+        ]
+      },
+      {
         "id": "PROG-BERKELEY-2026-HARRISON-CLOSURE",
         "name": "Berkeley Eighth-and-Harrison closure and conditions-based public-health response",
         "geography": [
@@ -877,6 +1042,23 @@
       }
     ],
     "claims_verification": [
+      {
+        "id": "CLM-OAK-2026-WDIH-OUTCOMES",
+        "claim": "Oakland's new workforce-and-housing pilot will reduce unsheltered homelessness or produce lasting employment and housing.",
+        "assessment": "The adopted resolution funds setup of an approximately 20-person pilot and describes intended services. No participant enrollment, expenditure, comparison, job transition, permanent-housing placement or retention data yet establish effectiveness.",
+        "status": "UNVERIFIED",
+        "last_verified": "2026-09-21",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search=",
+          "https://www.oaklandca.gov/News-Releases/Mayor-Babara-Lee/Mayor-Lee-announces-1-million-Kaiser-Permanente-grant-to-launch-pilot-program"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "PROG-OAK-2026-WDIH-PILOT"
+          }
+        ]
+      },
       {
         "id": "CLM-US-HUD-2026-COC-STAY-INTERIM",
         "claim": "The September 16 order finally validated HUD's FY 2026 CoC overhaul.",
@@ -1208,6 +1390,71 @@
             "target": "POL-US-HUD-2026-COC-INCENTIVE-NOTICE"
           }
         ]
+      },
+      {
+        "id": "ORG-OAK-CITY",
+        "name": "City of Oakland",
+        "type": "Local government",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-21",
+        "source_urls": [
+          "https://www.oaklandca.gov/"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-OAK-2026-WDIH-PILOT"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-OAK-2026-28-HOMELESSNESS-RFQ"
+          }
+        ]
+      },
+      {
+        "id": "ORG-EBCF",
+        "name": "East Bay Community Foundation",
+        "type": "Community foundation and grant administrator",
+        "geography": [
+          "East Bay",
+          "Alameda County",
+          "Contra Costa County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-21",
+        "source_urls": [
+          "https://www.ebcf.org/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-OAK-2026-WDIH-PILOT"
+          }
+        ]
+      },
+      {
+        "id": "ORG-KP-NCBF",
+        "name": "Kaiser Permanente National Community Benefit Fund",
+        "type": "Philanthropic funding source",
+        "geography": [
+          "United States",
+          "Oakland"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-21",
+        "source_urls": [
+          "https://www.oaklandca.gov/News-Releases/Mayor-Babara-Lee/Mayor-Lee-announces-1-million-Kaiser-Permanente-grant-to-launch-pilot-program"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "PROG-OAK-2026-WDIH-PILOT"
+          }
+        ]
       }
     ],
     "journalists_contributors": [
@@ -1517,8 +1764,8 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 19. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
-        "last_verified": "2026-09-19",
+        "completeness_note": "Public month-to-date evidence register updated through September 21. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "last_verified": "2026-09-21",
         "source_urls": [],
         "relationships": [
           {
@@ -1568,6 +1815,14 @@
           {
             "type": "associated_with",
             "target": "RES-US-2026-SOURCE-INCOME-NONVOUCHER"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-09-15-WDIH-PILOT"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-US-2026-IPV-HOUSING-INSTABILITY-GENDER"
           }
         ]
       }
