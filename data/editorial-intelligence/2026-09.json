@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-21T08:56:00-07:00",
+  "generated_through": "2026-09-22T08:55:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,47 @@
   "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-CA-2026-09-21-EL-NINO-EMERGENCY",
+        "headline": "California declares a statewide emergency for 2026–27 El Niño preparedness",
+        "date": "2026-09-21",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "what_changed": "California moved from forecast monitoring to a statewide emergency declaration directing coordinated preparedness, emergency procurement, expedited permitting, staged flood resources, National Guard readiness including shelter support, and accessible multilingual communications.",
+        "authority": "Governor of California under the California Emergency Services Act and Government Code section 8625",
+        "operative_stage": "STATEWIDE_PREPAREDNESS_EMERGENCY_DECLARED",
+        "status": "VERIFIED",
+        "why_it_matters": "The proclamation expressly identifies people experiencing homelessness as facing disproportionate risk from severe weather and related disruption. It establishes statewide authority and coordination but does not itself open shelters, require local outreach, specify capacity, or appropriate homelessness-specific funds.",
+        "unresolved": [
+          "Bay Area county and city preparedness plans for unsheltered residents",
+          "Accessible warnings, outreach, transportation and evacuation support",
+          "Low-barrier and disability-accessible shelter sites and capacity",
+          "Local requests for state assistance",
+          "Emergency contracts, allocations, expenditure and audit records",
+          "Actual storm impacts and post-event housing continuity"
+        ],
+        "last_verified": "2026-09-22",
+        "source_urls": [
+          "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf",
+          "https://www.gov.ca.gov/2026/09/21/governor-newsom-proclaims-state-of-emergency-to-bolster-statewide-el-nino-preparedness-protect-california/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-2026-EL-NINO-EMERGENCY"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-2026-27-EL-NINO-PREPAREDNESS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CALOES"
+          }
+        ]
+      },
       {
         "id": "DEV-OAK-2026-09-15-WDIH-PILOT",
         "headline": "Oakland accepts and appropriates $1 million for a workforce-development and interim-housing pilot",
@@ -372,6 +413,41 @@
     ],
     "laws_policies_initiatives": [
       {
+        "id": "POL-CA-2026-EL-NINO-EMERGENCY",
+        "name": "California 2026–27 El Niño state-of-emergency proclamation",
+        "jurisdiction": "California",
+        "legal_status": "Signed September 21, 2026; statewide emergency in effect for preparedness and response to the developing El Niño event",
+        "components": [
+          "Cal OES coordination with state, local and tribal governments",
+          "Emergency procurement authority and specified suspensions",
+          "Expedited environmental and natural-resources permitting",
+          "Staging and pre-positioning of flood-fight supplies and personnel",
+          "National Guard readiness planning including evacuation and shelter support",
+          "Accessible multilingual public preparedness communications"
+        ],
+        "authority_boundary": "The proclamation identifies disproportionate risk to people experiencing homelessness but does not itself open shelters, compel local homeless outreach, identify shelter capacity, appropriate homelessness-specific money, or prove future weather impacts. It also suspends the event's automatic Penal Code section 396 restrictions at this time.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-22",
+        "source_urls": [
+          "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf",
+          "https://www.gov.ca.gov/2026/09/21/governor-newsom-proclaims-state-of-emergency-to-bolster-statewide-el-nino-preparedness-protect-california/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-21-EL-NINO-EMERGENCY"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-2026-27-EL-NINO-PREPAREDNESS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CALOES"
+          }
+        ]
+      },
+      {
         "id": "POL-OAK-2026-WDIH-PILOT",
         "name": "Oakland Workforce Development and Interim Housing Pilot authorization",
         "jurisdiction": "Oakland",
@@ -688,6 +764,47 @@
     ],
     "research_literature": [
       {
+        "id": "RES-BAY-2026-JAMA-HRVM-SUPPORTIVE-HOUSING",
+        "title": "Harm Reduction Vending Machines in Supportive Housing for Veterans",
+        "publication_date": "2026-09-21",
+        "provenance": "External peer-reviewed original investigation; full text, methods, limitations, funding and conflict disclosures reviewed",
+        "design": "Qualitative study using semistructured interviews, purposive recruitment and inductive thematic analysis; no inferential statistical testing",
+        "sample": "60 interview participants: 44 formerly homeless veteran residents and 16 on-site staff across 6 permanent supportive housing buildings; 14 staff completed demographic surveys",
+        "geography": [
+          "San Francisco Bay Area",
+          "Six Veterans Affairs–linked permanent supportive housing buildings comprising 546 veteran apartments"
+        ],
+        "study_period": "August through December 2024; vending machines had operated for 5 to 12 months before interviews",
+        "evidence_stage": "Full-text methodological appraisal",
+        "status": "VERIFIED",
+        "findings_boundary": "Participants described expanded low-barrier access, perceived safety, health and well-being benefits, social support and normalization, with no perceived increase in visible disorder or safety concerns. These are qualitative perceptions, not measured changes in overdose, infection, health-care use, service engagement, cost, housing outcomes or neighborhood disorder.",
+        "limitations": [
+          "Single urban VA health care system and six buildings",
+          "Purposive, self-selected interview sample may overrepresent stronger views",
+          "English-only interviews and self-report",
+          "Veteran sample was predominantly men and had a mean age of 62.1 years",
+          "Different interview modes for residents and staff",
+          "Cross-sectional qualitative design with no comparison group or measured downstream outcomes",
+          "Limited generalizability to non-VA, civilian or rural settings"
+        ],
+        "funding_and_conflicts": "Funded by a 2023–25 UCSF Benioff Homelessness and Housing Initiative Research Allocation Program Award and a 2025–26 California HIV-AIDS Research Program grant. Authors reported no conflicts; funders reportedly had no role in study design, conduct, analysis, reporting or submission.",
+        "last_verified": "2026-09-22",
+        "source_urls": [
+          "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854267",
+          "https://doi.org/10.1001/jamanetworkopen.2026.35246"
+        ],
+        "relationships": [
+          {
+            "type": "evaluates",
+            "target": "PROG-BAY-VA-HRVM-SUPPORTIVE-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-VAHCS"
+          }
+        ]
+      },
+      {
         "id": "RES-US-2026-IPV-HOUSING-INSTABILITY-GENDER",
         "title": "Examining the Relation Between Intimate Partner Violence and Housing Instability by Gender",
         "publication_date": "2026-09-21",
@@ -876,6 +993,63 @@
     "data_releases_metrics": [],
     "programs_interventions": [
       {
+        "id": "PROG-BAY-VA-HRVM-SUPPORTIVE-HOUSING",
+        "name": "San Francisco VA harm-reduction vending machines in permanent supportive housing",
+        "geography": [
+          "San Francisco Bay Area"
+        ],
+        "capacity": "Six machines across six permanent supportive housing buildings comprising 546 veteran apartments; apartment count is not a participant or machine-use count",
+        "implementation_status": "Machines implemented beginning in August 2023 and operating for 5 to 12 months before August–December 2024 interviews",
+        "service_scope": "Around-the-clock, no-cost access after one-time sign-up to overdose prevention, drug-checking, safer-use, sexual-health, sharps, hygiene, wound-care and wellness supplies",
+        "outcome_boundary": "The reviewed study establishes implementation context and participant perceptions, not clinical effectiveness, housing retention, cost-effectiveness, utilization totals or sustainability.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-22",
+        "source_urls": [
+          "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854267"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "RES-BAY-2026-JAMA-HRVM-SUPPORTIVE-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-VAHCS"
+          }
+        ]
+      },
+      {
+        "id": "PROG-CA-2026-27-EL-NINO-PREPAREDNESS",
+        "name": "California 2026–27 El Niño statewide preparedness and response",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "implementation_status": "Statewide emergency declared; Cal OES and specified agencies directed to coordinate preparation, resource staging, infrastructure work, communications and response readiness",
+        "service_scope": "General statewide emergency preparedness, including possible evacuation and shelter support if National Guard capabilities are activated or tasked",
+        "outcome_boundary": "No local shelter opening, homeless-outreach requirement, shelter capacity, homelessness-specific appropriation, expenditure or storm outcome is established by the proclamation alone.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-22",
+        "source_urls": [
+          "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf",
+          "https://www.gov.ca.gov/2026/09/21/governor-newsom-proclaims-state-of-emergency-to-bolster-statewide-el-nino-preparedness-protect-california/"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-CA-2026-EL-NINO-EMERGENCY"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-21-EL-NINO-EMERGENCY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CALOES"
+          }
+        ]
+      },
+      {
         "id": "PROG-OAK-2026-WDIH-PILOT",
         "name": "Oakland Workforce Development and Interim Housing Pilot Project",
         "geography": [
@@ -1042,6 +1216,46 @@
       }
     ],
     "claims_verification": [
+      {
+        "id": "CLM-BAY-2026-HRVM-OUTCOMES",
+        "claim": "The Bay Area supportive-housing study shows that harm-reduction vending machines reduced overdose, infection, neighborhood disorder, health-care use, or housing loss.",
+        "assessment": "The study reports participant and staff perceptions from qualitative interviews. It measured none of those downstream outcomes and used no comparison group, so it cannot establish effectiveness or causation.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-22",
+        "source_urls": [
+          "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854267"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "RES-BAY-2026-JAMA-HRVM-SUPPORTIVE-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-BAY-VA-HRVM-SUPPORTIVE-HOUSING"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-2026-EL-NINO-HOMELESSNESS-RESPONSE",
+        "claim": "California's El Niño emergency proclamation itself opens shelters or funds a homelessness-specific response.",
+        "assessment": "The proclamation identifies people experiencing homelessness as facing disproportionate risk and directs general statewide preparedness, including possible shelter support. It does not itself open shelters, mandate local outreach, specify capacity, appropriate homelessness-specific funding, or document expenditure.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-22",
+        "source_urls": [
+          "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-CA-2026-09-21-EL-NINO-EMERGENCY"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-2026-EL-NINO-EMERGENCY"
+          }
+        ]
+      },
       {
         "id": "CLM-OAK-2026-WDIH-OUTCOMES",
         "claim": "Oakland's new workforce-and-housing pilot will reduce unsheltered homelessness or produce lasting employment and housing.",
@@ -1213,6 +1427,56 @@
       }
     ],
     "organizations_agencies": [
+      {
+        "id": "ORG-SF-VAHCS",
+        "name": "San Francisco VA Health Care System",
+        "type": "Federal health care system",
+        "geography": [
+          "San Francisco",
+          "San Francisco Bay Area"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-22",
+        "source_urls": [
+          "https://www.va.gov/san-francisco-health-care/",
+          "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854267"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "PROG-BAY-VA-HRVM-SUPPORTIVE-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-BAY-2026-JAMA-HRVM-SUPPORTIVE-HOUSING"
+          }
+        ]
+      },
+      {
+        "id": "ORG-CA-CALOES",
+        "name": "California Governor's Office of Emergency Services",
+        "type": "State emergency-management agency",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-22",
+        "source_urls": [
+          "https://www.caloes.ca.gov/",
+          "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-21-EL-NINO-EMERGENCY"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-2026-27-EL-NINO-PREPAREDNESS"
+          }
+        ]
+      },
       {
         "id": "ORG-US-FIRST-CIRCUIT",
         "name": "U.S. Court of Appeals for the First Circuit",
@@ -1764,8 +2028,8 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 21. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
-        "last_verified": "2026-09-21",
+        "completeness_note": "Public month-to-date evidence register updated through September 22. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "last_verified": "2026-09-22",
         "source_urls": [],
         "relationships": [
           {
@@ -1823,6 +2087,14 @@
           {
             "type": "associated_with",
             "target": "RES-US-2026-IPV-HOUSING-INSTABILITY-GENDER"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-21-EL-NINO-EMERGENCY"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-BAY-2026-JAMA-HRVM-SUPPORTIVE-HOUSING"
           }
         ]
       }
