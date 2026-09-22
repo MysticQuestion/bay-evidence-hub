@@ -22,6 +22,23 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-21-055",
+    rank: 55,
+    status: "IMPLEMENTATION",
+    title: "California declares statewide emergency for 2026–27 El Niño preparedness",
+    summary:
+      "The September 21 proclamation moves California from forecast monitoring to statewide emergency preparation for a developing 2026–27 El Niño. It directs coordinated planning, emergency procurement, expedited permitting, staged flood resources, National Guard readiness including shelter support, and accessible multilingual communications. It expressly identifies people experiencing homelessness as facing disproportionate risk.",
+    whyItMatters:
+      "Severe weather, flooding, coastal impacts, power loss, and disrupted transportation can create acute exposure and access risks for people without stable housing. The proclamation supplies statewide authority and coordination, but it does not itself open shelters, require local homeless outreach, identify capacity, or appropriate homelessness-specific funding.",
+    watch:
+      "Bay Area county and city emergency plans; accessible warnings; street outreach; transportation and evacuation access; low-barrier and disability-accessible shelter capacity; local requests for state aid; emergency contracts and spending; actual storm impacts; and post-event housing continuity.",
+    geography: "California · Bay Area",
+    sourceClass: "Primary signed state emergency proclamation · preparedness authority established; local shelter, outreach, capacity, and expenditure not established",
+    publishedAt: "2026-09-21",
+    updatedAt: "2026-09-22T08:55:00-07:00",
+    sourceUrl: "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf",
+  },
+  {
     id: "BE-2026-09-15-054",
     rank: 54,
     status: "IMPLEMENTATION",
