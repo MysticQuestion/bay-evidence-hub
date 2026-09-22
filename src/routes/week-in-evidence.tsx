@@ -20,6 +20,18 @@ export const Route = createFileRoute("/week-in-evidence")({
 const DEVELOPMENTS = [
   {
     status: "VERIFIED",
+    date: "September 21",
+    geography: "California · Bay Area",
+    title: "California declared a statewide emergency for El Niño preparedness",
+    changed:
+      "The signed proclamation authorizes coordinated statewide preparation, streamlined emergency procurement, expedited permitting, staged flood resources, National Guard readiness including shelter support, and accessible multilingual communications.",
+    boundary:
+      "It identifies people experiencing homelessness as facing disproportionate risk, but does not itself open shelters, require local outreach, specify shelter capacity, appropriate homelessness-specific funds, or establish future storm impacts.",
+    source:
+      "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf",
+  },
+  {
+    status: "VERIFIED",
     date: "September 16",
     geography: "United States · Santa Clara County and Bay Area CoCs",
     title: "First Circuit changed the operative posture of HUD's FY 2026 CoC set-aside",
@@ -129,6 +141,13 @@ const DEVELOPMENTS = [
 
 const LITERATURE_WATCH = [
   {
+    status: "VERIFIED QUALITATIVE FINDINGS",
+    title: "Harm Reduction Vending Machines in Supportive Housing for Veterans",
+    note:
+      "A September 21 study interviewed 44 formerly homeless veteran residents and 16 staff across six San Francisco Bay Area supportive-housing buildings. Participants described perceived access, health, safety, and community benefits alongside privacy, stigma, enabling, and placement concerns. Purposive sampling, self-report, one VA system, and no measured clinical or housing outcome preclude causal or effectiveness claims.",
+    source: "https://doi.org/10.1001/jamanetworkopen.2026.35246",
+  },
+  {
     status: "VERIFIED ASSOCIATION",
     title: "Examining the Relation Between Intimate Partner Violence and Housing Instability by Gender",
     note:
@@ -175,7 +194,7 @@ function MonthlyEvidenceDigestPage() {
       <PageHeader
         eyebrow="September 2026 · Month-to-date register"
         title="Monthly Evidence Digest"
-        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 21, not the final September issue."
+        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 22, not the final September issue."
       />
       <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
         <section aria-labelledby="development-register">
@@ -214,7 +233,7 @@ function MonthlyEvidenceDigestPage() {
         <section aria-labelledby="literature-watch">
           <div className="border-b-2 border-[var(--stone-ink)] pb-3">
             <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Literature watch</div>
-            <h2 id="literature-watch" className="mt-2 font-serif text-4xl">Research awaiting complete appraisal</h2>
+            <h2 id="literature-watch" className="mt-2 font-serif text-4xl">Research, methods and evidence limits</h2>
           </div>
           <div className="mt-6 grid gap-6 md:grid-cols-2">
             {LITERATURE_WATCH.map((item) => (
