@@ -22,6 +22,30 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-21-hrvm-supportive-housing",
+    kind: "Research report",
+    publishedAt: "2026-09-21",
+    title: "Veterans and staff describe harm-reduction vending machines in Bay Area supportive housing",
+    publisher: "JAMA Network Open",
+    geography: "San Francisco Bay Area",
+    summary:
+      "Qualitative interviews with 44 formerly homeless veteran residents and 16 staff across six permanent-supportive-housing buildings documented perceived benefits and concerns. Purposive sampling, self-report, one VA system, and no measured clinical or housing outcome preclude effectiveness or causal claims.",
+    url: "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854267",
+    fallbackImage: "housing",
+  },
+  {
+    id: "home-2026-09-21-california-el-nino-emergency",
+    kind: "Legal development",
+    publishedAt: "2026-09-21",
+    title: "California declares statewide El Niño preparedness emergency",
+    publisher: "State of California",
+    geography: "California · Bay Area",
+    summary:
+      "The signed proclamation directs statewide severe-weather and flood preparation and identifies people experiencing homelessness as facing disproportionate risk. It does not itself open shelters, require local outreach, specify capacity, or appropriate homelessness-specific funds.",
+    url: "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf",
+    fallbackImage: "civic",
+  },
+  {
     id: "home-2026-09-16-first-circuit-coc-stay",
     kind: "Legal development",
     publishedAt: "2026-09-16",
