@@ -1,7 +1,130 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-21T12:52:24.422Z",
+  "updatedAt": "2026-09-22T12:54:11.817Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-19415f38586214f6",
+      "dedupeKey": "doi:10.1001/jamanetworkopen.2026.35246",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Harm Reduction Vending Machines in Supportive Housing for Veterans",
+      "authors": [
+        "Tessa Rife-Pennington",
+        "Michael P. Douglas",
+        "Nikki Kalani Apana",
+        "Sree Sinha",
+        "David L. Pennington"
+      ],
+      "publisher": "American Medical Association (AMA)",
+      "doi": "10.1001/jamanetworkopen.2026.35246",
+      "canonicalUrl": "https://doi.org/10.1001/jamanetworkopen.2026.35246",
+      "publicationDate": "2026-09-21",
+      "retrievalDate": "2026-09-22T12:54:11.817Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-999c2211012f9115",
+      "dedupeKey": "doi:10.32473/ufjur.28.141735",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "The Associative Relationships Between Oral Health, Dysphagia, and Malnutrition Risk in Adults Experiencing Homelessness",
+      "authors": [
+        "Jade Hernandez",
+        "Shaneice Urbina Acevedo",
+        "Melissa Moreno",
+        "Wendy Dahl"
+      ],
+      "publisher": "University of Florida George A Smathers Libraries",
+      "doi": "10.32473/ufjur.28.141735",
+      "canonicalUrl": "https://doi.org/10.32473/ufjur.28.141735",
+      "publicationDate": "2026-09-21",
+      "retrievalDate": "2026-09-22T12:54:11.817Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-788e16dc441a5216",
+      "dedupeKey": "doi:10.1111/phn.70182",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "“I Really Dreamed of True Love”: An Ethnography on Gender‐Based Violence and Its Effects on the Healthcare of Women Experiencing Homelessness",
+      "authors": [
+        "Julia Marino Sanches",
+        "Vitor Rafael Gomes",
+        "Bárbara Martins",
+        "Disete Devera",
+        "Luciane Miranda Guerra",
+        "Luiz Francesquini Júnior"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1111/phn.70182",
+      "canonicalUrl": "https://doi.org/10.1111/phn.70182",
+      "publicationDate": "2026-09-21",
+      "retrievalDate": "2026-09-22T12:54:11.817Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-51c612b633058db1",
       "dedupeKey": "doi:10.1007/s10896-026-01162-6",
