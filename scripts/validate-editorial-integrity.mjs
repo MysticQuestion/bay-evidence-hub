@@ -106,6 +106,7 @@ const publicFiles = [
 ].filter((file) => /\.(html|js|jsx|ts|tsx|json|md|svg|xml|txt)$/.test(file));
 
 const siteChromeSource = await readFile(path.join(root, "src/components/site-chrome.tsx"), "utf8");
+const rootRouteSource = await readFile(path.join(root, "src/routes/__root.tsx"), "utf8");
 for (const requiredFooterLink of [
   '<Link to="/week-in-evidence">Monthly Evidence Digest</Link>',
   '<Link to="/people">Journalist Directory</Link>',
@@ -119,6 +120,18 @@ if (/for-the-record-nu\.vercel\.app/i.test(siteChromeSource)) {
 }
 if (!siteChromeSource.includes("/brand/bay-evidence-mark-transparent.svg")) {
   fail("Transparent Bay Evidence mark is not used in site chrome");
+}
+
+if (!rootRouteSource.includes('/brand/bay-evidence-mark-transparent.svg')) {
+  fail("Transparent Bay Evidence favicon is not declared in root metadata");
+}
+if (rootRouteSource.includes('{ rel: "icon", href: "/favicon.ico"')) {
+  fail("Legacy favicon.ico declaration can supersede the Bay Evidence mark");
+}
+for (const marker of ["approvedIconPaths", "protectBayEvidenceBrand", 'attributeFilter: ["href"]']) {
+  if (!rootRouteSource.includes(marker)) {
+    fail(`Runtime Bay Evidence favicon protection is missing: ${marker}`);
+  }
 }
 
 const imageLedgerSource = await readFile(path.join(root, "docs/IMAGE_ASSET_LEDGER.md"), "utf8");

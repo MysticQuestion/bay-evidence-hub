@@ -170,8 +170,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: stonePaperCss },
       { rel: "stylesheet", href: ctiNoirCss },
       { rel: "stylesheet", href: trustHardeningCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
-      { rel: "icon", href: "/brand/bay-evidence-mark.webp", type: "image/webp", sizes: "320x320" },
+      { rel: "icon", href: "/brand/bay-evidence-mark-transparent.svg", type: "image/svg+xml", sizes: "any" },
       { rel: "apple-touch-icon", href: "/brand/bay-evidence-mark.webp", sizes: "320x320" },
       { rel: "manifest", href: "/site.webmanifest" },
       {
@@ -285,13 +284,34 @@ function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
   useEffect(() => {
-    const removeLovableBadge = () => {
+    const approvedIconPaths = new Set([
+      "/brand/bay-evidence-mark-transparent.svg",
+      "/brand/bay-evidence-mark.webp",
+    ]);
+
+    const protectBayEvidenceBrand = () => {
       document.getElementById("lovable-badge")?.remove();
+      document.querySelectorAll<HTMLLinkElement>('link[rel~="icon"]').forEach((link) => {
+        const href = link.getAttribute("href") ?? "";
+        let pathname = href;
+        try {
+          pathname = new URL(href, window.location.origin).pathname;
+        } catch {
+          link.remove();
+          return;
+        }
+        if (!approvedIconPaths.has(pathname)) link.remove();
+      });
     };
 
-    removeLovableBadge();
-    const observer = new MutationObserver(removeLovableBadge);
-    observer.observe(document.body, { childList: true, subtree: true });
+    protectBayEvidenceBrand();
+    const observer = new MutationObserver(protectBayEvidenceBrand);
+    observer.observe(document.documentElement, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["href"],
+    });
     return () => observer.disconnect();
   }, []);
 

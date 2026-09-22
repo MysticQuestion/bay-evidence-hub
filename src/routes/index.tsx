@@ -8,7 +8,6 @@ import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { EditorialImage } from "@/components/editorial-image";
 import { HomeResearchCarousel } from "@/components/home-research-carousel";
 import { BreakingDevelopments } from "@/components/breaking-developments";
-import { HOME_RESEARCH_AND_REPORTING } from "@/lib/home-feed";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -55,16 +54,7 @@ const DESK_LINKS = [
   ["Oakland Video Library", "/oakland-housing-video-library", "Curated reporting, public forums, and community accounts on Oakland housing."],
 ] as const;
 
-const PRIMARY_SOURCE_PUBLISHERS = new Set([
-  "City of Oakland",
-  "City and County of San Francisco",
-  "County of Marin",
-]);
-
 function HomePage() {
-  const latestNews = HOME_RESEARCH_AND_REPORTING
-    .filter((item) => item.kind !== "Research report")
-    .slice(0, 3);
   const latestCorpus = PUBLIC_CORPUS_RECORDS
     .filter((record) => record.year === 2026)
     .sort((a, b) => b.legacyId - a.legacyId)
@@ -105,22 +95,7 @@ function HomePage() {
             </div>
           </article>
 
-          <aside className="stone-side-column">
-            <div className="stone-category-label">From other newsrooms</div>
-            <p className="mt-2 text-xs leading-relaxed text-muted-foreground">Curated for research value. These items are not Bay Evidence reporting.</p>
-            <div className="mt-3">
-              {latestNews.map((record) => (
-                <article key={record.id} className="stone-mini-story">
-                  <div className="font-mono text-[9px] font-semibold uppercase tracking-[.14em] text-[var(--stone-olive-dark)]">{PRIMARY_SOURCE_PUBLISHERS.has(record.publisher) ? "Primary record" : "External reporting"}</div>
-                  <div className="stone-dateline mt-1">{record.publisher} · {record.publishedAt} · {record.geography}</div>
-                  <a href={record.url} target="_blank" rel="noopener noreferrer" className="mt-2 block font-serif text-lg leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">
-                    {record.title} ↗
-                  </a>
-                </article>
-              ))}
-            </div>
-            <Link to="/timeline" className="mt-5 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">See the chronology →</Link>
-          </aside>
+          <BreakingDevelopments compact />
 
           <aside>
             <div className="stone-category-label">Research desk</div>
@@ -184,7 +159,6 @@ function HomePage() {
         />
       </section>
 
-      <BreakingDevelopments />
 
       <HomeResearchCarousel />
 

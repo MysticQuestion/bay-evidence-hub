@@ -9,15 +9,16 @@
   "theme_color": "#1b2bd4",
   "icons": [
     {
+      "src": "/brand/bay-evidence-mark-transparent.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
       "src": "/brand/bay-evidence-mark.webp",
       "sizes": "320x320",
       "type": "image/webp",
       "purpose": "any"
-    },
-    {
-      "src": "/favicon.ico",
-      "sizes": "any",
-      "type": "image/x-icon"
     }
   ]
 }
