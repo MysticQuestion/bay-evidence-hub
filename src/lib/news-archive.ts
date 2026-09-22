@@ -27,6 +27,34 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-21-059",
+    publishedAt: "2026-09-21",
+    title: "Harm Reduction Vending Machines in Supportive Housing for Veterans",
+    publisher: "JAMA Network Open",
+    geography: "San Francisco Bay Area",
+    county: "Regional",
+    topic: "Permanent supportive housing · Veterans · Harm reduction · Qualitative research",
+    articleType: "analysis",
+    sourceUrl: "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854267",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Peer-reviewed qualitative study of 44 veteran residents and 16 staff across six Bay Area supportive-housing buildings. Participants described access, safety, health, and community themes plus privacy, stigma, enabling, and placement concerns. The purposive, self-reported, single-system study measured perceptions—not overdose, infection, service-use, cost, housing, or causal effects.",
+  },
+  {
+    id: "NA-2026-09-21-058",
+    publishedAt: "2026-09-21",
+    title: "Proclamation of a State of Emergency for 2026–27 El Niño preparedness",
+    publisher: "State of California",
+    geography: "California · Bay Area",
+    county: "California",
+    topic: "Extreme weather · Emergency preparedness · Homelessness · Shelter planning",
+    articleType: "analysis",
+    sourceUrl: "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary signed proclamation. It declares a statewide emergency, identifies people experiencing homelessness as facing disproportionate risk, and directs preparedness that includes possible shelter support. It does not itself open shelters, mandate local outreach, identify capacity, appropriate homelessness-specific money, or establish future storm impacts.",
+  },
+  {
     id: "NA-2026-09-16-056",
     publishedAt: "2026-09-16",
     title: "Order granting HUD's motion for a stay pending appeal in FY 2026 Continuum of Care litigation",
