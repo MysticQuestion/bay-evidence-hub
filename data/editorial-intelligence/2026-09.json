@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-22T08:55:00-07:00",
+  "generated_through": "2026-09-23T08:46:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,51 @@
   "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-CA-2026-09-20-SB802",
+        "headline": "California requires Sacramento-region governments to form a housing and homelessness authority by 2028",
+        "date": "2026-09-20",
+        "geography": [
+          "Sacramento County",
+          "California"
+        ],
+        "what_changed": "Chapter 417 converted a long-running regional-coordination proposal into a binding requirement that Sacramento County and the cities of Sacramento, Elk Grove, Rancho Cordova, Citrus Heights and Folsom establish a housing and homelessness joint powers authority by January 1, 2028.",
+        "authority": "California Legislature and Governor under SB 802 (Chapter 417, Statutes of 2026)",
+        "operative_stage": "CHAPTERED_FORMATION_REQUIRED_IMPLEMENTATION_PENDING",
+        "status": "VERIFIED",
+        "why_it_matters": "The law creates a durable regional governance obligation and assigns specified coordination, public-meeting, performance-goal, data-system and Continuum of Care functions. It is a California comparator, not a Bay Area mandate, and it does not itself fund or create housing.",
+        "unresolved": [
+          "Terms of the joint powers agreement and voting structure",
+          "Meaningful participation by people with lived experience and community organizations",
+          "Timing and continuity of the Continuum of Care transition",
+          "Performance goals, public reporting and HMIS or coordinated-access governance",
+          "Local budget, program and land-use decisions retained by each jurisdiction",
+          "Prevention, shelter, housing-placement and retention outcomes after implementation"
+        ],
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802",
+          "https://www.capradio.org/articles/2026/09/22/sacramento-area-governments-must-team-up-on-homelessness-under-new-law/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB802-SACRAMENTO-JPA"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-SB802-GOVERNANCE-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          },
+          {
+            "type": "associated_with",
+            "target": "JRN-TONY-RODRIGUEZ"
+          }
+        ]
+      },
       {
         "id": "DEV-CA-2026-09-21-EL-NINO-EMERGENCY",
         "headline": "California declares a statewide emergency for 2026–27 El Niño preparedness",
@@ -413,6 +458,41 @@
     ],
     "laws_policies_initiatives": [
       {
+        "id": "POL-CA-SB802-SACRAMENTO-JPA",
+        "name": "SB 802 Sacramento regional housing and homelessness joint powers authority",
+        "jurisdiction": "Sacramento County and the cities of Sacramento, Elk Grove, Rancho Cordova, Citrus Heights and Folsom",
+        "legal_status": "Chapter 417, signed and filed September 20, 2026; joint powers authority required by January 1, 2028",
+        "components": [
+          "Formation of a housing and homelessness joint powers authority",
+          "Monthly public meetings and specified governance representation",
+          "Regional performance goals and standardized outcome reporting",
+          "Coordination of prevention, outreach, shelter, interim housing, permanent housing and supportive services",
+          "Oversight of HMIS, coordinated access, Point-in-Time counting and Continuum of Care functions",
+          "Preservation of federal Continuum of Care composition requirements",
+          "Coordination with the Sacramento County Housing Authority"
+        ],
+        "authority_boundary": "The statute does not appropriate money, create housing units or shelter beds, award contracts, or establish outcomes. Participating local governments retain final authority over their own funds, programs, land-use decisions and implementation actions; the authority is not yet formed.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "DEV-CA-2026-09-20-SB802"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-SB802-GOVERNANCE-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          }
+        ]
+      },
+      {
         "id": "POL-CA-2026-EL-NINO-EMERGENCY",
         "name": "California 2026–27 El Niño state-of-emergency proclamation",
         "jurisdiction": "California",
@@ -763,6 +843,48 @@
       }
     ],
     "research_literature": [
+      {
+        "id": "RES-CAN-QC-2026-CULTURAL-SAFETY-HOMELESSNESS",
+        "title": "Towards culturally safe holistic healthcare for Indigenous peoples experiencing homelessness in Montréal: a mixed-methods study among healthcare professionals",
+        "publication_date": "2026-09-23",
+        "provenance": "External peer-reviewed open-access original research; full text, methods, limitations, funding and conflict disclosures reviewed",
+        "design": "Single-site mixed-methods study using a healthcare-worker survey, semistructured interviews, descriptive analysis and qualitative content analysis under a Two-Eyed Seeing framework; no experimental or quasi-experimental comparison",
+        "sample": "151 healthcare professionals completed the survey (29% response rate); 19 managers and clinicians participated in interviews",
+        "geography": [
+          "Montréal",
+          "Quebec",
+          "Canada"
+        ],
+        "study_period": "October 2023 through July 2024",
+        "evidence_stage": "Full-text methodological appraisal",
+        "status": "VERIFIED",
+        "findings_boundary": "Respondents reported limited practical knowledge, incomplete understanding of colonial trauma, stereotypes and racism; collaboration with Indigenous community workers emerged as a proposed strategy. These are staff reports from one hospital. The study did not measure Indigenous patient experience, health, housing, service-use or causal outcomes and provides no Bay Area estimate.",
+        "limitations": [
+          "Single academic hospital setting",
+          "Nonprobability sampling and 29% survey response rate",
+          "Potential social-desirability effects after mandatory training and a public event",
+          "Possible service-selection bias",
+          "Staff perceptions rather than patient-reported experience or measured patient outcomes",
+          "Descriptive and qualitative analyses cannot establish intervention effectiveness or causation",
+          "Limited transferability to other health systems, Indigenous communities or geographies"
+        ],
+        "funding_and_conflicts": "Funded by Indigenous Services Canada and a Canadian Institutes of Health Research subgrant. The authors declared no competing interests; Indigenous partners contributed to tool development, interpretation and authorship.",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://link.springer.com/article/10.1186/s12913-026-15574-z",
+          "https://doi.org/10.1186/s12913-026-15574-z"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "CLM-CAN-QC-2026-CULTURAL-SAFETY-OUTCOMES"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-MONTREAL-CHUM"
+          }
+        ]
+      },
       {
         "id": "RES-BAY-2026-JAMA-HRVM-SUPPORTIVE-HOUSING",
         "title": "Harm Reduction Vending Machines in Supportive Housing for Veterans",
@@ -1217,6 +1339,42 @@
     ],
     "claims_verification": [
       {
+        "id": "CLM-CA-SB802-GOVERNANCE-BOUNDARY",
+        "claim": "SB 802 itself funds or creates housing and transfers final local spending or land-use authority to the new Sacramento regional body.",
+        "assessment": "The chaptered statute requires a governance structure and assigns specified regional functions. It provides no appropriation, housing unit, shelter bed, contract award or demonstrated outcome, and expressly preserves participating jurisdictions' final authority over their own funds, programs and land-use decisions.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "POL-CA-SB802-SACRAMENTO-JPA"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-20-SB802"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CAN-QC-2026-CULTURAL-SAFETY-OUTCOMES",
+        "claim": "The Montréal study establishes that a culturally safe intervention improved health, housing or service outcomes for Indigenous people experiencing homelessness.",
+        "assessment": "The study documents staff knowledge, perceptions and proposed strategies at one hospital. It did not test an intervention or measure Indigenous patient health, housing or service outcomes, so it cannot establish effectiveness or causation.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://link.springer.com/article/10.1186/s12913-026-15574-z"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "RES-CAN-QC-2026-CULTURAL-SAFETY-HOMELESSNESS"
+          }
+        ]
+      },
+      {
         "id": "CLM-BAY-2026-HRVM-OUTCOMES",
         "claim": "The Bay Area supportive-housing study shows that harm-reduction vending machines reduced overdose, infection, neighborhood disorder, health-care use, or housing loss.",
         "assessment": "The study reports participant and staff perceptions from qualitative interviews. It measured none of those downstream outcomes and used no comparison group, so it cannot establish effectiveness or causation.",
@@ -1427,6 +1585,46 @@
       }
     ],
     "organizations_agencies": [
+      {
+        "id": "ORG-CA-LEGISLATURE",
+        "name": "California Legislature",
+        "type": "State legislative institution",
+        "geography": [
+          "California"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB802-SACRAMENTO-JPA"
+          }
+        ]
+      },
+      {
+        "id": "ORG-MONTREAL-CHUM",
+        "name": "Centre hospitalier de l’Université de Montréal",
+        "type": "Academic health centre",
+        "geography": [
+          "Montréal",
+          "Quebec",
+          "Canada"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://link.springer.com/article/10.1186/s12913-026-15574-z"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "RES-CAN-QC-2026-CULTURAL-SAFETY-HOMELESSNESS"
+          }
+        ]
+      },
       {
         "id": "ORG-SF-VAHCS",
         "name": "San Francisco VA Health Care System",
@@ -1722,6 +1920,41 @@
       }
     ],
     "journalists_contributors": [
+      {
+        "id": "JRN-TONY-RODRIGUEZ",
+        "name": "Tony Rodriguez",
+        "outlet": "CapRadio",
+        "public_role": "Local Government & Communities Reporter",
+        "geography": [
+          "Sacramento",
+          "California"
+        ],
+        "topics": [
+          "Local government",
+          "Homelessness policy",
+          "Regional governance"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Sacramento-area governments must team up on homelessness under new law",
+            "published_at": "2026-09-22",
+            "url": "https://www.capradio.org/articles/2026/09/22/sacramento-area-governments-must-team-up-on-homelessness-under-new-law/"
+          }
+        ],
+        "public_profile_url": "https://www.capradio.org/about/bios/tony-rodriguez/",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://www.capradio.org/about/bios/tony-rodriguez/",
+          "https://www.capradio.org/articles/2026/09/22/sacramento-area-governments-must-team-up-on-homelessness-under-new-law/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-20-SB802"
+          }
+        ]
+      },
       {
         "id": "JRN-SARAH-BRAGER",
         "name": "Sarah Brager",
@@ -2028,8 +2261,8 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 22. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
-        "last_verified": "2026-09-22",
+        "completeness_note": "Public month-to-date evidence register updated through September 23. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "last_verified": "2026-09-23",
         "source_urls": [],
         "relationships": [
           {
@@ -2095,11 +2328,31 @@
           {
             "type": "associated_with",
             "target": "RES-BAY-2026-JAMA-HRVM-SUPPORTIVE-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-20-SB802"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-CAN-QC-2026-CULTURAL-SAFETY-HOMELESSNESS"
           }
         ]
       }
     ],
     "corrections_supersessions": [
+      {
+        "id": "CORR-CTI-2026-09-23-GUIDE-INTEGRITY",
+        "subject": "Citizens Transparency Institute field-guide download",
+        "correction_publication_date": "2026-09-23",
+        "action": "Pause new signups and downloads. Document-integrity review found the public PDF structurally malformed and missing substantive content on two detail pages; it should not be treated as an authoritative or complete guide until repaired and revalidated.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://bayevidence.com/citizens-transparency"
+        ],
+        "relationships": []
+      },
       {
         "id": "CORR-US-2026-09-16-COC-OPERATIVE-POSTURE",
         "subject": "FY 2026 Continuum of Care set-aside litigation",
