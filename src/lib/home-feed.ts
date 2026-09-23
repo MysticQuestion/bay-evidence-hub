@@ -46,6 +46,18 @@ export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
     fallbackImage: "civic",
   },
   {
+    id: "home-2026-09-20-sb802-sacramento-jpa",
+    kind: "Legal development",
+    publishedAt: "2026-09-20",
+    title: "California sets deadline for Sacramento-region homelessness authority",
+    publisher: "California Legislative Information",
+    geography: "Sacramento County · California",
+    summary:
+      "Chaptered SB 802 requires six local governments to establish a housing-and-homelessness joint powers authority by January 1, 2028. The law sets a governance deadline; it does not appropriate money, create housing capacity, transfer final local spending control, or establish outcomes.",
+    url: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802",
+    fallbackImage: "civic",
+  },
+  {
     id: "home-2026-09-16-first-circuit-coc-stay",
     kind: "Legal development",
     publishedAt: "2026-09-16",
