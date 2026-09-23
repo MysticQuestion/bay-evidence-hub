@@ -32,6 +32,17 @@ const DEVELOPMENTS = [
   },
   {
     status: "VERIFIED",
+    date: "September 20",
+    geography: "Sacramento County · California",
+    title: "SB 802 created a binding deadline for a regional homelessness authority",
+    changed:
+      "Chapter 417 requires Sacramento County and five cities to establish a housing-and-homelessness joint powers authority by January 1, 2028, with specified regional coordination, public-meeting, performance-goal, data-system, and Continuum of Care functions.",
+    boundary:
+      "The law does not apply to the Bay Area, appropriate money, create shelter or housing capacity, award contracts, or establish outcomes. Local governments retain final control over their own funds, programs, and land-use decisions.",
+    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802",
+  },
+  {
+    status: "VERIFIED",
     date: "September 16",
     geography: "United States · Santa Clara County and Bay Area CoCs",
     title: "First Circuit changed the operative posture of HUD's FY 2026 CoC set-aside",
@@ -141,6 +152,13 @@ const DEVELOPMENTS = [
 
 const LITERATURE_WATCH = [
   {
+    status: "VERIFIED MIXED-METHODS FINDINGS",
+    title: "Towards culturally safe holistic healthcare for Indigenous peoples experiencing homelessness in Montréal",
+    note:
+      "A September 23 single-hospital study combined a survey of 151 healthcare workers with interviews of 19 managers and clinicians. Staff reported limited practical knowledge, partial understanding of colonial trauma, stereotypes and racism, while community collaboration emerged as a proposed strategy. A 29% survey response, nonprobability sampling, social-desirability and service-selection bias, one site, and no patient outcome measures preclude causal or effectiveness claims. The study supplies international comparative evidence, not a Bay Area estimate.",
+    source: "https://doi.org/10.1186/s12913-026-15574-z",
+  },
+  {
     status: "VERIFIED QUALITATIVE FINDINGS",
     title: "Harm Reduction Vending Machines in Supportive Housing for Veterans",
     note:
@@ -194,7 +212,7 @@ function MonthlyEvidenceDigestPage() {
       <PageHeader
         eyebrow="September 2026 · Month-to-date register"
         title="Monthly Evidence Digest"
-        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 22, not the final September issue."
+        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 23, not the final September issue."
       />
       <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
         <section aria-labelledby="development-register">
