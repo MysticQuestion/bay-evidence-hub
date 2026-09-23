@@ -149,7 +149,8 @@ body:has(nav[aria-label="CTI section navigation"]) header:not(.prime-header):has
 /* CTI landing-page hierarchy. Keep Bay Evidence chrome independent from the
    institute identity, and use a single compact CTI mark in the hero. */
 body:has(nav[aria-label="CTI section navigation"]) .cti-landing-header > div::before {
-  display: none;
+  display: none !important;
+  content: none !important;
 }
 
 body:has(nav[aria-label="CTI section navigation"]) .cti-landing-mark {
