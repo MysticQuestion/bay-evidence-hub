@@ -47,6 +47,7 @@ import { Route as FundingReadinessRouteImport } from './routes/funding-readiness
 import { Route as FollowTheMoneyRouteImport } from './routes/follow-the-money'
 import { Route as EvidenceBriefRouteImport } from './routes/evidence-brief'
 import { Route as DocumentsRouteImport } from './routes/documents'
+import { Route as DevelopmentsRouteImport } from './routes/developments'
 import { Route as DataQualityRouteImport } from './routes/data-quality'
 import { Route as DataRouteImport } from './routes/data'
 import { Route as DashboardsRouteImport } from './routes/dashboards'
@@ -272,6 +273,11 @@ const DocumentsRoute = DocumentsRouteImport.update({
   path: '/documents',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DevelopmentsRoute = DevelopmentsRouteImport.update({
+  id: '/developments',
+  path: '/developments',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DataQualityRoute = DataQualityRouteImport.update({
   id: '/data-quality',
   path: '/data-quality',
@@ -462,6 +468,7 @@ export interface FileRoutesByFullPath {
   '/dashboards': typeof DashboardsRoute
   '/data': typeof DataRouteWithChildren
   '/data-quality': typeof DataQualityRoute
+  '/developments': typeof DevelopmentsRoute
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
@@ -535,6 +542,7 @@ export interface FileRoutesByTo {
   '/dashboards': typeof DashboardsRoute
   '/data': typeof DataRouteWithChildren
   '/data-quality': typeof DataQualityRoute
+  '/developments': typeof DevelopmentsRoute
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
@@ -609,6 +617,7 @@ export interface FileRoutesById {
   '/dashboards': typeof DashboardsRoute
   '/data': typeof DataRouteWithChildren
   '/data-quality': typeof DataQualityRoute
+  '/developments': typeof DevelopmentsRoute
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
@@ -684,6 +693,7 @@ export interface FileRouteTypes {
     | '/dashboards'
     | '/data'
     | '/data-quality'
+    | '/developments'
     | '/documents'
     | '/evidence-brief'
     | '/follow-the-money'
@@ -757,6 +767,7 @@ export interface FileRouteTypes {
     | '/dashboards'
     | '/data'
     | '/data-quality'
+    | '/developments'
     | '/documents'
     | '/evidence-brief'
     | '/follow-the-money'
@@ -830,6 +841,7 @@ export interface FileRouteTypes {
     | '/dashboards'
     | '/data'
     | '/data-quality'
+    | '/developments'
     | '/documents'
     | '/evidence-brief'
     | '/follow-the-money'
@@ -904,6 +916,7 @@ export interface RootRouteChildren {
   DashboardsRoute: typeof DashboardsRoute
   DataRoute: typeof DataRouteWithChildren
   DataQualityRoute: typeof DataQualityRoute
+  DevelopmentsRoute: typeof DevelopmentsRoute
   DocumentsRoute: typeof DocumentsRoute
   EvidenceBriefRoute: typeof EvidenceBriefRoute
   FollowTheMoneyRoute: typeof FollowTheMoneyRoute
@@ -1213,6 +1226,13 @@ declare module '@tanstack/react-router' {
       path: '/documents'
       fullPath: '/documents'
       preLoaderRoute: typeof DocumentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/developments': {
+      id: '/developments'
+      path: '/developments'
+      fullPath: '/developments'
+      preLoaderRoute: typeof DevelopmentsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/data-quality': {
@@ -1552,6 +1572,7 @@ const rootRouteChildren: RootRouteChildren = {
   DashboardsRoute: DashboardsRoute,
   DataRoute: DataRouteWithChildren,
   DataQualityRoute: DataQualityRoute,
+  DevelopmentsRoute: DevelopmentsRoute,
   DocumentsRoute: DocumentsRoute,
   EvidenceBriefRoute: EvidenceBriefRoute,
   FollowTheMoneyRoute: FollowTheMoneyRoute,
