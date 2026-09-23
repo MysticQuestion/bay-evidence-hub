@@ -51,7 +51,7 @@ export function buildGuideBlob(): Blob {
   if (base64.length !== EXPECTED_BASE64_LENGTH) {
     throw new Error("Guide asset is incomplete.");
   }
-  return new Blob([base64ToBytes(base64)], { type: "application/pdf" });
+  return new Blob([base64ToBytes(base64) as unknown as BlobPart], { type: "application/pdf" });
 }
 
 export function downloadGuide(): void {
