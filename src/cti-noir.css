@@ -57,14 +57,14 @@ body:has(nav[aria-label="CTI section navigation"]) nav[aria-label="CTI section n
   background: oklch(0.25 0.045 250 / 0.46);
 }
 
-body:has(nav[aria-label="CTI section navigation"]) header {
+body:has(nav[aria-label="CTI section navigation"]) header:not(.prime-header) {
   background:
     linear-gradient(120deg, oklch(0.07 0.016 260), oklch(0.12 0.035 250) 58%, oklch(0.07 0.015 260)) !important;
   border-color: oklch(0.52 0.045 250 / 0.28) !important;
   box-shadow: inset 0 -1px 0 oklch(0.82 0.04 245 / 0.08);
 }
 
-body:has(nav[aria-label="CTI section navigation"]) header h1 {
+body:has(nav[aria-label="CTI section navigation"]) header:not(.prime-header) h1 {
   background-image: linear-gradient(
     105deg,
     oklch(0.72 0.015 250) 0%,
@@ -121,7 +121,7 @@ body:has(nav[aria-label="CTI section navigation"]) .text-brick {
 
 /* Official CTI identity. The full logo leads the primary CTI landing page;
    the compact mark carries through guide, resource, OSINT, and project shells. */
-body:has(nav[aria-label="CTI section navigation"]) header > div::before {
+body:has(nav[aria-label="CTI section navigation"]) header:not(.prime-header) > div::before {
   content: "";
   display: block;
   width: clamp(8.5rem, 16vw, 12rem);
@@ -136,13 +136,49 @@ body:has(nav[aria-label="CTI section navigation"]) header > div::before {
     inset 0 0 0 1px oklch(1 0 0 / 0.35);
 }
 
-body:has(nav[aria-label="CTI section navigation"]) header:has(h1) > div::before {
+body:has(nav[aria-label="CTI section navigation"]) header:not(.prime-header):has(h1) > div::before {
   width: clamp(12rem, 23vw, 18rem);
   aspect-ratio: 1200 / 760;
   margin-bottom: 1.5rem;
   background:
     oklch(0.975 0.008 245)
     url('/cti/cti-logo.svg') center / calc(100% - 1.4rem) auto no-repeat;
+}
+
+
+/* CTI landing-page hierarchy. Keep Bay Evidence chrome independent from the
+   institute identity, and use a single compact CTI mark in the hero. */
+body:has(nav[aria-label="CTI section navigation"]) .cti-landing-header > div::before {
+  display: none;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) .cti-landing-mark {
+  display: block;
+  width: 5.25rem;
+  height: auto;
+  flex: 0 0 auto;
+  padding: .32rem .4rem;
+  border: 1px solid oklch(0.8 0.025 248 / 0.2);
+  background: oklch(0.965 0.012 245);
+  box-shadow: 0 10px 26px -20px oklch(0.7 0.13 250 / 0.42);
+}
+
+body:has(nav[aria-label="CTI section navigation"]) .cti-section-nav__scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) .cti-section-nav__scroll::-webkit-scrollbar {
+  display: none;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) .cti-section-nav__scroll a {
+  border: 1px solid transparent;
+}
+
+body:has(nav[aria-label="CTI section navigation"]) .cti-section-nav__scroll a:hover,
+body:has(nav[aria-label="CTI section navigation"]) .cti-section-nav__scroll a[aria-current="page"] {
+  border-color: oklch(0.68 0.06 248 / 0.34);
 }
 
 body:has(nav[aria-label="CTI section navigation"]) main > section:first-child {
@@ -165,7 +201,7 @@ body:has(nav[aria-label="CTI section navigation"]) main > section:first-child::a
   pointer-events: none;
 }
 
-body:has(nav[aria-label="CTI section navigation"]) footer > div::before {
+body:has(nav[aria-label="CTI section navigation"]) footer:not(.prime-footer) > div::before {
   content: "";
   display: block;
   width: clamp(6.5rem, 10vw, 8.5rem);
@@ -178,18 +214,40 @@ body:has(nav[aria-label="CTI section navigation"]) footer > div::before {
 }
 
 @media (max-width: 640px) {
-  body:has(nav[aria-label="CTI section navigation"]) header > div::before {
+  body:has(nav[aria-label="CTI section navigation"]) header:not(.prime-header) > div::before {
     width: 9.5rem;
     margin-bottom: 1rem;
   }
 
-  body:has(nav[aria-label="CTI section navigation"]) header:has(h1) > div::before {
+  body:has(nav[aria-label="CTI section navigation"]) header:not(.prime-header):has(h1) > div::before {
     width: 12.5rem;
   }
 
   body:has(nav[aria-label="CTI section navigation"]) main > section:first-child::after {
     right: -7rem;
     opacity: 0.025;
+  }
+}
+
+
+@media (max-width: 640px) {
+  body:has(nav[aria-label="CTI section navigation"]) .cti-landing-mark {
+    width: 4.35rem;
+    padding: .24rem .3rem;
+  }
+
+  body:has(nav[aria-label="CTI section navigation"]) .cti-hero-meta {
+    align-items: flex-start;
+  }
+
+  body:has(nav[aria-label="CTI section navigation"]) .cti-section-nav {
+    box-shadow: 0 10px 30px -26px oklch(0.72 0.11 248 / 0.5);
+  }
+
+  /* The CTI page already supplies its own task navigation. Removing the
+     publication category rail on small screens avoids two stacked nav bars. */
+  body:has(nav[aria-label="CTI section navigation"]) .prime-nav {
+    display: none;
   }
 }
 
