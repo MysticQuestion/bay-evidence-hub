@@ -5,8 +5,8 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#1b2bd4",
+  "background_color": "#191816",
+  "theme_color": "#191816",
   "icons": [
     {
       "src": "/brand/bay-evidence-mark-transparent.svg",
