@@ -119,7 +119,7 @@ function PrivacyPage() {
         </section>
 
         <p className="font-mono text-xs uppercase tracking-wide text-muted-foreground">
-          Public summary last reviewed August 18, 2026. This page will be revised when collection,
+          Public summary last reviewed September 22, 2026. This page will be revised when collection,
           hosting, analytics, or storage systems materially change.
         </p>
       </main>
