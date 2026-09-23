@@ -1,7 +1,46 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-22T12:54:11.817Z",
+  "updatedAt": "2026-09-23T12:55:15.265Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-1449f685f5b67748",
+      "dedupeKey": "doi:10.1186/s12913-026-15574-z",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Towards culturally safe holistic healthcare for Indigenous peoples experiencing homelessness in Montréal: a mixed-methods study among healthcare professionals",
+      "authors": [
+        "Jessica Neicun",
+        "Stéphanie Marsan",
+        "Lucie-Catherine Ouimet",
+        "Julie Bruneau"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12913-026-15574-z",
+      "canonicalUrl": "https://doi.org/10.1186/s12913-026-15574-z",
+      "publicationDate": "2026-09-23",
+      "retrievalDate": "2026-09-23T12:55:15.265Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-19415f38586214f6",
       "dedupeKey": "doi:10.1001/jamanetworkopen.2026.35246",
