@@ -249,46 +249,62 @@ function CitizensTransparencyHome() {
 
   return (
     <div className="bg-background text-foreground">
-      <header className="border-b border-border bg-[var(--stone-ink)] text-[var(--stone-paper)]">
-        <div className="mx-auto max-w-7xl px-6 py-5">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <Link to="/" className="font-mono text-[10px] uppercase tracking-[.18em] text-[var(--stone-paper)]/70 hover:text-[var(--stone-paper)]">
-              Bay Evidence / Institutional project
-            </Link>
-            <div className="border border-[var(--stone-paper)]/30 px-3 py-1 font-mono text-[10px] uppercase tracking-[.16em]">
-              Public beta · Reviewed 15 Aug 2026
+      <header className="cti-landing-header border-b border-border bg-[var(--stone-ink)] text-[var(--stone-paper)]">
+        <div className="mx-auto max-w-7xl px-5 py-4 sm:px-6 sm:py-5">
+          <div className="cti-hero-meta flex flex-wrap items-center justify-between gap-3">
+            <div className="flex min-w-0 items-center gap-3">
+              <img
+                src="/cti/cti-mark.svg"
+                alt=""
+                aria-hidden="true"
+                className="cti-landing-mark"
+                width={880}
+                height={360}
+              />
+              <Link to="/" className="font-mono text-[9px] uppercase tracking-[.16em] text-[var(--stone-paper)]/65 hover:text-[var(--stone-paper)] sm:text-[10px] sm:tracking-[.18em]">
+                Bay Evidence / Institutional project
+              </Link>
+            </div>
+            <div className="border border-[var(--stone-paper)]/25 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[.14em] text-[var(--stone-paper)]/75 sm:px-3 sm:text-[10px] sm:tracking-[.16em]">
+              Public beta · Reviewed 22 Sep 2026
             </div>
           </div>
-          <div className="grid gap-10 py-16 lg:grid-cols-[1.25fr_.75fr] lg:items-end">
+
+          <div className="grid gap-8 py-10 sm:py-14 lg:grid-cols-[1.25fr_.75fr] lg:items-end lg:gap-10 lg:py-16">
             <div>
-              <div className="font-mono text-xs uppercase tracking-[.22em] text-[var(--stone-rust-light)]">
+              <div className="font-mono text-[11px] uppercase tracking-[.19em] text-[var(--stone-rust-light)] sm:text-xs sm:tracking-[.22em]">
                 Citizens Transparency Institute
               </div>
-              <h1 className="mt-5 max-w-5xl bg-none font-serif text-5xl leading-[.98] !text-[var(--stone-paper)] sm:text-7xl lg:text-[5.8rem]">
+              <h1 className="mt-4 max-w-5xl bg-none font-serif text-[2.65rem] leading-[.98] !text-[var(--stone-paper)] sm:mt-5 sm:text-7xl lg:text-[5.8rem]">
                 Find the record. Test the claim. Know what is held about you.
               </h1>
             </div>
-            <div className="border-l border-[var(--stone-paper)]/25 pl-6">
-              <p className="font-serif text-xl leading-relaxed text-[var(--stone-paper)]/85">
+            <div className="border-t border-[var(--stone-paper)]/20 pt-5 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
+              <p className="max-w-xl font-serif text-lg leading-relaxed text-[var(--stone-paper)]/82 sm:text-xl">
                 A public-interest civic intelligence center for people who need evidence, procedural leverage, and a reliable starting point.
               </p>
-              <a href="/citizens-transparency/projects" className="mt-7 inline-flex min-h-11 items-center gap-2 border border-[var(--stone-paper)] px-4 py-2 text-sm font-semibold hover:bg-[var(--stone-paper)] hover:text-[var(--stone-ink)]">
-                Choose a path <ArrowRight size={16} aria-hidden="true" />
-              </a>
+              <div className="mt-6 flex flex-wrap gap-3 sm:mt-7">
+                <a href="#field-guide" className="inline-flex min-h-11 items-center gap-2 border border-[var(--stone-paper)] bg-[var(--stone-paper)] px-4 py-2 text-sm font-semibold text-[var(--stone-ink)] hover:bg-transparent hover:text-[var(--stone-paper)]">
+                  Get the field guide <Download size={16} aria-hidden="true" />
+                </a>
+                <a href="/citizens-transparency/projects" className="inline-flex min-h-11 items-center gap-2 border border-[var(--stone-paper)]/55 px-4 py-2 text-sm font-semibold hover:border-[var(--stone-paper)] hover:bg-[var(--stone-paper)] hover:text-[var(--stone-ink)]">
+                  Choose a path <ArrowRight size={16} aria-hidden="true" />
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </header>
 
-      <nav className="border-b border-border bg-background" aria-label="CTI section navigation">
-        <div className="mx-auto flex max-w-7xl gap-6 overflow-x-auto px-6 py-3 font-mono text-[10px] uppercase tracking-[.13em]">
-          <Link to="/citizens-transparency">Start</Link>
-          <a href="/citizens-transparency/projects">Projects</a>
-          <a href="/citizens-transparency/records-request">Records request</a>
-          <Link to="/citizens-transparency/osint">OSINT method</Link>
-          <a href="/citizens-transparency/your-data">Your data</a>
-          <Link to="/citizens-transparency/resources">Resource library</Link>
-          <a href="/citizens-transparency/safety">Safety & ethics</a>
+      <nav className="cti-section-nav border-b border-border bg-background" aria-label="CTI section navigation">
+        <div className="cti-section-nav__scroll mx-auto flex max-w-7xl snap-x snap-proximity gap-2 overflow-x-auto px-4 py-2 font-mono text-[10px] uppercase tracking-[.12em] sm:gap-3 sm:px-6">
+          <Link to="/citizens-transparency" className="inline-flex min-h-11 shrink-0 snap-start items-center whitespace-nowrap px-3">Start</Link>
+          <a href="/citizens-transparency/projects" className="inline-flex min-h-11 shrink-0 snap-start items-center whitespace-nowrap px-3">Projects</a>
+          <a href="/citizens-transparency/records-request" className="inline-flex min-h-11 shrink-0 snap-start items-center whitespace-nowrap px-3">Records request</a>
+          <Link to="/citizens-transparency/osint" className="inline-flex min-h-11 shrink-0 snap-start items-center whitespace-nowrap px-3">OSINT method</Link>
+          <a href="/citizens-transparency/your-data" className="inline-flex min-h-11 shrink-0 snap-start items-center whitespace-nowrap px-3">Your data</a>
+          <Link to="/citizens-transparency/resources" className="inline-flex min-h-11 shrink-0 snap-start items-center whitespace-nowrap px-3">Resource library</Link>
+          <a href="/citizens-transparency/safety" className="inline-flex min-h-11 shrink-0 snap-start items-center whitespace-nowrap px-3">Safety & ethics</a>
         </div>
       </nav>
 
