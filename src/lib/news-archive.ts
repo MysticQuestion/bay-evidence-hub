@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-23-061",
+    publishedAt: "2026-09-23",
+    title: "Towards culturally safe holistic healthcare for Indigenous peoples experiencing homelessness in Montréal",
+    publisher: "BMC Health Services Research",
+    geography: "Montréal · Quebec · Canada",
+    county: "Regional",
+    topic: "Indigenous homelessness · Cultural safety · Healthcare delivery · Mixed-methods research",
+    articleType: "analysis",
+    sourceUrl: "https://link.springer.com/article/10.1186/s12913-026-15574-z",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "International comparative evidence, not a Bay Area estimate. The single-hospital mixed-methods study combined 151 staff survey responses with 19 interviews. Nonprobability sampling, a 29% survey response, possible social-desirability and selection bias, and the absence of patient outcome measures preclude causal or effectiveness claims.",
+  },
+  {
     id: "NA-2026-09-21-059",
     publishedAt: "2026-09-21",
     title: "Harm Reduction Vending Machines in Supportive Housing for Veterans",
@@ -53,6 +67,20 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     intakeSource: "Manual editorial review",
     editorNote:
       "Primary signed proclamation. It declares a statewide emergency, identifies people experiencing homelessness as facing disproportionate risk, and directs preparedness that includes possible shelter support. It does not itself open shelters, mandate local outreach, identify capacity, appropriate homelessness-specific money, or establish future storm impacts.",
+  },
+  {
+    id: "NA-2026-09-20-060",
+    publishedAt: "2026-09-20",
+    title: "SB 802: Sacramento regional housing and homelessness joint powers authority",
+    publisher: "California Legislative Information",
+    geography: "Sacramento County · California",
+    county: "California",
+    topic: "Regional governance · Continuum of Care · Homelessness coordination · State law",
+    articleType: "analysis",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary chaptered statute, Chapter 417. It requires six Sacramento-region governments to establish a joint powers authority by January 1, 2028, and assigns specified regional coordination and Continuum of Care functions. It provides no appropriation, housing unit, shelter bed, contract award, expenditure, or demonstrated outcome, and local governments retain final control over their own funds, programs, and land-use decisions.",
   },
   {
     id: "NA-2026-09-16-056",
