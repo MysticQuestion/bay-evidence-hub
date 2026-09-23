@@ -19,6 +19,23 @@ export const Route = createFileRoute("/people")({
 
 const JOURNALISTS = [
   {
+    id: "JRN-TONY-RODRIGUEZ",
+    name: "Tony Rodriguez",
+    outlet: "CapRadio",
+    role: "Local Government & Communities Reporter",
+    geographies: ["Sacramento", "California"],
+    topics: ["Local government", "Homelessness policy", "Regional governance"],
+    profile: "https://www.capradio.org/about/bios/tony-rodriguez/",
+    lastVerified: "September 23, 2026",
+    articles: [
+      {
+        title: "Sacramento-area governments must team up on homelessness under new law",
+        date: "2026-09-22",
+        url: "https://www.capradio.org/articles/2026/09/22/sacramento-area-governments-must-team-up-on-homelessness-under-new-law/",
+      },
+    ],
+  },
+  {
     id: "JRN-SARAH-BRAGER",
     name: "Sarah Brager",
     outlet: "San Francisco Chronicle",
