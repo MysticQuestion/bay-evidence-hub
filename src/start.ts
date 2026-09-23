@@ -26,7 +26,8 @@ const CSP_DIRECTIVES = [
   // SeeClickFix API (server function only; browser never fetches this directly)
   // No connect-src needed for browser-direct XHR since all SeeClickFix calls
   // happen server-side via the getOak311Encampments server function.
-  "connect-src 'self'",
+  // Lovable Cloud (Supabase) REST endpoint for the CTI guide signup insert.
+  "connect-src 'self' https://bvjgbrjltpxxzcckfoye.supabase.co",
   // Editorial images plus YouTube thumbnails used by the video library
   "img-src 'self' data: https://storage.googleapis.com https://images.unsplash.com https://i.ytimg.com https://img.youtube.com",
   "frame-ancestors 'none'",

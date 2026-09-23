@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { useMemo, useState } from "react";
 
+import { CtiFieldGuide } from "@/components/cti-field-guide";
 import { CTI_CATEGORIES, CTI_RESOURCES } from "@/lib/cti-resources";
 
 export const Route = createFileRoute("/citizens-transparency")({
@@ -292,6 +293,8 @@ function CitizensTransparencyHome() {
       </nav>
 
       <main>
+        <CtiFieldGuide />
+
         <section id="start" className="mx-auto max-w-7xl scroll-mt-36 px-6 py-16">
           <div className="grid gap-8 border-b-2 border-[var(--stone-ink)] pb-5 md:grid-cols-[.55fr_1.45fr]">
             <div className="small-caps text-xs text-brick">Start with the task</div>

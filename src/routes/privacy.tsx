@@ -74,6 +74,24 @@ function PrivacyPage() {
         </section>
 
         <section className="space-y-4">
+          <h2 className="font-serif text-3xl">CTI guide signups</h2>
+          <p className="leading-relaxed text-foreground/85">
+            When a reader unlocks a Citizens Transparency Institute guide, Bay Evidence records the
+            submitted email address, the consent confirmation and its version, the guide source and
+            landing page, any campaign parameters present in the page URL (utm_source, utm_medium,
+            utm_campaign), the referring page reported by the browser, and the signup and download
+            timestamps. That record is stored in the site database and is used to unlock and deliver
+            the requested guide and to send the CTI research updates and occasional Bay Evidence
+            announcements the reader explicitly opted into.
+          </p>
+          <p className="leading-relaxed text-foreground/85">
+            Mailing delivery is not yet connected. Once it is, every message will include an opt-out
+            mechanism, and readers may also request removal by contacting the editorial desk at the
+            address below.
+          </p>
+        </section>
+
+        <section className="space-y-4">
           <h2 className="font-serif text-3xl">People represented in the evidence record</h2>
           <p className="leading-relaxed text-foreground/85">
             Bay Evidence generally publishes aggregate or anonymized population data, professional
