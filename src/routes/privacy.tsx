@@ -76,18 +76,17 @@ function PrivacyPage() {
         <section className="space-y-4">
           <h2 className="font-serif text-3xl">CTI guide signups</h2>
           <p className="leading-relaxed text-foreground/85">
-            When a reader unlocks a Citizens Transparency Institute guide, Bay Evidence records the
-            submitted email address, the consent confirmation and its version, the guide source and
-            landing page, any campaign parameters present in the page URL (utm_source, utm_medium,
-            utm_campaign), the referring page reported by the browser, and the signup and download
-            timestamps. That record is stored in the site database and is used to unlock and deliver
-            the requested guide and to send the CTI research updates and occasional Bay Evidence
-            announcements the reader explicitly opted into.
+            New Citizens Transparency Institute guide signups and downloads were paused on September
+            23, 2026, while Bay Evidence completes document-integrity and database-policy checks. For
+            records created before the pause, the site database may contain the submitted email
+            address, consent confirmation and version, guide source and landing page, campaign
+            parameters present in the page URL, browser-reported referrer, and system-generated
+            signup or download timestamps.
           </p>
           <p className="leading-relaxed text-foreground/85">
-            Mailing delivery is not yet connected. Once it is, every message will include an opt-out
-            mechanism, and readers may also request removal by contacting the editorial desk at the
-            address below.
+            Mailing delivery is not connected. Readers may request removal of an existing signup
+            record by contacting the editorial desk at the address below. The signup surface will
+            not return until the downloadable file and applicable access controls have been checked.
           </p>
         </section>
 
@@ -119,7 +118,7 @@ function PrivacyPage() {
         </section>
 
         <p className="font-mono text-xs uppercase tracking-wide text-muted-foreground">
-          Public summary last reviewed September 22, 2026. This page will be revised when collection,
+          Public summary last reviewed September 23, 2026. This page will be revised when collection,
           hosting, analytics, or storage systems materially change.
         </p>
       </main>
