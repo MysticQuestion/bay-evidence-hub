@@ -23,6 +23,8 @@ html body #lovable-badge{display:none!important;visibility:hidden!important;poin
   .prime-wordmark small{display:none}
   .prime-wordmark strong{font-size:1.05rem}
   .prime-actions{gap:.35rem}
+  .prime-search-trigger{width:2.25rem;min-width:2.25rem;min-height:2.25rem;justify-content:center;padding:.45rem}
+  .prime-search-label,.prime-search-shortcut{display:none!important}
   .prime-utility-label{padding-inline:.35rem;font-size:.62rem}
   .prime-nav-scroll{padding-left:1rem!important;padding-right:1rem!important;gap:1rem;scroll-snap-type:x proximity}
   .prime-nav a{scroll-snap-align:start;font-size:.58rem}
