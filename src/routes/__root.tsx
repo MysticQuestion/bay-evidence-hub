@@ -72,13 +72,16 @@ function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <div className="stone-section-kicker justify-center">Archive notice</div>
+        <div className="stone-section-kicker justify-center">
+          Archive notice
+        </div>
         <h1 className="mt-4 font-serif text-7xl text-foreground">404</h1>
         <h2 className="mt-4 font-serif text-2xl text-foreground">
           This record is not in the archive.
         </h2>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          The page may have moved, been corrected, or never existed at this address.
+          The page may have moved, been corrected, or never existed at this
+          address.
         </p>
         <div className="mt-6">
           <Link
@@ -103,8 +106,8 @@ function ErrorComponent({ reset }: { error: Error; reset: () => void }) {
           This page did not load.
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          Try the route again or return to the front page. No finding should depend on a failed
-          interface state.
+          Try the route again or return to the front page. No finding should
+          depend on a failed interface state.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <button
@@ -128,71 +131,95 @@ function ErrorComponent({ reset }: { error: Error; reset: () => void }) {
   );
 }
 
-export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
-    meta: [
-      { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { name: "theme-color", content: "#1b2bd4" },
-      {
-        title: "Bay Evidence — Investigative research on homelessness, housing, and public systems",
-      },
-      {
-        name: "description",
-        content:
-          "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
-      },
-      { name: "author", content: "Eric-Michael Wilson II · Bay Evidence" },
-      {
-        property: "og:title",
-        content: "Bay Evidence — Homelessness, housing, and public systems",
-      },
-      {
-        property: "og:description",
-        content:
-          "Original research and accountability reporting backed by public records, data, explicit methods, and a public corrections record.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      {
-        name: "twitter:title",
-        content: "Bay Evidence — Homelessness, housing, and public systems",
-      },
-      {
-        name: "twitter:description",
-        content: "Independent evidence and accountability reporting in the San Francisco Bay Area.",
-      },
-      { property: "og:image", content: "https://bayevidence.com/og-bay-evidence.svg" },
-      { name: "twitter:image", content: "https://bayevidence.com/og-bay-evidence.svg" },
-    ],
-    links: [
-      { rel: "stylesheet", href: appCss },
-      { rel: "stylesheet", href: stonePaperCss },
-      { rel: "stylesheet", href: ctiNoirCss },
-      { rel: "stylesheet", href: trustHardeningCss },
-      { rel: "icon", href: "/brand/bay-evidence-mark-transparent.svg", type: "image/svg+xml", sizes: "any" },
-      { rel: "apple-touch-icon", href: "/brand/bay-evidence-mark.webp", sizes: "320x320" },
-      { rel: "manifest", href: "/site.webmanifest" },
-      {
-        rel: "alternate",
-        type: "application/rss+xml",
-        title: "Bay Evidence News",
-        href: "/news.xml",
-      },
-      {
-        rel: "alternate",
-        type: "application/rss+xml",
-        title: "Bay Evidence Changes",
-        href: "/changes.xml",
-      },
-    ],
-    scripts: [{ type: "application/ld+json", children: JSON.stringify(PUBLICATION_SCHEMA) }],
-  }),
-  shellComponent: RootShell,
-  component: RootComponent,
-  notFoundComponent: NotFoundComponent,
-  errorComponent: ErrorComponent,
-});
+export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
+  {
+    head: () => ({
+      meta: [
+        { charSet: "utf-8" },
+        { name: "viewport", content: "width=device-width, initial-scale=1" },
+        { name: "theme-color", content: "#1b2bd4" },
+        {
+          title:
+            "Bay Evidence — Investigative research on homelessness, housing, and public systems",
+        },
+        {
+          name: "description",
+          content:
+            "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
+        },
+        { name: "author", content: "Eric-Michael Wilson II · Bay Evidence" },
+        {
+          property: "og:title",
+          content: "Bay Evidence — Homelessness, housing, and public systems",
+        },
+        {
+          property: "og:description",
+          content:
+            "Original research and accountability reporting backed by public records, data, explicit methods, and a public corrections record.",
+        },
+        { property: "og:type", content: "website" },
+        { name: "twitter:card", content: "summary_large_image" },
+        {
+          name: "twitter:title",
+          content: "Bay Evidence — Homelessness, housing, and public systems",
+        },
+        {
+          name: "twitter:description",
+          content:
+            "Independent evidence and accountability reporting in the San Francisco Bay Area.",
+        },
+        {
+          property: "og:image",
+          content: "https://bayevidence.com/og-bay-evidence.svg",
+        },
+        {
+          name: "twitter:image",
+          content: "https://bayevidence.com/og-bay-evidence.svg",
+        },
+      ],
+      links: [
+        { rel: "stylesheet", href: appCss },
+        { rel: "stylesheet", href: stonePaperCss },
+        { rel: "stylesheet", href: ctiNoirCss },
+        { rel: "stylesheet", href: trustHardeningCss },
+        {
+          rel: "icon",
+          href: "/brand/bay-evidence-mark-transparent.svg",
+          type: "image/svg+xml",
+          sizes: "any",
+        },
+        {
+          rel: "apple-touch-icon",
+          href: "/brand/bay-evidence-mark.webp",
+          sizes: "320x320",
+        },
+        { rel: "manifest", href: "/site.webmanifest" },
+        {
+          rel: "alternate",
+          type: "application/rss+xml",
+          title: "Bay Evidence News",
+          href: "/news.xml",
+        },
+        {
+          rel: "alternate",
+          type: "application/rss+xml",
+          title: "Bay Evidence Changes",
+          href: "/changes.xml",
+        },
+      ],
+      scripts: [
+        {
+          type: "application/ld+json",
+          children: JSON.stringify(PUBLICATION_SCHEMA),
+        },
+      ],
+    }),
+    shellComponent: RootShell,
+    component: RootComponent,
+    notFoundComponent: NotFoundComponent,
+    errorComponent: ErrorComponent,
+  },
+);
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
@@ -215,7 +242,9 @@ function RootShell({ children }: { children: ReactNode }) {
 }
 
 function ReportTrustBand() {
-  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const pathname = useRouterState({
+    select: (state) => state.location.pathname,
+  });
   const report = REPORT_METADATA[pathname];
   if (!report) return null;
 
@@ -291,17 +320,19 @@ function RootComponent() {
 
     const protectBayEvidenceBrand = () => {
       document.getElementById("lovable-badge")?.remove();
-      document.querySelectorAll<HTMLLinkElement>('link[rel~="icon"]').forEach((link) => {
-        const href = link.getAttribute("href") ?? "";
-        let pathname = href;
-        try {
-          pathname = new URL(href, window.location.origin).pathname;
-        } catch {
-          link.remove();
-          return;
-        }
-        if (!approvedIconPaths.has(pathname)) link.remove();
-      });
+      document
+        .querySelectorAll<HTMLLinkElement>('link[rel~="icon"]')
+        .forEach((link) => {
+          const href = link.getAttribute("href") ?? "";
+          let pathname = href;
+          try {
+            pathname = new URL(href, window.location.origin).pathname;
+          } catch {
+            link.remove();
+            return;
+          }
+          if (!approvedIconPaths.has(pathname)) link.remove();
+        });
     };
 
     protectBayEvidenceBrand();
