@@ -22,6 +22,23 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-20-056",
+    rank: 56,
+    status: "IMPLEMENTATION",
+    title: "California requires Sacramento-region homelessness authority by 2028",
+    summary:
+      "Chapter 417 (SB 802), signed September 20, requires Sacramento County and the cities of Sacramento, Elk Grove, Rancho Cordova, Citrus Heights, and Folsom to establish a housing-and-homelessness joint powers authority by January 1, 2028. The authority must coordinate specified regional functions and assume Continuum of Care oversight while preserving federal composition rules.",
+    whyItMatters:
+      "The law converts a long-running regional-coordination proposal into a binding governance deadline. It is a California comparator, not a Bay Area mandate, and it does not appropriate money, create shelter or housing capacity, award contracts, or establish housing outcomes.",
+    watch:
+      "The joint-powers agreement, voting and community-participation rules, transfer of Continuum of Care functions, public performance goals, HMIS and coordinated-access governance, local budget decisions, transition risk, and measured prevention, placement, and retention outcomes.",
+    geography: "Sacramento County · California",
+    sourceClass: "Primary chaptered state statute · regional authority required; formation and implementation pending",
+    publishedAt: "2026-09-20",
+    updatedAt: "2026-09-23T08:46:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802",
+  },
+  {
     id: "BE-2026-09-21-055",
     rank: 55,
     status: "IMPLEMENTATION",
