@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-23T08:46:00-07:00",
+  "generated_through": "2026-09-24T08:16:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,58 @@
   "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED",
+        "headline": "HUD reopens the FY 2026 Continuum of Care competition with a September 30 application deadline",
+        "date": "2026-09-18",
+        "geography": [
+          "United States",
+          "Bay Area Continuums of Care"
+        ],
+        "what_changed": "After the First Circuit stayed the lower-court judgment during appeal, HUD posted version 5 of the FY 2026 Continuum of Care and Youth Homelessness Demonstration Program notice. The federal listing was last updated September 18 and sets an electronic application deadline of September 30, 2026 at 8 p.m. Eastern.",
+        "authority": "U.S. Department of Housing and Urban Development under funding opportunity CPD-2600-DC-0025",
+        "operative_stage": "COMPETITION_REOPENED_APPLICATIONS_DUE_AWARDS_PENDING",
+        "status": "VERIFIED",
+        "why_it_matters": "Bay Area Continuums of Care moved from litigation-driven uncertainty to a compressed application period. The listing identifies $4.04 billion in program funding and 7,000 expected awards, but no local award, obligation, expenditure, housing placement or program outcome is established.",
+        "unresolved": [
+          "Bay Area consolidated applications and project-priority lists submitted by the deadline",
+          "Projects reduced, reclassified or omitted under the reopened notice",
+          "Further appellate action and final disposition of the underlying litigation",
+          "HUD award decisions, grant agreements, obligations and expenditures",
+          "Effects on permanent-housing capacity, placements and housing retention"
+        ],
+        "last_verified": "2026-09-24",
+        "source_urls": [
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+          "https://localnewsmatters.org/2026/09/23/hud-homeless-funding-deadline-sept-30/"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "JUD-US-1C-2026-09-16-COC-STAY"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-US-HUD-2026-COC-NOFO-TOTAL"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-US-HUD-FY26-COC-COMPETITION"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-US-HUD-2026-COC-REOPENING-STAGE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
+          },
+          {
+            "type": "associated_with",
+            "target": "JRN-ALY-BROWN"
+          }
+        ]
+      },
       {
         "id": "DEV-CA-2026-09-20-SB802",
         "headline": "California requires Sacramento-region governments to form a housing and homelessness authority by 2028",
@@ -680,6 +732,32 @@
     ],
     "funding_contracts": [
       {
+        "id": "FUND-US-HUD-2026-COC-NOFO-TOTAL",
+        "name": "FY 2026 Continuum of Care and Youth Homelessness Demonstration Program competition",
+        "amount_usd": 4040000000,
+        "stage": "COMPETITION_REOPENED_APPLICATIONS_DUE_AWARDS_PENDING",
+        "authorized_vs_spent": "The federal listing states the amount of program funding available and an estimate of 7,000 awards. It does not establish awards, obligations, grant agreements, expenditures, Bay Area allocations or housing outcomes.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-24",
+        "source_urls": [
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "PROG-US-HUD-FY26-COC-COMPETITION"
+          },
+          {
+            "type": "follows_from",
+            "target": "JUD-US-1C-2026-09-16-COC-STAY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
+          }
+        ]
+      },
+      {
         "id": "FUND-OAK-2026-WDIH-PILOT",
         "name": "Oakland Workforce Development and Interim Housing Pilot financing",
         "amount_usd": 1000000,
@@ -711,13 +789,14 @@
         "id": "FUND-US-HUD-2026-COC-SET-ASIDE",
         "name": "FY 2026 Continuum of Care transitional-housing and supportive-services-only set-aside",
         "amount_usd": 1300000000,
-        "stage": "SET_ASIDE_IN_FUNDING_NOTICE_INTERIM_LITIGATION",
-        "authorized_vs_spent": "The appellate stay permits implementation while appeal proceeds. It is not a project award, obligation, expenditure or outcome.",
+        "stage": "SET_ASIDE_IN_REOPENED_COMPETITION_INTERIM_LITIGATION",
+        "authorized_vs_spent": "The appellate stay permits implementation and the competition is reopened. The set-aside remains a funding-notice term—not a project award, obligation, expenditure or outcome.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-19",
+        "last_verified": "2026-09-24",
         "source_urls": [
           "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
-          "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/"
+          "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/",
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded"
         ],
         "relationships": [
           {
@@ -727,6 +806,14 @@
           {
             "type": "associated_with",
             "target": "ORG-US-HUD"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-US-HUD-FY26-COC-COMPETITION"
           }
         ]
       },
@@ -794,10 +881,11 @@
         "holding_or_stage": "The panel granted HUD a stay pending appeal, permitting implementation of the challenged FY 2026 CoC set-aside for now. It concluded HUD was likely to succeed on the narrow notice-and-comment question and cited the December 1 award deadline.",
         "authority_boundary": "Interim stay only; no final merits judgment, grant award or program-effect finding.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-19",
+        "last_verified": "2026-09-24",
         "source_urls": [
           "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
-          "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/"
+          "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/",
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded"
         ],
         "relationships": [
           {
@@ -811,6 +899,14 @@
           {
             "type": "associated_with",
             "target": "ORG-US-HUD"
+          },
+          {
+            "type": "affects",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          },
+          {
+            "type": "affects",
+            "target": "PROG-US-HUD-FY26-COC-COMPETITION"
           }
         ]
       },
@@ -1115,6 +1211,35 @@
     "data_releases_metrics": [],
     "programs_interventions": [
       {
+        "id": "PROG-US-HUD-FY26-COC-COMPETITION",
+        "name": "FY 2026 Continuum of Care Competition and Youth Homelessness Demonstration Program grants",
+        "geography": [
+          "United States",
+          "Bay Area Continuums of Care"
+        ],
+        "population": "People experiencing homelessness and youth age 24 or younger experiencing homelessness, subject to project and program eligibility",
+        "implementation_status": "Version 5 of the funding opportunity was reopened September 18; electronic applications are due September 30, 2026 at 8 p.m. Eastern; awards, obligations, expenditures and outcomes remain pending",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-24",
+        "source_urls": [
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-US-HUD-2026-COC-NOFO-TOTAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
+          }
+        ]
+      },
+      {
         "id": "PROG-BAY-VA-HRVM-SUPPORTIVE-HOUSING",
         "name": "San Francisco VA harm-reduction vending machines in permanent supportive housing",
         "geography": [
@@ -1338,6 +1463,31 @@
       }
     ],
     "claims_verification": [
+      {
+        "id": "CLM-US-HUD-2026-COC-REOPENING-STAGE",
+        "claim": "Reopening the FY 2026 CoC competition means HUD has already awarded or spent the listed $4.04 billion and the litigation is over.",
+        "assessment": "The September 18 federal listing establishes an open application stage and a September 30 deadline. The $4.04 billion figure is listed program funding, not an award, obligation or expenditure; the First Circuit order is an interim stay and the appeal remains pending.",
+        "status": "DISPUTED",
+        "last_verified": "2026-09-24",
+        "source_urls": [
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+          "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-US-HUD-2026-COC-NOFO-TOTAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "JUD-US-1C-2026-09-16-COC-STAY"
+          }
+        ]
+      },
       {
         "id": "CLM-CA-SB802-GOVERNANCE-BOUNDARY",
         "claim": "SB 802 itself funds or creates housing and transfers final local spending or land-use authority to the new Sacramento regional body.",
@@ -1838,9 +1988,10 @@
           "United States"
         ],
         "status": "VERIFIED",
-        "last_verified": "2026-09-13",
+        "last_verified": "2026-09-24",
         "source_urls": [
-          "https://www.hud.gov/"
+          "https://www.hud.gov/",
+          "https://www.hud.gov/hud-partners/community-coc"
         ],
         "relationships": [
           {
@@ -1850,6 +2001,14 @@
           {
             "type": "associated_with",
             "target": "POL-US-HUD-2026-COC-INCENTIVE-NOTICE"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-US-HUD-FY26-COC-COMPETITION"
           }
         ]
       },
@@ -1920,6 +2079,41 @@
       }
     ],
     "journalists_contributors": [
+      {
+        "id": "JRN-ALY-BROWN",
+        "name": "Aly Brown",
+        "outlet": "Bay City News",
+        "public_role": "Reporter",
+        "geography": [
+          "Bay Area",
+          "California"
+        ],
+        "topics": [
+          "Homelessness policy",
+          "Federal funding",
+          "Continuum of Care"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Bay Area homeless response leaders scramble to meet HUD's latest deadline",
+            "published_at": "2026-09-23",
+            "url": "https://localnewsmatters.org/2026/09/23/hud-homeless-funding-deadline-sept-30/"
+          }
+        ],
+        "public_profile_url": "https://localnewsmatters.org/author/aly-brown-bay-city-news/",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-24",
+        "source_urls": [
+          "https://localnewsmatters.org/author/aly-brown-bay-city-news/",
+          "https://localnewsmatters.org/2026/09/23/hud-homeless-funding-deadline-sept-30/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          }
+        ]
+      },
       {
         "id": "JRN-TONY-RODRIGUEZ",
         "name": "Tony Rodriguez",
@@ -2261,8 +2455,8 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 23. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
-        "last_verified": "2026-09-23",
+        "completeness_note": "Public month-to-date evidence register updated through September 24. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "last_verified": "2026-09-24",
         "source_urls": [],
         "relationships": [
           {
@@ -2336,6 +2530,10 @@
           {
             "type": "associated_with",
             "target": "RES-CAN-QC-2026-CULTURAL-SAFETY-HOMELESSNESS"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
           }
         ]
       }
