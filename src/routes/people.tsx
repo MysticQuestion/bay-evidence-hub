@@ -19,6 +19,23 @@ export const Route = createFileRoute("/people")({
 
 const JOURNALISTS = [
   {
+    id: "JRN-ALY-BROWN",
+    name: "Aly Brown",
+    outlet: "Bay City News",
+    role: "Reporter",
+    geographies: ["Bay Area", "California"],
+    topics: ["Homelessness policy", "Federal funding", "Continuum of Care"],
+    profile: "https://localnewsmatters.org/author/aly-brown-bay-city-news/",
+    lastVerified: "September 24, 2026",
+    articles: [
+      {
+        title: "Bay Area homeless response leaders scramble to meet HUD's latest deadline",
+        date: "2026-09-23",
+        url: "https://localnewsmatters.org/2026/09/23/hud-homeless-funding-deadline-sept-30/",
+      },
+    ],
+  },
+  {
     id: "JRN-TONY-RODRIGUEZ",
     name: "Tony Rodriguez",
     outlet: "CapRadio",
