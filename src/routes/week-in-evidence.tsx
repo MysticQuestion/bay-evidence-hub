@@ -20,6 +20,17 @@ export const Route = createFileRoute("/week-in-evidence")({
 const DEVELOPMENTS = [
   {
     status: "VERIFIED",
+    date: "September 18",
+    geography: "United States · Bay Area Continuums of Care",
+    title: "HUD reopened the FY 2026 CoC competition with a September 30 deadline",
+    changed:
+      "Version 5 of the federal grant listing, updated September 18, reopened the Continuum of Care and Youth Homelessness Demonstration Program competition and requires electronic applications by 8 p.m. Eastern on September 30.",
+    boundary:
+      "The listing identifies $4.04 billion in program funding and 7,000 expected awards. Those are competition parameters—not awards, obligations, expenditures, a final merits ruling, or evidence of housing outcomes. The First Circuit appeal remains pending.",
+    source: "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+  },
+  {
+    status: "VERIFIED",
     date: "September 21",
     geography: "California · Bay Area",
     title: "California declared a statewide emergency for El Niño preparedness",
@@ -29,6 +40,17 @@ const DEVELOPMENTS = [
       "It identifies people experiencing homelessness as facing disproportionate risk, but does not itself open shelters, require local outreach, specify shelter capacity, appropriate homelessness-specific funds, or establish future storm impacts.",
     source:
       "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf",
+  },
+  {
+    status: "VERIFIED",
+    date: "September 20",
+    geography: "Sacramento County · California",
+    title: "SB 802 created a binding deadline for a regional homelessness authority",
+    changed:
+      "Chapter 417 requires Sacramento County and five cities to establish a housing-and-homelessness joint powers authority by January 1, 2028, with specified regional coordination, public-meeting, performance-goal, data-system, and Continuum of Care functions.",
+    boundary:
+      "The law does not apply to the Bay Area, appropriate money, create shelter or housing capacity, award contracts, or establish outcomes. Local governments retain final control over their own funds, programs, and land-use decisions.",
+    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802",
   },
   {
     status: "VERIFIED",
@@ -141,6 +163,13 @@ const DEVELOPMENTS = [
 
 const LITERATURE_WATCH = [
   {
+    status: "VERIFIED MIXED-METHODS FINDINGS",
+    title: "Towards culturally safe holistic healthcare for Indigenous peoples experiencing homelessness in Montréal",
+    note:
+      "A September 23 single-hospital study combined a survey of 151 healthcare workers with interviews of 19 managers and clinicians. Staff reported limited practical knowledge, partial understanding of colonial trauma, stereotypes and racism, while community collaboration emerged as a proposed strategy. A 29% survey response, nonprobability sampling, social-desirability and service-selection bias, one site, and no patient outcome measures preclude causal or effectiveness claims. The study supplies international comparative evidence, not a Bay Area estimate.",
+    source: "https://doi.org/10.1186/s12913-026-15574-z",
+  },
+  {
     status: "VERIFIED QUALITATIVE FINDINGS",
     title: "Harm Reduction Vending Machines in Supportive Housing for Veterans",
     note:
@@ -194,7 +223,7 @@ function MonthlyEvidenceDigestPage() {
       <PageHeader
         eyebrow="September 2026 · Month-to-date register"
         title="Monthly Evidence Digest"
-        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 22, not the final September issue."
+        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 24, not the final September issue."
       />
       <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
         <section aria-labelledby="development-register">

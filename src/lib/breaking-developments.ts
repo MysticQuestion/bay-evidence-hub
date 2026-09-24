@@ -22,6 +22,41 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-18-057",
+    rank: 57,
+    status: "IMPLEMENTATION",
+    title: "HUD reopens FY 2026 CoC competition with September 30 deadline",
+    summary:
+      "The federal grant listing was updated September 18 with a reopened FY 2026 Continuum of Care and Youth Homelessness Demonstration Program notice. Applications close September 30 at 8 p.m. Eastern. The listing identifies $4.04 billion in program funding and 7,000 expected awards; those figures describe the competition, not money already awarded or spent.",
+    whyItMatters:
+      "Bay Area Continuums of Care moved from litigation-driven uncertainty to a compressed application window. The operational deadline follows the First Circuit's interim stay, but neither the reopened notice nor the court order resolves the appeal, guarantees a local award, or establishes effects on permanent housing.",
+    watch:
+      "Bay Area consolidated applications and priority lists; projects reduced, reclassified, or omitted; HUD award decisions by the statutory deadline; grant agreements and obligations; further appellate action; and effects on permanent-housing capacity and housing retention.",
+    geography: "United States · Bay Area Continuums of Care",
+    sourceClass:
+      "Primary federal grant listing · competition reopened; applications pending; no award or expenditure established",
+    publishedAt: "2026-09-18",
+    updatedAt: "2026-09-24T08:16:00-07:00",
+    sourceUrl: "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+  },
+  {
+    id: "BE-2026-09-20-056",
+    rank: 56,
+    status: "IMPLEMENTATION",
+    title: "California requires Sacramento-region homelessness authority by 2028",
+    summary:
+      "Chapter 417 (SB 802), signed September 20, requires Sacramento County and the cities of Sacramento, Elk Grove, Rancho Cordova, Citrus Heights, and Folsom to establish a housing-and-homelessness joint powers authority by January 1, 2028. The authority must coordinate specified regional functions and assume Continuum of Care oversight while preserving federal composition rules.",
+    whyItMatters:
+      "The law converts a long-running regional-coordination proposal into a binding governance deadline. It is a California comparator, not a Bay Area mandate, and it does not appropriate money, create shelter or housing capacity, award contracts, or establish housing outcomes.",
+    watch:
+      "The joint-powers agreement, voting and community-participation rules, transfer of Continuum of Care functions, public performance goals, HMIS and coordinated-access governance, local budget decisions, transition risk, and measured prevention, placement, and retention outcomes.",
+    geography: "Sacramento County · California",
+    sourceClass: "Primary chaptered state statute · regional authority required; formation and implementation pending",
+    publishedAt: "2026-09-20",
+    updatedAt: "2026-09-23T08:46:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802",
+  },
+  {
     id: "BE-2026-09-21-055",
     rank: 55,
     status: "IMPLEMENTATION",

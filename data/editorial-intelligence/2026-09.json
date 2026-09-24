@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-22T08:55:00-07:00",
+  "generated_through": "2026-09-24T08:16:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,103 @@
   "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED",
+        "headline": "HUD reopens the FY 2026 Continuum of Care competition with a September 30 application deadline",
+        "date": "2026-09-18",
+        "geography": [
+          "United States",
+          "Bay Area Continuums of Care"
+        ],
+        "what_changed": "After the First Circuit stayed the lower-court judgment during appeal, HUD posted version 5 of the FY 2026 Continuum of Care and Youth Homelessness Demonstration Program notice. The federal listing was last updated September 18 and sets an electronic application deadline of September 30, 2026 at 8 p.m. Eastern.",
+        "authority": "U.S. Department of Housing and Urban Development under funding opportunity CPD-2600-DC-0025",
+        "operative_stage": "COMPETITION_REOPENED_APPLICATIONS_DUE_AWARDS_PENDING",
+        "status": "VERIFIED",
+        "why_it_matters": "Bay Area Continuums of Care moved from litigation-driven uncertainty to a compressed application period. The listing identifies $4.04 billion in program funding and 7,000 expected awards, but no local award, obligation, expenditure, housing placement or program outcome is established.",
+        "unresolved": [
+          "Bay Area consolidated applications and project-priority lists submitted by the deadline",
+          "Projects reduced, reclassified or omitted under the reopened notice",
+          "Further appellate action and final disposition of the underlying litigation",
+          "HUD award decisions, grant agreements, obligations and expenditures",
+          "Effects on permanent-housing capacity, placements and housing retention"
+        ],
+        "last_verified": "2026-09-24",
+        "source_urls": [
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+          "https://localnewsmatters.org/2026/09/23/hud-homeless-funding-deadline-sept-30/"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "JUD-US-1C-2026-09-16-COC-STAY"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-US-HUD-2026-COC-NOFO-TOTAL"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-US-HUD-FY26-COC-COMPETITION"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-US-HUD-2026-COC-REOPENING-STAGE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
+          },
+          {
+            "type": "associated_with",
+            "target": "JRN-ALY-BROWN"
+          }
+        ]
+      },
+      {
+        "id": "DEV-CA-2026-09-20-SB802",
+        "headline": "California requires Sacramento-region governments to form a housing and homelessness authority by 2028",
+        "date": "2026-09-20",
+        "geography": [
+          "Sacramento County",
+          "California"
+        ],
+        "what_changed": "Chapter 417 converted a long-running regional-coordination proposal into a binding requirement that Sacramento County and the cities of Sacramento, Elk Grove, Rancho Cordova, Citrus Heights and Folsom establish a housing and homelessness joint powers authority by January 1, 2028.",
+        "authority": "California Legislature and Governor under SB 802 (Chapter 417, Statutes of 2026)",
+        "operative_stage": "CHAPTERED_FORMATION_REQUIRED_IMPLEMENTATION_PENDING",
+        "status": "VERIFIED",
+        "why_it_matters": "The law creates a durable regional governance obligation and assigns specified coordination, public-meeting, performance-goal, data-system and Continuum of Care functions. It is a California comparator, not a Bay Area mandate, and it does not itself fund or create housing.",
+        "unresolved": [
+          "Terms of the joint powers agreement and voting structure",
+          "Meaningful participation by people with lived experience and community organizations",
+          "Timing and continuity of the Continuum of Care transition",
+          "Performance goals, public reporting and HMIS or coordinated-access governance",
+          "Local budget, program and land-use decisions retained by each jurisdiction",
+          "Prevention, shelter, housing-placement and retention outcomes after implementation"
+        ],
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802",
+          "https://www.capradio.org/articles/2026/09/22/sacramento-area-governments-must-team-up-on-homelessness-under-new-law/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB802-SACRAMENTO-JPA"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-SB802-GOVERNANCE-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          },
+          {
+            "type": "associated_with",
+            "target": "JRN-TONY-RODRIGUEZ"
+          }
+        ]
+      },
       {
         "id": "DEV-CA-2026-09-21-EL-NINO-EMERGENCY",
         "headline": "California declares a statewide emergency for 2026–27 El Niño preparedness",
@@ -413,6 +510,41 @@
     ],
     "laws_policies_initiatives": [
       {
+        "id": "POL-CA-SB802-SACRAMENTO-JPA",
+        "name": "SB 802 Sacramento regional housing and homelessness joint powers authority",
+        "jurisdiction": "Sacramento County and the cities of Sacramento, Elk Grove, Rancho Cordova, Citrus Heights and Folsom",
+        "legal_status": "Chapter 417, signed and filed September 20, 2026; joint powers authority required by January 1, 2028",
+        "components": [
+          "Formation of a housing and homelessness joint powers authority",
+          "Monthly public meetings and specified governance representation",
+          "Regional performance goals and standardized outcome reporting",
+          "Coordination of prevention, outreach, shelter, interim housing, permanent housing and supportive services",
+          "Oversight of HMIS, coordinated access, Point-in-Time counting and Continuum of Care functions",
+          "Preservation of federal Continuum of Care composition requirements",
+          "Coordination with the Sacramento County Housing Authority"
+        ],
+        "authority_boundary": "The statute does not appropriate money, create housing units or shelter beds, award contracts, or establish outcomes. Participating local governments retain final authority over their own funds, programs, land-use decisions and implementation actions; the authority is not yet formed.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "DEV-CA-2026-09-20-SB802"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-SB802-GOVERNANCE-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          }
+        ]
+      },
+      {
         "id": "POL-CA-2026-EL-NINO-EMERGENCY",
         "name": "California 2026–27 El Niño state-of-emergency proclamation",
         "jurisdiction": "California",
@@ -600,6 +732,32 @@
     ],
     "funding_contracts": [
       {
+        "id": "FUND-US-HUD-2026-COC-NOFO-TOTAL",
+        "name": "FY 2026 Continuum of Care and Youth Homelessness Demonstration Program competition",
+        "amount_usd": 4040000000,
+        "stage": "COMPETITION_REOPENED_APPLICATIONS_DUE_AWARDS_PENDING",
+        "authorized_vs_spent": "The federal listing states the amount of program funding available and an estimate of 7,000 awards. It does not establish awards, obligations, grant agreements, expenditures, Bay Area allocations or housing outcomes.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-24",
+        "source_urls": [
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "PROG-US-HUD-FY26-COC-COMPETITION"
+          },
+          {
+            "type": "follows_from",
+            "target": "JUD-US-1C-2026-09-16-COC-STAY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
+          }
+        ]
+      },
+      {
         "id": "FUND-OAK-2026-WDIH-PILOT",
         "name": "Oakland Workforce Development and Interim Housing Pilot financing",
         "amount_usd": 1000000,
@@ -631,13 +789,14 @@
         "id": "FUND-US-HUD-2026-COC-SET-ASIDE",
         "name": "FY 2026 Continuum of Care transitional-housing and supportive-services-only set-aside",
         "amount_usd": 1300000000,
-        "stage": "SET_ASIDE_IN_FUNDING_NOTICE_INTERIM_LITIGATION",
-        "authorized_vs_spent": "The appellate stay permits implementation while appeal proceeds. It is not a project award, obligation, expenditure or outcome.",
+        "stage": "SET_ASIDE_IN_REOPENED_COMPETITION_INTERIM_LITIGATION",
+        "authorized_vs_spent": "The appellate stay permits implementation and the competition is reopened. The set-aside remains a funding-notice term—not a project award, obligation, expenditure or outcome.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-19",
+        "last_verified": "2026-09-24",
         "source_urls": [
           "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
-          "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/"
+          "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/",
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded"
         ],
         "relationships": [
           {
@@ -647,6 +806,14 @@
           {
             "type": "associated_with",
             "target": "ORG-US-HUD"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-US-HUD-FY26-COC-COMPETITION"
           }
         ]
       },
@@ -714,10 +881,11 @@
         "holding_or_stage": "The panel granted HUD a stay pending appeal, permitting implementation of the challenged FY 2026 CoC set-aside for now. It concluded HUD was likely to succeed on the narrow notice-and-comment question and cited the December 1 award deadline.",
         "authority_boundary": "Interim stay only; no final merits judgment, grant award or program-effect finding.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-19",
+        "last_verified": "2026-09-24",
         "source_urls": [
           "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
-          "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/"
+          "https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/",
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded"
         ],
         "relationships": [
           {
@@ -731,6 +899,14 @@
           {
             "type": "associated_with",
             "target": "ORG-US-HUD"
+          },
+          {
+            "type": "affects",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          },
+          {
+            "type": "affects",
+            "target": "PROG-US-HUD-FY26-COC-COMPETITION"
           }
         ]
       },
@@ -763,6 +939,48 @@
       }
     ],
     "research_literature": [
+      {
+        "id": "RES-CAN-QC-2026-CULTURAL-SAFETY-HOMELESSNESS",
+        "title": "Towards culturally safe holistic healthcare for Indigenous peoples experiencing homelessness in Montréal: a mixed-methods study among healthcare professionals",
+        "publication_date": "2026-09-23",
+        "provenance": "External peer-reviewed open-access original research; full text, methods, limitations, funding and conflict disclosures reviewed",
+        "design": "Single-site mixed-methods study using a healthcare-worker survey, semistructured interviews, descriptive analysis and qualitative content analysis under a Two-Eyed Seeing framework; no experimental or quasi-experimental comparison",
+        "sample": "151 healthcare professionals completed the survey (29% response rate); 19 managers and clinicians participated in interviews",
+        "geography": [
+          "Montréal",
+          "Quebec",
+          "Canada"
+        ],
+        "study_period": "October 2023 through July 2024",
+        "evidence_stage": "Full-text methodological appraisal",
+        "status": "VERIFIED",
+        "findings_boundary": "Respondents reported limited practical knowledge, incomplete understanding of colonial trauma, stereotypes and racism; collaboration with Indigenous community workers emerged as a proposed strategy. These are staff reports from one hospital. The study did not measure Indigenous patient experience, health, housing, service-use or causal outcomes and provides no Bay Area estimate.",
+        "limitations": [
+          "Single academic hospital setting",
+          "Nonprobability sampling and 29% survey response rate",
+          "Potential social-desirability effects after mandatory training and a public event",
+          "Possible service-selection bias",
+          "Staff perceptions rather than patient-reported experience or measured patient outcomes",
+          "Descriptive and qualitative analyses cannot establish intervention effectiveness or causation",
+          "Limited transferability to other health systems, Indigenous communities or geographies"
+        ],
+        "funding_and_conflicts": "Funded by Indigenous Services Canada and a Canadian Institutes of Health Research subgrant. The authors declared no competing interests; Indigenous partners contributed to tool development, interpretation and authorship.",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://link.springer.com/article/10.1186/s12913-026-15574-z",
+          "https://doi.org/10.1186/s12913-026-15574-z"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "CLM-CAN-QC-2026-CULTURAL-SAFETY-OUTCOMES"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-MONTREAL-CHUM"
+          }
+        ]
+      },
       {
         "id": "RES-BAY-2026-JAMA-HRVM-SUPPORTIVE-HOUSING",
         "title": "Harm Reduction Vending Machines in Supportive Housing for Veterans",
@@ -993,6 +1211,35 @@
     "data_releases_metrics": [],
     "programs_interventions": [
       {
+        "id": "PROG-US-HUD-FY26-COC-COMPETITION",
+        "name": "FY 2026 Continuum of Care Competition and Youth Homelessness Demonstration Program grants",
+        "geography": [
+          "United States",
+          "Bay Area Continuums of Care"
+        ],
+        "population": "People experiencing homelessness and youth age 24 or younger experiencing homelessness, subject to project and program eligibility",
+        "implementation_status": "Version 5 of the funding opportunity was reopened September 18; electronic applications are due September 30, 2026 at 8 p.m. Eastern; awards, obligations, expenditures and outcomes remain pending",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-24",
+        "source_urls": [
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-US-HUD-2026-COC-NOFO-TOTAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
+          }
+        ]
+      },
+      {
         "id": "PROG-BAY-VA-HRVM-SUPPORTIVE-HOUSING",
         "name": "San Francisco VA harm-reduction vending machines in permanent supportive housing",
         "geography": [
@@ -1217,6 +1464,67 @@
     ],
     "claims_verification": [
       {
+        "id": "CLM-US-HUD-2026-COC-REOPENING-STAGE",
+        "claim": "Reopening the FY 2026 CoC competition means HUD has already awarded or spent the listed $4.04 billion and the litigation is over.",
+        "assessment": "The September 18 federal listing establishes an open application stage and a September 30 deadline. The $4.04 billion figure is listed program funding, not an award, obligation or expenditure; the First Circuit order is an interim stay and the appeal remains pending.",
+        "status": "DISPUTED",
+        "last_verified": "2026-09-24",
+        "source_urls": [
+          "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+          "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-US-HUD-2026-COC-NOFO-TOTAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "JUD-US-1C-2026-09-16-COC-STAY"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-SB802-GOVERNANCE-BOUNDARY",
+        "claim": "SB 802 itself funds or creates housing and transfers final local spending or land-use authority to the new Sacramento regional body.",
+        "assessment": "The chaptered statute requires a governance structure and assigns specified regional functions. It provides no appropriation, housing unit, shelter bed, contract award or demonstrated outcome, and expressly preserves participating jurisdictions' final authority over their own funds, programs and land-use decisions.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "POL-CA-SB802-SACRAMENTO-JPA"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-20-SB802"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CAN-QC-2026-CULTURAL-SAFETY-OUTCOMES",
+        "claim": "The Montréal study establishes that a culturally safe intervention improved health, housing or service outcomes for Indigenous people experiencing homelessness.",
+        "assessment": "The study documents staff knowledge, perceptions and proposed strategies at one hospital. It did not test an intervention or measure Indigenous patient health, housing or service outcomes, so it cannot establish effectiveness or causation.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://link.springer.com/article/10.1186/s12913-026-15574-z"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "RES-CAN-QC-2026-CULTURAL-SAFETY-HOMELESSNESS"
+          }
+        ]
+      },
+      {
         "id": "CLM-BAY-2026-HRVM-OUTCOMES",
         "claim": "The Bay Area supportive-housing study shows that harm-reduction vending machines reduced overdose, infection, neighborhood disorder, health-care use, or housing loss.",
         "assessment": "The study reports participant and staff perceptions from qualitative interviews. It measured none of those downstream outcomes and used no comparison group, so it cannot establish effectiveness or causation.",
@@ -1427,6 +1735,46 @@
       }
     ],
     "organizations_agencies": [
+      {
+        "id": "ORG-CA-LEGISLATURE",
+        "name": "California Legislature",
+        "type": "State legislative institution",
+        "geography": [
+          "California"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB802-SACRAMENTO-JPA"
+          }
+        ]
+      },
+      {
+        "id": "ORG-MONTREAL-CHUM",
+        "name": "Centre hospitalier de l’Université de Montréal",
+        "type": "Academic health centre",
+        "geography": [
+          "Montréal",
+          "Quebec",
+          "Canada"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://link.springer.com/article/10.1186/s12913-026-15574-z"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "RES-CAN-QC-2026-CULTURAL-SAFETY-HOMELESSNESS"
+          }
+        ]
+      },
       {
         "id": "ORG-SF-VAHCS",
         "name": "San Francisco VA Health Care System",
@@ -1640,9 +1988,10 @@
           "United States"
         ],
         "status": "VERIFIED",
-        "last_verified": "2026-09-13",
+        "last_verified": "2026-09-24",
         "source_urls": [
-          "https://www.hud.gov/"
+          "https://www.hud.gov/",
+          "https://www.hud.gov/hud-partners/community-coc"
         ],
         "relationships": [
           {
@@ -1652,6 +2001,14 @@
           {
             "type": "associated_with",
             "target": "POL-US-HUD-2026-COC-INCENTIVE-NOTICE"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-US-HUD-FY26-COC-COMPETITION"
           }
         ]
       },
@@ -1722,6 +2079,76 @@
       }
     ],
     "journalists_contributors": [
+      {
+        "id": "JRN-ALY-BROWN",
+        "name": "Aly Brown",
+        "outlet": "Bay City News",
+        "public_role": "Reporter",
+        "geography": [
+          "Bay Area",
+          "California"
+        ],
+        "topics": [
+          "Homelessness policy",
+          "Federal funding",
+          "Continuum of Care"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Bay Area homeless response leaders scramble to meet HUD's latest deadline",
+            "published_at": "2026-09-23",
+            "url": "https://localnewsmatters.org/2026/09/23/hud-homeless-funding-deadline-sept-30/"
+          }
+        ],
+        "public_profile_url": "https://localnewsmatters.org/author/aly-brown-bay-city-news/",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-24",
+        "source_urls": [
+          "https://localnewsmatters.org/author/aly-brown-bay-city-news/",
+          "https://localnewsmatters.org/2026/09/23/hud-homeless-funding-deadline-sept-30/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          }
+        ]
+      },
+      {
+        "id": "JRN-TONY-RODRIGUEZ",
+        "name": "Tony Rodriguez",
+        "outlet": "CapRadio",
+        "public_role": "Local Government & Communities Reporter",
+        "geography": [
+          "Sacramento",
+          "California"
+        ],
+        "topics": [
+          "Local government",
+          "Homelessness policy",
+          "Regional governance"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Sacramento-area governments must team up on homelessness under new law",
+            "published_at": "2026-09-22",
+            "url": "https://www.capradio.org/articles/2026/09/22/sacramento-area-governments-must-team-up-on-homelessness-under-new-law/"
+          }
+        ],
+        "public_profile_url": "https://www.capradio.org/about/bios/tony-rodriguez/",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://www.capradio.org/about/bios/tony-rodriguez/",
+          "https://www.capradio.org/articles/2026/09/22/sacramento-area-governments-must-team-up-on-homelessness-under-new-law/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-20-SB802"
+          }
+        ]
+      },
       {
         "id": "JRN-SARAH-BRAGER",
         "name": "Sarah Brager",
@@ -2028,8 +2455,8 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 22. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
-        "last_verified": "2026-09-22",
+        "completeness_note": "Public month-to-date evidence register updated through September 24. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "last_verified": "2026-09-24",
         "source_urls": [],
         "relationships": [
           {
@@ -2095,11 +2522,35 @@
           {
             "type": "associated_with",
             "target": "RES-BAY-2026-JAMA-HRVM-SUPPORTIVE-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-20-SB802"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-CAN-QC-2026-CULTURAL-SAFETY-HOMELESSNESS"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
           }
         ]
       }
     ],
     "corrections_supersessions": [
+      {
+        "id": "CORR-CTI-2026-09-23-GUIDE-INTEGRITY",
+        "subject": "Citizens Transparency Institute field-guide download",
+        "correction_publication_date": "2026-09-23",
+        "action": "Pause new signups and downloads. Document-integrity review found the public PDF structurally malformed and missing substantive content on two detail pages; it should not be treated as an authoritative or complete guide until repaired and revalidated.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-23",
+        "source_urls": [
+          "https://bayevidence.com/citizens-transparency"
+        ],
+        "relationships": []
+      },
       {
         "id": "CORR-US-2026-09-16-COC-OPERATIVE-POSTURE",
         "subject": "FY 2026 Continuum of Care set-aside litigation",

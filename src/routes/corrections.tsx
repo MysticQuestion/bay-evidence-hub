@@ -18,6 +18,16 @@ export const Route = createFileRoute("/corrections")({
 
 const CORRECTIONS = [
   {
+    id: "COR-005",
+    date: "2026-09-23",
+    subject: "Citizens Transparency Institute field-guide download",
+    sourceUrl: "/citizens-transparency",
+    correction:
+      "New signups and downloads were paused after document-integrity review found that the public PDF was structurally malformed and omitted substantive content on two detail pages.",
+    note:
+      "The withdrawn file should not be treated as an authoritative or complete guide. Bay Evidence retained the underlying source work for repair and will restore the download only after content, rendering, link, accessibility, and data-protection checks pass.",
+  },
+  {
     id: "COR-004",
     date: "2026-09-13",
     subject: "Beyond Visibility evidence status",

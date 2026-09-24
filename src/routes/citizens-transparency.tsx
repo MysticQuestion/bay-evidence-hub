@@ -18,7 +18,6 @@ import {
 } from "lucide-react";
 import { useMemo, useState } from "react";
 
-import { CtiFieldGuide } from "@/components/cti-field-guide";
 import { CTI_CATEGORIES, CTI_RESOURCES } from "@/lib/cti-resources";
 
 export const Route = createFileRoute("/citizens-transparency")({
@@ -309,7 +308,31 @@ function CitizensTransparencyHome() {
       </nav>
 
       <main>
-        <CtiFieldGuide />
+        <section
+          aria-labelledby="cti-guide-integrity-review"
+          className="border-b border-border bg-card"
+        >
+          <div className="mx-auto grid max-w-7xl gap-6 px-6 py-10 md:grid-cols-[.55fr_1.45fr]">
+            <div className="small-caps text-xs text-brick">Field guide status</div>
+            <div>
+              <h2 id="cti-guide-integrity-review" className="font-serif text-3xl sm:text-4xl">
+                Download temporarily unavailable
+              </h2>
+              <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
+                Bay Evidence paused new signups and downloads on September 23 after a document-integrity
+                review found the current file incomplete. A corrected, source-checked edition will return
+                only after the PDF and data-protection checks pass.
+              </p>
+              <Link
+                to="/corrections"
+                className="mt-5 inline-flex min-h-11 items-center gap-2 border border-primary px-4 py-2 text-sm font-semibold text-primary hover:bg-primary hover:text-primary-foreground"
+              >
+                Review the public correction
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+        </section>
 
         <section id="start" className="mx-auto max-w-7xl scroll-mt-36 px-6 py-16">
           <div className="grid gap-8 border-b-2 border-[var(--stone-ink)] pb-5 md:grid-cols-[.55fr_1.45fr]">

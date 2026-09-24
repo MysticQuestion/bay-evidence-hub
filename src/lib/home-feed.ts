@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-18-hud-coc-reopened",
+    kind: "Legal development",
+    publishedAt: "2026-09-18",
+    title: "HUD reopens FY 2026 homelessness grants with a September 30 deadline",
+    publisher: "U.S. Department of Housing and Urban Development",
+    geography: "United States · Bay Area Continuums of Care",
+    summary:
+      "The updated federal listing reopened the $4.04 billion CoC and youth-homelessness competition and set an 8 p.m. Eastern September 30 application deadline. This is an application stage—not an award, obligation, expenditure, final court ruling, or housing outcome.",
+    url: "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+    fallbackImage: "records",
+  },
+  {
     id: "home-2026-09-21-hrvm-supportive-housing",
     kind: "Research report",
     publishedAt: "2026-09-21",
@@ -43,6 +55,18 @@ export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
     summary:
       "The signed proclamation directs statewide severe-weather and flood preparation and identifies people experiencing homelessness as facing disproportionate risk. It does not itself open shelters, require local outreach, specify capacity, or appropriate homelessness-specific funds.",
     url: "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf",
+    fallbackImage: "civic",
+  },
+  {
+    id: "home-2026-09-20-sb802-sacramento-jpa",
+    kind: "Legal development",
+    publishedAt: "2026-09-20",
+    title: "California sets deadline for Sacramento-region homelessness authority",
+    publisher: "California Legislative Information",
+    geography: "Sacramento County · California",
+    summary:
+      "Chaptered SB 802 requires six local governments to establish a housing-and-homelessness joint powers authority by January 1, 2028. The law sets a governance deadline; it does not appropriate money, create housing capacity, transfer final local spending control, or establish outcomes.",
+    url: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802",
     fallbackImage: "civic",
   },
   {

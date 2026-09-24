@@ -19,6 +19,40 @@ export const Route = createFileRoute("/people")({
 
 const JOURNALISTS = [
   {
+    id: "JRN-ALY-BROWN",
+    name: "Aly Brown",
+    outlet: "Bay City News",
+    role: "Reporter",
+    geographies: ["Bay Area", "California"],
+    topics: ["Homelessness policy", "Federal funding", "Continuum of Care"],
+    profile: "https://localnewsmatters.org/author/aly-brown-bay-city-news/",
+    lastVerified: "September 24, 2026",
+    articles: [
+      {
+        title: "Bay Area homeless response leaders scramble to meet HUD's latest deadline",
+        date: "2026-09-23",
+        url: "https://localnewsmatters.org/2026/09/23/hud-homeless-funding-deadline-sept-30/",
+      },
+    ],
+  },
+  {
+    id: "JRN-TONY-RODRIGUEZ",
+    name: "Tony Rodriguez",
+    outlet: "CapRadio",
+    role: "Local Government & Communities Reporter",
+    geographies: ["Sacramento", "California"],
+    topics: ["Local government", "Homelessness policy", "Regional governance"],
+    profile: "https://www.capradio.org/about/bios/tony-rodriguez/",
+    lastVerified: "September 23, 2026",
+    articles: [
+      {
+        title: "Sacramento-area governments must team up on homelessness under new law",
+        date: "2026-09-22",
+        url: "https://www.capradio.org/articles/2026/09/22/sacramento-area-governments-must-team-up-on-homelessness-under-new-law/",
+      },
+    ],
+  },
+  {
     id: "JRN-SARAH-BRAGER",
     name: "Sarah Brager",
     outlet: "San Francisco Chronicle",
