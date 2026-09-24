@@ -22,6 +22,24 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-18-057",
+    rank: 57,
+    status: "IMPLEMENTATION",
+    title: "HUD reopens FY 2026 CoC competition with September 30 deadline",
+    summary:
+      "The federal grant listing was updated September 18 with a reopened FY 2026 Continuum of Care and Youth Homelessness Demonstration Program notice. Applications close September 30 at 8 p.m. Eastern. The listing identifies $4.04 billion in program funding and 7,000 expected awards; those figures describe the competition, not money already awarded or spent.",
+    whyItMatters:
+      "Bay Area Continuums of Care moved from litigation-driven uncertainty to a compressed application window. The operational deadline follows the First Circuit's interim stay, but neither the reopened notice nor the court order resolves the appeal, guarantees a local award, or establishes effects on permanent housing.",
+    watch:
+      "Bay Area consolidated applications and priority lists; projects reduced, reclassified, or omitted; HUD award decisions by the statutory deadline; grant agreements and obligations; further appellate action; and effects on permanent-housing capacity and housing retention.",
+    geography: "United States · Bay Area Continuums of Care",
+    sourceClass:
+      "Primary federal grant listing · competition reopened; applications pending; no award or expenditure established",
+    publishedAt: "2026-09-18",
+    updatedAt: "2026-09-24T08:16:00-07:00",
+    sourceUrl: "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+  },
+  {
     id: "BE-2026-09-20-056",
     rank: 56,
     status: "IMPLEMENTATION",
