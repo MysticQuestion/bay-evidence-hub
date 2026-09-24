@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-18-hud-coc-reopened",
+    kind: "Legal development",
+    publishedAt: "2026-09-18",
+    title: "HUD reopens FY 2026 homelessness grants with a September 30 deadline",
+    publisher: "U.S. Department of Housing and Urban Development",
+    geography: "United States · Bay Area Continuums of Care",
+    summary:
+      "The updated federal listing reopened the $4.04 billion CoC and youth-homelessness competition and set an 8 p.m. Eastern September 30 application deadline. This is an application stage—not an award, obligation, expenditure, final court ruling, or housing outcome.",
+    url: "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+    fallbackImage: "records",
+  },
+  {
     id: "home-2026-09-21-hrvm-supportive-housing",
     kind: "Research report",
     publishedAt: "2026-09-21",
