@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-18-062",
+    publishedAt: "2026-09-18",
+    title: "FY 2026 Continuum of Care Competition and Youth Homelessness Demonstration Program Grants NOFO — reopened",
+    publisher: "U.S. Department of Housing and Urban Development",
+    geography: "United States · Bay Area Continuums of Care",
+    county: "Regional",
+    topic: "Continuum of Care · Federal funding · Application deadline · Litigation implementation",
+    articleType: "analysis",
+    sourceUrl: "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary federal grant listing, version 5, last updated September 18. Applications close September 30 at 8 p.m. Eastern. The listed $4.04 billion program total and 7,000 expected awards are competition parameters—not awards, obligations, expenditures, final litigation outcomes, or evidence of housing effects.",
+  },
+  {
     id: "NA-2026-09-23-061",
     publishedAt: "2026-09-23",
     title: "Towards culturally safe holistic healthcare for Indigenous peoples experiencing homelessness in Montréal",
