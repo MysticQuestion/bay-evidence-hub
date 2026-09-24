@@ -20,6 +20,17 @@ export const Route = createFileRoute("/week-in-evidence")({
 const DEVELOPMENTS = [
   {
     status: "VERIFIED",
+    date: "September 18",
+    geography: "United States · Bay Area Continuums of Care",
+    title: "HUD reopened the FY 2026 CoC competition with a September 30 deadline",
+    changed:
+      "Version 5 of the federal grant listing, updated September 18, reopened the Continuum of Care and Youth Homelessness Demonstration Program competition and requires electronic applications by 8 p.m. Eastern on September 30.",
+    boundary:
+      "The listing identifies $4.04 billion in program funding and 7,000 expected awards. Those are competition parameters—not awards, obligations, expenditures, a final merits ruling, or evidence of housing outcomes. The First Circuit appeal remains pending.",
+    source: "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+  },
+  {
+    status: "VERIFIED",
     date: "September 21",
     geography: "California · Bay Area",
     title: "California declared a statewide emergency for El Niño preparedness",
@@ -212,7 +223,7 @@ function MonthlyEvidenceDigestPage() {
       <PageHeader
         eyebrow="September 2026 · Month-to-date register"
         title="Monthly Evidence Digest"
-        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 23, not the final September issue."
+        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 24, not the final September issue."
       />
       <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
         <section aria-labelledby="development-register">
