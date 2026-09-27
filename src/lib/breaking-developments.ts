@@ -22,6 +22,24 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-26-058",
+    rank: 58,
+    status: "IMPLEMENTATION",
+    title: "California creates veterans’ housing-support grant authority, funding pending",
+    summary:
+      "AB 1775, Chapter 467, directs the California Department of Veterans Affairs to establish a Veterans Housing and Supportive Services Grant Program and develop criteria, procedures, and accountability measures. Grants would support providers offering veterans housing supports at no cost, with specified priority considerations tied to discharge circumstances.",
+    whyItMatters:
+      "The new authority could eventually support veterans statewide, including in the Bay Area. The statute is expressly a non-appropriation measure: it identifies no funding amount, provider award, delivered service, housing placement, or outcome.",
+    watch:
+      "Legislative appropriation; department regulations and program criteria; the definition and scope of housing supports; provider solicitation and awards; Bay Area participation; grants obligated and spent; veterans served; placements, housing stability, and retention.",
+    geography: "California · Bay Area veterans",
+    sourceClass:
+      "Primary chaptered state statute · program authority created; appropriation and implementation pending",
+    publishedAt: "2026-09-26",
+    updatedAt: "2026-09-27T08:44:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1775",
+  },
+  {
     id: "BE-2026-09-18-057",
     rank: 57,
     status: "IMPLEMENTATION",

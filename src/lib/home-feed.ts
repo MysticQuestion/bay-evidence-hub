@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-26-ab1775-veterans-housing",
+    kind: "Legal development",
+    publishedAt: "2026-09-26",
+    title: "California creates veterans’ housing-support grant authority",
+    publisher: "California Legislative Information",
+    geography: "California · Bay Area veterans",
+    summary:
+      "Chaptered AB 1775 directs the state veterans department to establish a housing-support grant program, but the non-appropriation law provides no funding amount, provider award, delivered service, housing placement, or outcome.",
+    url: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1775",
+    fallbackImage: "civic",
+  },
+  {
     id: "home-2026-09-18-hud-coc-reopened",
     kind: "Legal development",
     publishedAt: "2026-09-18",

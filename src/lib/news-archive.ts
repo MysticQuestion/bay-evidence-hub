@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-26-063",
+    publishedAt: "2026-09-26",
+    title: "AB 1775: Veterans Housing and Supportive Services Grant Program",
+    publisher: "California Legislative Information",
+    geography: "California · Bay Area veterans",
+    county: "California",
+    topic: "Veterans · Housing supports · State grant authority · Appropriation pending",
+    articleType: "analysis",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1775",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary chaptered statute. Chapter 467 adds Military and Veterans Code section 886 and directs the Department of Veterans Affairs to establish a grant program, subject to legislative appropriation. The law is non-appropriation: no funding amount, award, provider contract, delivered service, placement, or outcome is established.",
+  },
+  {
     id: "NA-2026-09-18-062",
     publishedAt: "2026-09-18",
     title: "FY 2026 Continuum of Care Competition and Youth Homelessness Demonstration Program Grants NOFO — reopened",
