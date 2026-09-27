@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-23-sb113-bay-housing-allocations",
+    kind: "Legal development",
+    publishedAt: "2026-09-23",
+    title: "State budget directs $27.34 million to 13 Bay Area housing and homelessness allocations",
+    publisher: "California Legislative Information",
+    geography: "San Francisco Bay Area",
+    summary:
+      "SB 113 appropriates at least $27.34 million across identified Bay Area pass-through allocations. The law establishes funding authority, not recipient receipt, contracts, expenditure, delivered capacity, placements, or outcomes.",
+    url: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113",
+    fallbackImage: "records",
+  },
+  {
     id: "home-2026-09-26-ab1775-veterans-housing",
     kind: "Legal development",
     publishedAt: "2026-09-26",
