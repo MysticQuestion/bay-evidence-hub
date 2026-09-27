@@ -41,7 +41,7 @@ function StandardsPage() {
           <h2 className="mt-3 font-serif text-3xl">A sole-edited independent publication, disclosed as such</h2>
           <div className="mt-4 space-y-3 text-sm leading-relaxed text-foreground/85">
             <p>
-              Bay Evidence is currently published and edited by Eric-Michael Wilson II. Source selection,
+              Bay Evidence is published by Pure Street™. Source selection,
               verification thresholds, framing, corrections, and final publication decisions presently rest
               with one editor. The site does not imply a multi-person newsroom, peer-review board, or legal
               institution that does not exist.

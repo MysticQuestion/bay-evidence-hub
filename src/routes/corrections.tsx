@@ -59,7 +59,7 @@ const CORRECTIONS = [
     subject: "Research Report No. 1 · Version 1.1",
     sourceUrl: "/reports/california-at-edge-of-the-american-housing-crisis",
     correction: "The report was reissued to remove Appendix A, which publicly cataloged candidate bibliography entries that were excluded because they could not be verified as written.",
-    note: "The authoritative bibliography now contains only sources retained for publication. The bibliographic-verification rule is a standing methodology control, and Eric-Michael Wilson II is identified as the report author. The removed appendix was an editorial audit trail, not evidence supporting the report's findings.",
+    note: "The authoritative bibliography now contains only sources retained for publication. The bibliographic-verification rule is a standing methodology control, and Pure Street™ is identified as the report publisher. The removed appendix was an editorial audit trail, not evidence supporting the report's findings.",
   },
 ] as const;
 

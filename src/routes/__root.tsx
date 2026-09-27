@@ -22,7 +22,7 @@ const PUBLICATION_SCHEMA = {
   name: "Bay Evidence",
   url: "https://bayevidence.com",
   logo: "https://bayevidence.com/brand/bay-evidence-mark-transparent.svg",
-  founder: { "@type": "Person", name: "Eric-Michael Wilson II" },
+  parentOrganization: { "@type": "Organization", name: "Pure Street" },
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "editorial",
@@ -142,7 +142,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
       },
-      { name: "author", content: "Eric-Michael Wilson II · Bay Evidence" },
+      { name: "author", content: "Pure Street™ · Bay Evidence" },
       {
         property: "og:title",
         content: "Bay Evidence — Homelessness, housing, and public systems",
@@ -250,7 +250,7 @@ function ReportTrustBand() {
     "@type": "Report",
     headline: report.title,
     description: report.description,
-    author: { "@type": "Person", name: "Eric-Michael Wilson II" },
+    author: { "@type": "Organization", name: "Pure Street" },
     publisher: {
       "@type": "Organization",
       name: "Bay Evidence",
@@ -280,7 +280,7 @@ function ReportTrustBand() {
       <div className="border-b border-border bg-muted/20">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3 text-xs">
           <div>
-            <strong>{report.kind}</strong> · Eric-Michael Wilson II
+            <strong>{report.kind}</strong> · Pure Street™
           </div>
           <div className="article-trust-links">
             <Link to="/standards">Standards</Link>

@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 
 const PDF_URL = "/reports/california-poverty-homelessness-literature-review-2026.pdf";
 const REPORT_URL = "https://bayevidence.com/reports/california-at-edge-of-the-american-housing-crisis";
-const AUTHOR = "Eric-Michael Wilson II";
+const AUTHOR = "Pure Street™";
 const INSTITUTION = "Bay Evidence · Citizens Transparency Institute";
 const REPORT_VERSION = "Version 1.1 · August 10, 2026";
 

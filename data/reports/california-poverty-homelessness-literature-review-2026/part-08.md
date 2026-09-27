@@ -32,6 +32,6 @@
 
 ## Author and Publication Credit
 
-**Eric-Michael Wilson II**  
+**Pure Street™**  
 Bay Evidence · Citizens Transparency Institute  
 Research Report No. 1 · Version 1.1 · August 10, 2026
