@@ -22,6 +22,24 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-09-23-059",
+    rank: 59,
+    status: "IMPLEMENTATION",
+    title: "Budget amendment directs $27.34 million to 13 Bay Area housing and homelessness allocations",
+    summary:
+      "Primary review of SB 113 identifies at least $27.34 million across 13 Bay Area pass-through allocations, including affordable-housing preservation and production, youth and supportive housing, emergency and transitional shelter, services, tenant protections, homeownership, and $750,000 for Oakland's Holland facility.",
+    whyItMatters:
+      "The enacted budget text moves the listed amounts from proposals to appropriations available for HCD allocation and pass-through. It does not establish recipient receipt, grant or contract execution, spending, completed capacity, services, housing placements, displacement prevention, or outcomes.",
+    watch:
+      "HCD allocation instruments; recipient acceptance and grant agreements; payments, encumbrances, contracts, and expenditures; project and service outputs; people served; placements, displacement prevented, housing stability, and retention; later revision, reversion, or reallocation.",
+    geography: "San Francisco Bay Area",
+    sourceClass:
+      "Primary enacted state budget amendment · appropriation and pass-through direction verified; receipt, expenditure, outputs, and outcomes pending",
+    publishedAt: "2026-09-23",
+    updatedAt: "2026-09-27T09:12:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113",
+  },
+  {
     id: "BE-2026-09-26-058",
     rank: 58,
     status: "IMPLEMENTATION",
