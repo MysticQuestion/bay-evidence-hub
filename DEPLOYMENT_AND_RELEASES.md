@@ -18,11 +18,11 @@ Nitro emits serverless/worker output under `.output/` (and related Wrangler meta
 
 ### Hosts
 
-| Host | Role | Notes |
-|---|---|---|
+| Host                                                                    | Role                             | Notes                                                                                                                                              |
+| ----------------------------------------------------------------------- | -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Vercel** project `bay-evidence-hub` (team `mysticquestions-projects`) | Git production + preview deploys | Previews work for human-authored branches. Recent `main` production deploys from `bay-evidence-bot` have been **BLOCKED** by Vercel author policy. |
-| **Lovable** (`https://bay-evidence-hub.lovable.app`) | Still serves a public site | Canonical SEO URLs currently point here (`src/lib/seo.ts`). |
-| Custom domain `bayevidence.org` | **Not ready** | DNS is NXDOMAIN as of 2026-07-30. Do not advertise until DNS + Vercel domain attachment succeed. |
+| **Lovable** (`https://bay-evidence-hub.lovable.app`)                    | Still serves a public site       | Canonical SEO URLs currently point here (`src/lib/seo.ts`).                                                                                        |
+| Custom domain `bayevidence.org`                                         | **Not ready**                    | DNS is NXDOMAIN as of 2026-07-30. Do not advertise until DNS + Vercel domain attachment succeed.                                                   |
 
 See `AGENTS.md`: do not rewrite published git history on `main`.
 
@@ -43,11 +43,11 @@ None to serve the public site. The OAK 311 server function uses the SeeClickFix 
 
 ### Optional / operational variables
 
-| Variable | Purpose | Where to configure |
-|---|---|---|
-| `GITLEAKS_LICENSE` | Full gitleaks secret scanning | GitHub Actions secrets |
-| `VERCEL_AUTOMATION_BYPASS_SECRET` | Smoke tests against Vercel Authentication-protected URLs | GitHub Actions secret (must match Vercel project automation bypass) |
-| `VITE_SITE_URL` | Future public canonical origin override | Vercel project env (not wired as sole source yet; code still defaults to Lovable URL) |
+| Variable                          | Purpose                                                  | Where to configure                                                                    |
+| --------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `GITLEAKS_LICENSE`                | Full gitleaks secret scanning                            | GitHub Actions secrets                                                                |
+| `VERCEL_AUTOMATION_BYPASS_SECRET` | Smoke tests against Vercel Authentication-protected URLs | GitHub Actions secret (must match Vercel project automation bypass)                   |
+| `VITE_SITE_URL`                   | Future public canonical origin override                  | Vercel project env (not wired as sole source yet; code still defaults to Lovable URL) |
 
 ### Development secrets
 
@@ -66,10 +66,10 @@ Use this before promoting a Vercel production cutover:
    - Push a human-authored commit to `main` that triggers a production deploy, or
    - Add the bot identity to the Vercel team / relax “only team members can deploy production”.
 
-2. **Smoke tests**  
-   - Workflow: `.github/workflows/vercel-preview-smoke.yml`  
-   - Secret: `VERCEL_AUTOMATION_BYPASS_SECRET` (present)  
-   - Triggers: successful Preview **and** Production `deployment_status`, plus manual `workflow_dispatch`  
+2. **Smoke tests**
+   - Workflow: `.github/workflows/vercel-preview-smoke.yml`
+   - Secret: `VERCEL_AUTOMATION_BYPASS_SECRET` (present)
+   - Triggers: successful Preview **and** Production `deployment_status`, plus manual `workflow_dispatch`
    - Default URL: project alias `https://bay-evidence-hub-mysticquestions-projects.vercel.app`
 
 3. **Quality gate**  
@@ -95,21 +95,21 @@ Use this before promoting a Vercel production cutover:
 
 ### Automated on every PR (quality-gate.yml)
 
-1. `npm run corpus:validate` — 127-record corpus completeness and integrity manifest  
-2. `npm run build` — production build  
-3. `npx tsc --noEmit` — TypeScript  
-4. Targeted prettier/eslint on launch-critical paths  
+1. `npm run corpus:validate` — 127-record corpus completeness and integrity manifest
+2. `npm run build` — production build
+3. `npx tsc --noEmit` — TypeScript
+4. Targeted prettier/eslint on launch-critical paths
 5. `npm run data:validate` — PIT/HUD provenance
 
 ### Automated on every PR (data-integrity.yml, when data files change)
 
-1. `node scripts/validate-pit-counts.mjs`  
-2. `node scripts/validate-corpus-ledger.mjs`  
+1. `node scripts/validate-pit-counts.mjs`
+2. `node scripts/validate-corpus-ledger.mjs`
 3. `node scripts/validate-evidence-schema.mjs`
 
 ### Automated on PRs and pushes to main (security-scan.yml)
 
-1. `npm audit --audit-level=high`  
+1. `npm audit --audit-level=high`
 2. `gitleaks`
 
 ### Automated weekly (codeql.yml)
@@ -118,14 +118,24 @@ Use this before promoting a Vercel production cutover:
 
 ### Automated daily (source-freshness.yml / daily-research-discovery.yml)
 
-1. Source fingerprint refresh  
+1. Source fingerprint refresh
 2. Research candidate discovery into `data/candidates/review-queue.json`  
    **Note:** these commits use `bay-evidence-bot` and currently fail to promote on Vercel production.
 
+### Actions control plane versus Vercel (recorded September 26, 2026)
+
+Production Vercel deployment `dpl_7peG5S26QzCxm8qRMfiRd7bVnXfN` at commit `c0bf18f70d78f851110db2b69a4c14f2ab48d3dc` was READY. That is a different system from GitHub Actions.
+
+Scheduled and push workflows were failing in about three seconds with **zero steps** and no runner. The job annotation is:
+
+> The job was not started because recent account payments have failed or your spending limit needs to be increased.
+
+Repository Actions permissions were enabled (`allowed_actions: all`). The billing API is not readable with the available token (`403 Resource not accessible by integration`). This is an account billing or spending-limit block. It is not a simultaneous YAML failure, and it cannot be cleared by editing workflow files. Do not rerun the full suite until a one-step `ubuntu-latest` job shows “Set up job.” After that, rerun Source Freshness first, then one workflow at a time.
+
 ### Vercel smoke tests (vercel-preview-smoke.yml)
 
-1. On successful Preview/Production deployment status, or manual dispatch  
-2. Hit key public routes with `x-vercel-protection-bypass`  
+1. On successful Preview/Production deployment status, or manual dispatch
+2. Hit key public routes with `x-vercel-protection-bypass`
 3. Fail distinctly on protection (401/403) vs app-level non-2xx
 
 ---
@@ -138,8 +148,8 @@ Application headers are set in `src/start.ts` (HSTS, CSP, X-Content-Type-Options
 
 Before enrolling in the HSTS preload list:
 
-1. Verify HTTPS on all public hostnames  
-2. Confirm `Strict-Transport-Security` is sent  
+1. Verify HTTPS on all public hostnames
+2. Confirm `Strict-Transport-Security` is sent
 3. Submit at https://hstspreload.org
 
 ---
@@ -152,15 +162,15 @@ See `EVIDENCE_PROMOTION_WORKFLOW.md §5`.
 
 ### Application rollback
 
-- **Vercel:** promote a previous READY production deployment from the dashboard, or revert the commit on `main` (no force-push) and redeploy.  
+- **Vercel:** promote a previous READY production deployment from the dashboard, or revert the commit on `main` (no force-push) and redeploy.
 - **Lovable:** commits to `main` sync automatically; prefer git revert over history rewrite.
 
 ---
 
 ## Branch strategy
 
-- `main` — production candidate. Bot data commits currently block Vercel production promotion.  
-- Feature / draft branches — preview deploys on Vercel when authored by team members.  
+- `main` — production candidate. Bot data commits currently block Vercel production promotion.
+- Feature / draft branches — preview deploys on Vercel when authored by team members.
 - Do not rebase or force-push commits already on `main`.
 
 ---
@@ -169,9 +179,9 @@ See `EVIDENCE_PROMOTION_WORKFLOW.md §5`.
 
 Any change to:
 
-- `data/corpus/bahec-source-ledger.md` — regenerate integrity manifest  
-- `src/lib/sources.ts` — evidence tier and methodology review  
-- `data/source-registry.json` — authoritative source governance  
-- `.github/workflows/` — workflow permissions and security controls  
-- SEO base URL / custom domain cutover  
+- `data/corpus/bahec-source-ledger.md` — regenerate integrity manifest
+- `src/lib/sources.ts` — evidence tier and methodology review
+- `data/source-registry.json` — authoritative source governance
+- `.github/workflows/` — workflow permissions and security controls
+- SEO base URL / custom domain cutover
 - Merging the editorial overhaul (PR #74) to production

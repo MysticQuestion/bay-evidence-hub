@@ -1,8 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { PageHeader } from "@/components/editorial";
-import { EditorialImage } from "@/components/editorial-image";
-import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { PUBLIC_CORPUS_RECORDS } from "@/lib/corpus-ledger";
 
 export const Route = createFileRoute("/documents")({
@@ -12,7 +10,8 @@ export const Route = createFileRoute("/documents")({
 
 function documentType(title: string, url: string) {
   const text = title.toLowerCase();
-  if (text.includes("audit") || text.includes("oversight") || text.includes("assessment")) return "Audit / oversight";
+  if (text.includes("audit") || text.includes("oversight") || text.includes("assessment"))
+    return "Audit / oversight";
   if (text.includes("count") || text.includes("ahar")) return "Count / methodology";
   if (text.includes("supreme court") || text.includes("v. johnson")) return "Court record";
   if (text.includes("report")) return "Report";
@@ -26,16 +25,22 @@ function DocumentsPage() {
 
   const documents = useMemo(
     () =>
-      PUBLIC_CORPUS_RECORDS
-        .filter((record) => record.tier === "A" || record.url.toLowerCase().endsWith(".pdf"))
-        .map((record) => ({ ...record, documentType: documentType(record.title, record.url) })),
+      PUBLIC_CORPUS_RECORDS.filter(
+        (record) => record.tier === "A" || record.url.toLowerCase().endsWith(".pdf"),
+      ).map((record) => ({ ...record, documentType: documentType(record.title, record.url) })),
     [],
   );
 
   const types = [...new Set(documents.map((document) => document.documentType))].sort();
   const visible = documents.filter((document) => {
     if (type && document.documentType !== type) return false;
-    if (q && !`${document.title} ${document.publisher} ${document.jurisdiction}`.toLowerCase().includes(q.toLowerCase())) return false;
+    if (
+      q &&
+      !`${document.title} ${document.publisher} ${document.jurisdiction}`
+        .toLowerCase()
+        .includes(q.toLowerCase())
+    )
+      return false;
     return true;
   });
 
@@ -47,7 +52,10 @@ function DocumentsPage() {
         lede="Search official reports, audits, count materials, methodology documents, court decisions, and other primary records related to homelessness and housing policy in California and the Bay Area."
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
-        <EditorialImage image={EDITORIAL_IMAGES.records} ratio="wide" treatment="immersive" className="mb-10" />
+        <p className="mb-8 max-w-2xl border-l-2 border-brick pl-4 text-sm leading-relaxed text-muted-foreground">
+          This is a document archive. Each row is a record: type, agency, year, and jurisdiction.
+          Scenic photography is not used as a substitute for the document.
+        </p>
 
         <section className="rule-bottom pb-6">
           <div className="grid gap-3 md:grid-cols-[1fr_18rem]">
@@ -64,7 +72,11 @@ function DocumentsPage() {
               className="rounded-sm border border-border bg-background px-3 py-2 text-sm focus:border-brick focus:outline-none"
             >
               <option value="">All document types</option>
-              {types.map((value) => <option key={value} value={value}>{value}</option>)}
+              {types.map((value) => (
+                <option key={value} value={value}>
+                  {value}
+                </option>
+              ))}
             </select>
           </div>
           <p className="mt-3 text-xs text-muted-foreground">{visible.length} documents</p>
@@ -72,8 +84,13 @@ function DocumentsPage() {
 
         <div className="divide-y divide-border border-y border-border">
           {visible.map((document) => (
-            <article key={document.legacyId} className="grid gap-4 py-6 lg:grid-cols-[11rem_1fr_14rem]">
-              <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">{document.documentType}</div>
+            <article
+              key={document.legacyId}
+              className="grid gap-4 py-6 lg:grid-cols-[11rem_1fr_14rem]"
+            >
+              <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                {document.documentType}
+              </div>
               <div>
                 <a
                   href={document.url}
@@ -83,7 +100,9 @@ function DocumentsPage() {
                 >
                   {document.title} ↗
                 </a>
-                <div className="mt-2 text-xs text-muted-foreground">{document.publisher} · {document.year}</div>
+                <div className="mt-2 text-xs text-muted-foreground">
+                  {document.publisher} · {document.year}
+                </div>
               </div>
               <div className="text-sm text-muted-foreground">{document.jurisdiction}</div>
             </article>

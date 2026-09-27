@@ -1,8 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import {
-  BREAKING_DEVELOPMENTS,
-  type BreakingDevelopment,
-} from "@/lib/breaking-developments";
+import { BREAKING_DEVELOPMENTS, type BreakingDevelopment } from "@/lib/breaking-developments";
 
 const STATUS_LABELS = {
   NEW: "New",
@@ -12,25 +9,24 @@ const STATUS_LABELS = {
 
 type BreakingDevelopmentsProps = {
   compact?: boolean;
+  limit?: number;
 };
 
-export function BreakingDevelopments({ compact = false }: BreakingDevelopmentsProps) {
-  const sorted = [...BREAKING_DEVELOPMENTS].sort((a, b) =>
-    b.updatedAt.localeCompare(a.updatedAt),
-  );
+export function BreakingDevelopments({ compact = false, limit }: BreakingDevelopmentsProps) {
+  const sorted = [...BREAKING_DEVELOPMENTS].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
   const currentMonth = sorted[0]?.publishedAt.slice(0, 7);
   const items = currentMonth
     ? sorted.filter((item) => item.publishedAt.startsWith(currentMonth))
     : [];
+  const visible = typeof limit === "number" ? items.slice(0, limit) : items;
 
   if (!items.length) return null;
 
+  const archiveLabel = `View ${formatMonth(currentMonth)} Evidence Ledger →`;
+
   if (compact) {
     return (
-      <aside
-        aria-labelledby="development-feed-title"
-        className="development-side-feed"
-      >
+      <aside aria-labelledby="development-feed-title" className="development-side-feed">
         <header className="development-side-feed__header">
           <div>
             <div className="stone-section-kicker">Monthly development feed</div>
@@ -43,7 +39,11 @@ export function BreakingDevelopments({ compact = false }: BreakingDevelopmentsPr
           </span>
         </header>
 
-        <ol className="development-side-feed__scroll" tabIndex={0} aria-label={`${formatMonth(currentMonth)} developments`}>
+        <ol
+          className="development-side-feed__scroll"
+          tabIndex={0}
+          aria-label={`${formatMonth(currentMonth)} developments`}
+        >
           {items.map((item) => (
             <CompactDevelopment key={item.id} item={item} />
           ))}
@@ -51,10 +51,10 @@ export function BreakingDevelopments({ compact = false }: BreakingDevelopmentsPr
 
         <footer className="development-side-feed__footer">
           <p>
-            New monthly releases appear here automatically. Earlier months remain
-            available in the permanent archive.
+            New monthly releases appear here automatically. Earlier months remain available in the
+            permanent archive.
           </p>
-          <Link to="/developments">Open monthly archive →</Link>
+          <Link to="/developments">{archiveLabel}</Link>
         </footer>
       </aside>
     );
@@ -77,11 +77,15 @@ export function BreakingDevelopments({ compact = false }: BreakingDevelopmentsPr
             to="/developments"
             className="inline-flex min-h-11 items-center text-sm font-semibold text-[var(--stone-olive-dark)] underline decoration-transparent underline-offset-4 hover:decoration-current focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
           >
-            Open monthly archive →
+            {archiveLabel}
           </Link>
         </div>
+        <p className="mt-3 font-mono text-[10px] uppercase tracking-[.12em] text-muted-foreground">
+          Showing {visible.length} of {items.length} consequential items this month. The ledger
+          keeps the full set.
+        </p>
         <ol className="divide-y divide-border">
-          {items.map((item) => (
+          {visible.map((item) => (
             <DevelopmentRow key={item.id} item={item} />
           ))}
         </ol>

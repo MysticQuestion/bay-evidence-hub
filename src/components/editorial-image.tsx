@@ -22,8 +22,7 @@ export function EditorialImage({
   treatment?: "editorial" | "immersive";
 }) {
   const credit = `${image.credit} · ${image.license}`;
-  const creditClassName =
-    "font-mono text-[9px] uppercase tracking-[.14em]";
+  const creditClassName = "font-mono text-[9px] uppercase tracking-[.14em]";
 
   if (treatment === "immersive") {
     return (
@@ -66,7 +65,10 @@ export function EditorialImage({
           alt={image.alt}
           width={image.width}
           height={image.height}
-          sizes={image.sizes ?? "(min-width: 1280px) 1152px, (min-width: 768px) calc(100vw - 3rem), calc(100vw - 3rem)"}
+          sizes={
+            image.sizes ??
+            "(min-width: 1280px) 1152px, (min-width: 768px) calc(100vw - 3rem), calc(100vw - 3rem)"
+          }
           className={`${RATIO_CLASSES[ratio]} w-full object-cover`}
           style={{ objectPosition: image.position ?? "center" }}
           loading={eager ? "eager" : "lazy"}
@@ -74,7 +76,8 @@ export function EditorialImage({
           decoding="async"
         />
       </div>
-      <figcaption className="flex justify-end border-b border-border py-2 text-muted-foreground">
+      <figcaption className="mt-2 grid gap-1 border-b border-border py-2 text-sm text-muted-foreground">
+        <span className="text-foreground/80">{image.caption}</span>
         {image.sourceUrl ? (
           <a
             href={image.sourceUrl}
@@ -82,10 +85,10 @@ export function EditorialImage({
             rel="noopener noreferrer"
             className={`${creditClassName} hover:text-foreground`}
           >
-            {credit}
+            Photograph by {credit}
           </a>
         ) : (
-          <span className={creditClassName}>{credit}</span>
+          <span className={creditClassName}>Photograph by {credit}</span>
         )}
       </figcaption>
     </figure>
