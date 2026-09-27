@@ -4,7 +4,7 @@
 
 ### California as a Microcosm and Magnifier of National Homelessness
 
-**Author:** Eric-Michael Wilson II  
+**Author:** Pure Street™  
 **Publication:** Bay Evidence · Citizens Transparency Institute  
 **Original publication date:** July 2026  
 **Current version:** 1.1 · August 10, 2026  
@@ -282,6 +282,6 @@ California should therefore be studied neither as a cautionary caricature nor as
 
 ## Author and Publication Credit
 
-**Eric-Michael Wilson II**  
+**Pure Street™**  
 Bay Evidence · Citizens Transparency Institute  
 Research Report No. 1 · Version 1.1 · August 10, 2026

@@ -4,7 +4,7 @@ import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 
 const PDF_URL = "/reports/beyond-visibility-july-2026.pdf";
 const REPORT_URL = "https://bayevidence.com/reports/2026-pit-demographic-divergence";
-const AUTHOR = "Eric-Michael Wilson II";
+const AUTHOR = "Pure Street™";
 const REPORT_TITLE = "Beyond Visibility";
 const REPORT_SUBTITLE =
   "Reconciling San Francisco's 2026 Point-in-Time Reductions with Longitudinal Housing Retention";

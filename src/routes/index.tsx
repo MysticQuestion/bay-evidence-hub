@@ -123,7 +123,7 @@ function HomePage() {
               States, using California as a national stress test. It separates pathways into housing
               loss from the systems that respond afterward.
             </p>
-            <p className="stone-dateline mt-4">Eric-Michael Wilson II · July 2026 · Version 1.1</p>
+            <p className="stone-dateline mt-4">Pure Street™ · July 2026 · Version 1.1</p>
             <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
               <a
                 href="/reports/california-at-edge-of-the-american-housing-crisis"

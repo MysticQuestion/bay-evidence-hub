@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 
 import { GlobalSearch } from "@/components/global-search";
 
-const SUPPORT_URL = "https://buymeacoffee.com/ericmichael";
+const SUPPORT_URL = "mailto:editor@bayevidence.com";
 const EDITORIAL_EMAIL = "editor@bayevidence.com";
 
 const NAV = [
@@ -119,7 +119,7 @@ export function SiteFooter() {
               to them in the San Francisco Bay Area.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
-              Published and edited by Eric-Michael Wilson II
+              Published by Pure Street™
             </p>
             <a className="mt-4 inline-block font-semibold" href={`mailto:${EDITORIAL_EMAIL}`}>
               {EDITORIAL_EMAIL}
@@ -131,7 +131,7 @@ export function SiteFooter() {
             </div>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
               <Link to="/standards">Editorial standards</Link>
-              <Link to="/about-contact">About, author & contact</Link>
+              <Link to="/about-contact">About and contact</Link>
               <Link to="/methodology">Methodology</Link>
               <Link to="/corrections">Corrections & advisories</Link>
               <Link to="/tips">Send a tip</Link>
@@ -182,12 +182,7 @@ export function SiteFooter() {
               Initial reporting geography: Alameda, San Francisco, and Contra Costa. Source depth
               varies by county and is disclosed rather than implied to be uniform.
             </p>
-            <a
-              className="mt-4 inline-block"
-              href={SUPPORT_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a className="mt-4 inline-block" href={SUPPORT_URL}>
               Project support ↗
             </a>
           </div>

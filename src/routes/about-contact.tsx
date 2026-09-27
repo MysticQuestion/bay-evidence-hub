@@ -25,7 +25,7 @@ function AboutContactPage() {
       <PageHeader
         eyebrow="About the publication"
         title="About and Contact"
-        lede="Bay Evidence is an independent research publication by Eric-Michael Wilson II, beginning with Alameda, San Francisco, and Contra Costa counties."
+        lede="Bay Evidence is an independent research publication by Pure Street™, beginning with Alameda, San Francisco, and Contra Costa counties."
       />
 
       <main className="mx-auto max-w-5xl space-y-12 px-6 py-10">
@@ -56,28 +56,15 @@ function AboutContactPage() {
         </section>
 
         <section className="border-y border-border py-8">
-          <div className="small-caps text-xs text-brick">
-            Researcher and editorial decision-maker
-          </div>
+          <div className="small-caps text-xs text-brick">Publisher</div>
           <div className="mt-5 grid gap-7 md:grid-cols-[1fr_2fr]">
             <div>
-              <h2 className="font-serif text-3xl">Eric-Michael Wilson II</h2>
+              <h2 className="font-serif text-3xl">Pure Street™</h2>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Founder, researcher, editor, and current final editorial decision-maker for Bay
-                Evidence.
+                Publisher of Bay Evidence.
               </p>
             </div>
             <div className="space-y-3 text-sm leading-relaxed text-foreground/85">
-              <p>
-                Wilson is a UC Berkeley graduate in sociology and media whose work focuses on civic
-                accountability, housing instability, homelessness, displacement, public records, and
-                the gap between institutional claims and durable outcomes.
-              </p>
-              <p>
-                The publication also draws on lived experience of housing instability in Oakland.
-                Lived experience is treated as a source of process knowledge and research questions,
-                not as a substitute for documentary or empirical verification.
-              </p>
               <p>
                 Editorial decisions currently include source selection, verification thresholds,
                 corrections, publication timing, framing, and whether sensitive material is

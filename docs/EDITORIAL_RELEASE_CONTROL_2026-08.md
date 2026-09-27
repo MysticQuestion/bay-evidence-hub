@@ -1,7 +1,7 @@
 # Editorial and Release Control — August 2026
 
 Status: proposed policy for editorial approval  
-Decision owner: Eric-Michael  
+Decision owner: Pure Street  
 Applies to: Live Evidence Desk, news archive, research reports, datasets, and automated intake
 
 ## Current release finding
@@ -129,7 +129,7 @@ Test every automated candidate against an authoritative place dictionary and exc
 
 ## Immediate implementation order
 
-1. Record Eric-Michael's disposition for developments 032–033.
+1. Record Pure Street's disposition for developments 032–033.
 2. Correct the Antioch item unless adopted records substantiate the rejection and exact unit/person claims.
 3. Reconcile Lovable production with the approved GitHub commit.
 4. Add approval metadata to the content schema and CI checks.
