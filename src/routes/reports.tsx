@@ -1,7 +1,5 @@
 import { createFileRoute, Link, Outlet, useRouterState } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
-import { EditorialImage } from "@/components/editorial-image";
-import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 
 export const Route = createFileRoute("/reports")({
   head: () => ({
@@ -79,11 +77,11 @@ function ReportsArchivePage() {
       />
 
       <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
-        <EditorialImage image={EDITORIAL_IMAGES.construction} ratio="wide" treatment="immersive" className="mb-12" />
-
         <section aria-labelledby="series-title" className="mb-16">
           <div className="border-b-2 border-[var(--stone-ink)] pb-3">
-            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Publication system</div>
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">
+              Publication system
+            </div>
             <h2 id="series-title" className="mt-2 font-serif text-4xl">
               Two recurring research formats
             </h2>
@@ -101,7 +99,9 @@ function ReportsArchivePage() {
             ))}
           </div>
           <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            Each publication should identify its evidentiary status and provide only formats that are actually available. Internal production plans remain in the repository rather than on public pages.
+            Each publication should identify its evidentiary status and provide only formats that
+            are actually available. Internal production plans remain in the repository rather than
+            on public pages.
           </p>
         </section>
 
@@ -136,7 +136,9 @@ function ReportsArchivePage() {
                   <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
                     {report.date} · {report.status}
                   </div>
-                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">{report.title}</h3>
+                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">
+                    {report.title}
+                  </h3>
                   <p className="mt-2 max-w-3xl font-serif text-lg italic leading-relaxed text-muted-foreground">
                     {report.subtitle}
                   </p>

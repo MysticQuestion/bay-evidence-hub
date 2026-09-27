@@ -1,13 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  PUBLIC_CORPUS_RECORDS,
-  PUBLIC_CORPUS_RECORD_COUNT,
-} from "@/lib/corpus-ledger";
+import { PUBLIC_CORPUS_RECORDS, PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { EditorialImage } from "@/components/editorial-image";
-import { HomeResearchCarousel } from "@/components/home-research-carousel";
 import { BreakingDevelopments } from "@/components/breaking-developments";
+import { DataFigure, UnknownState, WhatChanged } from "@/components/editorial";
+import { PIT_LOCAL_2026, REGIONAL_2026_SYNTHESIS } from "@/lib/data/pit-local-2026";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -36,258 +34,338 @@ export const Route = createFileRoute("/")({
   component: HomePage,
 });
 
-const CORE_PRODUCTS = [
-  ["Evidence Library", "/library", "Research, public records, journalism, audits, and official data in one searchable collection."],
-  ["Research Review", "/corpus", "A critical review of the strongest Bay Area and California homelessness research published since 2016."],
-  ["Data", "/data", "Counts, indicators, comparisons, downloads, and county-level data for understanding change over time."],
-  ["Places", "/counties", "Evidence rooms for Alameda, San Francisco, and Contra Costa, with coverage depth disclosed by place rather than implied to be uniform."],
-  ["Follow the Money · partial ledger", "/follow-the-money", "A framework and partial ledger connecting appropriations, contracts, capacity, and documented outcomes without pretending the expenditure record is complete."],
-  ["Primary Documents", "/documents", "Audits, count reports, court decisions, methodology documents, and government records."],
-  ["Updates", "/changes", "Important changes in law, funding, data, oversight, policy, and institutional performance."],
+const DESKS = [
+  ["Investigations", "/reports", "Long-form original work"],
+  ["Evidence", "/library", "Research, audits, records, literature"],
+  ["Data", "/data", "Counts, comparisons, trends"],
+  ["Public systems", "/follow-the-money", "Funding, contracts, implementation"],
+  ["Places", "/counties", "County and city evidence rooms"],
+  ["Help", "/get-help", "Practical resources"],
 ] as const;
 
-const DESK_LINKS = [
-  ["Investigations & Reports", "/reports", "Original Bay Evidence long-form research and accountability work."],
-  ["Recent Research", "/evidence-brief", "New scholarship and policy analysis."],
-  ["Systems Review", "/systems-review", "Institutions, contracts, spending, and performance."],
-  ["Current Evidence", "/week-in-evidence", "The newest verified reports and records."],
-  ["Oakland Video Library", "/oakland-housing-video-library", "Curated reporting, public forums, and community accounts on Oakland housing."],
+const PLACES = [
+  ["Alameda", "Primary coverage", "alameda"],
+  ["San Francisco", "Primary coverage", "san-francisco"],
+  ["Contra Costa", "Primary coverage", "contra-costa"],
 ] as const;
 
 function HomePage() {
-  const latestCorpus = PUBLIC_CORPUS_RECORDS
-    .filter((record) => record.year === 2026)
+  const latestCorpus = PUBLIC_CORPUS_RECORDS.filter((record) => record.year === 2026)
     .sort((a, b) => b.legacyId - a.legacyId)
-    .slice(0, 6);
+    .slice(0, 5);
+  const maxPit = Math.max(...PIT_LOCAL_2026.map((note) => note.total ?? 0));
 
   return (
     <>
-      <section className="mx-auto max-w-7xl px-6 pt-8 md:pt-12">
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-3 border-b border-border pb-2">
-          <div className="stone-category-label">Homelessness · Housing · Public Systems</div>
-          <div className="stone-dateline">Initial focus: Alameda · San Francisco · Contra Costa</div>
+      <section className="mx-auto max-w-3xl px-6 pt-8 md:max-w-7xl md:pt-10">
+        <div className="mb-8 flex flex-wrap items-baseline justify-between gap-3 border-b border-border pb-3">
+          <p className="stone-dateline">Saturday, September 26, 2026</p>
+          <p className="stone-dateline">
+            Primary coverage · Alameda · San Francisco · Contra Costa
+          </p>
         </div>
 
-        <EditorialImage
-          image={EDITORIAL_IMAGES.region}
-          ratio="cinematic"
-          treatment="immersive"
-          eager
-          className="mb-8 shadow-[0_24px_80px_-52px_rgba(0,0,0,.75)]"
-        />
+        <article>
+          <div className="stone-section-kicker">What changed · Oakland procurement</div>
+          <h1 className="stone-headline mt-4">
+            Oakland opens a 2026–28 qualification pool for homelessness-service providers.
+          </h1>
+          <p className="stone-subhead mt-5">
+            The city’s solicitation covers nine service categories. Qualification creates
+            eligibility for possible later contracts. It does not award money, and it does not show
+            whether a service works.
+          </p>
+          <p className="stone-dateline mt-4">
+            Primary record · City of Oakland · Published September 10, 2026
+          </p>
 
-        <div className="stone-editorial-grid">
-          <article className="stone-feature-lead">
-            <div>
-              <div className="stone-section-kicker">Oakland · Public procurement</div>
-              <h1 className="stone-headline mt-5">Oakland opens its 2026–28 qualification pool for homelessness-service providers.</h1>
-              <p className="stone-subhead mt-6 max-w-3xl">
-                The city’s new solicitation covers nine service categories. Qualification establishes eligibility for possible later contracts; it does not award funding or demonstrate program results.
-              </p>
-            </div>
-
-            <div className="mt-8">
-              <div className="font-mono text-[10px] uppercase tracking-[.14em] text-muted-foreground">Primary record · Published September 10, 2026</div>
-              <div className="mt-5 flex flex-wrap gap-3">
-                <a href="https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028" target="_blank" rel="noopener noreferrer" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Read the city procurement notice ↗</a>
-                <Link to="/changes" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">See what changed</Link>
-              </div>
-            </div>
-          </article>
-
-          <BreakingDevelopments compact />
-
-          <aside>
-            <div className="stone-category-label">Research desk</div>
-            <div className="mt-3 divide-y divide-border border-t border-border">
-              {DESK_LINKS.map(([name, to, description]) => (
-                <article key={name} className="py-4">
-                  <Link to={to} className="font-serif text-lg leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">{name}</Link>
-                  <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{description}</p>
-                </article>
-              ))}
-            </div>
-          </aside>
-        </div>
-      </section>
-
-      <section aria-labelledby="featured-report-title" className="mx-auto max-w-7xl px-6 pt-8">
-        <article className="border-y-2 border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-6 py-7 md:grid md:grid-cols-[1fr_auto] md:items-end md:gap-10 md:px-8 md:py-9">
-          <div>
-            <div className="stone-section-kicker">Research · Original · Report No. 1</div>
-            <h2 id="featured-report-title" className="mt-4 max-w-4xl font-serif text-3xl leading-tight md:text-5xl">
-              California at the Edge of the American Housing Crisis
-            </h2>
-            <p className="mt-4 max-w-3xl font-serif text-lg leading-relaxed text-muted-foreground">
-              A literature review of poverty, housing insecurity, and homelessness in the United States, with California as a national stress test.
-            </p>
-            <p className="stone-dateline mt-4">Eric-Michael Wilson II · Published July 2026 · Version 1.1</p>
+          <div className="mt-8">
+            <WhatChanged
+              before="Providers needed a current city qualification before they could be considered for later homelessness-service contracts."
+              change="On September 10, 2026, Oakland published a request for qualifications covering nine service categories for 2026–28."
+              now="A qualification pool is open. Being qualified is not a contract award, an expenditure, or evidence of outcomes."
+              unknown="Which organizations will qualify, which later contracts will be awarded, how much will be obligated, and what capacity or housing results follow."
+            />
           </div>
-          <div className="mt-6 flex flex-col gap-3 md:mt-0 md:items-stretch">
+
+          <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
             <a
-              href="/reports/california-at-edge-of-the-american-housing-crisis"
-              className="inline-flex justify-center border border-primary bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90"
+              href="https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-brick underline decoration-transparent underline-offset-4 hover:decoration-current"
             >
-              Read report online
+              Read the city notice
             </a>
-            <a
-              href="/reports/california-poverty-homelessness-literature-review-2026.pdf"
-              download
-              className="inline-flex justify-center border border-primary px-5 py-3 text-sm font-semibold text-primary hover:bg-primary hover:text-primary-foreground"
+            <Link
+              to="/changes"
+              className="font-semibold underline decoration-transparent underline-offset-4 hover:decoration-current"
             >
-              Download PDF
-            </a>
+              Full change record
+            </Link>
           </div>
         </article>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6">
-        <div className="stone-metric-strip">
-          <Metric label="Evidence records" value={String(PUBLIC_CORPUS_RECORD_COUNT)} note="research, records, data, and reporting" />
-          <Metric label="Launch geography" value="03" note="county coverage depth varies; see Places" />
-          <Metric label="Period covered" value="2016–26" note="historical and current evidence" />
-          <Metric label="Report archive" value="03" note="two Bay Evidence reports and one CTI analysis" />
-        </div>
+      <section className="mx-auto max-w-7xl px-6 pt-12">
+        <BreakingDevelopments limit={5} />
       </section>
 
-      <section aria-label="Bay Area in view" className="mx-auto max-w-7xl px-6 pt-10 md:pt-14">
-        <EditorialImage
-          image={EDITORIAL_IMAGES.interlude}
-          ratio="cinematic"
-          treatment="immersive"
-          className="shadow-[0_24px_80px_-52px_rgba(0,0,0,.75)]"
-        />
-      </section>
-
-
-      <HomeResearchCarousel />
-
-      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-        <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <div className="stone-section-kicker">Questions that matter</div>
-            <h2 className="mt-3 font-serif text-4xl md:text-5xl">Begin with the question.</h2>
-          </div>
-          <p className="max-w-md font-serif text-base italic leading-relaxed text-muted-foreground">
-            Follow evidence across agencies, counties, years, and institutions without having to begin with a government acronym or program name.
-          </p>
-        </div>
-
-        <div className="stone-question-grid">
-          {QUESTION_PATHWAYS.map((item, index) => (
-            <article key={item.slug} className="stone-question-card">
-              <div className="stone-dateline">Question {String(index + 1).padStart(2, "0")}</div>
-              <h3 className="mt-4 max-w-xl font-serif text-3xl leading-[1.06]">{item.question}</h3>
-              <p className="mt-5 text-xs leading-relaxed text-muted-foreground">{item.path.slice(0, 6).join(" → ")}</p>
-              <Link
-                to="/questions/$slug"
-                params={{ slug: item.slug }}
-                className="mt-6 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline"
-              >
-                Explore the question →
-              </Link>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="border-y border-border bg-[var(--stone-paper-light)]">
-        <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-          <div className="stone-section-kicker">Explore Bay Evidence</div>
-          <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
-            <h2 className="font-serif text-4xl md:text-5xl">Research, data, records, and accountability.</h2>
-            <p className="max-w-md text-sm leading-relaxed text-muted-foreground">Move from county evidence to public spending, primary documents, and changes in policy or law.</p>
-          </div>
-
-          <div className="stone-department-grid mt-8">
-            {CORE_PRODUCTS.map(([name, to, description], index) => (
-              <article key={name} className="stone-department">
-                <div className="stone-number">{String(index + 1).padStart(2, "0")}</div>
-                <h3 className="mt-4 font-serif text-2xl leading-tight">{name}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{description}</p>
-                <Link to={to} className="mt-5 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Open →</Link>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-        <div className="stone-thesis-spread">
-          <article>
-            <div className="stone-section-kicker">A central distinction</div>
-            <h2 className="mt-5 max-w-4xl font-serif text-4xl leading-[1.02] md:text-6xl">Producing homelessness is not the same as managing homelessness.</h2>
-            <p className="mt-7 max-w-3xl font-serif text-lg leading-relaxed text-muted-foreground">
-              Housing affordability, income inadequacy, eviction, institutional discharge, violence, benefit interruption, and family-network exhaustion concern pathways into housing loss. Shelter, outreach, coordinated entry, encampment operations, enforcement, treatment, interim housing, permanent supportive housing, and contracting concern the systems that respond afterward. Evidence about one domain cannot automatically answer questions about the other.
+      <section className="mx-auto max-w-7xl px-6 py-12">
+        <div className="grid gap-12 lg:grid-cols-[minmax(0,1.2fr)_minmax(16rem,.7fr)]">
+          <article className="border-t border-border pt-6">
+            <div className="stone-section-kicker">Investigation · Report No. 1</div>
+            <h2 className="mt-3 max-w-3xl font-serif text-3xl leading-tight md:text-4xl">
+              California at the Edge of the American Housing Crisis
+            </h2>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
+              A literature review of poverty, housing insecurity, and homelessness in the United
+              States, using California as a national stress test. It separates pathways into housing
+              loss from the systems that respond afterward.
             </p>
+            <p className="stone-dateline mt-4">Eric-Michael Wilson II · July 2026 · Version 1.1</p>
+            <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+              <a
+                href="/reports/california-at-edge-of-the-american-housing-crisis"
+                className="text-brick underline underline-offset-4"
+              >
+                Read the report
+              </a>
+              <a
+                href="/reports/california-poverty-homelessness-literature-review-2026.pdf"
+                download
+                className="underline underline-offset-4"
+              >
+                Download PDF
+              </a>
+            </div>
           </article>
 
-          <aside className="bg-[var(--stone-olive-soft)]">
-            <div className="stone-category-label">Four major explanations</div>
-            <ol className="mt-4 divide-y divide-[var(--stone-rule)] border-y border-[var(--stone-rule)]">
-              {[
-                "Housing affordability and displacement",
-                "Behavioral health and addiction",
-                "Government capacity and accountability",
-                "Regional politics and burden shifting",
-              ].map((story, index) => (
-                <li key={story} className="grid grid-cols-[2.75rem_1fr] gap-3 py-4">
-                  <span className="font-mono text-xs text-[var(--stone-olive-dark)]">0{index + 1}</span>
-                  <span className="font-serif text-lg leading-snug">{story}</span>
-                </li>
-              ))}
-            </ol>
-            <Link to="/corpus" className="mt-6 inline-block text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">Read the literature review →</Link>
+          <aside className="border-t border-border pt-6">
+            <div className="stone-section-kicker">What remains unresolved</div>
+            <p className="mt-4 font-serif text-2xl leading-snug">
+              A lower visible street count is not, by itself, proof that people were housed and
+              stayed housed.
+            </p>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              San Francisco’s 2026 count changed enumeration timing. Person-level retention is not
+              in the Point-in-Time release.{" "}
+              <UnknownState>longitudinal housing retention</UnknownState>
+            </p>
+            <Link
+              to="/unknowns"
+              className="mt-4 inline-block text-sm font-semibold text-brick underline underline-offset-4"
+            >
+              Open questions
+            </Link>
           </aside>
         </div>
       </section>
 
-      <section className="border-y border-border bg-[var(--stone-paper-light)]">
-        <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <div className="stone-section-kicker">External evidence intake</div>
-              <h2 className="mt-3 font-serif text-4xl md:text-5xl">New records, research, and reporting</h2>
-              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">Items below are evidence-library additions and may come from public agencies, researchers, or other newsrooms. They are not presented as Bay Evidence original reporting.</p>
+      <section className="mx-auto max-w-7xl px-6">
+        <DataFigure
+          title="Local 2026 Point-in-Time totals, where a county released one"
+          geography="Bay Area counties"
+          period="January 2026 counts, as synthesized July 24, 2026"
+          unit="People counted · local estimate, not a census"
+          verified="2026-07-24"
+          source="San Francisco Chronicle synthesis of county releases. These figures are not the standardized HUD CoC series."
+          caveat="Methods differ by county. San Francisco changed to a morning count and is not shown as a standalone total here because the synthesis did not extract one. Marin, Solano, and Santa Clara were still pending. A regional six-county figure of about 23,000, down from about 25,700, includes San Francisco and should not be added to the bars below."
+        >
+          <div
+            className="pit-bars"
+            role="img"
+            aria-label="Bar comparison of released 2026 local Point-in-Time totals. Alameda 9200, Contra Costa 2260, San Mateo 2200, Sonoma 1951, Napa 428. San Francisco, Marin, Solano, and Santa Clara are not plotted as standalone totals."
+          >
+            {PIT_LOCAL_2026.map((note) => {
+              const width = note.total ? `${Math.max(4, (note.total / maxPit) * 100)}%` : "100%";
+              return (
+                <div key={note.slug} className={note.total ? "pit-bar" : "pit-bar is-muted"}>
+                  <span>{note.county}</span>
+                  <i style={{ width }} />
+                  <strong>
+                    {note.total ? note.total.toLocaleString("en-US") : "Not reported"}
+                  </strong>
+                </div>
+              );
+            })}
+          </div>
+          <p className="mt-4 font-mono text-[10px] uppercase tracking-[.08em] text-muted-foreground">
+            Six-county synthesis, including San Francisco: about{" "}
+            {REGIONAL_2026_SYNTHESIS.totalApprox.toLocaleString("en-US")} · prior synthesis about{" "}
+            {REGIONAL_2026_SYNTHESIS.priorApprox.toLocaleString("en-US")} · not comparable
+            bar-for-bar with the county rows
+          </p>
+        </DataFigure>
+        <p className="mb-10 text-sm">
+          <Link to="/data" className="font-semibold text-brick underline underline-offset-4">
+            How Bay Evidence treats counts
+          </Link>
+        </p>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 pb-4">
+        <div className="grid gap-12 lg:grid-cols-2">
+          <div>
+            <div className="stone-section-kicker">Evidence added · 2026</div>
+            <h2 className="mt-3 font-serif text-3xl">Records entered the library</h2>
+            <p className="mt-2 text-sm text-muted-foreground">
+              These are public sources under editorial review. They are not Bay Evidence
+              investigations. {PUBLIC_CORPUS_RECORD_COUNT} records are in the public library.
+            </p>
+            <div className="mt-4">
+              {latestCorpus.map((record) => (
+                <article key={record.legacyId} className="border-b border-border py-3">
+                  <div className="stone-dateline">
+                    {record.year} · {record.jurisdiction}
+                  </div>
+                  <a
+                    href={record.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 block font-serif text-lg leading-snug hover:underline"
+                  >
+                    {record.title}
+                  </a>
+                  <div className="mt-1 text-xs text-muted-foreground">{record.publisher}</div>
+                </article>
+              ))}
             </div>
-            <Link to="/latest-intake" className="text-sm font-semibold text-[var(--stone-olive-dark)] hover:underline">See recent additions →</Link>
+            <Link
+              to="/latest-intake"
+              className="mt-4 inline-block text-sm font-semibold underline underline-offset-4"
+            >
+              Recent additions
+            </Link>
           </div>
 
-          <div className="mt-7">
-            {latestCorpus.map((record) => (
-              <article key={record.legacyId} className="stone-record-row">
-                <div className="font-mono text-xs text-[var(--stone-olive-dark)]">{record.year}</div>
-                <a href={record.url} target="_blank" rel="noopener noreferrer" className="font-serif text-xl leading-snug hover:text-[var(--stone-olive-dark)] hover:underline">{record.title} ↗</a>
-                <div className="text-sm text-muted-foreground">{record.publisher}</div>
-                <div className="text-xs text-muted-foreground">{record.jurisdiction}</div>
-              </article>
-            ))}
+          <div>
+            <div className="stone-section-kicker">Oakland desk</div>
+            <h2 className="mt-3 font-serif text-3xl">One city, several public systems</h2>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              Oakland is a depth area inside a regional publication, not the whole of Bay Evidence.
+              The desk connects spending, service requests, housing, and the public record without
+              treating them as one program.
+            </p>
+            <div className="desk-index mt-4">
+              <Link to="/oak-311">
+                <span>Service requests</span>
+                <strong>OAK311</strong>
+              </Link>
+              <Link to="/spending">
+                <span>Money</span>
+                <strong>Program spending ledger</strong>
+              </Link>
+              <Link to="/oakland-housing-video-library">
+                <span>Recorded public argument</span>
+                <strong>Oakland housing video library</strong>
+              </Link>
+              <Link to="/follow-the-money">
+                <span>Chain of custody</span>
+                <strong>Follow the Money · partial</strong>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-        <div className="border-y-2 border-[var(--stone-ink)] py-8 text-center">
-          <div className="stone-category-label">Public service & accountability</div>
-          <h2 className="mx-auto mt-4 max-w-4xl font-serif text-4xl leading-tight md:text-5xl">Need assistance, or know something the public record is missing?</h2>
-          <div className="mt-7 flex flex-wrap justify-center gap-3">
-            <Link to="/get-help" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Get Help</Link>
-            <Link to="/tips" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Send a tip</Link>
-            <Link to="/library" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Search the evidence</Link>
-            <Link to="/standards" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Editorial standards</Link>
+      <section className="mx-auto max-w-7xl px-6 py-12">
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_18rem]">
+          <div>
+            <div className="stone-section-kicker">Questions</div>
+            <h2 className="mt-3 font-serif text-3xl">Start from the question, not the acronym</h2>
+            <ol className="mt-4 divide-y divide-border border-y border-border">
+              {QUESTION_PATHWAYS.map((item, index) => (
+                <li key={item.slug}>
+                  <Link
+                    to="/questions/$slug"
+                    params={{ slug: item.slug }}
+                    className="grid gap-2 py-4 md:grid-cols-[2.5rem_1fr] md:gap-4"
+                  >
+                    <span className="font-mono text-xs text-muted-foreground">0{index + 1}</span>
+                    <span>
+                      <span className="font-serif text-xl leading-snug">{item.question}</span>
+                      <span className="mt-1 block text-xs text-muted-foreground">
+                        {item.path.slice(0, 5).join(" · ")}
+                      </span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ol>
           </div>
+          <div>
+            <div className="stone-section-kicker">Coverage depth</div>
+            <ul className="mt-4 divide-y divide-border border-y border-border">
+              {PLACES.map(([name, depth, slug]) => (
+                <li key={name}>
+                  <Link to="/counties/$slug" params={{ slug }} className="block py-3">
+                    <span className="block font-serif text-lg">{name}</span>
+                    <span className="stone-dateline">{depth}</span>
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link to="/counties" className="block py-3">
+                  <span className="block font-serif text-lg">Other Bay Area counties</span>
+                  <span className="stone-dateline">Reference coverage</span>
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 pb-6">
+        <div className="stone-section-kicker">Place, not a postcard</div>
+        <h2 className="mt-3 max-w-3xl font-serif text-3xl">
+          The region is the jurisdiction, not the decoration.
+        </h2>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+          This photograph is here because Bay Evidence follows systems that cross the water:
+          counties, continuums of care, bridges, and budgets. It is not a stand-in for a document, a
+          count, or a contract.
+        </p>
+        <EditorialImage
+          image={EDITORIAL_IMAGES.region}
+          ratio="wide"
+          treatment="editorial"
+          className="mt-6"
+        />
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-10">
+        <div className="stone-section-kicker">Desks</div>
+        <div className="desk-index mt-4">
+          {DESKS.map(([name, to, note]) => (
+            <Link key={name} to={to}>
+              <span>{note}</span>
+              <strong>{name}</strong>
+            </Link>
+          ))}
+        </div>
+        <p className="mt-8 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+          Corrections stay public. Methods stay attached to the claim. Tips are read; they are not
+          automatically published.
+        </p>
+        <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+          <Link to="/corrections" className="underline underline-offset-4">
+            Corrections
+          </Link>
+          <Link to="/methodology" className="underline underline-offset-4">
+            Methods
+          </Link>
+          <Link to="/tips" className="underline underline-offset-4">
+            Send a tip
+          </Link>
+          <Link to="/week-in-evidence" className="underline underline-offset-4">
+            Monthly digest
+          </Link>
+          <Link to="/documents" className="underline underline-offset-4">
+            Documents
+          </Link>
         </div>
       </section>
     </>
-  );
-}
-
-function Metric({ label, value, note }: { label: string; value: string; note: string }) {
-  return (
-    <div>
-      <div className="small-caps text-xs">{label}</div>
-      <div className="metric-figure mt-1 text-4xl">{value}</div>
-      <div className="mt-1 text-xs text-muted-foreground">{note}</div>
-    </div>
   );
 }
