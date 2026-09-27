@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-27T08:44:00-07:00",
+  "generated_through": "2026-09-27T09:12:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,109 @@
   "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS",
+        "headline": "Primary budget review verifies $27.34 million across 13 Bay Area housing and homelessness allocations",
+        "date": "2026-09-23",
+        "geography": [
+          "Bay Area",
+          "Alameda County",
+          "Contra Costa County",
+          "Marin County",
+          "San Francisco",
+          "San Mateo County",
+          "Santa Clara County"
+        ],
+        "what_changed": "A September 23 Oakland announcement prompted a primary-source review of SB 113. The enacted budget amendment directs the California Department of Housing and Community Development to allocate and pass through at least $27.34 million across 13 identified Bay Area housing, shelter, homelessness-service, preservation, tenant-protection and homeownership allocations, including $750,000 for Oakland's Holland transitional-housing facility.",
+        "authority": "California Legislature and Governor under SB 113, amending Budget Act of 2026 item 2240-107-0001",
+        "operative_stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "status": "VERIFIED",
+        "why_it_matters": "The budget text establishes specific appropriations rather than proposals. It does not establish that HCD or a recipient has executed a grant agreement, transferred or received cash, awarded a downstream contract, encumbered or spent funds, completed construction, opened beds, delivered services, placed anyone in housing or produced an outcome.",
+        "unresolved": [
+          "HCD allocation and pass-through instruments",
+          "Recipient acceptance actions, grant agreements and conditions",
+          "Payment, encumbrance and expenditure records",
+          "Procurements, contracts and implementation schedules",
+          "Capacity, construction, preservation and service outputs",
+          "People served, housing placements, displacement prevented and housing-retention outcomes",
+          "Any later budget revision, reversion or reallocation"
+        ],
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113",
+          "https://www.oaklandca.gov/News-Releases/Mayor-Babara-Lee/Mayor-Barbara-Lee-celebrates-over-14-million-in-State-Budget-funding"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-SB113-BAY-ALLOCATIONS-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-SOUTH-SF-SRO"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-LARKIN-YOUTH-HOUSING"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-SF-SAFEHOUSE"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-BAHFA-HOUSING"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-CONTRA-COSTA-CASITA"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-SANTA-CLARA-HOMEKEY"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-PITTSBURG-AFFORDABLE-HOUSING"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-NEWARK-HOUSING"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-BOLINAS-CLT"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-PROJECT-HOMELESS-CONNECT"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-FREEDOM-WEST"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-OAKLAND-HOLLAND"
+          }
+        ]
+      },
       {
         "id": "DEV-CA-2026-09-26-AB1775-VETERANS-HOUSING",
         "headline": "California chapters AB 1775, creating a veterans’ housing-support grant authority",
@@ -558,6 +661,96 @@
     ],
     "laws_policies_initiatives": [
       {
+        "id": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS",
+        "name": "SB 113 Bay Area housing and homelessness pass-through appropriations",
+        "jurisdiction": "California and the San Francisco Bay Area",
+        "legal_status": "Enacted urgency budget amendment; item 2240-107-0001 appropriates funds and directs the Department of Housing and Community Development to allocate and pass through specified amounts",
+        "components": [
+          "$27.34 million across 13 identified Bay Area allocations",
+          "Affordable-housing production, preservation and tenant protections",
+          "Interim, transitional and emergency shelter or housing",
+          "Youth housing and safety-net services",
+          "Farmworker housing, homeownership and community-land-trust support",
+          "Homelessness-service delivery and housing revitalization"
+        ],
+        "authority_boundary": "The enacted text establishes appropriation and pass-through direction. It is not proof of recipient receipt, grant execution, contract award, encumbrance, expenditure, construction, service delivery, housing placement, displacement prevention, retention or effectiveness.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-SB113-BAY-ALLOCATIONS-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-SOUTH-SF-SRO"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-LARKIN-YOUTH-HOUSING"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-SF-SAFEHOUSE"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-BAHFA-HOUSING"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-CONTRA-COSTA-CASITA"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-SANTA-CLARA-HOMEKEY"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-PITTSBURG-AFFORDABLE-HOUSING"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-NEWARK-HOUSING"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-BOLINAS-CLT"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-PROJECT-HOMELESS-CONNECT"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-FREEDOM-WEST"
+          },
+          {
+            "type": "affects",
+            "target": "FUND-CA-SB113-OAKLAND-HOLLAND"
+          }
+        ]
+      },
+      {
         "id": "POL-CA-AB1775-VETERANS-HOUSING-GRANT",
         "name": "AB 1775 Veterans Housing and Supportive Services Grant Program authority",
         "jurisdiction": "California",
@@ -820,6 +1013,374 @@
       }
     ],
     "funding_contracts": [
+      {
+        "id": "FUND-CA-SB113-SOUTH-SF-SRO",
+        "name": "South San Francisco single-room-occupancy preservation allocation",
+        "amount_usd": 1000000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$1,000,000 for Preservation of Housing in South San Francisco to support acquisition, preservation and/or rehabilitation of single-room-occupancy properties and prevent displacement of lower-income residents. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-LARKIN-YOUTH-HOUSING",
+        "name": "Larkin Street Youth Services housing and safety-net allocation",
+        "amount_usd": 1440000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$1,440,000 for Larkin Street Youth Services: $500,000 for housing, health care, food assistance and safety-net services for homeless and at-risk youth, plus $940,000 for acquisition and rehabilitation of 6324 Geary Boulevard for transitional youth housing beds. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "components": [
+          {
+            "amount_usd": 500000,
+            "purpose": "Housing, health care, food assistance and safety-net services for homeless and at-risk youth"
+          },
+          {
+            "amount_usd": 940000,
+            "purpose": "Acquisition and rehabilitation of 6324 Geary Boulevard for transitional youth housing beds"
+          }
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-SF-SAFEHOUSE",
+        "name": "San Francisco SafeHouse permanent-supportive-housing allocation",
+        "amount_usd": 3000000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$3,000,000 for San Francisco SafeHouse to support permanent supportive housing. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-BAHFA-HOUSING",
+        "name": "Bay Area Housing Finance Authority allocation",
+        "amount_usd": 6750000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$6,750,000 for the Bay Area Housing Finance Authority: $5,000,000 for large-scale affordable-housing production, preservation and tenant protections, plus $1,750,000 for Doorway expansion and launch of a mixed-income financing program. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "components": [
+          {
+            "amount_usd": 5000000,
+            "purpose": "Large-scale affordable-housing production, preservation and tenant protections"
+          },
+          {
+            "amount_usd": 1750000,
+            "purpose": "Doorway Housing Portal expansion and launch of a mixed-income financing program, including at least $750,000 for the mixed-income program"
+          }
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-CONTRA-COSTA-CASITA",
+        "name": "Contra Costa County Casita farmworker-housing pilot allocation",
+        "amount_usd": 100000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$100,000 for Contra Costa County to support the Casita Project, a farmworker-housing pilot by Hijas Del Campo. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-SANTA-CLARA-HOMEKEY",
+        "name": "Santa Clara Benton Lawrence Homekey interim-housing allocation",
+        "amount_usd": 1000000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$1,000,000 to the City of Santa Clara for the Benton Lawrence Homekey interim-housing project. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-PITTSBURG-AFFORDABLE-HOUSING",
+        "name": "Pittsburg affordable family-housing allocation",
+        "amount_usd": 2000000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$2,000,000 for the City of Pittsburg to facilitate and scale affordable-housing construction for East Bay families in coordination with the Yellow Roof Foundation. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-FREMONT-SHELTER",
+        "name": "Fremont year-round emergency-shelter allocation",
+        "amount_usd": 2000000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$2,000,000 for the City of Fremont to transition to a year-round emergency-shelter program. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-NEWARK-HOUSING",
+        "name": "Newark homebuyer and affordable-family-housing allocation",
+        "amount_usd": 3000000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$3,000,000 for the City of Newark: $1,000,000 for its first-time-homebuyer program and $2,000,000 for an affordable-housing-for-families project serving extremely low-, very low- and low-income households. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "components": [
+          {
+            "amount_usd": 1000000,
+            "purpose": "First-time-homebuyer program"
+          },
+          {
+            "amount_usd": 2000000,
+            "purpose": "Affordable Housing for Families project"
+          }
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-BOLINAS-CLT",
+        "name": "Bolinas Community Land Trust affordable-housing allocation",
+        "amount_usd": 2000000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$2,000,000 for the Bolinas Community Land Trust to support affordable housing. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-PROJECT-HOMELESS-CONNECT",
+        "name": "Project Homeless Connect service allocation",
+        "amount_usd": 1300000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$1,300,000 for Project Homeless Connect to support the Everyday Connect program and Semi-Annual Community Day of Service. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-FREEDOM-WEST",
+        "name": "Freedom West 2.0 revitalization allocation",
+        "amount_usd": 3000000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$3,000,000 for Freedom West Homes Corporation to support the Freedom West 2.0 revitalization project. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-SB113-OAKLAND-HOLLAND",
+        "name": "Oakland Holland transitional-housing allocation",
+        "amount_usd": 750000,
+        "stage": "APPROPRIATED_FOR_HCD_ALLOCATION_AND_PASS_THROUGH_RECIPIENT_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "$750,000 for the City of Oakland to support The Holland transitional-housing facility. The enacted amount is an appropriation and pass-through direction, not evidence of recipient receipt, an executed grant or contract, encumbrance, expenditure, output or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
       {
         "id": "FUND-US-HUD-2026-COC-NOFO-TOTAL",
         "name": "FY 2026 Continuum of Care and Youth Homelessness Demonstration Program competition",
@@ -1583,6 +2144,79 @@
     ],
     "claims_verification": [
       {
+        "id": "CLM-CA-SB113-BAY-ALLOCATIONS-BOUNDARY",
+        "claim": "The $27.34 million identified in SB 113 has already been paid to Bay Area recipients, spent, and converted into housing, shelter or service outcomes.",
+        "assessment": "SB 113 appropriates specified amounts and directs HCD allocation and pass-through. The reviewed records do not establish recipient receipt, grant agreements, contracts, encumbrances, expenditures, completed work, capacity, people served, housing placements, retention or other outcomes.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113",
+          "https://www.oaklandca.gov/News-Releases/Mayor-Babara-Lee/Mayor-Barbara-Lee-celebrates-over-14-million-in-State-Budget-funding"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "corroborates",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-SOUTH-SF-SRO"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-LARKIN-YOUTH-HOUSING"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-SF-SAFEHOUSE"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-BAHFA-HOUSING"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-CONTRA-COSTA-CASITA"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-SANTA-CLARA-HOMEKEY"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-PITTSBURG-AFFORDABLE-HOUSING"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-NEWARK-HOUSING"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-BOLINAS-CLT"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-PROJECT-HOMELESS-CONNECT"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-FREEDOM-WEST"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-SB113-OAKLAND-HOLLAND"
+          }
+        ]
+      },
+      {
         "id": "CLM-CA-AB1775-FUNDING-BOUNDARY",
         "claim": "Chaptering AB 1775 means California has funded and launched the Veterans Housing and Supportive Services Grant Program.",
         "assessment": "The statute directs the Department of Veterans Affairs to establish the program, but it is expressly a non-appropriation measure and section 886 makes funding subject to legislative appropriation. No appropriation amount, grant award, provider contract, delivered service or housing outcome is established.",
@@ -1878,6 +2512,78 @@
       }
     ],
     "organizations_agencies": [
+      {
+        "id": "ORG-CA-HCD",
+        "name": "California Department of Housing and Community Development",
+        "type": "State housing agency",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-SOUTH-SF-SRO"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-LARKIN-YOUTH-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-SF-SAFEHOUSE"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-BAHFA-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-CONTRA-COSTA-CASITA"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-SANTA-CLARA-HOMEKEY"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-PITTSBURG-AFFORDABLE-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-NEWARK-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-BOLINAS-CLT"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-PROJECT-HOMELESS-CONNECT"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-FREEDOM-WEST"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-OAKLAND-HOLLAND"
+          }
+        ]
+      },
       {
         "id": "ORG-CA-CDVA",
         "name": "California Department of Veterans Affairs",
@@ -2774,7 +3480,7 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 27. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "completeness_note": "Public month-to-date evidence register updated through September 27, including a late-verified backfill of enacted SB 113 Bay Area appropriations. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
         "last_verified": "2026-09-27",
         "source_urls": [],
         "relationships": [
@@ -2857,6 +3563,10 @@
           {
             "type": "associated_with",
             "target": "DEV-CA-2026-09-26-AB1775-VETERANS-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
           }
         ]
       }
