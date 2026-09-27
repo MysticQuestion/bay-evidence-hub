@@ -20,6 +20,17 @@ export const Route = createFileRoute("/week-in-evidence")({
 const DEVELOPMENTS = [
   {
     status: "VERIFIED",
+    date: "September 26",
+    geography: "California · Bay Area veterans",
+    title: "AB 1775 created veterans’ housing-support grant authority",
+    changed:
+      "Chapter 467 added Military and Veterans Code section 886, directing the California Department of Veterans Affairs to establish a grant program for providers offering veterans housing supports at no cost and to develop criteria, procedures, and accountability measures.",
+    boundary:
+      "The law is a non-appropriation measure and makes funding subject to legislative appropriation. It establishes no funding amount, provider award, service delivery, housing placement, housing unit, expenditure, or outcome.",
+    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1775",
+  },
+  {
+    status: "VERIFIED",
     date: "September 18",
     geography: "United States · Bay Area Continuums of Care",
     title: "HUD reopened the FY 2026 CoC competition with a September 30 deadline",
@@ -223,7 +234,7 @@ function MonthlyEvidenceDigestPage() {
       <PageHeader
         eyebrow="September 2026 · Month-to-date register"
         title="Monthly Evidence Digest"
-        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 24, not the final September issue."
+        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 27, not the final September issue."
       />
       <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
         <section aria-labelledby="development-register">
