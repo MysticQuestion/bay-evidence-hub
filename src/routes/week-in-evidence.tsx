@@ -20,6 +20,17 @@ export const Route = createFileRoute("/week-in-evidence")({
 const DEVELOPMENTS = [
   {
     status: "VERIFIED",
+    date: "September 23 · primary text verified September 27",
+    geography: "San Francisco Bay Area",
+    title: "SB 113 directs $27.34 million to 13 Bay Area housing and homelessness allocations",
+    changed:
+      "A local announcement led to review of the enacted budget text. Amended item 2240-107-0001 directs HCD to allocate and pass through at least $27.34 million across identified Bay Area housing, shelter, services, preservation, tenant-protection, and homeownership allocations, including $750,000 for Oakland's Holland facility.",
+    boundary:
+      "Appropriation and pass-through direction are verified. Recipient receipt, grant agreements, contracts, encumbrance, expenditure, completed capacity, services, housing placements, displacement prevention, retention, and outcomes are not.",
+    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113",
+  },
+  {
+    status: "VERIFIED",
     date: "September 26",
     geography: "California · Bay Area veterans",
     title: "AB 1775 created veterans’ housing-support grant authority",

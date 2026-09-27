@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-23-064",
+    publishedAt: "2026-09-23",
+    title: "SB 113: Bay Area housing and homelessness pass-through appropriations",
+    publisher: "California Legislative Information",
+    geography: "San Francisco Bay Area",
+    county: "Regional",
+    topic: "State budget · Appropriations · Affordable housing · Shelter · Homelessness services",
+    articleType: "analysis",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary enacted budget text. Bay Evidence identified $27.34 million across 13 Bay Area allocations in amended item 2240-107-0001. This is appropriation and pass-through direction—not proof of recipient receipt, a grant or contract, encumbrance, expenditure, completed capacity, service delivery, placement, displacement prevention, retention, or other outcomes.",
+  },
+  {
     id: "NA-2026-09-26-063",
     publishedAt: "2026-09-26",
     title: "AB 1775: Veterans Housing and Supportive Services Grant Program",
