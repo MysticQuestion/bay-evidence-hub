@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-24T08:16:00-07:00",
+  "generated_through": "2026-09-27T08:44:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,54 @@
   "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-CA-2026-09-26-AB1775-VETERANS-HOUSING",
+        "headline": "California chapters AB 1775, creating a veterans’ housing-support grant authority",
+        "date": "2026-09-26",
+        "geography": [
+          "California",
+          "Bay Area veterans"
+        ],
+        "what_changed": "Chapter 467 added Military and Veterans Code section 886, directing the California Department of Veterans Affairs to establish a Veterans Housing and Supportive Services Grant Program, subject to legislative appropriation, and to develop implementation criteria, procedures and accountability measures.",
+        "authority": "California Legislature and Governor under AB 1775 (Chapter 467, Statutes of 2026)",
+        "operative_stage": "CHAPTERED_NONURGENCY_PROGRAM_AUTHORITY_APPROPRIATION_PENDING",
+        "status": "VERIFIED",
+        "why_it_matters": "The statute creates statewide authority for grants to providers offering no-cost housing supports to veterans and sets priority considerations tied to specified discharge circumstances. Bay Area veterans may eventually be served, but the law supplies no appropriation amount, grant award, provider contract, delivered service, housing placement or outcome.",
+        "unresolved": [
+          "Legislative appropriation amount and timing",
+          "Department criteria, procedures, accountability measures and definition of housing supports",
+          "Provider solicitation, awards, grant agreements, obligations and expenditures",
+          "Eligibility, priority and service-access rules in practice",
+          "Bay Area provider participation and veteran reach",
+          "Housing placements, stability, retention and other measured outcomes"
+        ],
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1775"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-CA-AB1775-VETERANS-HOUSING-GRANT"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-CDVA-VETERANS-HOUSING-SUPPORTS"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-AB1775-FUNDING-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CDVA"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          }
+        ]
+      },
       {
         "id": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED",
         "headline": "HUD reopens the FY 2026 Continuum of Care competition with a September 30 application deadline",
@@ -509,6 +557,47 @@
       }
     ],
     "laws_policies_initiatives": [
+      {
+        "id": "POL-CA-AB1775-VETERANS-HOUSING-GRANT",
+        "name": "AB 1775 Veterans Housing and Supportive Services Grant Program authority",
+        "jurisdiction": "California",
+        "legal_status": "Chapter 467, approved and chaptered September 26, 2026; nonurgency and non-appropriation measure; program funding remains subject to legislative appropriation",
+        "components": [
+          "Department duty to establish a Veterans Housing and Supportive Services Grant Program",
+          "Grants to service providers offering veterans housing supports at no cost",
+          "Department criteria, procedures and accountability measures",
+          "Priority for veterans regardless of discharge status when specified discharge circumstances are connected to behavioral health, traumatic brain injury, sexual assault or harassment, sexual orientation or gender identity",
+          "Department authority to adopt implementing regulations"
+        ],
+        "authority_boundary": "AB 1775 creates statutory program authority but appropriates no money. It does not establish a funding amount or schedule, award a grant or contract, define final services or eligibility procedures, deliver housing supports, create housing units, place a veteran, or demonstrate an outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1775"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-26-AB1775-VETERANS-HOUSING"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-CDVA-VETERANS-HOUSING-SUPPORTS"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-AB1775-FUNDING-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CDVA"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          }
+        ]
+      },
       {
         "id": "POL-CA-SB802-SACRAMENTO-JPA",
         "name": "SB 802 Sacramento regional housing and homelessness joint powers authority",
@@ -1211,6 +1300,36 @@
     "data_releases_metrics": [],
     "programs_interventions": [
       {
+        "id": "PROG-CA-CDVA-VETERANS-HOUSING-SUPPORTS",
+        "name": "California Veterans Housing and Supportive Services Grant Program",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "population": "Veterans, with statutory priority considerations for specified discharge circumstances connected to behavioral health conditions, traumatic brain injury, sexual assault or harassment, sexual orientation or gender identity",
+        "implementation_status": "Statutory authority chaptered September 26, 2026. Establishment and grantmaking are subject to legislative appropriation; criteria, procedures, accountability measures, provider awards, services and outcomes remain pending.",
+        "outcome_boundary": "The statute establishes a future grant-program duty, not an appropriation, grant award, provider contract, housing unit, veteran placement, service count, housing-retention result or effectiveness finding.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1775"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-CA-AB1775-VETERANS-HOUSING-GRANT"
+          },
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-26-AB1775-VETERANS-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CDVA"
+          }
+        ]
+      },
+      {
         "id": "PROG-US-HUD-FY26-COC-COMPETITION",
         "name": "FY 2026 Continuum of Care Competition and Youth Homelessness Demonstration Program grants",
         "geography": [
@@ -1463,6 +1582,30 @@
       }
     ],
     "claims_verification": [
+      {
+        "id": "CLM-CA-AB1775-FUNDING-BOUNDARY",
+        "claim": "Chaptering AB 1775 means California has funded and launched the Veterans Housing and Supportive Services Grant Program.",
+        "assessment": "The statute directs the Department of Veterans Affairs to establish the program, but it is expressly a non-appropriation measure and section 886 makes funding subject to legislative appropriation. No appropriation amount, grant award, provider contract, delivered service or housing outcome is established.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1775"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-CA-2026-09-26-AB1775-VETERANS-HOUSING"
+          },
+          {
+            "type": "corroborates",
+            "target": "POL-CA-AB1775-VETERANS-HOUSING-GRANT"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-CA-CDVA-VETERANS-HOUSING-SUPPORTS"
+          }
+        ]
+      },
       {
         "id": "CLM-US-HUD-2026-COC-REOPENING-STAGE",
         "claim": "Reopening the FY 2026 CoC competition means HUD has already awarded or spent the listed $4.04 billion and the litigation is over.",
@@ -1735,6 +1878,29 @@
       }
     ],
     "organizations_agencies": [
+      {
+        "id": "ORG-CA-CDVA",
+        "name": "California Department of Veterans Affairs",
+        "type": "State executive department",
+        "geography": [
+          "California"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1775"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-AB1775-VETERANS-HOUSING-GRANT"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-CA-CDVA-VETERANS-HOUSING-SUPPORTS"
+          }
+        ]
+      },
       {
         "id": "ORG-CA-LEGISLATURE",
         "name": "California Legislature",
@@ -2608,8 +2774,8 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 24. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
-        "last_verified": "2026-09-24",
+        "completeness_note": "Public month-to-date evidence register updated through September 27. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "last_verified": "2026-09-27",
         "source_urls": [],
         "relationships": [
           {
@@ -2687,6 +2853,10 @@
           {
             "type": "associated_with",
             "target": "DEV-US-HUD-2026-09-18-COC-NOFO-REOPENED"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-26-AB1775-VETERANS-HOUSING"
           }
         ]
       }
