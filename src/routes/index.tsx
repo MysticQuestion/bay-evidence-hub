@@ -59,7 +59,7 @@ function HomePage() {
     <>
       <section className="mx-auto max-w-3xl px-6 pt-8 md:max-w-7xl md:pt-10">
         <div className="mb-8 flex flex-wrap items-baseline justify-between gap-3 border-b border-border pb-3">
-          <p className="stone-dateline">Saturday, September 26, 2026</p>
+          <p className="stone-dateline">Monday, September 28, 2026</p>
           <p className="stone-dateline">
             Primary coverage · Alameda · San Francisco · Contra Costa
           </p>
