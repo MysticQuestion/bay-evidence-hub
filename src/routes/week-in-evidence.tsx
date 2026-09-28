@@ -263,7 +263,7 @@ function MonthlyEvidenceDigestPage() {
       <PageHeader
         eyebrow="September 2026 · Month-to-date register"
         title="Monthly Evidence Digest"
-        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 27, not the final September issue."
+        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 28, not the final September issue."
       />
       <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
         <section aria-labelledby="development-register">
