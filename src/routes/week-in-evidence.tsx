@@ -19,6 +19,24 @@ export const Route = createFileRoute("/week-in-evidence")({
 
 const DEVELOPMENTS = [
   {
+    "status": "DOCUMENTED CLAIM · STATUS POSTING LAG",
+    "date": "September 27 · verified September 28",
+    "geography": "California · Bay Area",
+    "title": "Governor announced five housing-security measures signed",
+    "changed": "The announcement moved AB 1573, AB 2118, AB 2162, AB 2348 and SB 1160 beyond the enrolled stage described in their bill texts. Together they address housing-element target populations, mixed-use standards, foster- and probation-involved young-adult housing navigation, Medi-Cal enhanced care management and community supports, and future eviction-data reporting.",
+    "boundary": "California Legislative Information still displayed the measures as enrolled on September 28. AB 2162 and SB 1160 remain funding-dependent; AB 2348 does not make every community support mandatory; none of the measures establishes housing production, service use, eviction reduction or housing outcomes.",
+    "source": "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/"
+  },
+  {
+    "status": "VERIFIED OFFICIAL FISCAL ANALYSIS",
+    "date": "September 18 · added September 28",
+    "geography": "California · Bay Area",
+    "title": "The 2026–27 budget provides $890 million for HHAP round 7",
+    "changed": "The Legislative Analyst reports that the budget added $390 million to $500 million previously approved for HHAP round 7. It also provides $200 million one-time General Fund for the Multifamily Housing Program and authorizes $500 million in additional state low-income housing tax credits.",
+    "boundary": "These figures represent statewide appropriation and tax-credit authority. They are not Bay Area allocations, executed grants or loans, tax-credit reservations, cash receipt, obligations, expenditures, completed units, people housed or measured outcomes.",
+    "source": "https://lao.ca.gov/publications/report/5199"
+  },
+  {
     status: "VERIFIED",
     date: "September 23 · primary text verified September 27",
     geography: "San Francisco Bay Area",
