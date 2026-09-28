@@ -22,6 +22,34 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    "id": "BE-2026-09-27-061",
+    "rank": 61,
+    "status": "IMPLEMENTATION",
+    "title": "Governor announces five housing-security measures; chapter metadata still pending",
+    "summary": "The September 27 signing announcement covers AB 1573, AB 2118, AB 2162, AB 2348 and SB 1160. The enrolled texts address housing-planning definitions, mixed-use standards, foster- and probation-involved young-adult housing help, Medi-Cal care coordination and community-support transparency, and future eviction-data reporting.",
+    "whyItMatters": "The measures can affect Bay Area planning, development review, youth housing access, services for Medi-Cal members experiencing homelessness and future eviction visibility. As of September 28, Legislative Information still displayed the bills as enrolled, so the signing is documented by the Governor’s office while chapter metadata remains pending.",
+    "watch": "Chapter numbers, posted signing histories and effective dates; annual appropriations for AB 2162 and SB 1160; HCD and DHCS guidance; county and plan implementation; the first funded eviction-data release; housing access, production, service-use and stability outcomes.",
+    "geography": "California · Bay Area",
+    "sourceClass": "Official executive signing announcement cross-checked to enrolled bill texts · signing documented; Legislative Information chapter metadata pending",
+    "publishedAt": "2026-09-27",
+    "updatedAt": "2026-09-28T08:41:00-07:00",
+    "sourceUrl": "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/"
+  },
+  {
+    "id": "BE-2026-09-18-060",
+    "rank": 60,
+    "status": "IMPLEMENTATION",
+    "title": "Official analysis details $890 million HHAP round and $200 million rental-housing appropriation",
+    "summary": "The Legislative Analyst’s Office reports that the 2026–27 budget added $390 million to $500 million previously approved for HHAP round 7, bringing the round to $890 million. It also identifies $200 million one-time General Fund for the Multifamily Housing Program and $500 million in additional state low-income housing tax-credit authority.",
+    "whyItMatters": "The budget changes statewide resources and conditions affecting Bay Area homelessness systems and affordable-housing financing. Appropriation and tax-credit authority are not local allocations, awards, cash receipt, expenditures, completed units, people housed or evidence of program effects.",
+    "watch": "Bay Area HHAP eligibility, allocations and agreements; matching, prohousing and encampment-policy compliance; Multifamily Housing Program notices and awards; tax-credit reservations and project closings; obligations, expenditures, outputs and housing-retention outcomes.",
+    "geography": "California · Bay Area",
+    "sourceClass": "Official nonpartisan legislative fiscal analysis · statewide budget authority verified; local awards, expenditure and outcomes pending",
+    "publishedAt": "2026-09-18",
+    "updatedAt": "2026-09-28T08:41:00-07:00",
+    "sourceUrl": "https://lao.ca.gov/publications/report/5199"
+  },
+  {
     id: "BE-2026-09-23-059",
     rank: 59,
     status: "IMPLEMENTATION",
