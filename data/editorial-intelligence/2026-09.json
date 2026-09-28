@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-27T09:12:00-07:00",
+  "generated_through": "2026-09-28T08:41:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,173 @@
   "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS",
+        "headline": "Governor’s office announces signing of five housing-security measures; chapter metadata remains pending",
+        "date": "2026-09-27",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "what_changed": "The Governor’s office announced that AB 1573, AB 2118, AB 2162, AB 2348 and SB 1160 were signed on September 27. The enrolled texts respectively adjust housing-element target-population definitions, mixed-use standards under the Affordable Housing and High Road Jobs Act, foster- and probation-involved young-adult housing navigation, Medi-Cal enhanced care management and community-support transparency, and future statewide eviction-data reporting.",
+        "authority": "Governor of California signing announcement cross-checked against enrolled California Legislative Information bill texts",
+        "operative_stage": "SIGNING_ANNOUNCED_LEGISLATIVE_CHAPTER_METADATA_PENDING_AS_OF_2026_09_28",
+        "status": "PARTIALLY_VERIFIED",
+        "why_it_matters": "The package changes rules that can affect Bay Area planning, development review, youth housing assistance, care coordination for people experiencing homelessness and future visibility into eviction filings. Legislative Information still displayed each measure as enrolled rather than chaptered during September 28 verification, so chapter numbers, posted signing history and final codification remain pending.",
+        "unresolved": [
+          "Legislative Information chapter numbers and signed-status postings",
+          "Effective dates and final codification",
+          "Annual Budget Act appropriations for AB 2162 and SB 1160 implementation",
+          "Agency guidance, county participation and managed-care implementation",
+          "First public eviction-data release, due under the enrolled text beginning in 2034 if funded",
+          "Housing access, production, service-use, eviction and stability outcomes"
+        ],
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2118",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2162",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2348",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1160"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-CA-AB1573-HOUSING-TARGET-POPULATION"
+          },
+          {
+            "type": "implements",
+            "target": "POL-CA-AB2118-MIXED-USE-STANDARDS"
+          },
+          {
+            "type": "implements",
+            "target": "POL-CA-AB2162-YOUTH-HOUSING"
+          },
+          {
+            "type": "implements",
+            "target": "POL-CA-AB2348-CALAIM-ECM-SUPPORTS"
+          },
+          {
+            "type": "implements",
+            "target": "POL-CA-SB1160-EVICTION-DATA"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-HCD-HOUSING-NAVIGATION-MAINTENANCE"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-CALAIM-ECM-COMMUNITY-SUPPORTS"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-JUDICIAL-COUNCIL-EVICTION-DATA"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-AB2162-FUNDING-OUTCOME-BOUNDARY"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-AB2348-COMMUNITY-SUPPORTS-BOUNDARY"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-SB1160-DATA-AVAILABILITY-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-DHCS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-JUDICIAL-COUNCIL"
+          }
+        ]
+      },
+      {
+        "id": "DEV-CA-2026-09-18-LAO-HOUSING-BUDGET",
+        "headline": "Legislative Analyst details $890 million HHAP round and major 2026–27 housing actions",
+        "date": "2026-09-18",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "what_changed": "The Legislative Analyst’s Office reports that the enacted 2026–27 budget added $390 million one-time General Fund to a previously approved $500 million for Homeless Housing, Assistance and Prevention round 7, bringing the round to $890 million. It also identifies a $200 million one-time General Fund appropriation for the Multifamily Housing Program and $500 million in additional state low-income housing tax-credit authority.",
+        "authority": "California 2026–27 budget package as analyzed by the nonpartisan Legislative Analyst’s Office",
+        "operative_stage": "ENACTED_BUDGET_AUTHORITY_ALLOCATION_AWARDS_EXPENDITURES_AND_OUTCOMES_NOT_VERIFIED",
+        "status": "VERIFIED",
+        "why_it_matters": "Bay Area cities, counties, continuums of care and affordable-housing projects may be affected by the new funding, matching, prohousing, encampment-policy and financing rules. The official fiscal analysis establishes statewide authority and totals; it does not show Bay Area allocations, executed awards, cash received, expenditures, completed units, people housed or reductions in homelessness.",
+        "unresolved": [
+          "HHAP round 7 eligibility determinations, allocations and agreements",
+          "Local matching and prohousing-designation compliance",
+          "Local encampment policies and consistency review",
+          "Multifamily Housing Program notices, applications and awards",
+          "Tax-credit reservations, project financing and future claims",
+          "Bay Area obligations, expenditures, outputs and housing-retention outcomes",
+          "Actual Greenhouse Gas Reduction Fund revenue for the affordable-housing component"
+        ],
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://lao.ca.gov/publications/report/5199",
+          "https://www.hcd.ca.gov/funding/hhap"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-CA-FY2026-27-HOUSING-HOMELESSNESS-BUDGET"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-CA-FY2026-27-HHAP7"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-CA-FY2026-27-MHP"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-CA-FY2026-27-LIHTC"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-HHAP7"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-FY2026-27-BUDGET-SPENDING-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LAO"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CHHA"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HDFC"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-TCAC"
+          }
+        ]
+      },
       {
         "id": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS",
         "headline": "Primary budget review verifies $27.34 million across 13 Bay Area housing and homelessness allocations",
@@ -661,6 +828,250 @@
     ],
     "laws_policies_initiatives": [
       {
+        "id": "POL-CA-AB1573-HOUSING-TARGET-POPULATION",
+        "name": "AB 1573 housing-element target-population definition",
+        "jurisdiction": "California",
+        "legal_status": "Governor’s office announced signing September 27, 2026; California Legislative Information still displayed the measure as enrolled during September 28 verification",
+        "components": [
+          "Adds victims of domestic violence, sexual assault and human trafficking to groups that a housing-element target population may include",
+          "Amends Government Code section 65582 under the enrolled text"
+        ],
+        "authority_boundary": "The enrolled text broadens an optional statutory definition. It does not require a jurisdiction to build or fund housing for every listed group, appropriate money, approve a project, create units or establish housing outcomes.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          }
+        ]
+      },
+      {
+        "id": "POL-CA-AB2118-MIXED-USE-STANDARDS",
+        "name": "AB 2118 mixed-use objective standards under the Affordable Housing and High Road Jobs Act",
+        "jurisdiction": "California",
+        "legal_status": "Governor’s office announced signing September 27, 2026; California Legislative Information still displayed the measure as enrolled during September 28 verification",
+        "components": [
+          "Bars applicable objective standards from prohibiting or otherwise limiting mixed-use development in qualifying streamlined housing projects",
+          "Applies the enrolled change statewide, including charter cities"
+        ],
+        "authority_boundary": "The enrolled text changes review standards for eligible projects. It does not approve a development, appropriate subsidy, establish project financing, create a housing unit or demonstrate affordability, displacement or production effects.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2118"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          }
+        ]
+      },
+      {
+        "id": "POL-CA-AB2162-YOUTH-HOUSING",
+        "name": "AB 2162 Housing Navigation and Maintenance Program expansion",
+        "jurisdiction": "California",
+        "legal_status": "Governor’s office announced signing September 27, 2026; enrolled text is a non-appropriation measure and Legislative Information had not yet posted chapter metadata during September 28 verification",
+        "components": [
+          "Extends Housing Navigation and Maintenance Program eligibility from ages 18–24 to ages 18–28",
+          "Prioritizes nonminor dependents and young adults formerly in foster care or probation",
+          "Specifies housing-search, voucher, move-in-cost, landlord-incentive and supportive-service uses",
+          "Adds worker training and annual public voucher information"
+        ],
+        "authority_boundary": "Program allocations remain subject to an annual Budget Act appropriation and county acceptance. The measure supplies no appropriation amount, county award, issued voucher, housing placement, retention result or effectiveness evidence.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2162"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-HCD-HOUSING-NAVIGATION-MAINTENANCE"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-AB2162-FUNDING-OUTCOME-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          }
+        ]
+      },
+      {
+        "id": "POL-CA-AB2348-CALAIM-ECM-SUPPORTS",
+        "name": "AB 2348 Medi-Cal enhanced care management and community-support transparency",
+        "jurisdiction": "California",
+        "legal_status": "Governor’s office announced signing September 27, 2026; enrolled text is a non-appropriation measure and Legislative Information had not yet posted chapter metadata during September 28 verification",
+        "components": [
+          "Recasts enhanced care management as community-based, high-touch care coordination",
+          "Retains individuals experiencing homelessness among target populations",
+          "Requires model community-support policy guides, plan policies and provider education",
+          "Requires annual and, where feasible, quarterly utilization reporting through 2031",
+          "Requires March 2029 information for legislative consideration of making community supports required benefits"
+        ],
+        "authority_boundary": "The enrolled text does not itself make currently elective community supports mandatory, guarantee eligibility or access, appropriate money, deliver housing navigation or deposits, or establish clinical or housing outcomes.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2348"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-CALAIM-ECM-COMMUNITY-SUPPORTS"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-AB2348-COMMUNITY-SUPPORTS-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-DHCS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          }
+        ]
+      },
+      {
+        "id": "POL-CA-SB1160-EVICTION-DATA",
+        "name": "SB 1160 statewide unlawful-detainer data reporting",
+        "jurisdiction": "California",
+        "legal_status": "Governor’s office announced signing September 27, 2026; enrolled text is a non-appropriation measure and Legislative Information had not yet posted chapter metadata during September 28 verification",
+        "components": [
+          "Judicial Council capacity assessment due July 1, 2032",
+          "Quarterly reporting begins in 2033 for court systems identified as capable",
+          "All county court systems report by January 1, 2034",
+          "Annual public spreadsheet begins in 2034 with ZIP-code aggregation and small-county suppression"
+        ],
+        "authority_boundary": "Implementation is contingent on sufficient legislative appropriation. The measure creates a future reporting framework; it does not provide a current dataset, individual case records, an eviction-prevention service, funding award or housing outcome.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1160"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-JUDICIAL-COUNCIL-EVICTION-DATA"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-SB1160-DATA-AVAILABILITY-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-JUDICIAL-COUNCIL"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LEGISLATURE"
+          }
+        ]
+      },
+      {
+        "id": "POL-CA-FY2026-27-HOUSING-HOMELESSNESS-BUDGET",
+        "name": "2026–27 California housing and homelessness budget package",
+        "jurisdiction": "California",
+        "legal_status": "Enacted budget package summarized by the Legislative Analyst’s Office on September 18, 2026",
+        "components": [
+          "$890 million total one-time General Fund for HHAP round 7, including $390 million added in 2026–27",
+          "New HHAP local-match, prohousing-designation and encampment-policy requirements",
+          "$200 million one-time General Fund for the Multifamily Housing Program, with 10 percent set aside for tribes",
+          "$500 million in additional state low-income housing tax-credit authority",
+          "Housing Development and Finance Committee governance, staffing and affordable-housing financing changes"
+        ],
+        "authority_boundary": "The official fiscal analysis establishes statewide appropriations, tax-credit authority and policy changes. It does not establish local allocations, awards, grant execution, tax-credit reservations, cash receipt, expenditure, housing production, placements, retention or causal effects.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://lao.ca.gov/publications/report/5199",
+          "https://www.hcd.ca.gov/funding/hhap"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-18-LAO-HOUSING-BUDGET"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-CA-FY2026-27-HHAP7"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-CA-FY2026-27-MHP"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-CA-FY2026-27-LIHTC"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-CA-HHAP7"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-FY2026-27-BUDGET-SPENDING-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-LAO"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CHHA"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HDFC"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-TCAC"
+          }
+        ]
+      },
+      {
         "id": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS",
         "name": "SB 113 Bay Area housing and homelessness pass-through appropriations",
         "jurisdiction": "California and the San Francisco Bay Area",
@@ -1013,6 +1424,93 @@
       }
     ],
     "funding_contracts": [
+      {
+        "id": "FUND-CA-FY2026-27-HHAP7",
+        "name": "Homeless Housing, Assistance and Prevention round 7",
+        "amount_usd": 890000000,
+        "stage": "APPROPRIATED_ONE_TIME_GENERAL_FUND_ALLOCATION_AWARDS_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "The 2026–27 budget added $390 million to $500 million approved in the prior budget, bringing HHAP round 7 to $890 million. This is statewide appropriation authority—not a Bay Area allocation, executed grant, cash receipt, obligation, expenditure, person served, placement or outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://lao.ca.gov/publications/report/5199",
+          "https://www.hcd.ca.gov/funding/hhap"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-18-LAO-HOUSING-BUDGET"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-FY2026-27-HOUSING-HOMELESSNESS-BUDGET"
+          },
+          {
+            "type": "funds",
+            "target": "PROG-CA-HHAP7"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CHHA"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-FY2026-27-MHP",
+        "name": "2026–27 Multifamily Housing Program appropriation",
+        "amount_usd": 200000000,
+        "stage": "APPROPRIATED_ONE_TIME_GENERAL_FUND_APPLICATIONS_AWARDS_AND_SPENDING_NOT_VERIFIED",
+        "authorized_vs_spent": "The budget provides $200 million one-time General Fund to the Housing Development and Finance Committee for the Multifamily Housing Program, with 10 percent set aside for California tribes. No project application, award, loan closing, disbursement, construction, completion or occupancy is established here.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://lao.ca.gov/publications/report/5199"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-18-LAO-HOUSING-BUDGET"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-FY2026-27-HOUSING-HOMELESSNESS-BUDGET"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HDFC"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-FY2026-27-LIHTC",
+        "name": "2026–27 discretionary state Low-Income Housing Tax Credit authority",
+        "amount_usd": 500000000,
+        "stage": "AUTHORIZED_TAX_CREDITS_FUTURE_CLAIMS_PROJECT_RESERVATIONS_AND_OUTCOMES_NOT_VERIFIED",
+        "authorized_vs_spent": "The budget authorizes $500 million in discretionary state low-income housing tax credits in addition to roughly $135 million required by statute. The Legislative Analyst notes the approved credits have no 2026–27 budget cost because they will be claimed on future returns. Authorization is not a project reservation, financial closing, construction expenditure, completed unit or occupancy outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://lao.ca.gov/publications/report/5199"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-18-LAO-HOUSING-BUDGET"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-FY2026-27-HOUSING-HOMELESSNESS-BUDGET"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-TCAC"
+          }
+        ]
+      },
       {
         "id": "FUND-CA-SB113-SOUTH-SF-SRO",
         "name": "South San Francisco single-room-occupancy preservation allocation",
@@ -1861,6 +2359,138 @@
     "data_releases_metrics": [],
     "programs_interventions": [
       {
+        "id": "PROG-CA-HCD-HOUSING-NAVIGATION-MAINTENANCE",
+        "name": "Housing Navigation and Maintenance Program for foster- and probation-involved young adults",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "population": "Young adults ages 18–28 under the enrolled AB 2162 text, with priority for nonminor dependents and young adults formerly in foster care or probation",
+        "implementation_status": "Governor’s office announced AB 2162 signed September 27. Legislative Information still displayed it as enrolled on September 28. Allocations remain subject to annual Budget Act appropriation and county acceptance.",
+        "outcome_boundary": "The enrolled measure expands eligibility and allowable uses but supplies no appropriation amount, allocation, issued voucher, temporary or permanent housing placement, retention result or evaluation finding.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2162"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-CA-AB2162-YOUTH-HOUSING"
+          },
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "PROG-CA-CALAIM-ECM-COMMUNITY-SUPPORTS",
+        "name": "CalAIM enhanced care management and community supports",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "population": "Eligible Medi-Cal managed-care beneficiaries, including individuals experiencing homelessness among enhanced-care-management target populations",
+        "implementation_status": "Existing CalAIM services continue. Governor’s office announced AB 2348 signed September 27; chapter metadata remained pending September 28. Enrolled changes add policy-standardization, provider-education and utilization-reporting duties.",
+        "outcome_boundary": "Community supports remain plan-elected under the enrolled text. The measure does not guarantee access, convert every support to a mandatory benefit, provide a housing unit or establish health, housing or cost outcomes.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2348"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-CA-AB2348-CALAIM-ECM-SUPPORTS"
+          },
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-DHCS"
+          }
+        ]
+      },
+      {
+        "id": "PROG-CA-JUDICIAL-COUNCIL-EVICTION-DATA",
+        "name": "California statewide unlawful-detainer reporting system",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "population": "Residential unlawful-detainer cases reported by county court systems in aggregate",
+        "implementation_status": "Governor’s office announced SB 1160 signed September 27; chapter metadata remained pending September 28. Enrolled deadlines begin with a 2032 capacity assessment and culminate in statewide reporting and a public spreadsheet in 2034, contingent on funding.",
+        "outcome_boundary": "No statewide dataset exists under the new framework yet. The system will report aggregate filings, judgment categories and dismissals; it does not itself prevent an eviction, fund counsel or housing, or establish an outcome.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1160"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-CA-SB1160-EVICTION-DATA"
+          },
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-JUDICIAL-COUNCIL"
+          }
+        ]
+      },
+      {
+        "id": "PROG-CA-HHAP7",
+        "name": "Homeless Housing, Assistance and Prevention round 7",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "population": "People experiencing or at risk of homelessness served through eligible cities, counties and continuums of care",
+        "implementation_status": "The enacted 2026–27 budget provides $890 million statewide. HCD states HHAP 7 funds are available to eligible HHAP 6 grantees that meet program criteria. Local eligibility, allocations, agreements, obligations and expenditures require separate verification.",
+        "outcome_boundary": "Statewide appropriation and program availability do not establish a Bay Area award, executed agreement, expenditure, service count, permanent-housing placement, retention result or reduction in homelessness.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://lao.ca.gov/publications/report/5199",
+          "https://www.hcd.ca.gov/funding/hhap"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-CA-FY2026-27-HOUSING-HOMELESSNESS-BUDGET"
+          },
+          {
+            "type": "follows_from",
+            "target": "DEV-CA-2026-09-18-LAO-HOUSING-BUDGET"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-CA-FY2026-27-HHAP7"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CHHA"
+          }
+        ]
+      },
+      {
         "id": "PROG-CA-CDVA-VETERANS-HOUSING-SUPPORTS",
         "name": "California Veterans Housing and Supportive Services Grant Program",
         "geography": [
@@ -2143,6 +2773,114 @@
       }
     ],
     "claims_verification": [
+      {
+        "id": "CLM-CA-AB2162-FUNDING-OUTCOME-BOUNDARY",
+        "claim": "Signing AB 2162 funds county youth-housing programs and establishes housing placements.",
+        "assessment": "The enrolled text expands Housing Navigation and Maintenance Program eligibility and eligible uses, but the program remains subject to annual Budget Act appropriation and county acceptance. No new appropriation amount, allocation, issued voucher, placement or retention outcome is established.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2162"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "corroborates",
+            "target": "POL-CA-AB2162-YOUTH-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-CA-HCD-HOUSING-NAVIGATION-MAINTENANCE"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-AB2348-COMMUNITY-SUPPORTS-BOUNDARY",
+        "claim": "AB 2348 makes every Medi-Cal community support mandatory and proves access for people experiencing homelessness.",
+        "assessment": "The enrolled text adds policy, provider-education and utilization-reporting duties, while community supports remain services a managed-care plan may elect to cover. It does not establish universal access, service delivery or health and housing outcomes.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2348"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "corroborates",
+            "target": "POL-CA-AB2348-CALAIM-ECM-SUPPORTS"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-CA-CALAIM-ECM-COMMUNITY-SUPPORTS"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-SB1160-DATA-AVAILABILITY-BOUNDARY",
+        "claim": "SB 1160 creates an immediately available statewide eviction database.",
+        "assessment": "The enrolled text sets future deadlines: a Judicial Council assessment by July 2032, phased quarterly court reporting beginning in 2033 and a statewide public spreadsheet beginning in 2034. Implementation is contingent on sufficient appropriation.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1160"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "corroborates",
+            "target": "POL-CA-SB1160-EVICTION-DATA"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-CA-JUDICIAL-COUNCIL-EVICTION-DATA"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-FY2026-27-BUDGET-SPENDING-BOUNDARY",
+        "claim": "The $890 million HHAP round, $200 million Multifamily Housing Program appropriation and $500 million tax-credit authorization have already been awarded, spent and converted into housing outcomes.",
+        "assessment": "The official spending-plan analysis establishes statewide appropriation and tax-credit authority at distinct fiscal stages. It does not establish Bay Area allocations, grant or loan awards, tax-credit reservations, cash receipt, obligations, expenditures, completed housing, people housed or causal outcomes.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://lao.ca.gov/publications/report/5199",
+          "https://www.hcd.ca.gov/funding/hhap"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-CA-2026-09-18-LAO-HOUSING-BUDGET"
+          },
+          {
+            "type": "corroborates",
+            "target": "POL-CA-FY2026-27-HOUSING-HOMELESSNESS-BUDGET"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-FY2026-27-HHAP7"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-FY2026-27-MHP"
+          },
+          {
+            "type": "corroborates",
+            "target": "FUND-CA-FY2026-27-LIHTC"
+          }
+        ]
+      },
       {
         "id": "CLM-CA-SB113-BAY-ALLOCATIONS-BOUNDARY",
         "claim": "The $27.34 million identified in SB 113 has already been paid to Bay Area recipients, spent, and converted into housing, shelter or service outcomes.",
@@ -2512,6 +3250,102 @@
       }
     ],
     "organizations_agencies": [
+      {
+        "id": "ORG-CA-JUDICIAL-COUNCIL",
+        "name": "Judicial Council of California",
+        "type": "State judicial branch policymaking and court-administration body",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1160"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-CA-JUDICIAL-COUNCIL-EVICTION-DATA"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-SB1160-EVICTION-DATA"
+          }
+        ]
+      },
+      {
+        "id": "ORG-CA-LAO",
+        "name": "California Legislative Analyst’s Office",
+        "type": "Nonpartisan legislative fiscal and policy office",
+        "geography": [
+          "California"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://lao.ca.gov/publications/report/5199"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-CA-2026-09-18-LAO-HOUSING-BUDGET"
+          },
+          {
+            "type": "corroborates",
+            "target": "POL-CA-FY2026-27-HOUSING-HOMELESSNESS-BUDGET"
+          }
+        ]
+      },
+      {
+        "id": "ORG-CA-CHHA",
+        "name": "California Housing and Homelessness Agency",
+        "type": "State cabinet-level housing and homelessness agency",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://lao.ca.gov/publications/report/5199",
+          "https://www.housing.ca.gov/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-FY2026-27-HOUSING-HOMELESSNESS-BUDGET"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-CA-HHAP7"
+          }
+        ]
+      },
+      {
+        "id": "ORG-CA-HDFC",
+        "name": "California Housing Development and Finance Committee",
+        "type": "State affordable-housing finance coordinating body",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-28",
+        "source_urls": [
+          "https://lao.ca.gov/publications/report/5199"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-FY2026-27-HOUSING-HOMELESSNESS-BUDGET"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-FY2026-27-MHP"
+          }
+        ]
+      },
       {
         "id": "ORG-CA-HCD",
         "name": "California Department of Housing and Community Development",
@@ -3480,8 +4314,8 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 27, including a late-verified backfill of enacted SB 113 Bay Area appropriations. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
-        "last_verified": "2026-09-27",
+        "completeness_note": "Public month-to-date evidence register updated through September 28, including the official 2026–27 housing and homelessness spending analysis and a carefully bounded September 27 state signing package. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "last_verified": "2026-09-28",
         "source_urls": [],
         "relationships": [
           {
@@ -3567,6 +4401,14 @@
           {
             "type": "associated_with",
             "target": "DEV-BAY-2026-09-23-SB113-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-18-LAO-HOUSING-BUDGET"
           }
         ]
       }
