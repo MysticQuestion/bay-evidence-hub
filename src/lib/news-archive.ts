@@ -27,6 +27,32 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    "id": "NA-2026-09-27-066",
+    "publishedAt": "2026-09-27",
+    "title": "Governor Newsom issues legislative update 9.27.2026",
+    "publisher": "Office of Governor Gavin Newsom",
+    "geography": "California · Bay Area",
+    "county": "California",
+    "topic": "Housing policy · Youth housing · Medi-Cal community supports · Eviction data · Land use",
+    "articleType": "analysis",
+    "sourceUrl": "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+    "intakeSource": "Manual editorial review",
+    "editorNote": "Official signing announcement cross-checked against enrolled AB 1573, AB 2118, AB 2162, AB 2348 and SB 1160 texts. Legislative Information still displayed the measures as enrolled during September 28 verification, so chapter numbers and posted signing histories remain pending. The measures do not by themselves establish appropriations, awards, housing production, service access, eviction reduction or housing outcomes."
+  },
+  {
+    "id": "NA-2026-09-18-065",
+    "publishedAt": "2026-09-18",
+    "title": "The 2026–27 California Spending Plan: Housing, Homelessness, and Local Government",
+    "publisher": "California Legislative Analyst’s Office",
+    "geography": "California · Bay Area",
+    "county": "California",
+    "topic": "State budget · HHAP · Affordable housing · Tax credits · Agency reorganization",
+    "articleType": "analysis",
+    "sourceUrl": "https://lao.ca.gov/publications/report/5199",
+    "intakeSource": "Manual editorial review",
+    "editorNote": "Official nonpartisan fiscal analysis. It documents $890 million total for HHAP round 7, $200 million one-time General Fund for the Multifamily Housing Program and $500 million in additional state low-income housing tax-credit authority. These are distinct authorization and appropriation stages—not proof of Bay Area allocation, award, receipt, expenditure, completed housing, placements or outcomes."
+  },
+  {
     id: "NA-2026-09-23-064",
     publishedAt: "2026-09-23",
     title: "SB 113: Bay Area housing and homelessness pass-through appropriations",
