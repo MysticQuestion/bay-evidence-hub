@@ -22,6 +22,28 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    "id": "home-2026-09-27-housing-security-bills",
+    "kind": "Legal development",
+    "publishedAt": "2026-09-27",
+    "title": "Governor announces signing of five housing-security measures",
+    "publisher": "Office of Governor Gavin Newsom",
+    "geography": "California · Bay Area",
+    "summary": "The package changes housing-planning and development rules, youth housing assistance, Medi-Cal care-coordination transparency and future eviction-data reporting. Legislative Information still showed the measures as enrolled on September 28, so chapter metadata remains pending.",
+    "url": "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+    "fallbackImage": "civic"
+  },
+  {
+    "id": "home-2026-09-18-lao-housing-budget",
+    "kind": "News",
+    "publishedAt": "2026-09-18",
+    "title": "California spending plan details $890 million HHAP round",
+    "publisher": "California Legislative Analyst’s Office",
+    "geography": "California · Bay Area",
+    "summary": "The enacted budget includes $890 million for HHAP round 7, $200 million for the Multifamily Housing Program and $500 million in added state tax-credit authority. These are statewide fiscal stages—not local awards, expenditure, completed units or outcomes.",
+    "url": "https://lao.ca.gov/publications/report/5199",
+    "fallbackImage": "records"
+  },
+  {
     id: "home-2026-09-23-sb113-bay-housing-allocations",
     kind: "Legal development",
     publishedAt: "2026-09-23",
