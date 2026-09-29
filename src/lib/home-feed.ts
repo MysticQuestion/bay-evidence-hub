@@ -22,14 +22,38 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-29-sf-conard-amendment",
+    kind: "Legal development",
+    publishedAt: "2026-09-29",
+    title: "San Francisco proposes $32.8 million Conard House agreement amendment",
+    publisher: "San Francisco Board of Supervisors",
+    geography: "San Francisco",
+    summary:
+      "The introduced resolution would add $9.998 million and extend services and stewardship at three supportive-housing hotels through June 2029. It is a proposal—not an approval, executed amendment, expenditure or outcome.",
+    url: "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=21C38B47-46C4-4C5C-B683-006B06671973&ID=8219356&Options=&Search=",
+    fallbackImage: "records",
+  },
+  {
+    id: "home-2026-09-23-alameda-winter-shelter",
+    kind: "Legal development",
+    publishedAt: "2026-09-23",
+    title: "Alameda proposes up to $275,000 for winter warming shelter",
+    publisher: "City of Alameda",
+    geography: "Alameda · Alameda County",
+    summary:
+      "Staff recommends a December-to-April agreement for up to 25 nightly places plus vouchers and case management. Council action is scheduled October 6; no authorization, executed contract, spending or housing outcome is yet established.",
+    url: "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search=",
+    fallbackImage: "city",
+  },
+  {
     "id": "home-2026-09-27-housing-security-bills",
     "kind": "Legal development",
     "publishedAt": "2026-09-27",
-    "title": "Governor announces signing of five housing-security measures",
-    "publisher": "Office of Governor Gavin Newsom",
+    "title": "California publishes chapter numbers for five housing-security laws",
+    "publisher": "California Legislative Information",
     "geography": "California · Bay Area",
-    "summary": "The package changes housing-planning and development rules, youth housing assistance, Medi-Cal care-coordination transparency and future eviction-data reporting. Legislative Information still showed the measures as enrolled on September 28, so chapter metadata remains pending.",
-    "url": "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
+    "summary": "AB 1573 is Chapter 524, AB 2118 Chapter 579, AB 2162 Chapter 582, AB 2348 Chapter 600 and SB 1160 Chapter 681. The metadata confirms enactment, not implementation, appropriations where required or outcomes.",
+    "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573",
     "fallbackImage": "civic"
   },
   {
