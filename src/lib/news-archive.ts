@@ -27,6 +27,34 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-29-068",
+    publishedAt: "2026-09-29",
+    title: "Proposed second amendment — Conard House supportive-housing hotel agreement",
+    publisher: "San Francisco Board of Supervisors",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Permanent supportive housing · Contracts · Property management · Support services",
+    articleType: "analysis",
+    sourceUrl: "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=21C38B47-46C4-4C5C-B683-006B06671973&ID=8219356&Options=&Search=",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary introduced resolution. It proposes a $9,997,868 increase and a new $32,803,756 not-to-exceed total through June 30, 2029. Committee action, board approval, execution, obligation, expenditure, service outputs and resident outcomes remain pending.",
+  },
+  {
+    id: "NA-2026-09-23-067",
+    publishedAt: "2026-09-23",
+    title: "Proposed FY 2026–27 Alameda Winter Warming Shelter agreement",
+    publisher: "City of Alameda",
+    geography: "Alameda · Alameda County",
+    county: "Alameda",
+    topic: "Seasonal shelter · Hotel vouchers · Case management · Proposed agreement",
+    articleType: "analysis",
+    sourceUrl: "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search=",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary staff recommendation scheduled for October 6 council consideration. The proposed $275,000 not-to-exceed agreement and up-to-25 nightly capacity are not authorization, contract execution, expenditure, 25 permanent beds, 25 unique people served or housing outcomes.",
+  },
+  {
     "id": "NA-2026-09-27-066",
     "publishedAt": "2026-09-27",
     "title": "Governor Newsom issues legislative update 9.27.2026",
@@ -37,7 +65,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     "articleType": "analysis",
     "sourceUrl": "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
     "intakeSource": "Manual editorial review",
-    "editorNote": "Official signing announcement cross-checked against enrolled AB 1573, AB 2118, AB 2162, AB 2348 and SB 1160 texts. Legislative Information still displayed the measures as enrolled during September 28 verification, so chapter numbers and posted signing histories remain pending. The measures do not by themselves establish appropriations, awards, housing production, service access, eviction reduction or housing outcomes."
+    "editorNote": "Official signing announcement now cross-checked against chaptered texts: AB 1573 (Chapter 524), AB 2118 (Chapter 579), AB 2162 (Chapter 582), AB 2348 (Chapter 600) and SB 1160 (Chapter 681). Enactment is verified; implementation, appropriations where separately required, service delivery, housing production, eviction reduction and housing outcomes are not."
   },
   {
     "id": "NA-2026-09-18-065",
