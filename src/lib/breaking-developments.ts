@@ -22,18 +22,46 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    "id": "BE-2026-09-29-063",
+    "rank": 63,
+    "status": "WATCH",
+    "title": "San Francisco proposes $32.8 million Conard House supportive-housing amendment",
+    "summary": "Board File 261043 would extend the HSH agreement with Conard House for services, property management and master-lease stewardship at the Allen, Aranda and McAllister Hotels through June 30, 2029. It proposes a $9,997,868 increase and a new not-to-exceed total of $32,803,756.",
+    "whyItMatters": "The proposal concerns three permanent-supportive-housing hotels for formerly homeless adults. Introduction is not committee or board approval, an executed amendment, an obligation, an expenditure, or evidence of resident housing stability.",
+    "watch": "Budget and Finance Committee action; Board and mayoral action; an executed amendment; funding sources, invoices and expenditures; occupancy, vacancies, service levels, housing stability and retention.",
+    "geography": "San Francisco",
+    "sourceClass": "Primary local legislative file · proposed contract amendment verified; approval, execution, spending and outcomes pending",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-29T08:37:00-07:00",
+    "sourceUrl": "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=21C38B47-46C4-4C5C-B683-006B06671973&ID=8219356&Options=&Search="
+  },
+  {
+    "id": "BE-2026-09-23-062",
+    "rank": 62,
+    "status": "WATCH",
+    "title": "Alameda staff proposes up to $275,000 for winter warming shelter",
+    "summary": "File 2026-6283 recommends an agreement with Christ Episcopal Church for December 1, 2026 through April 30, 2027. The proposed program would offer up to 25 overnight places, hotel or motel vouchers, meals, showers and a dedicated case manager; Episcopal Community Services would operate it.",
+    "whyItMatters": "The proposal would maintain a seasonal shelter and navigation resource in Alameda. Staff recommendation and identified budget funding are not council authorization, an executed agreement, expenditure, permanent capacity, housing placement or retention.",
+    "watch": "The October 6 council action; executed agreement; final funding schedule and operating dates; nightly utilization, vouchers and services; exits to permanent housing and retention.",
+    "geography": "Alameda · Alameda County",
+    "sourceClass": "Primary local staff report · proposed agreement verified; council authorization, execution, spending and outcomes pending",
+    "publishedAt": "2026-09-23",
+    "updatedAt": "2026-09-29T08:37:00-07:00",
+    "sourceUrl": "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search="
+  },
+  {
     "id": "BE-2026-09-27-061",
     "rank": 61,
     "status": "IMPLEMENTATION",
-    "title": "Governor announces five housing-security measures; chapter metadata still pending",
-    "summary": "The September 27 signing announcement covers AB 1573, AB 2118, AB 2162, AB 2348 and SB 1160. The enrolled texts address housing-planning definitions, mixed-use standards, foster- and probation-involved young-adult housing help, Medi-Cal care coordination and community-support transparency, and future eviction-data reporting.",
-    "whyItMatters": "The measures can affect Bay Area planning, development review, youth housing access, services for Medi-Cal members experiencing homelessness and future eviction visibility. As of September 28, Legislative Information still displayed the bills as enrolled, so the signing is documented by the Governor’s office while chapter metadata remains pending.",
-    "watch": "Chapter numbers, posted signing histories and effective dates; annual appropriations for AB 2162 and SB 1160; HCD and DHCS guidance; county and plan implementation; the first funded eviction-data release; housing access, production, service-use and stability outcomes.",
+    "title": "California publishes chapter numbers for five signed housing-security laws",
+    "summary": "California Legislative Information now identifies AB 1573 as Chapter 524, AB 2118 as Chapter 579, AB 2162 as Chapter 582, AB 2348 as Chapter 600 and SB 1160 as Chapter 681. Each page records approval and filing on September 27.",
+    "whyItMatters": "The chapter metadata resolves the September 28 status-posting lag and confirms enactment. It does not establish implementation, required future appropriations, service delivery, housing production, eviction reduction or housing outcomes.",
+    "watch": "Effective and implementation dates; annual appropriations for AB 2162 and SB 1160; HCD and DHCS guidance; county and plan implementation; the first funded eviction-data release; housing access, production, service-use and stability outcomes.",
     "geography": "California · Bay Area",
-    "sourceClass": "Official executive signing announcement cross-checked to enrolled bill texts · signing documented; Legislative Information chapter metadata pending",
+    "sourceClass": "Primary chaptered statutes cross-checked to official signing announcement · enactment verified; implementation and outcomes pending",
     "publishedAt": "2026-09-27",
-    "updatedAt": "2026-09-28T08:41:00-07:00",
-    "sourceUrl": "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/"
+    "updatedAt": "2026-09-29T08:37:00-07:00",
+    "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573"
   },
   {
     "id": "BE-2026-09-18-060",

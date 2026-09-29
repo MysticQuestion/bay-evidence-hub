@@ -19,13 +19,35 @@ export const Route = createFileRoute("/week-in-evidence")({
 
 const DEVELOPMENTS = [
   {
-    "status": "DOCUMENTED CLAIM · STATUS POSTING LAG",
-    "date": "September 27 · verified September 28",
+    status: "VERIFIED PROPOSAL · APPROVAL PENDING",
+    date: "September 29",
+    geography: "San Francisco",
+    title: "Conard House supportive-housing hotel amendment introduced",
+    changed:
+      "Board File 261043 proposes adding $9,997,868 to the HSH agreement for support services, property management and master-lease stewardship at the Allen, Aranda and McAllister Hotels, setting a new not-to-exceed total of $32,803,756 and extending the total term through June 30, 2029.",
+    boundary:
+      "The introduced resolution is not committee or board approval, an executed amendment, an obligation or expenditure record, or evidence of occupancy, service delivery, housing stability or retention.",
+    source: "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=21C38B47-46C4-4C5C-B683-006B06671973&ID=8219356&Options=&Search=",
+  },
+  {
+    status: "VERIFIED PROPOSAL · COUNCIL ACTION PENDING",
+    date: "September 23 · verified September 29",
+    geography: "Alameda · Alameda County",
+    title: "Alameda staff proposes a $275,000 winter warming shelter agreement",
+    changed:
+      "File 2026-6283 recommends an October 6 council authorization for operations from December 1 through April 30, with up to 25 nightly places, hotel or motel vouchers, meals, showers and a dedicated case manager.",
+    boundary:
+      "Staff recommendation and identified budget funding are not council authorization, an executed agreement, expenditure, permanent capacity, people served, housing placements or retention.",
+    source: "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search=",
+  },
+  {
+    "status": "VERIFIED · CHAPTERED",
+    "date": "September 27 · chapter status verified September 29",
     "geography": "California · Bay Area",
-    "title": "Governor announced five housing-security measures signed",
-    "changed": "The announcement moved AB 1573, AB 2118, AB 2162, AB 2348 and SB 1160 beyond the enrolled stage described in their bill texts. Together they address housing-element target populations, mixed-use standards, foster- and probation-involved young-adult housing navigation, Medi-Cal enhanced care management and community supports, and future eviction-data reporting.",
-    "boundary": "California Legislative Information still displayed the measures as enrolled on September 28. AB 2162 and SB 1160 remain funding-dependent; AB 2348 does not make every community support mandatory; none of the measures establishes housing production, service use, eviction reduction or housing outcomes.",
-    "source": "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/"
+    "title": "California chaptered five housing-security measures",
+    "changed": "California Legislative Information now identifies AB 1573 as Chapter 524, AB 2118 as Chapter 579, AB 2162 as Chapter 582, AB 2348 as Chapter 600 and SB 1160 as Chapter 681. Each page records approval and filing on September 27, superseding the September 28 enrolled-status note.",
+    "boundary": "Chaptering confirms enactment, not implementation or outcomes. AB 2162 and SB 1160 remain funding-dependent; AB 2348 does not make every community support mandatory; none of the measures establishes housing production, service use, eviction reduction or housing outcomes.",
+    "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573"
   },
   {
     "status": "VERIFIED OFFICIAL FISCAL ANALYSIS",
@@ -263,7 +285,7 @@ function MonthlyEvidenceDigestPage() {
       <PageHeader
         eyebrow="September 2026 · Month-to-date register"
         title="Monthly Evidence Digest"
-        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 28, not the final September issue."
+        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 29, not the final September issue."
       />
       <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
         <section aria-labelledby="development-register">
