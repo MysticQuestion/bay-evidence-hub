@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-28T08:41:00-07:00",
+  "generated_through": "2026-09-29T08:37:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -33,27 +33,126 @@
   "records": {
     "developments": [
       {
+        "id": "DEV-SF-2026-09-29-CONARD-HOTELS-AMENDMENT",
+        "headline": "San Francisco introduces proposed $32.8 million Conard House supportive-housing amendment",
+        "date": "2026-09-29",
+        "geography": [
+          "San Francisco"
+        ],
+        "what_changed": "Board of Supervisors File 261043 proposes a second amendment to the Department of Homelessness and Supportive Housing agreement with Conard House for support services, property management and master-lease stewardship at the Allen, Aranda and McAllister Hotels. The proposal would extend the total term through June 30, 2029 and add $9,997,868, producing a new not-to-exceed total of $32,803,756.",
+        "authority": "Proposed San Francisco Board of Supervisors resolution introduced September 29, 2026 and assigned to Budget and Finance Committee",
+        "operative_stage": "PROPOSED_CONTRACT_AMENDMENT_COMMITTEE_AND_BOARD_APPROVAL_PENDING",
+        "status": "VERIFIED",
+        "why_it_matters": "The proposal concerns continuing operations at three permanent-supportive-housing hotels for formerly homeless adults. Introduction does not approve the amendment, award the increase, obligate or spend funds, verify service levels, or establish housing-stability outcomes.",
+        "unresolved": [
+          "Budget and Finance Committee action",
+          "Board of Supervisors vote and mayoral action",
+          "Executed second amendment and funding sources",
+          "Invoices, obligations and expenditures",
+          "Hotel occupancy, vacancies and service levels",
+          "Resident housing stability, retention and other outcomes"
+        ],
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=21C38B47-46C4-4C5C-B683-006B06671973&ID=8219356&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "FUND-SF-2026-CONARD-HOTELS-AMENDMENT"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-SF-CONARD-SUPPORTIVE-HOUSING-HOTELS"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-SF-CONARD-AMENDMENT-SPENDING-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-HSH"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-CONARD-HOUSE"
+          }
+        ]
+      },
+      {
+        "id": "DEV-ALAMEDA-2026-09-23-WINTER-SHELTER-PROPOSAL",
+        "headline": "Alameda staff proposes up to $275,000 for 2026–27 winter warming shelter",
+        "date": "2026-09-23",
+        "geography": [
+          "Alameda",
+          "Alameda County"
+        ],
+        "what_changed": "City staff placed an agreement with Christ Episcopal Church on the October 6 consent calendar. The proposed fiscal-year 2026–27 agreement would authorize up to $275,000 for a December 1, 2026–April 30, 2027 winter program offering up to 25 overnight places, hotel or motel vouchers, meals, showers and a dedicated case manager; Episcopal Community Services would operate the shelter.",
+        "authority": "City of Alameda staff recommendation in File 2026-6283; City Council authorization scheduled for October 6, 2026",
+        "operative_stage": "PROPOSED_COUNCIL_AUTHORIZATION_NO_EXECUTED_AGREEMENT",
+        "status": "VERIFIED",
+        "why_it_matters": "The proposal would maintain a locally important seasonal shelter and navigation resource. Staff recommendation and budget identification do not equal council authorization, an executed agreement, expenditure, nightly use, placement into permanent housing or housing retention.",
+        "unresolved": [
+          "October 6 City Council action",
+          "Executed agreement and final funding schedule",
+          "Nightly opening and actual operating dates",
+          "Hotel or motel voucher use",
+          "Guests served, service delivery and exits",
+          "Permanent-housing placements and retention"
+        ],
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search=",
+          "https://www.christchurchalameda.org/warming-shelter"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "FUND-ALAMEDA-FY2026-27-WINTER-SHELTER-PROPOSED"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-ALAMEDA-2026-27-WINTER-WARMING-SHELTER"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-ALAMEDA-WINTER-SHELTER-CAPACITY-BOUNDARY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALAMEDA-CITY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALAMEDA-CHRIST-EPISCOPAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ECS"
+          }
+        ]
+      },
+      {
         "id": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS",
-        "headline": "Governor’s office announces signing of five housing-security measures; chapter metadata remains pending",
+        "headline": "California publishes chapter numbers for five signed housing-security laws",
         "date": "2026-09-27",
         "geography": [
           "California",
           "Bay Area"
         ],
-        "what_changed": "The Governor’s office announced that AB 1573, AB 2118, AB 2162, AB 2348 and SB 1160 were signed on September 27. The enrolled texts respectively adjust housing-element target-population definitions, mixed-use standards under the Affordable Housing and High Road Jobs Act, foster- and probation-involved young-adult housing navigation, Medi-Cal enhanced care management and community-support transparency, and future statewide eviction-data reporting.",
-        "authority": "Governor of California signing announcement cross-checked against enrolled California Legislative Information bill texts",
-        "operative_stage": "SIGNING_ANNOUNCED_LEGISLATIVE_CHAPTER_METADATA_PENDING_AS_OF_2026_09_28",
-        "status": "PARTIALLY_VERIFIED",
-        "why_it_matters": "The package changes rules that can affect Bay Area planning, development review, youth housing assistance, care coordination for people experiencing homelessness and future visibility into eviction filings. Legislative Information still displayed each measure as enrolled rather than chaptered during September 28 verification, so chapter numbers, posted signing history and final codification remain pending.",
+        "what_changed": "California Legislative Information pages published September 28 at 9 p.m. now identify AB 1573 as Chapter 524, AB 2118 as Chapter 579, AB 2162 as Chapter 582, AB 2348 as Chapter 600 and SB 1160 as Chapter 681. Each page records approval by the Governor and filing with the Secretary of State on September 27, superseding the September 28 status-lag note that the measures still appeared only as enrolled.",
+        "authority": "California Legislative Information chaptered bill texts cross-checked against the Governor’s September 27 signing announcement",
+        "operative_stage": "CHAPTERED_LAWS_IMPLEMENTATION_FUNDING_AND_OUTCOMES_PENDING",
+        "status": "VERIFIED",
+        "why_it_matters": "The chapter metadata confirms enactment and final codification of rules that can affect Bay Area planning, development review, youth housing assistance, care coordination for people experiencing homelessness and future eviction visibility. It does not establish implementation, funding where separately required, service delivery, housing production or outcomes.",
         "unresolved": [
-          "Legislative Information chapter numbers and signed-status postings",
-          "Effective dates and final codification",
+          "Operative effective dates and agency guidance",
           "Annual Budget Act appropriations for AB 2162 and SB 1160 implementation",
           "Agency guidance, county participation and managed-care implementation",
-          "First public eviction-data release, due under the enrolled text beginning in 2034 if funded",
+          "First public eviction-data release, due beginning in 2034 if funded",
           "Housing access, production, service-use, eviction and stability outcomes"
         ],
-        "last_verified": "2026-09-28",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573",
@@ -831,14 +930,14 @@
         "id": "POL-CA-AB1573-HOUSING-TARGET-POPULATION",
         "name": "AB 1573 housing-element target-population definition",
         "jurisdiction": "California",
-        "legal_status": "Governor’s office announced signing September 27, 2026; California Legislative Information still displayed the measure as enrolled during September 28 verification",
+        "legal_status": "Chapter 524; approved by the Governor and filed with the Secretary of State September 27, 2026; chapter text published September 28 at 9 p.m.",
         "components": [
           "Adds victims of domestic violence, sexual assault and human trafficking to groups that a housing-element target population may include",
-          "Amends Government Code section 65582 under the enrolled text"
+          "Amends Government Code section 65582 under the chaptered law"
         ],
-        "authority_boundary": "The enrolled text broadens an optional statutory definition. It does not require a jurisdiction to build or fund housing for every listed group, appropriate money, approve a project, create units or establish housing outcomes.",
-        "status": "PARTIALLY_VERIFIED",
-        "last_verified": "2026-09-28",
+        "authority_boundary": "The chaptered law broadens an optional statutory definition. It does not require a jurisdiction to build or fund housing for every listed group, appropriate money, approve a project, create units or establish housing outcomes.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573"
@@ -858,14 +957,14 @@
         "id": "POL-CA-AB2118-MIXED-USE-STANDARDS",
         "name": "AB 2118 mixed-use objective standards under the Affordable Housing and High Road Jobs Act",
         "jurisdiction": "California",
-        "legal_status": "Governor’s office announced signing September 27, 2026; California Legislative Information still displayed the measure as enrolled during September 28 verification",
+        "legal_status": "Chapter 579; approved by the Governor and filed with the Secretary of State September 27, 2026; chapter text published September 28 at 9 p.m.",
         "components": [
           "Bars applicable objective standards from prohibiting or otherwise limiting mixed-use development in qualifying streamlined housing projects",
-          "Applies the enrolled change statewide, including charter cities"
+          "Applies The chaptered change statewide, including charter cities"
         ],
-        "authority_boundary": "The enrolled text changes review standards for eligible projects. It does not approve a development, appropriate subsidy, establish project financing, create a housing unit or demonstrate affordability, displacement or production effects.",
-        "status": "PARTIALLY_VERIFIED",
-        "last_verified": "2026-09-28",
+        "authority_boundary": "The chaptered law changes review standards for eligible projects. It does not approve a development, appropriate subsidy, establish project financing, create a housing unit or demonstrate affordability, displacement or production effects.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2118"
@@ -885,16 +984,16 @@
         "id": "POL-CA-AB2162-YOUTH-HOUSING",
         "name": "AB 2162 Housing Navigation and Maintenance Program expansion",
         "jurisdiction": "California",
-        "legal_status": "Governor’s office announced signing September 27, 2026; enrolled text is a non-appropriation measure and Legislative Information had not yet posted chapter metadata during September 28 verification",
+        "legal_status": "Chapter 582; approved by the Governor and filed with the Secretary of State September 27, 2026; chapter text published September 28 at 9 p.m.",
         "components": [
           "Extends Housing Navigation and Maintenance Program eligibility from ages 18–24 to ages 18–28",
           "Prioritizes nonminor dependents and young adults formerly in foster care or probation",
           "Specifies housing-search, voucher, move-in-cost, landlord-incentive and supportive-service uses",
           "Adds worker training and annual public voucher information"
         ],
-        "authority_boundary": "Program allocations remain subject to an annual Budget Act appropriation and county acceptance. The measure supplies no appropriation amount, county award, issued voucher, housing placement, retention result or effectiveness evidence.",
-        "status": "PARTIALLY_VERIFIED",
-        "last_verified": "2026-09-28",
+        "authority_boundary": "Program allocations remain subject to an annual Budget Act appropriation and county acceptance. The chaptered law supplies no appropriation amount, county award, issued voucher, housing placement, retention result or effectiveness evidence.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2162"
@@ -926,7 +1025,7 @@
         "id": "POL-CA-AB2348-CALAIM-ECM-SUPPORTS",
         "name": "AB 2348 Medi-Cal enhanced care management and community-support transparency",
         "jurisdiction": "California",
-        "legal_status": "Governor’s office announced signing September 27, 2026; enrolled text is a non-appropriation measure and Legislative Information had not yet posted chapter metadata during September 28 verification",
+        "legal_status": "Chapter 600; approved by the Governor and filed with the Secretary of State September 27, 2026; chapter text published September 28 at 9 p.m.",
         "components": [
           "Recasts enhanced care management as community-based, high-touch care coordination",
           "Retains individuals experiencing homelessness among target populations",
@@ -934,9 +1033,9 @@
           "Requires annual and, where feasible, quarterly utilization reporting through 2031",
           "Requires March 2029 information for legislative consideration of making community supports required benefits"
         ],
-        "authority_boundary": "The enrolled text does not itself make currently elective community supports mandatory, guarantee eligibility or access, appropriate money, deliver housing navigation or deposits, or establish clinical or housing outcomes.",
-        "status": "PARTIALLY_VERIFIED",
-        "last_verified": "2026-09-28",
+        "authority_boundary": "The chaptered law does not itself make currently elective community supports mandatory, guarantee eligibility or access, appropriate money, deliver housing navigation or deposits, or establish clinical or housing outcomes.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2348"
@@ -968,16 +1067,16 @@
         "id": "POL-CA-SB1160-EVICTION-DATA",
         "name": "SB 1160 statewide unlawful-detainer data reporting",
         "jurisdiction": "California",
-        "legal_status": "Governor’s office announced signing September 27, 2026; enrolled text is a non-appropriation measure and Legislative Information had not yet posted chapter metadata during September 28 verification",
+        "legal_status": "Chapter 681; approved by the Governor and filed with the Secretary of State September 27, 2026; chapter text published September 28 at 9 p.m.",
         "components": [
           "Judicial Council capacity assessment due July 1, 2032",
           "Quarterly reporting begins in 2033 for court systems identified as capable",
           "All county court systems report by January 1, 2034",
           "Annual public spreadsheet begins in 2034 with ZIP-code aggregation and small-county suppression"
         ],
-        "authority_boundary": "Implementation is contingent on sufficient legislative appropriation. The measure creates a future reporting framework; it does not provide a current dataset, individual case records, an eviction-prevention service, funding award or housing outcome.",
-        "status": "PARTIALLY_VERIFIED",
-        "last_verified": "2026-09-28",
+        "authority_boundary": "Implementation is contingent on sufficient legislative appropriation. The chaptered law creates a future reporting framework; it does not provide a current dataset, individual case records, an eviction-prevention service, funding award or housing outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1160"
@@ -1424,6 +1523,66 @@
       }
     ],
     "funding_contracts": [
+      {
+        "id": "FUND-SF-2026-CONARD-HOTELS-AMENDMENT",
+        "name": "Proposed second amendment to Conard House supportive-housing hotel agreement",
+        "amount_usd": 32803756,
+        "stage": "PROPOSED_NEW_NOT_TO_EXCEED_TOTAL_INCLUDES_9997868_INCREASE_NO_APPROVAL_OR_SPENDING_VERIFIED",
+        "authorized_vs_spent": "File 261043 proposes increasing the agreement by $9,997,868 to a new not-to-exceed total of $32,803,756 and extending the total term through June 30, 2029. The introduced resolution is pending committee and board action; it is not an approved amendment, obligation, payment or expenditure record.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=21C38B47-46C4-4C5C-B683-006B06671973&ID=8219356&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-SF-2026-09-29-CONARD-HOTELS-AMENDMENT"
+          },
+          {
+            "type": "funds",
+            "target": "PROG-SF-CONARD-SUPPORTIVE-HOUSING-HOTELS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-HSH"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-CONARD-HOUSE"
+          }
+        ]
+      },
+      {
+        "id": "FUND-ALAMEDA-FY2026-27-WINTER-SHELTER-PROPOSED",
+        "name": "Proposed FY 2026–27 Alameda Winter Warming Shelter agreement",
+        "amount_usd": 275000,
+        "stage": "PROPOSED_NOT_TO_EXCEED_AGREEMENT_COUNCIL_AUTHORIZATION_PENDING",
+        "authorized_vs_spent": "City staff identifies up to $275,000 from the approved FY 2026–27 city budget for a proposed agreement with Christ Episcopal Church. Council authorization, contract execution, obligations, invoices and expenditures are not yet established.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-ALAMEDA-2026-09-23-WINTER-SHELTER-PROPOSAL"
+          },
+          {
+            "type": "funds",
+            "target": "PROG-ALAMEDA-2026-27-WINTER-WARMING-SHELTER"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALAMEDA-CITY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALAMEDA-CHRIST-EPISCOPAL"
+          }
+        ]
+      },
       {
         "id": "FUND-CA-FY2026-27-HHAP7",
         "name": "Homeless Housing, Assistance and Prevention round 7",
@@ -2359,17 +2518,89 @@
     "data_releases_metrics": [],
     "programs_interventions": [
       {
+        "id": "PROG-SF-CONARD-SUPPORTIVE-HOUSING-HOTELS",
+        "name": "Conard House services and master-lease stewardship at Allen, Aranda and McAllister Hotels",
+        "geography": [
+          "San Francisco"
+        ],
+        "population": "Formerly homeless adults in three permanent-supportive-housing hotels",
+        "implementation_status": "Existing agreement is operating; a second amendment introduced September 29 would extend the total term through June 30, 2029 and raise the not-to-exceed total to $32,803,756. Committee, board and execution stages remain pending.",
+        "outcome_boundary": "The proposed amendment establishes neither approval nor spending and provides no verified occupancy, vacancy, service-output, housing-stability or retention result.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=21C38B47-46C4-4C5C-B683-006B06671973&ID=8219356&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-SF-2026-09-29-CONARD-HOTELS-AMENDMENT"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-SF-2026-CONARD-HOTELS-AMENDMENT"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-HSH"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-CONARD-HOUSE"
+          }
+        ]
+      },
+      {
+        "id": "PROG-ALAMEDA-2026-27-WINTER-WARMING-SHELTER",
+        "name": "Alameda Winter Warming Shelter, 2026–27 season",
+        "geography": [
+          "Alameda",
+          "Alameda County"
+        ],
+        "population": "Adults experiencing homelessness; proposed nightly capacity is up to 25 individuals",
+        "implementation_status": "Staff recommends an October 6 council authorization for seasonal operations from December 1, 2026 through April 30, 2027. No executed FY 2026–27 agreement or opening is established by the reviewed record.",
+        "outcome_boundary": "The proposed capacity is a maximum nightly operating parameter, not 25 additional permanent beds, 25 unique people served, 25 housing placements or evidence of housing retention.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search=",
+          "https://www.christchurchalameda.org/warming-shelter"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-ALAMEDA-2026-09-23-WINTER-SHELTER-PROPOSAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-ALAMEDA-FY2026-27-WINTER-SHELTER-PROPOSED"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALAMEDA-CITY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALAMEDA-CHRIST-EPISCOPAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ECS"
+          }
+        ]
+      },
+      {
         "id": "PROG-CA-HCD-HOUSING-NAVIGATION-MAINTENANCE",
         "name": "Housing Navigation and Maintenance Program for foster- and probation-involved young adults",
         "geography": [
           "California",
           "Bay Area"
         ],
-        "population": "Young adults ages 18–28 under the enrolled AB 2162 text, with priority for nonminor dependents and young adults formerly in foster care or probation",
-        "implementation_status": "Governor’s office announced AB 2162 signed September 27. Legislative Information still displayed it as enrolled on September 28. Allocations remain subject to annual Budget Act appropriation and county acceptance.",
-        "outcome_boundary": "The enrolled measure expands eligibility and allowable uses but supplies no appropriation amount, allocation, issued voucher, temporary or permanent housing placement, retention result or evaluation finding.",
-        "status": "PARTIALLY_VERIFIED",
-        "last_verified": "2026-09-28",
+        "population": "Young adults ages 18–28 under Chapter 582, with priority for nonminor dependents and young adults formerly in foster care or probation",
+        "implementation_status": "AB 2162 is Chapter 582, approved and filed September 27. Allocations remain subject to annual Budget Act appropriation and county acceptance.",
+        "outcome_boundary": "Chapter 582 expands eligibility and allowable uses but supplies no appropriation amount, allocation, issued voucher, temporary or permanent housing placement, retention result or evaluation finding.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2162"
@@ -2397,10 +2628,10 @@
           "Bay Area"
         ],
         "population": "Eligible Medi-Cal managed-care beneficiaries, including individuals experiencing homelessness among enhanced-care-management target populations",
-        "implementation_status": "Existing CalAIM services continue. Governor’s office announced AB 2348 signed September 27; chapter metadata remained pending September 28. Enrolled changes add policy-standardization, provider-education and utilization-reporting duties.",
-        "outcome_boundary": "Community supports remain plan-elected under the enrolled text. The measure does not guarantee access, convert every support to a mandatory benefit, provide a housing unit or establish health, housing or cost outcomes.",
-        "status": "PARTIALLY_VERIFIED",
-        "last_verified": "2026-09-28",
+        "implementation_status": "Existing CalAIM services continue. AB 2348 is Chapter 600, approved and filed September 27. Chaptered changes add policy-standardization, provider-education and utilization-reporting duties.",
+        "outcome_boundary": "Community supports remain plan-elected under Chapter 600. The measure does not guarantee access, convert every support to a mandatory benefit, provide a housing unit or establish health, housing or cost outcomes.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2348"
@@ -2428,10 +2659,10 @@
           "Bay Area"
         ],
         "population": "Residential unlawful-detainer cases reported by county court systems in aggregate",
-        "implementation_status": "Governor’s office announced SB 1160 signed September 27; chapter metadata remained pending September 28. Enrolled deadlines begin with a 2032 capacity assessment and culminate in statewide reporting and a public spreadsheet in 2034, contingent on funding.",
+        "implementation_status": "SB 1160 is Chapter 681, approved and filed September 27. Chaptered deadlines begin with a 2032 capacity assessment and culminate in statewide reporting and a public spreadsheet in 2034, contingent on funding.",
         "outcome_boundary": "No statewide dataset exists under the new framework yet. The system will report aggregate filings, judgment categories and dismissals; it does not itself prevent an eviction, fund counsel or housing, or establish an outcome.",
-        "status": "PARTIALLY_VERIFIED",
-        "last_verified": "2026-09-28",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1160"
@@ -2774,11 +3005,59 @@
     ],
     "claims_verification": [
       {
+        "id": "CLM-SF-CONARD-AMENDMENT-SPENDING-BOUNDARY",
+        "claim": "San Francisco approved and spent $32.8 million on the Conard House hotel agreement.",
+        "assessment": "File 261043 is an introduced proposed second amendment. It would add $9,997,868 and set a new not-to-exceed total of $32,803,756 through June 30, 2029, but committee action, board approval, execution, obligation and expenditure are not established.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=21C38B47-46C4-4C5C-B683-006B06671973&ID=8219356&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-SF-2026-09-29-CONARD-HOTELS-AMENDMENT"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-SF-2026-CONARD-HOTELS-AMENDMENT"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-SF-CONARD-SUPPORTIVE-HOUSING-HOTELS"
+          }
+        ]
+      },
+      {
+        "id": "CLM-ALAMEDA-WINTER-SHELTER-CAPACITY-BOUNDARY",
+        "claim": "Alameda approved $275,000 and added 25 permanent shelter beds for 2026–27.",
+        "assessment": "The reviewed record is a staff recommendation scheduled for October 6. It proposes a not-to-exceed agreement and up to 25 nightly seasonal places from December through April, not current council authorization, an executed contract, 25 permanent beds, 25 unique participants or housing outcomes.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-ALAMEDA-2026-09-23-WINTER-SHELTER-PROPOSAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-ALAMEDA-FY2026-27-WINTER-SHELTER-PROPOSED"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-ALAMEDA-2026-27-WINTER-WARMING-SHELTER"
+          }
+        ]
+      },
+      {
         "id": "CLM-CA-AB2162-FUNDING-OUTCOME-BOUNDARY",
         "claim": "Signing AB 2162 funds county youth-housing programs and establishes housing placements.",
-        "assessment": "The enrolled text expands Housing Navigation and Maintenance Program eligibility and eligible uses, but the program remains subject to annual Budget Act appropriation and county acceptance. No new appropriation amount, allocation, issued voucher, placement or retention outcome is established.",
+        "assessment": "The chaptered law expands Housing Navigation and Maintenance Program eligibility and eligible uses, but the program remains subject to annual Budget Act appropriation and county acceptance. No new appropriation amount, allocation, issued voucher, placement or retention outcome is established.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-28",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2162"
@@ -2801,9 +3080,9 @@
       {
         "id": "CLM-CA-AB2348-COMMUNITY-SUPPORTS-BOUNDARY",
         "claim": "AB 2348 makes every Medi-Cal community support mandatory and proves access for people experiencing homelessness.",
-        "assessment": "The enrolled text adds policy, provider-education and utilization-reporting duties, while community supports remain services a managed-care plan may elect to cover. It does not establish universal access, service delivery or health and housing outcomes.",
+        "assessment": "The chaptered law adds policy, provider-education and utilization-reporting duties, while community supports remain services a managed-care plan may elect to cover. It does not establish universal access, service delivery or health and housing outcomes.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-28",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2348"
@@ -2826,9 +3105,9 @@
       {
         "id": "CLM-CA-SB1160-DATA-AVAILABILITY-BOUNDARY",
         "claim": "SB 1160 creates an immediately available statewide eviction database.",
-        "assessment": "The enrolled text sets future deadlines: a Judicial Council assessment by July 2032, phased quarterly court reporting beginning in 2033 and a statewide public spreadsheet beginning in 2034. Implementation is contingent on sufficient appropriation.",
+        "assessment": "The chaptered law sets future deadlines: a Judicial Council assessment by July 2032, phased quarterly court reporting beginning in 2033 and a statewide public spreadsheet beginning in 2034. Implementation is contingent on sufficient appropriation.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-28",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.gov.ca.gov/2026/09/27/governor-newsom-issues-legislative-update-9-27-2026/",
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1160"
@@ -3251,6 +3530,102 @@
     ],
     "organizations_agencies": [
       {
+        "id": "ORG-SF-CONARD-HOUSE",
+        "name": "Conard House",
+        "type": "Nonprofit supportive-housing, property-management and mental-health services provider",
+        "geography": [
+          "San Francisco"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://conardhouse.org/",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=21C38B47-46C4-4C5C-B683-006B06671973&ID=8219356&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-SF-CONARD-SUPPORTIVE-HOUSING-HOTELS"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-SF-2026-CONARD-HOTELS-AMENDMENT"
+          }
+        ]
+      },
+      {
+        "id": "ORG-ALAMEDA-CITY",
+        "name": "City of Alameda",
+        "type": "Local government",
+        "geography": [
+          "Alameda",
+          "Alameda County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://www.alamedaca.gov/",
+          "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-ALAMEDA-2026-27-WINTER-WARMING-SHELTER"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-ALAMEDA-FY2026-27-WINTER-SHELTER-PROPOSED"
+          }
+        ]
+      },
+      {
+        "id": "ORG-ALAMEDA-CHRIST-EPISCOPAL",
+        "name": "Christ Episcopal Church, Alameda",
+        "type": "Faith-based shelter host and proposed city agreement recipient",
+        "geography": [
+          "Alameda",
+          "Alameda County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://www.christchurchalameda.org/warming-shelter",
+          "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-ALAMEDA-2026-27-WINTER-WARMING-SHELTER"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-ALAMEDA-FY2026-27-WINTER-SHELTER-PROPOSED"
+          }
+        ]
+      },
+      {
+        "id": "ORG-ECS",
+        "name": "Episcopal Community Services",
+        "type": "Bay Area homelessness-services provider and proposed Alameda shelter operator",
+        "geography": [
+          "Bay Area",
+          "Alameda",
+          "San Francisco"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://www.ecs-sf.org/",
+          "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-ALAMEDA-2026-27-WINTER-WARMING-SHELTER"
+          }
+        ]
+      },
+      {
         "id": "ORG-CA-JUDICIAL-COUNCIL",
         "name": "Judicial Council of California",
         "type": "State judicial branch policymaking and court-administration body",
@@ -3637,7 +4012,7 @@
           "San Francisco"
         ],
         "status": "VERIFIED",
-        "last_verified": "2026-09-11",
+        "last_verified": "2026-09-29",
         "source_urls": [
           "https://www.sf.gov/departments/homelessness-and-supportive-housing"
         ],
@@ -3645,6 +4020,14 @@
           {
             "type": "implements",
             "target": "PROG-SF-2026-EHV-BRIDGE"
+          },
+          {
+            "type": "implements",
+            "target": "PROG-SF-CONARD-SUPPORTIVE-HOUSING-HOTELS"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-SF-2026-CONARD-HOTELS-AMENDMENT"
           }
         ]
       },
@@ -4314,8 +4697,8 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 28, including the official 2026–27 housing and homelessness spending analysis and a carefully bounded September 27 state signing package. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
-        "last_verified": "2026-09-28",
+        "completeness_note": "Public month-to-date evidence register updated through September 29, including chapter-law confirmation for the September 27 state housing-security package, San Francisco’s proposed Conard House supportive-housing amendment and Alameda’s proposed 2026–27 winter warming shelter agreement. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "last_verified": "2026-09-29",
         "source_urls": [],
         "relationships": [
           {
@@ -4409,11 +4792,40 @@
           {
             "type": "associated_with",
             "target": "DEV-CA-2026-09-18-LAO-HOUSING-BUDGET"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-09-29-CONARD-HOTELS-AMENDMENT"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-09-23-WINTER-SHELTER-PROPOSAL"
           }
         ]
       }
     ],
     "corrections_supersessions": [
+      {
+        "id": "CORR-CA-2026-09-29-HOUSING-BILLS-CHAPTER-METADATA",
+        "subject": "September 27 housing-security bill package legal status",
+        "correction_publication_date": "2026-09-29",
+        "action": "Supersede the September 28 status-lag note. California Legislative Information pages published September 28 at 9 p.m. identify AB 1573 as Chapter 524, AB 2118 as Chapter 579, AB 2162 as Chapter 582, AB 2348 as Chapter 600 and SB 1160 as Chapter 681, each approved and filed September 27. This is a legal-status update, not a retraction; funding, implementation and outcome boundaries remain.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2118",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2162",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2348",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1160"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-09-27-HOUSING-SECURITY-BILLS"
+          }
+        ]
+      },
       {
         "id": "CORR-CTI-2026-09-23-GUIDE-INTEGRITY",
         "subject": "Citizens Transparency Institute field-guide download",
