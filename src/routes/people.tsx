@@ -19,6 +19,23 @@ export const Route = createFileRoute("/people")({
 
 const JOURNALISTS = [
   {
+    id: "JRN-ALYCE-MCFADDEN",
+    name: "Alyce McFadden",
+    outlet: "San Francisco Chronicle",
+    role: "City Hall reporter covering the Board of Supervisors",
+    geographies: ["San Francisco", "Bay Area"],
+    topics: ["City Hall", "Housing policy", "Public land"],
+    profile: "https://www.sfchronicle.com/author/alyce-mcfadden/",
+    lastVerified: "September 29, 2026",
+    articles: [
+      {
+        title: "Map: These publicly owned properties could become S.F. housing",
+        date: "2026-09-29",
+        url: "https://www.sfchronicle.com/sf/article/public-land-housing-map-22448115.php",
+      },
+    ],
+  },
+  {
     id: "JRN-ALY-BROWN",
     name: "Aly Brown",
     outlet: "Bay City News",
