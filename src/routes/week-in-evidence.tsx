@@ -19,6 +19,17 @@ export const Route = createFileRoute("/week-in-evidence")({
 
 const DEVELOPMENTS = [
   {
+    status: "VERIFIED REPORT · SITE ACTION PENDING",
+    date: "September 29",
+    geography: "San Francisco",
+    title: "City analyst screens 147 public properties for further review",
+    changed:
+      "The Budget and Legislative Analyst reviewed property held by 28 City agencies, SFUSD and City College and identified 147 properties across 15 departments that met preliminary criteria. The report also found that no new sites entered the City's surplus-property process from FY 2017–18 through FY 2025–26.",
+    boundary:
+      "The screening does not make any property surplus or available, legally permit housing, establish General Plan consistency, complete feasibility review, provide funding, approve a project, commit units or schedule construction.",
+    source: "https://www.sf.gov/documents/63941/BLA.Underutilized_Property.092926.pdf",
+  },
+  {
     status: "VERIFIED PROPOSAL · APPROVAL PENDING",
     date: "September 29",
     geography: "San Francisco",
