@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-29-california-housing-package",
+    kind: "Legal development",
+    publishedAt: "2026-09-29",
+    title: "California enacts four housing and homelessness measures with Bay Area consequences",
+    publisher: "California Legislative Information",
+    geography: "California · Bay Area",
+    summary:
+      "The package creates a Bay Area moderate-income rental tax-exemption pilot, recovery-housing funding rules, a July 2028 prevention-strategy mandate and a revised Concord base-reuse pathway. The laws do not themselves appropriate project funds, award grants, approve developments or establish housing outcomes.",
+    url: "https://www.gov.ca.gov/2026/09/29/governor-newsom-signs-housing-legislation-cementing-californias-record-progress-to-reduce-unsheltered-homelessness-and-build-more-homes/",
+    fallbackImage: "civic",
+  },
+  {
     id: "home-2026-09-29-sf-public-property-screening",
     kind: "Research report",
     publishedAt: "2026-09-29",
