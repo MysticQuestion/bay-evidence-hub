@@ -27,6 +27,34 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-29-070",
+    publishedAt: "2026-09-29",
+    title: "Opportunities for Using Vacant, Underutilized, Surplus, and other Public Properties for Housing and other Public Purposes",
+    publisher: "San Francisco Budget and Legislative Analyst’s Office",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Public land · Affordable housing · Joint development · Asset management",
+    articleType: "analysis",
+    sourceUrl: "https://www.sf.gov/documents/63941/BLA.Underutilized_Property.092926.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary official report. The 147 properties met preliminary screening criteria and warrant further review; inclusion is not a finding that a parcel is surplus, available, legally entitled for housing, feasible, funded, recommended or approved for redevelopment.",
+  },
+  {
+    id: "NA-2026-09-29-069",
+    publishedAt: "2026-09-29",
+    title: "Map: These publicly owned properties could become S.F. housing",
+    publisher: "San Francisco Chronicle",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Public land · Housing policy · City Hall",
+    articleType: "reporting",
+    sourceUrl: "https://www.sfchronicle.com/sf/article/public-land-housing-map-22448115.php",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Alyce McFadden reports on the BLA inventory and recommendations. Bay Evidence independently checked the official report: 147 is a screening count, not a count of available, approved, funded or buildable housing sites.",
+  },
+  {
     id: "NA-2026-09-29-068",
     publishedAt: "2026-09-29",
     title: "Proposed second amendment — Conard House supportive-housing hotel agreement",
