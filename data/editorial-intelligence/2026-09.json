@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-29T08:37:00-07:00",
+  "generated_through": "2026-09-29T23:36:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,51 @@
   "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-SF-2026-09-29-PUBLIC-PROPERTY-SCREENING",
+        "headline": "San Francisco analyst identifies 147 public properties for further housing or joint-use review",
+        "date": "2026-09-29",
+        "geography": [
+          "San Francisco"
+        ],
+        "what_changed": "A Budget and Legislative Analyst report requested by Supervisor Danny Sauter replaced an unsuccessful department self-reporting process with a preliminary review of property held by 28 City agencies, San Francisco Unified School District and City College. It identified 147 properties across 15 departments that meet screening criteria and warrant additional review. The report also found that departments submitted no new surplus properties through the City process from FY 2017–18 through FY 2025–26.",
+        "authority": "San Francisco Budget and Legislative Analyst report dated September 29, 2026; informational hearing pending in Board File 260976",
+        "operative_stage": "OFFICIAL_SCREENING_REPORT_AND_POLICY_RECOMMENDATIONS_NO_SITE_APPROVAL_OR_FUNDING",
+        "status": "VERIFIED",
+        "why_it_matters": "The report creates a broader documented inventory and recommends a citywide property policy, assigned responsibility, collaboration with exempt public entities, and dedicated staff and consultants. Its screening does not establish that any parcel is surplus, available, legally permitted for housing, feasible, funded, approved or scheduled for development.",
+        "unresolved": [
+          "Board hearing and any adopted policy",
+          "Entity assigned to conduct continuing citywide review",
+          "Funding for staff, consultants and site-specific analysis",
+          "Agency operational constraints and participation",
+          "Parcel-level zoning, General Plan, historic, environmental, state-law, market and financial feasibility",
+          "Site selections, approvals, funding, units, construction and housing outcomes"
+        ],
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://www.sf.gov/documents/63941/BLA.Underutilized_Property.092926.pdf",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=907DB0C9-6BA2-48D2-B3BD-14B7B068E4E4&ID=8201443&Options=&Search=",
+          "https://www.sfchronicle.com/sf/article/public-land-housing-map-22448115.php"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "CLM-SF-PUBLIC-PROPERTY-147-SCREENING-BOUNDARY"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-SF-SURPLUS-PROCESS-NO-NEW-SITES"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-BLA"
+          },
+          {
+            "type": "associated_with",
+            "target": "JRN-ALYCE-MCFADDEN"
+          }
+        ]
+      },
       {
         "id": "DEV-SF-2026-09-29-CONARD-HOTELS-AMENDMENT",
         "headline": "San Francisco introduces proposed $32.8 million Conard House supportive-housing amendment",
@@ -3005,6 +3050,46 @@
     ],
     "claims_verification": [
       {
+        "id": "CLM-SF-PUBLIC-PROPERTY-147-SCREENING-BOUNDARY",
+        "claim": "The 147 properties are approved or available housing sites.",
+        "assessment": "The BLA identified 147 properties that met preliminary screening criteria and warrant additional review. The report expressly says inclusion does not mean a property is surplus, available, legally permitted for housing, consistent with the General Plan, feasible, funded, recommended or approved for redevelopment.",
+        "status": "DISPUTED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://www.sf.gov/documents/63941/BLA.Underutilized_Property.092926.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "contradicts",
+            "target": "DEV-SF-2026-09-29-PUBLIC-PROPERTY-SCREENING"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-BLA"
+          }
+        ]
+      },
+      {
+        "id": "CLM-SF-SURPLUS-PROCESS-NO-NEW-SITES",
+        "claim": "No new properties were added through San Francisco’s Surplus Public Lands Ordinance process from FY 2017–18 through FY 2025–26.",
+        "assessment": "Verified in the BLA report. The last additions occurred in FY 2016–17, and MOHCD found none suitable for affordable housing development. The report identifies the completed Kelsey Civic Center assemblage as the only affordable-housing project resulting from the ordinance.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://www.sf.gov/documents/63941/BLA.Underutilized_Property.092926.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-SF-2026-09-29-PUBLIC-PROPERTY-SCREENING"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-BLA"
+          }
+        ]
+      },
+      {
         "id": "CLM-SF-CONARD-AMENDMENT-SPENDING-BOUNDARY",
         "claim": "San Francisco approved and spent $32.8 million on the Conard House hotel agreement.",
         "assessment": "File 261043 is an introduced proposed second amendment. It would add $9,997,868 and set a new not-to-exceed total of $32,803,756 through June 30, 2029, but committee action, board approval, execution, obligation and expenditure are not established.",
@@ -3529,6 +3614,25 @@
       }
     ],
     "organizations_agencies": [
+      {
+        "id": "ORG-SF-BLA",
+        "name": "San Francisco Budget and Legislative Analyst’s Office",
+        "type": "Legislative policy and performance analysis office",
+        "geography": [
+          "San Francisco"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://www.sf.gov/departments--budget-and-legislative-analyst"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-09-29-PUBLIC-PROPERTY-SCREENING"
+          }
+        ]
+      },
       {
         "id": "ORG-SF-CONARD-HOUSE",
         "name": "Conard House",
@@ -4169,6 +4273,47 @@
     ],
     "journalists_contributors": [
       {
+        "id": "JRN-ALYCE-MCFADDEN",
+        "name": "Alyce McFadden",
+        "outlet": "San Francisco Chronicle",
+        "public_role": "City Hall reporter covering the Board of Supervisors",
+        "geography": [
+          "San Francisco",
+          "Bay Area"
+        ],
+        "topics": [
+          "City Hall",
+          "Housing policy",
+          "Public land"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Map: These publicly owned properties could become S.F. housing",
+            "publication_date": "2026-09-29",
+            "url": "https://www.sfchronicle.com/sf/article/public-land-housing-map-22448115.php",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "DEV-SF-2026-09-29-PUBLIC-PROPERTY-SCREENING"
+              }
+            ]
+          }
+        ],
+        "public_profile_url": "https://www.sfchronicle.com/author/alyce-mcfadden/",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-29",
+        "source_urls": [
+          "https://www.sfchronicle.com/author/alyce-mcfadden/",
+          "https://www.sfchronicle.com/sf/article/public-land-housing-map-22448115.php"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-09-29-PUBLIC-PROPERTY-SCREENING"
+          }
+        ]
+      },
+      {
         "id": "JRN-ALY-BROWN",
         "name": "Aly Brown",
         "outlet": "Bay City News",
@@ -4697,7 +4842,7 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 29, including chapter-law confirmation for the September 27 state housing-security package, San Francisco’s proposed Conard House supportive-housing amendment and Alameda’s proposed 2026–27 winter warming shelter agreement. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
+        "completeness_note": "Public month-to-date evidence register updated through September 29, including the official San Francisco screening report on 147 public properties, chapter-law confirmation for the September 27 state housing-security package, San Francisco’s proposed Conard House supportive-housing amendment and Alameda’s proposed 2026–27 winter warming shelter agreement. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
         "last_verified": "2026-09-29",
         "source_urls": [],
         "relationships": [
@@ -4800,6 +4945,10 @@
           {
             "type": "associated_with",
             "target": "DEV-ALAMEDA-2026-09-23-WINTER-SHELTER-PROPOSAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-09-29-PUBLIC-PROPERTY-SCREENING"
           }
         ]
       }
