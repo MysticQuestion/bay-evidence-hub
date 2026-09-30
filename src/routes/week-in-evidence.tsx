@@ -19,6 +19,50 @@ export const Route = createFileRoute("/week-in-evidence")({
 
 const DEVELOPMENTS = [
   {
+    status: "VERIFIED · ENACTED · STRATEGY DUE JULY 2028",
+    date: "September 29 · verified September 30",
+    geography: "California · Bay Area",
+    title: "AB 1924 creates a dated statewide homelessness-prevention planning mandate",
+    changed:
+      "The California Interagency Council on Homelessness must add a statewide prevention strategy to its public action plan by July 1, 2028, including agency action plans, resource inventories, goals, metrics, model practices and—where feasible—a baseline estimate of first-time homelessness.",
+    boundary:
+      "The statute makes no appropriation and confines agency participation to existing authority, activities, data and resources. A required strategy is not delivered financial assistance, legal services, case management or a demonstrated reduction in homelessness entries.",
+    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1924",
+  },
+  {
+    status: "VERIFIED · ENACTED · FUNDING ELIGIBILITY",
+    date: "September 29 · verified September 30",
+    geography: "California · Bay Area",
+    title: "AB 1556 defines conditions for state-funded recovery housing",
+    changed:
+      "Qualifying recovery housing may receive state homelessness funding if it remains Housing First-compliant and meets choice, medication-access, overdose-response, relapse-support, placement and return-to-use requirements.",
+    boundary:
+      "The statute makes no appropriation or award, creates no beds, does not authorize clinical treatment and does not establish implementation or effectiveness.",
+    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1556",
+  },
+  {
+    status: "VERIFIED · ENACTED · LIMITED TAX PILOT",
+    date: "September 29 · verified September 30",
+    geography: "Alameda County · San Francisco · California",
+    title: "AB 1294 creates a moderate-income rental property-tax pilot",
+    changed:
+      "Qualifying nonprofit rental projects newly constructed or converted from commercial use in 2027–2029 in Alameda County, Sacramento County or San Francisco may claim a partial welfare exemption for 15 consecutive lien dates, subject to rent, income, use-of-savings and 55-year restriction conditions.",
+    boundary:
+      "The tax levy takes effect immediately but does not approve a project, appropriate construction funds, reimburse local revenue losses, create units or demonstrate that the incentive changes development feasibility.",
+    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1294",
+  },
+  {
+    status: "VERIFIED · ENACTED URGENCY STATUTE",
+    date: "September 29 · verified September 30",
+    geography: "Concord · Contra Costa County",
+    title: "SB 328 changes the Concord base-reuse legal pathway",
+    changed:
+      "The law creates a surplus-land exemption for the Concord Naval Weapons Station subject to a disposition agreement reserving at least 25% of permitted residential units for lower-income households, narrows later CEQA review for area-plan-consistent projects and requires annual development reporting.",
+    boundary:
+      "The statute is not a disposition agreement or project approval, does not guarantee the publicly described 10,000-home plan, makes no appropriation and does not establish financing, construction or completed affordable units.",
+    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB328",
+  },
+  {
     status: "VERIFIED REPORT · SITE ACTION PENDING",
     date: "September 29",
     geography: "San Francisco",

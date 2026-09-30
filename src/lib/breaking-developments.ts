@@ -22,6 +22,62 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    "id": "BE-2026-09-29-068",
+    "rank": 68,
+    "status": "NEW",
+    "title": "California requires a statewide homelessness-prevention strategy by July 2028",
+    "summary": "AB 1924 requires the California Interagency Council on Homelessness to add a statewide prevention strategy to its public action plan by July 1, 2028, including agency action plans, a first-time-homelessness baseline where feasible, resource inventories, goals, metrics and model practices.",
+    "whyItMatters": "Prior law assigned the council broad homelessness duties; the new law creates a dated planning and coordination mandate focused on reducing entries into homelessness. It makes no appropriation, confines agencies to existing authority and resources, and does not itself deliver prevention assistance.",
+    "watch": "Council work plan and public process; baseline methodology; agency action plans; resource inventory; prevention metrics; recommended funding; implementation and evaluated reductions in entries into homelessness.",
+    "geography": "California · Bay Area",
+    "sourceClass": "Primary enacted legislation · planning mandate verified; funding, implementation and outcomes not established",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-30T08:14:00-07:00",
+    "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1924"
+  },
+  {
+    "id": "BE-2026-09-29-067",
+    "rank": 67,
+    "status": "NEW",
+    "title": "California sets recovery-housing conditions for state homelessness funding",
+    "summary": "AB 1556 makes Housing First-compliant recovery housing eligible for state homelessness funding when specified safeguards are met, including voluntary choice except for court orders, medication access, overdose response, relapse support and a written return-to-use policy.",
+    "whyItMatters": "The law clarifies an eligibility route within state-funded homelessness programs while preserving Housing First requirements and tenant protections. It does not appropriate funds, award a grant, create beds, authorize clinical treatment or establish program effectiveness.",
+    "watch": "Agency guidance and grant rules; applications and awards; provider compliance; placements, exits, evictions, overdose response, housing retention and independent evaluation.",
+    "geography": "California · Bay Area",
+    "sourceClass": "Primary enacted legislation · eligibility conditions verified; appropriations, awards, capacity and outcomes not established",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-30T08:14:00-07:00",
+    "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1556"
+  },
+  {
+    "id": "BE-2026-09-29-066",
+    "rank": 66,
+    "status": "NEW",
+    "title": "California creates Bay Area moderate-income rental tax-exemption pilot",
+    "summary": "AB 1294 creates a partial welfare-exemption pilot for qualifying newly constructed or commercially converted nonprofit rental housing in Alameda County, Sacramento County and San Francisco. Eligible projects must begin in 2027–2029 and preserve qualifying units for at least 55 years.",
+    "whyItMatters": "The law changes tax treatment for a limited class of projects and takes effect immediately as a tax levy. It does not approve a project, appropriate construction money, reimburse local revenue losses, establish unit production or show that the incentive changes feasibility.",
+    "watch": "Assessor guidance and claims; qualifying projects and units; foregone local revenue; rent and income compliance; use of tax savings; production, occupancy and evaluation against statutory indicators.",
+    "geography": "Alameda County · San Francisco · California",
+    "sourceClass": "Primary enacted legislation · tax eligibility verified; project uptake, fiscal effects, production and outcomes not established",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-30T08:14:00-07:00",
+    "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1294"
+  },
+  {
+    "id": "BE-2026-09-29-065",
+    "rank": 65,
+    "status": "NEW",
+    "title": "California changes Concord base-reuse review and surplus-land rules",
+    "summary": "Urgency statute SB 328 creates a Concord Naval Weapons Station surplus-land exemption subject to a disposition agreement reserving at least 25% of permitted residential units for lower-income households, and narrows later CEQA review for projects consistent with the adopted area plan.",
+    "whyItMatters": "The law alters the legal pathway for the long-planned Concord Community Reuse Project and requires annual housing-development reporting. It does not approve a disposition agreement or project, guarantee 10,000 homes, appropriate funds, begin construction or establish completion.",
+    "watch": "Disposition agreement; enforceable affordability terms; project consistency findings; litigation and the 270-day review target; infrastructure and financing; permits, starts, completions and occupied affordable units.",
+    "geography": "Concord · Contra Costa County",
+    "sourceClass": "Primary enacted urgency legislation · legal pathway verified; disposition, approvals, financing, construction and outcomes pending",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-30T08:14:00-07:00",
+    "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB328"
+  },
+  {
     "id": "BE-2026-09-29-064",
     "rank": 64,
     "status": "NEW",

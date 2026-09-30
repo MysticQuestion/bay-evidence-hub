@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-09",
-  "generated_through": "2026-09-29T23:36:00-07:00",
+  "generated_through": "2026-09-30T08:14:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,163 @@
   "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-CONCORD-2026-09-29-SB328-BASE-REUSE",
+        "headline": "California changes surplus-land and CEQA rules for the Concord Naval Weapons Station reuse project",
+        "date": "2026-09-29",
+        "geography": [
+          "Concord",
+          "Contra Costa County"
+        ],
+        "what_changed": "SB 328 creates a surplus-land exemption for the Concord Naval Weapons Station subject to a disposition and development agreement requiring at least 25% of permitted residential units to be restricted to lower-income households, treats specified prior environmental documents as satisfying CEQA for area-plan-consistent projects, and requires annual housing-development reporting.",
+        "authority": "SB 328, enacted September 29, 2026 as an urgency statute",
+        "operative_stage": "ENACTED_LEGAL_PATHWAY_NO_DISPOSITION_PROJECT_APPROVAL_OR_CONSTRUCTION",
+        "status": "VERIFIED",
+        "why_it_matters": "The law changes the legal pathway for a major Bay Area redevelopment while retaining affordability and reporting conditions. It does not execute a land disposition, guarantee the planned unit count, fund infrastructure, approve construction or produce housing.",
+        "unresolved": [
+          "Disposition and development agreement",
+          "Enforceable affordability terms",
+          "Project consistency findings",
+          "Litigation and 270-day review target",
+          "Infrastructure, financing and permits",
+          "Starts, completions and occupied affordable units"
+        ],
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB328",
+          "https://www.gov.ca.gov/2026/09/29/governor-newsom-signs-housing-legislation-cementing-californias-record-progress-to-reduce-unsheltered-homelessness-and-build-more-homes/"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "LAW-CA-SB328-2026"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-SB328-PATHWAY-NOT-PROJECT"
+          }
+        ]
+      },
+      {
+        "id": "DEV-CA-2026-09-29-AB1294-TAX-PILOT",
+        "headline": "California creates a limited moderate-income rental tax-exemption pilot in Alameda County and San Francisco",
+        "date": "2026-09-29",
+        "geography": [
+          "Alameda County",
+          "San Francisco",
+          "California"
+        ],
+        "what_changed": "AB 1294 expands the partial welfare exemption to qualifying low- and moderate-income units in nonprofit rental properties newly constructed or converted from commercial use in 2027–2029 in Alameda County, Sacramento County and San Francisco. Qualifying claims may run for 15 consecutive lien dates and require at least 55 years of affordability restrictions.",
+        "authority": "AB 1294, enacted September 29, 2026 as an immediate tax levy",
+        "operative_stage": "ENACTED_LIMITED_TAX_EXPENDITURE_NO_PROJECT_APPROVAL_OR_APPROPRIATION",
+        "status": "VERIFIED",
+        "why_it_matters": "The pilot changes project tax treatment in two Bay Area jurisdictions. It does not approve projects, provide construction appropriations, reimburse local revenue losses, produce units or demonstrate improved feasibility.",
+        "unresolved": [
+          "Assessor guidance and claims",
+          "Qualifying projects and units",
+          "Foregone local property-tax revenue",
+          "Rent and income compliance",
+          "Use of tax savings",
+          "Production, occupancy and statutory evaluation"
+        ],
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1294",
+          "https://www.gov.ca.gov/2026/09/29/governor-newsom-signs-housing-legislation-cementing-californias-record-progress-to-reduce-unsheltered-homelessness-and-build-more-homes/"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "LAW-CA-AB1294-2026"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-AB1294-PILOT-BOUNDARY"
+          }
+        ]
+      },
+      {
+        "id": "DEV-CA-2026-09-29-AB1556-RECOVERY-HOUSING",
+        "headline": "California establishes state-funding eligibility rules for recovery housing",
+        "date": "2026-09-29",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "what_changed": "AB 1556 expressly permits Housing First-compliant recovery housing to seek state homelessness funding when specified choice, medication-access, overdose-response, relapse-support, placement and return-to-use safeguards are met.",
+        "authority": "AB 1556, enacted September 29, 2026",
+        "operative_stage": "ENACTED_ELIGIBILITY_RULE_NO_APPROPRIATION_AWARD_OR_BEDS",
+        "status": "VERIFIED",
+        "why_it_matters": "The law clarifies how abstinence-emphasizing recovery housing can operate within state Housing First requirements. Eligibility is not an appropriation, award, provider approval, capacity increase or outcome.",
+        "unresolved": [
+          "Agency guidance and grant rules",
+          "Applications, awards and provider compliance",
+          "Placements and exits",
+          "Evictions and return-to-use responses",
+          "Overdose response and housing retention",
+          "Independent evaluation"
+        ],
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1556",
+          "https://www.gov.ca.gov/2026/09/29/governor-newsom-signs-housing-legislation-cementing-californias-record-progress-to-reduce-unsheltered-homelessness-and-build-more-homes/"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "LAW-CA-AB1556-2026"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CIHC"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-AB1556-ELIGIBILITY-NOT-FUNDING"
+          }
+        ]
+      },
+      {
+        "id": "DEV-CA-2026-09-29-AB1924-PREVENTION-STRATEGY",
+        "headline": "California requires a statewide homelessness-prevention strategy by July 2028",
+        "date": "2026-09-29",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "what_changed": "AB 1924 changed the California Interagency Council on Homelessness framework from broad prevention duties to a dated requirement to publish a statewide homelessness-prevention strategy by July 1, 2028, with agency action plans, a resource inventory, goals, metrics, model practices and, where feasible, a baseline estimate of first-time homelessness.",
+        "authority": "AB 1924, enacted September 29, 2026",
+        "operative_stage": "ENACTED_PLANNING_MANDATE_NO_APPROPRIATION_OR_IMPLEMENTATION",
+        "status": "VERIFIED",
+        "why_it_matters": "The statute creates a statewide prevention-planning and accountability deadline. It does not fund prevention services, expand agency authority or establish that entries into homelessness will decline.",
+        "unresolved": [
+          "Council work plan and public process",
+          "Baseline methodology and data availability",
+          "Agency action plans and resource inventory",
+          "Prevention goals and metrics",
+          "Future funding and implementation",
+          "Evaluated effect on entries into homelessness"
+        ],
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1924",
+          "https://www.gov.ca.gov/2026/09/29/governor-newsom-signs-housing-legislation-cementing-californias-record-progress-to-reduce-unsheltered-homelessness-and-build-more-homes/"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "LAW-CA-AB1924-2026"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CIHC"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-AB1924-PLAN-NOT-SERVICES"
+          }
+        ]
+      },
       {
         "id": "DEV-SF-2026-09-29-PUBLIC-PROPERTY-SCREENING",
         "headline": "San Francisco analyst identifies 147 public properties for further housing or joint-use review",
@@ -971,6 +1128,113 @@
       }
     ],
     "laws_policies_initiatives": [
+      {
+        "id": "LAW-CA-SB328-2026",
+        "name": "SB 328 — Concord Naval Weapons Station surplus-land and CEQA provisions",
+        "jurisdiction": "Concord; Contra Costa County; California",
+        "legal_status": "ENACTED_SEPTEMBER_29_2026_URGENCY_STATUTE",
+        "components": [
+          "Conditional exempt-surplus-land status",
+          "Disposition agreement with at least 25% lower-income units",
+          "Narrowed CEQA review for area-plan-consistent projects",
+          "Annual housing-development reporting",
+          "Targeted 270-day judicial-review rules"
+        ],
+        "authority_boundary": "Does not execute a disposition agreement, approve a project, guarantee planned units, appropriate funds, finance infrastructure, begin construction or establish completions.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB328"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "DEV-CONCORD-2026-09-29-SB328-BASE-REUSE"
+          }
+        ]
+      },
+      {
+        "id": "LAW-CA-AB1294-2026",
+        "name": "AB 1294 — Moderate-income rental welfare-exemption pilot",
+        "jurisdiction": "Alameda County; Sacramento County; City and County of San Francisco",
+        "legal_status": "ENACTED_SEPTEMBER_29_2026_IMMEDIATE_TAX_LEVY",
+        "components": [
+          "Partial exemption for qualifying low- and moderate-income units",
+          "Eligible construction or commercial conversion during 2027–2029",
+          "Minimum 55-year affordability restriction",
+          "15 consecutive lien dates",
+          "Use-of-tax-savings certification"
+        ],
+        "authority_boundary": "No appropriation or project approval; no state reimbursement for local property-tax revenue losses; uptake, fiscal effect, production and outcomes remain unknown.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1294"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "DEV-CA-2026-09-29-AB1294-TAX-PILOT"
+          }
+        ]
+      },
+      {
+        "id": "LAW-CA-AB1556-2026",
+        "name": "AB 1556 — Recovery housing: funding",
+        "jurisdiction": "California",
+        "legal_status": "ENACTED_SEPTEMBER_29_2026",
+        "components": [
+          "Housing First compliance",
+          "Resident choice except court-ordered placement",
+          "Medication access",
+          "Overdose prevention and reversal medication",
+          "Relapse support and written return-to-use policy"
+        ],
+        "authority_boundary": "Creates eligibility conditions only; no appropriation, grant award, provider approval, bed creation or effectiveness finding.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1556"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "DEV-CA-2026-09-29-AB1556-RECOVERY-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CIHC"
+          }
+        ]
+      },
+      {
+        "id": "LAW-CA-AB1924-2026",
+        "name": "AB 1924 — Statewide homelessness prevention strategy",
+        "jurisdiction": "California",
+        "legal_status": "ENACTED_SEPTEMBER_29_2026_STRATEGY_DUE_JULY_1_2028",
+        "components": [
+          "Public statewide prevention strategy",
+          "Agency prevention action plans within existing authority and resources",
+          "Resource inventory, goals and metrics",
+          "Evidence-based model practices and recommendations"
+        ],
+        "authority_boundary": "No appropriation; agency participation is limited to existing statutory authority, activities, data and subject-matter responsibilities; planning is not implementation or an outcome.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1924"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "DEV-CA-2026-09-29-AB1924-PREVENTION-STRATEGY"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-CIHC"
+          }
+        ]
+      },
       {
         "id": "POL-CA-AB1573-HOUSING-TARGET-POPULATION",
         "name": "AB 1573 housing-element target-population definition",
@@ -3050,6 +3314,70 @@
     ],
     "claims_verification": [
       {
+        "id": "CLM-CA-SB328-PATHWAY-NOT-PROJECT",
+        "claim": "SB 328 changes the Concord base-reuse legal pathway but does not itself approve, finance or construct the redevelopment.",
+        "assessment": "The enrolled urgency statute creates conditional surplus-land and CEQA provisions and reporting duties. It contains no appropriation, executed disposition agreement, permit, financing commitment or completed unit.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB328"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-CONCORD-2026-09-29-SB328-BASE-REUSE"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-AB1294-PILOT-BOUNDARY",
+        "claim": "AB 1294 creates a limited partial property-tax exemption for qualifying projects, not a housing-project approval or construction appropriation.",
+        "assessment": "The enrolled text limits eligible construction or conversion to 2027–2029 in three jurisdictions, provides 15 lien dates of exemption and states Appropriation: NO and no state reimbursement for local revenue losses.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1294"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-CA-2026-09-29-AB1294-TAX-PILOT"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-AB1556-ELIGIBILITY-NOT-FUNDING",
+        "claim": "AB 1556 establishes state-funding eligibility conditions for recovery housing but supplies no appropriation, award or beds.",
+        "assessment": "The enrolled text specifies program conditions and expressly reports Appropriation: NO. No award, provider, site or capacity is identified.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1556"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-CA-2026-09-29-AB1556-RECOVERY-HOUSING"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-AB1924-PLAN-NOT-SERVICES",
+        "claim": "AB 1924 requires a statewide homelessness-prevention strategy by July 1, 2028; it does not appropriate or deliver prevention services.",
+        "assessment": "The enrolled text verifies the dated strategy requirement, agency plans, resource inventory, goals, metrics and model practices. It states no appropriation and limits agencies to existing authority, activities, data and resources.",
+        "status": "VERIFIED",
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1924"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-CA-2026-09-29-AB1924-PREVENTION-STRATEGY"
+          }
+        ]
+      },
+      {
         "id": "CLM-SF-PUBLIC-PROPERTY-147-SCREENING-BOUNDARY",
         "claim": "The 147 properties are approved or available housing sites.",
         "assessment": "The BLA identified 147 properties that met preliminary screening criteria and warrant additional review. The report expressly says inclusion does not mean a property is surplus, available, legally permitted for housing, consistent with the General Plan, feasible, funded, recommended or approved for redevelopment.",
@@ -3614,6 +3942,30 @@
       }
     ],
     "organizations_agencies": [
+      {
+        "id": "ORG-CA-CIHC",
+        "name": "California Interagency Council on Homelessness",
+        "type": "State interagency council",
+        "geography": [
+          "California"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-09-30",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1924",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1556"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "LAW-CA-AB1924-2026"
+          },
+          {
+            "type": "associated_with",
+            "target": "LAW-CA-AB1556-2026"
+          }
+        ]
+      },
       {
         "id": "ORG-SF-BLA",
         "name": "San Francisco Budget and Legislative Analyst’s Office",
@@ -4842,8 +5194,8 @@
         "status": "ROLLING_PUBLIC_REGISTER",
         "public_url": "/week-in-evidence",
         "download_urls": [],
-        "completeness_note": "Public month-to-date evidence register updated through September 29, including the official San Francisco screening report on 147 public properties, chapter-law confirmation for the September 27 state housing-security package, San Francisco’s proposed Conard House supportive-housing amendment and Alameda’s proposed 2026–27 winter warming shelter agreement. It is not the final September digest and offers no partial-month download. Final publication awaits month close plus chart, table, source, bibliography, correction and editorial checks.",
-        "last_verified": "2026-09-29",
+        "completeness_note": "Rolling September package current through the morning of September 30. Finalization remains pending the close of the month, the September 30 federal CoC deadline, source-link, arithmetic, bibliography, corrections and downloadable-artifact quality gates.",
+        "last_verified": "2026-09-30",
         "source_urls": [],
         "relationships": [
           {
