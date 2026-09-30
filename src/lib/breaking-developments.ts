@@ -22,6 +22,20 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    "id": "BE-2026-09-29-064",
+    "rank": 64,
+    "status": "NEW",
+    "title": "San Francisco analyst screens 147 public properties for further housing or joint-use review",
+    "summary": "A Budget and Legislative Analyst review of property held by 28 City agencies, SFUSD and City College identified 147 properties across 15 departments that meet preliminary criteria. It also found no new sites entered the City's surplus-property process from FY 2017–18 through FY 2025–26.",
+    "whyItMatters": "The report creates a broader public inventory and recommends a continuing citywide review. It does not make any parcel surplus or available, approve housing, change zoning, supply funding, establish unit capacity or schedule construction.",
+    "watch": "Board hearing and policy action; assignment of a citywide property lead; staffing and consultant funding; agency participation; parcel-level legal, operational and financial review; site selections, approvals, funding, construction and housing outcomes.",
+    "geography": "San Francisco",
+    "sourceClass": "Primary legislative analyst report · screening findings verified; parcel availability, legal entitlement, feasibility, funding, approvals and outcomes not established",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-29T23:36:00-07:00",
+    "sourceUrl": "https://www.sf.gov/documents/63941/BLA.Underutilized_Property.092926.pdf"
+  },
+  {
     "id": "BE-2026-09-29-063",
     "rank": 63,
     "status": "WATCH",
