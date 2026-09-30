@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-09-29-sf-public-property-screening",
+    kind: "Research report",
+    publishedAt: "2026-09-29",
+    title: "San Francisco report screens 147 public properties for further review",
+    publisher: "San Francisco Budget and Legislative Analyst’s Office",
+    geography: "San Francisco",
+    summary:
+      "The preliminary inventory is broader than the City's unsuccessful surplus-property process. It is not a list of available or approved housing sites, and it supplies no parcel entitlements, project funding, unit commitments or construction schedule.",
+    url: "https://www.sf.gov/documents/63941/BLA.Underutilized_Property.092926.pdf",
+    fallbackImage: "records",
+  },
+  {
     id: "home-2026-09-29-sf-conard-amendment",
     kind: "Legal development",
     publishedAt: "2026-09-29",
