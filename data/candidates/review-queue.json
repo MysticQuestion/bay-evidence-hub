@@ -1,7 +1,381 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-09-23T12:55:15.265Z",
+  "updatedAt": "2026-10-01T18:34:11.813Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-6e55210ddaf3c397",
+      "dedupeKey": "doi:10.5206/ijoh.2026.2.24204",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Understanding Decision Making by People Experiencing Homelessness About Accessing Accident and Emergency (A&amp;E) Departments",
+      "authors": [
+        "Twinkle Choksi",
+        "Anna Tickle",
+        "Laura Hancox"
+      ],
+      "publisher": "University of Western Ontario, Western Libraries",
+      "doi": "10.5206/ijoh.2026.2.24204",
+      "canonicalUrl": "https://doi.org/10.5206/ijoh.2026.2.24204",
+      "publicationDate": "2026-09-30",
+      "retrievalDate": "2026-10-01T18:34:11.813Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b823851ba895d24c",
+      "dedupeKey": "doi:10.3390/s26196207",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Multi-Scale Landslide Displacement Prediction and Multi-Level Early Warning for the Three Gorges Reservoir Area Using Multi-Source Sensing and Gated-Attention Multimodal Fusion",
+      "authors": [
+        "Liangwu Xu",
+        "Xiangjin Ran",
+        "Lili Yao",
+        "Zhaoji Lin"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/s26196207",
+      "canonicalUrl": "https://doi.org/10.3390/s26196207",
+      "publicationDate": "2026-09-30",
+      "retrievalDate": "2026-10-01T18:34:11.813Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "displacement"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-75ddaf574ebf8dff",
+      "dedupeKey": "doi:10.1080/10530789.2026.2735558",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Navigating the struggles: the challenges and well-being of homeless individuals in Kuala Lumpur, Malaysia",
+      "authors": [
+        "Syazwani Drani",
+        "Noralina Omar",
+        "Intan Hashimah Hashim",
+        "Mohd Alif Jasni"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2735558",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2735558",
+      "publicationDate": "2026-10-01",
+      "retrievalDate": "2026-10-01T18:34:11.813Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-dc7fda68d1d8e3e1",
+      "dedupeKey": "doi:10.64628/aa.nthdsncng",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Five reasons why Victoria’s new proactive homelessness plan is worth trying",
+      "authors": [
+        "Cameron Parsell"
+      ],
+      "publisher": "The Conversation Media Group Ltd",
+      "doi": "10.64628/aa.nthdsncng",
+      "canonicalUrl": "https://doi.org/10.64628/aa.nthdsncng",
+      "publicationDate": "2026-09-29",
+      "retrievalDate": "2026-10-01T18:34:11.813Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-26fda9075319cd58",
+      "dedupeKey": "doi:10.1080/10511482.2026.2699938",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Did Housing Vouchers Buffer the Impact of the COVID-19 Pandemic on Hypertension?",
+      "authors": [
+        "Sandra J. Newman",
+        "Tama Leventhal",
+        "C. Scott Holupka"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10511482.2026.2699938",
+      "canonicalUrl": "https://doi.org/10.1080/10511482.2026.2699938",
+      "publicationDate": "2026-10-01",
+      "retrievalDate": "2026-10-01T18:34:11.813Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d4deea5fb57ec392",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMitgFBVV95cUxPRlRtRGRiN2ZxMmZ1NXpYdnQ5Q0stT3QyMnhSUzVnYWZ1NWQwZGVuaVZZNEVIb3VuTzcwOGhhS0JiQWVySElOdkpnSThyeTNwd2NZUmFYTjlDNGJKUGEtSHkwTmVMaXB2NDFnb2g3NVJaNFVVNC00TXlqVENNaGxiRnZrM21qck50SjJjUV91dmpFcS04SVBsblFibVVLTlR2WXdKZ3ZwOV9QYW1YLWNqaTY5UGlodw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Santa Clara County housing shelter displacement",
+      "title": "California Adopts Comprehensive Strategy to Prevent Homelessness Before It Starts - Van Nuys News Press",
+      "authors": [],
+      "publisher": "Van Nuys News Press",
+      "publisherUrl": "https://www.vannuysnewspress.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRlRtRGRiN2ZxMmZ1NXpYdnQ5Q0stT3QyMnhSUzVnYWZ1NWQwZGVuaVZZNEVIb3VuTzcwOGhhS0JiQWVySElOdkpnSThyeTNwd2NZUmFYTjlDNGJKUGEtSHkwTmVMaXB2NDFnb2g3NVJaNFVVNC00TXlqVENNaGxiRnZrM21qck50SjJjUV91dmpFcS04SVBsblFibVVLTlR2WXdKZ3ZwOV9QYW1YLWNqaTY5UGlodw?oc=5",
+      "publicationDate": "2026-09-29T23:18:18.000Z",
+      "retrievalDate": "2026-10-01T18:34:11.813Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-357aa8a058aece1c",
+      "dedupeKey": "doi:10.1016/s2468-2667(26)00160-x",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Heat-health interventions for people experiencing homelessness",
+      "authors": [
+        "Alexander Moses",
+        "Sidney Siyuan Guo",
+        "Lisa Wood",
+        "Ollie Jay",
+        "Timothy English"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/s2468-2667(26)00160-x",
+      "canonicalUrl": "https://doi.org/10.1016/s2468-2667(26)00160-x",
+      "publicationDate": "2026-10",
+      "retrievalDate": "2026-10-01T18:34:11.813Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4f402d8c2c951d6a",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSy1WcHJZTjVVUDRIUWEtV0wxVlQ1bXRWbThQRE45ZVZNNEJLUHdyWnYwSW9LZ0VoQl9YenRHQm01LVN1VlJRbU0zQ2xRbmpQZDg1aEZWcDF5ZzYzbGhBMVNvZlNON3JOTTJBWVdMWjVhOEw4QTNWZHRoX21UNE5fVjgyMlk1MWUzRjVrZ1JORWxNX1ZUV0NBTThuNUNuMDBqZV9MbU9rNllpb3lDMTI1YWRpc29yWWY1WkdxNUI5bE50M1dKbnFQVVFubWU2QTllOS1ZZnR5dExRaldxbV9Xd0VEVlFsUUlyaHJyVkpuTkXSAfYBQVVfeXFMTUMtRmYtMDdROHlvcHIxdnNvVl81T1JzcU9vMlpIcjZIdnBoSVhxU0xyVjB1X2gtY2JnOHhwQndJNTRlaUFRNGpTdmpHT1QxNnFnd3lYalU3SXdsMFFSeXhGWHgzWXF2REtBUjFoakYtYWN2Qk0ySnZKRkN5Y1dsc29POGNCZWtBUWFSbnRMMC1SVHQwZllueVE2MVpTMW4wVXo0YldsbnJtd2h4clctNDFHdjQzb3FYb0UwQ2F2S200Q2hHb3JDdGxaMWpMSU1zc2xXcE0td3U1YWprWEpvakQ4TjFLRVVYRjQwRUVEWHZueU1JWGhn?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "RAND: California Pilot Keeps Aging, Formerly Homeless Veterans Housed and Out of Crisis - The Manila Times",
+      "authors": [],
+      "publisher": "The Manila Times",
+      "publisherUrl": "https://www.manilatimes.net",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSy1WcHJZTjVVUDRIUWEtV0wxVlQ1bXRWbThQRE45ZVZNNEJLUHdyWnYwSW9LZ0VoQl9YenRHQm01LVN1VlJRbU0zQ2xRbmpQZDg1aEZWcDF5ZzYzbGhBMVNvZlNON3JOTTJBWVdMWjVhOEw4QTNWZHRoX21UNE5fVjgyMlk1MWUzRjVrZ1JORWxNX1ZUV0NBTThuNUNuMDBqZV9MbU9rNllpb3lDMTI1YWRpc29yWWY1WkdxNUI5bE50M1dKbnFQVVFubWU2QTllOS1ZZnR5dExRaldxbV9Xd0VEVlFsUUlyaHJyVkpuTkXSAfYBQVVfeXFMTUMtRmYtMDdROHlvcHIxdnNvVl81T1JzcU9vMlpIcjZIdnBoSVhxU0xyVjB1X2gtY2JnOHhwQndJNTRlaUFRNGpTdmpHT1QxNnFnd3lYalU3SXdsMFFSeXhGWHgzWXF2REtBUjFoakYtYWN2Qk0ySnZKRkN5Y1dsc29POGNCZWtBUWFSbnRMMC1SVHQwZllueVE2MVpTMW4wVXo0YldsbnJtd2h4clctNDFHdjQzb3FYb0UwQ2F2S200Q2hHb3JDdGxaMWpMSU1zc2xXcE0td3U1YWprWEpvakQ4TjFLRVVYRjQwRUVEWHZueU1JWGhn?oc=5",
+      "publicationDate": "2026-10-01T15:12:25.000Z",
+      "retrievalDate": "2026-10-01T18:34:11.813Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-32a31362ae4de3e7",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVkdHME9Ndng0NHJPai1lQVY1ekV5YjNsSnFrRFJDT2FZQ19FWnVZZTVLdFZSZW5IVEtUSUdXTllYS01fQnpEYVYza0oyNkxPWEdBM1M0ZF94ckVOQ19PMnNCUTAxUWdyR3NvVDlraWotTk96ak5tOU45NHhkRnlLTjQ4RllTR012Sm5PbkJWT1RyTzZaemF5OTRESDQ4RHY5OFRaYzRoLXdzaXo4djRWTE9MeHBTekNzREQ4?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Trump’s shift from 'Housing First' is causing upheaval for homelessness programs and many they serve - ABC7 San Francisco",
+      "authors": [],
+      "publisher": "ABC7 San Francisco",
+      "publisherUrl": "https://abc7news.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVkdHME9Ndng0NHJPai1lQVY1ekV5YjNsSnFrRFJDT2FZQ19FWnVZZTVLdFZSZW5IVEtUSUdXTllYS01fQnpEYVYza0oyNkxPWEdBM1M0ZF94ckVOQ19PMnNCUTAxUWdyR3NvVDlraWotTk96ak5tOU45NHhkRnlLTjQ4RllTR012Sm5PbkJWT1RyTzZaemF5OTRESDQ4RHY5OFRaYzRoLXdzaXo4djRWTE9MeHBTekNzREQ4?oc=5",
+      "publicationDate": "2026-09-30T14:17:21.000Z",
+      "retrievalDate": "2026-10-01T18:34:11.813Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6eac43b1f6eca87a",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMigwFBVV95cUxOTWpCcjloS0stMUQzZWItcGo3N0k0WWRpcHc4OXFFczZqTUp3T1BpSkZPdFBJQk1ld0FYNXluZ0VsWXBEWFpUcWRSWE1VbUpycXdGTmlLUzlJOVphcnRyODZEWWZHWWpJeEVkdktOZVA4RFZsakI1V2NsWXBjcmpMOW14Zw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Gary McCoy is done with half-measures on homelessness - sf.gazetteer.co",
+      "authors": [],
+      "publisher": "sf.gazetteer.co",
+      "publisherUrl": "https://sf.gazetteer.co",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTWpCcjloS0stMUQzZWItcGo3N0k0WWRpcHc4OXFFczZqTUp3T1BpSkZPdFBJQk1ld0FYNXluZ0VsWXBEWFpUcWRSWE1VbUpycXdGTmlLUzlJOVphcnRyODZEWWZHWWpJeEVkdktOZVA4RFZsakI1V2NsWXBjcmpMOW14Zw?oc=5",
+      "publicationDate": "2026-09-29T22:23:00.000Z",
+      "retrievalDate": "2026-10-01T18:34:11.813Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-1449f685f5b67748",
       "dedupeKey": "doi:10.1186/s12913-026-15574-z",
