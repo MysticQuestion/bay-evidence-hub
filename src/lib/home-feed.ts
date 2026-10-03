@@ -22,6 +22,30 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-10-01-homerise-wind-down",
+    kind: "News",
+    publishedAt: "2026-10-01",
+    title: "HomeRise plans wind-down across 17 San Francisco supportive-housing properties",
+    publisher: "San Francisco Chronicle · HomeRise · City of San Francisco",
+    geography: "San Francisco",
+    summary:
+      "The provider says dissolution will take one to two years while the city transitions properties and contracts building by building. The plan affects a portfolio serving roughly 1,500 residents; replacement operators, executed transfers and resident outcomes are not yet established.",
+    url: "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
+    fallbackImage: "housing",
+  },
+  {
+    id: "home-2026-10-01-vssr-rand-evaluation",
+    kind: "Research report",
+    publishedAt: "2026-10-01",
+    title: "Evaluation reports high housing retention in California veteran-support pilot",
+    publisher: "RAND · Swords to Plowshares",
+    geography: "California · San Francisco Bay Area",
+    summary:
+      "The three-year evaluation followed 560 veterans at 13 permanent-supportive-housing sites and reported 20 negative exits. Pre/post changes in emergency visits and other measures are promising but, without a randomized or matched comparison group, do not by themselves establish that the pilot caused the changes.",
+    url: "https://www.swords-to-plowshares.org/pilot",
+    fallbackImage: "records",
+  },
+  {
     id: "home-2026-09-29-california-housing-package",
     kind: "Legal development",
     publishedAt: "2026-09-29",

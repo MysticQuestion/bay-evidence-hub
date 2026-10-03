@@ -25,6 +25,49 @@ export type NewsArchiveItem = {
  * signal, not an endorsement of the underlying reporting.
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
+  // ---------- OCTOBER 2026 ----------
+  {
+    id: "NA-2026-10-03-078",
+    publishedAt: "2026-10-03",
+    title: "S.F. nonprofit HomeRise ignored conflict of interest as it issued hundreds of thousands in payments",
+    publisher: "San Francisco Chronicle · UC Berkeley Investigative Reporting Program",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Supportive housing · Nonprofit oversight · Procurement · Public funding",
+    articleType: "reporting",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/homerise-housing-nonprofit-san-francisco-22455081.php",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Investigative reporting based on contracts, invoices, communications, court records and interviews. Allegations about individual conduct remain attributed; the operationally verified update is the provider's wind-down and the city's transition role.",
+  },
+  {
+    id: "NA-2026-10-01-077",
+    publishedAt: "2026-10-01",
+    title: "Troubled S.F. housing nonprofit is shutting down amid investigation into deaths, financial dysfunction",
+    publisher: "San Francisco Chronicle · UC Berkeley Investigative Reporting Program",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Permanent supportive housing · Provider transition · Nonprofit oversight",
+    articleType: "reporting",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "The reported board decision and city transition statement advance the July four-contract nonrenewal to an organization-wide wind-down. The one-to-two-year schedule is a plan, not a completed dissolution or proof of uninterrupted services.",
+  },
+  {
+    id: "NA-2026-10-01-076",
+    publishedAt: "2026-10-01",
+    title: "Beyond a Room and a Key: final evaluation of the Veterans Support to Self-Reliance Pilot",
+    publisher: "RAND · Swords to Plowshares",
+    geography: "California · San Francisco Bay Area",
+    county: "Regional",
+    topic: "Veteran homelessness · Permanent supportive housing · Aging · Program evaluation",
+    articleType: "analysis",
+    sourceUrl: "https://www.swords-to-plowshares.org/pilot",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "The final evaluation followed 560 enrolled veterans from June 2023 through May 2026. Reported before-and-after changes are not a randomized or matched causal estimate; the housing-exit denominator, study period and cost comparison are preserved.",
+  },
   // ---------- SEPTEMBER 2026 ----------
   {
     id: "NA-2026-09-29-075",

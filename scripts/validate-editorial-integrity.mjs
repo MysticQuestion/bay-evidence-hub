@@ -3,7 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const ledgerPath = path.join(root, "data/editorial-intelligence/2026-09.json");
+const ledgerDirectory = path.join(root, "data/editorial-intelligence");
 const expectedCollections = [
   "developments",
   "laws_policies_initiatives",
@@ -33,16 +33,31 @@ async function filesUnder(directory) {
 
 const failures = [];
 const fail = (message) => failures.push(message);
-const ledger = JSON.parse(await readFile(ledgerPath, "utf8"));
+const ledgerFiles = (await readdir(ledgerDirectory))
+  .filter((name) => /^\d{4}-\d{2}\.json$/.test(name))
+  .sort();
+const ledgers = await Promise.all(
+  ledgerFiles.map(async (name) => ({
+    name,
+    data: JSON.parse(await readFile(path.join(ledgerDirectory, name), "utf8")),
+  })),
+);
 
-for (const collection of expectedCollections) {
-  if (!Array.isArray(ledger.records?.[collection])) {
-    fail(`Missing editorial-intelligence collection: ${collection}`);
+for (const { name, data } of ledgers) {
+  for (const collection of expectedCollections) {
+    if (!Array.isArray(data.records?.[collection])) {
+      fail(`${name} is missing editorial-intelligence collection: ${collection}`);
+    }
   }
 }
 
-const records = expectedCollections.flatMap((collection) =>
-  (ledger.records?.[collection] ?? []).map((record) => ({ ...record, collection })),
+const relationshipVocabulary = new Set(
+  ledgers.flatMap(({ data }) => data.relationship_vocabulary ?? []),
+);
+const records = ledgers.flatMap(({ name, data }) =>
+  expectedCollections.flatMap((collection) =>
+    (data.records?.[collection] ?? []).map((record) => ({ ...record, collection, ledger: name })),
+  ),
 );
 const ids = new Set();
 for (const record of records) {
@@ -59,7 +74,7 @@ for (const record of records) {
 
 for (const record of records) {
   for (const relationship of record.relationships ?? []) {
-    if (!ledger.relationship_vocabulary.includes(relationship.type)) {
+    if (!relationshipVocabulary.has(relationship.type)) {
       fail(`${record.id} uses unknown relationship type: ${relationship.type}`);
     }
     if (!ids.has(relationship.target)) {
@@ -81,7 +96,7 @@ for (const file of routeFiles) {
   }
 }
 
-const registeredPhotos = ledger.records?.photo_media_assets ?? [];
+const registeredPhotos = records.filter((record) => record.collection === "photo_media_assets");
 for (const photo of registeredPhotos) {
   const uses = photoUses.get(photo.asset_key) ?? [];
   if (photo.publication_state === "held") {

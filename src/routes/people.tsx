@@ -19,6 +19,72 @@ export const Route = createFileRoute("/people")({
 
 const JOURNALISTS = [
   {
+    id: "JRN-MATTHEW-MITCHELL",
+    name: "Matthew Mitchell",
+    outlet: "San Francisco Chronicle · UC Berkeley Investigative Reporting Program",
+    role: "Investigative journalist",
+    geographies: ["San Francisco", "Bay Area"],
+    topics: ["Supportive housing", "Nonprofit oversight", "Public spending"],
+    profile: "https://www.sfchronicle.com/author/matthew-mitchell/",
+    lastVerified: "October 3, 2026",
+    articles: [
+      {
+        title: "Troubled S.F. housing nonprofit is shutting down amid investigation into deaths, financial dysfunction",
+        date: "2026-10-01",
+        url: "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
+      },
+      {
+        title: "S.F. nonprofit HomeRise ignored conflict of interest as it issued hundreds of thousands in payments",
+        date: "2026-10-03",
+        url: "https://www.sfchronicle.com/bayarea/article/homerise-housing-nonprofit-san-francisco-22455081.php",
+      },
+    ],
+  },
+  {
+    id: "JRN-MICHAEL-BARBA",
+    name: "Michael Barba",
+    outlet: "San Francisco Chronicle",
+    role: "Accountability and public safety reporter",
+    geographies: ["San Francisco", "Bay Area"],
+    topics: ["Government accountability", "Supportive housing", "Public spending"],
+    profile: "https://www.sfchronicle.com/author/michael-barba/",
+    lastVerified: "October 3, 2026",
+    articles: [
+      {
+        title: "Troubled S.F. housing nonprofit is shutting down amid investigation into deaths, financial dysfunction",
+        date: "2026-10-01",
+        url: "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
+      },
+      {
+        title: "S.F. nonprofit HomeRise ignored conflict of interest as it issued hundreds of thousands in payments",
+        date: "2026-10-03",
+        url: "https://www.sfchronicle.com/bayarea/article/homerise-housing-nonprofit-san-francisco-22455081.php",
+      },
+    ],
+  },
+  {
+    id: "JRN-SUSIE-NEILSON",
+    name: "Susie Neilson",
+    outlet: "San Francisco Chronicle",
+    role: "Investigative reporter",
+    geographies: ["San Francisco", "Bay Area"],
+    topics: ["Investigations", "Supportive housing", "Public accountability"],
+    profile: "https://www.sfchronicle.com/author/susie-neilson/",
+    lastVerified: "October 3, 2026",
+    articles: [
+      {
+        title: "Troubled S.F. housing nonprofit is shutting down amid investigation into deaths, financial dysfunction",
+        date: "2026-10-01",
+        url: "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
+      },
+      {
+        title: "S.F. nonprofit HomeRise ignored conflict of interest as it issued hundreds of thousands in payments",
+        date: "2026-10-03",
+        url: "https://www.sfchronicle.com/bayarea/article/homerise-housing-nonprofit-san-francisco-22455081.php",
+      },
+    ],
+  },
+  {
     id: "JRN-ALYCE-MCFADDEN",
     name: "Alyce McFadden",
     outlet: "San Francisco Chronicle",
