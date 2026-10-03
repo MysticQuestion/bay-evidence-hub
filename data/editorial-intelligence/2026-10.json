@@ -1,0 +1,429 @@
+{
+  "schema_version": "1.0",
+  "coverage_period": "2026-10",
+  "generated_through": "2026-10-03T08:41:00-07:00",
+  "geography_order": [
+    "Bay Area",
+    "California",
+    "United States"
+  ],
+  "verification_vocabulary": [
+    "VERIFIED",
+    "DOCUMENTED_CLAIM",
+    "PARTIALLY_VERIFIED",
+    "DISPUTED",
+    "UNVERIFIED",
+    "OUTDATED",
+    "SUPERSEDED"
+  ],
+  "relationship_vocabulary": [
+    "responds_to",
+    "implements",
+    "funds",
+    "litigates",
+    "evaluates",
+    "supersedes",
+    "contradicts",
+    "corroborates",
+    "follows_from",
+    "associated_with",
+    "affects"
+  ],
+  "publication_note": "Rolling October public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval.",
+  "records": {
+    "developments": [
+      {
+        "id": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN",
+        "headline": "HomeRise announces an orderly wind-down across its San Francisco supportive-housing portfolio",
+        "date": "2026-10-01",
+        "geography": [
+          "San Francisco"
+        ],
+        "what_changed": "The documented state moved from the city's nonrenewal of four supportive-services contracts to a board-approved organization-wide wind-down expected to take one to two years, with city agencies planning building-by-building transfers of properties and remaining contracts.",
+        "authority": "HomeRise board statement and joint City transition statement reported October 1, 2026; prior 2024 City Controller audit and July 2026 contract nonrenewals provide documentary context.",
+        "operative_stage": "WIND_DOWN_ANNOUNCED_TRANSFERS_AND_REPLACEMENT_CONTRACTS_PENDING",
+        "status": "PARTIALLY_VERIFIED",
+        "why_it_matters": "The transition concerns a 17-property supportive-housing portfolio serving roughly 1,500 residents. Continuity of tenancy, services, staffing, subsidy and ownership must be tracked separately from the provider's dissolution.",
+        "unresolved": [
+          "Written wind-down plan",
+          "Resident notice and participation",
+          "Replacement-provider solicitations and executed contracts",
+          "Property and subsidy transfers",
+          "Staffing continuity",
+          "Housing retention, displacement and incident outcomes"
+        ],
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
+          "https://www.sf.gov/sites/default/files/2024-06/CON-FY23-24-HomeRise-Audit-Report.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "BE-2026-07-22-030"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-SF-HOMERISE-WIND-DOWN-STAGE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-HOMERISE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-HSH"
+          }
+        ]
+      }
+    ],
+    "laws_policies_initiatives": [],
+    "funding_contracts": [],
+    "litigation_judicial": [],
+    "research_literature": [
+      {
+        "id": "RES-CA-2026-VSSR-FINAL-EVALUATION",
+        "title": "Beyond a Room and a Key: Veterans Support to Self-Reliance Pilot final evaluation",
+        "publication_date": "2026-10-01",
+        "provenance": "RAND final impact evaluation commissioned for the California Department of Veterans Affairs pilot; full report link and institutional findings page reviewed, with claims bounded as nonexperimental unless the report establishes otherwise.",
+        "design": "Longitudinal program evaluation following enrolled participants from June 2023 through May 2026; reported pre/post changes and descriptive housing exits; no randomized or matched comparison identified in the public materials reviewed.",
+        "sample": "560 enrolled veterans at 13 project-based permanent-supportive-housing sites; 411 completed at least one full year.",
+        "geography": [
+          "California",
+          "San Francisco Bay Area"
+        ],
+        "study_period": "June 2023 through May 2026",
+        "evidence_stage": "Final report released; public methods and findings appraised",
+        "status": "PARTIALLY_VERIFIED",
+        "findings_boundary": "Twenty of 560 participants had a negative housing exit (3.6%). Reported falls, emergency visits and other measures declined over time. The housing-exit count is descriptive; without a counterfactual, the before-and-after changes do not by themselves establish that the enhanced-service model caused the changes.",
+        "limitations": [
+          "Nonrandomized program evaluation",
+          "No matched comparison group identified in reviewed public materials",
+          "Self-reported and administrative measures may have different denominators and follow-up periods",
+          "Attrition and exposure duration require table-level review",
+          "Cost comparison to residential alternatives is not a cost-offset or net-savings estimate"
+        ],
+        "funding_and_conflicts": "Pilot funded by California through CalVet; Swords to Plowshares designed the service model and publicized the results; RAND served as independent evaluator. Detailed conflict and analytic-independence statements require confirmation from the full report.",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://www.swords-to-plowshares.org/pilot",
+          "https://cdn.prod.website-files.com/5ddda3d6ad8b1116afd16ce7/6abd3f389daf37db24253fcc_RAND_RRA4660-1.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "evaluates",
+            "target": "PROG-CA-VSSR-PILOT"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-VSSR-HOUSING-RETENTION"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-RAND"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SWORDS-TO-PLOWSHARES"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CALVET"
+          }
+        ]
+      }
+    ],
+    "data_releases_metrics": [],
+    "programs_interventions": [
+      {
+        "id": "PROG-CA-VSSR-PILOT",
+        "name": "Veterans Support to Self-Reliance Pilot",
+        "geography": [
+          "California",
+          "San Francisco Bay Area"
+        ],
+        "population": "Aging and high-acuity formerly homeless veterans living in project-based permanent supportive housing",
+        "implementation_status": "Three-year pilot services were evaluated through May 2026 at 13 sites; California has funded one additional year, while the implementing organization states that current pilot funding ends in February 2028.",
+        "outcome_boundary": "Descriptive housing retention is strong. Reported pre/post health and service-use changes are not treated as causal without a counterfactual.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://www.swords-to-plowshares.org/pilot"
+        ],
+        "relationships": [
+          {
+            "type": "evaluates",
+            "target": "RES-CA-2026-VSSR-FINAL-EVALUATION"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CALVET"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SWORDS-TO-PLOWSHARES"
+          }
+        ]
+      }
+    ],
+    "claims_verification": [
+      {
+        "id": "CLM-SF-HOMERISE-WIND-DOWN-STAGE",
+        "claim": "HomeRise has announced an organization-wide wind-down, but replacement operators, property transfers and resident outcomes remain pending.",
+        "assessment": "The board decision and City transition role are documented through attributed statements and corroborating reporting. No executed portfolio-wide transfer or outcome record was available.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-VSSR-HOUSING-RETENTION",
+        "claim": "The VSSR final evaluation recorded 20 negative housing exits among 560 enrolled veterans over the three-year evaluation period.",
+        "assessment": "The denominator and count are reported consistently on the institutional findings page and release. This descriptive result does not by itself establish comparative effectiveness or causation.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://www.swords-to-plowshares.org/pilot",
+          "https://cdn.prod.website-files.com/5ddda3d6ad8b1116afd16ce7/6abd3f389daf37db24253fcc_RAND_RRA4660-1.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "RES-CA-2026-VSSR-FINAL-EVALUATION"
+          }
+        ]
+      }
+    ],
+    "organizations_agencies": [
+      {
+        "id": "ORG-SF-HOMERISE",
+        "name": "HomeRise",
+        "type": "Nonprofit supportive-housing owner and operator",
+        "geography": [
+          "San Francisco"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://homerisesf.org/",
+          "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+          }
+        ]
+      },
+      {
+        "id": "ORG-SF-HSH",
+        "name": "San Francisco Department of Homelessness and Supportive Housing",
+        "type": "City department",
+        "geography": [
+          "San Francisco"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://hsh.sfgov.org/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+          }
+        ]
+      },
+      {
+        "id": "ORG-RAND",
+        "name": "RAND",
+        "type": "Nonprofit research organization",
+        "geography": [
+          "United States"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://www.rand.org/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "RES-CA-2026-VSSR-FINAL-EVALUATION"
+          }
+        ]
+      },
+      {
+        "id": "ORG-SWORDS-TO-PLOWSHARES",
+        "name": "Swords to Plowshares",
+        "type": "Veteran services and advocacy nonprofit",
+        "geography": [
+          "San Francisco Bay Area",
+          "California"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://www.swords-to-plowshares.org/pilot"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "PROG-CA-VSSR-PILOT"
+          }
+        ]
+      },
+      {
+        "id": "ORG-CALVET",
+        "name": "California Department of Veterans Affairs",
+        "type": "State agency",
+        "geography": [
+          "California"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://www.calvet.ca.gov/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "PROG-CA-VSSR-PILOT"
+          }
+        ]
+      }
+    ],
+    "journalists_contributors": [
+      {
+        "id": "JRN-MATTHEW-MITCHELL",
+        "name": "Matthew Mitchell",
+        "outlet": "San Francisco Chronicle · UC Berkeley Investigative Reporting Program",
+        "public_role": "Investigative journalist",
+        "geography": [
+          "San Francisco",
+          "Bay Area"
+        ],
+        "topics": [
+          "Supportive housing",
+          "Nonprofit oversight",
+          "Public spending"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Troubled S.F. housing nonprofit is shutting down amid investigation into deaths, financial dysfunction",
+            "publication_date": "2026-10-01",
+            "url": "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+              }
+            ]
+          }
+        ],
+        "public_profile_url": "https://www.sfchronicle.com/author/matthew-mitchell/",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://www.sfchronicle.com/author/matthew-mitchell/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+          }
+        ]
+      },
+      {
+        "id": "JRN-MICHAEL-BARBA",
+        "name": "Michael Barba",
+        "outlet": "San Francisco Chronicle",
+        "public_role": "Accountability and public safety reporter",
+        "geography": [
+          "San Francisco",
+          "Bay Area"
+        ],
+        "topics": [
+          "Government accountability",
+          "Supportive housing",
+          "Public spending"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Troubled S.F. housing nonprofit is shutting down amid investigation into deaths, financial dysfunction",
+            "publication_date": "2026-10-01",
+            "url": "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+              }
+            ]
+          }
+        ],
+        "public_profile_url": "https://www.sfchronicle.com/author/michael-barba/",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://www.sfchronicle.com/author/michael-barba/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+          }
+        ]
+      },
+      {
+        "id": "JRN-SUSIE-NEILSON",
+        "name": "Susie Neilson",
+        "outlet": "San Francisco Chronicle",
+        "public_role": "Investigative reporter",
+        "geography": [
+          "San Francisco",
+          "Bay Area"
+        ],
+        "topics": [
+          "Investigations",
+          "Supportive housing",
+          "Public accountability"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Troubled S.F. housing nonprofit is shutting down amid investigation into deaths, financial dysfunction",
+            "publication_date": "2026-10-01",
+            "url": "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+              }
+            ]
+          }
+        ],
+        "public_profile_url": "https://www.sfchronicle.com/author/susie-neilson/",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-03",
+        "source_urls": [
+          "https://www.sfchronicle.com/author/susie-neilson/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+          }
+        ]
+      }
+    ],
+    "photo_media_assets": [],
+    "monthly_digests": [],
+    "corrections_supersessions": []
+  }
+}
