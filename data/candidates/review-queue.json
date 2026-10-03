@@ -1,7 +1,84 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-02T18:02:03.348Z",
+  "updatedAt": "2026-10-03T16:43:17.756Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-7a363024a74467a1",
+      "dedupeKey": "doi:10.1186/s12889-026-29493-5",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Community-based interventions for managing frailty among people experiencing homelessness: a systematic review",
+      "authors": [
+        "Natasha Palipane",
+        "Evelyn Callahan",
+        "Briony Hudson",
+        "Caroline Shulman",
+        "Rafi Rogans-Watson",
+        "Jo Dawes",
+        "Megan Armstrong",
+        "Julie Broderick",
+        "Kate Walters",
+        "Cini Bhanu"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12889-026-29493-5",
+      "canonicalUrl": "https://doi.org/10.1186/s12889-026-29493-5",
+      "publicationDate": "2026-10-02",
+      "retrievalDate": "2026-10-03T16:43:17.756Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-916305a9903bf1c6",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi7gFBVV95cUxOM3dIM1lJSm1aZFg4d012N3lTWllUTzBBb09HemRyZGhPdlNTMVN4V2ZUTk54OVJzVGZjZEV1ekV0ZkhyMExucWlRQzU5TVVnOXpuM2lBY2RhMjliV2kwZDJiS0VFalNibWQyNkotbF9KUzQ1MllfNUZCZVB1Y01wVFlqYVptUU9SVjF0SG1tMFV2MDhKdk1tVUQtN3Rrb2E5TnR4R2FBZVdCanF0R2o4c1dOUGpxYVN2b0x6ZnJ4SjJfN2cwVlh6LUowVTBRRTEtTlVvamFiYWN3cXUxR3RESnhnRkEwVkdaUWJ0czBn?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "RAND: California Pilot Keeps Aging, Formerly Homeless Veterans Housed and Out of Crisis - GlobeNewswire",
+      "authors": [],
+      "publisher": "GlobeNewswire",
+      "publisherUrl": "https://www.globenewswire.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOM3dIM1lJSm1aZFg4d012N3lTWllUTzBBb09HemRyZGhPdlNTMVN4V2ZUTk54OVJzVGZjZEV1ekV0ZkhyMExucWlRQzU5TVVnOXpuM2lBY2RhMjliV2kwZDJiS0VFalNibWQyNkotbF9KUzQ1MllfNUZCZVB1Y01wVFlqYVptUU9SVjF0SG1tMFV2MDhKdk1tVUQtN3Rrb2E5TnR4R2FBZVdCanF0R2o4c1dOUGpxYVN2b0x6ZnJ4SjJfN2cwVlh6LUowVTBRRTEtTlVvamFiYWN3cXUxR3RESnhnRkEwVkdaUWJ0czBn?oc=5",
+      "publicationDate": "2026-10-01T15:00:00.000Z",
+      "retrievalDate": "2026-10-03T16:43:17.756Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-235c8698c5eff47a",
       "dedupeKey": "doi:10.1016/j.measurement.2026.123387",
