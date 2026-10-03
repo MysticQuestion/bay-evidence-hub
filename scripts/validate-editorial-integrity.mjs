@@ -34,7 +34,7 @@ async function filesUnder(directory) {
 const failures = [];
 const fail = (message) => failures.push(message);
 const ledgerFiles = (await readdir(ledgerDirectory))
-  .filter((name) => /^\\d{4}-\\d{2}\\.json$/.test(name))
+  .filter((name) => /^\d{4}-\d{2}\.json$/.test(name))
   .sort();
 const ledgers = await Promise.all(
   ledgerFiles.map(async (name) => ({
