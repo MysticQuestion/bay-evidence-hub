@@ -1,7 +1,46 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-03T16:43:17.756Z",
+  "updatedAt": "2026-10-04T17:01:52.199Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-7b1d7c89f8ab0a1b",
+      "dedupeKey": "doi:10.66563/tk839255",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "&lt;b&gt;Financing Constraints and Delivery Performance of Affordable Housing Projects in Kenya: Evidence from Public–Private Partnerships&lt;/b&gt;",
+      "authors": [
+        "Justin GACHIGO"
+      ],
+      "publisher": "The University of Nairobi",
+      "doi": "10.66563/tk839255",
+      "canonicalUrl": "https://doi.org/10.66563/tk839255",
+      "publicationDate": "2026-10-02",
+      "retrievalDate": "2026-10-04T17:01:52.199Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-7a363024a74467a1",
       "dedupeKey": "doi:10.1186/s12889-026-29493-5",
