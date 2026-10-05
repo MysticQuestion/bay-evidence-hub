@@ -27,6 +27,34 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
   {
+    id: "NA-2026-10-03-081",
+    publishedAt: "2026-10-03",
+    title: "Tiny homes donated to homeless mothers demolished in Oakland encampment sweep",
+    publisher: "San Francisco Chronicle",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Encampment abatement · Property loss · Shelter alternatives · Displacement",
+    articleType: "reporting",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/tiny-home-homeless-sweep-oakland-22449977.php",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Relevant as documented implementation of Oakland's encampment-abatement policy and its effects on resident property. Treat reported circumstances and individual accounts as attributed reporting; demolition of the two donated structures is not evidence of a housing exit or durable resolution.",
+  },
+  {
+    id: "NA-2026-10-02-080",
+    publishedAt: "2026-10-02",
+    title: "Civic Center Apartments Homekey conversion reaches completion in Richmond",
+    publisher: "City of Richmond",
+    geography: "Richmond · Contra Costa County",
+    county: "Contra Costa",
+    topic: "Homekey · Permanent supportive housing · Motel conversion · Housing capacity",
+    articleType: "analysis",
+    sourceUrl: "https://www.ci.richmond.ca.us/4501/Civic-Center-Apartments-Homekey-Project",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Primary city project record reached through the RSS intake. Construction and certificate of occupancy are complete for 48 resident studios plus one manager unit; first resident move-ins were anticipated in October. Completed units are verified capacity, not yet verified occupancy, placement, retention, or long-term outcomes.",
+  },
+  {
     id: "NA-2026-10-03-078",
     publishedAt: "2026-10-03",
     title: "S.F. nonprofit HomeRise ignored conflict of interest as it issued hundreds of thousands in payments",
@@ -69,6 +97,34 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
       "The final evaluation followed 560 enrolled veterans from June 2023 through May 2026. Reported before-and-after changes are not a randomized or matched causal estimate; the housing-exit denominator, study period and cost comparison are preserved.",
   },
   // ---------- SEPTEMBER 2026 ----------
+  {
+    id: "NA-2026-09-23-079",
+    publishedAt: "2026-09-23",
+    title: "Infant and Toddler Homelessness Across 50 States",
+    publisher: "SchoolHouse Connection · Poverty Solutions at the University of Michigan",
+    geography: "California · national comparison",
+    county: "California",
+    topic: "Family homelessness · Infants and toddlers · Early childhood · Administrative data",
+    articleType: "analysis",
+    sourceUrl: "https://schoolhouseconnection.org/article/infant-and-toddler-homelessness",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Underlying research source for RSS coverage reporting California's estimated infant-and-toddler homelessness. The estimate is modeled from school identification data rather than a direct census of children ages zero to three; use for scale and data-gap analysis, not as a PIT-comparable count.",
+  },
+  {
+    id: "NA-2026-09-21-082",
+    publishedAt: "2026-09-21",
+    title: "Oakland's homelessness crisis raises questions about crime, enforcement and housing policy",
+    publisher: "ABC7 San Francisco",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Encampment policy · Enforcement · Public safety · Housing alternatives",
+    articleType: "reporting",
+    sourceUrl: "https://abc7news.com/post/oaklands-homelessness-crisis-raises-questions-crime-enforcement-housing-policy/19847364/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "Archived as policy-context reporting, not as proof that homelessness causes crime or that enforcement produces housing outcomes. Statements about migration, criminal activity, policy effectiveness, and causation remain attributed to the officials and sources quoted.",
+  },
   {
     id: "NA-2026-09-29-075",
     publishedAt: "2026-09-29",
