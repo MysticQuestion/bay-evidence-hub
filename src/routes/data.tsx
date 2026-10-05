@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { PageHeader } from "@/components/editorial";
+import { DataFigure, PageHeader } from "@/components/editorial";
+import { PIT_LOCAL_2026, REGIONAL_2026_SYNTHESIS } from "@/lib/data/pit-local-2026";
 
 export const Route = createFileRoute("/data")({
   head: () => ({
@@ -45,6 +46,9 @@ const PRODUCTS = [
 ] as const;
 
 function DataPage() {
+  const pitRows = PIT_LOCAL_2026.filter((row) => typeof row.total === "number");
+  const maxPit = Math.max(...pitRows.map((row) => row.total ?? 0), 1);
+
   return (
     <>
       <PageHeader
@@ -64,6 +68,43 @@ function DataPage() {
             program outcomes answer different questions. Bay Evidence keeps those distinctions
             visible.
           </div>
+        </section>
+
+        <section className="mb-10">
+          <DataFigure
+            title="Local 2026 Point-in-Time totals, where a county released one"
+            geography="Bay Area counties"
+            period="January 2026 counts, as synthesized July 24, 2026"
+            unit="People counted · local estimate, not a census"
+            verified="2026-07-24"
+            source="Regional synthesis of county releases. These figures are not the standardized HUD CoC series."
+            caveat="Methods differ by county. San Francisco changed enumeration timing and is not shown as a standalone bar because the current local source note does not carry one. The six-county regional figure should not be added to the bars below."
+          >
+            <div
+              className="pit-bars"
+              role="img"
+              aria-label="Bar comparison of released 2026 local Point-in-Time totals for Alameda, Contra Costa, San Mateo, Sonoma, and Napa."
+            >
+              {pitRows.map((note) => (
+                <div key={note.slug} className="pit-bar">
+                  <span>{note.county}</span>
+                  <i style={{ width: Math.max(4, ((note.total ?? 0) / maxPit) * 100) + "%" }} />
+                  <strong>{(note.total ?? 0).toLocaleString("en-US")}</strong>
+                </div>
+              ))}
+            </div>
+            <p className="mt-4 font-mono text-[10px] uppercase tracking-[.08em] text-muted-foreground">
+              Six-county synthesis: about {REGIONAL_2026_SYNTHESIS.totalApprox.toLocaleString("en-US")} · prior synthesis about {REGIONAL_2026_SYNTHESIS.priorApprox.toLocaleString("en-US")} · not comparable bar-for-bar with the county rows
+            </p>
+            <a
+              href={REGIONAL_2026_SYNTHESIS.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-block text-xs font-semibold text-brick hover:underline"
+            >
+              Open regional source synthesis ↗
+            </a>
+          </DataFigure>
         </section>
 
         <div className="grid gap-px border border-border bg-border md:grid-cols-2">
