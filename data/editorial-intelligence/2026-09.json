@@ -29,7 +29,7 @@
     "associated_with",
     "affects"
   ],
-  "publication_note": "Rolling public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval. The final digest is issued only after source, arithmetic, chart, bibliography, correction, and editorial checks.",
+  "publication_note": "Final September 2026 Monthly Evidence Digest, published October 5, 2026 as version 1.0 after source, legal-stage, monetary-stage, bibliography, correction, artifact and editorial checks. Inclusion is not a finding of causation.",
   "records": {
     "developments": [
       {
@@ -53,7 +53,7 @@
           "Infrastructure, financing and permits",
           "Starts, completions and occupied affordable units"
         ],
-        "last_verified": "2026-09-30",
+        "last_verified": "2026-10-05",
         "source_urls": [
           "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB328",
           "https://www.gov.ca.gov/2026/09/29/governor-newsom-signs-housing-legislation-cementing-californias-record-progress-to-reduce-unsheltered-homelessness-and-build-more-homes/"
@@ -5191,10 +5191,10 @@
       {
         "id": "DIGEST-2026-09",
         "period": "2026-09",
-        "status": "ROLLING_PUBLIC_REGISTER",
+        "status": "FINAL_PUBLISHED",
         "public_url": "/week-in-evidence",
-        "download_urls": [],
-        "completeness_note": "Rolling September package current through the morning of September 30. Finalization remains pending the close of the month, the September 30 federal CoC deadline, source-link, arithmetic, bibliography, corrections and downloadable-artifact quality gates.",
+        "download_urls": ["/documents/Bay_Evidence_Monthly_Digest_September_2026.pdf"],
+        "completeness_note": "Final issue verified through September 30 and published October 5, 2026. No chart was included because the verified records mix noncomparable units, stages and geographies.",
         "last_verified": "2026-09-30",
         "source_urls": [],
         "relationships": [
