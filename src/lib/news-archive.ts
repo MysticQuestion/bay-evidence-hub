@@ -98,6 +98,34 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   },
   // ---------- SEPTEMBER 2026 ----------
   {
+    id: "NA-2026-09-27-083",
+    publishedAt: "2026-09-27",
+    title: "Richmond opens tiny home village for unhoused young adults",
+    publisher: "CBS San Francisco",
+    geography: "Richmond · Contra Costa County",
+    county: "Contra Costa",
+    topic: "Youth homelessness · Interim housing · Tiny homes · Workforce support",
+    articleType: "reporting",
+    sourceUrl: "https://www.cbsnews.com/sanfrancisco/news/richmond-opens-tiny-home-village-for-unhoused-young-adults/",
+    intakeSource: "IFTTT · Google News RSS",
+    editorNote:
+      "The village adds 12 units for young adults ages 18–24 and plans stays of up to two years. Opening and physical capacity are documented; first move-ins, utilization, exits to permanent housing, employment outcomes, and housing retention remain to be measured.",
+  },
+  {
+    id: "NA-2026-09-15-084",
+    publishedAt: "2026-09-15",
+    title: "Employment and Earnings Before, During, and After Experiencing Homelessness",
+    publisher: "California Policy Lab · University of California",
+    geography: "Los Angeles County · California comparison",
+    county: "California",
+    topic: "Employment · Earnings · HMIS · Workforce · Housing stability",
+    articleType: "analysis",
+    sourceUrl: "https://capolicylab.org/employment-and-earnings-before-during-and-after-experiencing-homelessness/",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Descriptive linked-data study of Los Angeles County homeless-services participants using HMIS and California UI wage records. It is useful as California comparative evidence for workforce design, but the authors explicitly caution that the analysis does not identify causal effects of homelessness, service enrollment, or particular programs.",
+  },
+  {
     id: "NA-2026-09-23-079",
     publishedAt: "2026-09-23",
     title: "Infant and Toddler Homelessness Across 50 States",
