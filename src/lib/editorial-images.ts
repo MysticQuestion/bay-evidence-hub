@@ -17,14 +17,15 @@ const photographerLicense = "Used with permission";
 
 export const EDITORIAL_IMAGES = {
   region: {
-    src: supplied("san-francisco-sunset-panorama.jpg"),
-    alt: "San Francisco skyline and Bay Bridge beneath an expansive orange and violet sunset",
-    caption: "Regional systems connect neighborhoods, cities, public institutions, and infrastructure across the Bay.",
-    credit: photographerCredit,
-    license: photographerLicense,
-    position: "center 44%",
-    width: 1228,
-    height: 1536,
+    src: "https://images.unsplash.com/photo-1736063209917-e782a65a0786?auto=format&fit=crop&fm=jpg&q=85&w=3000",
+    alt: "Golden Gate Bridge spanning San Francisco Bay beneath a dramatic sunset sky",
+    caption: "Regional systems cross jurisdictions, water, infrastructure, budgets, and public agencies throughout the Bay Area.",
+    credit: "Naveen Ketterer / Unsplash",
+    sourceUrl: "https://unsplash.com/photos/a-view-of-the-golden-gate-bridge-at-sunset-QbBquvqjZgc",
+    license: "Unsplash License",
+    position: "center 54%",
+    width: 3000,
+    height: 2000,
   },
   bay: {
     src: supplied("bay-bridge-solar-alignment.jpg"),
