@@ -4913,7 +4913,7 @@
         "path": "https://images.unsplash.com/photo-1736063209917-e782a65a0786?auto=format&fit=crop&fm=jpg&q=85&w=3000",
         "dimensions": "3000x2000",
         "credit": "Naveen Ketterer / Unsplash",
-        "current_use": "src/routes/index.tsx",
+        "current_use": "src/routes/counties.tsx",
         "duplicate_use_flag": false,
         "status": "VERIFIED",
         "last_verified": "2026-10-05",
@@ -4931,12 +4931,12 @@
         "allowed_crops": [
           "center"
         ],
-        "current_route": "src/routes/index.tsx",
+        "current_route": "src/routes/counties.tsx",
         "first_publication": null,
         "publication_state": "published",
         "subject": "Golden Gate Bridge at sunset",
         "location": "San Francisco, California",
-        "editorial_relevance": "Establishes the regional jurisdiction after the lead story using a higher-resolution licensed image. Not a substitute for a document, count, contract, or outcome measure.",
+        "editorial_relevance": "Establishes the regional jurisdiction on the Places page using a high-resolution licensed image. Not a substitute for a document, count, contract, or outcome measure.",
         "alt": "Golden Gate Bridge spanning San Francisco Bay beneath a dramatic sunset sky",
         "caption": "Regional systems cross jurisdictions, water, infrastructure, budgets, and public agencies throughout the Bay Area."
       },
