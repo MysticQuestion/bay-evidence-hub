@@ -19,7 +19,32 @@ export const Route = createFileRoute("/changes")({
   component: ChangesPage,
 });
 
-export const CHANGES = [
+type ChangeEntry = {
+  date: string;
+  subject: string;
+  previous: string;
+  next: string;
+  evidence: string;
+  significance: "CRITICAL" | "HIGH";
+  note: string;
+  sourceUrl?: string;
+};
+
+export const CHANGES: readonly ChangeEntry[] = [
+  {
+    date: "2026-09-10",
+    subject: "Oakland homelessness-services qualification pool",
+    previous:
+      "Providers needed a current City qualification before they could be considered for later homelessness-service contracts.",
+    next:
+      "Oakland opened a 2026–28 request for qualifications covering nine service categories.",
+    evidence: "City of Oakland RFQ notice",
+    significance: "HIGH",
+    note:
+      "Qualification establishes eligibility for possible later contracting. It is not a contract award, an expenditure, service delivery, or evidence of outcomes.",
+    sourceUrl:
+      "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+  },
   {
     date: "2026",
     subject: "San Francisco PIT count cycle",
@@ -74,7 +99,7 @@ export const CHANGES = [
     significance: "CRITICAL",
     note: "Appropriation, expenditure, activity, and durable outcome must remain distinct accountability stages.",
   },
-] as const;
+];
 
 function ChangesPage() {
   return (
@@ -104,7 +129,19 @@ function ChangesPage() {
                   <td className="py-5 pr-4 font-serif text-lg leading-snug">{change.subject}<p className="mt-2 font-sans text-xs leading-relaxed text-muted-foreground">{change.note}</p></td>
                   <td className="py-5 pr-4 text-foreground/80">{change.previous}</td>
                   <td className="py-5 pr-4 text-foreground/80">{change.next}</td>
-                  <td className="py-5 pr-4 text-muted-foreground">{change.evidence}</td>
+                  <td className="py-5 pr-4 text-muted-foreground">
+                    <div>{change.evidence}</div>
+                    {change.sourceUrl ? (
+                      <a
+                        href={change.sourceUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-2 inline-block font-semibold text-brick hover:underline"
+                      >
+                        Open source ↗
+                      </a>
+                    ) : null}
+                  </td>
                   <td className="py-5 font-mono text-[10px] text-brick">{change.significance}</td>
                 </tr>
               ))}
