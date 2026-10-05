@@ -4,6 +4,15 @@ import { PageHeader } from "@/components/editorial";
 
 const EDITORIAL_EMAIL = "editor@bayevidence.com";
 
+const PUBLICATION_DESKS = [
+  ["Investigations", "/reports", "Long-form original work"],
+  ["Evidence", "/library", "Research, audits, records, and literature"],
+  ["Data", "/data", "Counts, comparisons, trends, and data quality"],
+  ["Public systems", "/follow-the-money", "Funding, contracts, implementation, and outcomes"],
+  ["Places", "/counties", "County and city evidence rooms"],
+  ["Help", "/get-help", "Practical resources and public-service information"],
+] as const;
+
 export const Route = createFileRoute("/about-contact")({
   head: () => ({
     meta: [
@@ -52,6 +61,24 @@ function AboutContactPage() {
               as a government agency, nonprofit corporation, tax-exempt charity, or other legal
               entity it has not yet become.
             </p>
+          </div>
+        </section>
+
+        <section className="border-y border-border py-8">
+          <div className="small-caps text-xs text-brick">Publication desks</div>
+          <h2 className="mt-3 font-serif text-3xl">How the public record is organized</h2>
+          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+            Bay Evidence separates investigations, source material, data, fiscal accountability,
+            place-based research, and practical resources so readers can move from a claim to the
+            evidence most appropriate to testing it.
+          </p>
+          <div className="mt-6 grid gap-px border border-border bg-border md:grid-cols-2">
+            {PUBLICATION_DESKS.map(([name, to, note]) => (
+              <Link key={name} to={to} className="bg-background p-5 hover:bg-muted/30">
+                <span className="block text-xs text-muted-foreground">{note}</span>
+                <strong className="mt-1 block font-serif text-xl">{name}</strong>
+              </Link>
+            ))}
           </div>
         </section>
 
