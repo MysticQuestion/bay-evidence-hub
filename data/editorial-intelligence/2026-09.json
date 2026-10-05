@@ -4910,33 +4910,35 @@
       {
         "id": "PHOTO-REGION",
         "asset_key": "region",
-        "path": "public/images/bay-evidence/san-francisco-sunset-panorama.jpg",
-        "dimensions": "1228x1536",
-        "credit": "Stu Berman / @stuinsf",
+        "path": "https://images.unsplash.com/photo-1736063209917-e782a65a0786?auto=format&fit=crop&fm=jpg&q=85&w=3000",
+        "dimensions": "3000x2000",
+        "credit": "Naveen Ketterer / Unsplash",
         "current_use": "src/routes/index.tsx",
         "duplicate_use_flag": false,
         "status": "VERIFIED",
-        "last_verified": "2026-09-13",
-        "source_urls": [],
+        "last_verified": "2026-10-05",
+        "source_urls": [
+          "https://unsplash.com/photos/a-view-of-the-golden-gate-bridge-at-sunset-QbBquvqjZgc"
+        ],
         "relationships": [],
-        "license": "Used with permission",
+        "license": "Unsplash License",
         "asset_id": "PHOTO-REGION",
         "date_taken": null,
-        "photographer": "Stu Berman",
-        "photographer_credit": "Stu Berman / @stuinsf",
-        "rights_basis": "Used with permission",
-        "source_url": null,
+        "photographer": "Naveen Ketterer",
+        "photographer_credit": "Naveen Ketterer / Unsplash",
+        "rights_basis": "Unsplash License",
+        "source_url": "https://unsplash.com/photos/a-view-of-the-golden-gate-bridge-at-sunset-QbBquvqjZgc",
         "allowed_crops": [
           "center"
         ],
         "current_route": "src/routes/index.tsx",
         "first_publication": null,
         "publication_state": "published",
-        "subject": "San Francisco skyline and Bay Bridge at sunset",
+        "subject": "Golden Gate Bridge at sunset",
         "location": "San Francisco, California",
-        "editorial_relevance": "Establishes the regional jurisdiction after the lead story. Not a substitute for a document or count.",
-        "alt": "San Francisco skyline and Bay Bridge beneath an expansive orange and violet sunset",
-        "caption": "Regional systems connect neighborhoods, cities, public institutions, and infrastructure across the Bay."
+        "editorial_relevance": "Establishes the regional jurisdiction after the lead story using a higher-resolution licensed image. Not a substitute for a document, count, contract, or outcome measure.",
+        "alt": "Golden Gate Bridge spanning San Francisco Bay beneath a dramatic sunset sky",
+        "caption": "Regional systems cross jurisdictions, water, infrastructure, budgets, and public agencies throughout the Bay Area."
       },
       {
         "id": "PHOTO-BAY",
@@ -5193,7 +5195,9 @@
         "period": "2026-09",
         "status": "FINAL_PUBLISHED",
         "public_url": "/week-in-evidence",
-        "download_urls": ["/documents/Bay_Evidence_Monthly_Digest_September_2026.pdf"],
+        "download_urls": [
+          "/documents/Bay_Evidence_Monthly_Digest_September_2026.pdf"
+        ],
         "completeness_note": "Final issue verified through September 30 and published October 5, 2026. No chart was included because the verified records mix noncomparable units, stages and geographies.",
         "last_verified": "2026-09-30",
         "source_urls": [],
