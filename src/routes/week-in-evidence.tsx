@@ -9,7 +9,7 @@ export const Route = createFileRoute("/week-in-evidence")({
       {
         name: "description",
         content:
-          "Bay Evidence's rolling, source-linked register for the September 2026 Monthly Evidence Digest.",
+          "Bay Evidence's final, source-linked September 2026 Monthly Evidence Digest.",
       },
     ],
     links: [{ rel: "canonical", href: "/week-in-evidence" }],
@@ -338,9 +338,9 @@ function MonthlyEvidenceDigestPage() {
   return (
     <>
       <PageHeader
-        eyebrow="September 2026 · Month-to-date register"
+        eyebrow="September 2026 · Final issue · Version 1.0"
         title="Monthly Evidence Digest"
-        lede="The public evidence register behind Bay Evidence's monthly digest. Each entry states what changed, what the source establishes, and what remains unproven. This is a rolling register through September 29, not the final September issue."
+        lede="The final September 2026 evidence digest. Each entry states what changed, what the source establishes, and what remains unproven. Verified through September 30 and published October 5, 2026."
       />
       <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
         <section aria-labelledby="development-register">
@@ -403,16 +403,16 @@ function MonthlyEvidenceDigestPage() {
         <section aria-labelledby="method">
           <div className="border-b-2 border-[var(--stone-ink)] pb-3">
             <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Method and publication status</div>
-            <h2 id="method" className="mt-2 font-serif text-4xl">How the final issue will differ</h2>
+            <h2 id="method" className="mt-2 font-serif text-4xl">Publication status and method</h2>
           </div>
           <div className="mt-5 max-w-4xl space-y-4 text-sm leading-relaxed text-foreground/85">
             <p>
-              The month-to-date register is updated as primary records are verified. The final September digest will be issued only after the month closes and its chronology, monetary stages, legal status, source ledger, bibliography, corrections, arithmetic, chart units, labels, and denominators have been checked.
+              This final September issue preserves chronology, monetary stages, legal status, source links, bibliography, corrections and evidence limits. No chart is included because the verified records mix dollars, legal authorities, proposed capacity, research samples and different geographies that cannot be defensibly combined.
             </p>
             <p>
-              No September download is offered yet because a partial month should not be represented as a completed monthly publication. Prior and final issues will remain available from this permanent page.
+              The downloadable version carries publication date and version metadata and uses the approved Bay Evidence mark as a subtle watermark. Later corrections and supersessions remain attached to the public record.
             </p>
-            <div className="flex flex-wrap gap-x-6 gap-y-3 pt-2 font-semibold">
+            <div className="flex flex-wrap gap-x-6 gap-y-3 pt-2 font-semibold">\n              <a href="/documents/Bay_Evidence_Monthly_Digest_September_2026.pdf" className="text-brick hover:underline">Download September digest (PDF) →</a>
               <Link to="/news" className="text-brick hover:underline">Browse the news archive →</Link>
               <Link to="/library" className="text-brick hover:underline">Inspect the evidence library →</Link>
               <Link to="/corrections" className="text-brick hover:underline">Review corrections and advisories →</Link>
