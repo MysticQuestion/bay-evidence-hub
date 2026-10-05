@@ -19,7 +19,7 @@ Evidence first. Atmosphere second. A photograph is published only when the page 
 
 | Stable ID          | Registry key   | File                                | State     | Current public use                                       |
 | ------------------ | -------------- | ----------------------------------- | --------- | -------------------------------------------------------- |
-| PHOTO-REGION       | `region`       | Unsplash · `QbBquvqjZgc`             | Published | `src/routes/index.tsx`                                   |
+| PHOTO-REGION       | `region`       | Unsplash · `QbBquvqjZgc`             | Published | `src/routes/counties.tsx`                                |
 | PHOTO-HOUSING      | `housing`      | `san-francisco-fog-skyline.jpg`     | Published | `src/routes/reports.2026-pit-demographic-divergence.tsx` |
 | PHOTO-BAY          | `bay`          | `bay-bridge-solar-alignment.jpg`    | Held      | none                                                     |
 | PHOTO-CITY         | `city`         | `san-francisco-crimson-skyline.jpg` | Held      | none                                                     |
