@@ -2,7 +2,7 @@
 
 Updated September 26, 2026.
 
-The machine-readable registry is maintained in `data/editorial-intelligence/2026-09.json`. Current public editorial photography in this registry is by **Stu Berman / @stuinsf** and is used with permission. The production build runs `scripts/validate-editorial-integrity.mjs` and fails when a registered editorial photograph is rendered on more than one route, or when a photograph marked `held` is rendered at all.
+The machine-readable registry is maintained in `data/editorial-intelligence/2026-09.json`. Public editorial photography is individually credited and licensed in the registry. The homepage regional image is by **Naveen Ketterer / Unsplash** under the Unsplash License; the remaining supplied photography is by **Stu Berman / @stuinsf** and is used with permission. The production build runs `scripts/validate-editorial-integrity.mjs` and fails when a registered editorial photograph is rendered on more than one route, or when a photograph marked `held` is rendered at all.
 
 ## Current brand assets
 
@@ -19,7 +19,7 @@ Evidence first. Atmosphere second. A photograph is published only when the page 
 
 | Stable ID          | Registry key   | File                                | State     | Current public use                                       |
 | ------------------ | -------------- | ----------------------------------- | --------- | -------------------------------------------------------- |
-| PHOTO-REGION       | `region`       | `san-francisco-sunset-panorama.jpg` | Published | `src/routes/index.tsx`                                   |
+| PHOTO-REGION       | `region`       | Unsplash · `QbBquvqjZgc`             | Published | `src/routes/index.tsx`                                   |
 | PHOTO-HOUSING      | `housing`      | `san-francisco-fog-skyline.jpg`     | Published | `src/routes/reports.2026-pit-demographic-divergence.tsx` |
 | PHOTO-BAY          | `bay`          | `bay-bridge-solar-alignment.jpg`    | Held      | none                                                     |
 | PHOTO-CITY         | `city`         | `san-francisco-crimson-skyline.jpg` | Held      | none                                                     |
