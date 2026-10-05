@@ -22,6 +22,24 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-10-02-070",
+    rank: 70,
+    status: "IMPLEMENTATION",
+    title: "Richmond completes 48-unit Homekey supportive-housing conversion",
+    summary:
+      "Richmond reports that Civic Center Apartments, a former Motel 6 converted through Homekey, reached construction completion and received its certificate of occupancy on September 30. The project contains 48 permanent-supportive-housing studios for extremely low-income adults experiencing chronic homelessness plus one manager unit, with first resident move-ins anticipated in October.",
+    whyItMatters:
+      "This advances the project from financed construction to verified housing capacity. The roughly $25.8 million project combines $14.5 million in state Homekey funding, $1 million in Contra Costa County CDBG funding, and $10.3 million from Richmond. Completion is not yet evidence that all units are occupied, that referrals have converted to placements, or that residents remain housed.",
+    watch:
+      "First move-ins; occupancy and vacancy; Coordinated Entry referrals; supportive-service staffing and utilization; operating costs; housing retention; exits; returns to homelessness; and whether the project remains fully occupied over time.",
+    geography: "Richmond · Contra Costa County",
+    sourceClass:
+      "Primary City of Richmond project record · construction completion and certificate of occupancy verified; occupancy, placement, retention, and outcomes pending",
+    publishedAt: "2026-10-02",
+    updatedAt: "2026-10-05T15:03:00-07:00",
+    sourceUrl: "https://www.ci.richmond.ca.us/4501/Civic-Center-Apartments-Homekey-Project",
+  },
+  {
     id: "BE-2026-10-01-069",
     rank: 69,
     status: "IMPLEMENTATION",
