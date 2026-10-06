@@ -1,7 +1,240 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-04T17:01:52.199Z",
+  "updatedAt": "2026-10-06T18:36:39.043Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-850ed03aa1c55678",
+      "dedupeKey": "doi:10.1080/19491247.2026.2737422",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "‘You’re going to either lose your place, or you’re gonna have all of your power cut’: examining the intersections of energy precarity and homelessness in Bridgewater, Nova Scotia",
+      "authors": [
+        "Laurianne Debanné",
+        "Hannah Brais",
+        "Asia Benford",
+        "Mylène Riva"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/19491247.2026.2737422",
+      "canonicalUrl": "https://doi.org/10.1080/19491247.2026.2737422",
+      "publicationDate": "2026-10-06",
+      "retrievalDate": "2026-10-06T18:36:39.043Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1e9d1154f359e7c9",
+      "dedupeKey": "doi:10.1080/0376835x.2026.2737295",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Proposed practice guidelines for improving the quality of life of South African older adults experiencing homelessness in supportive housing",
+      "authors": [
+        "Merriam Mgwedli",
+        "Stephan Geyer"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/0376835x.2026.2737295",
+      "canonicalUrl": "https://doi.org/10.1080/0376835x.2026.2737295",
+      "publicationDate": "2026-10-05",
+      "retrievalDate": "2026-10-06T18:36:39.043Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-59860c16a23b0e07",
+      "dedupeKey": "doi:10.5206/ijoh.2026.2.24101",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Poor Nurturing Care as a Risk Factor for Homelessness: Evidence from the National Longitudinal Study of Adolescent to Adult Health",
+      "authors": [
+        "Diana Margot Rosenthal",
+        "Sarah Godoy",
+        "Kate Guastaferro"
+      ],
+      "publisher": "University of Western Ontario, Western Libraries",
+      "doi": "10.5206/ijoh.2026.2.24101",
+      "canonicalUrl": "https://doi.org/10.5206/ijoh.2026.2.24101",
+      "publicationDate": "2026-10-05",
+      "retrievalDate": "2026-10-06T18:36:39.043Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-371cf9dda3bf1943",
+      "dedupeKey": "doi:10.5206/ijoh.2026.2.24609",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "A Cross-Sectoral Case Management Intervention for People Experiencing Homelessness Facing Complex Barriers: A Qualitative Study",
+      "authors": [
+        "Emma E.M. Spence",
+        "Eshleen K. Grewal",
+        "Katrina Milaney",
+        "Karen L. Tang"
+      ],
+      "publisher": "University of Western Ontario, Western Libraries",
+      "doi": "10.5206/ijoh.2026.2.24609",
+      "canonicalUrl": "https://doi.org/10.5206/ijoh.2026.2.24609",
+      "publicationDate": "2026-10-05",
+      "retrievalDate": "2026-10-06T18:36:39.043Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-24553830e032bb3d",
+      "dedupeKey": "doi:10.1007/s12170-026-00794-z",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Cardiovascular Disease Risk Factors and Outcomes of Individuals Experiencing Homelessness and Serious Mental Illness: A Narrative Review",
+      "authors": [
+        "Nicky Akbarian",
+        "Donna Pettey",
+        "Maryann Roebuck"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s12170-026-00794-z",
+      "canonicalUrl": "https://doi.org/10.1007/s12170-026-00794-z",
+      "publicationDate": "2026-10-03",
+      "retrievalDate": "2026-10-06T18:36:39.043Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-0a411077d8a5ece9",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMixgFBVV95cUxQbzh6MzBFeFQ5Z2I1VGJDUlI4NFA1bW94VzFianlnMEdMb1A1UDFVWVNfM0lNeFd5T19xZExidnV0TktWRHAtWUFobjRiSGppTlNBejUzWHZaRWVHTkFxX2N4aHhYc2FnaW5PU0tqVTZIc2FYaExHeVVuXzM5TU1RZkxRMDhHMHo3OW03c1g1WmxpYVBBaVd1N19WdzlHMHB3YlVHb1d5ZE90aVBxNzNESm5ZbnFyUjdZYXdqdXo2M2lyTElhaGc?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Former Richmond Motel 6 reopens as supportive housing apartments - Richmond Standard",
+      "authors": [],
+      "publisher": "Richmond Standard",
+      "publisherUrl": "https://richmondstandard.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbzh6MzBFeFQ5Z2I1VGJDUlI4NFA1bW94VzFianlnMEdMb1A1UDFVWVNfM0lNeFd5T19xZExidnV0TktWRHAtWUFobjRiSGppTlNBejUzWHZaRWVHTkFxX2N4aHhYc2FnaW5PU0tqVTZIc2FYaExHeVVuXzM5TU1RZkxRMDhHMHo3OW03c1g1WmxpYVBBaVd1N19WdzlHMHB3YlVHb1d5ZE90aVBxNzNESm5ZbnFyUjdZYXdqdXo2M2lyTElhaGc?oc=5",
+      "publicationDate": "2026-10-05T21:39:25.000Z",
+      "retrievalDate": "2026-10-06T18:36:39.043Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-7b1d7c89f8ab0a1b",
       "dedupeKey": "doi:10.66563/tk839255",
