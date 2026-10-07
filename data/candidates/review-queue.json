@@ -1,7 +1,132 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-06T18:36:39.043Z",
+  "updatedAt": "2026-10-07T19:04:28.569Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-a697e7a4ab66026f",
+      "dedupeKey": "doi:10.1186/s13722-026-00716-9",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Housing-based support models for individuals experiencing homelessness, substance use and mental health needs: a rapid review",
+      "authors": [
+        "Oluwaseyi Dolapo Somefun",
+        "Nick Kerman",
+        "Kim Corace",
+        "Sheena Taha",
+        "Leslie Buckley",
+        "Vicky Stergiopoulos"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s13722-026-00716-9",
+      "canonicalUrl": "https://doi.org/10.1186/s13722-026-00716-9",
+      "publicationDate": "2026-10-07",
+      "retrievalDate": "2026-10-07T19:04:28.569Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ba9fe0b7753f6270",
+      "dedupeKey": "doi:10.1186/s12954-026-01564-1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Designing for access: implementation determinants of harm reduction vending machines in veterans supportive housing",
+      "authors": [
+        "Tessa Rife-Pennington",
+        "Michael P. Douglas",
+        "Nikki Kalani Apana",
+        "Sree Sinha",
+        "David L. Pennington"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12954-026-01564-1",
+      "canonicalUrl": "https://doi.org/10.1186/s12954-026-01564-1",
+      "publicationDate": "2026-10-07",
+      "retrievalDate": "2026-10-07T19:04:28.569Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-0a5427f5e60dbb73",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXFQa1hBVnBtMTdGb19mUC1sWlljZWFCQndZNFoza1BNdDhFSlo1M1psWmI5dmtNSHNHTmM2ckY0cmtGYlBtM21mQjVoWTVjUERYU1JLTVhMb0hubndON0tfdDNza1RJeXczM2dpM2hfQXM3bXprS3VqZVZ2MFlCRktwNHRkYk9URWEwcktWNmlOME12bFNiUlc2NXU2eW5kZllhVUdlOFNaZw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "'Increasing challenge for our growing region': council details actions for homelessness - Sunshine Coast News",
+      "authors": [],
+      "publisher": "Sunshine Coast News",
+      "publisherUrl": "https://www.sunshinecoastnews.com.au",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXFQa1hBVnBtMTdGb19mUC1sWlljZWFCQndZNFoza1BNdDhFSlo1M1psWmI5dmtNSHNHTmM2ckY0cmtGYlBtM21mQjVoWTVjUERYU1JLTVhMb0hubndON0tfdDNza1RJeXczM2dpM2hfQXM3bXprS3VqZVZ2MFlCRktwNHRkYk9URWEwcktWNmlOME12bFNiUlc2NXU2eW5kZllhVUdlOFNaZw?oc=5",
+      "publicationDate": "2026-10-07T17:59:52.000Z",
+      "retrievalDate": "2026-10-07T19:04:28.569Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-850ed03aa1c55678",
       "dedupeKey": "doi:10.1080/19491247.2026.2737422",
