@@ -948,3 +948,98 @@ time,
     background: none !important;
   }
 }
+
+
+/* Bay Evidence contrast repair — light editorial canvas with accessible dark mode.
+   Keeps standard components, publication surfaces and utility colors in sync. */
+:root[data-theme="light"] {
+  --bg: #f7f9fc;
+  --panel: #ffffff;
+  --panel-2: #edf2f6;
+  --fg: #152334;
+  --fg-2: #34475b;
+  --fg-3: #526578;
+  --line: #cbd6e0;
+  --line-2: #98aabd;
+  --brick: #954434;
+  --brick-dim: #f7eae5;
+  --slate: #305b7a;
+  --primary-foreground: #ffffff;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #111c28;
+  --panel: #1b2a38;
+  --panel-2: #263747;
+  --fg: #f3f7fb;
+  --fg-2: #d8e3ed;
+  --fg-3: #b1c3d2;
+  --line: #405568;
+  --line-2: #6b8396;
+  --brick: #efaa83;
+  --brick-dim: #42332f;
+  --slate: #a5cbe2;
+  --primary-foreground: #17212a;
+  color-scheme: dark;
+}
+:root[data-theme="light"],
+:root[data-theme="dark"] {
+  --paper: var(--bg);
+  --ink: var(--fg);
+  --graphite: var(--fg-2);
+  --rule: var(--line);
+  --brick-soft: var(--brick-dim);
+  --slate-blue: var(--slate);
+  --slate-blue-soft: var(--panel-2);
+  --background: var(--bg);
+  --foreground: var(--fg);
+  --card: var(--panel);
+  --card-foreground: var(--fg);
+  --popover: var(--panel);
+  --popover-foreground: var(--fg);
+  --primary: var(--brick);
+  --secondary: var(--panel-2);
+  --secondary-foreground: var(--fg);
+  --muted: var(--panel-2);
+  --muted-foreground: var(--fg-3);
+  --accent: var(--brick-dim);
+  --accent-foreground: var(--fg);
+  --border: var(--line);
+  --input: var(--line-2);
+  --ring: var(--brick);
+}
+:root[data-theme="light"] body,
+:root[data-theme="dark"] body {
+  background-color: var(--bg);
+  color: var(--fg);
+}
+:root[data-theme="light"] .prime-nav a,
+:root[data-theme="dark"] .prime-nav a,
+:root[data-theme="light"] .prime-wordmark small,
+:root[data-theme="dark"] .prime-wordmark small {
+  color: var(--fg-2);
+}
+:root[data-theme="light"] input,
+:root[data-theme="dark"] input,
+:root[data-theme="light"] textarea,
+:root[data-theme="dark"] textarea,
+:root[data-theme="light"] select,
+:root[data-theme="dark"] select {
+  color: var(--fg);
+}
+:root[data-theme="light"] input::placeholder,
+:root[data-theme="dark"] input::placeholder,
+:root[data-theme="light"] textarea::placeholder,
+:root[data-theme="dark"] textarea::placeholder {
+  color: var(--fg-3);
+}
+@media (max-width: 720px) {
+  .stone-page-header-inner,
+  .stone-thesis-spread,
+  .stone-editorial-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .stone-record-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
