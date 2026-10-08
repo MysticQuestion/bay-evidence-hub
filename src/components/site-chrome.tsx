@@ -7,12 +7,16 @@ const SUPPORT_URL = "mailto:editor@bayevidence.com";
 const EDITORIAL_EMAIL = "editor@bayevidence.com";
 
 const NAV = [
+  { to: "/desks", label: "Desks" },
+  { to: "/editorial-review", label: "Review" },
   { to: "/changes", label: "Latest" },
   { to: "/reports", label: "Investigations" },
   { to: "/library", label: "Evidence" },
   { to: "/data", label: "Data" },
+  { to: "/follow-the-money", label: "Money" },
   { to: "/documents", label: "Documents" },
   { to: "/counties", label: "Places" },
+  { to: "/citizens-transparency", label: "CTI" },
   { to: "/get-help", label: "Get Help" },
 ] as const;
 
@@ -131,6 +135,11 @@ export function SiteFooter() {
             </div>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
               <Link to="/standards">Editorial standards</Link>
+              <Link to="/desks">Editorial desks</Link>
+              <Link to="/editorial-review">Editorial review</Link>
+              <Link to="/media-library">Open media library</Link>
+              <Link to="/standards">Editorial standards</Link>
+              <Link to="/citizens-transparency">Citizens Transparency Institute</Link>
               <Link to="/about-contact">About and contact</Link>
               <Link to="/methodology">Methodology</Link>
               <Link to="/corrections">Corrections & advisories</Link>
