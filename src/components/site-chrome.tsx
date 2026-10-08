@@ -134,6 +134,7 @@ export function SiteFooter() {
               Trust & standards
             </div>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
+              <Link to="/standards">Editorial standards</Link>
               <Link to="/desks">Editorial desks</Link>
               <Link to="/editorial-review">Editorial review</Link>
               <Link to="/media-library">Open media library</Link>
