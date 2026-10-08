@@ -1,7 +1,165 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-07T19:04:28.569Z",
+  "updatedAt": "2026-10-08T19:00:39.743Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-d290e7cfbd9549a2",
+      "dedupeKey": "doi:10.1177/13524585261492505",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Multiple sclerosis and housing insecurity or forcible displacement: A scoping review",
+      "authors": [
+        "Nathanael J. Lee",
+        "Andreea M. Beu",
+        "Lilyana Amezcua",
+        "Farrah J. Mateen"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/13524585261492505",
+      "canonicalUrl": "https://doi.org/10.1177/13524585261492505",
+      "publicationDate": "2026-10-08",
+      "retrievalDate": "2026-10-08T19:00:39.743Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2b8070f6ca8301c0",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMipgJBVV95cUxNVkxhaC11ZUpTWmU1YUxMZUtFVHBRczlTM2NTYzlRVDkxZ1FSZnhLQWIzaTRjM2FiNEFSbVV2MGVrcmlTT05EbUdVV2NBTUJxQmM1eExreXNGVWxGcEFuZjBjUHM3RXdOczcxNTJ6eDBtVldGcmc0ZEcxSU9UbHpHUi1GRXVQTmxjT0tCaFJfYnlKUTl1b25TektZRGhnNXBXbnIwR1JSMmtzbzJpM3NraHhNNW11SFhNeWlOR3EydE1IWEg2eGp3dlZNc0tDdjR0b3A2R28wd3ZlSF9TQnNQeFJDSm1Tb3JkWHdfdm0xaFpFTDNjU1lsUGJacHN0MjFwYUJaRFozZ282MElOZjRXR1YzSzN1dHlPM3UzbnVzY0dnSmQ1WUE?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area housing displacement public systems",
+      "title": "Berkeley City Council to vote on ranking system for displaced residents seeking affordable housing - dailycal.org",
+      "authors": [],
+      "publisher": "dailycal.org",
+      "publisherUrl": "https://www.dailycal.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNVkxhaC11ZUpTWmU1YUxMZUtFVHBRczlTM2NTYzlRVDkxZ1FSZnhLQWIzaTRjM2FiNEFSbVV2MGVrcmlTT05EbUdVV2NBTUJxQmM1eExreXNGVWxGcEFuZjBjUHM3RXdOczcxNTJ6eDBtVldGcmc0ZEcxSU9UbHpHUi1GRXVQTmxjT0tCaFJfYnlKUTl1b25TektZRGhnNXBXbnIwR1JSMmtzbzJpM3NraHhNNW11SFhNeWlOR3EydE1IWEg2eGp3dlZNc0tDdjR0b3A2R28wd3ZlSF9TQnNQeFJDSm1Tb3JkWHdfdm0xaFpFTDNjU1lsUGJacHN0MjFwYUJaRFozZ282MElOZjRXR1YzSzN1dHlPM3UzbnVzY0dnSmQ1WUE?oc=5",
+      "publicationDate": "2026-10-08T13:00:00.000Z",
+      "retrievalDate": "2026-10-08T19:00:39.743Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1a641098c17a9da7",
+      "dedupeKey": "doi:10.1007/s10597-026-01730-6",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "A Scoping Review of the Peer-Reviewed Research on Alternative First Response for Mental and Behavioral Health Crisis and Homelessness",
+      "authors": [
+        "Emily Leickly",
+        "Christian Porter",
+        "Liat Kriegel"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10597-026-01730-6",
+      "canonicalUrl": "https://doi.org/10.1007/s10597-026-01730-6",
+      "publicationDate": "2026-10-05",
+      "retrievalDate": "2026-10-08T19:00:39.743Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7c1ca9f438994983",
+      "dedupeKey": "doi:10.1186/s12889-026-29649-3",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Correction: Exploring the dynamics between homelessness and healthcare access for Aboriginal and Torres Strait Islander women with traumatic brain injury from family violence: a qualitative study",
+      "authors": [
+        "Michelle Fitts",
+        "Karen Soldatic"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12889-026-29649-3",
+      "canonicalUrl": "https://doi.org/10.1186/s12889-026-29649-3",
+      "publicationDate": "2026-10-07",
+      "retrievalDate": "2026-10-08T19:00:39.743Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-a697e7a4ab66026f",
       "dedupeKey": "doi:10.1186/s13722-026-00716-9",
