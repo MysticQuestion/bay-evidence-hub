@@ -18,11 +18,11 @@ const NAV = [
 
 export function SiteHeader() {
   const [tight, setTight] = useState(false);
-  const [theme, setTheme] = useState<"light" | "dark">("light");
+  const [theme, setTheme] = useState<"light" | "dark">("dark");
 
   useEffect(() => {
     const saved = window.localStorage.getItem("bay-evidence-theme");
-    const initial = saved === "dark" ? "dark" : "light";
+    const initial = saved === "light" ? "light" : "dark";
     setTheme(initial);
     document.documentElement.dataset.theme = initial;
 
