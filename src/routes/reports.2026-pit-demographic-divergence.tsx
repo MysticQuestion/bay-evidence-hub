@@ -1,8 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { EditorialImage } from "@/components/editorial-image";
+import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 
 const PDF_URL = "/reports/beyond-visibility-july-2026.pdf";
 const REPORT_URL = "https://bayevidence.com/reports/2026-pit-demographic-divergence";
-const INSTITUTION = "Citizens Transparency Institute · Saga Solutions Research";
+const AUTHOR = "Pure Street™";
 const REPORT_TITLE = "Beyond Visibility";
 const REPORT_SUBTITLE =
   "Reconciling San Francisco's 2026 Point-in-Time Reductions with Longitudinal Housing Retention";
@@ -14,17 +16,18 @@ export const Route = createFileRoute("/reports/2026-pit-demographic-divergence")
       {
         name: "description",
         content:
-          "An evidence brief connecting San Francisco's 2026 Point-in-Time reductions to shelter expansion, enforcement, HMIS performance, housing retention, and family homelessness.",
+          "A descriptive synthesis of San Francisco's 2026 Point-in-Time results. The brief does not contain person-level longitudinal housing-retention data or establish causal effects.",
       },
       { name: "citation_title", content: REPORT_TITLE },
-      { name: "citation_author", content: INSTITUTION },
-      { name: "citation_publication_date", content: "2026/07" },
+      { name: "citation_author", content: AUTHOR },
+      { name: "citation_publication_date", content: "2026/07/11" },
       { name: "citation_pdf_url", content: `https://bayevidence.com${PDF_URL}` },
       { property: "og:title", content: REPORT_TITLE },
       { property: "og:description", content: REPORT_SUBTITLE },
       { property: "og:type", content: "article" },
       { property: "og:url", content: REPORT_URL },
     ],
+    links: [{ rel: "canonical", href: REPORT_URL }],
   }),
   component: ReportPage,
 });
@@ -39,19 +42,19 @@ const METRICS = [
 const FINDINGS = [
   {
     title: "The street decline is larger than the overall decline.",
-    text: "The 22 percent reduction in unsheltered homelessness occurred while total homelessness fell only 4 percent. Much of the divergence therefore reflects movement into shelters, interim placements, vehicles, or other categories rather than a proportional end to homelessness.",
+    text: "The 22 percent reduction in unsheltered homelessness occurred while total homelessness fell only 4 percent. That aggregate divergence is compatible with different sheltered, unsheltered, vehicle, and other category patterns, but the PIT tables do not track individual movement or explain why the categories changed.",
   },
   {
     title: "Tent disappearance is not the same measure as housing resolution.",
-    text: "The roughly 85 percent decline in people identified in tents is consistent with more shelter capacity and much more aggressive encampment enforcement. The available public data do not establish that every removed tent produced a durable housing exit.",
+    text: "The roughly 85 percent decline in people identified in tents occurred during a period of added shelter capacity and increased encampment enforcement. Available public data do not identify the contribution of either factor or establish that a removed tent produced a durable housing exit.",
   },
   {
     title: "Family homelessness follows a different economic pathway.",
-    text: "Families are more likely to be living in vehicles, temporary doubled-up arrangements, or family shelter systems. Rent burdens, eviction risk, child-care costs, immigration-related instability, and the scarcity of family-sized subsidized units can intensify even while sidewalk encampments decline.",
+    text: "Families can appear in vehicle, doubled-up, or family-shelter settings that differ from visible sidewalk encampments. Broader research identifies rent burden, eviction risk, child-care costs, immigration-related instability, and scarce family-sized subsidized units as plausible pressures; the PIT tables do not establish which pressure drove the 2026 increase.",
   },
   {
-    title: "The Bay Area did not move as one system.",
-    text: "Alameda County reported declines in total, unsheltered, and family homelessness, while Contra Costa and San Mateo reported increases and Sonoma remained nearly flat. Local shelter supply, housing production, enforcement, and count methods materially shape the jurisdiction-level result.",
+    title: "Local systems did not move in lockstep.",
+    text: "San Francisco, Alameda County, Contra Costa County, and neighboring jurisdictions reported different directional changes. Shelter supply, housing production, enforcement, and count methods may contribute, but the published counts do not isolate their effects.",
   },
   {
     title: "Methodology limits the strength of causal claims.",
@@ -62,19 +65,19 @@ const FINDINGS = [
 const FACTORS = [
   [
     "Shelter expansion",
-    "San Francisco added net shelter and interim capacity, increasing the number of people counted as sheltered rather than unsheltered.",
+    "City records document added shelter and interim capacity during the comparison period. The PIT tables do not establish how much that change contributed to the sheltered or unsheltered totals.",
   ],
   [
     "Encampment enforcement",
-    "Post-Grants Pass enforcement made tents and sidewalk encampments less durable and less visible, with uncertain effects on regional displacement.",
+    "Encampment enforcement increased after Grants Pass during the comparison period. That sequence is documented, but available records do not establish that enforcement caused the tent decline or quantify regional displacement.",
   ],
   [
     "Permanent-housing bottlenecks",
-    "Housing placements did not rise at the same pace as visible street reductions, leaving a gap between temporary placement and durable exit.",
+    "Available placement totals do not show an increase commensurate with the visible street reduction. Comparable person-level retention data are needed before characterizing the difference as a durable-exit gap.",
   ],
   [
     "Family housing economics",
-    "Extremely high rents, low vacancy, income volatility, and limited family-sized affordable units continue to generate new family homelessness.",
+    "High rents, low vacancy, income volatility, and limited family-sized affordable units are plausible upstream pressures identified in broader evidence. The 2026 PIT tables do not attribute new family homelessness to any one factor.",
   ],
   [
     "Vehicle homelessness",
@@ -110,25 +113,8 @@ const SOURCES = [
 ] as const;
 
 function ReportPage() {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "Report",
-    name: REPORT_TITLE,
-    alternateName: REPORT_SUBTITLE,
-    datePublished: "2026-07",
-    author: { "@type": "Organization", name: INSTITUTION },
-    publisher: { "@type": "Organization", name: "Bay Evidence" },
-    url: REPORT_URL,
-    encoding: {
-      "@type": "MediaObject",
-      contentUrl: `https://bayevidence.com${PDF_URL}`,
-      encodingFormat: "application/pdf",
-    },
-  };
-
   return (
     <main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="mx-auto max-w-7xl px-6 pt-6">
         <a
           href="/reports"
@@ -160,17 +146,29 @@ function ReportPage() {
                 {REPORT_SUBTITLE}
               </p>
               <p className="mt-6 max-w-3xl text-base leading-relaxed text-foreground/80">
-                The 2026 results do not describe one uniform improvement. They describe a redistribution
-                across categories: fewer people visible in tents and on sidewalks, more people inside
-                shelters or interim settings, and a growing number of families without stable housing.
+                The 2026 results do not describe one uniform improvement. They show different movements
+                across cross-sectional measurement categories: fewer people observed in tents and on
+                sidewalks, more people counted in sheltered settings, and more families without stable housing.
+                The records do not establish that the same people moved between those categories.
+              </p>
+              <p className="mt-5 max-w-3xl border-l-2 border-brick pl-4 text-sm leading-relaxed text-foreground/85">
+                <strong>Evidence status · updated September 13, 2026:</strong> This brief does not contain
+                person-level longitudinal housing-retention data. It cannot establish that visible street
+                reductions produced durable housing exits or isolate the effect of shelter expansion,
+                enforcement, mobility, or count-method changes. The downloadable July PDF retains its original
+                subtitle while this interpretive framing is under revision.
               </p>
             </div>
 
             <aside className="border-t-2 border-[var(--stone-ink)] pt-4">
               <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                Institutional credit
+                Author and publication
               </div>
-              <p className="mt-2 font-serif text-lg leading-relaxed">{INSTITUTION}</p>
+              <p className="mt-2 font-serif text-lg leading-relaxed">{AUTHOR}</p>
+              <p className="mt-1 text-sm text-muted-foreground">Bay Evidence · Descriptive evidence brief</p>
+              <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                Citizens Transparency Institute is the working name of the civic-accountability project housing Bay Evidence; formal legal and governance structure remains in development.
+              </p>
               <div className="mt-6 flex flex-col gap-3">
                 <a
                   href={PDF_URL}
@@ -193,6 +191,16 @@ function ReportPage() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-7xl px-6 pt-8 md:pt-10">
+        <EditorialImage
+          image={EDITORIAL_IMAGES.housing}
+          ratio="wide"
+          treatment="immersive"
+          eager
+          className="mx-auto max-w-6xl"
+        />
+      </section>
+
       <section className="mx-auto max-w-7xl px-6 py-12 md:py-16">
         <div className="grid gap-10 lg:grid-cols-[16rem_1fr]">
           <aside>
@@ -200,14 +208,13 @@ function ReportPage() {
           </aside>
           <div>
             <p className="max-w-4xl font-serif text-3xl leading-[1.22] md:text-4xl">
-              San Francisco appears to have reduced visible street homelessness faster than it reduced
-              homelessness itself.
+              San Francisco appears to have reduced visible street homelessness faster than it reduced homelessness itself.
             </p>
             <p className="mt-6 max-w-4xl text-base leading-relaxed text-foreground/80">
-              The strongest explanation is a combined effect: expanded shelter and interim capacity,
-              intensive encampment and vehicle interventions, continued barriers to permanent housing,
-              and severe economic pressure on families. Because the city changed elements of its count,
-              the precise size of the improvement remains uncertain.
+              One plausible interpretation combines expanded shelter and interim capacity, encampment and
+              vehicle interventions, continued barriers to permanent housing, severe economic pressure on
+              families, and count-method changes. The available records do not isolate the contribution of
+              each factor or show that visible street reductions produced durable housing retention.
             </p>
           </div>
         </div>
@@ -240,9 +247,7 @@ function ReportPage() {
                 <div className="font-serif text-3xl text-[var(--stone-olive-dark)]">0{index + 1}</div>
                 <div>
                   <h2 className="font-serif text-2xl leading-tight">{finding.title}</h2>
-                  <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-                    {finding.text}
-                  </p>
+                  <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">{finding.text}</p>
                 </div>
               </article>
             ))}
@@ -282,8 +287,7 @@ function ReportPage() {
             </p>
             <div className="mt-8 border-l-4 border-[var(--stone-olive-dark)] bg-[var(--stone-paper-light)] p-6">
               <p className="font-serif text-2xl leading-relaxed">
-                The available evidence supports a finding of real operational change, but not a claim
-                that San Francisco has reduced every form of homelessness by 22 percent.
+                The available evidence supports a finding of real operational change, but not a claim that San Francisco has reduced every form of homelessness by 22 percent.
               </p>
             </div>
           </div>
@@ -304,9 +308,7 @@ function ReportPage() {
                 className="grid gap-2 py-4 hover:text-[var(--stone-olive-dark)] md:grid-cols-[1fr_auto]"
               >
                 <span className="font-semibold">{title}</span>
-                <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                  Open source ↗
-                </span>
+                <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Open source ↗</span>
               </a>
             ))}
           </div>
@@ -316,12 +318,8 @@ function ReportPage() {
       <section className="mx-auto max-w-7xl px-6 py-12 md:py-16">
         <div className="flex flex-wrap items-center justify-between gap-6 border-t-2 border-[var(--stone-ink)] pt-8">
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-              Evidence Brief No. 2
-            </div>
-            <p className="mt-2 max-w-2xl font-serif text-2xl">
-              Read the complete analysis, references, methodology, and policy implications.
-            </p>
+            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Evidence Brief No. 2</div>
+            <p className="mt-2 max-w-2xl font-serif text-2xl">Read the complete analysis, references, methodology, and policy implications.</p>
           </div>
           <a
             href={PDF_URL}

@@ -349,3 +349,17 @@
     margin-bottom: 8pt;
   }
 }
+
+
+/* Editorial safety: long page titles must wrap instead of clipping. */
+@layer base {
+  h1, h2, h3, h4, .stone-headline, .page-title {
+    max-width: 100%;
+    overflow: visible;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    hyphens: auto;
+  }
+  h1 { font-size: clamp(2rem, 5.5vw, 4.5rem); line-height: 0.98; }
+  h2 { font-size: clamp(1.45rem, 3.4vw, 2.5rem); line-height: 1.08; }
+}

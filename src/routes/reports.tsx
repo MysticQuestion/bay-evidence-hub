@@ -1,7 +1,5 @@
 import { createFileRoute, Link, Outlet, useRouterState } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
-import { EditorialImage } from "@/components/editorial-image";
-import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 
 export const Route = createFileRoute("/reports")({
   head: () => ({
@@ -10,7 +8,7 @@ export const Route = createFileRoute("/reports")({
       {
         name: "description",
         content:
-          "Evidence Briefs and Follow the Money Briefs published by the Citizens Transparency Institute and Saga Solutions Research through Bay Evidence.",
+          "Published Bay Evidence and Citizens Transparency Institute research, with scope, methods, sources, and available formats disclosed for each work.",
       },
     ],
   }),
@@ -29,6 +27,7 @@ const REPORTS = [
     number: "01",
     series: "Literature Review",
     date: "July 2026",
+    status: "Published",
     title: "California at the Edge of the American Housing Crisis",
     subtitle:
       "A Literature Review of Poverty, Housing Insecurity, and Homelessness in the United States",
@@ -41,11 +40,12 @@ const REPORTS = [
     number: "02",
     series: "Evidence Brief",
     date: "July 2026",
+    status: "Published · method advisory",
     title: "Beyond Visibility",
     subtitle:
       "Reconciling San Francisco's 2026 Point-in-Time Reductions with Longitudinal Housing Retention",
     description:
-      "An evidence brief connecting San Francisco's 2026 Point-in-Time reductions to shelter expansion, enforcement, HMIS system performance, housing retention, and the rise in family homelessness.",
+      "A descriptive synthesis of San Francisco's 2026 Point-in-Time results and competing explanations for visible street reductions. It does not contain person-level longitudinal housing-retention data or establish causal effects.",
     route: "/reports/2026-pit-demographic-divergence",
     pdf: "/reports/beyond-visibility-july-2026.pdf",
   },
@@ -67,68 +67,23 @@ const SERIES = [
   },
 ] as const;
 
-const PIPELINE = [
-  {
-    number: "P1",
-    title: "The Disappearing Homeless",
-    scope:
-      "Audit California's claimed decline in unsheltered homelessness across the nine Bay Area counties, separating housing placements from shelter expansion, enforcement, geographic displacement, and PIT-method changes.",
-    status: "Priority 1 · Scoping",
-  },
-  {
-    number: "P2",
-    title: "The Geography of Displacement",
-    scope:
-      "Trace encampment closures through 311 records, towing, enforcement, outreach, shelter offers, and where people or encampments reappear.",
-    status: "Priority 2 · Data design",
-  },
-  {
-    number: "P3",
-    title: "Where the Money Went",
-    scope:
-      "Compare major homelessness contracts, amendments, payments, promised deliverables, and durable outcomes across selected Bay Area counties.",
-    status: "Priority 3 · Records collection",
-  },
-  {
-    number: "P4",
-    title: "From Motel to Home",
-    scope:
-      "Evaluate Homekey, Homekey+, and motel conversions by cost per unit, opening delays, service models, occupancy, retention, and post-program affordability.",
-    status: "Priority 4 · Project inventory",
-  },
-  {
-    number: "P5",
-    title: "Hidden Family Homelessness",
-    scope:
-      "Examine vehicles, doubled-up households, school instability, shelter waiting lists, and the shortage of family-sized affordable units.",
-    status: "Priority 5 · Source development",
-  },
-  {
-    number: "P6",
-    title: "Beyond Placement",
-    scope:
-      "Track 30-, 90-, and 180-day housing retention, returns to homelessness, health and mortality indicators, benefit continuity, and housing quality after placement.",
-    status: "Priority 6 · Methodology",
-  },
-] as const;
-
 function ReportsArchivePage() {
   return (
     <>
       <PageHeader
         eyebrow="Citizens Transparency Institute · Saga Solutions Research"
         title="Research Reports"
-        lede="Two equal series: Evidence Briefs (what the record shows) and Follow the Money Briefs (where public dollars went and what durable result is documented)."
+        lede="Published research and evidence briefs are separated from documents still under editorial review, with status, scope, sources, limitations, and available formats stated for each work."
       />
 
       <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
-        <EditorialImage image={EDITORIAL_IMAGES.housing} ratio="wide" className="mb-12" />
-
         <section aria-labelledby="series-title" className="mb-16">
           <div className="border-b-2 border-[var(--stone-ink)] pb-3">
-            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Publication system</div>
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">
+              Publication system
+            </div>
             <h2 id="series-title" className="mt-2 font-serif text-4xl">
-              Two equal tracks
+              Two recurring research formats
             </h2>
           </div>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
@@ -144,9 +99,9 @@ function ReportsArchivePage() {
             ))}
           </div>
           <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            Both series use the Beyond Visibility template, ship as separate downloadable PDFs, and
-            receive equal placement. See <span className="font-mono text-xs">REPORT_SERIES.md</span>{" "}
-            in the repository for production rules.
+            Each publication should identify its evidentiary status and provide only formats that
+            are actually available. Internal production plans remain in the repository rather than
+            on public pages.
           </p>
         </section>
 
@@ -155,7 +110,7 @@ function ReportsArchivePage() {
             <div>
               <div className="small-caps text-xs text-[var(--stone-olive-dark)]">2026</div>
               <h2 id="published-reports-title" className="mt-2 font-serif text-4xl">
-                Published reports
+                Report archive
               </h2>
             </div>
             <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
@@ -179,9 +134,11 @@ function ReportsArchivePage() {
                 </div>
                 <div>
                   <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                    {report.date}
+                    {report.date} · {report.status}
                   </div>
-                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">{report.title}</h3>
+                  <h3 className="mt-2 max-w-3xl font-serif text-3xl leading-tight">
+                    {report.title}
+                  </h3>
                   <p className="mt-2 max-w-3xl font-serif text-lg italic leading-relaxed text-muted-foreground">
                     {report.subtitle}
                   </p>
@@ -196,69 +153,31 @@ function ReportsArchivePage() {
                   >
                     Read report online
                   </a>
-                  <a
-                    href={report.pdf}
-                    download
-                    className="border border-primary px-4 py-2 text-center text-sm font-semibold text-primary hover:bg-primary hover:text-primary-foreground"
-                  >
-                    Download PDF
-                  </a>
+                  {report.pdf ? (
+                    <a
+                      href={report.pdf}
+                      download
+                      className="border border-primary px-4 py-2 text-center text-sm font-semibold text-primary hover:bg-primary hover:text-primary-foreground"
+                    >
+                      Download PDF
+                    </a>
+                  ) : (
+                    <span className="border border-border px-4 py-2 text-center text-xs text-muted-foreground">
+                      Online edition only
+                    </span>
+                  )}
                 </div>
               </article>
             ))}
           </div>
         </section>
 
-        <section aria-labelledby="pipeline-title" className="mt-16">
-          <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
-            <div>
-              <div className="small-caps text-xs text-[var(--stone-olive-dark)]">In development</div>
-              <h2 id="pipeline-title" className="mt-2 font-serif text-4xl">
-                Research pipeline
-              </h2>
-            </div>
-            <div className="max-w-md font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-              Proposed and in-development investigations. Not yet published findings.
-            </div>
-          </div>
-
-          <p className="mt-6 max-w-3xl font-serif text-base italic leading-relaxed text-muted-foreground">
-            These priorities describe the questions Bay Evidence is preparing to investigate next. Scope,
-            data design, and methodology are being assembled ahead of publication. Nothing on this list
-            should be cited as a Bay Evidence finding.
-          </p>
-
-          <ol className="mt-8 divide-y divide-[var(--stone-rule)] border-y-2 border-[var(--stone-ink)]">
-            {PIPELINE.map((item) => (
-              <li
-                key={item.number}
-                className="grid gap-4 py-7 md:grid-cols-[5rem_1fr_14rem] md:items-start"
-              >
-                <div>
-                  <div className="font-serif text-3xl leading-none text-[var(--stone-olive-dark)]">
-                    {item.number}
-                  </div>
-                  <div className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                    Pipeline
-                  </div>
-                </div>
-                <div>
-                  <h3 className="font-serif text-2xl leading-tight">{item.title}</h3>
-                  <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/80">
-                    {item.scope}
-                  </p>
-                </div>
-                <div className="md:text-right">
-                  <span className="inline-block border border-[var(--stone-ink)] bg-[var(--stone-olive-soft)] px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-[var(--stone-ink)]">
-                    {item.status}
-                  </span>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </section>
-
-        <section className="mt-14 grid gap-5 border-t border-border pt-8 md:grid-cols-3">
+        <section className="mt-14 grid gap-5 border-t border-border pt-8 md:grid-cols-2 lg:grid-cols-4">
+          <ArchiveLink
+            to="/source-landscape"
+            title="Source Landscape"
+            text="Review the principal national, California, research, advocacy, legal, service, and journalism sources by evidentiary role."
+          />
           <ArchiveLink
             to="/corpus"
             title="Literature Review"

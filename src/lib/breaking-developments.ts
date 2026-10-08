@@ -22,6 +22,482 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-10-02-070",
+    rank: 70,
+    status: "IMPLEMENTATION",
+    title: "Richmond completes 48-unit Homekey supportive-housing conversion",
+    summary:
+      "Richmond reports that Civic Center Apartments, a former Motel 6 converted through Homekey, reached construction completion and received its certificate of occupancy on September 30. The project contains 48 permanent-supportive-housing studios for extremely low-income adults experiencing chronic homelessness plus one manager unit, with first resident move-ins anticipated in October.",
+    whyItMatters:
+      "This advances the project from financed construction to verified housing capacity. The roughly $25.8 million project combines $14.5 million in state Homekey funding, $1 million in Contra Costa County CDBG funding, and $10.3 million from Richmond. Completion is not yet evidence that all units are occupied, that referrals have converted to placements, or that residents remain housed.",
+    watch:
+      "First move-ins; occupancy and vacancy; Coordinated Entry referrals; supportive-service staffing and utilization; operating costs; housing retention; exits; returns to homelessness; and whether the project remains fully occupied over time.",
+    geography: "Richmond · Contra Costa County",
+    sourceClass:
+      "Primary City of Richmond project record · construction completion and certificate of occupancy verified; occupancy, placement, retention, and outcomes pending",
+    publishedAt: "2026-10-02",
+    updatedAt: "2026-10-05T15:03:00-07:00",
+    sourceUrl: "https://www.ci.richmond.ca.us/4501/Civic-Center-Apartments-Homekey-Project",
+  },
+  {
+    id: "BE-2026-10-01-069",
+    rank: 69,
+    status: "IMPLEMENTATION",
+    title: "HomeRise begins an orderly wind-down across 17 San Francisco supportive-housing properties",
+    summary:
+      "HomeRise's board announced a resident-centered dissolution expected to take one to two years after San Francisco declined to renew four of nine supportive-services contracts. The city says it will transition properties and remaining contracts building by building; roughly 1,500 residents and about 150 employees are affected by the operating transition.",
+    whyItMatters:
+      "The prior documented state was a four-contract nonrenewal affecting more than 400 residents. The new state is organization-wide wind-down and transfer planning across the 17-property portfolio. The announcement does not establish replacement operators, executed transfers, uninterrupted staffing, resident outcomes, or final ownership arrangements.",
+    watch:
+      "Written wind-down plan; resident notices and participation; replacement-provider solicitations, awards and executed contracts; property ownership and subsidy transfers; staffing continuity; vacancies, incidents, evictions, housing retention and resident displacement; City Attorney and Controller findings.",
+    geography: "San Francisco",
+    sourceClass:
+      "Corroborated institutional statements and investigative reporting · wind-down decision documented; transition contracts, property transfers and resident outcomes pending",
+    publishedAt: "2026-10-01",
+    updatedAt: "2026-10-03T08:41:00-07:00",
+    sourceUrl:
+      "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
+  },
+  {
+    "id": "BE-2026-09-29-068",
+    "rank": 68,
+    "status": "NEW",
+    "title": "California requires a statewide homelessness-prevention strategy by July 2028",
+    "summary": "AB 1924 requires the California Interagency Council on Homelessness to add a statewide prevention strategy to its public action plan by July 1, 2028, including agency action plans, a first-time-homelessness baseline where feasible, resource inventories, goals, metrics and model practices.",
+    "whyItMatters": "Prior law assigned the council broad homelessness duties; the new law creates a dated planning and coordination mandate focused on reducing entries into homelessness. It makes no appropriation, confines agencies to existing authority and resources, and does not itself deliver prevention assistance.",
+    "watch": "Council work plan and public process; baseline methodology; agency action plans; resource inventory; prevention metrics; recommended funding; implementation and evaluated reductions in entries into homelessness.",
+    "geography": "California · Bay Area",
+    "sourceClass": "Primary enacted legislation · planning mandate verified; funding, implementation and outcomes not established",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-30T08:14:00-07:00",
+    "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1924"
+  },
+  {
+    "id": "BE-2026-09-29-067",
+    "rank": 67,
+    "status": "NEW",
+    "title": "California sets recovery-housing conditions for state homelessness funding",
+    "summary": "AB 1556 makes Housing First-compliant recovery housing eligible for state homelessness funding when specified safeguards are met, including voluntary choice except for court orders, medication access, overdose response, relapse support and a written return-to-use policy.",
+    "whyItMatters": "The law clarifies an eligibility route within state-funded homelessness programs while preserving Housing First requirements and tenant protections. It does not appropriate funds, award a grant, create beds, authorize clinical treatment or establish program effectiveness.",
+    "watch": "Agency guidance and grant rules; applications and awards; provider compliance; placements, exits, evictions, overdose response, housing retention and independent evaluation.",
+    "geography": "California · Bay Area",
+    "sourceClass": "Primary enacted legislation · eligibility conditions verified; appropriations, awards, capacity and outcomes not established",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-30T08:14:00-07:00",
+    "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1556"
+  },
+  {
+    "id": "BE-2026-09-29-066",
+    "rank": 66,
+    "status": "NEW",
+    "title": "California creates Bay Area moderate-income rental tax-exemption pilot",
+    "summary": "AB 1294 creates a partial welfare-exemption pilot for qualifying newly constructed or commercially converted nonprofit rental housing in Alameda County, Sacramento County and San Francisco. Eligible projects must begin in 2027–2029 and preserve qualifying units for at least 55 years.",
+    "whyItMatters": "The law changes tax treatment for a limited class of projects and takes effect immediately as a tax levy. It does not approve a project, appropriate construction money, reimburse local revenue losses, establish unit production or show that the incentive changes feasibility.",
+    "watch": "Assessor guidance and claims; qualifying projects and units; foregone local revenue; rent and income compliance; use of tax savings; production, occupancy and evaluation against statutory indicators.",
+    "geography": "Alameda County · San Francisco · California",
+    "sourceClass": "Primary enacted legislation · tax eligibility verified; project uptake, fiscal effects, production and outcomes not established",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-30T08:14:00-07:00",
+    "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1294"
+  },
+  {
+    "id": "BE-2026-09-29-065",
+    "rank": 65,
+    "status": "NEW",
+    "title": "California changes Concord base-reuse review and surplus-land rules",
+    "summary": "Urgency statute SB 328 creates a Concord Naval Weapons Station surplus-land exemption subject to a disposition agreement reserving at least 25% of permitted residential units for lower-income households, and narrows later CEQA review for projects consistent with the adopted area plan.",
+    "whyItMatters": "The law alters the legal pathway for the long-planned Concord Community Reuse Project and requires annual housing-development reporting. It does not approve a disposition agreement or project, guarantee 10,000 homes, appropriate funds, begin construction or establish completion.",
+    "watch": "Disposition agreement; enforceable affordability terms; project consistency findings; litigation and the 270-day review target; infrastructure and financing; permits, starts, completions and occupied affordable units.",
+    "geography": "Concord · Contra Costa County",
+    "sourceClass": "Primary enacted urgency legislation · legal pathway verified; disposition, approvals, financing, construction and outcomes pending",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-30T08:14:00-07:00",
+    "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB328"
+  },
+  {
+    "id": "BE-2026-09-29-064",
+    "rank": 64,
+    "status": "NEW",
+    "title": "San Francisco analyst screens 147 public properties for further housing or joint-use review",
+    "summary": "A Budget and Legislative Analyst review of property held by 28 City agencies, SFUSD and City College identified 147 properties across 15 departments that meet preliminary criteria. It also found no new sites entered the City's surplus-property process from FY 2017–18 through FY 2025–26.",
+    "whyItMatters": "The report creates a broader public inventory and recommends a continuing citywide review. It does not make any parcel surplus or available, approve housing, change zoning, supply funding, establish unit capacity or schedule construction.",
+    "watch": "Board hearing and policy action; assignment of a citywide property lead; staffing and consultant funding; agency participation; parcel-level legal, operational and financial review; site selections, approvals, funding, construction and housing outcomes.",
+    "geography": "San Francisco",
+    "sourceClass": "Primary legislative analyst report · screening findings verified; parcel availability, legal entitlement, feasibility, funding, approvals and outcomes not established",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-29T23:36:00-07:00",
+    "sourceUrl": "https://www.sf.gov/documents/63941/BLA.Underutilized_Property.092926.pdf"
+  },
+  {
+    "id": "BE-2026-09-29-063",
+    "rank": 63,
+    "status": "WATCH",
+    "title": "San Francisco proposes $32.8 million Conard House supportive-housing amendment",
+    "summary": "Board File 261043 would extend the HSH agreement with Conard House for services, property management and master-lease stewardship at the Allen, Aranda and McAllister Hotels through June 30, 2029. It proposes a $9,997,868 increase and a new not-to-exceed total of $32,803,756.",
+    "whyItMatters": "The proposal concerns three permanent-supportive-housing hotels for formerly homeless adults. Introduction is not committee or board approval, an executed amendment, an obligation, an expenditure, or evidence of resident housing stability.",
+    "watch": "Budget and Finance Committee action; Board and mayoral action; an executed amendment; funding sources, invoices and expenditures; occupancy, vacancies, service levels, housing stability and retention.",
+    "geography": "San Francisco",
+    "sourceClass": "Primary local legislative file · proposed contract amendment verified; approval, execution, spending and outcomes pending",
+    "publishedAt": "2026-09-29",
+    "updatedAt": "2026-09-29T08:37:00-07:00",
+    "sourceUrl": "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=21C38B47-46C4-4C5C-B683-006B06671973&ID=8219356&Options=&Search="
+  },
+  {
+    "id": "BE-2026-09-23-062",
+    "rank": 62,
+    "status": "WATCH",
+    "title": "Alameda staff proposes up to $275,000 for winter warming shelter",
+    "summary": "File 2026-6283 recommends an agreement with Christ Episcopal Church for December 1, 2026 through April 30, 2027. The proposed program would offer up to 25 overnight places, hotel or motel vouchers, meals, showers and a dedicated case manager; Episcopal Community Services would operate it.",
+    "whyItMatters": "The proposal would maintain a seasonal shelter and navigation resource in Alameda. Staff recommendation and identified budget funding are not council authorization, an executed agreement, expenditure, permanent capacity, housing placement or retention.",
+    "watch": "The October 6 council action; executed agreement; final funding schedule and operating dates; nightly utilization, vouchers and services; exits to permanent housing and retention.",
+    "geography": "Alameda · Alameda County",
+    "sourceClass": "Primary local staff report · proposed agreement verified; council authorization, execution, spending and outcomes pending",
+    "publishedAt": "2026-09-23",
+    "updatedAt": "2026-09-29T08:37:00-07:00",
+    "sourceUrl": "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search="
+  },
+  {
+    "id": "BE-2026-09-27-061",
+    "rank": 61,
+    "status": "IMPLEMENTATION",
+    "title": "California publishes chapter numbers for five signed housing-security laws",
+    "summary": "California Legislative Information now identifies AB 1573 as Chapter 524, AB 2118 as Chapter 579, AB 2162 as Chapter 582, AB 2348 as Chapter 600 and SB 1160 as Chapter 681. Each page records approval and filing on September 27.",
+    "whyItMatters": "The chapter metadata resolves the September 28 status-posting lag and confirms enactment. It does not establish implementation, required future appropriations, service delivery, housing production, eviction reduction or housing outcomes.",
+    "watch": "Effective and implementation dates; annual appropriations for AB 2162 and SB 1160; HCD and DHCS guidance; county and plan implementation; the first funded eviction-data release; housing access, production, service-use and stability outcomes.",
+    "geography": "California · Bay Area",
+    "sourceClass": "Primary chaptered statutes cross-checked to official signing announcement · enactment verified; implementation and outcomes pending",
+    "publishedAt": "2026-09-27",
+    "updatedAt": "2026-09-29T08:37:00-07:00",
+    "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573"
+  },
+  {
+    "id": "BE-2026-09-18-060",
+    "rank": 60,
+    "status": "IMPLEMENTATION",
+    "title": "Official analysis details $890 million HHAP round and $200 million rental-housing appropriation",
+    "summary": "The Legislative Analyst’s Office reports that the 2026–27 budget added $390 million to $500 million previously approved for HHAP round 7, bringing the round to $890 million. It also identifies $200 million one-time General Fund for the Multifamily Housing Program and $500 million in additional state low-income housing tax-credit authority.",
+    "whyItMatters": "The budget changes statewide resources and conditions affecting Bay Area homelessness systems and affordable-housing financing. Appropriation and tax-credit authority are not local allocations, awards, cash receipt, expenditures, completed units, people housed or evidence of program effects.",
+    "watch": "Bay Area HHAP eligibility, allocations and agreements; matching, prohousing and encampment-policy compliance; Multifamily Housing Program notices and awards; tax-credit reservations and project closings; obligations, expenditures, outputs and housing-retention outcomes.",
+    "geography": "California · Bay Area",
+    "sourceClass": "Official nonpartisan legislative fiscal analysis · statewide budget authority verified; local awards, expenditure and outcomes pending",
+    "publishedAt": "2026-09-18",
+    "updatedAt": "2026-09-28T08:41:00-07:00",
+    "sourceUrl": "https://lao.ca.gov/publications/report/5199"
+  },
+  {
+    id: "BE-2026-09-23-059",
+    rank: 59,
+    status: "IMPLEMENTATION",
+    title: "Budget amendment directs $27.34 million to 13 Bay Area housing and homelessness allocations",
+    summary:
+      "Primary review of SB 113 identifies at least $27.34 million across 13 Bay Area pass-through allocations, including affordable-housing preservation and production, youth and supportive housing, emergency and transitional shelter, services, tenant protections, homeownership, and $750,000 for Oakland's Holland facility.",
+    whyItMatters:
+      "The enacted budget text moves the listed amounts from proposals to appropriations available for HCD allocation and pass-through. It does not establish recipient receipt, grant or contract execution, spending, completed capacity, services, housing placements, displacement prevention, or outcomes.",
+    watch:
+      "HCD allocation instruments; recipient acceptance and grant agreements; payments, encumbrances, contracts, and expenditures; project and service outputs; people served; placements, displacement prevented, housing stability, and retention; later revision, reversion, or reallocation.",
+    geography: "San Francisco Bay Area",
+    sourceClass:
+      "Primary enacted state budget amendment · appropriation and pass-through direction verified; receipt, expenditure, outputs, and outcomes pending",
+    publishedAt: "2026-09-23",
+    updatedAt: "2026-09-27T09:12:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113",
+  },
+  {
+    id: "BE-2026-09-26-058",
+    rank: 58,
+    status: "IMPLEMENTATION",
+    title: "California creates veterans’ housing-support grant authority, funding pending",
+    summary:
+      "AB 1775, Chapter 467, directs the California Department of Veterans Affairs to establish a Veterans Housing and Supportive Services Grant Program and develop criteria, procedures, and accountability measures. Grants would support providers offering veterans housing supports at no cost, with specified priority considerations tied to discharge circumstances.",
+    whyItMatters:
+      "The new authority could eventually support veterans statewide, including in the Bay Area. The statute is expressly a non-appropriation measure: it identifies no funding amount, provider award, delivered service, housing placement, or outcome.",
+    watch:
+      "Legislative appropriation; department regulations and program criteria; the definition and scope of housing supports; provider solicitation and awards; Bay Area participation; grants obligated and spent; veterans served; placements, housing stability, and retention.",
+    geography: "California · Bay Area veterans",
+    sourceClass:
+      "Primary chaptered state statute · program authority created; appropriation and implementation pending",
+    publishedAt: "2026-09-26",
+    updatedAt: "2026-09-27T08:44:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1775",
+  },
+  {
+    id: "BE-2026-09-18-057",
+    rank: 57,
+    status: "IMPLEMENTATION",
+    title: "HUD reopens FY 2026 CoC competition with September 30 deadline",
+    summary:
+      "The federal grant listing was updated September 18 with a reopened FY 2026 Continuum of Care and Youth Homelessness Demonstration Program notice. Applications close September 30 at 8 p.m. Eastern. The listing identifies $4.04 billion in program funding and 7,000 expected awards; those figures describe the competition, not money already awarded or spent.",
+    whyItMatters:
+      "Bay Area Continuums of Care moved from litigation-driven uncertainty to a compressed application window. The operational deadline follows the First Circuit's interim stay, but neither the reopened notice nor the court order resolves the appeal, guarantees a local award, or establishes effects on permanent housing.",
+    watch:
+      "Bay Area consolidated applications and priority lists; projects reduced, reclassified, or omitted; HUD award decisions by the statutory deadline; grant agreements and obligations; further appellate action; and effects on permanent-housing capacity and housing retention.",
+    geography: "United States · Bay Area Continuums of Care",
+    sourceClass:
+      "Primary federal grant listing · competition reopened; applications pending; no award or expenditure established",
+    publishedAt: "2026-09-18",
+    updatedAt: "2026-09-24T08:16:00-07:00",
+    sourceUrl: "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+  },
+  {
+    id: "BE-2026-09-20-056",
+    rank: 56,
+    status: "IMPLEMENTATION",
+    title: "California requires Sacramento-region homelessness authority by 2028",
+    summary:
+      "Chapter 417 (SB 802), signed September 20, requires Sacramento County and the cities of Sacramento, Elk Grove, Rancho Cordova, Citrus Heights, and Folsom to establish a housing-and-homelessness joint powers authority by January 1, 2028. The authority must coordinate specified regional functions and assume Continuum of Care oversight while preserving federal composition rules.",
+    whyItMatters:
+      "The law converts a long-running regional-coordination proposal into a binding governance deadline. It is a California comparator, not a Bay Area mandate, and it does not appropriate money, create shelter or housing capacity, award contracts, or establish housing outcomes.",
+    watch:
+      "The joint-powers agreement, voting and community-participation rules, transfer of Continuum of Care functions, public performance goals, HMIS and coordinated-access governance, local budget decisions, transition risk, and measured prevention, placement, and retention outcomes.",
+    geography: "Sacramento County · California",
+    sourceClass: "Primary chaptered state statute · regional authority required; formation and implementation pending",
+    publishedAt: "2026-09-20",
+    updatedAt: "2026-09-23T08:46:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802",
+  },
+  {
+    id: "BE-2026-09-21-055",
+    rank: 55,
+    status: "IMPLEMENTATION",
+    title: "California declares statewide emergency for 2026–27 El Niño preparedness",
+    summary:
+      "The September 21 proclamation moves California from forecast monitoring to statewide emergency preparation for a developing 2026–27 El Niño. It directs coordinated planning, emergency procurement, expedited permitting, staged flood resources, National Guard readiness including shelter support, and accessible multilingual communications. It expressly identifies people experiencing homelessness as facing disproportionate risk.",
+    whyItMatters:
+      "Severe weather, flooding, coastal impacts, power loss, and disrupted transportation can create acute exposure and access risks for people without stable housing. The proclamation supplies statewide authority and coordination, but it does not itself open shelters, require local homeless outreach, identify capacity, or appropriate homelessness-specific funding.",
+    watch:
+      "Bay Area county and city emergency plans; accessible warnings; street outreach; transportation and evacuation access; low-barrier and disability-accessible shelter capacity; local requests for state aid; emergency contracts and spending; actual storm impacts; and post-event housing continuity.",
+    geography: "California · Bay Area",
+    sourceClass: "Primary signed state emergency proclamation · preparedness authority established; local shelter, outreach, capacity, and expenditure not established",
+    publishedAt: "2026-09-21",
+    updatedAt: "2026-09-22T08:55:00-07:00",
+    sourceUrl: "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf",
+  },
+  {
+    id: "BE-2026-09-15-054",
+    rank: 54,
+    status: "IMPLEMENTATION",
+    title: "Oakland appropriates $1 million for work-and-interim-housing pilot",
+    summary:
+      "Resolution 91319 C.M.S. accepts and appropriates a no-match grant of up to $1 million for an approximately 20-person pilot running October 2026 through September 2028. The proposed model pairs paid part-time work with interim housing, case management, job training, and housing navigation. The council also authorized acceptance of up to $2 million in later private or philanthropic funding; that additional money is not yet an award.",
+    whyItMatters:
+      "Oakland is moving a combined employment-and-housing model from proposal to funded setup. The staff report estimates a $2.50 million project budget, says full financing is incomplete, and requires the final design and implementation-partner process to return to council.",
+    watch:
+      "Final program design, public engagement, partner selection and contracts, remaining financing, eligibility and participant protections, enrollment, wages and work transitions, interim-housing placements, permanent-housing exits, retention, expenditure, and evaluation results.",
+    geography: "Oakland · Alameda County",
+    sourceClass: "Primary adopted city resolution and staff report · funding accepted; design, contracting, enrollment, and outcomes pending",
+    publishedAt: "2026-09-15",
+    updatedAt: "2026-09-21T08:56:00-07:00",
+    sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search=",
+  },
+  {
+    id: "BE-2026-09-16-053",
+    rank: 53,
+    status: "WATCH",
+    title: "Appeals court lets HUD resume FY 2026 CoC set-aside while appeal proceeds",
+    summary:
+      "On September 16, the First Circuit stayed the operative effect of a lower-court judgment while HUD appeals. The order lets HUD implement the FY 2026 Continuum of Care notice's $1.3 billion set-aside for transitional-housing and supportive-services-only projects for now; it is not a final merits ruling, a grant award, or evidence of program results.",
+    whyItMatters:
+      "Santa Clara County is a plaintiff, and Bay Area Continuums of Care face a December 1 federal award deadline. The interim order changes the current legal and funding posture without resolving the challenge.",
+    watch:
+      "Merits briefing, any request for further review, HUD implementation guidance, December 1 awards, Bay Area project-level gains or losses, service conditions, housing placements, and retention outcomes.",
+    geography: "United States · Santa Clara County and Bay Area CoCs",
+    sourceClass: "Primary federal appellate order · interim stay pending appeal",
+    publishedAt: "2026-09-16",
+    updatedAt: "2026-09-19T08:37:00-07:00",
+    sourceUrl: "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
+  },
+  {
+    id: "BE-2026-09-15-052",
+    rank: 52,
+    status: "IMPLEMENTATION",
+    title: "Berkeley begins Eighth-and-Harrison closure under disability accommodations",
+    summary:
+      "Berkeley began clearing the first block of the Eighth-and-Harrison encampment on September 15 after notice and reported court-ordered accommodations for residents with documented disabilities. Reporting described roughly 80 residents; available records do not establish permanent-housing placements or final closure outcomes.",
+    whyItMatters:
+      "The operation affects one of Berkeley's largest encampments. A June city health memo also draws an important boundary: two severe human leptospirosis cases occurred in a rat-infested RV about one mile away, not at Harrison, and testing found no evidence of human cases or rat-to-dog transmission at the Harrison site.",
+    watch:
+      "Compliance with disability accommodations, property storage, shelter and housing offers, displacement, sanitation conditions, remaining blocks, court filings, complaints, and durable housing outcomes.",
+    geography: "Berkeley · Alameda County",
+    sourceClass: "Local reporting cross-checked against a City of Berkeley public-health memorandum",
+    publishedAt: "2026-09-15",
+    updatedAt: "2026-09-19T08:37:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/berkeley-encampment-closure-22433480.php",
+  },
+  {
+    id: "BE-2026-09-14-051",
+    rank: 51,
+    status: "IMPLEMENTATION",
+    title: "California adds notice and data-error safeguards to 2027 Medi-Cal work rules",
+    summary:
+      "Chaptered on September 14, AB 2161 updates California's implementation of federally required community-engagement rules for specified Medi-Cal expansion adults. It requires confirmation of conflicting data before adverse action, notices in multiple formats, continued coverage during a 30-day verification period, review of other eligibility pathways, and good cause when a beneficiary attests that a notice was missed.",
+    whyItMatters:
+      "The federal requirement may affect adults with unstable housing, irregular work, or unreliable mail and digital access. The state law adds procedural safeguards but does not repeal the federal rule, appropriate implementation money, or establish how many people will retain or lose coverage.",
+    watch:
+      "Federal approvals, systems readiness, implementation no earlier than January 1, 2027, appropriations, exemptions, notices, administrative errors, appeals, terminations, reinstatements, and housing-status impacts.",
+    geography: "California · direct Bay Area Medi-Cal relevance",
+    sourceClass: "Primary chaptered statute · Chapter 209, Statutes of 2026",
+    publishedAt: "2026-09-14",
+    updatedAt: "2026-09-19T08:37:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2161",
+  },
+  {
+    id: "BE-2026-09-14-050",
+    rank: 50,
+    status: "IMPLEMENTATION",
+    title: "California expands campus-housing protections for students with homelessness or foster-care histories",
+    summary:
+      "AB 2766, chaptered September 14, requires California Community Colleges that maintain student housing to prioritize eligible current and former homeless and foster youth, defer or waive upfront housing payments until financial aid is disbursed, and protect housing applications from cancellation solely for nonpayment before disbursement. CSU requirements continue; UC provisions depend on a Regents resolution.",
+    whyItMatters:
+      "Upfront deposits and academic-break closures can destabilize students without family housing. The statute changes application and payment protections where campus housing exists, but it creates no new beds, makes no appropriation, and does not erase the ultimate housing charge.",
+    watch:
+      "Campus notices and applications, UC Regents action, financial-aid timing, break housing, denials and cancellations, complaints, available bed counts, appropriations, and student housing stability.",
+    geography: "California · Bay Area public colleges and universities",
+    sourceClass: "Primary chaptered statute · Chapter 216, Statutes of 2026",
+    publishedAt: "2026-09-14",
+    updatedAt: "2026-09-19T08:37:00-07:00",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2766",
+  },
+  {
+    id: "BE-2026-09-13-049",
+    rank: 49,
+    status: "WATCH",
+    title: "HUD proposes new CoC incentives after courts halted similar FY 2026 set-asides",
+    summary:
+      "A September 11 Federal Register notice proposes incentives or competitive bonuses in future Continuum of Care funding opportunities for transitional housing, employment and behavioral-health services, individualized service agreements, sober housing, and first-responder coordination. The notice opens a comment process; it does not create a new eligible CoC component, award money, or change current grants by itself.",
+    whyItMatters:
+      "Bay Area Continuums of Care depend on federal awards. If HUD later adopts the proposal in a funding notice, scoring incentives could change which local project models are competitive and how providers document service participation.",
+    watch:
+      "Comments due October 13, HUD's final response, future CoC funding notices, Bay Area project scoring, statutory challenges, renewed litigation, award mix, service conditions, housing placements, and retention outcomes.",
+    geography: "United States · direct Bay Area funding relevance",
+    sourceClass: "Primary Federal Register notice · proposed funding incentives; no current award or program change",
+    publishedAt: "2026-09-11",
+    updatedAt: "2026-09-13T08:10:00-07:00",
+    sourceUrl: "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm",
+  },
+  {
+    id: "BE-2026-09-11-048",
+    rank: 48,
+    status: "WATCH",
+    title: "San Francisco proposes six-part tenant package as rents rise",
+    summary:
+      "Mayor Daniel Lurie announced six proposed ordinances and more than $30 million in planned tenant protections. The package includes $3 million for full-scope eviction counsel, legislation to unlock $27 million for approximately 650 households facing expiring federal voucher support, a $1 million rights campaign, higher Ellis Act relocation payments, a 10% annual cap on banked rent increases, and new tenant notices. The announcement does not itself enact the ordinances or establish expenditure or outcomes.",
+    whyItMatters:
+      "The proposals directly address eviction, sudden rent increases, and the risk that extremely low-income households lose rental assistance when federal Emergency Housing Voucher funding expires.",
+    watch:
+      "Board file numbers and operative text, committee hearings, votes, appropriations and funding source, mayoral signature, effective dates, eligibility rules, households actually served, eviction filings, subsidy transitions, displacement, and housing retention.",
+    geography: "San Francisco",
+    sourceClass: "Primary mayoral announcement · proposed legislation and planned investment; enactment and expenditure not established",
+    publishedAt: "2026-09-10",
+    updatedAt: "2026-09-11T08:56:00-07:00",
+    sourceUrl:
+      "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency",
+  },
+  {
+    id: "BE-2026-09-11-047",
+    rank: 47,
+    status: "IMPLEMENTATION",
+    title: "$27 million tax-credit award moves 54-home West Marin project toward construction",
+    summary:
+      "Marin County says Tamalko Homes, a partnership of Eden Housing and the Community Land Trust Association of West Marin, received low-income housing tax credits expected to generate approximately $27 million in project equity. The former Coast Guard site in Point Reyes Station is planned for 54 permanently affordable homes, with construction targeted for January 2027 and occupancy in 2028; no homes have yet been delivered.",
+    whyItMatters:
+      "The award supplies the project's reported final major financing piece and advances the largest affordable-housing development planned in West Marin, including homes intended for low-income households and agricultural workers.",
+    watch:
+      "The controlling TCAC award record, financial closing, final financing stack, permits, construction start and completion, income-restricted unit mix, lease-up, agricultural-worker set-asides, operating performance, and long-term affordability compliance.",
+    geography: "Point Reyes Station · Marin County",
+    sourceClass: "Primary county project announcement · tax-credit award reported; closing, construction, and occupancy pending",
+    publishedAt: "2026-09-09",
+    updatedAt: "2026-09-11T08:56:00-07:00",
+    sourceUrl:
+      "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site",
+  },
+  {
+    id: "BE-2026-09-10-046",
+    rank: 46,
+    status: "IMPLEMENTATION",
+    title: "Oakland opens a 2026–28 qualification pool for homelessness-service providers",
+    summary:
+      "Oakland has issued a Request for Qualifications covering nine service categories, including shelter operations, rapid rehousing, permanent supportive housing services, outreach, health and hygiene, technical assistance, and housing-facility project management. Qualification makes a provider eligible for later opportunities as funding becomes available; it is not a contract award.",
+    whyItMatters:
+      "The procurement will shape which organizations may compete for future homelessness contracts and what evidence of capacity, equity practice, and performance the city requires at the gateway.",
+    watch:
+      "RFQ addenda, the qualified-provider list, later solicitations and scoring, award values, conflicts disclosures, service continuity, contract measures, housing placements, and retention outcomes.",
+    geography: "Oakland · Alameda County",
+    sourceClass: "Primary city procurement notice · future awards and outcomes not established",
+    publishedAt: "2026-09-10",
+    updatedAt: "2026-09-10T08:52:00-07:00",
+    sourceUrl:
+      "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+  },
+  {
+    id: "BE-2026-09-08-045",
+    rank: 45,
+    status: "WATCH",
+    title: "Brisbane housing-law noncompliance shifts the Baylands debate toward enforcement",
+    summary:
+      "Brisbane is out of compliance with state housing law after delays adopting zoning for as many as 2,200 homes at the Baylands. Reporting says the city now faces possible penalties and builder's-remedy exposure ahead of an expected October vote.",
+    whyItMatters:
+      "The case tests whether housing-element enforcement changes local decisions on a major Bay Area site, not merely whether a plan is filed.",
+    watch:
+      "The October vote, HCD compliance correspondence, any builder's-remedy applications, environmental review, affordability requirements, permitting, and completed units.",
+    geography: "Brisbane · San Mateo County",
+    sourceClass: "Accountability journalism · city and state housing records required",
+    publishedAt: "2026-09-07",
+    updatedAt: "2026-09-08T09:00:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/bayarea/article/brisbane-baylands-housing-22403565.php",
+  },
+  {
+    id: "BE-2026-09-08-044",
+    rank: 44,
+    status: "IMPLEMENTATION",
+    title: "San Francisco begins an outcomes-focused reset of homelessness-service contracts",
+    summary:
+      "San Francisco is recompeting homelessness-service contracts and says future awards will place greater weight on measurable results. Providers warn that the reset may also reduce funding or disrupt services.",
+    whyItMatters:
+      "A procurement reset can improve accountability or simply change vendors and paperwork. The public test is continuity of care, transparent measures, contract performance, and durable housing outcomes.",
+    watch:
+      "Solicitations, scoring criteria, awarded contracts, transition plans, staffing and service continuity, outcome definitions, provider appeals, and published performance data.",
+    geography: "San Francisco",
+    sourceClass: "Regional reporting · procurement and performance records required",
+    publishedAt: "2026-09-06",
+    updatedAt: "2026-09-08T08:50:00-07:00",
+    sourceUrl:
+      "https://localnewsmatters.org/2026/09/06/san-francisco-ties-homelessness-contracts-to-results-as-service-providers-worry-about-cuts/",
+  },
+  {
+    id: "BE-2026-09-08-043",
+    rank: 43,
+    status: "WATCH",
+    title: "Oakland modular-housing contracts surface again in the federal corruption case",
+    summary:
+      "Newly released recordings cited in a federal court filing concern alleged pressure tied to modular-housing contracts. The recordings add detail to reporting on the case but do not establish guilt; all defendants have pleaded not guilty.",
+    whyItMatters:
+      "The allegations place procurement safeguards, vendor influence, contract selection, and oversight of public homelessness spending under direct scrutiny.",
+    watch:
+      "Court filings and rulings, trial evidence, procurement records, scoring and conflict disclosures, contract performance, and any official audit or corrective action.",
+    geography: "Oakland · Alameda County",
+    sourceClass: "Court-based reporting · allegations not findings",
+    publishedAt: "2026-09-05",
+    updatedAt: "2026-09-08T08:40:00-07:00",
+    sourceUrl: "https://www.sfchronicle.com/eastbay/article/sheng-thao-phone-call-yacht-andy-duong-22418140.php",
+  },
+  {
+    id: "BE-2026-09-08-042",
+    rank: 42,
+    status: "WATCH",
+    title: "Marin's 2026 count rises slightly while chronic homelessness doubles",
+    summary:
+      "Marin County's 2026 Point-in-Time count reports a small overall increase and a doubling of chronic homelessness, while the reported numbers for veterans, youth, and families declined.",
+    whyItMatters:
+      "The split trend cautions against treating a single countywide total as a complete performance measure and raises questions about inflow, duration, and durable exits.",
+    watch:
+      "The final PIT methodology, sheltered and unsheltered detail, HMIS inflow and exits, returns to homelessness, housing retention, subgroup definitions, and year-to-year comparability.",
+    geography: "Marin County",
+    sourceClass: "Regional data reporting · county PIT and HMIS records required",
+    publishedAt: "2026-09-04",
+    updatedAt: "2026-09-08T08:30:00-07:00",
+    sourceUrl: "https://localnewsmatters.org/2026/09/04/marin-county-homelessness-2026/",
+  },
+  {
     id: "BE-2026-08-14-040",
     rank: 40,
     status: "WATCH",
@@ -664,24 +1140,6 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
       "https://www.theguardian.com/us-news/2026/jul/10/housing-bill-becomes-law-without-trump-veto",
   },
   {
-    id: "BE-2026-07-10-004",
-    rank: 4,
-    status: "NEW",
-    title: "Federal executive power expands into election administration",
-    summary:
-      "President Trump dismissed the remaining members of the bipartisan Election Assistance Commission, leaving the commission without Senate-confirmed leadership. Reuters subsequently reported that administration officials had explored emergency and administrative routes to bypass the commission while seeking proof-of-citizenship and voting-system changes.",
-    whyItMatters:
-      "The EAC supports state and local election administrators, certifies voting systems, and administers election-security resources. The combination of leadership removal and reported bypass planning materially increases legal, operational, and democratic-risk concerns before the 2026 midterms.",
-    watch:
-      "Replacement nominations, litigation, emergency-power claims, voter-registration form changes, voting-system guidance, grant disbursement, and state contingency planning.",
-    geography: "United States · all Bay Area counties",
-    sourceClass: "National investigative journalism · federal governance",
-    publishedAt: "2026-07-10",
-    updatedAt: "2026-07-11T08:05:00-07:00",
-    sourceUrl:
-      "https://www.reuters.com/legal/government/trump-officials-sought-ways-sidestep-election-agency-before-firings-sources-say-2026-07-11/",
-  },
-  {
     id: "BE-2026-07-10-003",
     rank: 3,
     status: "WATCH",
@@ -732,5 +1190,22 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     sourceClass: "State policy · county implementation watch",
     publishedAt: "2026-07-01",
     updatedAt: "2026-07-10T10:00:00-07:00",
+  },
+  {
+    id: "BE-2026-08-22-041",
+    rank: 41,
+    status: "WATCH",
+    title: "Bay Area homelessness declines in several 2026 counts, but housing security remains unresolved",
+    summary:
+      "A May–August 2026 review of official Point-in-Time results, government releases, research, and reputable reporting finds meaningful declines in Alameda County and Oakland, with a broader regional decline across several reporting counties. The evidence is uneven: San Mateo and Napa rose, San Francisco changed its counting method and reported an increase in family homelessness, Berkeley sweep litigation foregrounded disability and property rights, Richmond continued temporary supportive housing, and Antioch rejected a major Homekey+ proposal. The synthesis concludes that the region is managing scarcity rather than ending it.",
+    whyItMatters:
+      "The headline change is visible homelessness, not proof that housing insecurity has been solved. The relevant accountability test is whether people move into durable housing, whether returns to homelessness fall, whether families and people with disabilities are protected during transitions, whether public funds produce completed and occupied units, and whether temporary programs become permanent exits.",
+    watch:
+      "Final 2026 PIT reports and methodology appendices for all nine counties; sheltered versus unsheltered changes; county HMIS inflow, exits, returns, and retention; permanent-housing and rental-assistance placements; encampment closure and displacement records; Berkeley litigation; Richmond temporary-housing expiration; Antioch’s alternative plan after rejecting Homekey+; and exposure to federal funding changes.",
+    geography: "Bay Area · nine-county regional relevance",
+    sourceClass: "Bay Evidence synthesis · official counts, government records, university research, and reputable journalism",
+    publishedAt: "2026-08-22",
+    updatedAt: "2026-08-22T20:00:00-07:00",
+    sourceUrl: "https://docs.google.com/document/d/1ZjnFMI58v63R69dqQ8cTdQLgU-exfHgnVI1fMvn8N5c/edit",
   },
 ];

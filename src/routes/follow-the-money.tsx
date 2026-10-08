@@ -1,12 +1,20 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
-import { EditorialImage } from "@/components/editorial-image";
-import { EDITORIAL_IMAGES } from "@/lib/editorial-images";
 import { MONEY_CHAIN } from "@/lib/accountability-architecture";
 import { SPEND_ROWS, HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
 
 export const Route = createFileRoute("/follow-the-money")({
-  head: () => ({ meta: [{ title: "Follow the Money · Bay Evidence" }] }),
+  head: () => ({
+    meta: [
+      { title: "Follow the Money · Framework + Partial Ledger · Bay Evidence" },
+      {
+        name: "description",
+        content:
+          "A Bay Evidence fiscal-accountability framework and partial ledger connecting appropriations, expenditures, providers, capacity, people served, and durable outcomes where the public record permits.",
+      },
+    ],
+    links: [{ rel: "canonical", href: "/follow-the-money" }],
+  }),
   component: FollowMoneyPage,
 });
 
@@ -57,20 +65,26 @@ function FollowMoneyPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Fiscal Accountability"
+        eyebrow="Fiscal Accountability · Framework + Partial Ledger"
         title="Follow the money all the way to durable outcomes"
-        lede="A spending total does not show what was delivered or whether conditions improved. Public accountability requires connecting money to contracts, capacity, people served, housing outcomes, safety, retention, and returns to homelessness."
+        lede="This is a published method and a partial ledger, not yet a comprehensive expenditure-to-outcome database. A spending total does not show what was delivered or whether conditions improved."
       />
       <main className="mx-auto max-w-6xl space-y-12 px-6 py-10">
-        <EditorialImage image={EDITORIAL_IMAGES.civic} ratio="wide" />
+        <section className="border-l-4 border-brick bg-muted/20 p-5 text-sm leading-relaxed text-foreground/85">
+          <strong>Current status:</strong> framework + partial ledger. The page is intentionally
+          explicit about where the chain breaks. Rows are not described as complete unless
+          appropriation, expenditure, delivery, people served, and durable outcome evidence can be
+          matched for the same program and period.
+        </section>
 
         <section className="border border-border p-6">
-          <div className="small-caps text-xs text-brick">Equal track with Evidence Briefs</div>
+          <div className="small-caps text-xs text-brick">Publication track</div>
           <p className="mt-3 text-sm leading-relaxed text-foreground/85">
-            Follow the Money briefs are published on the same cadence as Evidence Briefs. Each is a
-            separate downloadable PDF under the Beyond Visibility publication system. One series asks
-            what the record shows; this series asks where the dollars went and what durable result is
-            documented.
+            Follow the Money briefs may be published alongside Evidence Briefs when the source
+            record is strong enough. One series asks what the evidence record shows; this series
+            asks where the dollars went and what durable result is documented. The on-site ledger
+            remains partial until that chain can be demonstrated across more programs and
+            jurisdictions.
           </p>
           <div className="mt-4 flex flex-wrap gap-4 text-sm">
             <Link to="/reports" className="font-semibold text-brick hover:underline">
@@ -115,14 +129,16 @@ function FollowMoneyPage() {
               “What did the money buy, who delivered it, who received it, and what happened next?”
             </p>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              The answer should identify the population served, the time period, the outcome measured,
-              and whether the result lasted.
+              The answer should identify the population served, the time period, the outcome
+              measured, and whether the result lasted.
             </p>
           </div>
         </section>
 
         <section>
-          <div className="small-caps text-xs text-brick">Seven questions for every funding claim</div>
+          <div className="small-caps text-xs text-brick">
+            Seven questions for every funding claim
+          </div>
           <ol className="mt-5 divide-y divide-border border-y border-border">
             {QUESTIONS.map((question, index) => (
               <li key={question} className="grid grid-cols-[3rem_1fr] gap-4 py-4">
@@ -134,7 +150,9 @@ function FollowMoneyPage() {
         </section>
 
         <section>
-          <div className="small-caps text-xs text-brick">Where the public record usually breaks</div>
+          <div className="small-caps text-xs text-brick">
+            Where the public record usually breaks
+          </div>
           <h2 className="mt-2 font-serif text-3xl">Chain breaks</h2>
           <div className="mt-6 divide-y divide-border border-y border-border">
             {CHAIN_BREAKS.map((item) => (
@@ -147,7 +165,9 @@ function FollowMoneyPage() {
         </section>
 
         <section>
-          <div className="small-caps text-xs text-brick">Verified anchors in the ledger</div>
+          <div className="small-caps text-xs text-brick">
+            Verified anchors in the partial ledger
+          </div>
           <h2 className="mt-2 font-serif text-3xl">What the public record currently shows</h2>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
             Figures below are limited to primary allocation or adopted-budget sources already in the
@@ -160,7 +180,8 @@ function FollowMoneyPage() {
               <div className="small-caps text-xs text-brick">HHAP + Homekey (Bay Area)</div>
               <div className="mt-2 font-serif text-3xl">{usd(HHAP_HOMEKEY_TOTAL)}</div>
               <p className="mt-2 text-xs text-muted-foreground">
-                Sum of tracked state program awards in the ledger. Allocated, not necessarily expended.
+                Sum of tracked state program awards in the ledger. Allocated, not necessarily
+                expended.
               </p>
             </div>
             <div className="border border-border p-5">
@@ -168,7 +189,9 @@ function FollowMoneyPage() {
               <div className="mt-2 space-y-1">
                 {sfRows.map((r) => (
                   <div key={r.id} className="flex justify-between gap-4 text-sm">
-                    <span className="text-muted-foreground">{r.program.replace("HSH Department Budget ", "")}</span>
+                    <span className="text-muted-foreground">
+                      {r.program.replace("HSH Department Budget ", "")}
+                    </span>
                     <span className="font-mono font-semibold">{usd(r.allocated)}</span>
                   </div>
                 ))}
@@ -185,7 +208,9 @@ function FollowMoneyPage() {
                 <tr className="border-b border-border bg-muted/40 text-left">
                   <th className="px-4 py-3 font-medium text-muted-foreground">Program</th>
                   <th className="px-4 py-3 font-medium text-muted-foreground">Jurisdiction</th>
-                  <th className="px-4 py-3 text-right font-medium text-muted-foreground">Allocated</th>
+                  <th className="px-4 py-3 text-right font-medium text-muted-foreground">
+                    Allocated
+                  </th>
                   <th className="px-4 py-3 text-right font-medium text-muted-foreground">Units</th>
                   <th className="px-4 py-3 font-medium text-muted-foreground">Source</th>
                 </tr>
@@ -195,7 +220,9 @@ function FollowMoneyPage() {
                   <tr key={r.id} className="border-b border-border last:border-0">
                     <td className="px-4 py-3 font-serif">{r.program}</td>
                     <td className="px-4 py-3">{r.jurisdiction}</td>
-                    <td className="px-4 py-3 text-right font-mono font-semibold">{usd(r.allocated)}</td>
+                    <td className="px-4 py-3 text-right font-mono font-semibold">
+                      {usd(r.allocated)}
+                    </td>
                     <td className="px-4 py-3 text-right font-mono">
                       {r.unitsProduced?.toLocaleString() ?? "—"}
                     </td>

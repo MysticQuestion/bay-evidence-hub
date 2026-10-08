@@ -1,0 +1,24 @@
+{
+  "name": "Bay Evidence",
+  "short_name": "Bay Evidence",
+  "description": "Independent research on housing, homelessness, displacement, and public systems in Alameda, San Francisco, and Contra Costa.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#191816",
+  "theme_color": "#191816",
+  "icons": [
+    {
+      "src": "/brand/bay-evidence-mark-transparent.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/bay-evidence-mark.webp",
+      "sizes": "320x320",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
