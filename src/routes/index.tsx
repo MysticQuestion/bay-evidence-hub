@@ -529,7 +529,11 @@ function HomePage() {
                 <div className="font-serif text-lg">Follow the Money</div>
                 <div className="mt-1 text-xs text-muted-foreground">Funding-to-outcome chain</div>
               </Link>
-              <Link to="/counties/alameda" className="bg-background p-4 transition hover:bg-muted/30">
+              <Link
+                to="/counties/$slug"
+                params={{ slug: "alameda" }}
+                className="bg-background p-4 transition hover:bg-muted/30"
+              >
                 <div className="font-serif text-lg">Alameda evidence room</div>
                 <div className="mt-1 text-xs text-muted-foreground">County records and counts</div>
               </Link>
