@@ -6,6 +6,18 @@ import { GlobalSearch } from "@/components/global-search";
 const SUPPORT_URL = "mailto:editor@bayevidence.com";
 const EDITORIAL_EMAIL = "editor@bayevidence.com";
 
+const THEME_COLORS = {
+  dark: "#111c28",
+  light: "#f4efe6",
+} as const;
+
+function applyTheme(theme: "light" | "dark") {
+  document.documentElement.dataset.theme = theme;
+  document
+    .querySelector('meta[name="theme-color"]')
+    ?.setAttribute("content", THEME_COLORS[theme]);
+}
+
 const NAV = [
   { to: "/changes", label: "Latest" },
   { to: "/reports", label: "Investigations" },
@@ -24,7 +36,7 @@ export function SiteHeader() {
     const saved = window.localStorage.getItem("bay-evidence-theme");
     const initial = saved === "light" ? "light" : "dark";
     setTheme(initial);
-    document.documentElement.dataset.theme = initial;
+    applyTheme(initial);
 
     const updateScroll = () => {
       setTight(window.scrollY > 40);
@@ -41,7 +53,7 @@ export function SiteHeader() {
   const toggleTheme = () => {
     const next = theme === "dark" ? "light" : "dark";
     setTheme(next);
-    document.documentElement.dataset.theme = next;
+    applyTheme(next);
     window.localStorage.setItem("bay-evidence-theme", next);
   };
 
