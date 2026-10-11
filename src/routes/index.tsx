@@ -414,7 +414,11 @@ function HomePage() {
               </div>
               <div className="font-mono text-[9px] uppercase tracking-wider text-muted-foreground">USD millions</div>
             </div>
-            <div className="mt-5 h-72 w-full">
+            <div
+              className="mt-5 h-72 w-full"
+              role="img"
+              aria-label="Bar chart of Bay Area Homekey awards by funding round, in millions of dollars. Exact values are available in the spending ledger and chart tooltip."
+            >
               <ResponsiveContainer>
                 <BarChart data={homekeyChart} margin={{ top: 10, right: 10, left: 0, bottom: 10 }}>
                   <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
