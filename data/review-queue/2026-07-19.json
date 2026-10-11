@@ -1,0 +1,69 @@
+{
+  "retrievalDate": "2026-07-19",
+  "status": "REVIEW_QUEUE",
+  "items": [
+    {
+      "provisionalId": "BE-INTAKE-2026-07-19-ALAMEDA-ASHBY-BART-TOD-001",
+      "title": "Ashby BART West Lot proposal advances with approximately 600 homes, half permanently affordable",
+      "publisher": "Bay Area Rapid Transit District",
+      "author": "BART",
+      "url": "https://www.bart.gov/about/business/tod/ashby",
+      "publicationDate": "2026-07-15",
+      "retrievalDate": "2026-07-19",
+      "geography": ["Berkeley", "Alameda County", "Bay Area Rapid Transit District"],
+      "topicTags": ["transit-oriented development", "affordable housing", "public land", "BART", "displacement", "housing production"],
+      "systemTags": ["regional transit agency", "land disposition", "housing finance", "planning and entitlements"],
+      "sourceClass": "Authoritative regional-agency project record",
+      "evidenceTier": "Tier 1 primary institutional source",
+      "freshnessState": "NEW_OR_MATERIALLY_UPDATED",
+      "evidenceQualityState": "PRIMARY_SOURCE_REVIEW_REQUIRED",
+      "summary": "BART's current Ashby West Lot concept proposes five buildings of six to eight stories, approximately 600 apartments with half permanently affordable, about 25,000 square feet of commercial and nonprofit space, and new station-access and public-space improvements. BART lists planning approvals for late 2026 and first-phase groundbreaking in late 2028 or 2029. Public input opportunities are scheduled for July 22 and July 25, 2026.",
+      "methodologicalLimitations": "The project remains in predevelopment. Proposed unit counts, affordability shares, uses, costs, and dates are not delivered outcomes. The public webpage does not establish the income bands, term and enforcement mechanism for affordability, financing sources, relocation impacts, final ground-lease economics, or whether the project will receive all required approvals.",
+      "suggestedRelatedRecords": [
+        "Exclusive Negotiating Agreement and amendments",
+        "BART Board selection and authorization materials",
+        "Developer financial-capacity and project-feasibility submissions",
+        "Draft and executed ground lease or option agreement",
+        "City of Berkeley objective design standards and entitlement application",
+        "Affordability term sheet by AMI level and unit type",
+        "Environmental review and transportation analysis",
+        "Berkeley Flea Market, merchant, and community-impact agreements",
+        "Public comments and meeting materials from July 16, July 22, and July 25",
+        "Construction financing, subsidy commitments, and delivery milestones"
+      ],
+      "reviewPriority": "HIGH",
+      "verificationStatus": "UNREVIEWED"
+    },
+    {
+      "provisionalId": "BE-INTAKE-2026-07-19-ALAMEDA-ROCKRIDGE-HOUSING-001",
+      "title": "Rockridge opposition tests Oakland's transit-oriented housing and state density-bonus regime",
+      "publisher": "San Francisco Chronicle",
+      "author": "Joe Garofoli",
+      "url": "https://www.sfchronicle.com/politics/joegarofoli/article/rockridge-oakland-housing-home-22345649.php",
+      "publicationDate": "2026-07-19",
+      "retrievalDate": "2026-07-19",
+      "geography": ["Rockridge", "Oakland", "Alameda County"],
+      "topicTags": ["housing development", "density bonus", "transit-oriented development", "neighborhood opposition", "displacement", "senior housing"],
+      "systemTags": ["Oakland planning", "state housing law", "land use", "BART-adjacent development"],
+      "sourceClass": "Reputable local journalism",
+      "evidenceTier": "Tier 2 journalism requiring primary-record corroboration",
+      "freshnessState": "NEW",
+      "evidenceQualityState": "CLAIMS_REQUIRE_DOCUMENTARY_CONFIRMATION",
+      "summary": "New reporting describes opposition in Rockridge to a proposed 415-unit high-rise project near BART that would replace a Trader Joe's site and use California density-bonus provisions. The dispute provides a current case study in the collision between state housing mandates, neighborhood political power, transit-oriented growth, senior housing claims, and concerns about scale and commercial displacement.",
+      "methodologicalLimitations": "The article is a political and explanatory account, not the entitlement record. Unit count, affordability levels, senior-housing restrictions, density-bonus calculations, tenant or commercial displacement, traffic impacts, ownership, financing, and legal eligibility must be verified through Oakland planning files and the developer's application.",
+      "suggestedRelatedRecords": [
+        "Oakland planning application and project plans",
+        "Density-bonus calculation and concession or waiver requests",
+        "Environmental review and transportation analysis",
+        "Ownership and development-entity records",
+        "Affordable-housing and senior-occupancy covenants",
+        "Commercial tenant notices and relocation arrangements",
+        "Public comments, neighborhood petitions, and hearing records",
+        "Correspondence involving state legislators, city officials, BART, and the developer",
+        "Property-tax and parcel history relevant to the site's redevelopment economics"
+      ],
+      "reviewPriority": "HIGH",
+      "verificationStatus": "UNREVIEWED"
+    }
+  ]
+}

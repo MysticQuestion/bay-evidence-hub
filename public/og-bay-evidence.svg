@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Bay Evidence</title>
+  <desc id="desc">Independent research on housing, homelessness, displacement, and public systems in Alameda, San Francisco, and Contra Costa.</desc>
+  <rect width="1200" height="630" fill="#fff"/>
+  <g opacity=".035" stroke="#000">
+    <path d="M0 88H1200M0 176H1200M0 264H1200M0 352H1200M0 440H1200M0 528H1200"/>
+    <path d="M88 0V630M176 0V630M264 0V630M352 0V630M440 0V630M528 0V630M616 0V630M704 0V630M792 0V630M880 0V630M968 0V630M1056 0V630M1144 0V630"/>
+  </g>
+  <circle cx="92" cy="105" r="7" fill="#1b2bd4"/>
+  <text x="122" y="126" font-family="Georgia,serif" font-size="72" font-weight="600" letter-spacing="-2" fill="#000">Bay Evidence</text>
+  <rect x="84" y="214" width="1032" height="1" fill="#000" opacity=".16"/>
+  <text x="84" y="318" font-family="Georgia,serif" font-size="48" fill="#000">Evidence before inference.</text>
+  <text x="84" y="382" font-family="monospace" font-size="18" letter-spacing="3" fill="#1b2bd4">ALAMEDA · SAN FRANCISCO · CONTRA COSTA</text>
+  <text x="84" y="526" font-family="sans-serif" font-size="25" fill="#000" opacity=".64">Housing · Homelessness · Displacement · Public systems</text>
+  <text x="84" y="574" font-family="monospace" font-size="16" fill="#000" opacity=".42">BAYEVIDENCE.COM</text>
+</svg>

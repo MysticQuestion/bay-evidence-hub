@@ -1,143 +1,161 @@
-import { useMemo, useState } from "react";
+import { Link } from "@tanstack/react-router";
 import { BREAKING_DEVELOPMENTS, type BreakingDevelopment } from "@/lib/breaking-developments";
 
 const STATUS_LABELS = {
-  NEW: "Breaking",
+  NEW: "New",
   WATCH: "Watch",
   IMPLEMENTATION: "Implementation",
 } as const;
 
-export function BreakingDevelopments() {
-  const items = useMemo(
-    () => [...BREAKING_DEVELOPMENTS].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)),
-    [],
-  );
-  const [activeId, setActiveId] = useState(items[0]?.id ?? "");
-  const active = items.find((item) => item.id === activeId) ?? items[0];
+type BreakingDevelopmentsProps = {
+  compact?: boolean;
+  limit?: number;
+};
 
-  if (!active) return null;
+export function BreakingDevelopments({ compact = false, limit }: BreakingDevelopmentsProps) {
+  const sorted = [...BREAKING_DEVELOPMENTS].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+  const currentMonth = sorted[0]?.publishedAt.slice(0, 7);
+  const items = currentMonth
+    ? sorted.filter((item) => item.publishedAt.startsWith(currentMonth))
+    : [];
+  const visible = typeof limit === "number" ? items.slice(0, limit) : items;
+
+  if (!items.length) return null;
+
+  const archiveLabel = `View ${formatMonth(currentMonth)} Evidence Ledger →`;
+
+  if (compact) {
+    return (
+      <aside aria-labelledby="development-feed-title" className="development-side-feed">
+        <header className="development-side-feed__header">
+          <div>
+            <div className="stone-section-kicker">Monthly development feed</div>
+            <h2 id="development-feed-title" className="mt-3 font-serif text-2xl">
+              {formatMonth(currentMonth)}
+            </h2>
+          </div>
+          <span className="development-side-feed__count">
+            {items.length} update{items.length === 1 ? "" : "s"}
+          </span>
+        </header>
+
+        <ol
+          className="development-side-feed__scroll"
+          tabIndex={0}
+          aria-label={`${formatMonth(currentMonth)} developments`}
+        >
+          {items.map((item) => (
+            <CompactDevelopment key={item.id} item={item} />
+          ))}
+        </ol>
+
+        <footer className="development-side-feed__footer">
+          <p>
+            New monthly releases appear here automatically. Earlier months remain available in the
+            permanent archive.
+          </p>
+          <Link to="/developments">{archiveLabel}</Link>
+        </footer>
+      </aside>
+    );
+  }
 
   return (
-    <section aria-labelledby="breaking-developments-title" className="border-y-2 border-[var(--stone-ink)] bg-[var(--stone-ink)] text-[var(--stone-paper-light)]">
-      <style>{`
-        @keyframes bay-evidence-ticker {
-          from { transform: translateX(0); }
-          to { transform: translateX(-50%); }
-        }
-        @keyframes bay-evidence-live-dot {
-          0%, 100% { opacity: .38; transform: scale(.88); }
-          50% { opacity: 1; transform: scale(1.08); }
-        }
-        .be-ticker-track {
-          width: max-content;
-          animation: bay-evidence-ticker 34s linear infinite;
-          will-change: transform;
-        }
-        .be-live-dot { animation: bay-evidence-live-dot 1.7s ease-in-out infinite; }
-        .be-ticker:hover .be-ticker-track,
-        .be-ticker:focus-within .be-ticker-track { animation-play-state: paused; }
-        @media (prefers-reduced-motion: reduce) {
-          .be-ticker-track, .be-live-dot { animation: none; }
-        }
-      `}</style>
-
-      <div className="mx-auto max-w-7xl px-6">
-        <div className="flex items-center gap-3 border-b border-white/25 py-3">
-          <span className="be-live-dot h-2.5 w-2.5 rounded-full bg-[#d84d3f]" aria-hidden="true" />
-          <div className="font-mono text-[11px] font-bold uppercase tracking-[0.19em]">Live Evidence Desk</div>
-          <div className="ml-auto font-mono text-[10px] uppercase tracking-[0.14em] text-white/60">Updated July 10, 2026 · Pacific</div>
-        </div>
-
-        <div className="be-ticker overflow-hidden border-b border-white/25 py-3" aria-label="Breaking development headlines">
-          <div className="be-ticker-track flex items-center whitespace-nowrap">
-            {[...items, ...items].map((item, index) => (
-              <button
-                key={`${item.id}-${index}`}
-                type="button"
-                onClick={() => setActiveId(item.id)}
-                className="mx-6 inline-flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.08em] text-white/85 transition hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
-              >
-                <span className="font-bold text-[#f0b35a]">{STATUS_LABELS[item.status]}</span>
-                <span>{item.title}</span>
-                <span className="text-white/35">◆</span>
-              </button>
-            ))}
-          </div>
-        </div>
-
-        <div className="grid gap-0 lg:grid-cols-[minmax(0,1.45fr)_minmax(300px,.55fr)]">
-          <article className="border-white/20 py-7 pr-0 lg:border-r lg:pr-8">
-            <div className="flex flex-wrap items-center gap-2 font-mono text-[10px] uppercase tracking-[0.14em] text-white/55">
-              <span className="border border-white/35 px-2 py-1 text-[#f0b35a]">{STATUS_LABELS[active.status]}</span>
-              <span>{active.geography}</span>
-              <span>·</span>
-              <span>{active.id}</span>
-            </div>
-
-            <h2 id="breaking-developments-title" className="mt-5 max-w-4xl font-serif text-3xl leading-[1.05] md:text-5xl">
-              {active.title}
+    <section
+      aria-labelledby="development-feed-title"
+      className="border-t-2 border-[var(--stone-ink)] bg-[var(--stone-paper-light)]"
+    >
+      <div className="mx-auto max-w-7xl px-6 py-9">
+        <div className="flex flex-wrap items-end justify-between gap-4 border-b border-border pb-3">
+          <div>
+            <div className="stone-section-kicker">Monthly development feed</div>
+            <h2 id="development-feed-title" className="mt-2 font-serif text-2xl">
+              {formatMonth(currentMonth)}
             </h2>
-            <p className="mt-5 max-w-4xl font-serif text-lg leading-relaxed text-white/78">{active.summary}</p>
-
-            <div className="mt-7 grid gap-5 border-t border-white/25 pt-5 md:grid-cols-2">
-              <div>
-                <div className="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-[#f0b35a]">Why it matters</div>
-                <p className="mt-2 text-sm leading-relaxed text-white/72">{active.whyItMatters}</p>
-              </div>
-              <div>
-                <div className="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-[#f0b35a]">What to watch</div>
-                <p className="mt-2 text-sm leading-relaxed text-white/72">{active.watch}</p>
-              </div>
-            </div>
-
-            <div className="mt-6 flex flex-wrap items-center gap-3 font-mono text-[10px] uppercase tracking-[0.12em] text-white/50">
-              <span>{active.sourceClass}</span>
-              <span>·</span>
-              <span>Published {formatDate(active.publishedAt)}</span>
-              {active.sourceUrl ? (
-                <a href={active.sourceUrl} target="_blank" rel="noopener noreferrer" className="border-b border-white/40 text-white/80 hover:border-white hover:text-white">
-                  Open source ↗
-                </a>
-              ) : null}
-            </div>
-          </article>
-
-          <aside className="py-7 lg:pl-8" aria-label="Top five developments">
-            <div className="font-mono text-[10px] font-bold uppercase tracking-[0.17em] text-white/55">Top five developments</div>
-            <div className="mt-3 divide-y divide-white/20 border-y border-white/20">
-              {[...items]
-                .sort((a, b) => a.rank - b.rank)
-                .map((item) => (
-                  <DevelopmentButton key={item.id} item={item} active={item.id === active.id} onSelect={setActiveId} />
-                ))}
-            </div>
-          </aside>
+          </div>
+          <Link
+            to="/developments"
+            className="inline-flex min-h-11 items-center text-sm font-semibold text-[var(--stone-olive-dark)] underline decoration-transparent underline-offset-4 hover:decoration-current focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
+          >
+            {archiveLabel}
+          </Link>
         </div>
+        <p className="mt-3 font-mono text-[10px] uppercase tracking-[.12em] text-muted-foreground">
+          Showing {visible.length} of {items.length} consequential items this month. The ledger
+          keeps the full set.
+        </p>
+        <ol className="divide-y divide-border">
+          {visible.map((item) => (
+            <DevelopmentRow key={item.id} item={item} />
+          ))}
+        </ol>
       </div>
     </section>
   );
 }
 
-function DevelopmentButton({
-  item,
-  active,
-  onSelect,
-}: {
-  item: BreakingDevelopment;
-  active: boolean;
-  onSelect: (id: string) => void;
-}) {
+function CompactDevelopment({ item }: { item: BreakingDevelopment }) {
   return (
-    <button
-      type="button"
-      onClick={() => onSelect(item.id)}
-      aria-pressed={active}
-      className={`grid w-full grid-cols-[2rem_1fr] gap-3 py-4 text-left transition ${active ? "text-white" : "text-white/62 hover:text-white"}`}
-    >
-      <span className={`font-mono text-xs ${active ? "text-[#f0b35a]" : "text-white/35"}`}>{String(item.rank).padStart(2, "0")}</span>
-      <span className="font-serif text-base leading-snug">{item.title}</span>
-    </button>
+    <li className="development-side-feed__item">
+      <div className="flex items-center justify-between gap-3">
+        <time dateTime={item.publishedAt}>{formatDate(item.publishedAt)}</time>
+        <span>{STATUS_LABELS[item.status]}</span>
+      </div>
+      <h3>{item.title}</h3>
+      <p>{item.summary}</p>
+      <div className="development-side-feed__meta">{item.geography}</div>
+      {item.sourceUrl ? (
+        <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">
+          Read source ↗
+        </a>
+      ) : null}
+    </li>
   );
+}
+
+function DevelopmentRow({ item }: { item: BreakingDevelopment }) {
+  return (
+    <li className="grid gap-2 py-4 md:grid-cols-[9rem_minmax(0,1fr)_auto] md:gap-6">
+      <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+        <time dateTime={item.publishedAt}>{formatDate(item.publishedAt)}</time>
+        <div className="mt-1">{STATUS_LABELS[item.status]}</div>
+      </div>
+      <div className="min-w-0">
+        <h3 className="font-serif text-lg leading-snug">{item.title}</h3>
+        <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{item.summary}</p>
+        <div className="mt-2 font-mono text-[9px] uppercase tracking-wider text-muted-foreground">
+          {item.geography}
+        </div>
+      </div>
+      {item.sourceUrl ? (
+        <a
+          href={item.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-11 items-center self-center text-sm font-semibold text-[var(--stone-olive-dark)] underline decoration-transparent underline-offset-4 hover:decoration-current focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
+        >
+          Source ↗
+        </a>
+      ) : null}
+    </li>
+  );
+}
+
+export function developmentMonthKey(item: BreakingDevelopment) {
+  return item.publishedAt.slice(0, 7);
+}
+
+export function formatDevelopmentMonth(value: string) {
+  return formatMonth(value);
+}
+
+function formatMonth(value: string) {
+  const [year, month] = value.split("-").map(Number);
+  return new Intl.DateTimeFormat("en-US", {
+    month: "long",
+    year: "numeric",
+    timeZone: "America/Los_Angeles",
+  }).format(new Date(Date.UTC(year, month - 1, 15)));
 }
 
 function formatDate(value: string) {
@@ -146,5 +164,5 @@ function formatDate(value: string) {
     day: "numeric",
     year: "numeric",
     timeZone: "America/Los_Angeles",
-  }).format(new Date(`${value}T12:00:00-07:00`));
+  }).format(new Date(value + "T12:00:00-07:00"));
 }

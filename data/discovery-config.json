@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.0.0",
-  "lastReviewed": "2026-07-08",
+  "schemaVersion": "1.2.0",
+  "lastReviewed": "2026-09-19",
   "geographies": [
     "San Francisco Bay Area",
     "Alameda County",
@@ -12,6 +12,19 @@
     "Santa Clara County",
     "Solano County",
     "Sonoma County"
+  ],
+  "geographyExclusions": [
+    "Oakland County, Michigan",
+    "Richmond, British Columbia",
+    "Richmond Hill, Ontario",
+    "York Region, Ontario",
+    "New Zealand",
+    "Guangdong-Hong Kong-Macao Greater Bay Area",
+    "Guangdong",
+    "Hong Kong",
+    "Macao",
+    "Shenzhen",
+    "China"
   ],
   "topics": [
     "housing instability",
@@ -51,5 +64,46 @@
     "scholarly": "Candidate metadata may be ingested automatically. Findings and causal claims require human reading and review before public synthesis.",
     "journalism": "Store metadata, canonical URL, publication date, publisher/author, original short summary, tags, and corroboration notes. Do not mirror full article text.",
     "publicPosts": "Lead-only by default. Never classify a public/social post as VERIFIED evidence without corroboration from stronger sources."
-  }
+  },
+  "relevanceTerms": [
+    "homeless",
+    "housing instability",
+    "housing insecurity",
+    "supportive housing",
+    "affordable housing",
+    "student housing",
+    "eviction",
+    "displacement",
+    "rent burden",
+    "tenant protection",
+    "housing voucher",
+    "rental assistance",
+    "shelter system",
+    "encampment",
+    "coordinated entry",
+    "continuum of care",
+    "source of income",
+    "super-commut",
+    "housing discrimination"
+  ],
+  "titleExclusions": [
+    "animal shelter",
+    "veterinary shelter",
+    "rain shelter",
+    "storm shelter",
+    "shelter-in-place",
+    "phytoplankton",
+    "octopus",
+    "priority review voucher",
+    "book index",
+    "book front matter",
+    "preface",
+    "single-family house fire"
+  ],
+  "excludedCrossrefTypes": [
+    "book-chapter",
+    "book-section",
+    "reference-entry",
+    "component"
+  ]
 }

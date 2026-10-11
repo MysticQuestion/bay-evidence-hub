@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "checkedAt": "2026-07-11T14:33:32.974Z",
+  "checkedAt": "2026-10-11T18:09:21.676Z",
   "sources": {
     "SRC-HUD-AHAR": {
       "status": 202,
@@ -8,17 +8,17 @@
       "etag": null,
       "lastModified": null,
       "contentLength": 2407,
-      "sha256": "893257933055e98ceff4b3f8e45cf978f4026b1a5f9f8f2eac8d20fed059509c",
-      "checkedAt": "2026-07-11T14:33:32.974Z"
+      "sha256": "606ebb37e5e37915bf8381fd9d8b700d11e2099a3245e60fe40b4e1109f7424b",
+      "checkedAt": "2026-10-11T18:09:21.676Z"
     },
     "SRC-CA-HDIS": {
-      "status": null,
-      "finalUrl": "https://www.bcsh.ca.gov/calich/hdis.html",
+      "status": 200,
+      "finalUrl": "https://calich.ca.gov/",
       "etag": null,
       "lastModified": null,
-      "contentLength": null,
-      "sha256": null,
-      "checkedAt": "2026-07-11T14:33:32.974Z"
+      "contentLength": 50441,
+      "sha256": "242e0bb778f6b870d5e0245b22a7dd5dfa182aa30054a96d845fb6e47e9aa8f1",
+      "checkedAt": "2026-10-11T18:09:21.676Z"
     }
   }
 }

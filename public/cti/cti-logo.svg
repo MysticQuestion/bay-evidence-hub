@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Citizens Transparency Institute</title>
+  <desc id="desc">CTI institutional wordmark with a classical column and public-record documents integrated into the letter C.</desc>
+  <defs>
+    <style>
+      .navy{fill:#09243d}.blue{fill:#587f96}.pale{fill:#9ab6c4}.rule{stroke:#587f96;stroke-width:5}
+      .serif{font-family:Georgia,'Times New Roman',serif}.sans{font-family:Arial,Helvetica,sans-serif}
+    </style>
+  </defs>
+  <g aria-hidden="true">
+    <text x="48" y="330" class="navy serif" font-size="340" font-weight="700" letter-spacing="-24">C</text>
+    <text x="360" y="330" class="navy serif" font-size="340" font-weight="700" letter-spacing="-18">T</text>
+    <text x="700" y="330" class="navy serif" font-size="340" font-weight="700">I</text>
+
+    <g transform="translate(145 92)">
+      <path d="M72 38h112l38 38v66H72z" fill="#dbe6eb" stroke="#587f96" stroke-width="4"/>
+      <path d="M184 38v39h38" fill="none" stroke="#587f96" stroke-width="4"/>
+      <path d="M43 72h131l38 38v65H43z" fill="#eef3f5" stroke="#587f96" stroke-width="4"/>
+      <path d="M174 72v39h38" fill="none" stroke="#587f96" stroke-width="4"/>
+      <rect x="66" y="105" width="98" height="9" class="blue"/>
+      <rect x="66" y="127" width="77" height="9" class="pale"/>
+      <rect x="30" y="171" width="197" height="18" rx="2" class="navy"/>
+      <path d="M47 198h163l-8 15H55z" class="blue"/>
+      <rect x="64" y="218" width="28" height="92" class="navy"/>
+      <rect x="106" y="218" width="28" height="92" class="navy"/>
+      <rect x="148" y="218" width="28" height="92" class="navy"/>
+      <rect x="190" y="218" width="20" height="92" class="navy"/>
+    </g>
+
+    <text x="92" y="445" class="navy serif" font-size="94" font-weight="700" letter-spacing="20">CITIZENS</text>
+    <text x="77" y="555" class="navy serif" font-size="104" font-weight="700" letter-spacing="2">TRANSPARENCY</text>
+    <line x1="76" y1="625" x2="260" y2="625" class="rule"/>
+    <text x="290" y="647" class="navy sans" font-size="52" letter-spacing="22">INSTITUTE</text>
+    <line x1="935" y1="625" x2="1125" y2="625" class="rule"/>
+    <text x="170" y="714" class="blue sans" font-size="23" letter-spacing="8">FIND THE RECORD. TEST THE CLAIM. A MORE OPEN TOMORROW.</text>
+  </g>
+</svg>

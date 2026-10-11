@@ -4,8 +4,10 @@
 
 ### California as a Microcosm and Magnifier of National Homelessness
 
-**Prepared by:** Citizens Transparency Institute of the California San Francisco Bay Area  
-**Publication date:** July 2026  
+**Author:** Pure Street™  
+**Publication:** Bay Evidence · Citizens Transparency Institute  
+**Original publication date:** July 2026  
+**Current version:** 1.1 · August 10, 2026  
 **Series:** Research Report No. 1
 
 ---
@@ -30,7 +32,7 @@ This review concludes that American homelessness should be understood as a syste
 
 This review synthesizes government reports, peer-reviewed research, university-based policy research, nonprofit data analyses, and selected legal and accountability materials. Priority is given to primary administrative data, representative surveys, longitudinal research, quasi-experimental and randomized studies, systematic reviews, and official audits. California is treated as an analytical case through which national causal theories can be tested rather than as a self-contained regional anomaly.
 
-The review also subjects the supplied bibliography to a source-integrity audit. Several entries in the supplied list are verifiable and retained. Several projected publications have since become actual releases, most importantly HUD's 2025 AHAR Part 1, posted in May 2026. Other entries could not be located under the titles, authorship, journals, dates, or institutional imprints provided. Those items are not silently repeated as authoritative publications. Appendix A identifies their status. Verified replacement sources are supplied in the main bibliography. This is essential because a literature review is only as defensible as its citation chain.
+Bibliographic verification is a prepublication editorial control. Citations used in the report are checked against a stable publisher, journal, court, agency, or institutional record before publication. Entries that cannot be verified as written are excluded from the authoritative bibliography and are not used to support claims. When a citation is corrected, replaced, or removed after publication, the material change is recorded in the Bay Evidence corrections ledger and the report version is incremented.
 
 The period of emphasis is 2016 through July 2026, but foundational earlier studies are included where they establish durable empirical relationships or methods. The review distinguishes among four kinds of claims: descriptive claims about prevalence and composition; causal claims about entry into and persistence of homelessness; evaluative claims about interventions; and institutional claims about implementation and governance. These are not interchangeable. A cross-sectional survey can describe the people observed but cannot by itself establish community-level causes. A city comparison can identify structural correlates but may not explain individual pathways. An audit can establish data and oversight failures without proving that every funded program is ineffective. Maintaining those distinctions is central to the synthesis that follows.
 

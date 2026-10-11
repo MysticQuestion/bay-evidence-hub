@@ -1,0 +1,45 @@
+{
+  "id": "BE-INTAKE-2026-07-13-ROAD-HOUSING-001",
+  "title": "21st Century ROAD to Housing Act becomes law after presidential non-signature",
+  "publisher": "The Guardian",
+  "author": "Guardian US staff and wire reporting",
+  "url": "https://www.theguardian.com/us-news/2026/jul/10/housing-bill-becomes-law-without-trump-veto",
+  "publicationDate": "2026-07-11",
+  "retrievalDate": "2026-07-13",
+  "geography": [
+    "United States",
+    "California",
+    "San Francisco Bay Area"
+  ],
+  "topicTags": [
+    "federal housing policy",
+    "housing supply",
+    "permitting",
+    "manufactured housing",
+    "institutional investors",
+    "HUD implementation"
+  ],
+  "systemTags": [
+    "federal legislation",
+    "housing finance",
+    "regulatory implementation"
+  ],
+  "sourceClass": "national journalism",
+  "evidenceTier": "Tier 2 — reputable journalism pending official public-law text",
+  "freshnessState": "materially updated since prior run",
+  "evidenceQualityState": "UNREVIEWED",
+  "summary": "The 21st Century ROAD to Housing Act became law on July 11, 2026, after the President neither signed nor vetoed the measure within the constitutional presentment period. The development converts an earlier enactment watch into an implementation issue involving HUD rulemaking, appropriations, grant design, permitting reforms, manufactured-housing provisions, financing changes, and restrictions affecting institutional ownership of single-family homes.",
+  "methodologicalLimitations": [
+    "This record is based on reputable journalism rather than the authenticated public-law text.",
+    "Provision summaries differ across news accounts and must be checked against the enrolled bill and final public-law publication.",
+    "The practical Bay Area effect cannot be estimated until HUD publishes implementation guidance, funding notices, and regulatory timelines."
+  ],
+  "suggestedRelatedRecords": [
+    "BE-2026-07-10-005",
+    "Official public-law text and enrolled bill",
+    "HUD implementation guidance and notices of funding opportunity",
+    "California HCD and Bay Area jurisdiction implementation analyses"
+  ],
+  "reviewPriority": "HIGH",
+  "verificationRule": "Do not promote to VERIFIED until the official public-law text and enactment date are confirmed from a federal primary source."
+}

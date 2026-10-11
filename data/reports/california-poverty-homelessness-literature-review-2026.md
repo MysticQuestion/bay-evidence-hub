@@ -4,8 +4,10 @@
 
 ### California as a Microcosm and Magnifier of National Homelessness
 
-**Prepared by:** Citizens Transparency Institute of the California San Francisco Bay Area  
-**Publication date:** July 2026  
+**Author:** Pure Street™  
+**Publication:** Bay Evidence · Citizens Transparency Institute  
+**Original publication date:** July 2026  
+**Current version:** 1.1 · August 10, 2026  
 **Series:** Research Report No. 1
 
 ---
@@ -30,7 +32,7 @@ This review concludes that American homelessness should be understood as a syste
 
 This review synthesizes government reports, peer-reviewed research, university-based policy research, nonprofit data analyses, and selected legal and accountability materials. Priority is given to primary administrative data, representative surveys, longitudinal research, quasi-experimental and randomized studies, systematic reviews, and official audits. California is treated as an analytical case through which national causal theories can be tested rather than as a self-contained regional anomaly.
 
-The review also subjects the supplied bibliography to a source-integrity audit. Several entries in the supplied list are verifiable and retained. Several projected publications have since become actual releases, most importantly HUD's 2025 AHAR Part 1, posted in May 2026. Other entries could not be located under the titles, authorship, journals, dates, or institutional imprints provided. Those items are not silently repeated as authoritative publications. Appendix A identifies their status. Verified replacement sources are supplied in the main bibliography. This is essential because a literature review is only as defensible as its citation chain.
+Bibliographic verification is a prepublication editorial control. Citations used in the report are checked against a stable publisher, journal, court, agency, or institutional record before publication. Entries that cannot be verified as written are excluded from the authoritative bibliography and are not used to support claims. When a citation is corrected, replaced, or removed after publication, the material change is recorded in the Bay Evidence corrections ledger and the report version is incremented.
 
 The period of emphasis is 2016 through July 2026, but foundational earlier studies are included where they establish durable empirical relationships or methods. The review distinguishes among four kinds of claims: descriptive claims about prevalence and composition; causal claims about entry into and persistence of homelessness; evaluative claims about interventions; and institutional claims about implementation and governance. These are not interchangeable. A cross-sectional survey can describe the people observed but cannot by itself establish community-level causes. A city comparison can identify structural correlates but may not explain individual pathways. An audit can establish data and oversight failures without proving that every funded program is ineffective. Maintaining those distinctions is central to the synthesis that follows.
 
@@ -200,70 +202,6 @@ The strategic distinction that follows is decisive: the institutions that produc
 
 California should therefore be studied neither as a cautionary caricature nor as an exceptional failure. It is a national warning and a national laboratory. The policy question is not whether the United States knows anything about how to reduce homelessness. The evidence base is substantial. The harder question is whether public institutions can align housing supply, deep affordability, prevention, services, and accountability at the scale and duration the crisis requires.
 
-## Appendix A. Audit of the Supplied Bibliography
-
-The source list supplied for this assignment mixed verified publications, projected releases, and citations that could not be verified as written. The following audit preserves the supplied entries while preventing unverified citations from entering the authoritative bibliography.
-
-1. **U.S. Department of Housing and Urban Development. (2024). The 2024 Annual Homeless Assessment Report (AHAR) to Congress, Part 1: Point-in-Time estimates of homelessness.**  
-   *Status:* Verified. Official HUD USER release, posted December 2024.
-
-2. **U.S. Interagency Council on Homelessness. (2022). All In: The federal strategic plan to prevent and end homelessness.**  
-   *Status:* Verified.
-
-3. **U.S. Department of Housing and Urban Development. (2025).* The 2025 Annual Homeless Assessment Report (AHAR) to Congress, Part 1.**  
-   *Status:* Status updated. No longer projected: HUD posted the 2025 AHAR Part 1 in May 2026.
-
-4. **National Alliance to End Homelessness. (2024). State of homelessness: 2024 edition.**  
-   *Status:* Verified series/title.
-
-5. **National Alliance to End Homelessness. (2025).* State of homelessness: 2025 edition.**  
-   *Status:* Status updated. 2025 edition is now published.
-
-6. **National Low Income Housing Coalition. (2024). The gap: A shortage of affordable homes.**  
-   *Status:* Verified.
-
-7. **National Low Income Housing Coalition. (2024). Out of reach 2024: The high cost of housing.**  
-   *Status:* Verified.
-
-8. **Cunningham, M., & Batko, S. (2024). Homelessness in America: A data-driven approach to solutions. Urban Institute.**  
-   *Status:* Not verified as cited under this exact title/authorship/date. Excluded from authoritative bibliography pending a stable publisher record.
-
-9. **Sard, B., & Fischer, W. (2024). Federal rental assistance can substantially reduce homelessness. Center on Budget and Policy Priorities.**  
-   *Status:* Not verified as cited under this exact title/authorship/date. Related CBPP voucher and rental-assistance research exists, but this citation is not repeated as a verified publication.
-
-10. **Hunter, S. B., Ward, J., & Davis, L. M. (2024). Addressing homelessness in California: Evidence and emerging strategies. RAND Corporation.**  
-   *Status:* Not verified as cited under this exact title/authorship/date. RAND publishes related California homelessness work, but this exact citation was not located.
-
-11. **Colburn, G., & Aldern, C. P. (2022). Homelessness is a housing problem: How structural factors explain U.S. patterns. University of California Press.**  
-   *Status:* Verified.
-
-12. **Corinth, K. (2024). U.S. homelessness: Data, evidence, and policy. Journal of Economic Perspectives, 38(1), 3-30.**  
-   *Status:* Not verified as cited. Excluded from authoritative bibliography.
-
-13. **O'Flaherty, B. (2024). The dynamics of homelessness. Journal of Economic Perspectives, 38(1), 31-55.**  
-   *Status:* Not verified as cited. Excluded from authoritative bibliography.
-
-14. **Khadduri, J., & Culhane, D. P. (2024). Preventing homelessness. Journal of Economic Perspectives, 38(1), 57-80.**  
-   *Status:* Not verified as cited. Excluded from authoritative bibliography.
-
-15. **Kushel, M. B., & Moore, T. (2024). Health and homelessness. Journal of Economic Perspectives, 38(1), 81-105.**  
-   *Status:* Not verified as cited. The authors are central to CASPEH, but this exact JEP citation was not located.
-
-16. **Tsai, J. (2024). Homelessness and health outcomes in U.S. veterans: An updated systematic review. American Journal of Public Health, 114(4), 389-398.**  
-   *Status:* Not verified as cited under this exact title/volume/pages.
-
-17. **Byrne, T., Culhane, D. P., & Metraux, S. (2024). Predictors of shelter entry among low-income renters: A longitudinal analysis of administrative data. Housing Policy Debate, 34(3), 275-296.**  
-   *Status:* Not verified as cited under this exact title/volume/pages.
-
-18. **U.S. Department of Housing and Urban Development. (2026).* The 2026 AHAR Part 1.**  
-   *Status:* Still prospective as of July 2026; January 2026 PIT data cannot yet be treated as a published AHAR Part 1 report unless and until HUD posts it.
-
-19. **Urban Institute. (2025).* Homelessness prevention during the post-pandemic housing transition.**  
-   *Status:* Not verified as a published report under this exact title.
-
-20. **Corinth, K., & Notowidigdo, M. (2025).* The geography of homelessness and the role of housing supply constraints. Review of Economics and Statistics (forthcoming).**  
-   *Status:* Not verified as cited under this exact title and publication status. Excluded pending a stable journal or working-paper record.
-
 ## Bibliography
 - Almquist, Z. W., Hazel, A., Kajfasz, O., Rothfolk, J., Guilmette, C., Anderson, M.-C., Ozeryansky, L., & Hagopian, A. (2023). Network sampling methods for estimating social networks, population percentages, and totals of people experiencing unsheltered homelessness. Preprint.
 
@@ -342,6 +280,8 @@ The source list supplied for this assignment mixed verified publications, projec
 - Vajiac, C., Frey, A., Baumann, J., Smith, A., Amarasinghe, K., Lai, A., Rodolfa, K., & Ghani, R. (2024). Preventing eviction-caused homelessness through ML-informed distribution of rental assistance. arXiv preprint arXiv:2403.12599.
 
 
-## Institutional Credit
+## Author and Publication Credit
 
-This report is credited solely to **Citizens Transparency Institute of the California San Francisco Bay Area**.
+**Pure Street™**  
+Bay Evidence · Citizens Transparency Institute  
+Research Report No. 1 · Version 1.1 · August 10, 2026

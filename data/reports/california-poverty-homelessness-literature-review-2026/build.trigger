@@ -1,3 +1,6 @@
-Build requested: 2026-07-10
+Build requested: 2026-08-10
 Report: California at the Edge of the American Housing Crisis
-Credit: Citizens Transparency Institute of the California San Francisco Bay Area
+Version: 1.1
+Author: Pure Street
+Publication: Bay Evidence · Citizens Transparency Institute
+Change: Remove Appendix A editorial audit; publish authoritative bibliography only; add named author and version metadata.

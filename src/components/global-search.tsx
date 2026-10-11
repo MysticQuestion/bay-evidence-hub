@@ -93,11 +93,11 @@ export function GlobalSearch() {
       <button
         onClick={() => setOpen(true)}
         aria-label="Search Bay Evidence (press / or Ctrl+K)"
-        className="flex items-center gap-2 border border-border bg-muted/30 px-3 py-1.5 text-xs text-muted-foreground hover:border-brick hover:text-brick focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
+        className="prime-search-trigger flex items-center gap-2 border border-border bg-muted/30 px-3 py-1.5 text-xs text-muted-foreground hover:border-brick hover:text-brick focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brick"
       >
         <SearchIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-        <span>Search</span>
-        <kbd className="hidden rounded border border-border bg-background px-1 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-block">/</kbd>
+        <span className="prime-search-label">Search</span>
+        <kbd className="prime-search-shortcut hidden rounded border border-border bg-background px-1 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-block">/</kbd>
       </button>
     );
   }

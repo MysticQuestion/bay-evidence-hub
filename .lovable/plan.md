@@ -1,38 +1,55 @@
+# Bay Evidence asset-led visual refresh
 
 ## Goal
-
-Use the 8 attached photos as the site's editorial imagery instead of the current Unsplash URLs. All pages that already render `EDITORIAL_IMAGES.*` (home, data, reports, watch-listen, counties, etc.) will pick up the new photos automatically — no route-by-route rewiring needed.
-
-## Mapping (photo → editorial slot)
-
-The `EDITORIAL_IMAGES` registry in `src/lib/editorial-images.ts` has 8 slots. One photo per slot, chosen so caption + image stay coherent:
-
-| Slot | Photo | Rationale |
-|---|---|---|
-| `region` | Berkeley-hills sunset over SF + Bay Bridge (`photo-1576848444197`) | Regional overview |
-| `bay` | Golden Gate panorama (`360_F_295998559`) | "Bay" hero |
-| `housing` | Homeless man under umbrella, SoMa rain (`2PG5CWD`) | Housing instability, human subject |
-| `city` | Transamerica pyramid at dusk (`images_12`) | Dense urban neighborhood |
-| `construction` | Bay Bridge + SF skyline dusk (`istockphoto-1136437406`) | Built environment / development |
-| `civic` | Bay Bridge alt angle (`istockphoto-1136437406_1`) | Institutional/infrastructure stand-in |
-| `records` | Oakland encampment, B&W (`2C0XPTY`) | Archival/documentary tone matches "records" caption |
-| `street` | Golden Gate at sunset (`istockphoto-1571494714`) | Street/landscape closer |
-
-The unused duplicate (`istockphoto-476881195` — near-duplicate of the 1136437406 dusk shot) will be skipped; the two `1136437406` files are byte-identical variants used for `construction`/`civic`.
+Refresh brand and editorial imagery using only assets already in the repository, without changing the site’s editorial design or content architecture.
 
 ## Implementation
+1. **Standardize the current emblem**
+   - Treat `public/brand/bay-evidence-mark.webp` as the current standalone Bay Evidence mark.
+   - Replace the obsolete footer full-lockup treatment with the standalone mark while retaining visible, accessible “Bay Evidence” text in both header and footer.
+   - Use an actual image element rather than decorative CSS so the mark has explicit alternative text, stable dimensions, and predictable loading.
+   - Update publication structured data, favicon/app-manifest contexts, and share-image metadata where the square emblem is technically appropriate. Preserve the existing editorial share artwork where it is the stronger social-preview format.
 
-1. Upload each `/mnt/user-uploads/*.jpg|jpeg` via `lovable-assets create --file … --filename bay-<slot>.jpg > src/assets/bay-<slot>.jpg.asset.json` (8 pointer files, no binaries committed).
-2. Rewrite `src/lib/editorial-images.ts`:
-   - Drop the `unsplash()` helper.
-   - Import the 8 `.asset.json` pointers.
-   - Set each slot's `src` to the pointer's `url`; keep existing `alt`, `caption`, `credit`, `position` copy but update `credit` to "Photograph · Stock" (or keep "Editorial image") — captions still describe the concept, not the specific photo.
-   - Tune `position` per photo where the subject sits off-center (e.g. umbrella figure → `"center 65%"`, encampment → `"center"`).
-3. Leave `src/components/editorial-image.tsx` unchanged — the grayscale/contrast/saturate treatment already unifies mixed sources into the paper aesthetic.
-4. No route files change. Verify by loading `/`, `/data`, `/reports`, `/watch-listen`, `/counties` in the preview.
+2. **Rebuild the typed editorial image registry around existing assets**
+   - Add the larger BART and Bay Bridge photographs as distinct, context-specific registry entries.
+   - Preserve the five publisher-supplied documentary photographs with neutral attribution and no invented photographer identity.
+   - Remove duplicate semantic assignments where the same image currently fills unrelated roles.
+   - Improve captions, alt text, focal positions, intrinsic dimensions, and loading hints.
 
-## Out of scope
+3. **Correct image placement without redesigning routes**
+   - Keep the dog/belongings photograph on housing-crisis reporting where its human context is editorially relevant.
+   - Reserve the moon, industrial street, WAKE UP cabinet, and Union Machine Works photographs for matching place, records, accountability, or land-use contexts.
+   - Use the higher-resolution Bay Bridge and BART photographs for regional, transportation, data, or institutional surfaces where appropriate.
+   - Replace the repeated homepage image usage and refine crops while leaving route structure and copy unchanged.
 
-- No new image slots or new placements on routes that don't currently render editorial images.
-- No changes to captions' meaning, layout, ratios, or the stone-paper visual treatment.
-- No edits to OG/social preview image.
+4. **Responsive delivery and styling**
+   - Update the shared image component to provide intrinsic sizing, responsive `sizes`, eager loading only for first-viewport imagery, and consistent neutral presentation.
+   - Remove dulling filters that unnecessarily suppress supplied photographs while retaining restrained editorial treatment.
+   - Keep all changes within the existing Civic Editorial Modernism system.
+
+5. **Asset condition ledger**
+   - Record which compressed documentary derivatives lack recoverable full-resolution originals and should be replaced when source files become available.
+   - Do not upscale, synthesize, or imply improved resolution.
+
+6. **Verification and release**
+   - Run lint, TypeScript validation, available data/tests, and the production build.
+   - Inspect affected pages at desktop and mobile sizes, including header/footer and representative home, reports, data, documents, counties, and journalism pages.
+   - Publish the verified revision through the project’s normal production workflow. Repository commit state is platform-managed; no manual Git commit command will be run.
+
+## Expected files
+- `src/components/site-chrome.tsx`
+- `src/components/editorial-image.tsx`
+- `src/lib/editorial-images.ts`
+- `src/lib/seo.ts`
+- `src/routes/__root.tsx`
+- `src/routes/index.tsx`
+- `src/trust-hardening.css`
+- `public/site.webmanifest`
+- Existing icon asset files only if a repository-derived app icon is required
+- A concise image-source ledger document
+
+## Constraints
+- No new or generated documentary imagery.
+- No redesign and no unrelated editorial changes.
+- No invented photographer credit.
+- Existing compressed photographs remain explicitly identified as derivatives needing originals where applicable.

@@ -4,16 +4,69 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { type ReactNode, useEffect } from "react";
 
 import appCss from "../styles.css?url";
 import stonePaperCss from "../stone-paper.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
+import ctiNoirCss from "../cti-noir.css?url";
+import trustHardeningCss from "../trust-hardening.css?url";
 import { SiteHeader, SiteFooter } from "../components/site-chrome";
-import { BreakingDevelopments } from "../components/breaking-developments";
+
+const PUBLICATION_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "NewsMediaOrganization",
+  name: "Bay Evidence",
+  url: "https://bayevidence.com",
+  logo: "https://bayevidence.com/brand/bay-evidence-mark-transparent.svg",
+  parentOrganization: { "@type": "Organization", name: "Pure Street" },
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "editorial",
+    email: "editor@bayevidence.com",
+  },
+  description:
+    "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
+};
+
+type ReportMetadata = {
+  title: string;
+  description: string;
+  published: string;
+  modified: string;
+  pdf?: string;
+  bib?: string;
+  ris?: string;
+  kind: string;
+};
+
+const REPORT_METADATA: Record<string, ReportMetadata> = {
+  "/reports/2026-pit-demographic-divergence": {
+    title: "Beyond Visibility",
+    description:
+      "A descriptive synthesis of San Francisco's 2026 Point-in-Time results; the brief does not contain person-level longitudinal housing-retention data.",
+    published: "2026-07-11",
+    modified: "2026-09-13",
+    pdf: "https://bayevidence.com/reports/beyond-visibility-july-2026.pdf",
+    bib: "/reports/beyond-visibility-2026.bib",
+    ris: "/reports/beyond-visibility-2026.ris",
+    kind: "Evidence brief · Descriptive synthesis",
+  },
+  "/reports/california-at-edge-of-the-american-housing-crisis": {
+    title: "California at the Edge of the American Housing Crisis",
+    description:
+      "A literature review of poverty, housing insecurity, and homelessness in the United States, with California as a national stress test.",
+    published: "2026-07-13",
+    modified: "2026-08-18",
+    pdf: "https://bayevidence.com/reports/california-poverty-homelessness-literature-review-2026.pdf",
+    bib: "/reports/california-housing-crisis-2026.bib",
+    ris: "/reports/california-housing-crisis-2026.ris",
+    kind: "Research · Original",
+  },
+};
 
 function NotFoundComponent() {
   return (
@@ -21,32 +74,37 @@ function NotFoundComponent() {
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">Archive notice</div>
         <h1 className="mt-4 font-serif text-7xl text-foreground">404</h1>
-        <h2 className="mt-4 font-serif text-2xl text-foreground">This record is not in the archive.</h2>
+        <h2 className="mt-4 font-serif text-2xl text-foreground">
+          This record is not in the archive.
+        </h2>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           The page may have moved, been corrected, or never existed at this address.
         </p>
         <div className="mt-6">
-          <Link to="/" className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground">Return to Bay Evidence</Link>
+          <Link
+            to="/"
+            className="border border-primary bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
+          >
+            Return to Bay Evidence
+          </Link>
         </div>
       </div>
     </div>
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
-  console.error(error);
+function ErrorComponent({ reset }: { error: unknown; reset: () => void }) {
   const router = useRouter();
-  useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
-  }, [error]);
-
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <div className="stone-section-kicker justify-center">System notice</div>
-        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">This page did not load.</h1>
+        <h1 className="mt-4 font-serif text-4xl leading-tight text-foreground">
+          This page did not load.
+        </h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          The evidence record is still protected. Try the route again or return to the front page.
+          Try the route again or return to the front page. No finding should depend on a failed
+          interface state.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <button
@@ -58,7 +116,12 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
           >
             Try again
           </button>
-          <a href="/" className="border border-primary px-4 py-2 text-sm font-semibold text-primary">Go home</a>
+          <a
+            href="/"
+            className="border border-primary px-4 py-2 text-sm font-semibold text-primary"
+          >
+            Go home
+          </a>
         </div>
       </div>
     </div>
@@ -70,35 +133,82 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Bay Evidence" },
+      { name: "theme-color", content: "#111c28" },
+      {
+        title: "Bay Evidence — Investigative research on homelessness, housing, and public systems",
+      },
       {
         name: "description",
         content:
-          "The Bay Area observatory for housing instability, homelessness, displacement, public systems, research evidence, data quality, accountability, and primary documents.",
+          "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
       },
-      { name: "author", content: "Bay Evidence · Citizens Transparency Institute" },
-      { property: "og:title", content: "Bay Evidence" },
+      { name: "author", content: "Pure Street™ · Bay Evidence" },
+      {
+        property: "og:title",
+        content: "Bay Evidence — Homelessness, housing, and public systems",
+      },
       {
         property: "og:description",
         content:
-          "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area.",
+          "Original research and accountability reporting backed by public records, data, explicit methods, and a public corrections record.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Bay Evidence" },
-      { name: "twitter:description", content: "Housing · Displacement · Public Systems · Evidence across the nine-county San Francisco Bay Area." },
-      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
-      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5907469f-9e23-47f1-a023-73517e0c8494" },
+      {
+        name: "twitter:title",
+        content: "Bay Evidence — Homelessness, housing, and public systems",
+      },
+      {
+        name: "twitter:description",
+        content: "Independent evidence and accountability reporting in the San Francisco Bay Area.",
+      },
+      {
+        property: "og:image",
+        content: "https://bayevidence.com/og-bay-evidence.svg",
+      },
+      {
+        name: "twitter:image",
+        content: "https://bayevidence.com/og-bay-evidence.svg",
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: stonePaperCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      { rel: "stylesheet", href: ctiNoirCss },
+      { rel: "stylesheet", href: trustHardeningCss },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap",
+      },
+      {
+        rel: "icon",
+        href: "/brand/bay-evidence-mark-transparent.svg",
+        type: "image/svg+xml",
+        sizes: "any",
+      },
+      {
+        rel: "apple-touch-icon",
+        href: "/brand/bay-evidence-mark.webp",
+        sizes: "320x320",
+      },
+      { rel: "manifest", href: "/site.webmanifest" },
+      {
+        rel: "alternate",
+        type: "application/rss+xml",
+        title: "Bay Evidence News",
+        href: "/news.xml",
+      },
+      {
+        rel: "alternate",
+        type: "application/rss+xml",
+        title: "Bay Evidence Changes",
+        href: "/changes.xml",
+      },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify(PUBLICATION_SCHEMA),
       },
     ],
   }),
@@ -110,11 +220,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" data-theme="dark">
       <head>
         <HeadContent />
       </head>
       <body>
+        <a
+          href="#main-content"
+          className="fixed left-3 top-3 z-[100] -translate-y-24 border border-primary bg-background px-4 py-2 text-sm font-semibold text-foreground shadow-sm transition-transform focus:translate-y-0"
+        >
+          Skip to content
+        </a>
         {children}
         <Scripts />
       </body>
@@ -122,15 +238,115 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+function ReportTrustBand() {
+  const pathname = useRouterState({
+    select: (state) => state.location.pathname,
+  });
+  const report = REPORT_METADATA[pathname];
+  if (!report) return null;
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Report",
+    headline: report.title,
+    description: report.description,
+    author: { "@type": "Organization", name: "Pure Street" },
+    publisher: {
+      "@type": "Organization",
+      name: "Bay Evidence",
+      url: "https://bayevidence.com",
+    },
+    datePublished: report.published,
+    dateModified: report.modified,
+    mainEntityOfPage: `https://bayevidence.com${pathname}`,
+    url: `https://bayevidence.com${pathname}`,
+    ...(report.pdf
+      ? {
+          associatedMedia: {
+            "@type": "MediaObject",
+            contentUrl: report.pdf,
+            encodingFormat: "application/pdf",
+          },
+        }
+      : {}),
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <div className="border-b border-border bg-muted/20">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3 text-xs">
+          <div>
+            <strong>{report.kind}</strong> · Pure Street™
+          </div>
+          <div className="article-trust-links">
+            <Link to="/standards">Standards</Link>
+            <Link to="/corrections">Corrections</Link>
+            {report.pdf ? <a href={report.pdf}>PDF</a> : null}
+            {report.bib ? (
+              <a href={report.bib} download>
+                BibTeX
+              </a>
+            ) : null}
+            {report.ris ? (
+              <a href={report.ris} download>
+                RIS
+              </a>
+            ) : null}
+          </div>
+          <div className="font-mono text-[10px] uppercase tracking-[.12em] text-muted-foreground">
+            Published {report.published} · Updated {report.modified}
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+
+  useEffect(() => {
+    const approvedIconPaths = new Set([
+      "/brand/bay-evidence-mark-transparent.svg",
+      "/brand/bay-evidence-mark.webp",
+    ]);
+
+    const protectBayEvidenceBrand = () => {
+      document.getElementById("lovable-badge")?.remove();
+      document.querySelectorAll<HTMLLinkElement>('link[rel~="icon"]').forEach((link) => {
+        const href = link.getAttribute("href") ?? "";
+        let pathname = href;
+        try {
+          pathname = new URL(href, window.location.origin).pathname;
+        } catch {
+          link.remove();
+          return;
+        }
+        if (!approvedIconPaths.has(pathname)) link.remove();
+      });
+    };
+
+    protectBayEvidenceBrand();
+    const observer = new MutationObserver(protectBayEvidenceBrand);
+    observer.observe(document.documentElement, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["href"],
+    });
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>
       <div className="flex min-h-screen flex-col">
         <SiteHeader />
-        <BreakingDevelopments />
-        <main className="flex-1">
+        <ReportTrustBand />
+        <main id="main-content" className="flex-1" tabIndex={-1}>
           <Outlet />
         </main>
         <SiteFooter />

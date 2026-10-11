@@ -30,6 +30,8 @@
 - Vajiac, C., Frey, A., Baumann, J., Smith, A., Amarasinghe, K., Lai, A., Rodolfa, K., & Ghani, R. (2024). Preventing eviction-caused homelessness through ML-informed distribution of rental assistance. arXiv preprint arXiv:2403.12599.
 
 
-## Institutional Credit
+## Author and Publication Credit
 
-This report is credited solely to **Citizens Transparency Institute of the California San Francisco Bay Area**.
+**Pure Street™**  
+Bay Evidence · Citizens Transparency Institute  
+Research Report No. 1 · Version 1.1 · August 10, 2026

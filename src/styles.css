@@ -49,14 +49,14 @@
   --radius: 0.25rem;
 
   /* Editorial palette */
-  --paper: oklch(0.972 0.012 85);        /* warm off-white */
+  --paper: oklch(0.982 0.018 82);        /* warm cream */
   --ink: oklch(0.24 0.015 60);           /* charcoal */
   --graphite: oklch(0.42 0.012 60);
-  --rule: oklch(0.86 0.012 75);          /* hairline rule */
-  --brick: oklch(0.48 0.13 35);          /* rust / brick accent */
-  --brick-soft: oklch(0.92 0.04 40);
-  --slate-blue: oklch(0.48 0.035 245);   /* muted blue-gray */
-  --slate-blue-soft: oklch(0.93 0.015 245);
+  --rule: oklch(0.86 0.014 75);          /* hairline rule */
+  --brick: oklch(0.52 0.15 35);          /* rust / brick accent */
+  --brick-soft: oklch(0.93 0.05 40);
+  --slate-blue: oklch(0.50 0.045 245);   /* muted blue-gray */
+  --slate-blue-soft: oklch(0.94 0.02 245);
 
   /* Evidence tiers (subtle chroma; muted-by-default) */
   --tier-a: oklch(0.42 0.10 155);
@@ -286,3 +286,80 @@
   }
 }
 
+
+/* ---------------------------------------------------------------------------
+   Print sheet — used by the /get-help "Print / download directory" action.
+   Screen keeps the interactive directory; print swaps in a clean, ink-cheap
+   one-column sheet of the current filtered results.
+--------------------------------------------------------------------------- */
+.print-sheet {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 14mm 12mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  /* Hide the entire app shell, then reveal only the print sheet. */
+  body * {
+    visibility: hidden !important;
+  }
+  .print-sheet,
+  .print-sheet * {
+    visibility: visible !important;
+  }
+  header,
+  footer,
+  .no-print,
+  .print-hidden {
+    display: none !important;
+  }
+  .print-sheet {
+    display: block !important;
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    font-size: 10pt;
+    line-height: 1.35;
+    color: #000;
+  }
+  .print-sheet a {
+    color: #000 !important;
+    text-decoration: none;
+  }
+  .print-sheet .print-entry {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-bottom: 1px solid #bbb;
+    padding: 6pt 0;
+  }
+  .print-sheet .print-head {
+    border-bottom: 2pt solid #000;
+    padding-bottom: 6pt;
+    margin-bottom: 8pt;
+  }
+  .print-sheet .print-note {
+    border: 1pt solid #000;
+    padding: 5pt 7pt;
+    margin-bottom: 8pt;
+  }
+}
+
+
+/* Editorial safety: long page titles must wrap instead of clipping. */
+@layer base {
+  h1, h2, h3, h4, .stone-headline, .page-title {
+    max-width: 100%;
+    overflow: visible;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    hyphens: auto;
+  }
+  h1 { font-size: clamp(2rem, 5.5vw, 4.5rem); line-height: 0.98; }
+  h2 { font-size: clamp(1.45rem, 3.4vw, 2.5rem); line-height: 1.08; }
+}
