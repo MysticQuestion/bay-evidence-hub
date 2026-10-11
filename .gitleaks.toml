@@ -5,4 +5,4 @@ useDefault = true
 
 [[allowlists]]
 description = "Supabase browser publishable key introduced for the CTI signup; public by design and superseded by removal of the tracked .env file"
-commits = ["9bb8354ec67c8e746c69b9edce5c88bf5c10e3f0"]
+commits = ["7de3a3e89cd68e2a3d73a0a8226fb8818d62b609"]
