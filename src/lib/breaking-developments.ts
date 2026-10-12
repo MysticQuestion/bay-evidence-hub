@@ -22,6 +22,24 @@ export type BreakingDevelopment = {
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
   {
+    id: "BE-2026-10-12-071",
+    rank: 71,
+    status: "WATCH",
+    title: "Alameda County closes administrator procurement for senior ADU pilot",
+    summary:
+      "Alameda County's October 9 deadline has passed for firms seeking to administer the SHIFT Senior ADU Pilot. The procurement describes a model in which eligible older homeowners would finance accessible ADUs through a CDFI construction loan and a subordinate County shared-appreciation loan, move into the completed ADU, and then pursue an SB 9 lot split or AB 1033 condominium pathway involving the original home.",
+    whyItMatters:
+      "The prior state was a county housing concept; the new state is a defined procurement entering evaluation, with a tentative October 12 notice-of-intent stage and Board contract consideration in January 2027. The RFQ does not identify a selected administrator, executed contract, funded homeowner, completed ADU, sale, or affordability outcome. It also identifies lender consent and partial release as the program's most significant procedural risk.",
+    watch:
+      "Notice of intent to award or not award; applicant and scoring records after the procurement process; protests; Board approval and executed contract; Measure A1 lending parameters; CDFI participation; eligibility and consumer-protection terms; mortgage-servicer consent; participant recruitment; construction starts and completions; lot splits, sales, affordability, homeowner equity and housing stability.",
+    geography: "Alameda County",
+    sourceClass:
+      "Primary County RFQ and program page cross-checked against local reporting · procurement deadline verified; selection, contract, financing, enrollment, construction and outcomes pending",
+    publishedAt: "2026-10-11",
+    updatedAt: "2026-10-12T08:18:00-07:00",
+    sourceUrl: "https://www.achcd.org/shift/",
+  },
+  {
     id: "BE-2026-10-02-070",
     rank: 70,
     status: "IMPLEMENTATION",
