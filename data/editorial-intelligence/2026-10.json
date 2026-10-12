@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-03T08:41:00-07:00",
+  "generated_through": "2026-10-12T08:18:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,49 @@
   "publication_note": "Rolling October public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-ALAMEDA-2026-10-09-SHIFT-SENIOR-ADU-RFQ",
+        "headline": "Alameda County closes administrator procurement for SHIFT Senior ADU pilot",
+        "date": "2026-10-09",
+        "geography": [
+          "Alameda County"
+        ],
+        "what_changed": "The initiative moved from a general pilot concept into a closed administrator procurement. County review is underway; the RFQ lists October 12 as the earliest notice-of-intent date and January 2027 for possible Board contract approval.",
+        "authority": "Alameda County Housing and Community Development Department Notice of Funding Availability and Request for Qualifications released September 14, 2026.",
+        "operative_stage": "PROCUREMENT_CLOSED_EVALUATION_AND_POSSIBLE_RECOMMENDATION_PENDING",
+        "status": "VERIFIED",
+        "why_it_matters": "The procurement specifies the proposed financing, participant, construction, lot-split and sale process, while expressly reserving the County's right to reject every proposal. No administrator, contract, participant, construction financing, ADU or housing outcome is yet established.",
+        "unresolved": [
+          "Applicant pool and evaluation scores",
+          "Notice of intent to award or not award",
+          "Protests and final Board action",
+          "Executed administrator contract and compensation",
+          "Measure A1 shared-appreciation loan terms",
+          "CDFI participation and mortgage-servicer consent",
+          "Participant eligibility and consumer protections",
+          "ADU starts, completions, lot splits, sales and affordability outcomes"
+        ],
+        "last_verified": "2026-10-12",
+        "source_urls": [
+          "https://www.achcd.org/shift/",
+          "https://www.achcd.org/wp-content/uploads/2026/09/SHIFT-Senior-ADU-Program-Admin-RFP-091426-Final.pdf",
+          "https://www.sfchronicle.com/personal-finance/article/alameda-county-senior-adu-program-22463952.php"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-ALAMEDA-SHIFT-SENIOR-ADU-PILOT"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALAMEDA-HCD"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-ALAMEDA-SHIFT-PROCUREMENT-STAGE"
+          }
+        ]
+      },
       {
         "id": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN",
         "headline": "HomeRise announces an orderly wind-down across its San Francisco supportive-housing portfolio",
@@ -73,7 +116,36 @@
         ]
       }
     ],
-    "laws_policies_initiatives": [],
+    "laws_policies_initiatives": [
+      {
+        "id": "POL-ALAMEDA-SHIFT-SENIOR-ADU-PILOT",
+        "name": "SHIFT Senior ADU Pilot Program",
+        "authority": "Alameda County Housing and Community Development Department procurement; proposed use of SB 9 lot splits and AB 1033 ADU condominium conversion pathways.",
+        "geography": [
+          "Alameda County"
+        ],
+        "what_changed": "County procurement now defines a proposed administrator scope, financing model, participant process and 28-month implementation sequence.",
+        "implementation_status": "Administrator proposals closed October 9; evaluation and any recommendation are pending. Board approval is tentatively scheduled for January 2027.",
+        "funding_boundary": "The model anticipates CDFI construction financing and County shared-appreciation lending through the Measure A1 Innovation Fund. The RFQ does not establish a final program appropriation, applicant-level loan amount, award, executed financing agreement or expenditure.",
+        "status": "VERIFIED",
+        "why_it_matters": "The pilot tests whether older homeowners can create accessible ADUs and release larger homes to the market without tax-credit financing, but its affordability, consumer-protection and displacement effects remain untested.",
+        "last_verified": "2026-10-12",
+        "source_urls": [
+          "https://www.achcd.org/shift/",
+          "https://www.achcd.org/wp-content/uploads/2026/09/SHIFT-Senior-ADU-Program-Admin-RFP-091426-Final.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-ALAMEDA-SHIFT-SENIOR-ADU"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALAMEDA-HCD"
+          }
+        ]
+      }
+    ],
     "funding_contracts": [],
     "litigation_judicial": [],
     "research_literature": [
@@ -132,6 +204,31 @@
     "data_releases_metrics": [],
     "programs_interventions": [
       {
+        "id": "PROG-ALAMEDA-SHIFT-SENIOR-ADU",
+        "name": "SHIFT Senior ADU Pilot Program",
+        "geography": [
+          "Alameda County"
+        ],
+        "population": "Eligible older homeowners with sufficient equity and sites capable of supporting an accessible accessory dwelling unit and the proposed property transaction.",
+        "implementation_status": "Program design and administrator procurement stage; no participant enrollment or construction established.",
+        "outcome_boundary": "County goals and reported targets are not delivered units or evaluated results. The controlling RFQ identifies lender consent and partial release during lot splitting as the most significant procedural risk.",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-12",
+        "source_urls": [
+          "https://www.achcd.org/wp-content/uploads/2026/09/SHIFT-Senior-ADU-Program-Admin-RFP-091426-Final.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-ALAMEDA-SHIFT-SENIOR-ADU-PILOT"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALAMEDA-HCD"
+          }
+        ]
+      },
+      {
         "id": "PROG-CA-VSSR-PILOT",
         "name": "Veterans Support to Self-Reliance Pilot",
         "geography": [
@@ -163,6 +260,23 @@
       }
     ],
     "claims_verification": [
+      {
+        "id": "CLM-ALAMEDA-SHIFT-PROCUREMENT-STAGE",
+        "claim": "Alameda County has defined and closed an administrator procurement for the SHIFT Senior ADU pilot, but has not documented an award, executed contract, participant enrollment, completed ADU or housing outcome.",
+        "assessment": "The County program page and 24-page RFQ establish the October 9 deadline, proposed scope, tentative selection schedule, financing concept and reserved right to make no award. Journalism published October 11 provides context but does not supersede the procurement record.",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-12",
+        "source_urls": [
+          "https://www.achcd.org/shift/",
+          "https://www.achcd.org/wp-content/uploads/2026/09/SHIFT-Senior-ADU-Program-Admin-RFP-091426-Final.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-ALAMEDA-2026-10-09-SHIFT-SENIOR-ADU-RFQ"
+          }
+        ]
+      },
       {
         "id": "CLM-SF-HOMERISE-WIND-DOWN-STAGE",
         "claim": "HomeRise has announced an organization-wide wind-down, but replacement operators, property transfers and resident outcomes remain pending.",
@@ -198,6 +312,25 @@
       }
     ],
     "organizations_agencies": [
+      {
+        "id": "ORG-ALAMEDA-HCD",
+        "name": "Alameda County Housing and Community Development Department",
+        "type": "County housing and community development agency",
+        "geography": [
+          "Alameda County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-12",
+        "source_urls": [
+          "https://www.achcd.org/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-10-09-SHIFT-SENIOR-ADU-RFQ"
+          }
+        ]
+      },
       {
         "id": "ORG-SF-HOMERISE",
         "name": "HomeRise",
@@ -278,6 +411,47 @@
       }
     ],
     "journalists_contributors": [
+      {
+        "id": "JRN-JESSICA-ROY",
+        "name": "Jessica Roy",
+        "outlet": "San Francisco Chronicle",
+        "public_role": "Personal finance columnist",
+        "geography": [
+          "Bay Area",
+          "California"
+        ],
+        "topics": [
+          "Housing affordability",
+          "Homeownership",
+          "Accessory dwelling units",
+          "Aging in place"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Bay Area county wants to help older adults age in place — by selling their homes",
+            "publication_date": "2026-10-11",
+            "url": "https://www.sfchronicle.com/personal-finance/article/alameda-county-senior-adu-program-22463952.php",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "DEV-ALAMEDA-2026-10-09-SHIFT-SENIOR-ADU-RFQ"
+              }
+            ]
+          }
+        ],
+        "public_profile_url": "https://www.sfchronicle.com/author/jessica-roy/",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-12",
+        "source_urls": [
+          "https://www.sfchronicle.com/author/jessica-roy/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-10-09-SHIFT-SENIOR-ADU-RFQ"
+          }
+        ]
+      },
       {
         "id": "JRN-MATTHEW-MITCHELL",
         "name": "Matthew Mitchell",
