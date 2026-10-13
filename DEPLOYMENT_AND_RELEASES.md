@@ -43,11 +43,11 @@ None to serve the public site. The OAK 311 server function uses the SeeClickFix 
 
 ### Optional / operational variables
 
-| Variable                          | Purpose                                                  | Where to configure                                                                    |
-| --------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| `GITLEAKS_LICENSE`                | Full gitleaks secret scanning                            | GitHub Actions secrets                                                                |
-| `VERCEL_AUTOMATION_BYPASS_SECRET` | Smoke tests against Vercel Authentication-protected URLs | GitHub Actions secret (must match Vercel project automation bypass)                   |
-| `VITE_SITE_URL`                   | Future public canonical origin override                  | Vercel project env (not wired as sole source yet; code still defaults to Lovable URL) |
+| Variable                          | Purpose                                                                                  | Where to configure                                                                    |
+| --------------------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `GITLEAKS_LICENSE`                | Enables full gitleaks secret scanning                                                    | GitHub Actions secrets                                                                |
+| `VERCEL_AUTOMATION_BYPASS_SECRET` | Authenticates GitHub Actions against Vercel Authentication-protected preview deployments | GitHub Actions secret (must match Vercel project automation bypass)                   |
+| `VITE_SITE_URL`                   | Future public canonical origin override                                                  | Vercel project env (not wired as sole source yet; code still defaults to Lovable URL) |
 
 ### Development secrets
 
@@ -69,8 +69,8 @@ Use this before promoting a Vercel production cutover:
 2. **Smoke tests**
    - Workflow: `.github/workflows/vercel-preview-smoke.yml`
    - Secret: `VERCEL_AUTOMATION_BYPASS_SECRET` (present)
-   - Triggers: successful Preview **and** Production `deployment_status`, plus manual `workflow_dispatch`
-   - Default URL: project alias `https://bay-evidence-hub-mysticquestions-projects.vercel.app`
+   - Trigger: successful preview `deployment_status`
+   - Notes: fork-based pull request previews are intentionally blocked from secret-backed verification
 
 3. **Quality gate**  
    Local/CI must pass:
@@ -112,6 +112,14 @@ Use this before promoting a Vercel production cutover:
 1. `npm audit --audit-level=high`
 2. `gitleaks`
 
+### Automated on successful Vercel preview deployments (vercel-preview-smoke.yml)
+
+1. Resolves the deployment URL from the GitHub `deployment_status` event
+2. Uses `VERCEL_AUTOMATION_BYPASS_SECRET` only in the `x-vercel-protection-bypass` header
+3. Verifies the homepage plus critical public routes with retry, redirect, and cookie handling
+
+See `VERCEL_PREVIEW_AUTOMATION.md` for setup and failure handling.
+
 ### Automated weekly (codeql.yml)
 
 1. GitHub CodeQL JavaScript/TypeScript analysis
@@ -134,7 +142,7 @@ Repository Actions permissions were enabled (`allowed_actions: all`). The billin
 
 ### Vercel smoke tests (vercel-preview-smoke.yml)
 
-1. On successful Preview/Production deployment status, or manual dispatch
+1. On successful preview deployment status
 2. Hit key public routes with `x-vercel-protection-bypass`
 3. Fail distinctly on protection (401/403) vs app-level non-2xx
 

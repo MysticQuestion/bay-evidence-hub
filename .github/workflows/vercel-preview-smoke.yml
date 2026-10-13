@@ -1,142 +1,67 @@
-name: Vercel preview smoke tests
+name: Vercel protected preview smoke test
 
 on:
   deployment_status:
-  workflow_dispatch:
-    inputs:
-      deployment_url:
-        description: "Optional Vercel deployment URL to validate (defaults to production project alias)"
-        required: false
-        type: string
 
 permissions:
   contents: read
+  pull-requests: read
 
-env:
-  # Stable project production alias (Vercel Authentication required; bypass secret used below).
-  # Prefer event/manual URLs when present. Do not hard-code ephemeral deployment hostnames.
-  DEFAULT_DEPLOYMENT_URL: https://bay-evidence-hub-mysticquestions-projects.vercel.app
+concurrency:
+  group: vercel-preview-smoke-${{ github.event.deployment.environment || github.event.deployment.original_environment || 'unknown' }}-${{ github.event.deployment.ref || github.event.deployment.sha || github.run_id }}
+  cancel-in-progress: true
 
 jobs:
   smoke-test:
-    if: >-
-      github.event_name == 'workflow_dispatch' ||
-      (github.event_name == 'deployment_status' &&
-      github.event.deployment_status.state == 'success' &&
-      (github.event.deployment.environment == 'Preview' ||
-       github.event.deployment.environment == 'preview' ||
-       github.event.deployment.environment == 'Production' ||
-       github.event.deployment.environment == 'production'))
+    if: github.event.deployment_status.state == 'success'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+
     steps:
-      - name: Resolve deployment URL
-        id: resolve-url
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - name: Resolve deployment context
+        id: context
         env:
-          MANUAL_DEPLOYMENT_URL: ${{ inputs.deployment_url }}
-          EVENT_DEPLOYMENT_URL: ${{ github.event.deployment_status.environment_url || github.event.deployment_status.target_url || github.event.deployment_status.deployment_url }}
-          EVENT_ENVIRONMENT: ${{ github.event.deployment.environment }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/resolve-vercel-preview-context.mjs
+
+      - name: Skip non-preview deployment
+        if: steps.context.outputs.should_run != 'true'
+        run: echo "Skipping non-preview deployment verification."
+
+      - name: Fail for untrusted fork deployment
+        if: steps.context.outputs.should_run == 'true' && steps.context.outputs.trusted != 'true'
         run: |
-          set -euo pipefail
+          echo "${{ steps.context.outputs.reason }}" >&2
+          exit 1
 
-          resolved_url=""
-          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ] && [ -n "${MANUAL_DEPLOYMENT_URL:-}" ]; then
-            resolved_url="${MANUAL_DEPLOYMENT_URL}"
-          elif [ "${GITHUB_EVENT_NAME}" = "deployment_status" ] && [ -n "${EVENT_DEPLOYMENT_URL:-}" ]; then
-            resolved_url="${EVENT_DEPLOYMENT_URL}"
-          else
-            resolved_url="${DEFAULT_DEPLOYMENT_URL}"
-          fi
+      - name: Fail when deployment URL is unavailable
+        if: steps.context.outputs.should_run == 'true' && steps.context.outputs.trusted == 'true' && steps.context.outputs.deployment_url_available != 'true'
+        run: |
+          echo "Preview deployment URL is unavailable in the deployment_status event payload." >&2
+          exit 1
 
-          if [[ "${resolved_url}" != http://* && "${resolved_url}" != https://* ]]; then
-            resolved_url="https://${resolved_url}"
-          fi
-
-          resolved_url="${resolved_url%/}"
-          echo "deployment_url=${resolved_url}" >> "${GITHUB_OUTPUT}"
-          echo "environment=${EVENT_ENVIRONMENT:-manual}" >> "${GITHUB_OUTPUT}"
-
-      - name: Validate homepage and important public routes
+      - name: Prepare Vercel bypass secret
+        if: steps.context.outputs.should_run == 'true' && steps.context.outputs.trusted == 'true' && steps.context.outputs.deployment_url_available == 'true'
         env:
-          DEPLOYMENT_URL: ${{ steps.resolve-url.outputs.deployment_url }}
-          DEPLOYMENT_ENVIRONMENT: ${{ steps.resolve-url.outputs.environment }}
           VERCEL_AUTOMATION_BYPASS_SECRET: ${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
         run: |
-          set -euo pipefail
-
-          if [ -z "${VERCEL_AUTOMATION_BYPASS_SECRET}" ]; then
-            echo "Missing required secret: VERCEL_AUTOMATION_BYPASS_SECRET"
+          if [ -z "${VERCEL_AUTOMATION_BYPASS_SECRET:-}" ]; then
+            echo "VERCEL_AUTOMATION_BYPASS_SECRET is required for protected preview verification." >&2
             exit 1
           fi
+          echo "::add-mask::${VERCEL_AUTOMATION_BYPASS_SECRET}"
 
-          routes=(
-            "homepage|/"
-            "questions|/questions"
-            "library|/library"
-            "data|/data"
-            "counties|/counties"
-            "follow-the-money|/follow-the-money"
-            "documents|/documents"
-            "timeline|/timeline"
-            "reports|/reports"
-            "corpus|/corpus"
-            "collections|/collections"
-            "changes|/changes"
-            "watch-listen|/watch-listen"
-            "resources|/resources"
-            "contribute|/contribute"
-            "get-help|/get-help"
-          )
-
-          protection_failures=0
-          app_failures=0
-          results_file="$(mktemp)"
-
-          for route in "${routes[@]}"; do
-            route_name="${route%%|*}"
-            route_path="${route#*|}"
-            target_url="${DEPLOYMENT_URL}${route_path}"
-            http_status=""
-            if ! http_status="$(
-              curl --silent --show-error --location --output /dev/null --write-out '%{http_code}' \
-                --header "x-vercel-protection-bypass: ${VERCEL_AUTOMATION_BYPASS_SECRET}" \
-                "${target_url}"
-            )"; then
-              http_status="000"
-            fi
-
-            if [[ "${http_status}" =~ ^2[0-9][0-9]$ ]]; then
-              classification="ok"
-            elif [ "${http_status}" = "401" ] || [ "${http_status}" = "403" ]; then
-              classification="protection-failure"
-              protection_failures=$((protection_failures + 1))
-            else
-              classification="app-failure"
-              app_failures=$((app_failures + 1))
-            fi
-
-            echo "${route_name}|${route_path}|${http_status}|${classification}" >> "${results_file}"
-            echo "${route_name}: ${http_status} (${classification})"
-          done
-
-          {
-            echo "### Vercel smoke test results"
-            echo
-            echo "- Deployment URL: \`${DEPLOYMENT_URL}\`"
-            echo "- Environment: \`${DEPLOYMENT_ENVIRONMENT}\`"
-            echo
-            echo "| Route | Path | HTTP status | Classification |"
-            echo "| --- | --- | ---: | --- |"
-            while IFS='|' read -r route_name route_path http_status classification; do
-              echo "| ${route_name} | \`${route_path}\` | ${http_status} | ${classification} |"
-            done < "${results_file}"
-          } >> "${GITHUB_STEP_SUMMARY}"
-
-          if [ "${protection_failures}" -gt 0 ]; then
-            echo "Smoke tests failed due to deployment protection failures (401/403)."
-            exit 1
-          fi
-
-          if [ "${app_failures}" -gt 0 ]; then
-            echo "Smoke tests failed due to app-level non-2xx responses."
-            exit 1
-          fi
+      - name: Run protected preview smoke test
+        if: steps.context.outputs.should_run == 'true' && steps.context.outputs.trusted == 'true' && steps.context.outputs.deployment_url_available == 'true'
+        env:
+          VERCEL_PREVIEW_URL: ${{ steps.context.outputs.deployment_url }}
+          VERCEL_AUTOMATION_BYPASS_SECRET: ${{ secrets.VERCEL_AUTOMATION_BYPASS_SECRET }}
+        run: node scripts/vercel-preview-smoke-test.mjs
