@@ -1,7 +1,132 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-13T19:32:02.276Z",
+  "updatedAt": "2026-10-14T17:36:10.189Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-bcf4ae89d3983c8a",
+      "dedupeKey": "doi:10.1080/10530789.2026.2746133",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Lived experiences of homelessness: findings from a qualitative study in Greece",
+      "authors": [
+        "Sofia Dedotsi",
+        "Ippokratis Efstathiou",
+        "Sophia Martinaki",
+        "Charis Asimopoulos"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2746133",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2746133",
+      "publicationDate": "2026-10-13",
+      "retrievalDate": "2026-10-14T17:36:10.189Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-5069098e04ef8558",
+      "dedupeKey": "doi:10.1007/s10597-026-01734-2",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "A Systematized Review of Traumatic Stress and Substance Use Interventions in Young Adults: Implications for Intervention Development with Young Adults Experiencing Homelessness",
+      "authors": [
+        "Jesse Gamoran",
+        "Abigail Bushnell",
+        "Emmanuel Fragkos",
+        "Rachel Darbro",
+        "Amy Gueye",
+        "Nyssa L. Snow-Hill"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10597-026-01734-2",
+      "canonicalUrl": "https://doi.org/10.1007/s10597-026-01734-2",
+      "publicationDate": "2026-10-13",
+      "retrievalDate": "2026-10-14T17:36:10.189Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f14e01f76fe280f6",
+      "dedupeKey": "doi:10.1186/s12939-026-03071-y",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Health conditions and referral patterns among people experiencing homelessness: a 10-Year longitudinal study of specialized primary care in Hamburg, Germany",
+      "authors": [
+        "Daniel Tajdar",
+        "Dagmar Lühmann",
+        "Valentina Paucke",
+        "Matthias Augustin",
+        "Rachel Sommer",
+        "Brigitte Stephan",
+        "Juliane Traxler",
+        "Johanna Sophie Bobardt-Hartshorn",
+        "Thomas Kloppe",
+        "Martin Scherer",
+        "Carolin van der Leeden",
+        "Ingmar Schäfer"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12939-026-03071-y",
+      "canonicalUrl": "https://doi.org/10.1186/s12939-026-03071-y",
+      "publicationDate": "2026-10-12",
+      "retrievalDate": "2026-10-14T17:36:10.189Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-185fca65b6d6fc9e",
       "dedupeKey": "doi:10.1002/ajs4.70142",
