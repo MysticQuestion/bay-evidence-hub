@@ -8,6 +8,8 @@ import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 const BASE_URL = "https://bayevidence.com";
 const CORE_COUNTIES = new Set(["alameda", "san-francisco", "contra-costa"]);
 
+// lastmod is omitted rather than hard-coded: fixed dates went stale (2026-08-18 on
+// pages updated since). Add lastmod back only from a verified content timestamp.
 interface SitemapEntry {
   path: string;
   changefreq?: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
@@ -16,15 +18,15 @@ interface SitemapEntry {
 }
 
 const STATIC_PATHS: SitemapEntry[] = [
-  { path: "/", changefreq: "weekly", priority: "1.0", lastmod: "2026-08-18" },
-  { path: "/about-contact", changefreq: "monthly", priority: "0.7", lastmod: "2026-08-18" },
+  { path: "/", changefreq: "weekly", priority: "1.0" },
+  { path: "/about-contact", changefreq: "monthly", priority: "0.7" },
   { path: "/changes", changefreq: "weekly", priority: "0.6" },
   { path: "/claims-evidence", changefreq: "monthly", priority: "0.7" },
   { path: "/collections", changefreq: "monthly", priority: "0.7" },
   { path: "/contribute", changefreq: "monthly", priority: "0.6" },
   { path: "/corpus", changefreq: "weekly", priority: "0.7" },
   { path: "/corrections", changefreq: "monthly", priority: "0.7" },
-  { path: "/counties", changefreq: "monthly", priority: "0.9", lastmod: "2026-08-18" },
+  { path: "/counties", changefreq: "monthly", priority: "0.9" },
   { path: "/counts", changefreq: "monthly", priority: "0.7" },
   { path: "/data", changefreq: "weekly", priority: "0.9" },
   { path: "/data/comparisons", changefreq: "monthly", priority: "0.6" },
@@ -35,7 +37,7 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/documents", changefreq: "weekly", priority: "0.7" },
   { path: "/evidence-brief", changefreq: "weekly", priority: "0.7" },
   { path: "/follow-the-money", changefreq: "monthly", priority: "0.5" },
-  { path: "/get-help", changefreq: "monthly", priority: "0.9", lastmod: "2026-08-18" },
+  { path: "/get-help", changefreq: "monthly", priority: "0.9" },
   { path: "/housing-gap", changefreq: "monthly", priority: "0.7" },
   { path: "/journalism", changefreq: "weekly", priority: "0.6" },
   { path: "/latest-intake", changefreq: "daily", priority: "0.6" },
@@ -43,42 +45,38 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/methodology", changefreq: "monthly", priority: "0.8" },
   { path: "/news", changefreq: "daily", priority: "0.8" },
   { path: "/oakland-housing-video-library", changefreq: "monthly", priority: "0.6" },
-  { path: "/people", changefreq: "monthly", priority: "0.6", lastmod: "2026-09-13" },
+  { path: "/people", changefreq: "monthly", priority: "0.6" },
   { path: "/oak-311", changefreq: "monthly", priority: "0.5" },
-  { path: "/privacy", changefreq: "monthly", priority: "0.7", lastmod: "2026-08-18" },
-  { path: "/terms", changefreq: "yearly", priority: "0.5", lastmod: "2026-08-18" },
+  { path: "/privacy", changefreq: "monthly", priority: "0.7" },
+  { path: "/terms", changefreq: "yearly", priority: "0.5" },
   { path: "/programs", changefreq: "monthly", priority: "0.6" },
-  { path: "/questions", changefreq: "monthly", priority: "0.9", lastmod: "2026-08-18" },
+  { path: "/questions", changefreq: "monthly", priority: "0.9" },
   { path: "/reports", changefreq: "monthly", priority: "0.9" },
   {
     path: "/reports/2026-pit-demographic-divergence",
     changefreq: "monthly",
     priority: "0.9",
-    lastmod: "2026-09-13",
   },
   {
     path: "/reports/california-at-edge-of-the-american-housing-crisis",
     changefreq: "monthly",
     priority: "0.9",
-    lastmod: "2026-07-13",
   },
   { path: "/research-domains", changefreq: "monthly", priority: "0.5" },
   { path: "/resources", changefreq: "monthly", priority: "0.5" },
-  { path: "/source-landscape", changefreq: "monthly", priority: "0.8", lastmod: "2026-09-13" },
-  { path: "/citizens-transparency", changefreq: "monthly", priority: "0.6", lastmod: "2026-08-18" },
+  { path: "/source-landscape", changefreq: "monthly", priority: "0.8" },
+  { path: "/citizens-transparency", changefreq: "monthly", priority: "0.6" },
   { path: "/citizens-transparency/records-request", changefreq: "monthly", priority: "0.6" },
   {
     path: "/citizens-transparency/osint",
     changefreq: "monthly",
     priority: "0.8",
-    lastmod: "2026-08-18",
   },
   { path: "/citizens-transparency/your-data", changefreq: "monthly", priority: "0.6" },
   {
     path: "/citizens-transparency/resources",
     changefreq: "monthly",
     priority: "0.8",
-    lastmod: "2026-08-18",
   },
   { path: "/citizens-transparency/safety", changefreq: "monthly", priority: "0.6" },
   { path: "/citizens-transparency/institution-check", changefreq: "monthly", priority: "0.6" },
@@ -86,12 +84,58 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/sweeps", changefreq: "monthly", priority: "0.6" },
   { path: "/systems-review", changefreq: "monthly", priority: "0.6" },
   { path: "/timeline", changefreq: "monthly", priority: "0.6" },
-  { path: "/week-in-evidence", changefreq: "daily", priority: "0.8", lastmod: "2026-09-13" },
+  { path: "/week-in-evidence", changefreq: "daily", priority: "0.8" },
   { path: "/developments", changefreq: "daily", priority: "0.8" },
   { path: "/funding-readiness", changefreq: "monthly", priority: "0.6" },
   { path: "/standards", changefreq: "monthly", priority: "0.7" },
   { path: "/tips", changefreq: "monthly", priority: "0.6" },
   { path: "/unknowns", changefreq: "monthly", priority: "0.7" },
+  { path: "/moderation-policy", changefreq: "yearly", priority: "0.5" },
+  { path: "/organizations", changefreq: "monthly", priority: "0.5" },
+  { path: "/publishers", changefreq: "monthly", priority: "0.5" },
+  { path: "/citizens-transparency/projects", changefreq: "monthly", priority: "0.6" },
+  {
+    path: "/citizens-transparency/projects/accountability-casebook",
+    changefreq: "monthly",
+    priority: "0.5",
+  },
+  {
+    path: "/citizens-transparency/projects/citizen-data-audit",
+    changefreq: "monthly",
+    priority: "0.5",
+  },
+  {
+    path: "/citizens-transparency/projects/oakland-public-assets-contracts",
+    changefreq: "monthly",
+    priority: "0.5",
+  },
+  {
+    path: "/citizens-transparency/projects/open-records-workbench",
+    changefreq: "monthly",
+    priority: "0.5",
+  },
+  {
+    path: "/citizens-transparency/projects/open-source-verification-lab",
+    changefreq: "monthly",
+    priority: "0.5",
+  },
+  // Public downloads that are verified to open (see scripts/check-public-assets.mjs).
+  // beyond-visibility-july-2026.pdf is omitted until an intact copy is restored.
+  {
+    path: "/documents/Bay_Evidence_Monthly_Digest_September_2026.pdf",
+    changefreq: "yearly",
+    priority: "0.6",
+  },
+  {
+    path: "/documents/bay-evidence-governance-and-funding-packet-2026.pdf",
+    changefreq: "yearly",
+    priority: "0.4",
+  },
+  {
+    path: "/reports/california-poverty-homelessness-literature-review-2026.pdf",
+    changefreq: "yearly",
+    priority: "0.6",
+  },
 ];
 
 export const Route = createFileRoute("/sitemap.xml")({
@@ -103,13 +147,11 @@ export const Route = createFileRoute("/sitemap.xml")({
             path: `/counties/${room.slug}`,
             changefreq: "monthly" as const,
             priority: "0.8",
-            lastmod: "2026-08-18",
           })),
           ...QUESTION_PATHWAYS.map((question) => ({
             path: `/questions/${question.slug}`,
             changefreq: "monthly" as const,
             priority: "0.8",
-            lastmod: "2026-08-18",
           })),
           ...RESEARCH_COLLECTIONS.map((collection) => ({
             path: `/collections/${collection.slug}`,
