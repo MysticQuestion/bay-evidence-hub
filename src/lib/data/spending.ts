@@ -47,14 +47,16 @@ export const SPEND_ROWS: ProgramSpendRow[] = [
     sourceUrl: "https://www.hcd.ca.gov/grants-and-funding/homekey",
   },
 
-  // HHAP — BCSH allocations to Bay Area CoCs & large cities/counties
+  // HHAP — Bay Area CoC allocations. HCD now publishes the program page.
+  // Earlier rounds were administered by Cal ICH; bcsh.ca.gov/calich/hhap_program.html
+  // currently redirects to the Cal ICH homepage and drops the program path.
   {
     id: "hhap-1-bay",
     program: "HHAP Round 1",
     jurisdiction: "Bay Area CoCs",
     allocated: 130000000,
     reportingDate: "2020-01",
-    sourceUrl: "https://bcsh.ca.gov/calich/hhap_program.html",
+    sourceUrl: "https://www.hcd.ca.gov/funding/hhap",
   },
   {
     id: "hhap-2-bay",
@@ -62,7 +64,7 @@ export const SPEND_ROWS: ProgramSpendRow[] = [
     jurisdiction: "Bay Area CoCs",
     allocated: 143000000,
     reportingDate: "2021-05",
-    sourceUrl: "https://bcsh.ca.gov/calich/hhap_program.html",
+    sourceUrl: "https://www.hcd.ca.gov/funding/hhap",
   },
   {
     id: "hhap-3-bay",
@@ -70,7 +72,7 @@ export const SPEND_ROWS: ProgramSpendRow[] = [
     jurisdiction: "Bay Area CoCs",
     allocated: 258000000,
     reportingDate: "2022-09",
-    sourceUrl: "https://bcsh.ca.gov/calich/hhap_program.html",
+    sourceUrl: "https://www.hcd.ca.gov/funding/hhap",
   },
   {
     id: "hhap-4-bay",
@@ -78,7 +80,7 @@ export const SPEND_ROWS: ProgramSpendRow[] = [
     jurisdiction: "Bay Area CoCs",
     allocated: 267000000,
     reportingDate: "2023-09",
-    sourceUrl: "https://bcsh.ca.gov/calich/hhap_program.html",
+    sourceUrl: "https://www.hcd.ca.gov/funding/hhap",
   },
   {
     id: "hhap-5-bay",
@@ -86,7 +88,7 @@ export const SPEND_ROWS: ProgramSpendRow[] = [
     jurisdiction: "Bay Area CoCs",
     allocated: 220000000,
     reportingDate: "2024-06",
-    sourceUrl: "https://bcsh.ca.gov/calich/hhap_program.html",
+    sourceUrl: "https://www.hcd.ca.gov/funding/hhap",
   },
 
   // County / city homelessness lines (adopted budgets)

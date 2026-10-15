@@ -18,6 +18,16 @@ export const Route = createFileRoute("/corrections")({
 
 const CORRECTIONS = [
   {
+    id: "COR-006",
+    date: "2026-10-14",
+    subject: "Cal ICH, HDIS, and HHAP source links",
+    sourceUrl: "https://www.hcd.ca.gov/funding/hhap",
+    correction:
+      "Public links to the Homeless Data Integration System, the Cal ICH action plan, and the HHAP program page used bcsh.ca.gov paths that now redirect to the Cal ICH homepage and drop the specific page. Those links were not the underlying records.",
+    note:
+      "The HDIS page is https://calich.ca.gov/hdis.html. The 2025–2027 action plan is https://calich.ca.gov/action_plan.html. HCD now publishes the HHAP program at the linked page; earlier rounds were administered by Cal ICH. Spending-ledger dollar figures were not recalculated. The California open-data demographics link now uses the current data.ca.gov address, which the old dataset path permanently redirects to.",
+  },
+  {
     id: "COR-005",
     date: "2026-09-23",
     subject: "Citizens Transparency Institute field-guide download",

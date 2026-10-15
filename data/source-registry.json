@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastReviewed": "2026-07-08",
+  "lastReviewed": "2026-10-14",
   "sources": [
     {
       "id": "SRC-HUD-AHAR",
@@ -14,13 +14,13 @@
       "checkCadence": "monthly",
       "freshnessState": "CURRENT",
       "evidenceQualityState": "VERIFIED",
-      "notes": "Track publication date separately from January PIT/HIC reference period. Preserve methodology and comparability notes by year."
+      "notes": "Track publication date separately from January PIT/HIC reference period. Preserve methodology and comparability notes by year. HUD USER currently answers unauthenticated checks with an AWS WAF challenge (HTTP 202). That challenge is not a new AHAR release."
     },
     {
       "id": "SRC-CA-HDIS",
       "name": "California Homeless Data Integration System",
       "publisher": "California Interagency Council on Homelessness",
-      "canonicalUrl": "https://www.bcsh.ca.gov/calich/hdis.html",
+      "canonicalUrl": "https://calich.ca.gov/hdis.html",
       "sourceTier": "A",
       "scope": ["california", "continuum-of-care"],
       "recordClasses": ["HMIS-derived service use", "demographics", "cross-jurisdictional analysis"],
@@ -28,7 +28,7 @@
       "checkCadence": "monthly",
       "freshnessState": "CURRENT",
       "evidenceQualityState": "VERIFIED",
-      "notes": "HDIS covers HMIS-participating services and does not represent every person or service interaction. Preserve coverage limitations in every downstream display."
+      "notes": "HDIS covers HMIS-participating services and does not represent every person or service interaction. Preserve coverage limitations in every downstream display. The former www.bcsh.ca.gov/calich/hdis.html address now redirects to the Cal ICH homepage and drops the HDIS path. The current page is https://calich.ca.gov/hdis.html."
     }
   ]
 }
