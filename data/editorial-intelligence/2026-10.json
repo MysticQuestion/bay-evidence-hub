@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-12T08:18:00-07:00",
+  "generated_through": "2026-10-16T08:55:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,33 @@
   "publication_note": "Rolling October public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval.",
   "records": {
     "developments": [
+      {
+        "status": "VERIFIED",
+        "last_verified": "2026-10-16",
+        "source_urls": [
+          "https://ousd.legistar.com/LegislationDetail.aspx?GUID=FC8B3D8A-9243-49B0-BA4B-DC205C35D4E6&ID=8219538&Options=&Search="
+        ],
+        "evidence_tier": 1,
+        "id": "DEV-OUSD-2026-10-14-HOUSING-NAVIGATION",
+        "headline": "OUSD ratifies housing-navigation agreement for families facing homelessness",
+        "date": "2026-10-14",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "what_changed": "The record advances from a proposed agreement to Board ratification. Navigation and referrals may help families reach assistance; the ceiling and target do not establish spending, families served or housing stability.",
+        "operative_stage": "BOARD_RATIFICATION",
+        "why_it_matters": "Analysis: school-linked navigation can connect families with assistance; service and outcome evidence must follow.",
+        "unresolved": [
+          "Executed agreement, service delivery, payments and housing outcomes. The attached agreement could not be retrieved during this review."
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-OUSD-2026-26-2082"
+          }
+        ]
+      },
       {
         "id": "DEV-ALAMEDA-2026-10-09-SHIFT-SENIOR-ADU-RFQ",
         "headline": "Alameda County closes administrator procurement for SHIFT Senior ADU pilot",
@@ -146,7 +173,30 @@
         ]
       }
     ],
-    "funding_contracts": [],
+    "funding_contracts": [
+      {
+        "status": "VERIFIED",
+        "last_verified": "2026-10-16",
+        "source_urls": [
+          "https://ousd.legistar.com/LegislationDetail.aspx?GUID=FC8B3D8A-9243-49B0-BA4B-DC205C35D4E6&ID=8219538&Options=&Search="
+        ],
+        "evidence_tier": 1,
+        "id": "FUND-OUSD-2026-26-2082",
+        "name": "OUSD–Oakland Public Education Fund housing navigation",
+        "amount": 30000,
+        "currency": "USD",
+        "monetary_stage": "NOT_TO_EXCEED_CONTRACT_CEILING",
+        "period": "2026-10-15/2027-06-30",
+        "expenditure": null,
+        "outcome_boundary": "60 families is a target, not verified delivery.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-OUSD-2026-10-14-HOUSING-NAVIGATION"
+          }
+        ]
+      }
+    ],
     "litigation_judicial": [],
     "research_literature": [
       {
