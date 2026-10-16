@@ -1,7 +1,47 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-15T17:21:08.312Z",
+  "updatedAt": "2026-10-16T16:57:26.633Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-a59485c628c62ffc",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGpDbklKeDM4eG9ES09Sb183Y3A4ZWctTUpHUjdacW1kMUUybHNNd1NsOEZyN09yRHNVR2dtb2Z1aGhvVEFhQk9HdWlVUUU4TXF2aUhpMWM4OThRVS1NTmpGSXRLU0YyWDNjeVRoUmkySXp0YlE3VHRFUGoyMFpGYzJSdl9jSVg1Uk11a1hrZDZYbVFGazBoSWlkYU9CUU5oSXRsX2prMWNvdWNhbUZwbTI2a2ZlNHZK?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "How a contested B.C. supportive housing project won over its neighbours - The Globe and Mail",
+      "authors": [],
+      "publisher": "The Globe and Mail",
+      "publisherUrl": "https://www.theglobeandmail.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGpDbklKeDM4eG9ES09Sb183Y3A4ZWctTUpHUjdacW1kMUUybHNNd1NsOEZyN09yRHNVR2dtb2Z1aGhvVEFhQk9HdWlVUUU4TXF2aUhpMWM4OThRVS1NTmpGSXRLU0YyWDNjeVRoUmkySXp0YlE3VHRFUGoyMFpGYzJSdl9jSVg1Uk11a1hrZDZYbVFGazBoSWlkYU9CUU5oSXRsX2prMWNvdWNhbUZwbTI2a2ZlNHZK?oc=5",
+      "publicationDate": "2026-10-15T09:00:00.000Z",
+      "retrievalDate": "2026-10-16T16:57:26.633Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-ddb5decd55d0b86f",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMifkFVX3lxTFBmZ2pyMnJZaVpZSGMyc3pZLVVYWi02d1N1U1FpR3VrWThCNTlXWlZoenZzWFhkYUdjN2drclB0Q01TRThRSG16ZEZiTXFPd1VkMFNNN0pEMzRSeEFFWVFEdU0zbUpQTUstZmIzYkpIN0ExdU9sVjhhYjlMXzg1QQ?oc=5",
