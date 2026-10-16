@@ -26,6 +26,19 @@ export type NewsArchiveItem = {
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
+{
+  "id": "NA-2026-10-15-KALW-PIT",
+  "publishedAt": "2026-10-15",
+  "title": "Who counts as homeless? Why it’s so hard to get an accurate snapshot of unhoused people",
+  "publisher": "KALW · Alastair Boone",
+  "geography": "Alameda County · Bay Area",
+  "county": "Alameda",
+  "topic": "Point-in-Time counts · HMIS · Measurement limitations",
+  "articleType": "reporting",
+  "sourceUrl": "https://www.kalw.org/2026-10-15/who-counts-as-homeless-why-its-so-hard-to-get-an-accurate-snapshot-of-unhoused-people",
+  "intakeSource": "Manual editorial review",
+  "editorNote": "Reviewed October 16, 2026. Boone examines differences between a single-night count and annual service records, including people receiving permanent-housing support. These populations and periods are not interchangeable. The reported expectation of Alameda's full report the following week is not a confirmed release or new dataset."
+},
   {
     id: "NA-2026-10-03-081",
     publishedAt: "2026-10-03",
