@@ -1,13 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
+import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 
 import { BREAKING_DEVELOPMENTS } from "@/lib/breaking-developments";
 import { PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
@@ -43,13 +35,41 @@ export const Route = createFileRoute("/")({
 });
 
 const STAGES = [
-  { label: "Announced", detail: "An institution says it will act.", status: "claim" },
-  { label: "Authorized", detail: "Law, policy, or administrative authority exists.", status: "record" },
-  { label: "Funded", detail: "Money is appropriated, awarded, or budgeted.", status: "record" },
-  { label: "Contracted", detail: "A provider or agency is formally responsible.", status: "record" },
-  { label: "Implemented", detail: "The program, project, service, or enforcement action actually occurs.", status: "observed" },
-  { label: "Measured", detail: "Outputs and conditions are documented.", status: "observed" },
-  { label: "Durable", detail: "The result persists long enough to count as an outcome.", status: "outcome" },
+  {
+    label: "Announced",
+    detail: "An institution says it will act.",
+    status: "claim",
+  },
+  {
+    label: "Authorized",
+    detail: "Law, policy, or administrative authority exists.",
+    status: "record",
+  },
+  {
+    label: "Funded",
+    detail: "Money is appropriated, awarded, or budgeted.",
+    status: "record",
+  },
+  {
+    label: "Contracted",
+    detail: "A provider or agency is formally responsible.",
+    status: "record",
+  },
+  {
+    label: "Implemented",
+    detail: "The program, project, service, or enforcement action actually occurs.",
+    status: "observed",
+  },
+  {
+    label: "Measured",
+    detail: "Outputs and conditions are documented.",
+    status: "observed",
+  },
+  {
+    label: "Durable",
+    detail: "The result persists long enough to count as an outcome.",
+    status: "outcome",
+  },
 ] as const;
 
 const MEASUREMENT_ROWS = [
@@ -95,18 +115,15 @@ const RECEIPTS = [
   {
     eyebrow: "Richmond · implementation",
     title: "48 supportive-housing studios completed. Retention is still a later question.",
-    text:
-      "Richmond reports construction completion and a certificate of occupancy for Civic Center Apartments. That verifies physical capacity. It does not yet establish full occupancy, successful referrals, or long-term housing retention.",
-    source:
-      "https://www.ci.richmond.ca.us/4501/Civic-Center-Apartments-Homekey-Project",
+    text: "Richmond reports construction completion and a certificate of occupancy for Civic Center Apartments. That verifies physical capacity. It does not yet establish full occupancy, successful referrals, or long-term housing retention.",
+    source: "https://www.ci.richmond.ca.us/4501/Civic-Center-Apartments-Homekey-Project",
     sourceLabel: "City of Richmond project record",
     internal: "/developments#BE-2026-10-02-070",
   },
   {
     eyebrow: "Oakland · procurement",
     title: "Qualification is not a contract award.",
-    text:
-      "Oakland's 2026–28 homelessness-services RFQ creates a pool of organizations that may become eligible for later contracts. The notice does not itself establish an award, an expenditure, service delivery, or an outcome.",
+    text: "Oakland's 2026–28 homelessness-services RFQ creates a pool of organizations that may become eligible for later contracts. The notice does not itself establish an award, an expenditure, service delivery, or an outcome.",
     source:
       "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
     sourceLabel: "City of Oakland RFQ",
@@ -115,18 +132,15 @@ const RECEIPTS = [
   {
     eyebrow: "California · fiscal accountability",
     title: "Public spending totals are not the same thing as cost-effectiveness evidence.",
-    text:
-      "The California State Auditor documented major weaknesses in statewide homelessness cost and outcome tracking. Bay Evidence treats that gap as a reporting problem in its own right.",
-    source:
-      "https://information.auditor.ca.gov/reports/2023-102.1/index.html",
+    text: "The California State Auditor documented major weaknesses in statewide homelessness cost and outcome tracking. Bay Evidence treats that gap as a reporting problem in its own right.",
+    source: "https://information.auditor.ca.gov/reports/2023-102.1/index.html",
     sourceLabel: "California State Auditor 2023-102.1",
     internal: "/follow-the-money",
   },
   {
     eyebrow: "2026 counts · methodology",
     title: "A lower count is significant. It is not automatically an explanation.",
-    text:
-      "Local 2026 releases show different directions across Bay Area counties, while methods and release schedules differ. San Francisco also changed enumeration timing, which limits direct comparison without a method bridge.",
+    text: "Local 2026 releases show different directions across Bay Area counties, while methods and release schedules differ. San Francisco also changed enumeration timing, which limits direct comparison without a method bridge.",
     source:
       "https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php",
     sourceLabel: "Regional synthesis of county releases",
@@ -146,6 +160,9 @@ const EVIDENCE_STATUSES = [
 ] as const;
 
 function HomePage() {
+  const latest = [...BREAKING_DEVELOPMENTS]
+    .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
+    .slice(0, 3);
   const homekey = SPEND_ROWS.filter((row) => row.program.startsWith("Homekey"));
   const hhap = SPEND_ROWS.filter((row) => row.program.startsWith("HHAP"));
   const homekeyTotal = homekey.reduce((sum, row) => sum + row.allocated, 0);
@@ -163,8 +180,8 @@ function HomePage() {
   const pitMax = Math.max(...pitRows.map((row) => row.total), 1);
 
   return (
-    <>
-      <section className="relative overflow-hidden border-b border-border bg-[var(--stone-ink)] text-[var(--stone-paper)]">
+    <div className="bay-home">
+      <section className="relative overflow-hidden border-b border-border home-feature bg-[var(--stone-ink)] text-[var(--stone-paper)]">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 opacity-[0.14]"
@@ -210,7 +227,7 @@ function HomePage() {
               </div>
             </div>
 
-            <aside className="border border-[var(--stone-paper)]/20 bg-black/15 p-6 backdrop-blur-sm">
+            <aside className="hidden sm:block border border-[var(--stone-paper)]/20 bg-black/15 p-6 backdrop-blur-sm">
               <div className="font-mono text-[10px] uppercase tracking-[.18em] text-[var(--stone-paper)]/55">
                 The Bay Evidence test
               </div>
@@ -239,6 +256,60 @@ function HomePage() {
             </aside>
           </div>
         </div>
+      </section>
+
+      <section className="home-desk mx-auto max-w-7xl px-6 py-10" aria-labelledby="desk-heading">
+        <div className="home-desk-heading">
+          <div>
+            <div className="stone-section-kicker">The newsroom</div>
+            <h2 id="desk-heading">Follow what changed.</h2>
+            <p>Recent editorial updates, with the source and the limits kept in view.</p>
+          </div>
+          <Link to="/news" className="home-text-link">
+            All reporting →
+          </Link>
+        </div>
+        <div className="home-updates">
+          {latest.map((item) => (
+            <article key={item.id} className="home-update">
+              <div className="home-update-meta">
+                <span>{item.geography}</span>
+                <time dateTime={item.updatedAt}>Updated {item.updatedAt.slice(0, 10)}</time>
+              </div>
+              <h3>
+                <a href={`/developments#${item.id}`}>{item.title}</a>
+              </h3>
+              <details>
+                <summary>Read the brief</summary>
+                <p>{item.summary}</p>
+                <p>
+                  <strong>What remains unresolved:</strong> {item.watch}
+                </p>
+              </details>
+              <a href={`/developments#${item.id}`} className="home-text-link">
+                Open evidence record →
+              </a>
+            </article>
+          ))}
+        </div>
+        <nav className="home-tools" aria-label="Explore Bay Evidence">
+          <Link to="/library">
+            <strong>Evidence library</strong>
+            <span>Find the source behind a claim</span>
+          </Link>
+          <Link to="/counties">
+            <strong>County rooms</strong>
+            <span>Explore records by place</span>
+          </Link>
+          <Link to="/follow-the-money">
+            <strong>Follow the money</strong>
+            <span>Trace public funding and contracts</span>
+          </Link>
+          <Link to="/get-help">
+            <strong>Get help</strong>
+            <span>Find housing and support resources</span>
+          </Link>
+        </nav>
       </section>
 
       <section className="border-b border-border bg-[var(--stone-paper-light)]">
@@ -271,7 +342,7 @@ function HomePage() {
             {STAGES.map((stage, index) => (
               <div
                 key={stage.label}
-                className="group grid gap-3 border border-border bg-background p-4 transition hover:-translate-y-0.5 hover:border-[var(--stone-brick)] md:grid-cols-[3.5rem_11rem_1fr_7rem] md:items-center"
+                className="group grid gap-3 border border-border bg-background p-4 transition hover:-translate-y-0.5 hover:border-[var(--brick)] md:grid-cols-[2rem_minmax(0,1fr)] xl:grid-cols-[2rem_minmax(0,1fr)_minmax(0,1.5fr)_auto] md:items-center"
               >
                 <div className="font-mono text-xs text-muted-foreground">
                   {String(index + 1).padStart(2, "0")}
@@ -310,8 +381,12 @@ function HomePage() {
             <thead className="bg-muted/35">
               <tr className="border-b border-border">
                 <th className="p-4 font-mono text-[10px] uppercase tracking-wider">Record</th>
-                <th className="p-4 font-mono text-[10px] uppercase tracking-wider">What it can establish</th>
-                <th className="p-4 font-mono text-[10px] uppercase tracking-wider">What it cannot establish by itself</th>
+                <th className="p-4 font-mono text-[10px] uppercase tracking-wider">
+                  What it can establish
+                </th>
+                <th className="p-4 font-mono text-[10px] uppercase tracking-wider">
+                  What it cannot establish by itself
+                </th>
                 <th className="p-4 font-mono text-[10px] uppercase tracking-wider">Inspect</th>
               </tr>
             </thead>
@@ -349,12 +424,24 @@ function HomePage() {
 
           <div className="mt-9 grid gap-5 md:grid-cols-2">
             {RECEIPTS.map((item) => (
-              <article key={item.title} className="flex h-full flex-col border border-border bg-background p-6">
-                <div className="font-mono text-[10px] uppercase tracking-[.14em] text-brick">{item.eyebrow}</div>
+              <article
+                key={item.title}
+                className="flex h-full flex-col border border-border bg-background p-6"
+              >
+                <div className="font-mono text-[10px] uppercase tracking-[.14em] text-brick">
+                  {item.eyebrow}
+                </div>
                 <h3 className="mt-3 font-serif text-2xl leading-tight">{item.title}</h3>
-                <p className="mt-4 flex-1 text-sm leading-relaxed text-muted-foreground">{item.text}</p>
+                <p className="mt-4 flex-1 text-sm leading-relaxed text-muted-foreground">
+                  {item.text}
+                </p>
                 <div className="mt-6 flex flex-wrap gap-4 text-sm">
-                  <a href={item.source} target="_blank" rel="noopener noreferrer" className="font-semibold text-brick underline underline-offset-4">
+                  <a
+                    href={item.source}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-brick underline underline-offset-4"
+                  >
                     {item.sourceLabel} ↗
                   </a>
                   <a href={item.internal} className="font-semibold hover:underline">
@@ -386,33 +473,47 @@ function HomePage() {
                 <div className="font-serif text-3xl">
                   $<span>{(homekeyTotal / 1_000_000_000).toFixed(2)}B</span>
                 </div>
-                <div className="mt-1 text-xs text-muted-foreground">Bay Area Homekey awards tracked across rounds 1–3</div>
+                <div className="mt-1 text-xs text-muted-foreground">
+                  Bay Area Homekey awards tracked across rounds 1–3
+                </div>
               </div>
               <div className="bg-background p-5">
                 <div className="font-serif text-3xl">{homekeyUnits.toLocaleString()}</div>
-                <div className="mt-1 text-xs text-muted-foreground">unit fields associated with those award rows</div>
+                <div className="mt-1 text-xs text-muted-foreground">
+                  unit fields associated with those award rows
+                </div>
               </div>
               <div className="bg-background p-5">
                 <div className="font-serif text-3xl">
                   $<span>{(hhapTotal / 1_000_000_000).toFixed(2)}B</span>
                 </div>
-                <div className="mt-1 text-xs text-muted-foreground">Bay Area HHAP allocations tracked across rounds 1–5</div>
+                <div className="mt-1 text-xs text-muted-foreground">
+                  Bay Area HHAP allocations tracked across rounds 1–5
+                </div>
               </div>
             </div>
 
             <div className="mt-5 flex flex-wrap gap-4 text-sm">
-              <Link to="/spending" className="font-semibold text-brick hover:underline">Open the spending ledger →</Link>
-              <Link to="/follow-the-money" className="font-semibold hover:underline">Follow the full accountability chain →</Link>
+              <Link to="/spending" className="font-semibold text-brick hover:underline">
+                Open the spending ledger →
+              </Link>
+              <Link to="/follow-the-money" className="font-semibold hover:underline">
+                Follow the full accountability chain →
+              </Link>
             </div>
           </div>
 
           <div className="border border-border bg-background p-5">
             <div className="flex flex-wrap items-end justify-between gap-3 border-b border-border pb-3">
               <div>
-                <div className="font-mono text-[10px] uppercase tracking-wider text-brick">Homekey · Bay Area awards</div>
+                <div className="font-mono text-[10px] uppercase tracking-wider text-brick">
+                  Homekey · Bay Area awards
+                </div>
                 <h3 className="mt-1 font-serif text-2xl">Awarded dollars by round</h3>
               </div>
-              <div className="font-mono text-[9px] uppercase tracking-wider text-muted-foreground">USD millions</div>
+              <div className="font-mono text-[9px] uppercase tracking-wider text-muted-foreground">
+                USD millions
+              </div>
             </div>
             <div
               className="mt-5 h-72 w-full"
@@ -421,14 +522,21 @@ function HomePage() {
             >
               <ResponsiveContainer>
                 <BarChart data={homekeyChart} margin={{ top: 10, right: 10, left: 0, bottom: 10 }}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-                  <XAxis dataKey="name" tick={{ fontSize: 11 }} />
-                  <YAxis tick={{ fontSize: 11 }} tickFormatter={(value) => "$" + value + "M"} />
+                  <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" />
+                  <XAxis dataKey="name" tick={{ fontSize: 11, fill: "var(--muted-foreground)" }} />
+                  <YAxis
+                    tick={{ fontSize: 11, fill: "var(--muted-foreground)" }}
+                    tickFormatter={(value) => "$" + value + "M"}
+                  />
                   <Tooltip
-                    contentStyle={{ background: "hsl(var(--background))", border: "1px solid hsl(var(--border))", fontSize: 12 }}
+                    contentStyle={{
+                      background: "var(--background)",
+                      border: "1px solid var(--border)",
+                      fontSize: 12,
+                    }}
                     formatter={(value) => ["$" + Number(value).toLocaleString() + "M", "Awarded"]}
                   />
-                  <Bar dataKey="amount" fill="hsl(var(--brick))" />
+                  <Bar dataKey="amount" fill="var(--brick)" />
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -437,18 +545,25 @@ function HomePage() {
               to California HCD. Awarded dollars and reported units do not, by themselves, prove
               occupancy, service quality, housing retention, or cost per durable outcome.
             </p>
-            <a href="https://www.hcd.ca.gov/grants-and-funding/homekey" target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-xs font-semibold text-brick hover:underline">
+            <a
+              href="https://www.hcd.ca.gov/grants-and-funding/homekey"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-block text-xs font-semibold text-brick hover:underline"
+            >
               California HCD Homekey source ↗
             </a>
           </div>
         </div>
       </section>
 
-      <section className="border-y border-border bg-[var(--stone-ink)] text-[var(--stone-paper)]">
+      <section className="border-y border-border home-feature bg-[var(--stone-ink)] text-[var(--stone-paper)]">
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
           <div className="grid gap-12 lg:grid-cols-[minmax(0,.9fr)_minmax(0,1.1fr)]">
             <div>
-              <div className="font-mono text-[10px] uppercase tracking-[.18em] text-[var(--stone-paper)]/55">Counts are estimates, not explanations</div>
+              <div className="font-mono text-[10px] uppercase tracking-[.18em] text-[var(--stone-paper)]/55">
+                Counts are estimates, not explanations
+              </div>
               <h2 className="mt-3 font-serif text-4xl leading-tight md:text-5xl">
                 A regional decline can coexist with local increases, method changes, and unanswered
                 questions about where people went.
@@ -460,8 +575,15 @@ function HomePage() {
                 neighboring jurisdiction, or long-term retention.
               </p>
               <div className="mt-6 flex flex-wrap gap-4 text-sm">
-                <Link to="/data" className="font-semibold underline underline-offset-4">Open the data desk →</Link>
-                <Link to="/reports/2026-pit-demographic-divergence" className="font-semibold underline underline-offset-4">Read Beyond Visibility →</Link>
+                <Link to="/data" className="font-semibold underline underline-offset-4">
+                  Open the data desk →
+                </Link>
+                <Link
+                  to="/reports/2026-pit-demographic-divergence"
+                  className="font-semibold underline underline-offset-4"
+                >
+                  Read Beyond Visibility →
+                </Link>
               </div>
             </div>
 
@@ -470,10 +592,17 @@ function HomePage() {
                 <div key={row.county}>
                   <div className="mb-1 flex items-end justify-between gap-4 text-sm">
                     <span className="font-semibold">{row.county}</span>
-                    <span className="font-mono text-xs text-[var(--stone-paper)]/65">{row.total.toLocaleString()}</span>
+                    <span className="font-mono text-xs text-[var(--stone-paper)]/65">
+                      {row.total.toLocaleString()}
+                    </span>
                   </div>
                   <div className="h-3 overflow-hidden bg-white/10">
-                    <div className="h-full bg-[var(--stone-brick)]" style={{ width: Math.max(4, (row.total / pitMax) * 100) + "%" }} />
+                    <div
+                      className="h-full bg-[var(--brick)]"
+                      style={{
+                        width: Math.max(4, (row.total / pitMax) * 100) + "%",
+                      }}
+                    />
                   </div>
                 </div>
               ))}
@@ -482,7 +611,12 @@ function HomePage() {
                 by county; San Francisco changed enumeration timing and is not plotted here because
                 the current local data note does not carry a standalone total.
               </p>
-              <a href={PIT_LOCAL_2026[0].sourceUrl} target="_blank" rel="noopener noreferrer" className="inline-block text-xs font-semibold underline underline-offset-4">
+              <a
+                href={PIT_LOCAL_2026[0].sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block text-xs font-semibold underline underline-offset-4"
+              >
                 Regional source synthesis ↗
               </a>
             </div>
@@ -495,7 +629,8 @@ function HomePage() {
           <div>
             <div className="stone-section-kicker">A regional publication</div>
             <h2 className="mt-3 font-serif text-4xl leading-tight">
-              Homelessness systems are local. Housing markets, displacement, money, and people are not.
+              Homelessness systems are local. Housing markets, displacement, money, and people are
+              not.
             </h2>
             <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground">
               <p>
@@ -509,11 +644,18 @@ function HomePage() {
                 governance, measurement, spending, implementation, and outcome reporting visible.
               </p>
             </div>
-            <Link to="/counties" className="mt-6 inline-block text-sm font-semibold text-brick hover:underline">Enter the county evidence rooms →</Link>
+            <Link
+              to="/counties"
+              className="mt-6 inline-block text-sm font-semibold text-brick hover:underline"
+            >
+              Enter the county evidence rooms →
+            </Link>
           </div>
 
           <div className="border border-border p-6">
-            <div className="font-mono text-[10px] uppercase tracking-[.14em] text-brick">Oakland depth desk</div>
+            <div className="font-mono text-[10px] uppercase tracking-[.14em] text-brick">
+              Oakland depth desk
+            </div>
             <h3 className="mt-3 font-serif text-3xl">One city, several public systems.</h3>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
               Oakland is treated as a depth area where service requests, encampment policy, housing
@@ -523,13 +665,18 @@ function HomePage() {
             <div className="mt-6 grid gap-px border border-border bg-border sm:grid-cols-2">
               <Link to="/oak-311" className="bg-background p-4 transition hover:bg-muted/30">
                 <div className="font-serif text-lg">OAK311</div>
-                <div className="mt-1 text-xs text-muted-foreground">Live service-request evidence</div>
+                <div className="mt-1 text-xs text-muted-foreground">
+                  Live service-request evidence
+                </div>
               </Link>
               <Link to="/spending" className="bg-background p-4 transition hover:bg-muted/30">
                 <div className="font-serif text-lg">Spending</div>
                 <div className="mt-1 text-xs text-muted-foreground">Program and budget records</div>
               </Link>
-              <Link to="/follow-the-money" className="bg-background p-4 transition hover:bg-muted/30">
+              <Link
+                to="/follow-the-money"
+                className="bg-background p-4 transition hover:bg-muted/30"
+              >
                 <div className="font-serif text-lg">Follow the Money</div>
                 <div className="mt-1 text-xs text-muted-foreground">Funding-to-outcome chain</div>
               </Link>
@@ -561,15 +708,21 @@ function HomePage() {
                 unresolved states explicit.
               </p>
               <div className="mt-6 flex flex-wrap gap-4 text-sm">
-                <Link to="/unknowns" className="font-semibold text-brick hover:underline">Open the unknowns registry →</Link>
-                <Link to="/corrections" className="font-semibold hover:underline">Review corrections →</Link>
+                <Link to="/unknowns" className="font-semibold text-brick hover:underline">
+                  Open the unknowns registry →
+                </Link>
+                <Link to="/corrections" className="font-semibold hover:underline">
+                  Review corrections →
+                </Link>
               </div>
             </div>
 
             <div className="grid gap-3 sm:grid-cols-2">
               {EVIDENCE_STATUSES.map(([status, meaning]) => (
                 <div key={status} className="border border-border bg-background p-4">
-                  <div className="font-mono text-[10px] uppercase tracking-[.12em] text-brick">{status}</div>
+                  <div className="font-mono text-[10px] uppercase tracking-[.12em] text-brick">
+                    {status}
+                  </div>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{meaning}</p>
                 </div>
               ))}
@@ -594,34 +747,56 @@ function HomePage() {
         </div>
 
         <div className="mt-9 grid gap-5 md:grid-cols-4">
-          <Link to="/library" className="group border border-border p-5 transition hover:-translate-y-0.5 hover:border-brick">
+          <Link
+            to="/library"
+            className="group border border-border p-5 transition hover:-translate-y-0.5 hover:border-brick"
+          >
             <div className="font-serif text-2xl">Evidence library</div>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Search the public source ledger.</p>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              Search the public source ledger.
+            </p>
             <div className="mt-5 text-sm font-semibold text-brick">Open →</div>
           </Link>
-          <Link to="/documents" className="group border border-border p-5 transition hover:-translate-y-0.5 hover:border-brick">
+          <Link
+            to="/documents"
+            className="group border border-border p-5 transition hover:-translate-y-0.5 hover:border-brick"
+          >
             <div className="font-serif text-2xl">Primary documents</div>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Inspect the underlying record.</p>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              Inspect the underlying record.
+            </p>
             <div className="mt-5 text-sm font-semibold text-brick">Open →</div>
           </Link>
-          <Link to="/timeline" className="group border border-border p-5 transition hover:-translate-y-0.5 hover:border-brick">
+          <Link
+            to="/timeline"
+            className="group border border-border p-5 transition hover:-translate-y-0.5 hover:border-brick"
+          >
             <div className="font-serif text-2xl">Chronology</div>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Follow developments through time.</p>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              Follow developments through time.
+            </p>
             <div className="mt-5 text-sm font-semibold text-brick">Open →</div>
           </Link>
-          <Link to="/news" className="group border border-border p-5 transition hover:-translate-y-0.5 hover:border-brick">
+          <Link
+            to="/news"
+            className="group border border-border p-5 transition hover:-translate-y-0.5 hover:border-brick"
+          >
             <div className="font-serif text-2xl">News archive</div>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Review editor-filtered public-source intake.</p>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              Review editor-filtered public-source intake.
+            </p>
             <div className="mt-5 text-sm font-semibold text-brick">Open →</div>
           </Link>
         </div>
       </section>
 
-      <section className="border-y border-border bg-[var(--stone-ink)] text-[var(--stone-paper)]">
+      <section className="border-y border-border home-feature bg-[var(--stone-ink)] text-[var(--stone-paper)]">
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
           <div className="grid gap-10 lg:grid-cols-3">
             <div className="lg:col-span-2">
-              <div className="font-mono text-[10px] uppercase tracking-[.18em] text-[var(--stone-paper)]/55">Comparability over volume</div>
+              <div className="font-mono text-[10px] uppercase tracking-[.18em] text-[var(--stone-paper)]/55">
+                Comparability over volume
+              </div>
               <h2 className="mt-3 max-w-4xl font-serif text-4xl leading-tight md:text-5xl">
                 The long-term value is not a larger pile of articles. It is a record that can show
                 whether conditions actually changed.
@@ -634,7 +809,9 @@ function HomePage() {
               </p>
             </div>
             <div className="border border-[var(--stone-paper)]/20 p-6">
-              <div className="font-mono text-[10px] uppercase tracking-[.14em] text-[var(--stone-paper)]/55">Research practice</div>
+              <div className="font-mono text-[10px] uppercase tracking-[.14em] text-[var(--stone-paper)]/55">
+                Research practice
+              </div>
               <ul className="mt-4 space-y-3 text-sm leading-relaxed text-[var(--stone-paper)]/75">
                 <li>Claims should be sourced.</li>
                 <li>Money should be traceable.</li>
@@ -643,7 +820,12 @@ function HomePage() {
                 <li>Corrections should stay public.</li>
                 <li>Programs should be judged against durable human outcomes.</li>
               </ul>
-              <Link to="/standards" className="mt-6 inline-block text-sm font-semibold underline underline-offset-4">Editorial standards →</Link>
+              <Link
+                to="/standards"
+                className="mt-6 inline-block text-sm font-semibold underline underline-offset-4"
+              >
+                Editorial standards →
+              </Link>
             </div>
           </div>
         </div>
@@ -654,7 +836,8 @@ function HomePage() {
           <div>
             <div className="stone-section-kicker">Why Bay Evidence exists</div>
             <h2 className="mt-3 max-w-5xl font-serif text-5xl leading-[1.04] md:text-6xl">
-              Public institutions should be evaluated according to what can be demonstrated over time.
+              Public institutions should be evaluated according to what can be demonstrated over
+              time.
             </h2>
             <p className="mt-6 max-w-4xl text-base leading-relaxed text-muted-foreground">
               Bay Evidence sits between investigative journalism, public-record research, policy
@@ -666,12 +849,27 @@ function HomePage() {
           </div>
 
           <div className="grid gap-3">
-            <Link to="/reports" className="min-h-12 border border-primary bg-primary px-5 py-3 text-center text-sm font-semibold text-primary-foreground">Read investigations</Link>
-            <Link to="/library" className="min-h-12 border border-border px-5 py-3 text-center text-sm font-semibold hover:border-brick">Inspect the evidence</Link>
-            <Link to="/tips" className="min-h-12 px-5 py-3 text-center text-sm font-semibold text-brick underline underline-offset-4">Send information to the desk</Link>
+            <Link
+              to="/reports"
+              className="min-h-12 border border-primary bg-primary px-5 py-3 text-center text-sm font-semibold text-primary-foreground"
+            >
+              Read investigations
+            </Link>
+            <Link
+              to="/library"
+              className="min-h-12 border border-border px-5 py-3 text-center text-sm font-semibold hover:border-brick"
+            >
+              Inspect the evidence
+            </Link>
+            <Link
+              to="/tips"
+              className="min-h-12 px-5 py-3 text-center text-sm font-semibold text-brick underline underline-offset-4"
+            >
+              Send information to the desk
+            </Link>
           </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }
