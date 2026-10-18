@@ -14,9 +14,7 @@ const THEME_COLORS = {
 
 function applyTheme(theme: "light" | "dark") {
   document.documentElement.dataset.theme = theme;
-  document
-    .querySelector('meta[name="theme-color"]')
-    ?.setAttribute("content", THEME_COLORS[theme]);
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", THEME_COLORS[theme]);
 }
 
 const MOBILE_NAV = [
@@ -49,13 +47,9 @@ export function SiteHeader() {
 
     const updateScroll = () => {
       setTight(window.scrollY > 40);
-      const available =
-        document.documentElement.scrollHeight - window.innerHeight;
+      const available = document.documentElement.scrollHeight - window.innerHeight;
       const progress = available > 0 ? (window.scrollY / available) * 100 : 0;
-      document.documentElement.style.setProperty(
-        "--reading-progress",
-        `${progress}%`,
-      );
+      document.documentElement.style.setProperty("--reading-progress", `${progress}%`);
     };
 
     updateScroll();
@@ -75,11 +69,7 @@ export function SiteHeader() {
       <div className="prime-progress" aria-hidden="true" />
       <header className={`prime-header ${tight ? "is-tight" : ""}`}>
         <div className="prime-masthead mx-auto max-w-7xl px-6">
-          <Link
-            to="/"
-            aria-label="Bay Evidence home"
-            className="prime-wordmark"
-          >
+          <Link to="/" aria-label="Bay Evidence home" className="prime-wordmark">
             <img
               src="/brand/bay-evidence-mark-transparent.svg"
               alt=""
@@ -116,11 +106,7 @@ export function SiteHeader() {
         <nav className="prime-nav" aria-label="Primary">
           <div className="prime-nav-scroll mx-auto max-w-7xl px-6">
             {NAV.map((item) => (
-              <Link
-                key={item.to}
-                to={item.to}
-                activeProps={{ "aria-current": "page" }}
-              >
+              <Link key={item.to} to={item.to} activeProps={{ "aria-current": "page" }}>
                 {item.label}
               </Link>
             ))}
@@ -158,22 +144,16 @@ export function SiteFooter() {
               loading="lazy"
               className="prime-footer-mark"
             />
-            <div className="font-serif text-3xl font-semibold">
-              Bay Evidence
-            </div>
+            <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
-              Independent investigative research, public records, data, and
-              accountability reporting on homelessness, housing instability,
-              displacement, and the public systems responding to them in the San
-              Francisco Bay Area.
+              Independent investigative research, public records, data, and accountability reporting
+              on homelessness, housing instability, displacement, and the public systems responding
+              to them in the San Francisco Bay Area.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
               Published by Pure Street™
             </p>
-            <a
-              className="mt-4 inline-block font-semibold"
-              href={`mailto:${EDITORIAL_EMAIL}`}
-            >
+            <a className="mt-4 inline-block font-semibold" href={`mailto:${EDITORIAL_EMAIL}`}>
               {EDITORIAL_EMAIL}
             </a>
           </div>
@@ -181,10 +161,7 @@ export function SiteFooter() {
             <div className="font-mono text-[10px] uppercase tracking-[.16em]">
               Trust & standards
             </div>
-            <nav
-              className="prime-footer-muted mt-4 grid gap-2"
-              aria-label="Publication policies"
-            >
+            <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
               <Link to="/standards">Editorial standards</Link>
               <Link to="/about-contact">About and contact</Link>
               <Link to="/methodology">Methodology</Link>
@@ -203,10 +180,7 @@ export function SiteFooter() {
               aria-label="Governance and funding links"
             >
               <Link to="/funding-readiness">Funding readiness</Link>
-              <a
-                href="/documents/bay-evidence-governance-and-funding-packet-2026.pdf"
-                download
-              >
+              <a href="/documents/bay-evidence-governance-and-funding-packet-2026.pdf" download>
                 Download policy packet (PDF)
               </a>
               <a
@@ -231,19 +205,14 @@ export function SiteFooter() {
               <Link to="/library">Evidence library</Link>
               <Link to="/source-landscape">Public source map</Link>
               <Link to="/documents">Primary documents</Link>
-              <Link to="/follow-the-money">
-                Follow the Money · partial ledger
-              </Link>
+              <Link to="/follow-the-money">Follow the Money · partial ledger</Link>
               <Link to="/timeline">Chronology</Link>
               <Link to="/changes">Changes</Link>
-              <Link to="/citizens-transparency">
-                Citizens Transparency project
-              </Link>
+              <Link to="/citizens-transparency">Citizens Transparency project</Link>
             </nav>
             <p className="prime-footer-muted mt-5 leading-relaxed">
-              Initial reporting geography: Alameda, San Francisco, and Contra
-              Costa. Source depth varies by county and is disclosed rather than
-              implied to be uniform.
+              Initial reporting geography: Alameda, San Francisco, and Contra Costa. Source depth
+              varies by county and is disclosed rather than implied to be uniform.
             </p>
             <a className="mt-4 inline-block" href={SUPPORT_URL}>
               Project support ↗
@@ -252,10 +221,7 @@ export function SiteFooter() {
         </div>
         <div className="prime-footer-muted mt-10 flex flex-wrap justify-between gap-3 border-t border-current pt-5 font-mono text-[10px] uppercase tracking-[.12em]">
           <span>© {new Date().getFullYear()} Bay Evidence</span>
-          <span>
-            No display advertising · Project support is not represented as
-            tax-deductible
-          </span>
+          <span>No display advertising · Project support is not represented as tax-deductible</span>
         </div>
       </div>
     </footer>
