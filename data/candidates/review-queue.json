@@ -1,7 +1,88 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-17T15:56:05.668Z",
+  "updatedAt": "2026-10-18T16:07:59.334Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-ef88aacb94059494",
+      "dedupeKey": "doi:10.1002/cbm.70054",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "The Incompetent to Stand Trial Crisis and Homelessness: Cause or Effect?",
+      "authors": [
+        "Barbara E. McDermott",
+        "Ella Suh",
+        "Katherine Warburton"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/cbm.70054",
+      "canonicalUrl": "https://doi.org/10.1002/cbm.70054",
+      "publicationDate": "2026-10-16",
+      "retrievalDate": "2026-10-18T16:07:59.334Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-fe7d98bd5160a407",
+      "dedupeKey": "doi:10.1177/2752535x261496350",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Feasibility and acceptability of a shelter-based health empowerment program for pregnant and parenting youth experiencing homelessness",
+      "authors": [
+        "Marvin So",
+        "Pooja Brar",
+        "Christina Woodlee",
+        "Jennifer Worley",
+        "Sarah M. Kaja",
+        "Annie-Laurie McRee",
+        "Christopher J. Mehus",
+        "Janna R. Gewirtz O’Brien"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/2752535x261496350",
+      "canonicalUrl": "https://doi.org/10.1177/2752535x261496350",
+      "publicationDate": "2026-10-17",
+      "retrievalDate": "2026-10-18T16:07:59.334Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "shelter systems",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-20ee45877d4ce94a",
       "dedupeKey": "doi:10.3390/urbansci10100598",
