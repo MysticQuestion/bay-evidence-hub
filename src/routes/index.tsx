@@ -163,8 +163,8 @@ function HomePage() {
   const pitMax = Math.max(...pitRows.map((row) => row.total), 1);
 
   return (
-    <>
-      <section className="relative overflow-hidden border-b border-border bg-[var(--stone-ink)] text-[var(--stone-paper)]">
+    <div className="bay-home">
+      <section className="relative overflow-hidden border-b border-border home-feature bg-[var(--stone-ink)] text-[var(--stone-paper)]">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 opacity-[0.14]"
@@ -271,7 +271,7 @@ function HomePage() {
             {STAGES.map((stage, index) => (
               <div
                 key={stage.label}
-                className="group grid gap-3 border border-border bg-background p-4 transition hover:-translate-y-0.5 hover:border-[var(--stone-brick)] md:grid-cols-[3.5rem_11rem_1fr_7rem] md:items-center"
+                className="group grid gap-3 border border-border bg-background p-4 transition hover:-translate-y-0.5 hover:border-[var(--brick)] md:grid-cols-[2rem_minmax(0,1fr)] xl:grid-cols-[2rem_minmax(0,1fr)_minmax(0,1.5fr)_auto] md:items-center"
               >
                 <div className="font-mono text-xs text-muted-foreground">
                   {String(index + 1).padStart(2, "0")}
@@ -421,14 +421,14 @@ function HomePage() {
             >
               <ResponsiveContainer>
                 <BarChart data={homekeyChart} margin={{ top: 10, right: 10, left: 0, bottom: 10 }}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-                  <XAxis dataKey="name" tick={{ fontSize: 11 }} />
-                  <YAxis tick={{ fontSize: 11 }} tickFormatter={(value) => "$" + value + "M"} />
+                  <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" />
+                  <XAxis dataKey="name" tick={{ fontSize: 11, fill: "var(--muted-foreground)" }} />
+                  <YAxis tick={{ fontSize: 11, fill: "var(--muted-foreground)" }} tickFormatter={(value) => "$" + value + "M"} />
                   <Tooltip
-                    contentStyle={{ background: "hsl(var(--background))", border: "1px solid hsl(var(--border))", fontSize: 12 }}
+                    contentStyle={{ background: "var(--background)", border: "1px solid var(--border)", fontSize: 12 }}
                     formatter={(value) => ["$" + Number(value).toLocaleString() + "M", "Awarded"]}
                   />
-                  <Bar dataKey="amount" fill="hsl(var(--brick))" />
+                  <Bar dataKey="amount" fill="var(--brick)" />
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -444,7 +444,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="border-y border-border bg-[var(--stone-ink)] text-[var(--stone-paper)]">
+      <section className="border-y border-border home-feature bg-[var(--stone-ink)] text-[var(--stone-paper)]">
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
           <div className="grid gap-12 lg:grid-cols-[minmax(0,.9fr)_minmax(0,1.1fr)]">
             <div>
@@ -473,7 +473,7 @@ function HomePage() {
                     <span className="font-mono text-xs text-[var(--stone-paper)]/65">{row.total.toLocaleString()}</span>
                   </div>
                   <div className="h-3 overflow-hidden bg-white/10">
-                    <div className="h-full bg-[var(--stone-brick)]" style={{ width: Math.max(4, (row.total / pitMax) * 100) + "%" }} />
+                    <div className="h-full bg-[var(--brick)]" style={{ width: Math.max(4, (row.total / pitMax) * 100) + "%" }} />
                   </div>
                 </div>
               ))}
@@ -617,7 +617,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="border-y border-border bg-[var(--stone-ink)] text-[var(--stone-paper)]">
+      <section className="border-y border-border home-feature bg-[var(--stone-ink)] text-[var(--stone-paper)]">
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
           <div className="grid gap-10 lg:grid-cols-3">
             <div className="lg:col-span-2">
@@ -672,6 +672,6 @@ function HomePage() {
           </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }
