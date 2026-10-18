@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { Home, Newspaper, Library, BookOpen, LifeBuoy } from "lucide-react";
+import { Home, Newspaper, Library, BookOpen, LifeBuoy, MessageSquare } from "lucide-react";
 
 import { GlobalSearch } from "@/components/global-search";
 
@@ -90,6 +90,7 @@ export function SiteHeader() {
               to="/tips"
               aria-label="Send information to Bay Evidence"
             >
+              <MessageSquare size={16} aria-hidden="true" />
               <span className="prime-utility-label">Send a tip</span>
             </Link>
             <button
