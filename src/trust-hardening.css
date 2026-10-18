@@ -255,3 +255,37 @@ html body #lovable-badge{display:none!important;visibility:hidden!important;poin
     max-height: 28rem;
   }
 }
+
+/* Homepage feature panels have a stable dark surface in both reader themes.
+   --stone-ink normally follows text color; using it as a surface without
+   this scope made dark-mode panels white. --stone-paper was undefined. */
+.bay-home .home-feature {
+  --stone-ink: #111c28;
+  --stone-paper: #f3f7fb;
+  --fg: #f3f7fb;
+  --brick: #efaa83;
+  background-color: var(--stone-ink);
+  color: var(--stone-paper);
+}
+
+/* Let grid content shrink to the viewport; wide tables scroll inside their
+   existing overflow containers rather than expanding the whole page. */
+.bay-home,
+.bay-home .grid > *,
+.prime-footer .grid > * {
+  min-width: 0;
+}
+.bay-home {
+  width: 100%;
+  overflow-wrap: break-word;
+}
+@media (max-width: 640px) {
+  .bay-home h1 {
+    font-size: clamp(2.25rem, 10vw, 3.5rem);
+    line-height: 1.06;
+  }
+  .bay-home h2 {
+    font-size: clamp(1.75rem, 7vw, 2.5rem);
+    line-height: 1.15;
+  }
+}
