@@ -612,13 +612,18 @@ function HomePage() {
                 the current local data note does not carry a standalone total.
               </p>
               <a
-                href={PIT_LOCAL_2026[0].sourceUrl}
+                href={PIT_LOCAL_2026[1].sourceUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block text-xs font-semibold underline underline-offset-4"
               >
                 Regional source synthesis ↗
               </a>
+              <p className="text-xs leading-relaxed">
+                January 2026 · people counted. Alameda checked October 19; other rows retain July 24 source dates.{" "}
+                <a href={PIT_LOCAL_2026[0].sourceUrl} className="underline">Alameda primary record</a>
+                {" · "}<a href="/corrections#COR-006" className="underline">Correction note</a>
+              </p>
             </div>
           </div>
         </div>
