@@ -74,10 +74,10 @@ function DataPage() {
           <DataFigure
             title="Local 2026 Point-in-Time totals, where a county released one"
             geography="Bay Area counties"
-            period="January 2026 counts, as synthesized July 24, 2026"
+            period="January 2026 counts; Alameda primary release, other rows July synthesis"
             unit="People counted · local estimate, not a census"
-            verified="2026-07-24"
-            source="Regional synthesis of county releases. These figures are not the standardized HUD CoC series."
+            verified="Alameda: 2026-10-19; other rows: 2026-07-24"
+            source="Alameda County Health initial-results sheet; regional synthesis for other counties. Separate from the standardized HUD CoC series."
             caveat="Methods differ by county. San Francisco changed enumeration timing and is not shown as a standalone bar because the current local source note does not carry one. The six-county regional figure should not be added to the bars below."
           >
             <div
@@ -104,6 +104,10 @@ function DataPage() {
             >
               Open regional source synthesis ↗
             </a>
+            <p className="mt-3 text-xs">
+              <a href={PIT_LOCAL_2026[0].sourceUrl} className="underline">Alameda primary record</a>
+              {" · "}<a href="/corrections#COR-006" className="underline">October 19 correction</a>
+            </p>
           </DataFigure>
         </section>
 
