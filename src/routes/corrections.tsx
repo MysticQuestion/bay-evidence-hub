@@ -17,6 +17,14 @@ export const Route = createFileRoute("/corrections")({
 });
 
 const CORRECTIONS = [
+{
+  "id": "COR-006",
+  "date": "2026-10-19",
+  "subject": "Alameda 2026 local Point-in-Time total",
+  "sourceUrl": "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?dbid=0&id=484&repo=ACH-DocumentLibrary",
+  "correction": "The local data record has been corrected from 9,200 to 8,201 using the county's initial-results sheet.",
+  "note": "The previously cited regional article contains inconsistent caption and body values. This correction applies to the shared local record and its charts. The county still labels the release initial; the standardized HUD series is separate."
+},
   {
     id: "COR-005",
     date: "2026-09-23",
@@ -109,7 +117,7 @@ function CorrectionsPage() {
           </p>
           <div className="mt-6 divide-y divide-border border-y border-border">
             {CORRECTIONS.map((item) => (
-              <article key={item.id} className="py-8">
+              <article key={item.id} id={item.id} className="scroll-mt-28 py-8">
                 <div className="flex flex-wrap items-center justify-between gap-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
                   <span>{item.id}</span>
                   <span>{item.date}</span>
