@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-16T08:55:00-07:00",
+  "generated_through": "2026-10-19T08:31:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -141,6 +141,38 @@
             "target": "ORG-SF-HSH"
           }
         ]
+      },
+      {
+        "id": "DEV-SF-2026-10-16-SHELTER-PROPOSAL",
+        "date": "2026-10-16",
+        "last_verified": "2026-10-19",
+        "source_urls": [
+          "https://www.sfchronicle.com/sf/article/homeless-shelter-san-francisco-city-22477384.php"
+        ],
+        "evidence_tier": 3,
+        "status": "DOCUMENTED_CLAIM",
+        "headline": "Shelter Engagement Policy reported",
+        "geography": [
+          "San Francisco"
+        ],
+        "prior_state": "See linked reporting; primary baseline not yet reviewed.",
+        "new_state": "Proposal reported; primary policy text pending verification.",
+        "implementation_status": "NOT_VERIFIED",
+        "why_it_matters": "Analysis: shelter access and exit rules warrant monitoring for displacement and housing-retention effects.",
+        "unresolved": [
+          "Draft policy and authority",
+          "Comment process",
+          "Final requirements and operative date",
+          "Exceptions and appeal safeguards",
+          "Outcome denominators and evaluation"
+        ],
+        "news_archive_id": "NA-2026-10-16-SF-SHELTER",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "JRN-ETHAN-VARIAN"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -251,7 +283,34 @@
         ]
       }
     ],
-    "data_releases_metrics": [],
+    "data_releases_metrics": [
+      {
+        "last_verified": "2026-10-19",
+        "source_urls": [
+          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?dbid=0&id=484&repo=ACH-DocumentLibrary"
+        ],
+        "evidence_tier": 1,
+        "id": "DATA-ALAMEDA-2026-PIT-INITIAL",
+        "status": "VERIFIED",
+        "metric": "Overall homelessness",
+        "value": 8201,
+        "unit": "people",
+        "geography": [
+          "Alameda County"
+        ],
+        "period": "2026-01-22",
+        "denominator": "All people included in the county PIT enumeration",
+        "revision_status": "INITIAL",
+        "source_locator": "Initial-results sheet, overall homelessness panel",
+        "limitations": "Cross-sectional estimate; not a complete census or housing-retention measure.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "COR-006"
+          }
+        ]
+      }
+    ],
     "programs_interventions": [
       {
         "id": "PROG-ALAMEDA-SHIFT-SENIOR-ADU",
@@ -621,10 +680,63 @@
             "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
           }
         ]
+      },
+      {
+        "id": "JRN-ETHAN-VARIAN",
+        "name": "Ethan Varian",
+        "outlet": "San Francisco Chronicle",
+        "public_role": "Homelessness reporter",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-19",
+        "source_urls": [
+          "https://www.sfchronicle.com/author/ethan-varian/"
+        ],
+        "public_profile_url": "https://www.sfchronicle.com/author/ethan-varian/",
+        "geography": [
+          "San Francisco",
+          "Bay Area"
+        ],
+        "topics": [
+          "Homelessness",
+          "Addiction",
+          "Shelter policy"
+        ],
+        "indexed_articles": [
+          {
+            "url": "https://www.sfchronicle.com/sf/article/homeless-shelter-san-francisco-city-22477384.php",
+            "publication_date": "2026-10-16"
+          }
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-10-16-SHELTER-PROPOSAL"
+          }
+        ]
       }
     ],
     "photo_media_assets": [],
     "monthly_digests": [],
-    "corrections_supersessions": []
+    "corrections_supersessions": [
+      {
+        "last_verified": "2026-10-19",
+        "source_urls": [
+          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?dbid=0&id=484&repo=ACH-DocumentLibrary"
+        ],
+        "evidence_tier": 1,
+        "id": "COR-006",
+        "status": "VERIFIED",
+        "prior_value": 9200,
+        "new_record": "DATA-ALAMEDA-2026-PIT-INITIAL",
+        "reason": "Replaced secondary-source value with controlling county release; see public correction.",
+        "public_url": "https://bayevidence.com/corrections#COR-006",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DATA-ALAMEDA-2026-PIT-INITIAL"
+          }
+        ]
+      }
+    ]
   }
 }
