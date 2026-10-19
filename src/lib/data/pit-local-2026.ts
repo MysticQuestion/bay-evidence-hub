@@ -10,7 +10,9 @@
  * morning count. Treat every number as a local estimate, not a finalized
  * comparable census.
  *
- * Source of record:
+ * Alameda was corrected against the county initial-results sheet on 19 October 2026.
+ * Other county entries retain their July verification dates.
+ * Source of record for the remaining entries:
  * https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php
  *
  * Counties still pending release as of that date: Marin, Solano, Santa Clara.
@@ -36,15 +38,15 @@ export const PIT_LOCAL_2026: LocalPit2026Note[] = [
     county: "Alameda",
     slug: "alameda",
     status: "released",
-    total: 9200,
+    total: 8201,
     priorComparator: "9,450 (2024)",
-    directionNote: "Substantial decline from the 2024 count.",
+    directionNote: "Initial county results report a decline from 2024.",
     methodologyNote:
-      "Single-night January count. Local release; not yet standardized into the HUD CoC series.",
-    sourceLabel: "SF Chronicle synthesis of Alameda County release",
+      "January 22, 2026 single-night estimate; initial results, not a census or causal evaluation. Corrected October 19 from 9,200; see COR-006.",
+    sourceLabel: "Alameda County Health initial-results sheet",
     sourceUrl:
-      "https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php",
-    asOf: "2026-07-24",
+      "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?dbid=0&id=484&repo=ACH-DocumentLibrary",
+    asOf: "2026-10-19",
   },
   {
     county: "Contra Costa",
