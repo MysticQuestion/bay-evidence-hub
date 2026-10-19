@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-19T08:31:00-07:00",
+  "generated_through": "2026-10-19T08:34:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -203,6 +203,32 @@
             "target": "ORG-ALAMEDA-HCD"
           }
         ]
+      },
+      {
+        "id": "POL-ALAMEDA-HOME-TOGETHER-2030-DRAFT",
+        "name": "Home Together 2030 draft plan",
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-10-19",
+        "source_urls": [
+          "https://health.alamedacountyca.gov/program/home-together/"
+        ],
+        "evidence_tier": 2,
+        "geography": [
+          "Alameda County"
+        ],
+        "date_basis": "Observed October 19; county page modified October 13. Modification date is not an adoption date.",
+        "prior_state": "Draft undergoing public review.",
+        "new_state": "County says comments closed October 1 and revisions are underway.",
+        "implementation_status": "DRAFT_NOT_FINAL",
+        "expected_next_event": "County anticipates final release by year-end; adoption and implementation not established.",
+        "monetary_stage": "NO_AWARD_OR_EXPENDITURE_ESTABLISHED_BY_THIS_PAGE",
+        "why_it_matters": "Analysis: this planning process could affect county service priorities; the eventual adopted plan and funding decisions must be inspected separately.",
+        "unresolved": [
+          "Review draft and appendices",
+          "Final plan and authorizing action",
+          "Budget and implementation instruments"
+        ],
+        "relationships": []
       }
     ],
     "funding_contracts": [
