@@ -13,6 +13,9 @@
  * Source of record:
  * https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php
  *
+ * Exception: the Alameda row uses Alameda County's own September 29, 2026
+ * Board letter (8,201), corrected on 2026-10-19 (COR-007, issue #211).
+ *
  * Counties still pending release as of that date: Marin, Solano, Santa Clara.
  */
 
@@ -36,15 +39,19 @@ export const PIT_LOCAL_2026: LocalPit2026Note[] = [
     county: "Alameda",
     slug: "alameda",
     status: "released",
-    total: 9200,
+    // Corrected 2026-10-19 (COR-007): previously 9,200 from a news synthesis.
+    // Source of record is the county's own initial-results figure.
+    total: 8201,
     priorComparator: "9,450 (2024)",
-    directionNote: "Substantial decline from the 2024 count.",
+    directionNote:
+      "Down 13% from 2024, per Alameda County. Unsheltered homelessness fell 18% (5,202 unsheltered; 2,999 sheltered).",
     methodologyNote:
-      "Single-night January count. Local release; not yet standardized into the HUD CoC series.",
-    sourceLabel: "SF Chronicle synthesis of Alameda County release",
+      "Single-night count on January 22, 2026; initial county results. The full report with demographic detail had not been published as of October 19, 2026. Not yet standardized into the HUD CoC series.",
+    sourceLabel:
+      "Alameda County Health, Housing and Homelessness Services, Board of Supervisors letter (September 29, 2026)",
     sourceUrl:
-      "https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php",
-    asOf: "2026-07-24",
+      "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_10_06_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_412457.pdf",
+    asOf: "2026-09-29",
   },
   {
     county: "Contra Costa",
@@ -171,5 +178,5 @@ export const REGIONAL_2026_SYNTHESIS = {
   sourceUrl:
     "https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php",
   caveat:
-    "PIT estimates, not a complete census or causal evaluation. County methods and schedules differ; San Francisco changed enumeration timing.",
+    "PIT estimates, not a complete census or causal evaluation. County methods and schedules differ; San Francisco changed enumeration timing. The ~23,000 regional figure is the news synthesis as previously recorded here and has not been recomputed after the October 19, 2026 Alameda correction.",
 } as const;

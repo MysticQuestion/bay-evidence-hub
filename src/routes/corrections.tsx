@@ -18,6 +18,17 @@ export const Route = createFileRoute("/corrections")({
 
 const CORRECTIONS = [
   {
+    id: "COR-007",
+    date: "2026-10-19",
+    subject: "Alameda County 2026 Point-in-Time total",
+    sourceUrl:
+      "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_10_06_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_412457.pdf",
+    correction:
+      "Bay Evidence previously showed Alameda County's 2026 Point-in-Time total as 9,200, attributed to a July 24 news synthesis. Alameda County's September 29, 2026 Board letter reports 8,201 people experiencing homelessness on the night of the count (5,202 unsheltered and 2,999 sheltered), a 13% decline from 2024. The homepage and data charts now use the county figure.",
+    note:
+      "These are the county's initial results. The full report with demographic detail had not been published as of October 19, 2026. The six-county regional total shown alongside this figure comes from the same news synthesis and has not been recomputed.",
+  },
+  {
     id: "COR-005",
     date: "2026-09-23",
     subject: "Citizens Transparency Institute field-guide download",
