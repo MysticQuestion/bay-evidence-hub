@@ -1,7 +1,95 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-18T16:07:59.334Z",
+  "updatedAt": "2026-10-19T18:49:57.209Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-46eb94e7c84115b2",
+      "dedupeKey": "doi:10.64898/2026.10.15.26365505",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Cost-Effectiveness of Expanding Housing Access for People Experiencing Homelessness and Opioid Use Disorder in California",
+      "authors": [
+        "Yuewei Ling",
+        "Sean Tsung",
+        "Fernando Alarid-Escudero",
+        "Jeremy D Goldhaber-Fiebert",
+        "Margaret L. Brandeau",
+        "Marissa B Reitsma"
+      ],
+      "publisher": "openRxiv",
+      "doi": "10.64898/2026.10.15.26365505",
+      "canonicalUrl": "https://doi.org/10.64898/2026.10.15.26365505",
+      "publicationDate": "2026-10-19",
+      "retrievalDate": "2026-10-19T18:49:57.209Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-aff985f12c885991",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnRyOWZiYnZ1Z2tZdVQ0bzhBUmhZTFkyMmozMHNNRTRURnE1Tm1yX0hwUlNZMzVsc2ZDTnZNOVd2NWJXU3p6MGhPWHlCRmE0YjZ2S2lXYVljWnZHcWpPLVJ2Xzh4UFFrcklJUUE2Q2Rzek5kLVUyeUhVNXRyLUZxXzQ1cTZwT3hPU3g2WFZB?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area housing displacement public systems",
+      "title": "How real estate investors are profiting off a California tax break for affordable housing - San Francisco Chronicle",
+      "authors": [],
+      "publisher": "San Francisco Chronicle",
+      "publisherUrl": "https://www.sfchronicle.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnRyOWZiYnZ1Z2tZdVQ0bzhBUmhZTFkyMmozMHNNRTRURnE1Tm1yX0hwUlNZMzVsc2ZDTnZNOVd2NWJXU3p6MGhPWHlCRmE0YjZ2S2lXYVljWnZHcWpPLVJ2Xzh4UFFrcklJUUE2Q2Rzek5kLVUyeUhVNXRyLUZxXzQ1cTZwT3hPU3g2WFZB?oc=5",
+      "publicationDate": "2026-10-17T03:37:00.000Z",
+      "retrievalDate": "2026-10-19T18:49:57.209Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-ef88aacb94059494",
       "dedupeKey": "doi:10.1002/cbm.70054",
