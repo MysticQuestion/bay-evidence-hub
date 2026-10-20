@@ -21,6 +21,20 @@ export type BreakingDevelopment = {
  * Items are ordered newest editorial update first by the UI.
  */
 export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
+{
+  "id": "BE-2026-10-16-072",
+  "rank": 72,
+  "status": "NEW",
+  "title": "OUSD ratifies housing-navigation agreement for families facing homelessness",
+  "summary": "OUSD's legislative record marks File 26-2082 passed on October 14. The agreement with Oakland Public Education Fund covers October 15, 2026–June 30, 2027, with a $30,000 ceiling and a stated target of 60 families.",
+  "whyItMatters": "The record advances from a proposed agreement to Board ratification. Navigation and referrals may help families reach assistance; the ceiling and target do not establish spending, families served or housing stability.",
+  "watch": "Executed agreement, service delivery, payments and housing outcomes. The attached agreement could not be retrieved during this review.",
+  "geography": "Oakland · Alameda County",
+  "sourceClass": "Primary district legislative record · Board status verified; delivery and outcomes unverified",
+  "publishedAt": "2026-10-14",
+  "updatedAt": "2026-10-16T08:55:00-07:00",
+  "sourceUrl": "https://ousd.legistar.com/LegislationDetail.aspx?GUID=FC8B3D8A-9243-49B0-BA4B-DC205C35D4E6&ID=8219538&Options=&Search="
+},
   {
     id: "BE-2026-10-12-071",
     rank: 71,

@@ -1,7 +1,330 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-14T17:36:10.189Z",
+  "updatedAt": "2026-10-20T17:31:18.171Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-e39bb8064c3ce17c",
+      "dedupeKey": "doi:10.1071/sh26123",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Periods of hardship: a scoping review of menstrual health challenges among young people experiencing homelessness",
+      "authors": [
+        "Darcy Blasic",
+        "Belinda Tominc",
+        "Ekaterina Bogatyreva",
+        "Courtney B. Munro"
+      ],
+      "publisher": "CSIRO Publishing",
+      "doi": "10.1071/sh26123",
+      "canonicalUrl": "https://doi.org/10.1071/sh26123",
+      "publicationDate": "2026-10-19",
+      "retrievalDate": "2026-10-20T17:31:18.171Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-46eb94e7c84115b2",
+      "dedupeKey": "doi:10.64898/2026.10.15.26365505",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Cost-Effectiveness of Expanding Housing Access for People Experiencing Homelessness and Opioid Use Disorder in California",
+      "authors": [
+        "Yuewei Ling",
+        "Sean Tsung",
+        "Fernando Alarid-Escudero",
+        "Jeremy D Goldhaber-Fiebert",
+        "Margaret L. Brandeau",
+        "Marissa B Reitsma"
+      ],
+      "publisher": "openRxiv",
+      "doi": "10.64898/2026.10.15.26365505",
+      "canonicalUrl": "https://doi.org/10.64898/2026.10.15.26365505",
+      "publicationDate": "2026-10-19",
+      "retrievalDate": "2026-10-19T18:49:57.209Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-aff985f12c885991",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnRyOWZiYnZ1Z2tZdVQ0bzhBUmhZTFkyMmozMHNNRTRURnE1Tm1yX0hwUlNZMzVsc2ZDTnZNOVd2NWJXU3p6MGhPWHlCRmE0YjZ2S2lXYVljWnZHcWpPLVJ2Xzh4UFFrcklJUUE2Q2Rzek5kLVUyeUhVNXRyLUZxXzQ1cTZwT3hPU3g2WFZB?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area housing displacement public systems",
+      "title": "How real estate investors are profiting off a California tax break for affordable housing - San Francisco Chronicle",
+      "authors": [],
+      "publisher": "San Francisco Chronicle",
+      "publisherUrl": "https://www.sfchronicle.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnRyOWZiYnZ1Z2tZdVQ0bzhBUmhZTFkyMmozMHNNRTRURnE1Tm1yX0hwUlNZMzVsc2ZDTnZNOVd2NWJXU3p6MGhPWHlCRmE0YjZ2S2lXYVljWnZHcWpPLVJ2Xzh4UFFrcklJUUE2Q2Rzek5kLVUyeUhVNXRyLUZxXzQ1cTZwT3hPU3g2WFZB?oc=5",
+      "publicationDate": "2026-10-17T03:37:00.000Z",
+      "retrievalDate": "2026-10-19T18:49:57.209Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ef88aacb94059494",
+      "dedupeKey": "doi:10.1002/cbm.70054",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "The Incompetent to Stand Trial Crisis and Homelessness: Cause or Effect?",
+      "authors": [
+        "Barbara E. McDermott",
+        "Ella Suh",
+        "Katherine Warburton"
+      ],
+      "publisher": "Wiley",
+      "doi": "10.1002/cbm.70054",
+      "canonicalUrl": "https://doi.org/10.1002/cbm.70054",
+      "publicationDate": "2026-10-16",
+      "retrievalDate": "2026-10-18T16:07:59.334Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-fe7d98bd5160a407",
+      "dedupeKey": "doi:10.1177/2752535x261496350",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Feasibility and acceptability of a shelter-based health empowerment program for pregnant and parenting youth experiencing homelessness",
+      "authors": [
+        "Marvin So",
+        "Pooja Brar",
+        "Christina Woodlee",
+        "Jennifer Worley",
+        "Sarah M. Kaja",
+        "Annie-Laurie McRee",
+        "Christopher J. Mehus",
+        "Janna R. Gewirtz O’Brien"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/2752535x261496350",
+      "canonicalUrl": "https://doi.org/10.1177/2752535x261496350",
+      "publicationDate": "2026-10-17",
+      "retrievalDate": "2026-10-18T16:07:59.334Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "shelter systems",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-20ee45877d4ce94a",
+      "dedupeKey": "doi:10.3390/urbansci10100598",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Affordable Housing as Productive Urban Infrastructure: A Two-Stage Framework for Municipal Investment Appraisal in Catalonia",
+      "authors": [
+        "Edgar Nolla Sánchez"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/urbansci10100598",
+      "canonicalUrl": "https://doi.org/10.3390/urbansci10100598",
+      "publicationDate": "2026-10-15",
+      "retrievalDate": "2026-10-17T15:56:05.668Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a59485c628c62ffc",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGpDbklKeDM4eG9ES09Sb183Y3A4ZWctTUpHUjdacW1kMUUybHNNd1NsOEZyN09yRHNVR2dtb2Z1aGhvVEFhQk9HdWlVUUU4TXF2aUhpMWM4OThRVS1NTmpGSXRLU0YyWDNjeVRoUmkySXp0YlE3VHRFUGoyMFpGYzJSdl9jSVg1Uk11a1hrZDZYbVFGazBoSWlkYU9CUU5oSXRsX2prMWNvdWNhbUZwbTI2a2ZlNHZK?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "How a contested B.C. supportive housing project won over its neighbours - The Globe and Mail",
+      "authors": [],
+      "publisher": "The Globe and Mail",
+      "publisherUrl": "https://www.theglobeandmail.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGpDbklKeDM4eG9ES09Sb183Y3A4ZWctTUpHUjdacW1kMUUybHNNd1NsOEZyN09yRHNVR2dtb2Z1aGhvVEFhQk9HdWlVUUU4TXF2aUhpMWM4OThRVS1NTmpGSXRLU0YyWDNjeVRoUmkySXp0YlE3VHRFUGoyMFpGYzJSdl9jSVg1Uk11a1hrZDZYbVFGazBoSWlkYU9CUU5oSXRsX2prMWNvdWNhbUZwbTI2a2ZlNHZK?oc=5",
+      "publicationDate": "2026-10-15T09:00:00.000Z",
+      "retrievalDate": "2026-10-16T16:57:26.633Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ddb5decd55d0b86f",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMifkFVX3lxTFBmZ2pyMnJZaVpZSGMyc3pZLVVYWi02d1N1U1FpR3VrWThCNTlXWlZoenZzWFhkYUdjN2drclB0Q01TRThRSG16ZEZiTXFPd1VkMFNNN0pEMzRSeEFFWVFEdU0zbUpQTUstZmIzYkpIN0ExdU9sVjhhYjlMXzg1QQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "VRCN partners build pathways from homelessness to stability - VA News (.gov)",
+      "authors": [],
+      "publisher": "VA News (.gov)",
+      "publisherUrl": "https://news.va.gov",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmZ2pyMnJZaVpZSGMyc3pZLVVYWi02d1N1U1FpR3VrWThCNTlXWlZoenZzWFhkYUdjN2drclB0Q01TRThRSG16ZEZiTXFPd1VkMFNNN0pEMzRSeEFFWVFEdU0zbUpQTUstZmIzYkpIN0ExdU9sVjhhYjlMXzg1QQ?oc=5",
+      "publicationDate": "2026-10-14T18:30:00.000Z",
+      "retrievalDate": "2026-10-15T17:21:08.312Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-bcf4ae89d3983c8a",
       "dedupeKey": "doi:10.1080/10530789.2026.2746133",

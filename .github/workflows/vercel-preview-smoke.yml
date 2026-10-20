@@ -28,6 +28,7 @@ jobs:
        github.event.deployment.environment == 'Production' ||
        github.event.deployment.environment == 'production'))
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Resolve deployment URL
         id: resolve-url
@@ -70,6 +71,11 @@ jobs:
 
           routes=(
             "homepage|/"
+            "news-archive|/news"
+            "developments|/developments"
+            "monthly-digest|/week-in-evidence"
+            "journalist-directory|/people"
+            "beyond-visibility|/reports/2026-pit-demographic-divergence"
             "questions|/questions"
             "library|/library"
             "data|/data"
@@ -97,7 +103,7 @@ jobs:
             target_url="${DEPLOYMENT_URL}${route_path}"
             http_status=""
             if ! http_status="$(
-              curl --silent --show-error --location --output /dev/null --write-out '%{http_code}' \
+              curl --silent --show-error --location --connect-timeout 10 --max-time 30 --output /dev/null --write-out '%{http_code}' \
                 --header "x-vercel-protection-bypass: ${VERCEL_AUTOMATION_BYPASS_SECRET}" \
                 "${target_url}"
             )"; then
