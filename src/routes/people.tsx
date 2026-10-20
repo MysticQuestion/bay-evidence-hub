@@ -18,6 +18,30 @@ export const Route = createFileRoute("/people")({
 });
 
 const JOURNALISTS = [
+{
+  "id": "JRN-ETHAN-VARIAN",
+  "name": "Ethan Varian",
+  "outlet": "San Francisco Chronicle",
+  "role": "Homelessness reporter",
+  "geographies": [
+    "San Francisco",
+    "Bay Area"
+  ],
+  "topics": [
+    "Homelessness",
+    "Addiction",
+    "Shelter policy"
+  ],
+  "profile": "https://www.sfchronicle.com/author/ethan-varian/",
+  "lastVerified": "October 19, 2026",
+  "articles": [
+    {
+      "title": "Reporting on proposed shelter stay limits",
+      "date": "2026-10-16",
+      "url": "https://www.sfchronicle.com/sf/article/homeless-shelter-san-francisco-city-22477384.php"
+    }
+  ]
+},
   {
     id: "JRN-MATTHEW-MITCHELL",
     name: "Matthew Mitchell",
