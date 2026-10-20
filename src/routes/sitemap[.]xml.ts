@@ -87,6 +87,11 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/systems-review", changefreq: "monthly", priority: "0.6" },
   { path: "/timeline", changefreq: "monthly", priority: "0.6" },
   { path: "/week-in-evidence", changefreq: "daily", priority: "0.8", lastmod: "2026-09-13" },
+  { path: "/developments", changefreq: "daily", priority: "0.8" },
+  { path: "/funding-readiness", changefreq: "monthly", priority: "0.6" },
+  { path: "/standards", changefreq: "monthly", priority: "0.7" },
+  { path: "/tips", changefreq: "monthly", priority: "0.6" },
+  { path: "/unknowns", changefreq: "monthly", priority: "0.7" },
 ];
 
 export const Route = createFileRoute("/sitemap.xml")({

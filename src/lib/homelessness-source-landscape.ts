@@ -69,18 +69,18 @@ export const LANDSCAPE_SOURCES: LandscapeSource[] = [
   },
   {
     name: "California Interagency Council on Homelessness", category: LANDSCAPE_CATEGORIES[1], sourceClass: "State coordination and policy", scope: "California",
-    url: "https://www.bcsh.ca.gov/calich/", role: "State action plan, HHAP guidance, encampment policy, tribal materials, and statewide coordination.",
-    caution: "Targets are not outcomes. Label baselines, targets, reported results, and time periods separately.",
-    links: [{ label: "Action Plan 2025–2027", url: "https://www.bcsh.ca.gov/calich/action_plan.html" }],
+    url: "https://calich.ca.gov/", role: "State action plan, HHAP guidance, encampment policy, tribal materials, and statewide coordination.",
+    caution: "Targets are not outcomes. Label baselines, targets, reported results, and time periods separately. Older www.bcsh.ca.gov/calich/ paths now redirect to this host and can drop the page path.",
+    links: [{ label: "Action Plan 2025–2027", url: "https://calich.ca.gov/action_plan.html" }],
   },
   {
     name: "Homeless Data Integration System", category: LANDSCAPE_CATEGORIES[1], sourceClass: "State administrative service-use data", scope: "California · CoC",
-    url: "https://www.bcsh.ca.gov/calich/hdis.html", role: "Annualized HMIS records from California CoCs: people served, demographics, first-time homelessness, and exits.",
+    url: "https://calich.ca.gov/hdis.html", role: "Annualized HMIS records from California CoCs: people served, demographics, first-time homelessness, and exits.",
     caution: "Counts people who interact with participating systems. Coverage, deduplication, HMIS participation, and missingness differ from PIT.",
   },
   {
     name: "California Open Data — Homelessness Demographics", category: LANDSCAPE_CATEGORIES[1], sourceClass: "State open data", scope: "California · CoC",
-    url: "https://data.ca.gov/dataset/homelessness-demographics", role: "Downloadable demographic tables for statewide and CoC analysis.",
+    url: "https://data.ca.gov/@california-interagency-council-on-homelessness/homelessness-demographics", role: "Downloadable demographic tables for statewide and CoC analysis.",
     caution: "Inspect data dictionaries, suppression, update dates, and the population universe before comparison.",
   },
   {
