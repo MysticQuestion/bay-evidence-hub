@@ -55,12 +55,6 @@ export const PROGRAMS: ProgramProfile[] = [
     officialUrl: "https://www.hcd.ca.gov/grants-and-funding/homekey",
     summary:
       "State grant program that funds the acquisition and conversion of hotels, motels, and other buildings into permanent and interim housing for people experiencing or at risk of homelessness. Successor to Project Roomkey.",
-    image: {
-      url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Granada_Hotel_San_Francisco.jpg/1280px-Granada_Hotel_San_Francisco.jpg",
-      credit: "Sanfranman59",
-      license: "CC BY-SA 4.0",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Granada_Hotel_San_Francisco.jpg",
-    },
     keyNumbers: [
       { label: "Total state funding awarded (R1–R3)", value: "$3.65 billion", cite: 1 },
       { label: "Units created statewide", value: "≈15,300", cite: 1 },
