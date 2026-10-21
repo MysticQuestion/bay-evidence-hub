@@ -91,7 +91,7 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/tips", changefreq: "monthly", priority: "0.6" },
   { path: "/unknowns", changefreq: "monthly", priority: "0.7" },
   { path: "/moderation-policy", changefreq: "yearly", priority: "0.5" },
-  { path: "/organizations", changefreq: "monthly", priority: "0.5" },
+  // /organizations is omitted: it 307-redirects to /publishers.
   { path: "/publishers", changefreq: "monthly", priority: "0.5" },
   { path: "/citizens-transparency/projects", changefreq: "monthly", priority: "0.6" },
   {
