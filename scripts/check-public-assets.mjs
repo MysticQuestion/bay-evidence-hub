@@ -10,6 +10,16 @@ import { join, relative, extname } from "node:path";
 
 const root = process.cwd();
 const failures = [];
+const warnings = [];
+
+// Known, editor-tracked defects. They are reported as warnings so CI is not red
+// for a problem already being tracked. An allowlisted file that becomes valid
+// is reported so its entry can be removed. Allowlisted files must also stay out
+// of the sitemap and must not be linked as working downloads.
+const KNOWN_DEFECTS = {
+  "public/reports/beyond-visibility-july-2026.pdf":
+    "Truncated upload (7,563 bytes). The intact original must come from the editor; the file is not in the sitemap. See newsroom ledgers 2026-10-15 onward.",
+};
 
 function walk(dir, out = []) {
   if (!existsSync(dir)) return out;
@@ -27,15 +37,18 @@ const pdfs = walk(join(root, "public")).filter((p) => extname(p).toLowerCase() =
 for (const file of pdfs) {
   const buf = readFileSync(file);
   const rel = relative(root, file);
+  const known = KNOWN_DEFECTS[rel.split("\\").join("/")];
+  const report = known
+    ? (msg) => warnings.push(`${msg} [known defect: ${known}]`)
+    : (msg) => failures.push(msg);
   const head = buf.subarray(0, 5).toString("latin1");
   const tail = buf.subarray(Math.max(0, buf.length - 2048)).toString("latin1");
-  if (head !== "%PDF-") failures.push(`${rel}: missing %PDF- header`);
+  if (head !== "%PDF-") report(`${rel}: missing %PDF- header`);
   else if (!/startxref\s+\d+/.test(tail))
-    failures.push(
-      `${rel}: no startxref near end of file (truncated or corrupt, ${buf.length} bytes)`,
-    );
+    report(`${rel}: no startxref near end of file (truncated or corrupt, ${buf.length} bytes)`);
   else if (!tail.includes("%%EOF"))
-    failures.push(`${rel}: no %%EOF marker (truncated, ${buf.length} bytes)`);
+    report(`${rel}: no %%EOF marker (truncated, ${buf.length} bytes)`);
+  else if (known) console.log(`NOTICE ${rel} now passes; remove it from KNOWN_DEFECTS.`);
 }
 
 // 2. Images
@@ -67,6 +80,7 @@ for (const file of sources) {
 }
 
 console.log(`Checked ${pdfs.length} PDFs and ${sources.length} source files.`);
+for (const w of warnings) console.log(`::warning::WARN ${w}`);
 if (failures.length) {
   console.error(`Asset integrity: ${failures.length} failure(s)`);
   for (const f of failures) console.error(`  FAIL ${f}`);
