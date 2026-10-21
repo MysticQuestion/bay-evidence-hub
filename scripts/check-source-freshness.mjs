@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { classifyCheck, isAccessInterstitial } from "./source-freshness-lib.mjs";
 
 const registryPath = "data/source-registry.json";
 const fingerprintPath = "data/source-fingerprints.json";
@@ -40,7 +41,11 @@ for (const source of registry.sources) {
     error = cause instanceof Error ? cause.message : String(cause);
   }
 
-  const fingerprint = response
+  const prior = previous.sources?.[source.id];
+  const liveStatus = response ? response.status : null;
+  const interstitial = Boolean(response) && isAccessInterstitial(liveStatus, body);
+  const judgment = classifyCheck({ prior, status: liveStatus, body: response ? body : "" });
+  const contentFingerprint = response && !interstitial
     ? {
         status: response.status,
         finalUrl: response.url,
@@ -49,26 +54,31 @@ for (const source of registry.sources) {
         contentLength: body.length,
         sha256: createHash("sha256").update(body).digest("hex"),
         checkedAt,
+        blockedReason: null,
       }
-    : {
-        status: null,
-        finalUrl: source.canonicalUrl,
+    : null;
+
+  const fingerprint = judgment.keepPriorFingerprint
+    ? prior
+    : contentFingerprint ?? {
+        status: liveStatus,
+        finalUrl: response?.url ?? source.canonicalUrl,
         etag: null,
         lastModified: null,
-        contentLength: null,
+        contentLength: interstitial ? null : body ? body.length : null,
         sha256: null,
         checkedAt,
+        blockedReason: interstitial ? "access-interstitial" : null,
       };
 
-  const prior = previous.sources?.[source.id];
   const changed = Boolean(
-    prior?.sha256 && fingerprint.sha256 && prior.sha256 !== fingerprint.sha256,
+    judgment.compareHash && prior?.sha256 && fingerprint.sha256 && prior.sha256 !== fingerprint.sha256,
   );
-
-  const recovered = Boolean(prior?.status && prior.status >= 400 && response?.ok);
-  const newlyBroken = Boolean(
-    prior?.status && prior.status < 400 && (!response || !response.ok),
-  );
+  const recovered = judgment.recovered;
+  const newlyBroken = judgment.newlyBroken;
+  const blocked = judgment.blocked;
+  const newlyBlocked = judgment.newlyBlocked;
+  const newBaseline = Boolean(judgment.newBaseline && fingerprint.sha256);
 
   next.sources[source.id] = fingerprint;
   results.push({
@@ -78,11 +88,14 @@ for (const source of registry.sources) {
     url: source.canonicalUrl,
     checkedAt,
     durationMs: Date.now() - started,
-    status: fingerprint.status,
-    finalUrl: fingerprint.finalUrl,
+    status: liveStatus,
+    finalUrl: response?.url ?? fingerprint.finalUrl,
     changed,
     recovered,
     newlyBroken,
+    blocked,
+    newlyBlocked,
+    newBaseline,
     error,
   });
 }
@@ -99,8 +112,11 @@ await writeFile(
       summary: {
         checked: results.length,
         changed: results.filter((item) => item.changed).length,
-        broken: results.filter((item) => item.status === null || item.status >= 400).length,
+        broken: results.filter((item) => !item.blocked && (item.status === null || item.status >= 400)).length,
         newlyBroken: results.filter((item) => item.newlyBroken).length,
+        blocked: results.filter((item) => item.blocked).length,
+        newlyBlocked: results.filter((item) => item.newlyBlocked).length,
+        newBaseline: results.filter((item) => item.newBaseline).length,
       },
       results,
     },
@@ -111,19 +127,24 @@ await writeFile(
 
 const changedSources = results.filter((item) => item.changed).map((item) => item.sourceId);
 const brokenSources = results
-  .filter((item) => item.status === null || item.status >= 400)
+  .filter((item) => !item.blocked && (item.status === null || item.status >= 400))
   .map((item) => item.sourceId);
 const newlyBrokenSources = results
   .filter((item) => item.newlyBroken)
   .map((item) => item.sourceId);
+const blockedSources = results.filter((item) => item.blocked).map((item) => item.sourceId);
+const newlyBlockedSources = results.filter((item) => item.newlyBlocked).map((item) => item.sourceId);
+const newBaselineSources = results.filter((item) => item.newBaseline).map((item) => item.sourceId);
 
 if (process.env.GITHUB_OUTPUT) {
   await writeFile(
     process.env.GITHUB_OUTPUT,
-    `changed_count=${changedSources.length}\nbroken_count=${brokenSources.length}\nnewly_broken_count=${newlyBrokenSources.length}\nchanged_sources=${changedSources.join(",")}\nbroken_sources=${brokenSources.join(",")}\nnewly_broken_sources=${newlyBrokenSources.join(",")}\n`,
+    `changed_count=${changedSources.length}\nbroken_count=${brokenSources.length}\nnewly_broken_count=${newlyBrokenSources.length}\nblocked_count=${blockedSources.length}\nnewly_blocked_count=${newlyBlockedSources.length}\nnew_baseline_count=${newBaselineSources.length}\nchanged_sources=${changedSources.join(",")}\nbroken_sources=${brokenSources.join(",")}\nnewly_broken_sources=${newlyBrokenSources.join(",")}\nblocked_sources=${blockedSources.join(",")}\nnewly_blocked_sources=${newlyBlockedSources.join(",")}\nnew_baseline_sources=${newBaselineSources.join(",")}\n`,
     { flag: "a" },
   );
 }
 
 console.log(`Checked ${results.length} authoritative sources.`);
-console.log(`Changed: ${changedSources.length}; broken: ${brokenSources.length}; newly broken: ${newlyBrokenSources.length}.`);
+console.log(
+  `Changed: ${changedSources.length}; broken: ${brokenSources.length}; newly broken: ${newlyBrokenSources.length}; blocked: ${blockedSources.length}; new baseline: ${newBaselineSources.length}.`,
+);

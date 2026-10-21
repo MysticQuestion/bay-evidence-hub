@@ -109,7 +109,7 @@ function SpendingPage() {
         <SourcesList
           sources={[
             { n: 1, label: "Homekey Program awards", url: "https://www.hcd.ca.gov/grants-and-funding/homekey", publisher: "California HCD" },
-            { n: 2, label: "Homeless Housing, Assistance and Prevention (HHAP) allocations", url: "https://bcsh.ca.gov/calich/hhap_program.html", publisher: "California BCSH / Cal ICH" },
+            { n: 2, label: "Homeless Housing, Assistance and Prevention (HHAP) allocations", url: "https://www.hcd.ca.gov/funding/hhap", publisher: "California HCD (current program page; earlier rounds were administered by Cal ICH)" },
             { n: 3, label: "SF HSH adopted budgets", url: "https://hsh.sfgov.org/about/budget/", publisher: "SF Dept. of Homelessness and Supportive Housing" },
             { n: 4, label: "Santa Clara Office of Supportive Housing budget", url: "https://osh.sccgov.org/", publisher: "Santa Clara County OSH" },
             { n: 5, label: "Alameda County homelessness spending", url: "https://homelessness.acgov.org/", publisher: "Alameda County" },

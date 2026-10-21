@@ -32,8 +32,9 @@ jobs:
         env:
           CHANGED_COUNT: ${{ steps.freshness.outputs.changed_count }}
           BROKEN_COUNT: ${{ steps.freshness.outputs.broken_count }}
+          NEW_BASELINE_COUNT: ${{ steps.freshness.outputs.new_baseline_count }}
         run: |
-          if ! git ls-files --error-unmatch data/source-fingerprints.json >/dev/null 2>&1 || [ "$CHANGED_COUNT" != "0" ] || [ "$BROKEN_COUNT" != "0" ]; then
+          if ! git ls-files --error-unmatch data/source-fingerprints.json >/dev/null 2>&1 || [ "$CHANGED_COUNT" != "0" ] || [ "$BROKEN_COUNT" != "0" ] || [ "$NEW_BASELINE_COUNT" != "0" ]; then
             git config user.name "bay-evidence-bot"
             git config user.email "bay-evidence-bot@users.noreply.github.com"
             git add data/source-fingerprints.json
@@ -49,9 +50,18 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           CHANGED_SOURCES: ${{ steps.freshness.outputs.changed_sources }}
         run: |
-          gh issue create \
-            --title "Source review required: ${CHANGED_SOURCES}" \
-            --body "The daily source monitor detected content changes in: ${CHANGED_SOURCES}. Review the latest source release, compare methodology and values, update affected evidence records, and mark superseded versions without deleting history. See the source-freshness artifact for this run."
+          IFS=',' read -ra IDS <<< "$CHANGED_SOURCES"
+          for id in "${IDS[@]}"; do
+            [ -z "$id" ] && continue
+            existing="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 20 --search "Source review required: ${id} in:title" --json number --jq '.[0].number')"
+            if [ -n "$existing" ]; then
+              echo "Open review issue #$existing already covers $id"
+              continue
+            fi
+            gh issue create \
+              --title "Source review required: ${id}" \
+              --body "The daily source monitor detected a content change in ${id}. Review the latest source release, compare methodology and values, update affected evidence records, and mark superseded versions without deleting history. See the source-freshness artifact for this run. An access challenge or bot wall is not a content change."
+          done
 
       - name: Open incident issue for newly broken source
         if: steps.freshness.outputs.newly_broken_count != '0'
@@ -59,6 +69,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BROKEN_SOURCES: ${{ steps.freshness.outputs.newly_broken_sources }}
         run: |
-          gh issue create \
-            --title "Source access incident: ${BROKEN_SOURCES}" \
-            --body "The daily source monitor detected one or more newly inaccessible authoritative sources: ${BROKEN_SOURCES}. Check for redirects, agency migrations, archived pages, or replacement datasets before changing public evidence records."
+          IFS=',' read -ra IDS <<< "$BROKEN_SOURCES"
+          for id in "${IDS[@]}"; do
+            [ -z "$id" ] && continue
+            existing="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 20 --search "Source access incident: ${id} in:title" --json number --jq '.[0].number')"
+            if [ -n "$existing" ]; then
+              echo "Open incident issue #$existing already covers $id"
+              continue
+            fi
+            gh issue create \
+              --title "Source access incident: ${id}" \
+              --body "The daily source monitor detected a newly inaccessible authoritative source: ${id}. Check for redirects, agency migrations, archived pages, or replacement datasets before changing public evidence records."
+          done

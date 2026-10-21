@@ -26,6 +26,32 @@ export type NewsArchiveItem = {
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
+{
+  "id": "NA-2026-10-16-SF-SHELTER",
+  "publishedAt": "2026-10-16",
+  "title": "S.F. to overhaul its shelter policy. Will it get more people off the streets?",
+  "publisher": "San Francisco Chronicle · Ethan Varian",
+  "geography": "San Francisco",
+  "county": "San Francisco",
+  "topic": "Shelter policy · Proposed stay limits",
+  "articleType": "reporting",
+  "sourceUrl": "https://www.sfchronicle.com/sf/article/homeless-shelter-san-francisco-city-22477384.php",
+  "intakeSource": "Manual editorial review",
+  "editorNote": "DOCUMENTED CLAIM · Tier 3 · Reviewed October 19. Reported proposal to restore stay limits; not a finalized or implemented rule. Obtain HSH's draft, public-comment record and final policy before treating requirements or dates as operative."
+},
+{
+  "id": "NA-2026-10-15-KALW-PIT",
+  "publishedAt": "2026-10-15",
+  "title": "Who counts as homeless? Why it’s so hard to get an accurate snapshot of unhoused people",
+  "publisher": "KALW · Alastair Boone",
+  "geography": "Alameda County · Bay Area",
+  "county": "Alameda",
+  "topic": "Point-in-Time counts · HMIS · Measurement limitations",
+  "articleType": "reporting",
+  "sourceUrl": "https://www.kalw.org/2026-10-15/who-counts-as-homeless-why-its-so-hard-to-get-an-accurate-snapshot-of-unhoused-people",
+  "intakeSource": "Manual editorial review",
+  "editorNote": "Reviewed October 16, 2026. Boone examines differences between a single-night count and annual service records, including people receiving permanent-housing support. These populations and periods are not interchangeable. The reported expectation of Alameda's full report the following week is not a confirmed release or new dataset."
+},
   {
     id: "NA-2026-10-03-081",
     publishedAt: "2026-10-03",

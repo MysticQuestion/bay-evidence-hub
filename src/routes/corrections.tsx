@@ -17,6 +17,24 @@ export const Route = createFileRoute("/corrections")({
 });
 
 const CORRECTIONS = [
+{
+  "id": "COR-006",
+  "date": "2026-10-19",
+  "subject": "Alameda 2026 local Point-in-Time total",
+  "sourceUrl": "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?dbid=0&id=484&repo=ACH-DocumentLibrary",
+  "correction": "The local data record has been corrected from 9,200 to 8,201 using the county's initial-results sheet.",
+  "note": "The previously cited regional article contains inconsistent caption and body values. This correction applies to the shared local record and its charts. The county still labels the release initial; the standardized HUD series is separate."
+},
+  {
+    id: "COR-007",
+    date: "2026-10-14",
+    subject: "Cal ICH, HDIS, and HHAP source links",
+    sourceUrl: "https://www.hcd.ca.gov/funding/hhap",
+    correction:
+      "Public links to the Homeless Data Integration System, the Cal ICH action plan, and the HHAP program page used bcsh.ca.gov paths that now redirect to the Cal ICH homepage and drop the specific page. Those links were not the underlying records.",
+    note:
+      "The HDIS page is https://calich.ca.gov/hdis.html. The 2025–2027 action plan is https://calich.ca.gov/action_plan.html. HCD now publishes the HHAP program at the linked page; earlier rounds were administered by Cal ICH. Spending-ledger dollar figures were not recalculated. The California open-data demographics link now uses the current data.ca.gov address, which the old dataset path permanently redirects to.",
+  },
   {
     id: "COR-005",
     date: "2026-09-23",
@@ -109,7 +127,7 @@ function CorrectionsPage() {
           </p>
           <div className="mt-6 divide-y divide-border border-y border-border">
             {CORRECTIONS.map((item) => (
-              <article key={item.id} className="py-8">
+              <article key={item.id} id={item.id} className="scroll-mt-28 py-8">
                 <div className="flex flex-wrap items-center justify-between gap-3 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
                   <span>{item.id}</span>
                   <span>{item.date}</span>

@@ -106,7 +106,7 @@ const EXTERNAL_GROUPS: {
       "State agencies and national organizations that publish authoritative research, data, and policy analysis on housing insecurity and homelessness.",
     links: [
       { label: "California HCD", href: "https://www.hcd.ca.gov", note: "State housing agency" },
-      { label: "California Interagency Council on Homelessness", href: "https://bcsh.ca.gov/calich/", note: "State coordinating body" },
+      { label: "California Interagency Council on Homelessness", href: "https://calich.ca.gov/", note: "State coordinating body" },
       { label: "HUD Exchange · HDX", href: "https://www.hudexchange.info", note: "Federal CoC data and guidance" },
       { label: "US Interagency Council on Homelessness (USICH)", href: "https://www.usich.gov", note: "Federal strategy" },
       { label: "National Alliance to End Homelessness", href: "https://endhomelessness.org", note: "Evidence-based policy" },
