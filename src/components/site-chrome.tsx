@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
+import { Home, Newspaper, Library, BookOpen, LifeBuoy, MessageSquare } from "lucide-react";
 
 import { GlobalSearch } from "@/components/global-search";
 
@@ -15,6 +16,14 @@ function applyTheme(theme: "light" | "dark") {
   document.documentElement.dataset.theme = theme;
   document.querySelector('meta[name="theme-color"]')?.setAttribute("content", THEME_COLORS[theme]);
 }
+
+const MOBILE_NAV = [
+  { to: "/", label: "Home", icon: Home },
+  { to: "/news", label: "News", icon: Newspaper },
+  { to: "/library", label: "Evidence", icon: Library },
+  { to: "/reports", label: "Reports", icon: BookOpen },
+  { to: "/get-help", label: "Get help", icon: LifeBuoy },
+] as const;
 
 const NAV = [
   { to: "/changes", label: "Latest" },
@@ -81,6 +90,7 @@ export function SiteHeader() {
               to="/tips"
               aria-label="Send information to Bay Evidence"
             >
+              <MessageSquare size={16} aria-hidden="true" />
               <span className="prime-utility-label">Send a tip</span>
             </Link>
             <button
@@ -104,6 +114,19 @@ export function SiteHeader() {
           </div>
         </nav>
       </header>
+      <nav className="mobile-app-nav" aria-label="Mobile primary">
+        {MOBILE_NAV.map(({ to, label, icon: Icon }) => (
+          <Link
+            key={to}
+            to={to}
+            activeOptions={{ exact: to === "/" }}
+            activeProps={{ "aria-current": "page" }}
+          >
+            <Icon size={20} strokeWidth={1.6} aria-hidden="true" />
+            <span>{label}</span>
+          </Link>
+        ))}
+      </nav>
     </>
   );
 }

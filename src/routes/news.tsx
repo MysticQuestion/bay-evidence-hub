@@ -82,10 +82,12 @@ function NewsArchivePage() {
       <PageHeader
         eyebrow="News Archive"
         title="News Archive"
-        lede="Editor-reviewed intake from public news sources, organized by month and filterable by geography and article type. Inclusion means relevance to the research record, not endorsement of an outlet or claim."
+        lede="Recent housing and homelessness reporting. Browse by date, place, or article type; open each story at its original source."
       />
 
-      <main className="mx-auto max-w-6xl px-6 py-10">
+      <div className="mx-auto max-w-6xl px-6 py-6">
+        <details className="border-b border-border pb-3">
+          <summary className="min-h-11 cursor-pointer py-3 text-sm font-semibold">How stories are selected</summary>
         <MethodCallout title="How this archive is built">
           Public reporting is collected through a monitored news-feed pipeline and then reviewed by an
           editor for regional relevance, obvious false positives, and duplicates. Inclusion here is a
@@ -95,15 +97,18 @@ function NewsArchivePage() {
           and{" "}
           <a href="/timeline" className="underline">Chronology</a>.
         </MethodCallout>
+        </details>
 
-        <section aria-label="Filter the news archive" className="rule-bottom mt-6 pb-6">
+        <details className="rule-bottom mt-3 pb-3">
+          <summary className="min-h-11 cursor-pointer py-3 text-sm font-semibold">Filter stories · {filtered.length} results</summary>
+        <section aria-label="Filter the news archive" className="pt-3">
           <div className="grid gap-4 md:grid-cols-3">
             <label className="block">
               <span className="stone-category-label mb-1 block">Month</span>
               <select
                 value={month}
                 onChange={(e) => setMonth(e.target.value)}
-                className="w-full border border-border bg-transparent px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
+                className="w-full border border-border bg-transparent px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--brick)]"
               >
                 <option value="all">All months</option>
                 {months.map((m) => (
@@ -116,7 +121,7 @@ function NewsArchivePage() {
               <select
                 value={county}
                 onChange={(e) => setCounty(e.target.value)}
-                className="w-full border border-border bg-transparent px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
+                className="w-full border border-border bg-transparent px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--brick)]"
               >
                 <option value="all">All geographies</option>
                 {NEWS_ARCHIVE_COUNTIES.map((c) => <option key={c} value={c}>{c}</option>)}
@@ -127,7 +132,7 @@ function NewsArchivePage() {
               <select
                 value={articleType}
                 onChange={(e) => setArticleType(e.target.value)}
-                className="w-full border border-border bg-transparent px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
+                className="w-full border border-border bg-transparent px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--brick)]"
               >
                 <option value="all">All types</option>
                 {NEWS_ARCHIVE_ARTICLE_TYPES.map((t) => <option key={t} value={t}>{ARTICLE_TYPE_LABELS[t]}</option>)}
@@ -138,6 +143,7 @@ function NewsArchivePage() {
             Showing {filtered.length} of {NEWS_ARCHIVE.length} archived items. Core launch coverage is Alameda, San Francisco, and Contra Costa; California and regional items remain available when they materially affect those counties.
           </p>
         </section>
+        </details>
 
         {byMonth.length === 0 ? (
           <p className="mt-10 text-sm text-muted-foreground">No archived items match the current filters.</p>
@@ -166,7 +172,7 @@ function NewsArchivePage() {
                       href={item.sourceUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-1 block font-serif text-lg leading-snug underline decoration-transparent underline-offset-4 hover:decoration-[var(--stone-brick)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--stone-brick)]"
+                      className="mt-1 block font-serif text-lg leading-snug underline decoration-transparent underline-offset-4 hover:decoration-[var(--brick)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--brick)]"
                     >
                       {item.title} <span aria-hidden="true" className="text-muted-foreground">↗</span>
                     </a>
@@ -178,7 +184,7 @@ function NewsArchivePage() {
             </section>
           ))
         )}
-      </main>
+      </div>
     </>
   );
 }
