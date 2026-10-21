@@ -27,6 +27,19 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
 {
+  "id": "NA-2026-10-19-PALO-ALTO-BMR-AUDIT",
+  "publishedAt": "2026-10-19",
+  "title": "Hidden fees hinder Palo Alto housing program, audit shows",
+  "publisher": "Palo Alto Weekly · Riley Cooke · republished by San José Spotlight",
+  "geography": "Palo Alto · Santa Clara County",
+  "county": "Santa Clara",
+  "topic": "Below-market-rate ownership · Audit · Affordability preservation",
+  "articleType": "reporting",
+  "sourceUrl": "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/",
+  "intakeSource": "Manual editorial review",
+  "editorNote": "VERIFIED DOCUMENT · Tier 1 audit with Tier 3 reporting · Reviewed October 21. The city audit was issued September 22, records management concurrence and a Q3 FY2027 action-plan target, and recommends stronger retention and performance monitoring. It does not establish policy adoption, funding or completed implementation. The reported October 13 committee vote remains pending official minutes."
+},
+{
   "id": "NA-2026-10-16-SF-SHELTER",
   "publishedAt": "2026-10-16",
   "title": "S.F. to overhaul its shelter policy. Will it get more people off the streets?",
