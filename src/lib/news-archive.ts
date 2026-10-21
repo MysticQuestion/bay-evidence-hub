@@ -27,6 +27,19 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
 {
+  "id": "NA-2026-10-20-AB1924-PREVENTION",
+  "publishedAt": "2026-10-20",
+  "title": "State homeless prevention plan modeled on Santa Clara County",
+  "publisher": "San José Spotlight · Joyce Chu",
+  "geography": "Santa Clara County · California",
+  "county": "California",
+  "topic": "Homelessness prevention · AB 1924 · State planning",
+  "articleType": "reporting",
+  "sourceUrl": "https://sanjosespotlight.com/state-homeless-prevention-plan-modeled-on-santa-clara-county/",
+  "intakeSource": "Manual editorial review",
+  "editorNote": "VERIFIED LAW · Tier 1 chaptered text with Tier 3 reporting · Reviewed October 21. AB 1924, Chapter 794, requires a statewide prevention strategy by July 1, 2028. It carries no appropriation and limits agency plans to existing authority, activities and resources. The article is continuity reporting, not evidence that a funded statewide program has launched or reduced homelessness."
+},
+{
   "id": "NA-2026-10-19-PALO-ALTO-BMR-AUDIT",
   "publishedAt": "2026-10-19",
   "title": "Hidden fees hinder Palo Alto housing program, audit shows",
