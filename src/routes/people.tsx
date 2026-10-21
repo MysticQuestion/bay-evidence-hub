@@ -19,6 +19,30 @@ export const Route = createFileRoute("/people")({
 
 const JOURNALISTS = [
 {
+  "id": "JRN-RILEY-COOKE",
+  "name": "Riley Cooke",
+  "outlet": "Palo Alto Weekly · republished by San José Spotlight",
+  "role": "Reporter covering Palo Alto city government",
+  "geographies": [
+    "Palo Alto",
+    "Santa Clara County"
+  ],
+  "topics": [
+    "City government",
+    "Affordable housing",
+    "Housing policy"
+  ],
+  "profile": "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/",
+  "lastVerified": "October 21, 2026",
+  "articles": [
+    {
+      "title": "Hidden fees hinder Palo Alto housing program, audit shows",
+      "date": "2026-10-19",
+      "url": "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/"
+    }
+  ]
+},
+{
   "id": "JRN-ETHAN-VARIAN",
   "name": "Ethan Varian",
   "outlet": "San Francisco Chronicle",
