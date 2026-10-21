@@ -26,6 +26,34 @@ export type NewsArchiveItem = {
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
+  {
+    id: "NA-2026-10-20-OAK-MEASURE-U-ALLOCATION",
+    publishedAt: "2026-10-20",
+    title: "Oakland Council adopts up to $50M Measure U and other housing-fund allocation, plus $2M for health and safety rehab",
+    publisher: "City of Oakland · City Council (Legistar file 27-0112)",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Affordable housing finance · Measure U bonds · Homekey · Rehabilitation",
+    articleType: "analysis",
+    sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?ID=8252825&GUID=89342A82-D28C-4BE4-9134-931828969ADA",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED · Tier 1 · Reviewed October 21. Legistar records item S6.30 as adopted on October 20, 2026: 6 ayes (Fife, Wang, Ramachandran, Houston, Brown, Unger), with Jenkins and Gallo excused. Minutes are still in draft and the resolution number has not been posted. The resolution allocates up to $50 million, including administrative costs, for new construction, Rapid Response Homeless Housing/Homekey, acquisition-conversion and rehabilitation, contingent on the issuance and sale of Measure U Tranche 3 bonds. It adds up to $2 million to the Health and Safety Rehabilitation Program. This is allocation authority, not project awards, contracts or spending.",
+  },
+  {
+    id: "NA-2026-10-20-OAK-HOUSING-TRUST-FUND-ORDINANCE",
+    publishedAt: "2026-10-20",
+    title: "Oakland Affordable Housing Trust Fund ordinance passes first reading; final vote set for Nov. 10",
+    publisher: "City of Oakland · City Council (Legistar file 27-0113)",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Housing trust fund · Operating and rental subsidies · Homelessness prevention",
+    articleType: "analysis",
+    sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?ID=8252826&GUID=EF631B4B-0D6B-48DE-A4BA-BE9DDACCEAF2",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED · Tier 1 · Reviewed October 21. On October 20 the Council approved the ordinance as amended on introduction (6 ayes, 2 excused) and scheduled final passage for November 10. It is not yet adopted or in effect. As proposed, it would let trust funds from redevelopment-dissolution distributions pay operating and rental subsidies for housing serving people experiencing homelessness and extremely-low-income households, and would remove the 2027 sunset on using those funds for anti-displacement and prevention services. The October 20 amendment text has not been reviewed.",
+  },
 {
   "id": "NA-2026-10-16-SF-SHELTER",
   "publishedAt": "2026-10-16",
