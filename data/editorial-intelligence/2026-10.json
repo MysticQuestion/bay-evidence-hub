@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-19T08:34:00-07:00",
+  "generated_through": "2026-10-21",
   "geography_order": [
     "Bay Area",
     "California",
@@ -171,6 +171,48 @@
           {
             "type": "associated_with",
             "target": "JRN-ETHAN-VARIAN"
+          }
+        ]
+      },
+      {
+        "id": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT",
+        "headline": "Palo Alto audit identifies affordability-retention and performance-monitoring risks in its below-market-rate ownership program",
+        "date": "2026-09-22",
+        "geography": [
+          "Palo Alto",
+          "Santa Clara County"
+        ],
+        "prior_state": "Bay Evidence had no current primary audit record evaluating Palo Alto's below-market-rate ownership program.",
+        "what_changed": "The City Auditor issued a 37-page performance audit. It documents 247 active ownership units, an aging portfolio and gaps in monitoring HOA pressures, complaints, vacancies and program performance. Management agreed with the recommendations and listed a Q3 FY2027 target for the action plan.",
+        "authority": "City of Palo Alto City Auditor; audit work performed by Baker Tilly Advisory Group, LP.",
+        "operative_stage": "AUDIT_ISSUED_MANAGEMENT_CONCURRED_IMPLEMENTATION_PENDING",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: the audit creates a baseline for testing whether affordability restrictions and administrative controls preserve units over time; recommendations and management concurrence are not proof of policy adoption, funding or completed implementation.",
+        "unresolved": [
+          "Official Policy and Services Committee action minutes",
+          "Full City Council policy action",
+          "Funding or budget authority for homeowner assistance",
+          "Implemented monitoring controls and published performance metrics",
+          "Unit retention, vacancy and homeowner-stability outcomes"
+        ],
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://cityofpaloalto.primegov.com/viewer/preview?id=0&type=8&uid=822f9fac-c159-4276-89fc-bbb36d98da4e",
+          "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "CLM-PALO-ALTO-BMR-AUDIT-STAGE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-PALO-ALTO"
+          },
+          {
+            "type": "associated_with",
+            "target": "JRN-RILEY-COOKE"
           }
         ]
       }
@@ -444,6 +486,23 @@
             "target": "RES-CA-2026-VSSR-FINAL-EVALUATION"
           }
         ]
+      },
+      {
+        "id": "CLM-PALO-ALTO-BMR-AUDIT-STAGE",
+        "claim": "Palo Alto's September 22 audit documents program risks and management concurrence, but does not establish adopted policy changes, an appropriation, or completed implementation.",
+        "assessment": "The audit, recommendations, management responses and target date are verified in the primary report. A reported October 13 committee vote is retained as a Tier 3 documented claim until official action minutes are available.",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://cityofpaloalto.primegov.com/viewer/preview?id=0&type=8&uid=822f9fac-c159-4276-89fc-bbb36d98da4e",
+          "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
+          }
+        ]
       }
     ],
     "organizations_agencies": [
@@ -541,6 +600,26 @@
           {
             "type": "associated_with",
             "target": "PROG-CA-VSSR-PILOT"
+          }
+        ]
+      },
+      {
+        "id": "ORG-PALO-ALTO",
+        "name": "City of Palo Alto",
+        "type": "Municipal government",
+        "geography": [
+          "Palo Alto",
+          "Santa Clara County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://cityofpaloalto.primegov.com/viewer/preview?id=0&type=8&uid=822f9fac-c159-4276-89fc-bbb36d98da4e"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
           }
         ]
       }
@@ -737,6 +816,46 @@
           {
             "type": "associated_with",
             "target": "DEV-SF-2026-10-16-SHELTER-PROPOSAL"
+          }
+        ]
+      },
+      {
+        "id": "JRN-RILEY-COOKE",
+        "name": "Riley Cooke",
+        "outlet": "Palo Alto Weekly · republished by San José Spotlight",
+        "public_role": "Reporter covering Palo Alto city government",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/"
+        ],
+        "public_profile_url": "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/",
+        "geography": [
+          "Palo Alto",
+          "Santa Clara County"
+        ],
+        "topics": [
+          "City government",
+          "Affordable housing",
+          "Housing policy"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Hidden fees hinder Palo Alto housing program, audit shows",
+            "publication_date": "2026-10-19",
+            "url": "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
           }
         ]
       }
