@@ -271,6 +271,40 @@
           "Budget and implementation instruments"
         ],
         "relationships": []
+      },
+      {
+        "id": "POL-CA-2026-AB1924",
+        "name": "AB 1924 — Statewide homelessness prevention strategy",
+        "authority": "California Legislature; Chapter 794, Statutes of 2026, approved September 29, 2026.",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "date_basis": "Chaptered September 29, 2026; statewide strategy due July 1, 2028.",
+        "prior_state": "California had no statutory requirement in this record for a statewide homelessness-prevention strategy in the Interagency Council on Homelessness action plan.",
+        "what_changed": "AB 1924 requires the California Interagency Council on Homelessness to develop a statewide prevention strategy by July 1, 2028, including baseline estimates, agency roles and action plans, resource inventories, goals, metrics and evidence-based practices.",
+        "implementation_status": "CHAPTERED_STRATEGY_DEVELOPMENT_PENDING",
+        "funding_boundary": "The chaptered bill is marked Appropriation: NO. Agency action plans are limited to existing authority, activities and resources; recommendations may identify uses for new funding if it later becomes available.",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: the law creates a planning and measurement obligation, not a funded prevention program or evidence that entries into homelessness have fallen.",
+        "unresolved": [
+          "Published strategy by July 1, 2028",
+          "Agency-specific action plans and measurable baselines",
+          "Any later appropriation or local funding action",
+          "Implementation outputs and homelessness-entry outcomes"
+        ],
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1924",
+          "https://sanjosespotlight.com/state-homeless-prevention-plan-modeled-on-santa-clara-county/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "JRN-JOYCE-CHU"
+          }
+        ]
       }
     ],
     "funding_contracts": [
@@ -856,6 +890,46 @@
           {
             "type": "associated_with",
             "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
+          }
+        ]
+      },
+      {
+        "id": "JRN-JOYCE-CHU",
+        "name": "Joyce Chu",
+        "outlet": "San José Spotlight",
+        "public_role": "Reporter covering homelessness and equity issues in Santa Clara County",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://sanjosespotlight.com/profile/joyce-chu/"
+        ],
+        "public_profile_url": "https://sanjosespotlight.com/profile/joyce-chu/",
+        "geography": [
+          "Santa Clara County",
+          "California"
+        ],
+        "topics": [
+          "Homelessness",
+          "Equity",
+          "State policy"
+        ],
+        "indexed_articles": [
+          {
+            "title": "State homeless prevention plan modeled on Santa Clara County",
+            "publication_date": "2026-10-20",
+            "url": "https://sanjosespotlight.com/state-homeless-prevention-plan-modeled-on-santa-clara-county/",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "POL-CA-2026-AB1924"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-2026-AB1924"
           }
         ]
       }
