@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-21T07:45:00-07:00",
+  "generated_through": "2026-10-22T08:36:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -211,6 +211,10 @@
           {
             "type": "associated_with",
             "target": "ORG-OAKLAND-HCD"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-27-GO-BOND-REMAINING-AUTHORIZATION-ORDINANCE"
           }
         ]
       },
@@ -253,6 +257,42 @@
           {
             "type": "associated_with",
             "target": "JRN-RILEY-COOKE"
+          }
+        ]
+      },
+      {
+        "id": "DEV-OAK-2026-10-27-GO-BOND-REMAINING-AUTHORIZATION-ORDINANCE",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-22",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?ID=8280979&GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869",
+          "https://oakland.legistar1.com/oakland/attachments/6b834a6f-1226-4846-b7c6-6af4e3ae272f.pdf",
+          "https://oakland.legistar1.com/oakland/attachments/8088201b-a62f-490c-a442-000f8802b126.pdf"
+        ],
+        "evidence_tier": 1,
+        "headline": "Oakland ordinance to authorize remaining Measure U, KK and DD bonds goes to Finance Committee Oct. 27; staff targets an initial series of up to $300M in March 2027",
+        "date": "2026-10-27",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "what_changed": "File 27-0135, a Finance Department ordinance, is on the final agenda for the October 27, 2026 Special Finance & Management Committee (Legistar status: In Committee). It would authorize the borrowing of the remaining voter-approved general obligation bond authority: $35,755,000 under Measure DD, $32,465,000 under Measure KK and $463,800,000 under Measure U, for $532,020,000 in total. The October 5 agenda report plans a first series (Series 2027) of up to $300,000,000. Its estimate table lists $50,000,000 under Measure U for HCD affordable housing, alongside Measure U city facilities ($81,460,084) and streets ($125,315,000). The report's proposed schedule is first reading December 1, 2026; second reading December 15, 2026; Council resolutions approving projects and financing documents around February 2, 2027 (marked tentative); pricing the week of March 1, 2027; and closing the week of March 15, 2027.",
+        "operative_stage": "PROPOSED_ORDINANCE_COMMITTEE_SCHEDULED",
+        "why_it_matters": "Analysis: the $50M affordable-housing allocation Oakland adopted on October 20 (27-0112) is contingent on issuance and sale of Measure U Tranche 3 bonds, although the allocation may also include non-bond funds. The 27-0135 report lists a separate $50M Measure U affordable-housing line within a proposed bond series, which could supply some or all of the bond-funded portion; the report does not call that line Tranche 3 or directly tie it to 27-0112. Separate Council resolutions would still be needed to approve projects and financing documents. Staff currently targets bond closing for the week of March 15, 2027; that schedule may change.",
+        "unresolved": [
+          "Committee action on October 27 and the Council readings",
+          "Final per-measure amounts, which the report says the City Administrator or Finance Director will determine",
+          "The project and financing resolutions (target around February 2, 2027)",
+          "Whether the sale closes on the proposed schedule"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-OAK-2026-MEASURE-U-TRANCHE-3-AFFORDABLE-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-20-MEASURE-U-AFFORDABLE-HOUSING-ALLOCATION"
           }
         ]
       }
@@ -408,10 +448,11 @@
         "id": "FUND-OAK-2026-MEASURE-U-TRANCHE-3-AFFORDABLE-HOUSING",
         "name": "Oakland Measure U Tranche 3 and non-bond affordable-housing allocation (27-0112)",
         "status": "VERIFIED",
-        "last_verified": "2026-10-21",
+        "last_verified": "2026-10-22",
         "source_urls": [
           "https://oakland.legistar.com/LegislationDetail.aspx?ID=8252825&GUID=89342A82-D28C-4BE4-9134-931828969ADA",
-          "https://oakland.legistar1.com/oakland/attachments/d3206610-219f-4f81-bd3f-c17cbbbc21d7.pdf"
+          "https://oakland.legistar1.com/oakland/attachments/d3206610-219f-4f81-bd3f-c17cbbbc21d7.pdf",
+          "https://oakland.legistar1.com/oakland/attachments/6b834a6f-1226-4846-b7c6-6af4e3ae272f.pdf"
         ],
         "evidence_tier": 1,
         "amount": 50000000,
@@ -419,11 +460,15 @@
         "monetary_stage": "AUTHORIZED_ALLOCATION_NOT_TO_EXCEED_CONTINGENT_ON_BOND_SALE",
         "period": null,
         "expenditure": null,
-        "outcome_boundary": "Inclusive of administrative expenses. Depends on the issuance and sale of Measure U Tranche 3 bonds. No project awards, contracts or disbursements are established. Measure U (Nov 2022) authorized $350M in GO bonds, and two tranches had been issued per the resolution recitals.",
+        "outcome_boundary": "Inclusive of administrative expenses. Depends on the issuance and sale of Measure U Tranche 3 bonds. No project awards, contracts or disbursements are established. Measure U (Nov 2022) is an $850M general obligation bond measure, of which $350M is designated for affordable housing; per the resolution recitals, two affordable-housing tranches had been issued. Clarified 2026-10-22: the earlier wording said Measure U authorized $350M without specifying that this is the affordable-housing portion. The borrowing ordinance for the remaining authority (27-0135) goes to Finance & Management Committee on 2026-10-27, and the staff schedule targets bond closing the week of March 15, 2027.",
         "relationships": [
           {
             "type": "associated_with",
             "target": "DEV-OAK-2026-10-20-MEASURE-U-AFFORDABLE-HOUSING-ALLOCATION"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-27-GO-BOND-REMAINING-AUTHORIZATION-ORDINANCE"
           }
         ]
       },
@@ -1230,6 +1275,54 @@
           "item": "Palo Alto BMR audit / HUD-SF lead (issue #218)",
           "label": "UNVERIFIED",
           "decision": "Carried by issue #218; not re-reviewed"
+        }
+      ]
+    },
+    {
+      "review_date": "2026-10-22",
+      "window": "2026-10-21T07:45-07:00/2026-10-22T08:36-07:00",
+      "ledger": "newsroom run 2026-10-22",
+      "dispositions": [
+        {
+          "item": "Oakland 27-0135 GO bond remaining-authorization ordinance (Finance & Management Committee 10-27)",
+          "label": "VERIFIED",
+          "decision": "Publish as a scheduled proposal, not adopted; linked to the 27-0112 Tranche 3 contingency",
+          "record": "DEV-OAK-2026-10-27-GO-BOND-REMAINING-AUTHORIZATION-ORDINANCE"
+        },
+        {
+          "item": "FUND-OAK-2026-MEASURE-U-TRANCHE-3-AFFORDABLE-HOUSING wording",
+          "label": "VERIFIED",
+          "decision": "Clarified: the $350M is Measure U's affordable-housing portion of $850M total (source: 27-0112 recitals and 27-0135 report)"
+        },
+        {
+          "item": "Alameda BOS 2026-10-20 regular meeting",
+          "label": "PARTIALLY_VERIFIED",
+          "decision": "The agenda (Granicus clip 10519) is now posted and lists item 11, nine new FTE project positions plus funding for six existing positions in AC Health Housing and Homelessness Services (also on the Oct 6 agenda). The outcome is not yet verified because no action minutes were found. Hold."
+        },
+        {
+          "item": "Alameda PIT full report",
+          "label": "UNVERIFIED",
+          "decision": "Hold; county page still says detailed results 'later this year'"
+        },
+        {
+          "item": "Oakland 27-0021 Kaiser $1M interim-housing pilot (surfaced by aggregator)",
+          "label": "VERIFIED",
+          "decision": "No action; adopted 2026-09-15 and already in the September register"
+        },
+        {
+          "item": "Oakland 4200 Alameda Ave lot (CBS SF, 10-16)",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold; neighborhood reporting, no city action located"
+        },
+        {
+          "item": "SF rent emergency and rent increases (El Pais, 10-22)",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "No publication; figures are secondary (Apartment List, mayor's office) and not independently checked; outside Oakland/Alameda priority"
+        },
+        {
+          "item": "SRC-CA-HDIS source-review issue #225",
+          "label": "VERIFIED",
+          "decision": "Closed as a false alarm: only the URL changed (calich.ca.gov/ to /hdis.html); no data release"
         }
       ]
     }
