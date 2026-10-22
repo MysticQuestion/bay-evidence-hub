@@ -16,7 +16,8 @@
     "corpus:manifest": "node scripts/generate-corpus-manifest.mjs",
     "corpus:verify": "node scripts/generate-corpus-manifest.mjs --verify",
     "source:check": "node scripts/check-source-freshness.mjs",
-    "research:discover": "node scripts/discover-research.mjs"
+    "research:discover": "node scripts/discover-research.mjs",
+    "assets:check": "node scripts/check-public-assets.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
