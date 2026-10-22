@@ -29,7 +29,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-10-22-OAK-GO-BOND-ORDINANCE",
     publishedAt: "2026-10-22",
-    title: "Oakland's $50M housing allocation depends on a bond ordinance that reaches committee Oct. 27; bonds would close March 2027 at the earliest",
+    title: "Oakland bond proposal lists $50M for affordable housing; staff targets March 15, 2027 closing",
     publisher: "City of Oakland · Finance Department (Legistar file 27-0135)",
     geography: "Oakland · Alameda County",
     county: "Alameda",
@@ -38,7 +38,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?ID=8280979&GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869",
     intakeSource: "Manual editorial review",
     editorNote:
-      "VERIFIED (scheduled, not adopted) · Tier 1 · Reviewed October 22. File 27-0135 is on the October 27 Finance & Management Committee agenda. It would authorize borrowing Oakland's remaining voter-approved bond authority: $463.8M under Measure U, $32.5M under Measure KK and $35.8M under Measure DD. The October 5 staff report plans a first series of up to $300M, including an estimated $50M under Measure U for affordable housing. That matches the $50M allocation the Council adopted October 20 (27-0112), which is contingent on the Measure U Tranche 3 bond sale; the pairing is this desk's reading. The proposed schedule: first reading December 1, second reading December 15, project and financing resolutions around February 2, 2027 (tentative), and closing the week of March 15, 2027. Until then the $50M is authority, not cash.",
+      "VERIFIED (scheduled, not adopted) · Tier 1 · Reviewed October 22. File 27-0135 is on the October 27 Finance & Management Committee agenda. It would authorize borrowing Oakland's remaining voter-approved bond authority: $463.8M under Measure U, $32.5M under Measure KK and $35.8M under Measure DD. The October 5 staff report plans a first series of up to $300M and lists an estimated $50M under Measure U for affordable housing. The $50M allocation Council adopted October 20 (27-0112) is contingent on a Measure U Tranche 3 sale but may also include non-bond funds. The matching amount and purpose suggest that 27-0135 could supply some or all of the bond-funded portion; the staff report does not call its $50M line Tranche 3 or directly link it to 27-0112. Staff's proposed schedule targets first reading December 1, second reading December 15, project and financing resolutions around February 2, 2027 (tentative), and closing the week of March 15, 2027. No bond sale, project award or expenditure is yet established.",
   },
   {
     id: "NA-2026-10-20-OAK-MEASURE-U-ALLOCATION",
