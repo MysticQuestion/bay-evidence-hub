@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
   {
+    id: "NA-2026-10-22-OAK-GO-BOND-ORDINANCE",
+    publishedAt: "2026-10-22",
+    title: "Oakland's $50M housing allocation depends on a bond ordinance that reaches committee Oct. 27; bonds would close March 2027 at the earliest",
+    publisher: "City of Oakland · Finance Department (Legistar file 27-0135)",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Affordable housing finance · Measure U bonds · Public debt",
+    articleType: "analysis",
+    sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?ID=8280979&GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED (scheduled, not adopted) · Tier 1 · Reviewed October 22. File 27-0135 is on the October 27 Finance & Management Committee agenda. It would authorize borrowing Oakland's remaining voter-approved bond authority: $463.8M under Measure U, $32.5M under Measure KK and $35.8M under Measure DD. The October 5 staff report plans a first series of up to $300M, including an estimated $50M under Measure U for affordable housing. That matches the $50M allocation the Council adopted October 20 (27-0112), which is contingent on the Measure U Tranche 3 bond sale; the pairing is this desk's reading. The proposed schedule: first reading December 1, second reading December 15, project and financing resolutions around February 2, 2027 (tentative), and closing the week of March 15, 2027. Until then the $50M is authority, not cash.",
+  },
+  {
     id: "NA-2026-10-20-OAK-MEASURE-U-ALLOCATION",
     publishedAt: "2026-10-20",
     title: "Oakland Council adopts up to $50M Measure U and other housing-fund allocation, plus $2M for health and safety rehab",
