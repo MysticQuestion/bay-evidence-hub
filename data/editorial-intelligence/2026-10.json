@@ -213,6 +213,48 @@
             "target": "ORG-OAKLAND-HCD"
           }
         ]
+      },
+      {
+        "id": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT",
+        "headline": "Palo Alto audit identifies affordability-retention and performance-monitoring risks in its below-market-rate ownership program",
+        "date": "2026-09-22",
+        "geography": [
+          "Palo Alto",
+          "Santa Clara County"
+        ],
+        "prior_state": "Bay Evidence had no current primary audit record evaluating Palo Alto's below-market-rate ownership program.",
+        "what_changed": "The City Auditor issued a 37-page performance audit. It documents 247 active ownership units, an aging portfolio and gaps in monitoring HOA pressures, complaints, vacancies and program performance. Management agreed with the recommendations and listed a Q3 FY2027 target for the action plan.",
+        "authority": "City of Palo Alto City Auditor; audit work performed by Baker Tilly Advisory Group, LP.",
+        "operative_stage": "AUDIT_ISSUED_MANAGEMENT_CONCURRED_IMPLEMENTATION_PENDING",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: the audit creates a baseline for testing whether affordability restrictions and administrative controls preserve units over time; recommendations and management concurrence are not proof of policy adoption, funding or completed implementation.",
+        "unresolved": [
+          "Official Policy and Services Committee action minutes",
+          "Full City Council policy action",
+          "Funding or budget authority for homeowner assistance",
+          "Implemented monitoring controls and published performance metrics",
+          "Unit retention, vacancy and homeowner-stability outcomes"
+        ],
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://cityofpaloalto.primegov.com/viewer/preview?id=0&type=8&uid=822f9fac-c159-4276-89fc-bbb36d98da4e",
+          "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "CLM-PALO-ALTO-BMR-AUDIT-STAGE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-PALO-ALTO"
+          },
+          {
+            "type": "associated_with",
+            "target": "JRN-RILEY-COOKE"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -301,6 +343,40 @@
           {
             "type": "associated_with",
             "target": "ORG-OAKLAND-HCD"
+          }
+        ]
+      },
+      {
+        "id": "POL-CA-2026-AB1924",
+        "name": "AB 1924 — Statewide homelessness prevention strategy",
+        "authority": "California Legislature; Chapter 794, Statutes of 2026, approved September 29, 2026.",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "date_basis": "Chaptered September 29, 2026; statewide strategy due July 1, 2028.",
+        "prior_state": "California had no statutory requirement in this record for a statewide homelessness-prevention strategy in the Interagency Council on Homelessness action plan.",
+        "what_changed": "AB 1924 requires the California Interagency Council on Homelessness to develop a statewide prevention strategy by July 1, 2028, including baseline estimates, agency roles and action plans, resource inventories, goals, metrics and evidence-based practices.",
+        "implementation_status": "CHAPTERED_STRATEGY_DEVELOPMENT_PENDING",
+        "funding_boundary": "The chaptered bill is marked Appropriation: NO. Agency action plans are limited to existing authority, activities and resources; recommendations may identify uses for new funding if it later becomes available.",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: the law creates a planning and measurement obligation, not a funded prevention program or evidence that entries into homelessness have fallen.",
+        "unresolved": [
+          "Published strategy by July 1, 2028",
+          "Agency-specific action plans and measurable baselines",
+          "Any later appropriation or local funding action",
+          "Implementation outputs and homelessness-entry outcomes"
+        ],
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1924",
+          "https://sanjosespotlight.com/state-homeless-prevention-plan-modeled-on-santa-clara-county/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "JRN-JOYCE-CHU"
           }
         ]
       }
@@ -595,6 +671,23 @@
             "target": "RES-CA-2026-VSSR-FINAL-EVALUATION"
           }
         ]
+      },
+      {
+        "id": "CLM-PALO-ALTO-BMR-AUDIT-STAGE",
+        "claim": "Palo Alto's September 22 audit documents program risks and management concurrence, but does not establish adopted policy changes, an appropriation, or completed implementation.",
+        "assessment": "The audit, recommendations, management responses and target date are verified in the primary report. A reported October 13 committee vote is retained as a Tier 3 documented claim until official action minutes are available.",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://cityofpaloalto.primegov.com/viewer/preview?id=0&type=8&uid=822f9fac-c159-4276-89fc-bbb36d98da4e",
+          "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
+          }
+        ]
       }
     ],
     "organizations_agencies": [
@@ -710,6 +803,26 @@
         ],
         "role": "Originating department for files 27-0112 and 27-0113",
         "relationships": []
+      },
+      {
+        "id": "ORG-PALO-ALTO",
+        "name": "City of Palo Alto",
+        "type": "Municipal government",
+        "geography": [
+          "Palo Alto",
+          "Santa Clara County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://cityofpaloalto.primegov.com/viewer/preview?id=0&type=8&uid=822f9fac-c159-4276-89fc-bbb36d98da4e"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
+          }
+        ]
       }
     ],
     "journalists_contributors": [
@@ -904,6 +1017,86 @@
           {
             "type": "associated_with",
             "target": "DEV-SF-2026-10-16-SHELTER-PROPOSAL"
+          }
+        ]
+      },
+      {
+        "id": "JRN-RILEY-COOKE",
+        "name": "Riley Cooke",
+        "outlet": "Palo Alto Weekly · republished by San José Spotlight",
+        "public_role": "Reporter covering Palo Alto city government",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/"
+        ],
+        "public_profile_url": "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/",
+        "geography": [
+          "Palo Alto",
+          "Santa Clara County"
+        ],
+        "topics": [
+          "City government",
+          "Affordable housing",
+          "Housing policy"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Hidden fees hinder Palo Alto housing program, audit shows",
+            "publication_date": "2026-10-19",
+            "url": "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
+          }
+        ]
+      },
+      {
+        "id": "JRN-JOYCE-CHU",
+        "name": "Joyce Chu",
+        "outlet": "San José Spotlight",
+        "public_role": "Reporter covering homelessness and equity issues in Santa Clara County",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://sanjosespotlight.com/profile/joyce-chu/"
+        ],
+        "public_profile_url": "https://sanjosespotlight.com/profile/joyce-chu/",
+        "geography": [
+          "Santa Clara County",
+          "California"
+        ],
+        "topics": [
+          "Homelessness",
+          "Equity",
+          "State policy"
+        ],
+        "indexed_articles": [
+          {
+            "title": "State homeless prevention plan modeled on Santa Clara County",
+            "publication_date": "2026-10-20",
+            "url": "https://sanjosespotlight.com/state-homeless-prevention-plan-modeled-on-santa-clara-county/",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "POL-CA-2026-AB1924"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-2026-AB1924"
           }
         ]
       }

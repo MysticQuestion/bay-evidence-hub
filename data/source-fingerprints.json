@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "checkedAt": "2026-10-20T18:00:51.526Z",
+  "checkedAt": "2026-10-21T18:07:04.664Z",
   "sources": {
     "SRC-HUD-AHAR": {
       "status": 202,
@@ -13,12 +13,13 @@
     },
     "SRC-CA-HDIS": {
       "status": 200,
-      "finalUrl": "https://calich.ca.gov/",
+      "finalUrl": "https://calich.ca.gov/hdis.html",
       "etag": null,
       "lastModified": null,
-      "contentLength": 50441,
-      "sha256": "242e0bb778f6b870d5e0245b22a7dd5dfa182aa30054a96d845fb6e47e9aa8f1",
-      "checkedAt": "2026-10-20T18:00:51.526Z"
+      "contentLength": 55909,
+      "sha256": "7e30119a00c5433d23443f9f3ff9cbbf101bfccea692b5ce4ba0c90d9e248202",
+      "checkedAt": "2026-10-21T18:07:04.664Z",
+      "blockedReason": null
     }
   }
 }

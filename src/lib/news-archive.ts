@@ -55,6 +55,32 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
       "VERIFIED · Tier 1 · Reviewed October 21. On October 20 the Council approved the ordinance as amended on introduction (6 ayes, 2 excused) and scheduled final passage for November 10. It is not yet adopted or in effect. As proposed, it would let trust funds from redevelopment-dissolution distributions pay operating and rental subsidies for housing serving people experiencing homelessness and extremely-low-income households, and would remove the 2027 sunset on using those funds for anti-displacement and prevention services. The October 20 amendment text has not been reviewed.",
   },
 {
+  "id": "NA-2026-10-20-AB1924-PREVENTION",
+  "publishedAt": "2026-10-20",
+  "title": "State homeless prevention plan modeled on Santa Clara County",
+  "publisher": "San José Spotlight · Joyce Chu",
+  "geography": "Santa Clara County · California",
+  "county": "California",
+  "topic": "Homelessness prevention · AB 1924 · State planning",
+  "articleType": "reporting",
+  "sourceUrl": "https://sanjosespotlight.com/state-homeless-prevention-plan-modeled-on-santa-clara-county/",
+  "intakeSource": "Manual editorial review",
+  "editorNote": "VERIFIED LAW · Tier 1 chaptered text with Tier 3 reporting · Reviewed October 21. AB 1924, Chapter 794, requires a statewide prevention strategy by July 1, 2028. It carries no appropriation and limits agency plans to existing authority, activities and resources. The article is continuity reporting, not evidence that a funded statewide program has launched or reduced homelessness."
+},
+{
+  "id": "NA-2026-10-19-PALO-ALTO-BMR-AUDIT",
+  "publishedAt": "2026-10-19",
+  "title": "Hidden fees hinder Palo Alto housing program, audit shows",
+  "publisher": "Palo Alto Weekly · Riley Cooke · republished by San José Spotlight",
+  "geography": "Palo Alto · Santa Clara County",
+  "county": "Santa Clara",
+  "topic": "Below-market-rate ownership · Audit · Affordability preservation",
+  "articleType": "reporting",
+  "sourceUrl": "https://sanjosespotlight.com/hidden-fees-hinder-palo-alto-housing-program-audit-shows/",
+  "intakeSource": "Manual editorial review",
+  "editorNote": "VERIFIED DOCUMENT · Tier 1 audit with Tier 3 reporting · Reviewed October 21. The city audit was issued September 22, records management concurrence and a Q3 FY2027 action-plan target, and recommends stronger retention and performance monitoring. It does not establish policy adoption, funding or completed implementation. The reported October 13 committee vote remains pending official minutes."
+},
+{
   "id": "NA-2026-10-16-SF-SHELTER",
   "publishedAt": "2026-10-16",
   "title": "S.F. to overhaul its shelter policy. Will it get more people off the streets?",
