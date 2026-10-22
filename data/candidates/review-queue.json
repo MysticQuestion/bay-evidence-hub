@@ -1,7 +1,181 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-21T17:39:18.230Z",
+  "updatedAt": "2026-10-22T17:37:53.571Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-c3d63ebd1ba66095",
+      "dedupeKey": "doi:10.1080/02673037.2026.2744250",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Administrative burden, administrative harms, and other realities in housing and homelessness policy",
+      "authors": [
+        "Kylie Valentine",
+        "Edgar Liu",
+        "Hazel Blunden",
+        "Patrick Harris"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02673037.2026.2744250",
+      "canonicalUrl": "https://doi.org/10.1080/02673037.2026.2744250",
+      "publicationDate": "2026-10-22",
+      "retrievalDate": "2026-10-22T17:37:53.571Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d3adb48978312818",
+      "dedupeKey": "doi:10.1080/02673037.2026.2747626",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Infrastructures of dignity: home in transitional housing and shelters for older adults experiencing homelessness in Canada",
+      "authors": [
+        "Jill Hoselton",
+        "Christine A. Walsh",
+        "Alison L. Grittner",
+        "Sarah L. Canham",
+        "Atiya Mahmood",
+        "Tamara Sussman"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02673037.2026.2747626",
+      "canonicalUrl": "https://doi.org/10.1080/02673037.2026.2747626",
+      "publicationDate": "2026-10-22",
+      "retrievalDate": "2026-10-22T17:37:53.571Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "shelter systems",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2d40ae2fb445b14f",
+      "dedupeKey": "doi:10.1080/10530789.2026.2746122",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Homelessness, partner status, and romantic satisfaction in three Canadian cities",
+      "authors": [
+        "Konrad Czechowski",
+        "John Sylvestre",
+        "Tim Aubry",
+        "Ri Wang",
+        "Anita Palepu",
+        "Stephen W. Hwang"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2746122",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2746122",
+      "publicationDate": "2026-10-22",
+      "retrievalDate": "2026-10-22T17:37:53.571Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1b2badd0271fa4a7",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi5wFBVV95cUxONWVJelBnNnRkS2JMNnViUC1ScDl6UUtrSWJMcjVKTjlCMEhXbm1EWXpYY2xoTXdzWmJGYnZFYVFjekxHbHE5NVM4OG12OGxUc2c3aHNueG96SEdZSFhXOUlvbUV1bEpmZ0I2RjlETlp0eHNPYTduc3Ytb2xIR0JUZEVoVXBUQXV0U1NTNGRLS0piQUpmc0VnZml5S1VKR0E1b055LW1yRzRSLTRTT25ZQjB0SUhEMmJDT1NzRjljZms4aFlMYXZJSDhMWFdaVkdVbnpxQlJZbklQZ2NKTk9XeVAydkRpYkXSAecBQVVfeXFMTjVlSXpQZzZ0ZEtiTDZ1YlAtUnA5elFLa0liTHI1Sk45QjBIV25tRFl6WGNsaE13c1piRmJ2RWFRY3pMR2xxOTVTODhtdjhsVHNnN2hzbnhvekhHWUhYVzlJb21FdWxKZmdCNkY5RE5adHhzT2E3bnN2LW9sSEdCVGRFaFVwVEF1dFNTUzRkS0tKYkFKZnNFZ2ZpeUtVSkdBNW9OeS1tckc0Ui00U09uWUIwdElIRDJiQ09Tc0Y5Y2ZrOGhZTGF2SUg4TFhXWlZHVW56cUJSWW5JUGdjSk5PV3lQMnZEaWJF?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "San Francisco housing shelter displacement public spending",
+      "title": "Election 2026: Here's where California gubernatorial candidates Steve Hilton and Xavier Becerra stand on housing and homelessness - ABC7 Los Angeles",
+      "authors": [],
+      "publisher": "ABC7 Los Angeles",
+      "publisherUrl": "https://abc7.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONWVJelBnNnRkS2JMNnViUC1ScDl6UUtrSWJMcjVKTjlCMEhXbm1EWXpYY2xoTXdzWmJGYnZFYVFjekxHbHE5NVM4OG12OGxUc2c3aHNueG96SEdZSFhXOUlvbUV1bEpmZ0I2RjlETlp0eHNPYTduc3Ytb2xIR0JUZEVoVXBUQXV0U1NTNGRLS0piQUpmc0VnZml5S1VKR0E1b055LW1yRzRSLTRTT25ZQjB0SUhEMmJDT1NzRjljZms4aFlMYXZJSDhMWFdaVkdVbnpxQlJZbklQZ2NKTk9XeVAydkRpYkXSAecBQVVfeXFMTjVlSXpQZzZ0ZEtiTDZ1YlAtUnA5elFLa0liTHI1Sk45QjBIV25tRFl6WGNsaE13c1piRmJ2RWFRY3pMR2xxOTVTODhtdjhsVHNnN2hzbnhvekhHWUhYVzlJb21FdWxKZmdCNkY5RE5adHhzT2E3bnN2LW9sSEdCVGRFaFVwVEF1dFNTUzRkS0tKYkFKZnNFZ2ZpeUtVSkdBNW9OeS1tckc0Ui00U09uWUIwdElIRDJiQ09Tc0Y5Y2ZrOGhZTGF2SUg4TFhXWlZHVW56cUJSWW5JUGdjSk5PV3lQMnZEaWJF?oc=5",
+      "publicationDate": "2026-10-22T12:28:22.000Z",
+      "retrievalDate": "2026-10-22T17:37:53.571Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-e39bb8064c3ce17c",
       "dedupeKey": "doi:10.1071/sh26123",
