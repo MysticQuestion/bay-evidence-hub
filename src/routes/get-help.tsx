@@ -19,7 +19,6 @@ export const Route = createFileRoute("/get-help")({
           "Housing crisis, shelter, coordinated-entry, food, health, legal, and other verified service resources for Alameda, San Francisco, and Contra Costa counties.",
       },
     ],
-    links: [{ rel: "canonical", href: "/get-help" }],
   }),
   component: GetHelpPage,
 });

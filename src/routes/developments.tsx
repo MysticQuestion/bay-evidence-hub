@@ -25,7 +25,6 @@ export const Route = createFileRoute("/developments")({
           "Verified developments organized into dated monthly releases, with sources, evidence boundaries, and continuing watch points.",
       },
     ],
-    links: [{ rel: "canonical", href: "/developments" }],
   }),
   component: DevelopmentArchivePage,
 });

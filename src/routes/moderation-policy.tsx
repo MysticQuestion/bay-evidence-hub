@@ -15,7 +15,6 @@ export const Route = createFileRoute("/moderation-policy")({
           "How Bay Evidence reviews community input submissions: principles, review checks, moderation states, what is never published, escalation, appeals, and transparency.",
       },
     ],
-    links: [{ rel: "canonical", href: "/moderation-policy" }],
   }),
   component: ModerationPolicyPage,
 });

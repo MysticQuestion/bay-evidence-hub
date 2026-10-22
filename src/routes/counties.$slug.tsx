@@ -22,9 +22,6 @@ export const Route = createFileRoute("/counties/$slug")({
         content: loaderData?.room.geographyNote ?? "Bay Evidence county research and public records.",
       },
     ],
-    links: loaderData?.room
-      ? [{ rel: "canonical", href: `/counties/${loaderData.room.slug}` }]
-      : [],
   }),
   component: CountyPage,
 });

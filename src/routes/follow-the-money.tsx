@@ -13,7 +13,6 @@ export const Route = createFileRoute("/follow-the-money")({
           "A Bay Evidence fiscal-accountability framework and partial ledger connecting appropriations, expenditures, providers, capacity, people served, and durable outcomes where the public record permits.",
       },
     ],
-    links: [{ rel: "canonical", href: "/follow-the-money" }],
   }),
   component: FollowMoneyPage,
 });

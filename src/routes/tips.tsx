@@ -13,7 +13,6 @@ export const Route = createFileRoute("/tips")({
           "How to send information, records, corrections, and source material to Bay Evidence, including current confidentiality limits.",
       },
     ],
-    links: [{ rel: "canonical", href: "/tips" }],
   }),
   component: TipsPage,
 });

@@ -30,7 +30,6 @@ export const Route = createFileRoute("/news")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
-      { rel: "canonical", href: "/news" },
       { rel: "alternate", type: "application/rss+xml", title: "Bay Evidence News", href: "/news.xml" },
     ],
   }),

@@ -17,7 +17,6 @@ export const Route = createFileRoute("/counties")({
           "County evidence rooms for Alameda, San Francisco, and Contra Costa, the initial Bay Evidence coverage area.",
       },
     ],
-    links: [{ rel: "canonical", href: "/counties" }],
   }),
   component: CountiesPage,
 });

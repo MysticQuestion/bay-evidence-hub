@@ -29,7 +29,6 @@ export const Route = createFileRoute("/")({
           "Independent investigative research, public records, data, and accountability reporting that tests public claims against what can actually be demonstrated over time.",
       },
     ],
-    links: [{ rel: "canonical", href: "/" }],
   }),
   component: HomePage,
 });

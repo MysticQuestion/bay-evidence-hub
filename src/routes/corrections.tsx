@@ -11,7 +11,6 @@ export const Route = createFileRoute("/corrections")({
           "Bay Evidence public corrections ledger and standing methodological advisories for interpreting homelessness, housing, spending, and administrative data.",
       },
     ],
-    links: [{ rel: "canonical", href: "/corrections" }],
   }),
   component: CorrectionsPage,
 });
