@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-21",
+  "generated_through": "2026-10-21T07:45:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -175,6 +175,46 @@
         ]
       },
       {
+        "id": "DEV-OAK-2026-10-20-MEASURE-U-AFFORDABLE-HOUSING-ALLOCATION",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?ID=8252825&GUID=89342A82-D28C-4BE4-9134-931828969ADA",
+          "https://oakland.legistar1.com/oakland/attachments/d3206610-219f-4f81-bd3f-c17cbbbc21d7.pdf",
+          "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9597&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E"
+        ],
+        "evidence_tier": 1,
+        "headline": "Oakland Council adopts resolution allocating up to $50M in Measure U and other funds for affordable housing",
+        "date": "2026-10-20",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "what_changed": "File 27-0112 (agenda item S6.30) moved from proposal to an adopted City Council resolution on October 20, 2026. Legistar lists the matter as Passed with final action 10/20/2026. Legistar vote record: Ayes Fife, Wang, Ramachandran, Houston, Brown, Unger (6); Excused Jenkins, Gallo (2). Mover Brown, seconder Wang. Meeting minutes were still in DRAFT status on 2026-10-21. The CED Committee forwarded it 'as amended' on October 13; the 10/15 supplemental legislation is the version reviewed here. The resolution number had not been posted when this desk checked.",
+        "operative_stage": "RESOLUTION_ADOPTED",
+        "why_it_matters": "Analysis: this authorizes the pool for Oakland's next affordable-housing NOFA/RFP, which covers new construction, Rapid Response Homeless Housing/Homekey, acquisition-conversion and rehabilitation. The resolution makes the $50M contingent on the issuance and sale of Measure U Tranche 3 bonds. It is an allocation authority, not an award to any project or an expenditure.",
+        "unresolved": [
+          "Resolution C.M.S. number and the final adopted text",
+          "What the Oct 13 committee amendment changed",
+          "Tranche 3 bond sale timing and amount",
+          "NOFA/RFP awards, loan agreements and disbursements"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-OAK-2026-MEASURE-U-TRANCHE-3-AFFORDABLE-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-OAK-2026-HEALTH-SAFETY-REHAB-ADDITION"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-OAKLAND-HCD"
+          }
+        ]
+      },
+      {
         "id": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT",
         "headline": "Palo Alto audit identifies affordability-retention and performance-monitoring risks in its below-market-rate ownership program",
         "date": "2026-09-22",
@@ -250,9 +290,10 @@
         "id": "POL-ALAMEDA-HOME-TOGETHER-2030-DRAFT",
         "name": "Home Together 2030 draft plan",
         "status": "DOCUMENTED_CLAIM",
-        "last_verified": "2026-10-19",
+        "last_verified": "2026-10-21",
         "source_urls": [
-          "https://health.alamedacountyca.gov/program/home-together/"
+          "https://health.alamedacountyca.gov/program/home-together/",
+          "https://alamedacountyca.gov/board/bos_calendar/documents/H_H_BOS_Work_Session_Update.pdf"
         ],
         "evidence_tier": 2,
         "geography": [
@@ -262,7 +303,7 @@
         "prior_state": "Draft undergoing public review.",
         "new_state": "County says comments closed October 1 and revisions are underway.",
         "implementation_status": "DRAFT_NOT_FINAL",
-        "expected_next_event": "County anticipates final release by year-end; adoption and implementation not established.",
+        "expected_next_event": "County's Sept 29, 2026 Board special-meeting presentation lists 'Submit for BOS adoption in Nov 2026', with city endorsements to follow (stated plan, not an agenda). Its earlier page said final release by year-end. Adoption and implementation not established.",
         "monetary_stage": "NO_AWARD_OR_EXPENDITURE_ESTABLISHED_BY_THIS_PAGE",
         "why_it_matters": "Analysis: this planning process could affect county service priorities; the eventual adopted plan and funding decisions must be inspected separately.",
         "unresolved": [
@@ -271,6 +312,39 @@
           "Budget and implementation instruments"
         ],
         "relationships": []
+      },
+      {
+        "id": "POL-OAK-2026-AFFORDABLE-HOUSING-TRUST-FUND-ORDINANCE",
+        "name": "Oakland Affordable Housing Trust Fund ordinance update (OMC 15.62, file 27-0113)",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?ID=8252826&GUID=EF631B4B-0D6B-48DE-A4BA-BE9DDACCEAF2",
+          "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9597&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E"
+        ],
+        "evidence_tier": 1,
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "date_basis": "Council action 2026-10-20 (agenda item S6.31). Introduced 2026-09-28. The ordinance is not adopted until final passage at a second reading.",
+        "prior_state": "Proposed ordinance, approved by the CED Committee on October 13 and forwarded.",
+        "new_state": "'Approved As Amended On Introduction and Scheduled for Final Passage' (first reading). Legistar vote record: Ayes Fife, Wang, Ramachandran, Houston, Brown, Unger (6); Excused Jenkins, Gallo (2). Mover Brown, seconder Wang. Meeting minutes were still in DRAFT status on 2026-10-21. Final passage is scheduled for the November 10, 2026 special concurrent meeting.",
+        "implementation_status": "FIRST_READING_NOT_ADOPTED",
+        "expected_next_event": "Second reading and final passage on 2026-11-10. The ordinance's effective date follows final passage and has not been established.",
+        "monetary_stage": "NO_APPROPRIATION_OR_EXPENDITURE_ESTABLISHED",
+        "why_it_matters": "Analysis: if adopted, trust funds from redevelopment-dissolution distributions could pay operating and rental subsidies for housing that serves people experiencing homelessness and extremely-low-income households, and the 2027 sunset on using those funds for anti-displacement and homelessness-prevention services would be removed. How much money moves depends on later budget actions.",
+        "unresolved": [
+          "Content of the October 20 floor amendment",
+          "Final passage vote on Nov 10",
+          "Budget allocations under the amended chapter"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "ORG-OAKLAND-HCD"
+          }
+        ]
       },
       {
         "id": "POL-CA-2026-AB1924",
@@ -329,6 +403,52 @@
             "target": "DEV-OUSD-2026-10-14-HOUSING-NAVIGATION"
           }
         ]
+      },
+      {
+        "id": "FUND-OAK-2026-MEASURE-U-TRANCHE-3-AFFORDABLE-HOUSING",
+        "name": "Oakland Measure U Tranche 3 and non-bond affordable-housing allocation (27-0112)",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?ID=8252825&GUID=89342A82-D28C-4BE4-9134-931828969ADA",
+          "https://oakland.legistar1.com/oakland/attachments/d3206610-219f-4f81-bd3f-c17cbbbc21d7.pdf"
+        ],
+        "evidence_tier": 1,
+        "amount": 50000000,
+        "currency": "USD",
+        "monetary_stage": "AUTHORIZED_ALLOCATION_NOT_TO_EXCEED_CONTINGENT_ON_BOND_SALE",
+        "period": null,
+        "expenditure": null,
+        "outcome_boundary": "Inclusive of administrative expenses. Depends on the issuance and sale of Measure U Tranche 3 bonds. No project awards, contracts or disbursements are established. Measure U (Nov 2022) authorized $350M in GO bonds, and two tranches had been issued per the resolution recitals.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-20-MEASURE-U-AFFORDABLE-HOUSING-ALLOCATION"
+          }
+        ]
+      },
+      {
+        "id": "FUND-OAK-2026-HEALTH-SAFETY-REHAB-ADDITION",
+        "name": "Oakland Health and Safety Rehabilitation Program additional allocation (27-0112, amends Res. 86126/86366/89605 C.M.S.)",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?ID=8252825&GUID=89342A82-D28C-4BE4-9134-931828969ADA",
+          "https://oakland.legistar1.com/oakland/attachments/d3206610-219f-4f81-bd3f-c17cbbbc21d7.pdf"
+        ],
+        "evidence_tier": 1,
+        "amount": 2000000,
+        "currency": "USD",
+        "monetary_stage": "AUTHORIZED_ALLOCATION_NOT_TO_EXCEED_CONTINGENT_ON_FUNDING_AVAILABILITY",
+        "period": null,
+        "expenditure": null,
+        "outcome_boundary": "Funded from Measure U Tranche 3 proceeds and/or other available housing capital funds. Not a count of homes repaired.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-20-MEASURE-U-AFFORDABLE-HOUSING-ALLOCATION"
+          }
+        ]
       }
     ],
     "litigation_judicial": [],
@@ -383,6 +503,37 @@
             "target": "ORG-CALVET"
           }
         ]
+      },
+      {
+        "id": "RES-CA-2026-LING-HOUSING-OUD-COST-EFFECTIVENESS",
+        "title": "Cost-Effectiveness of Expanding Housing Access for People Experiencing Homelessness and Opioid Use Disorder in California",
+        "authors": [
+          "Yuewei Ling",
+          "Sean Tsung",
+          "Fernando Alarid-Escudero",
+          "Jeremy D. Goldhaber-Fiebert",
+          "Margaret L. Brandeau",
+          "Marissa B. Reitsma"
+        ],
+        "institution": "Stanford University",
+        "publication_type": "PREPRINT_NOT_PEER_REVIEWED",
+        "publication_date": "2026-10-19",
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://doi.org/10.64898/2026.10.15.26365505",
+          "https://www.medrxiv.org/content/10.64898/2026.10.15.26365505v1.full"
+        ],
+        "evidence_tier": 4,
+        "geography": [
+          "California",
+          "Los Angeles County"
+        ],
+        "method": "Lifetime individual-level microsimulation (Python) of an estimated 18,928 Californians experiencing homelessness with OUD, in three housing states (unsheltered, sheltered, stably housed). Status-quo transitions were calibrated to LA County FY2023-24 service data, and the intervention raised one-year shelter and permanent-housing access to LA County Measure A goals (Housing First). Limited societal perspective (healthcare plus housing costs), 3% discounting, probabilistic sensitivity analysis.",
+        "reported_findings": "Model estimates: +0.52 QALYs and +$16,063 lifetime cost per person, ICER $31,083/QALY (95% UI $11,865-$53,810). Mean age at death 67.3 to 67.6. Lifetime cohort overdose deaths 1,834 to 1,795. With permanent-housing costs doubled, the ICER is $80,521/QALY.",
+        "limitations": "Modeled, not observed, outcomes. Inputs combine observational studies, administrative records and prior models. Differences between housing states may reflect pre-existing health differences. Transition parameters come from LA County, not Oakland/Alameda. Criminal-justice costs are excluded. Results rest on structural assumptions. Not peer reviewed.",
+        "funding": "NIDA grants R37-DA15612 and R01-DA064386. The authors state the funders had no role and declare no competing interests.",
+        "relationships": []
       }
     ],
     "data_releases_metrics": [
@@ -636,6 +787,22 @@
             "target": "PROG-CA-VSSR-PILOT"
           }
         ]
+      },
+      {
+        "id": "ORG-OAKLAND-HCD",
+        "name": "City of Oakland Housing and Community Development Department",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-21",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?ID=8252825&GUID=89342A82-D28C-4BE4-9134-931828969ADA",
+          "https://oakland.legistar.com/LegislationDetail.aspx?ID=8252826&GUID=EF631B4B-0D6B-48DE-A4BA-BE9DDACCEAF2"
+        ],
+        "evidence_tier": 1,
+        "geography": [
+          "Oakland"
+        ],
+        "role": "Originating department for files 27-0112 and 27-0113",
+        "relationships": []
       },
       {
         "id": "ORG-PALO-ALTO",
@@ -957,5 +1124,114 @@
         ]
       }
     ]
-  }
+  },
+  "review_log": [
+    {
+      "review_date": "2026-10-20",
+      "window": "2026-10-19T07:25-07:00/2026-10-20T07:35-07:00",
+      "ledger": "newsroom run 2026-10-20",
+      "dispositions": [
+        {
+          "item": "Alameda 2026 PIT initial count 8,201 (PR #214)",
+          "label": "VERIFIED",
+          "decision": "Published via #214 (COR-006); 9,200 SUPERSEDED"
+        },
+        {
+          "item": "Alameda PIT full report",
+          "label": "UNVERIFIED",
+          "decision": "Hold; county page says detailed results 'later this year'"
+        },
+        {
+          "item": "Oakland 27-0112 / 27-0113 (10-20 agenda)",
+          "label": "VERIFIED (agenda only)",
+          "decision": "Hold until Council action; resolved 2026-10-21"
+        },
+        {
+          "item": "Oakland RV towing 75th Ave & Hawley (CBS SF, 10-19)",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold; planned operation, city did not respond"
+        },
+        {
+          "item": "BE-CAND-46eb94e7c84115b2 Ling et al. preprint",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold pending full-text read; resolved 2026-10-21"
+        },
+        {
+          "item": "BE-CAND-aff985f12c885991 SF Chronicle welfare-exemption investigation",
+          "label": "UNVERIFIED",
+          "decision": "Queue; not read"
+        }
+      ]
+    },
+    {
+      "review_date": "2026-10-21",
+      "window": "2026-10-20T07:35-07:00/2026-10-21T07:45-07:00",
+      "ledger": "newsroom run 2026-10-21",
+      "dispositions": [
+        {
+          "item": "Oakland 27-0112 Measure U up to $50M + $2M Health & Safety Rehab",
+          "label": "VERIFIED",
+          "decision": "Publish: resolution ADOPTED 10-20 (6 aye, 2 excused); allocation contingent on Tranche 3 bond sale",
+          "record": "DEV-OAK-2026-10-20-MEASURE-U-AFFORDABLE-HOUSING-ALLOCATION"
+        },
+        {
+          "item": "Oakland 27-0113 Affordable Housing Trust Fund ordinance",
+          "label": "VERIFIED",
+          "decision": "Publish as FIRST READING (approved as amended on introduction); final passage scheduled 2026-11-10; not adopted",
+          "record": "POL-OAK-2026-AFFORDABLE-HOUSING-TRUST-FUND-ORDINANCE"
+        },
+        {
+          "item": "Ling et al. housing/OUD cost-effectiveness preprint",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Record in research register after reading full text (methods, limitations, funding); modeled, not peer reviewed; no reader-facing claim of effect",
+          "record": "RES-CA-2026-LING-HOUSING-OUD-COST-EFFECTIVENESS"
+        },
+        {
+          "item": "Alameda BOS 2026-10-20",
+          "label": "UNVERIFIED",
+          "decision": "No record found: the Oct 6 agenda lists Oct 20 as a REGULAR meeting (the work session is Oct 27, which corrects the 10-20 ledger), and Granicus showed no Oct 20 meeting or agenda as of 2026-10-21 07:35 PT. Recheck."
+        },
+        {
+          "item": "Alameda PIT full report",
+          "label": "UNVERIFIED",
+          "decision": "Hold; not released (county page unchanged; Sept target in county decks passed)"
+        },
+        {
+          "item": "Home Together 2030",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Updated POL record: county 9-29 deck plans BOS adoption Nov 2026"
+        },
+        {
+          "item": "Oakland RV towing 75th & Hawley",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold; no city notice or operation confirmation found; secondary aggregators only"
+        },
+        {
+          "item": "SF Chronicle welfare-exemption investigation (Kate Talerico)",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold for editor review: paywalled (402), only partly read via excerpts; names private firms and alleges tax-avoidance practices"
+        },
+        {
+          "item": "SHIFT Senior ADU administrator RFQ",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "No change: RFQ schedule targets Board approval/contract January 2027; no award notice found"
+        },
+        {
+          "item": "HUD FY2026 CoC NOFO deadline",
+          "label": "VERIFIED (secondary: NAHRO/NACo)",
+          "decision": "Resolve conflict: applications were due 2026-09-30; Oct 13 was the comment deadline on HUD's CoC incentives notice (FR-6628-N-01). Not a new development"
+        },
+        {
+          "item": "Berkeley 600-ft encampment buffer proposal (CBS SF 10-13)",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "New intake; hold until council agenda and text are located"
+        },
+        {
+          "item": "Palo Alto BMR audit / HUD-SF lead (issue #218)",
+          "label": "UNVERIFIED",
+          "decision": "Carried by issue #218; not re-reviewed"
+        }
+      ]
+    }
+  ]
 }
