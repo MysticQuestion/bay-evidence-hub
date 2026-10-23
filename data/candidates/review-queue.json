@@ -1,7 +1,89 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-22T17:37:53.571Z",
+  "updatedAt": "2026-10-23T17:26:18.546Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-27f44a56e0b60ef1",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN0RlUnVJaGRsNDRvZkVCYXRZVFh5X2p2UFAxd1BYbExLOUZvejlRZUVYSGt6cGc1YWhLUnd3WTgxclNCWnRrQUVlUDVYWjRfQTZRelNIXzF0ZU51alF3UktTUDd4T0pfM3YwSmdOSzQ5TTRtZGJkZVNXeFRxSXhBUTh5aHFwR1k3bWJidDRjN1FGNTZ3SXUtbl9sbjlDT3BwMXVYUjlBdXNfNjdZWGxXcWNGdVBTTmsxOHpySFdZM3VCVmxKc2hKU1ZQTjItbkpVVnJkeVVJMmxHQ3hscXBheE1VOFg4ZzdYWlp1ONIB7AFBVV95cUxNN0RlUnVJaGRsNDRvZkVCYXRZVFh5X2p2UFAxd1BYbExLOUZvejlRZUVYSGt6cGc1YWhLUnd3WTgxclNCWnRrQUVlUDVYWjRfQTZRelNIXzF0ZU51alF3UktTUDd4T0pfM3YwSmdOSzQ5TTRtZGJkZVNXeFRxSXhBUTh5aHFwR1k3bWJidDRjN1FGNTZ3SXUtbl9sbjlDT3BwMXVYUjlBdXNfNjdZWGxXcWNGdVBTTmsxOHpySFdZM3VCVmxKc2hKU1ZQTjItbkpVVnJkeVVJMmxHQ3hscXBheE1VOFg4ZzdYWlp1OA?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "San Francisco housing shelter displacement public spending",
+      "title": "Election 2026: Here's where California gubernatorial candidates Steve Hilton and Xavier Becerra stand on housing and homelessness - ABC7 Bay Area",
+      "authors": [],
+      "publisher": "ABC7 Bay Area",
+      "publisherUrl": "https://abc7news.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN0RlUnVJaGRsNDRvZkVCYXRZVFh5X2p2UFAxd1BYbExLOUZvejlRZUVYSGt6cGc1YWhLUnd3WTgxclNCWnRrQUVlUDVYWjRfQTZRelNIXzF0ZU51alF3UktTUDd4T0pfM3YwSmdOSzQ5TTRtZGJkZVNXeFRxSXhBUTh5aHFwR1k3bWJidDRjN1FGNTZ3SXUtbl9sbjlDT3BwMXVYUjlBdXNfNjdZWGxXcWNGdVBTTmsxOHpySFdZM3VCVmxKc2hKU1ZQTjItbkpVVnJkeVVJMmxHQ3hscXBheE1VOFg4ZzdYWlp1ONIB7AFBVV95cUxNN0RlUnVJaGRsNDRvZkVCYXRZVFh5X2p2UFAxd1BYbExLOUZvejlRZUVYSGt6cGc1YWhLUnd3WTgxclNCWnRrQUVlUDVYWjRfQTZRelNIXzF0ZU51alF3UktTUDd4T0pfM3YwSmdOSzQ5TTRtZGJkZVNXeFRxSXhBUTh5aHFwR1k3bWJidDRjN1FGNTZ3SXUtbl9sbjlDT3BwMXVYUjlBdXNfNjdZWGxXcWNGdVBTTmsxOHpySFdZM3VCVmxKc2hKU1ZQTjItbkpVVnJkeVVJMmxHQ3hscXBheE1VOFg4ZzdYWlp1OA?oc=5",
+      "publicationDate": "2026-10-22T02:41:08.000Z",
+      "retrievalDate": "2026-10-23T17:26:18.546Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7cf0cdca69149735",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkxlSzYwbkFRWkduZ3NrbnZITjRaekluM2lURWhiRzduZGoxZWtsck1aRXdsZFFKTk00OFF1UzNkMko3cE5LSS1FQ3psOFJqVUxkdXMxR0NWWEtHZXYteVhnZFEyUnNYbjdZZFRqdVRmYm9oOEZ1MncwQjFWd193el9CMVdGVEFyOWd6OWRLN28?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "More affordable housing options coming to Oregon's South Coast - Jefferson Public Radio",
+      "authors": [],
+      "publisher": "Jefferson Public Radio",
+      "publisherUrl": "https://www.ijpr.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkxlSzYwbkFRWkduZ3NrbnZITjRaekluM2lURWhiRzduZGoxZWtsck1aRXdsZFFKTk00OFF1UzNkMko3cE5LSS1FQ3psOFJqVUxkdXMxR0NWWEtHZXYteVhnZFEyUnNYbjdZZFRqdVRmYm9oOEZ1MncwQjFWd193el9CMVdGVEFyOWd6OWRLN28?oc=5",
+      "publicationDate": "2026-10-22T23:16:00.000Z",
+      "retrievalDate": "2026-10-23T17:26:18.546Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-c3d63ebd1ba66095",
       "dedupeKey": "doi:10.1080/02673037.2026.2744250",
