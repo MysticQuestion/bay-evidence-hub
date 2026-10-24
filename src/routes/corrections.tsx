@@ -17,6 +17,17 @@ export const Route = createFileRoute("/corrections")({
 });
 
 const CORRECTIONS = [
+  {
+    id: "COR-008",
+    date: "2026-10-24",
+    subject: "Oakland Homelessness Services 2026–2028 RFQ deadline",
+    sourceUrl:
+      "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+    correction:
+      "The existing News Archive record has been updated from the original October 13, 2026 submission deadline to October 30, 2026 at 2:00 p.m. Pacific time.",
+    note:
+      "The current City RFQ page and Oakland procurement record agree on the extended deadline, and the City page links Addendum 01. This changes the procurement timetable only. Qualification does not constitute a contract award, appropriation, expenditure, service output, or outcome.",
+  },
 {
   "id": "COR-006",
   "date": "2026-10-19",

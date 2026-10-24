@@ -638,7 +638,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
       "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
     intakeSource: "Manual editorial review",
     editorNote:
-      "Primary procurement notice. Qualification creates eligibility for later opportunities as funding becomes available; it is not a contract award or evidence of service outcomes. Questions are due September 18 and submissions October 13, 2026.",
+      "Updated October 24, 2026 · VERIFIED · Tier 1. The original submission deadline was October 13; the current City RFQ page and procurement record show an extended deadline of October 30, 2026 at 2:00 p.m. PT, and the City has posted Addendum 01. Qualification creates eligibility for later opportunities as funding becomes available; it is not a contract award, appropriation, expenditure, service output, or outcome.",
   },
   {
     id: "NA-2026-09-07-048",
