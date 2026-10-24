@@ -4,7 +4,11 @@ import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
 
 type ServerEntry = {
-  fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
+  fetch: (
+    request: Request,
+    env: unknown,
+    ctx: unknown,
+  ) => Promise<Response> | Response;
 };
 
 let serverEntryPromise: Promise<ServerEntry> | undefined;
@@ -18,7 +22,9 @@ async function getServerEntry(): Promise<ServerEntry> {
   return serverEntryPromise;
 }
 
-async function normalizeCatastrophicSsrResponse(response: Response): Promise<Response> {
+async function normalizeCatastrophicSsrResponse(
+  response: Response,
+): Promise<Response> {
   if (response.status < 500) return response;
   const contentType = response.headers.get("content-type") ?? "";
   if (!contentType.includes("application/json")) return response;
@@ -38,9 +44,10 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
 
 function getReleaseSha(env: unknown): string | undefined {
   const runtimeEnv =
-    env && typeof env === "object" ? (env as Record<string, unknown>) : undefined;
-  const processEnv =
-    typeof process !== "undefined" ? process.env : undefined;
+    env && typeof env === "object"
+      ? (env as Record<string, unknown>)
+      : undefined;
+  const processEnv = typeof process !== "undefined" ? process.env : undefined;
   const candidate = [
     processEnv?.VERCEL_GIT_COMMIT_SHA,
     processEnv?.GITHUB_SHA,
@@ -64,7 +71,10 @@ function withPublicationCache(
   if (!contentType.includes("text/html")) return response;
 
   const headers = new Headers(response.headers);
-  headers.set("cache-control", "public, max-age=60, s-maxage=120, stale-while-revalidate=300");
+  headers.set(
+    "cache-control",
+    "public, max-age=60, s-maxage=120, stale-while-revalidate=300",
+  );
   headers.set("vary", "Accept-Encoding");
   const releaseSha = getReleaseSha(env);
   if (releaseSha) headers.set("x-bay-evidence-release", releaseSha);
@@ -77,7 +87,10 @@ function withPublicationCache(
 
 function isH3SwallowedErrorBody(body: string): boolean {
   try {
-    const payload = JSON.parse(body) as { unhandled?: unknown; message?: unknown };
+    const payload = JSON.parse(body) as {
+      unhandled?: unknown;
+      message?: unknown;
+    };
     return payload.unhandled === true && payload.message === "HTTPError";
   } catch {
     return false;
