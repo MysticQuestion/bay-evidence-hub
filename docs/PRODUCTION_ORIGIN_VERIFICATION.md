@@ -1,0 +1,53 @@
+# Production-origin verification
+
+Last verified: 2026-10-24
+
+`bayevidence.com` is the canonical public reader surface. GitHub `main`, Vercel,
+and Lovable can each report a successful synchronization or deployment while
+the custom domain still serves an older snapshot. Deployment status alone is
+therefore not evidence that editorial publication is complete.
+
+## Automated assertion
+
+`.github/workflows/production-origin-check.yml` runs after every push to
+`main` and can also be started manually. It:
+
+1. derives the first stable `NA-*` identifier from
+   `src/lib/news-archive.ts`;
+2. requests the custom-domain `/news` page with cache-bypass headers and a
+   unique query value;
+3. retries during ordinary propagation; and
+4. fails unless the custom-domain HTML contains that exact record ID.
+
+The workflow deliberately checks the canonical domain instead of a Vercel or
+Lovable preview URL. A green deployment whose newest public archive record is
+absent from `bayevidence.com` remains an incomplete release.
+
+Run the same assertion locally with:
+
+```bash
+node scripts/check-production-origin.mjs
+```
+
+`BAY_EVIDENCE_PRODUCTION_URL`, `PRODUCTION_CHECK_ATTEMPTS`,
+`PRODUCTION_CHECK_DELAY_MS`, and `PRODUCTION_CHECK_TIMEOUT_MS` are optional.
+
+## Failure response
+
+1. Do not describe the item as live on Bay Evidence.
+2. Record the expected stable ID, custom-domain result, current Git SHA, and
+   deployment IDs in the production incident.
+3. Confirm which host currently answers for the custom domain.
+4. Synchronize and redeploy the existing canonical origin. Do not change DNS
+   during a routine editorial run.
+5. Re-run the assertion after propagation.
+6. If the canonical origin cannot be made current safely, keep the issue open
+   and report the publication as pending.
+
+## Known limitation
+
+This content sentinel proves that the newest newsroom record reached the
+custom domain. It does not prove that every asset or route matches the same Git
+commit. Issue #224 remains the authority for choosing one production origin,
+adding a commit-level sentinel, and removing host-injected Lovable badge markup
+from the raw production response.
