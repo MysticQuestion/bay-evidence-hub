@@ -12,12 +12,14 @@ therefore not evidence that editorial publication is complete.
 `.github/workflows/production-origin-check.yml` runs after every push to
 `main` and can also be started manually. It:
 
-1. derives the first stable `NA-*` identifier from
-   `src/lib/news-archive.ts`;
+1. reads the exact `GITHUB_SHA` that triggered the workflow;
 2. requests the custom-domain `/news` page with cache-bypass headers and a
    unique query value;
-3. retries during ordinary propagation; and
-4. fails unless the custom-domain HTML contains that exact record ID.
+3. requires the response's `x-bay-evidence-release` header to equal that exact
+   commit SHA;
+4. also derives the first stable `NA-*` identifier from
+   `src/lib/news-archive.ts` and requires it in the response body; and
+5. retries during ordinary propagation.
 
 The workflow deliberately checks the canonical domain instead of a Vercel or
 Lovable preview URL. A green deployment whose newest public archive record is
@@ -46,8 +48,9 @@ node scripts/check-production-origin.mjs
 
 ## Known limitation
 
-This content sentinel proves that the newest newsroom record reached the
-custom domain. It does not prove that every asset or route matches the same Git
-commit. Issue #224 remains the authority for choosing one production origin,
-adding a commit-level sentinel, and removing host-injected Lovable badge markup
-from the raw production response.
+The release header proves that the HTML response came from the expected Git
+commit, and the archive sentinel proves that the newest newsroom record is
+present. It does not hash every static asset or prove that a third-party CDN has
+invalidated every cached object. Issue #224 remains the authority for production
+origin consolidation and removal of host-injected Lovable badge markup from the
+raw production response.
