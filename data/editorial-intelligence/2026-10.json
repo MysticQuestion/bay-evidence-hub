@@ -437,12 +437,7 @@
           "Number and identity of qualified respondents after evaluation",
           "Later solicitations, contracts, award amounts, expenditures, service outputs, and outcomes"
         ],
-        "relationships": [
-          {
-            "type": "associated_with",
-            "target": "NA-2026-09-10-049"
-          }
-        ]
+        "relationships": []
       }
     ],
     "laws_policies_initiatives": [
@@ -1383,10 +1378,6 @@
         "relationships": [
           {
             "type": "supersedes",
-            "target": "NA-2026-09-10-049"
-          },
-          {
-            "type": "associated_with",
             "target": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION"
           }
         ]
