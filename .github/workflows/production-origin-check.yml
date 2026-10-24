@@ -1,0 +1,33 @@
+name: Production origin integrity
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-origin-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-custom-domain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Verify custom-domain content sentinel
+        env:
+          BAY_EVIDENCE_PRODUCTION_URL: https://bayevidence.com
+          PRODUCTION_CHECK_ATTEMPTS: 16
+          PRODUCTION_CHECK_DELAY_MS: 15000
+        run: node scripts/check-production-origin.mjs
