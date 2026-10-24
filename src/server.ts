@@ -46,12 +46,19 @@ function getReleaseSha(env: unknown): string | undefined {
     processEnv?.GITHUB_SHA,
     runtimeEnv?.VERCEL_GIT_COMMIT_SHA,
     runtimeEnv?.GITHUB_SHA,
-  ].find((value): value is string => typeof value === "string" && /^[a-f0-9]{40}$/i.test(value));
+  ].find(
+    (value): value is string =>
+      typeof value === "string" && /^[a-f0-9]{40}$/i.test(value),
+  );
 
   return candidate?.toLowerCase();
 }
 
-function withPublicationCache(response: Response, request: Request, env: unknown): Response {
+function withPublicationCache(
+  response: Response,
+  request: Request,
+  env: unknown,
+): Response {
   if (request.method !== "GET" || response.status !== 200) return response;
   const contentType = response.headers.get("content-type") ?? "";
   if (!contentType.includes("text/html")) return response;
