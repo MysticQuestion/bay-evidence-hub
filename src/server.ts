@@ -36,7 +36,22 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
   });
 }
 
-function withPublicationCache(response: Response, request: Request): Response {
+function getReleaseSha(env: unknown): string | undefined {
+  const runtimeEnv =
+    env && typeof env === "object" ? (env as Record<string, unknown>) : undefined;
+  const processEnv =
+    typeof process !== "undefined" ? process.env : undefined;
+  const candidate = [
+    processEnv?.VERCEL_GIT_COMMIT_SHA,
+    processEnv?.GITHUB_SHA,
+    runtimeEnv?.VERCEL_GIT_COMMIT_SHA,
+    runtimeEnv?.GITHUB_SHA,
+  ].find((value): value is string => typeof value === "string" && /^[a-f0-9]{40}$/i.test(value));
+
+  return candidate?.toLowerCase();
+}
+
+function withPublicationCache(response: Response, request: Request, env: unknown): Response {
   if (request.method !== "GET" || response.status !== 200) return response;
   const contentType = response.headers.get("content-type") ?? "";
   if (!contentType.includes("text/html")) return response;
@@ -44,6 +59,8 @@ function withPublicationCache(response: Response, request: Request): Response {
   const headers = new Headers(response.headers);
   headers.set("cache-control", "public, max-age=60, s-maxage=120, stale-while-revalidate=300");
   headers.set("vary", "Accept-Encoding");
+  const releaseSha = getReleaseSha(env);
+  if (releaseSha) headers.set("x-bay-evidence-release", releaseSha);
   return new Response(response.body, {
     status: response.status,
     statusText: response.statusText,
@@ -66,7 +83,7 @@ export default {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
       const normalized = await normalizeCatastrophicSsrResponse(response);
-      return withPublicationCache(normalized, request);
+      return withPublicationCache(normalized, request, env);
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {
