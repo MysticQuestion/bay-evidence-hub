@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-23T08:30:00-07:00",
+  "generated_through": "2026-10-24T08:17:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -410,6 +410,34 @@
             "target": "DEV-ALAMEDA-2026-10-26-MEASURE-W-SECOND-CAPITAL-RFP-OAKLAND-COORDINATION"
           }
         ]
+      },
+      {
+        "id": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-24",
+        "source_urls": [
+          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+          "https://apps.oaklandca.gov/ContractOpportunities/Opportunity?num=428547",
+          "https://www.oaklandca.gov/files/assets/city/v/1/human-services/documents/unhoused/addendum-01-rfq-for-homelessness-services-2026-2028.pdf"
+        ],
+        "evidence_tier": 1,
+        "headline": "Oakland extends the Homelessness Services 2026–2028 RFQ deadline to October 30",
+        "date": "2026-10-24",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "prior_state": "The City RFQ and Bay Evidence archive record identified October 13, 2026 at 2:00 p.m. Pacific time as the submission deadline.",
+        "new_state": "The current City RFQ page and Oakland procurement record identify October 30, 2026 at 2:00 p.m. Pacific time as the submission deadline; the City page also links Addendum 01.",
+        "what_changed": "The submission window was extended by 17 calendar days, from October 13 to October 30. The procurement remains an open qualification process; the update is not a contract award or funding action.",
+        "operative_stage": "PROCUREMENT_OPEN_DEADLINE_EXTENDED",
+        "why_it_matters": "Analysis: prospective providers have additional time to submit qualifications for the 2026–2028 provider pool. Entry into the pool would establish eligibility for later opportunities as funding becomes available; it would not itself authorize, award, or spend money or demonstrate services or outcomes.",
+        "unresolved": [
+          "The reason and exact terms of the extension stated in Addendum 01",
+          "Number and identity of qualified respondents after evaluation",
+          "Later solicitations, contracts, award amounts, expenditures, service outputs, and outcomes"
+        ],
+        "relationships": []
       }
     ],
     "laws_policies_initiatives": [
@@ -872,6 +900,24 @@
             "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
           }
         ]
+      },
+      {
+        "id": "CLM-OAK-HOMELESSNESS-RFQ-DEADLINE-2026-10-30",
+        "claim": "Oakland's Homelessness Services 2026–2028 RFQ submission deadline is October 30, 2026 at 2:00 p.m. Pacific time, replacing the original October 13 deadline.",
+        "assessment": "The current official City RFQ page and Oakland contract-opportunity record independently display the October 30 deadline, and the City page links Addendum 01. The verified claim is limited to the procurement timetable.",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-24",
+        "source_urls": [
+          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+          "https://apps.oaklandca.gov/ContractOpportunities/Opportunity?num=428547",
+          "https://www.oaklandca.gov/files/assets/city/v/1/human-services/documents/unhoused/addendum-01-rfq-for-homelessness-services-2026-2028.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION"
+          }
+        ]
       }
     ],
     "organizations_agencies": [
@@ -1314,6 +1360,27 @@
             "target": "DATA-ALAMEDA-2026-PIT-INITIAL"
           }
         ]
+      },
+      {
+        "last_verified": "2026-10-24",
+        "source_urls": [
+          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+          "https://apps.oaklandca.gov/ContractOpportunities/Opportunity?num=428547",
+          "https://www.oaklandca.gov/files/assets/city/v/1/human-services/documents/unhoused/addendum-01-rfq-for-homelessness-services-2026-2028.pdf"
+        ],
+        "evidence_tier": 1,
+        "id": "COR-008",
+        "status": "VERIFIED",
+        "prior_value": "October 13, 2026 at 2:00 p.m. Pacific time",
+        "new_value": "October 30, 2026 at 2:00 p.m. Pacific time",
+        "reason": "The official City RFQ page and procurement record now show an extended deadline. Bay Evidence updated the existing archive note and published a correction instead of silently leaving the stale date.",
+        "public_url": "https://bayevidence.com/corrections#COR-008",
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION"
+          }
+        ]
       }
     ]
   },
@@ -1530,6 +1597,39 @@
           "item": "Daily research queue 10-22 (Crossref): two non-Bay-Area studies",
           "label": "UNVERIFIED",
           "decision": "No action; metadata only, outside geography"
+        }
+      ]
+    },
+    {
+      "review_date": "2026-10-24",
+      "window": "2026-10-23T08:30-07:00/2026-10-24T08:17-07:00",
+      "ledger": "newsroom run 2026-10-24",
+      "dispositions": [
+        {
+          "item": "Oakland Homelessness Services 2026–2028 RFQ deadline",
+          "label": "VERIFIED",
+          "decision": "Update existing archive record and publish COR-008: deadline moved from October 13 to October 30 at 2:00 p.m. PT; qualification remains distinct from award or spending.",
+          "record": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION"
+        },
+        {
+          "item": "ABC7 gubernatorial candidates housing and homelessness coverage",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Retain in candidate queue; canonical article URL and primary campaign-policy documents were not resolved, so no publication."
+        },
+        {
+          "item": "Oregon South Coast housing article",
+          "label": "OUTSIDE_GEOGRAPHIC_PRIORITY",
+          "decision": "No action; no material California or Bay Area nexus established."
+        },
+        {
+          "item": "San Francisco rental concessions coverage",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "No publication; secondary market observations did not establish a consequential government, funding, legal, or data change."
+        },
+        {
+          "item": "San Francisco El Niño local-emergency coverage",
+          "label": "PARTIALLY_VERIFIED",
+          "decision": "Hold; no controlling emergency instrument and no concrete homelessness or housing implementation change were verified in this review window."
         }
       ]
     }
