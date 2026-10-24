@@ -4,11 +4,7 @@ import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
 
 type ServerEntry = {
-  fetch: (
-    request: Request,
-    env: unknown,
-    ctx: unknown,
-  ) => Promise<Response> | Response;
+  fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
 };
 
 let serverEntryPromise: Promise<ServerEntry> | undefined;
@@ -22,9 +18,7 @@ async function getServerEntry(): Promise<ServerEntry> {
   return serverEntryPromise;
 }
 
-async function normalizeCatastrophicSsrResponse(
-  response: Response,
-): Promise<Response> {
+async function normalizeCatastrophicSsrResponse(response: Response): Promise<Response> {
   if (response.status < 500) return response;
   const contentType = response.headers.get("content-type") ?? "";
   if (!contentType.includes("application/json")) return response;
@@ -43,38 +37,25 @@ async function normalizeCatastrophicSsrResponse(
 }
 
 function getReleaseSha(env: unknown): string | undefined {
-  const runtimeEnv =
-    env && typeof env === "object"
-      ? (env as Record<string, unknown>)
-      : undefined;
+  const runtimeEnv = env && typeof env === "object" ? (env as Record<string, unknown>) : undefined;
   const processEnv = typeof process !== "undefined" ? process.env : undefined;
   const candidate = [
     processEnv?.VERCEL_GIT_COMMIT_SHA,
     processEnv?.GITHUB_SHA,
     runtimeEnv?.VERCEL_GIT_COMMIT_SHA,
     runtimeEnv?.GITHUB_SHA,
-  ].find(
-    (value): value is string =>
-      typeof value === "string" && /^[a-f0-9]{40}$/i.test(value),
-  );
+  ].find((value): value is string => typeof value === "string" && /^[a-f0-9]{40}$/i.test(value));
 
   return candidate?.toLowerCase();
 }
 
-function withPublicationCache(
-  response: Response,
-  request: Request,
-  env: unknown,
-): Response {
+function withPublicationCache(response: Response, request: Request, env: unknown): Response {
   if (request.method !== "GET" || response.status !== 200) return response;
   const contentType = response.headers.get("content-type") ?? "";
   if (!contentType.includes("text/html")) return response;
 
   const headers = new Headers(response.headers);
-  headers.set(
-    "cache-control",
-    "public, max-age=60, s-maxage=120, stale-while-revalidate=300",
-  );
+  headers.set("cache-control", "public, max-age=60, s-maxage=120, stale-while-revalidate=300");
   headers.set("vary", "Accept-Encoding");
   const releaseSha = getReleaseSha(env);
   if (releaseSha) headers.set("x-bay-evidence-release", releaseSha);
