@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-24T08:17:00-07:00",
+  "generated_through": "2026-10-25T08:08:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1630,6 +1630,38 @@
           "item": "San Francisco El Niño local-emergency coverage",
           "label": "PARTIALLY_VERIFIED",
           "decision": "Hold; no controlling emergency instrument and no concrete homelessness or housing implementation change were verified in this review window."
+        }
+      ]
+    },
+    {
+      "review_date": "2026-10-25",
+      "window": "2026-10-24T08:17-07:00/2026-10-25T08:08-07:00",
+      "ledger": "newsroom run 2026-10-25",
+      "dispositions": [
+        {
+          "item": "San Francisco MEDA Tier 3 watch-list and $22M loan-delay reporting",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold; serious financial-control allegations were reported by the San Francisco Chronicle, but the underlying Controller monitoring record and current loan-committee action were not located in primary sources."
+        },
+        {
+          "item": "Santa Clara County and San Jose advocacy demand on homelessness response",
+          "label": "UNVERIFIED",
+          "decision": "Retain as a lead; the surfaced report referenced an advocacy letter, not an enacted policy, award, expenditure, or independently verified operational change."
+        },
+        {
+          "item": "California Behavioral Health Planning Council Housing and Homelessness Committee 2026-10-22 packet",
+          "label": "VERIFIED (agenda only)",
+          "decision": "No publication; the packet establishes scheduled business and draft historical minutes, not a post-meeting decision or implementation result."
+        },
+        {
+          "item": "Alameda County 2026 PIT detailed report",
+          "label": "UNVERIFIED",
+          "decision": "Hold; the official County PIT page still labels the posted material initial results and says more detailed results will be available later in 2026."
+        },
+        {
+          "item": "Bay Evidence production release provenance",
+          "label": "VERIFIED",
+          "decision": "Merged PRs #233 and #234; canonical domain now returns x-bay-evidence-release equal to exact main SHA 202b02d877be56ba90db1cf208cf83922d013e37 while retaining the newest archive sentinel."
         }
       ]
     }
