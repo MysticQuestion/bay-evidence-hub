@@ -3,6 +3,8 @@ import "./lib/error-capture";
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
 
+declare const __BAY_EVIDENCE_RELEASE_SHA__: string;
+
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
 };
@@ -40,8 +42,11 @@ function getReleaseSha(env: unknown): string | undefined {
   const runtimeEnv = env && typeof env === "object" ? (env as Record<string, unknown>) : undefined;
   const processEnv = typeof process !== "undefined" ? process.env : undefined;
   const candidate = [
+    __BAY_EVIDENCE_RELEASE_SHA__,
+    processEnv?.CF_PAGES_COMMIT_SHA,
     processEnv?.VERCEL_GIT_COMMIT_SHA,
     processEnv?.GITHUB_SHA,
+    runtimeEnv?.CF_PAGES_COMMIT_SHA,
     runtimeEnv?.VERCEL_GIT_COMMIT_SHA,
     runtimeEnv?.GITHUB_SHA,
   ].find((value): value is string => typeof value === "string" && /^[a-f0-9]{40}$/i.test(value));
