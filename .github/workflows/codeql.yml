@@ -6,11 +6,13 @@ on:
     paths:
       - "src/**"
       - "scripts/**"
+      - "vite.config.ts"
       - ".github/workflows/codeql.yml"
   pull_request:
     paths:
       - "src/**"
       - "scripts/**"
+      - "vite.config.ts"
       - ".github/workflows/codeql.yml"
   schedule:
     # Weekly scan on Sunday at 03:00 PT
