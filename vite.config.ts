@@ -6,10 +6,21 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+const releaseSha = [
+  process.env.CF_PAGES_COMMIT_SHA,
+  process.env.VERCEL_GIT_COMMIT_SHA,
+  process.env.GITHUB_SHA,
+].find((value) => typeof value === "string" && /^[a-f0-9]{40}$/i.test(value));
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
+  },
+  vite: {
+    define: {
+      __BAY_EVIDENCE_RELEASE_SHA__: JSON.stringify(releaseSha?.toLowerCase() ?? ""),
+    },
   },
 });
