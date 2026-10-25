@@ -8,6 +8,7 @@ on:
       - "data/**"
       - "scripts/**"
       - "package.json"
+      - "vite.config.ts"
       - ".github/workflows/quality-gate.yml"
   workflow_dispatch:
 
@@ -32,6 +33,7 @@ jobs:
       - name: Check pre-launch formatting
         run: >-
           npx prettier --check
+          vite.config.ts
           src/lib/seo.ts
           'src/routes/sitemap[.]xml.ts'
           src/routes/privacy.tsx
@@ -47,6 +49,7 @@ jobs:
       - name: Lint pre-launch and PIT files
         run: >-
           npx eslint
+          vite.config.ts
           src/lib/seo.ts
           'src/routes/sitemap[.]xml.ts'
           src/routes/privacy.tsx
