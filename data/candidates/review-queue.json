@@ -1,7 +1,45 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-25T16:49:01.468Z",
+  "updatedAt": "2026-10-26T18:51:18.356Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-11bac7e50473214c",
+      "dedupeKey": "doi:10.3390/bs16111988",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Professional Attitudes Linked to Aporophobia Toward Women Experiencing Homelessness: Internal Structure and Content Heterogeneity",
+      "authors": [
+        "Amaia Yurrebaso Macho",
+        "Eva María Picado Valverde",
+        "Raquel Guzmán Ordaz",
+        "Esther García Valverde"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/bs16111988",
+      "canonicalUrl": "https://doi.org/10.3390/bs16111988",
+      "publicationDate": "2026-10-23",
+      "retrievalDate": "2026-10-26T18:51:18.356Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-d7c7a7c8173edb70",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMigwFBVV95cUxQQmRsNjBNYlp2U3pTT3pkcWRxT0dSMkxRamJ0MXBhdElSOF9tWXRYUTNER291ZlJ4TEk4c0Q0dG16cEF6NTdxaG1hSTlCYndmQTRxTENFRDF5eHBrT3BRZnJnNGZoRGNoU2VMaTJXcG1wWmVSOEowV0lMX285UUptaW5MQQ?oc=5",
