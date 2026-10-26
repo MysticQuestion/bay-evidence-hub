@@ -13,7 +13,7 @@ const pageMeta: Record<string, [string, string]> = {
   projects: ["CTI Projects", "The Citizens Transparency Institute institutional register and public-interest project architecture."],
   "records-request": ["Public Records Request Workbench", "Build, track, review, and escalate a California CPRA or federal FOIA request."],
   osint: ["Open-Source Verification Method", "A lawful, reproducible OSINT workflow for testing public claims and preserving evidence."],
-  "your-data": ["Citizen Data Audit", "Find and dispute credit, tenant, employment, banking, identity, and background-report files held about you."],
+  "your-data": ["Citizen Data Audit Guide", "Find and dispute credit, tenant, employment, banking, identity, and background-report files held about you."],
   resources: ["CTI Resource Library", "Search verified government, records, OSINT, courts, money, company, credit, and background-report resources."],
   safety: ["Research Safety, Privacy & Ethics", "Lawful access, data minimization, source protection, secure handling, publication review, and corrections."],
   "institution-check": ["Verify an Institution", "Trace legal identity, public money, contracts, property, influence, litigation, audits, and responsible officials."],
