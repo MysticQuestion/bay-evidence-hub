@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
   {
+    id: "NA-2026-10-26-OAK-PROP1-HOUSING-BOND",
+    publishedAt: "2026-10-26",
+    title: "Oakland Council formally backs Prop 1, the $11.25B state housing bond on the Nov. 3 ballot, and opposes Prop 43",
+    publisher: "City of Oakland · City Council (Legistar 27-0142, Res. 91360 C.M.S.; 27-0143, Res. 91361 C.M.S.) · Legislative Analyst's Office",
+    geography: "Oakland · California",
+    county: "Alameda",
+    topic: "State housing bond · Ballot measures · Affordable housing finance · Local revenue",
+    articleType: "analysis",
+    sourceUrl: "https://oakland.legistar1.com/oakland/meetings/2026/10/9597_M___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_and_the_City_Council_26-10-20_Meeting_Minutes.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED (adopted position; measure not yet decided) · Tier 1 · Reviewed October 26. On October 20 the City Council adopted, on its consent calendar, a resolution supporting Proposition 1 on the November 3, 2026 statewide ballot (file 27-0142, Resolution 91360 C.M.S.) and a resolution opposing Proposition 43 (27-0143, Resolution 91361 C.M.S.). The draft minutes record the consent calendar passing 6-0, with Gallo and Jenkins excused. Per the Legislative Analyst's Office, Prop 1 (SB 417, the Veterans and Affordable Housing Bond Act of 2026) would let the state sell $11.25 billion in general obligation bonds: $10 billion for state housing programs repaid from the General Fund (about $7.2B for affordable multifamily rental housing, including some supportive housing; $1.1B homeownership; $500M infrastructure; $450M farmworker housing; $350M UC/CSU student housing; $200M tribal housing; $200M local pilots) and $1.25 billion for CalVet home loans repaid by veterans. The LAO estimates repayment at $500-600 million a year for about 25 years and says the funds could subsidize up to 40,000 multifamily rental units. Prop 43, per the LAO, would require a two-thirds vote, starting January 1, 2027, for new, increased or extended local special taxes proposed by voters (which recent court decisions have allowed to pass by majority). The Mayor's staff report argues that Oakland's approved affordable-housing pipeline is waiting on state gap financing; that and its Oakland production and homelessness figures are the City's claims, not independently verified here. Its program-by-program list also sums to $10.15 billion for the $10 billion portion, so this note uses the LAO's categories. A council resolution is a policy position: it commits no City funds. If voters approve Prop 1, the state would still have to sell bonds and allocate or award the proceeds before money reaches projects.",
+  },
+  {
     id: "NA-2026-10-23-ALAMEDA-MEASURE-W-OAKLAND",
     publishedAt: "2026-10-23",
     title: "County lines up $7.6M for two Oakland homeless-housing projects and proposes $6M to pair with Oakland's next Measure U round",

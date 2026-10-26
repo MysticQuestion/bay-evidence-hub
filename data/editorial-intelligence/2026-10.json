@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-25T08:08:00-07:00",
+  "generated_through": "2026-10-26T08:30:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -438,6 +438,51 @@
           "Later solicitations, contracts, award amounts, expenditures, service outputs, and outcomes"
         ],
         "relationships": []
+      },
+      {
+        "id": "DEV-OAK-2026-10-20-PROP1-SUPPORT-PROP43-OPPOSITION",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-26",
+        "source_urls": [
+          "https://webapi.legistar.com/v1/oakland/matters/37644",
+          "https://oakland.legistar1.com/oakland/attachments/c3c948a2-64b4-40ad-a769-a72b43782719.pdf",
+          "https://oakland.legistar1.com/oakland/attachments/c5ad2c76-9aab-48b7-873a-e30f31516bb6.pdf",
+          "https://oakland.legistar1.com/oakland/meetings/2026/10/9597_M___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_and_the_City_Council_26-10-20_Meeting_Minutes.pdf",
+          "https://webapi.legistar.com/v1/oakland/matters/37645",
+          "https://www.lao.ca.gov/ballot/2026/prop1-110326.pdf",
+          "https://lao.ca.gov/BallotAnalysis/Proposition?number=43&year=2026"
+        ],
+        "evidence_tier": 1,
+        "headline": "Oakland City Council adopts resolutions supporting Proposition 1 ($11.25B state housing bond) and opposing Proposition 43 (two-thirds vote for voter-proposed local special taxes)",
+        "date": "2026-10-20",
+        "geography": [
+          "Oakland",
+          "Alameda County",
+          "California"
+        ],
+        "what_changed": "On October 20, 2026 the Council adopted 27-0142 (Resolution 91360 C.M.S.) supporting Proposition 1 and 27-0143 (Resolution 91361 C.M.S.) opposing Proposition 43, both on the consent calendar. Legistar records both as Adopted/Pass on October 20; the DRAFT minutes record the consent calendar vote as 6 ayes (Brown, Fife, Houston, Ramachandran, Unger, Wang) with Gallo and Jenkins excused. 27-0142 was scheduled through Rules & Legislation on October 8. Prior state: no adopted City position on either measure in this register.",
+        "operative_stage": "ADOPTED_POLICY_POSITION",
+        "why_it_matters": "Analysis: the resolutions record the City's position eight days before the statewide vote; they commit no City funds and change no City program. The Mayor's report frames Prop 1 as gap financing for Oakland's approved affordable-housing pipeline. That is the City's argument, not an established funding outcome.",
+        "unresolved": [
+          "Final (non-draft) minutes",
+          "November 3 statewide results for Propositions 1 and 43",
+          "If Prop 1 passes: state bond sales, program NOFAs and any Oakland awards",
+          "Mayor's report production and homelessness figures (not independently verified)"
+        ],
+        "relationships": [
+          {
+            "type": "responds_to",
+            "target": "POL-CA-2026-PROP1-HOUSING-BOND"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-OAKLAND-CITY-COUNCIL"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-20-MEASURE-U-AFFORDABLE-HOUSING-ALLOCATION"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -560,6 +605,40 @@
           {
             "type": "associated_with",
             "target": "JRN-JOYCE-CHU"
+          }
+        ]
+      },
+      {
+        "id": "POL-CA-2026-PROP1-HOUSING-BOND",
+        "name": "Proposition 1 (Nov. 3, 2026) — Veterans and Affordable Housing Bond Act of 2026 (SB 417)",
+        "authority": "Legislatively referred bond act (SB 417) on the November 3, 2026 statewide ballot; requires majority voter approval.",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "date_basis": "Election November 3, 2026; LAO analysis in the official voter guide.",
+        "prior_state": "Per the LAO, the last statewide general obligation bond for affordable housing was 2024's Proposition 1 ($2 billion for housing for veterans and others with behavioral health conditions facing homelessness), and the last veterans home-loan bond was 2018 ($1 billion).",
+        "what_changed": "Proposition 1 would authorize $11.25 billion in state general obligation bonds: $10 billion for housing programs repaid by the General Fund and $1.25 billion for CalVet home loans repaid by participating veterans. LAO categories for the $10 billion: about $7.2 billion affordable multifamily rental (some for supportive housing), $1.1 billion homeownership, $500 million infrastructure, $450 million farmworker housing, $350 million UC/CSU student housing, $200 million tribal housing, $200 million local pilot programs.",
+        "implementation_status": "ON_BALLOT_NOT_DECIDED",
+        "funding_boundary": "Authorization only if approved by voters. LAO: General Fund repayment about $500-600 million a year for about 25 years; funds 'would be allocated over a number of years' and could subsidize up to 40,000 multifamily rental units, about 2,500 farmworker units and 1,200 student beds, and help up to 40,000 households (about 2,100 veterans) with homeownership. No bonds are sold, appropriated, awarded or spent by the vote itself.",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: the bond would replenish the state gap-financing programs that Bay Area affordable and supportive housing typically relies on. The LAO estimates are capacity estimates ('up to'), not projected outcomes.",
+        "unresolved": [
+          "November 3 result",
+          "Timing and size of first bond sales",
+          "Program guidelines and NOFAs",
+          "Bay Area and Oakland awards"
+        ],
+        "last_verified": "2026-10-26",
+        "source_urls": [
+          "https://www.lao.ca.gov/ballot/2026/prop1-110326.pdf",
+          "https://lao.ca.gov/BallotAnalysis/Proposition?number=1&year=2026"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-20-PROP1-SUPPORT-PROP43-OPPOSITION"
           }
         ]
       }
@@ -918,6 +997,27 @@
             "target": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION"
           }
         ]
+      },
+      {
+        "id": "CLM-OAK-PROP1-REPORT-ALLOCATION-SUM",
+        "claim": "The Oakland Mayor's staff report for 27-0142 lists Prop 1 allocations (e.g., $5.1B Multifamily Housing Program, $1.15B Housing Rehabilitation Loan Fund for supportive housing, $750M Portfolio Reinvestment, $150M youth housing) as the uses of the bond.",
+        "assessment": "PARTIALLY_VERIFIED. Excluding the separately listed $1.25B veterans loans, the report's twelve program lines sum to $10.15B against the $10B General Fund portion, so the list cannot be used as published. Bay Evidence uses the LAO's category totals, which sum to $10B. The SB 417 program-level text has not been reviewed. The report's Oakland production figures (e.g., 17,000 homes since 2018) and its claim that homelessness fell 20% in two years are City assertions and have not been independently verified.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-10-26",
+        "source_urls": [
+          "https://oakland.legistar1.com/oakland/attachments/c5ad2c76-9aab-48b7-873a-e30f31516bb6.pdf",
+          "https://www.lao.ca.gov/ballot/2026/prop1-110326.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-CA-2026-PROP1-HOUSING-BOND"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-20-PROP1-SUPPORT-PROP43-OPPOSITION"
+          }
+        ]
       }
     ],
     "organizations_agencies": [
@@ -1059,6 +1159,26 @@
           {
             "type": "associated_with",
             "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
+          }
+        ]
+      },
+      {
+        "id": "ORG-OAKLAND-CITY-COUNCIL",
+        "name": "Oakland City Council",
+        "type": "City legislative body",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-26",
+        "source_urls": [
+          "https://oakland.legistar.com/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-20-PROP1-SUPPORT-PROP43-OPPOSITION"
           }
         ]
       }
@@ -1662,6 +1782,59 @@
           "item": "Bay Evidence production release provenance",
           "label": "VERIFIED",
           "decision": "Merged PRs #233 and #234; canonical domain now returns x-bay-evidence-release equal to exact main SHA 202b02d877be56ba90db1cf208cf83922d013e37 while retaining the newest archive sentinel."
+        }
+      ]
+    },
+    {
+      "review_date": "2026-10-26",
+      "window": "2026-10-25T08:08-07:00/2026-10-26T08:30-07:00",
+      "ledger": "newsroom run 2026-10-26",
+      "dispositions": [
+        {
+          "item": "Oakland Council 10-20 consent items 27-0142 (support Prop 1) and 27-0143 (oppose Prop 43)",
+          "label": "VERIFIED",
+          "decision": "Publish as an adopted policy position with LAO measure facts; Mayor's report figures attributed, allocation list not used (sums to $10.15B)",
+          "record": "DEV-OAK-2026-10-20-PROP1-SUPPORT-PROP43-OPPOSITION"
+        },
+        {
+          "item": "Oakland Council 10-20 item 27-0126: renewal of the local emergency on homelessness (Res. 91356 C.M.S.)",
+          "label": "VERIFIED",
+          "decision": "No publication; routine renewal of the 2019 declaration (Res. 87538), which the Council renews at each regular meeting; no new powers, funds or terms"
+        },
+        {
+          "item": "Oakland Council 10-20 item 27-0037: S-8 / SB 79 transit-zone ordinance amendments",
+          "label": "VERIFIED",
+          "decision": "No publication; continued to November 10 per draft minutes; watch"
+        },
+        {
+          "item": "Oakland committees 10-27 to 11-05 (Legistar API, re-scan)",
+          "label": "VERIFIED",
+          "decision": "No change since 10-23: 27-0135 GO bond ordinance still on 10-27 Special Finance & Management agenda (already covered as scheduled); no new housing items"
+        },
+        {
+          "item": "Alameda Health Committee 10-26, BOS 10-27, Social Services 10-26 and Unincorporated Services 10-28 agendas (Granicus)",
+          "label": "VERIFIED",
+          "decision": "No change: re-fetched agendas are textually identical to the 10-23 versions; outcomes not yet available (Health Committee meets 9:30 AM today)"
+        },
+        {
+          "item": "Alameda BOS 10-20 nine H&H positions",
+          "label": "PARTIALLY_VERIFIED",
+          "decision": "Hold; Granicus still shows no minutes for the 10-20 meeting (clip 10519)"
+        },
+        {
+          "item": "Alameda County 2026 PIT detailed report",
+          "label": "UNVERIFIED",
+          "decision": "Hold; official page still shows initial results only"
+        },
+        {
+          "item": "San Jose Arena Hotel (26-1035) 10-6 Council action",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold; Legistar shows the item on the 10-6 agenda with no recorded action and minutes in draft. A unanimous approval is reported only by AI-generated meeting summaries (OpenPublica, ZoneWire), which are leads. Next: City minutes or resolution number"
+        },
+        {
+          "item": "NBC Bay Area: federal grant cuts threaten South Bay clinic housing program (40 patients)",
+          "label": "UNVERIFIED",
+          "decision": "Lead only; not read in full; grant instrument not identified"
         }
       ]
     }
