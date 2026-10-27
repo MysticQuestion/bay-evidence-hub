@@ -12,7 +12,6 @@ export const Route = createFileRoute("/week-in-evidence")({
           "Bay Evidence's final, source-linked September 2026 Monthly Evidence Digest.",
       },
     ],
-    links: [{ rel: "canonical", href: "/week-in-evidence" }],
   }),
   component: MonthlyEvidenceDigestPage,
 });

@@ -14,7 +14,6 @@ export const Route = createFileRoute("/privacy")({
           "Bay Evidence privacy practices for site visitors, hosting and security logs, operational analytics, community submissions, and sensitive information.",
       },
     ],
-    links: [{ rel: "canonical", href: "/privacy" }],
   }),
   component: PrivacyPage,
 });

@@ -12,7 +12,6 @@ export const Route = createFileRoute("/questions")({
           "Four durable Bay Evidence research questions connecting homelessness counts, public spending, pathways into homelessness, and what happens after people enter public systems.",
       },
     ],
-    links: [{ rel: "canonical", href: "/questions" }],
   }),
   component: QuestionsPage,
 });

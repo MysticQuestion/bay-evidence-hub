@@ -17,7 +17,6 @@ export const Route = createFileRoute("/library")({
           "Search verified research, public records, audits, datasets, journalism, and documentary evidence used by Bay Evidence, with initial coverage centered on Alameda, San Francisco, and Contra Costa.",
       },
     ],
-    links: [{ rel: "canonical", href: "/library" }],
   }),
   component: LibraryPage,
 });

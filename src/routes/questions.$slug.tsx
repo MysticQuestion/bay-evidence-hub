@@ -16,7 +16,6 @@ export const Route = createFileRoute("/questions/$slug")({
             : "Bay Evidence research question.",
         },
       ],
-      links: [{ rel: "canonical", href: `/questions/${params.slug}` }],
     };
   },
   component: ResearchQuestionPage,

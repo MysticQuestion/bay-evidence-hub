@@ -12,7 +12,6 @@ export const Route = createFileRoute("/data")({
           "Counts, indicators, comparisons, source exploration, downloads, and data-quality guidance for Bay Evidence core coverage in Alameda, San Francisco, and Contra Costa.",
       },
     ],
-    links: [{ rel: "canonical", href: "/data" }],
   }),
   component: DataPage,
 });

@@ -15,6 +15,7 @@ import stonePaperCss from "../stone-paper.css?url";
 import ctiNoirCss from "../cti-noir.css?url";
 import trustHardeningCss from "../trust-hardening.css?url";
 import { SiteHeader, SiteFooter } from "../components/site-chrome";
+import { SITE_URL } from "@/lib/seo";
 
 const PUBLICATION_SCHEMA = {
   "@context": "https://schema.org",
@@ -218,11 +219,31 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   errorComponent: ErrorComponent,
 });
 
+/**
+ * One absolute canonical per page, derived from the current path and always on
+ * bayevidence.com. Routes must not declare their own rel="canonical": nested
+ * route heads are concatenated, so a parent's canonical would shadow its
+ * children (see scripts/check-canonical.mjs).
+ */
+function canonicalUrlFor(pathname: string): string {
+  const clean = pathname.split(/[?#]/)[0].replace(/\/{2,}/g, "/");
+  const trimmed = clean.length > 1 ? clean.replace(/\/+$/, "") : "/";
+  return `${SITE_URL}${trimmed === "/" ? "/" : trimmed}`;
+}
+
+function CanonicalLink() {
+  const pathname = useRouterState({
+    select: (state) => state.location.pathname,
+  });
+  return <link rel="canonical" href={canonicalUrlFor(pathname)} />;
+}
+
 function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en" data-theme="dark">
       <head>
         <HeadContent />
+        <CanonicalLink />
       </head>
       <body>
         <a

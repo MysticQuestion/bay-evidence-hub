@@ -12,7 +12,6 @@ export const Route = createFileRoute("/people")({
           "A source-linked directory of journalists whose public work contributes substantive reporting on homelessness and housing insecurity.",
       },
     ],
-    links: [{ rel: "canonical", href: "/people" }],
   }),
   component: JournalistDirectoryPage,
 });

@@ -12,7 +12,6 @@ export const Route = createFileRoute("/changes")({
       },
     ],
     links: [
-      { rel: "canonical", href: "/changes" },
       { rel: "alternate", type: "application/rss+xml", title: "Bay Evidence Changes", href: "/changes.xml" },
     ],
   }),

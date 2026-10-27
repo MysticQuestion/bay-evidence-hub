@@ -87,3 +87,6 @@ if (failures.length) {
   process.exit(1);
 }
 console.log("Asset integrity: PASS");
+
+// Canonical-URL guard (added 2026-10-22); runs in the same Asset integrity job.
+await import("./check-canonical.mjs");

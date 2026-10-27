@@ -12,7 +12,6 @@ export const Route = createFileRoute("/terms")({
           "Publication terms for Bay Evidence research, public records, data, external links, corrections, emergency information, and reuse.",
       },
     ],
-    links: [{ rel: "canonical", href: "/terms" }],
   }),
   component: TermsPage,
 });

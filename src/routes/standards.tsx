@@ -11,7 +11,6 @@ export const Route = createFileRoute("/standards")({
           "Bay Evidence standards for original reporting, analysis, research, curated sources, corrections, funding independence, conflicts, sourcing, and AI-assisted work.",
       },
     ],
-    links: [{ rel: "canonical", href: "/standards" }],
   }),
   component: StandardsPage,
 });

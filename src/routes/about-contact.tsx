@@ -23,7 +23,6 @@ export const Route = createFileRoute("/about-contact")({
           "About Bay Evidence, its editorial decision-making, initial three-county coverage, Citizens Transparency Institute, funding disclosures, corrections standards, and editorial contact.",
       },
     ],
-    links: [{ rel: "canonical", href: "/about-contact" }],
   }),
   component: AboutContactPage,
 });

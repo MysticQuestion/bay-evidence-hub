@@ -27,7 +27,6 @@ export const Route = createFileRoute("/reports/2026-pit-demographic-divergence")
       { property: "og:type", content: "article" },
       { property: "og:url", content: REPORT_URL },
     ],
-    links: [{ rel: "canonical", href: REPORT_URL }],
   }),
   component: ReportPage,
 });
