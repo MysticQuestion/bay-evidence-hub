@@ -490,7 +490,7 @@
         "last_verified": "2026-10-27",
         "source_urls": [
           "https://www.fremont.gov/Home/Components/News/News/1944/1067",
-          "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB113",
+          "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB113",
           "https://www.nbcbayarea.com/news/local/fremont-3-million-transitional-shelter-program/4164907/",
           "https://www.fremont.gov/Home/Components/News/News/1946/1067"
         ],
@@ -501,7 +501,7 @@
           "Fremont",
           "Alameda County"
         ],
-        "what_changed": "City release posted October 23, 2026 (2:32 PM): $3M in state funding 'recently awarded' to expand Winter Relief into a year-long transitional shelter program; expanded program to begin operating in December; outreach and relocation assistance at the Washington Boulevard underpass at Osgood Road (Irvington) through end of January; full site closure anticipated late January with fencing and monitoring; other large encampments to follow through 2027. SB 113 (Budget Act of 2026 amendments) contains $2,000,000 (HCD Item 2240-107-0001) and $1,000,000 (DSS Item 5180-151-0001) for the City of Fremont 'to transition to a year-round emergency shelter program', which together match the City's $3M. Prior state: this register recorded only the $2M HCD item (FUND-CA-SB113-FREMONT-SHELTER, 2026-09).",
+        "what_changed": "City release posted October 23, 2026 (2:32 PM): $3M in state funding 'recently awarded' to expand Winter Relief into a year-long transitional shelter program; expanded program to begin operating in December; outreach and relocation assistance at the Washington Boulevard underpass at Osgood Road (Irvington) through end of January; full site closure anticipated late January with fencing and monitoring; other large encampments to follow through 2027. AB 113 (Budget Act of 2026 amendments) contains $2,000,000 (HCD Item 2240-107-0001) and $1,000,000 (DSS Item 5180-151-0001) for the City of Fremont 'to transition to a year-round emergency shelter program', which together match the City's $3M. Prior state: this register recorded only the $2M HCD item (FUND-CA-SB113-FREMONT-SHELTER, 2026-09).",
         "operative_stage": "APPROPRIATED_STATE_FUNDS_CITY_ANNOUNCED_PROGRAM_PLAN",
         "why_it_matters": "Fremont is converting a seasonal program into year-round shelter and tying it to an encampment closure date. Reporting should track whether shelter capacity is in place before the closure, how many people accept placement, and what happens to people who do not.",
         "unresolved": [
@@ -828,13 +828,13 @@
         "status": "VERIFIED",
         "last_verified": "2026-10-27",
         "source_urls": [
-          "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB113"
+          "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB113"
         ],
         "evidence_tier": 1,
         "amount": 1000000,
         "currency": "USD",
         "monetary_stage": "APPROPRIATED_RECEIPT_AND_SPENDING_NOT_VERIFIED",
-        "outcome_boundary": "SB 113 amends Item 5180-151-0001 (State Department of Social Services, local assistance) to make $1,000,000 available to the City of Fremont to transition to a year-round emergency shelter program. Together with the $2,000,000 HCD item (FUND-CA-SB113-FREMONT-SHELTER) this matches the City's $3M figure. Appropriation only; no executed agreement, disbursement or expenditure verified.",
+        "outcome_boundary": "AB 113 amends Item 5180-151-0001 (State Department of Social Services, local assistance) to make $1,000,000 available to the City of Fremont to transition to a year-round emergency shelter program. Together with the $2,000,000 HCD item (FUND-CA-SB113-FREMONT-SHELTER) this matches the City's $3M figure. Appropriation only; no executed agreement, disbursement or expenditure verified.",
         "relationships": [
           {
             "type": "associated_with",
@@ -1789,6 +1789,34 @@
             "target": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION"
           }
         ]
+      },
+      {
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-legislative-update-9-18-26/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB113"
+        ],
+        "evidence_tier": 1,
+        "id": "COR-009",
+        "status": "VERIFIED",
+        "prior_value": "SB 113 identified as the enacted 2026 Budget Act amendment supporting the Bay Area pass-through appropriations recorded in September 2026.",
+        "new_value": "AB 113 (Chapter 248, Statutes of 2026) is the enacted Budget Act of 2026 amendment. The dollar amounts and item-level directions were not changed by this correction.",
+        "reason": "A fresh enactment check found the Governor's September 18 signing notice and chapter history identify AB 113, not SB 113. Source URLs and narrative labels were corrected. Existing stable IDs that contain 'SB113' are retained to avoid breaking published relationships; those ID strings no longer assert the legal citation.",
+        "public_url": "https://bayevidence.com/corrections#COR-009",
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER-DSS"
+          }
+        ]
       }
     ]
   },
@@ -2132,9 +2160,15 @@
       "ledger": "newsroom run 2026-10-27 (07:22 PT section)",
       "dispositions": [
         {
+          "item": "Budget Act legal-instrument identifier in the September pass-through ledger and today's Fremont brief",
+          "label": "VERIFIED",
+          "decision": "Correction published: AB 113 (Chapter 248, Statutes of 2026) is the enacted measure; replaced SB 113 narrative labels and source URLs while retaining stable IDs to preserve links. Amounts and item directions unchanged.",
+          "record": "COR-009"
+        },
+        {
           "item": "Fremont $3M state funding to make Winter Relief year-round; Washington Blvd/Osgood underpass closure planned late January (City release 10-23, NBC Bay Area 10-26)",
           "label": "VERIFIED",
-          "decision": "Publish as news brief: appropriation verified in SB 113 ($2M HCD Item 2240-107-0001 + $1M DSS Item 5180-151-0001); City program plan and closure timeline attributed as DOCUMENTED_CLAIM; receipt/spending not verified. Ledger gap fixed: 2026-09 record carried only the $2M HCD item",
+          "decision": "Publish as news brief: appropriation verified in AB 113 ($2M HCD Item 2240-107-0001 + $1M DSS Item 5180-151-0001); City program plan and closure timeline attributed as DOCUMENTED_CLAIM; receipt/spending not verified. Ledger gap fixed: 2026-09 record carried only the $2M HCD item",
           "record": "DEV-FREMONT-2026-10-23-WINTER-RELIEF-YEAR-ROUND"
         },
         {
