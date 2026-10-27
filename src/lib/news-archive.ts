@@ -30,7 +30,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     id: "NA-2026-10-27-FREMONT-WINTER-RELIEF-YEAR-ROUND",
     publishedAt: "2026-10-27",
     title: "Fremont to run Winter Relief year-round with $3M in state budget money, starting with the Washington Boulevard underpass encampment",
-    publisher: "City of Fremont (Oct. 23 release) · California Budget Act of 2026 amendments (SB 113) · NBC Bay Area",
+    publisher: "City of Fremont (Oct. 23 release) · California Budget Act of 2026 amendments (AB 113) · NBC Bay Area",
     geography: "Fremont · Alameda County",
     county: "Alameda",
     topic: "Interim shelter · Encampment response · State budget allocations",
@@ -38,7 +38,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     sourceUrl: "https://www.fremont.gov/Home/Components/News/News/1944/1067",
     intakeSource: "Manual editorial review",
     editorNote:
-      "VERIFIED (state appropriation; the City's account of its plan is a DOCUMENTED CLAIM) · Tier 1 · Reviewed October 27. In a release posted October 23 and reported by NBC Bay Area on October 26, the City of Fremont said it received $3 million in one-time state funding to turn its Winter Relief program into a year-round transitional shelter program. The state budget backs up the total. SB 113, which amends the Budget Act of 2026, includes two Fremont line items 'to transition to a year-round emergency shelter program': $2,000,000 under the Department of Housing and Community Development (Item 2240-107-0001) and $1,000,000 under the Department of Social Services (Item 5180-151-0001). The City says the expanded program begins operating in December and will first be offered to people living at the Washington Boulevard underpass at Osgood Road in Irvington. It cites the site's growing population, fires, safety concerns, calls for service and property damage. The City says outreach and relocation help will continue through the end of January, followed by a full closure of the underpass in late January, with fencing and monitoring; collected belongings can be reclaimed by contacting the City. It plans to move people from other large encampments into the program as rooms open during 2027. The release gives no bed or room count, operator, per-night cost or end date for the money. Those details, any executed state grant agreement, and the City's actual receipt or spending of the funds have not been verified. A budget appropriation is not proof of disbursement. The City also says it will seek Alameda County Measure W money to sustain these shelters; that is an aim, not a commitment. Separately, Fremont's draft Permanent Local Housing Allocation plan proposes putting all of an estimated $2,812,819 in Cycle 2 funds over five years into homeless services (Housing Navigation Center operations, supportive services, rental assistance). Public comment is open through November 19, and the Council is scheduled to review the plan December 8.",
+      "VERIFIED (state appropriation; the City's account of its plan is a DOCUMENTED CLAIM) · Tier 1 · Reviewed October 27. In a release posted October 23 and reported by NBC Bay Area on October 26, the City of Fremont said it received $3 million in one-time state funding to turn its Winter Relief program into a year-round transitional shelter program. The state budget backs up the total. AB 113, which amends the Budget Act of 2026, includes two Fremont line items 'to transition to a year-round emergency shelter program': $2,000,000 under the Department of Housing and Community Development (Item 2240-107-0001) and $1,000,000 under the Department of Social Services (Item 5180-151-0001). The City says the expanded program begins operating in December and will first be offered to people living at the Washington Boulevard underpass at Osgood Road in Irvington. It cites the site's growing population, fires, safety concerns, calls for service and property damage. The City says outreach and relocation help will continue through the end of January, followed by a full closure of the underpass in late January, with fencing and monitoring; collected belongings can be reclaimed by contacting the City. It plans to move people from other large encampments into the program as rooms open during 2027. The release gives no bed or room count, operator, per-night cost or end date for the money. Those details, any executed state grant agreement, and the City's actual receipt or spending of the funds have not been verified. A budget appropriation is not proof of disbursement. The City also says it will seek Alameda County Measure W money to sustain these shelters; that is an aim, not a commitment. Separately, Fremont's draft Permanent Local Housing Allocation plan proposes putting all of an estimated $2,812,819 in Cycle 2 funds over five years into homeless services (Housing Navigation Center operations, supportive services, rental assistance). Public comment is open through November 19, and the Council is scheduled to review the plan December 8.",
   },
   {
     id: "NA-2026-10-27-BAYAREA-INTERIM-HOUSING-TERNER",
@@ -472,13 +472,13 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-09-23-064",
     publishedAt: "2026-09-23",
-    title: "SB 113: Bay Area housing and homelessness pass-through appropriations",
+    title: "AB 113: Bay Area housing and homelessness pass-through appropriations",
     publisher: "California Legislative Information",
     geography: "San Francisco Bay Area",
     county: "Regional",
     topic: "State budget · Appropriations · Affordable housing · Shelter · Homelessness services",
     articleType: "analysis",
-    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB113",
     intakeSource: "Manual editorial review",
     editorNote:
       "Primary enacted budget text. Bay Evidence identified $27.34 million across 13 Bay Area allocations in amended item 2240-107-0001. This is appropriation and pass-through direction—not proof of recipient receipt, a grant or contract, encumbrance, expenditure, completed capacity, service delivery, placement, displacement prevention, retention, or other outcomes.",
