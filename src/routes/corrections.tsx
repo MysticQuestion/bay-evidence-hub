@@ -17,6 +17,17 @@ export const Route = createFileRoute("/corrections")({
 
 const CORRECTIONS = [
   {
+    id: "COR-009",
+    date: "2026-10-27",
+    subject: "California 2026 Budget Act amendment identifier",
+    sourceUrl:
+      "https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-legislative-update-9-18-26/",
+    correction:
+      "The September Bay Area pass-through ledger and the October 27 Fremont brief now identify AB 113 (Chapter 248, Statutes of 2026), not SB 113, as the enacted Budget Act of 2026 amendment.",
+    note:
+      "The measure identifier and source links were corrected. The reviewed appropriation amounts and item-level directions did not change. Existing stable record IDs containing “SB113” remain in place to preserve published relationships; those opaque IDs no longer assert the legal citation.",
+  },
+  {
     id: "COR-008",
     date: "2026-10-24",
     subject: "Oakland Homelessness Services 2026–2028 RFQ deadline",
