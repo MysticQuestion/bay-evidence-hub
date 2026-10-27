@@ -1,7 +1,171 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-26T18:51:18.356Z",
+  "updatedAt": "2026-10-27T18:15:56.741Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-f413d0d1a9e677b7",
+      "dedupeKey": "doi:10.21203/rs.3.rs-10934286/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Structural Displacement and Urban Homelessness in Lagos Metropolis, Nigeria",
+      "authors": [
+        "Halim Yusuf Agava",
+        "Agava Rafiu Suleiman",
+        "Rasheed Kolawole Alimi"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-10934286/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-10934286/v1",
+      "publicationDate": "2026-10-27",
+      "retrievalDate": "2026-10-27T18:15:56.741Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "displacement",
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f9d9814fa6049039",
+      "dedupeKey": "doi:10.3390/socsci15110736",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Young University Students Experiences of Homelessness and Housing Insecurity: Insights from an Australian Pilot Study",
+      "authors": [
+        "Taylor Purcell",
+        "Danielle Davidson"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/socsci15110736",
+      "canonicalUrl": "https://doi.org/10.3390/socsci15110736",
+      "publicationDate": "2026-10-26",
+      "retrievalDate": "2026-10-27T18:15:56.741Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-36a256da66d315ba",
+      "dedupeKey": "doi:10.52519/aceqi.26.2.2.a8",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Implementation of a Low-Cost Tobacco-Free Intervention in a Permanent Supportive Housing Program to Address Cancer Disparities Among People Who Have Experienced Homelessness",
+      "authors": [
+        "Ammar Siddiqi",
+        "Phoebe Wong",
+        "Cathy Crouch",
+        "Lorraine Reitzel"
+      ],
+      "publisher": "UT MD Anderson Cancer Center Research Medical Library",
+      "doi": "10.52519/aceqi.26.2.2.a8",
+      "canonicalUrl": "https://doi.org/10.52519/aceqi.26.2.2.a8",
+      "publicationDate": "2026-10-27",
+      "retrievalDate": "2026-10-27T18:15:56.741Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-bd206db13df11816",
+      "dedupeKey": "doi:10.33803/ywwh53",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Affordable Housing Driving Sustainable Tourism Through Homestays and Short-Term Rentals in Kenya",
+      "authors": [
+        "Peter Ogalo Ogweyo",
+        "Peninah Wanjiku Chege"
+      ],
+      "publisher": "Dedan Kimathi University of Technology",
+      "doi": "10.33803/ywwh53",
+      "canonicalUrl": "https://doi.org/10.33803/ywwh53",
+      "publicationDate": "2026-10-27",
+      "retrievalDate": "2026-10-27T18:15:56.741Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-11bac7e50473214c",
       "dedupeKey": "doi:10.3390/bs16111988",
