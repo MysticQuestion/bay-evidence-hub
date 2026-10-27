@@ -27,6 +27,48 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
   {
+    id: "NA-2026-10-27-FREMONT-WINTER-RELIEF-YEAR-ROUND",
+    publishedAt: "2026-10-27",
+    title: "Fremont to run Winter Relief year-round with $3M in state budget money, starting with the Washington Boulevard underpass encampment",
+    publisher: "City of Fremont (Oct. 23 release) · California Budget Act of 2026 amendments (AB 113) · NBC Bay Area",
+    geography: "Fremont · Alameda County",
+    county: "Alameda",
+    topic: "Interim shelter · Encampment response · State budget allocations",
+    articleType: "reporting",
+    sourceUrl: "https://www.fremont.gov/Home/Components/News/News/1944/1067",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED (state appropriation; the City's account of its plan is a DOCUMENTED CLAIM) · Tier 1 · Reviewed October 27. In a release posted October 23 and reported by NBC Bay Area on October 26, the City of Fremont said it received $3 million in one-time state funding to turn its Winter Relief program into a year-round transitional shelter program. The state budget backs up the total. AB 113, which amends the Budget Act of 2026, includes two Fremont line items 'to transition to a year-round emergency shelter program': $2,000,000 under the Department of Housing and Community Development (Item 2240-107-0001) and $1,000,000 under the Department of Social Services (Item 5180-151-0001). The City says the expanded program begins operating in December and will first be offered to people living at the Washington Boulevard underpass at Osgood Road in Irvington. It cites the site's growing population, fires, safety concerns, calls for service and property damage. The City says outreach and relocation help will continue through the end of January, followed by a full closure of the underpass in late January, with fencing and monitoring; collected belongings can be reclaimed by contacting the City. It plans to move people from other large encampments into the program as rooms open during 2027. The release gives no bed or room count, operator, per-night cost or end date for the money. Those details, any executed state grant agreement, and the City's actual receipt or spending of the funds have not been verified. A budget appropriation is not proof of disbursement. The City also says it will seek Alameda County Measure W money to sustain these shelters; that is an aim, not a commitment. Separately, Fremont's draft Permanent Local Housing Allocation plan proposes putting all of an estimated $2,812,819 in Cycle 2 funds over five years into homeless services (Housing Navigation Center operations, supportive services, rental assistance). Public comment is open through November 19, and the Council is scheduled to review the plan December 8.",
+  },
+  {
+    id: "NA-2026-10-27-BAYAREA-INTERIM-HOUSING-TERNER",
+    publishedAt: "2026-10-27",
+    title: "Bay Area interim housing grew about 50% from 2018 to 2024, to 16,100 beds; Alameda County's roughly doubled, Terner Center finds",
+    publisher: "Terner Center for Housing Innovation, UC Berkeley · All Home (study partner) · HUD 2024 Housing Inventory Count",
+    geography: "Bay Area · Alameda County",
+    county: "Regional",
+    topic: "Interim housing supply · Shelter capacity · Research",
+    articleType: "analysis",
+    sourceUrl: "https://ternercenter.berkeley.edu/wp-content/uploads/2026/08/ExpandingInterimHousing2026.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "PARTIALLY VERIFIED · Tier 4 (university research, not peer reviewed) · Data year 2024 · Reviewed October 27. 'Expanding Interim Housing: Recent Trends in the Bay Area' (Terner Center, August 2026; Ryan Finnigan with Bryson Christy and Siena Elvins) is the first of three reports, and All Home publicized it on October 14. It uses HUD's Housing Inventory Count to describe emergency shelter, transitional housing and safe-haven beds in the nine Bay Area counties. The findings: about 16,100 interim beds in early 2024 (11,047 adults-only, 4,353 for families with children, 709 other), up about 5,500, or roughly 50%, from 2018. Adults-only beds nearly doubled. Family beds rose 26% but remain about 1,500 below 2007. 62% of beds were non-congregate (private rooms or units), including 81% of family beds and 56% of adult beds. The 333 programs sit in 53 of the region's 101 cities and towns, and two-thirds of beds are in San Francisco, San José, Oakland, Santa Rosa and Redwood City. 75% of mapped beds are within half a mile of high-quality transit. Census tracts that host programs have, on average, homeownership rates 13 points lower and median incomes $38,000 lower than their counties. About 40% of site-based beds are on government-owned land. The report attributes $755 million in state money to Bay Area interim housing: Homekey ($423M, 2020-23 awards), HHAP ($300M) and the Encampment Resolution Fund ($32M). The region counted 38,891 people in its 2024 Point-in-Time counts, about 2.4 people per interim bed; roughly 25,000 of them were unsheltered. For Alameda County the report shows 3,724 beds in 2024, up 1,881 since 2018, against a 2024 PIT count of 9,450. Bay Evidence checked that row against HUD's 2024 HIC report for CA-502. Family beds (720) and other beds (284) match exactly. HUD shows 2,740 adult-only beds where the report shows 2,720, for a HUD total of 3,744, a 20-bed gap the report does not explain. The 2018 baseline and the other counties were not independently checked. Boundaries: this is a one-night January 2024 inventory, and programs have opened and closed since. HIC data are self-reported by Continuums of Care, and PIT counts undercount. The study is descriptive: it does not show whether more beds reduced homelessness, and it does not measure occupancy, exits or outcomes. Later reports will cover operations and resident outcomes. Alameda County's 2026 initial PIT count (8,201) is newer than the report's 2024 figures. All Home's announcement describes the 2.4 ratio as 'people experiencing unsheltered homelessness' per bed. That conflicts with the report, whose 2.4 covers everyone counted; using the report's unsheltered estimate, the ratio is about 1.6. Disclosure: All Home, the study partner, advocates for interim housing. Five shelter providers (COTS, DignityMoves, Insight Housing, LifeMoves, Reach for Home) shared data. Funders include Crankstart, the Heising-Simons, Hilton, Marin Community, Packard and Schwab foundations, Silicon Valley Community Foundation, Sobrato Philanthropies and Yardi Systems.",
+  },
+  {
+    id: "NA-2026-10-27-SF-HOMEKEY-PLUS-VETERANS",
+    publishedAt: "2026-10-27",
+    title: "State awards San Francisco nearly $18.7M in Homekey+ funds to turn a 63-unit building into veterans' supportive housing with Swords to Plowshares",
+    publisher: "California Department of Housing and Community Development · Office of the Governor (Oct. 26 announcement)",
+    geography: "San Francisco · California",
+    county: "San Francisco",
+    topic: "Homekey+ · Proposition 1 (2024) · Veterans · Permanent supportive housing",
+    articleType: "reporting",
+    sourceUrl: "https://www.hcd.ca.gov/about-hcd/newsroom/hkplus-10-26",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED (state award announced; not a contract or disbursement) · Tier 1 · Reviewed October 27. On October 26 the Governor's office and HCD announced five Homekey+ awards totaling $115.2 million for 329 homes, paid for with Proposition 1 (2024) Behavioral Health Bond money. The only Bay Area award is to the City and County of San Francisco, with Swords to Plowshares as partner: nearly $18.7 million to rehabilitate an existing 63-unit apartment building. 44 of its homes will offer supportive services to veterans experiencing homelessness who have a behavioral health condition. The other awards are in Yuba City, Riverside County, Lompoc and Los Angeles County. The state says Homekey+ has now awarded 2,905 permanent supportive homes since 2024, 828 of them for veterans. The announcement does not give the San Francisco building's address, timeline or operating-subsidy source. Its statewide claims about falling homelessness are the administration's characterization and are not evaluated here. An award announcement is not an executed standard agreement, a completed acquisition or rehabilitation, or occupancy. Next evidence: the HCD award list or standard agreement, and San Francisco HSH or Board of Supervisors acceptance and project records.",
+  },
+  {
     id: "NA-2026-10-26-OAK-PROP1-HOUSING-BOND",
     publishedAt: "2026-10-26",
     title: "Oakland Council formally backs Prop 1, the $11.25B state housing bond on the Nov. 3 ballot, and opposes Prop 43",
@@ -430,13 +472,13 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-09-23-064",
     publishedAt: "2026-09-23",
-    title: "SB 113: Bay Area housing and homelessness pass-through appropriations",
+    title: "AB 113: Bay Area housing and homelessness pass-through appropriations",
     publisher: "California Legislative Information",
     geography: "San Francisco Bay Area",
     county: "Regional",
     topic: "State budget · Appropriations · Affordable housing · Shelter · Homelessness services",
     articleType: "analysis",
-    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113",
+    sourceUrl: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB113",
     intakeSource: "Manual editorial review",
     editorNote:
       "Primary enacted budget text. Bay Evidence identified $27.34 million across 13 Bay Area allocations in amended item 2240-107-0001. This is appropriation and pass-through direction—not proof of recipient receipt, a grant or contract, encumbrance, expenditure, completed capacity, service delivery, placement, displacement prevention, retention, or other outcomes.",

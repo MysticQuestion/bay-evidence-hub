@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-26T08:30:00-07:00",
+  "generated_through": "2026-10-27T08:00:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -483,6 +483,87 @@
             "target": "DEV-OAK-2026-10-20-MEASURE-U-AFFORDABLE-HOUSING-ALLOCATION"
           }
         ]
+      },
+      {
+        "id": "DEV-FREMONT-2026-10-23-WINTER-RELIEF-YEAR-ROUND",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://www.fremont.gov/Home/Components/News/News/1944/1067",
+          "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB113",
+          "https://www.nbcbayarea.com/news/local/fremont-3-million-transitional-shelter-program/4164907/",
+          "https://www.fremont.gov/Home/Components/News/News/1946/1067"
+        ],
+        "evidence_tier": 1,
+        "headline": "Fremont says $3M in one-time state funding will expand Winter Relief into a year-round transitional shelter program, prioritizing the Washington Boulevard/Osgood Road underpass",
+        "date": "2026-10-23",
+        "geography": [
+          "Fremont",
+          "Alameda County"
+        ],
+        "what_changed": "City release posted October 23, 2026 (2:32 PM): $3M in state funding 'recently awarded' to expand Winter Relief into a year-long transitional shelter program; expanded program to begin operating in December; outreach and relocation assistance at the Washington Boulevard underpass at Osgood Road (Irvington) through end of January; full site closure anticipated late January with fencing and monitoring; other large encampments to follow through 2027. AB 113 (Budget Act of 2026 amendments) contains $2,000,000 (HCD Item 2240-107-0001) and $1,000,000 (DSS Item 5180-151-0001) for the City of Fremont 'to transition to a year-round emergency shelter program', which together match the City's $3M. Prior state: this register recorded only the $2M HCD item (FUND-CA-SB113-FREMONT-SHELTER, 2026-09).",
+        "operative_stage": "APPROPRIATED_STATE_FUNDS_CITY_ANNOUNCED_PROGRAM_PLAN",
+        "why_it_matters": "Fremont is converting a seasonal program into year-round shelter and tying it to an encampment closure date. Reporting should track whether shelter capacity is in place before the closure, how many people accept placement, and what happens to people who do not.",
+        "unresolved": [
+          "Bed/room count, site and operator",
+          "Executed state grant agreements and receipt of funds",
+          "Post-closure placement and return data for the underpass",
+          "Whether Measure W or other ongoing funding is secured after the one-time money",
+          "PLHA Cycle 2 plan adoption (Council December 8)"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER"
+          },
+          {
+            "type": "follows_from",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER-DSS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CITY-OF-FREMONT"
+          }
+        ]
+      },
+      {
+        "id": "DEV-CA-2026-10-26-HOMEKEY-PLUS-SF-VETERANS",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://www.hcd.ca.gov/about-hcd/newsroom/hkplus-10-26",
+          "https://www.gov.ca.gov/2026/10/26/california-is-reducing-homelessness-with-voter-approved-proposition-1-funding-delivering-more-affordable-homes/"
+        ],
+        "evidence_tier": 1,
+        "headline": "State announces five Homekey+ awards ($115.2M, 329 homes); San Francisco with Swords to Plowshares receives nearly $18.7M to rehabilitate a 63-unit building with 44 supportive homes for veterans",
+        "date": "2026-10-26",
+        "geography": [
+          "San Francisco",
+          "California"
+        ],
+        "what_changed": "HCD and the Governor's office announced on October 26, 2026 five new Homekey+ (Proposition 1 of 2024) awards. The only Bay Area award is to the City and County of San Francisco with Swords to Plowshares. The state reports 2,905 Homekey+ homes awarded since 2024, including 828 for veterans.",
+        "operative_stage": "AWARD_ANNOUNCED_NOT_CONTRACTED_OR_DISBURSED",
+        "why_it_matters": "Adds veteran-dedicated permanent supportive housing capacity in San Francisco funded from the 2024 behavioral health bond. The state's statewide homelessness-reduction framing is attributed, not evaluated.",
+        "unresolved": [
+          "Building address and acquisition/rehab timeline",
+          "Operating subsidy source and term",
+          "Standard agreement execution",
+          "SF acceptance (HSH/Board of Supervisors)"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SWORDS-TO-PLOWSHARES"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-HOMEKEYPLUS-2026-10-26-SF-VETERANS"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -740,6 +821,55 @@
             "target": "DEV-ALAMEDA-2026-10-27-MEASURE-W-OAKLAND-CAPITAL-CONTRACTS"
           }
         ]
+      },
+      {
+        "id": "FUND-CA-SB113-FREMONT-SHELTER-DSS",
+        "name": "Fremont year-round emergency-shelter allocation (Department of Social Services item)",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB113"
+        ],
+        "evidence_tier": 1,
+        "amount": 1000000,
+        "currency": "USD",
+        "monetary_stage": "APPROPRIATED_RECEIPT_AND_SPENDING_NOT_VERIFIED",
+        "outcome_boundary": "AB 113 amends Item 5180-151-0001 (State Department of Social Services, local assistance) to make $1,000,000 available to the City of Fremont to transition to a year-round emergency shelter program. Together with the $2,000,000 HCD item (FUND-CA-SB113-FREMONT-SHELTER) this matches the City's $3M figure. Appropriation only; no executed agreement, disbursement or expenditure verified.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER"
+          },
+          {
+            "type": "funds",
+            "target": "DEV-FREMONT-2026-10-23-WINTER-RELIEF-YEAR-ROUND"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-HOMEKEYPLUS-2026-10-26-SF-VETERANS",
+        "name": "Homekey+ award: City and County of San Francisco with Swords to Plowshares (63-unit rehabilitation, 44 veteran supportive homes)",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://www.hcd.ca.gov/about-hcd/newsroom/hkplus-10-26"
+        ],
+        "evidence_tier": 1,
+        "amount": null,
+        "amount_text": "nearly $18.7 million (exact figure not published in the announcement)",
+        "currency": "USD",
+        "monetary_stage": "AWARD_ANNOUNCED",
+        "outcome_boundary": "Award announcement only; standard agreement, acquisition/rehabilitation, disbursement and occupancy not established.",
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "DEV-CA-2026-10-26-HOMEKEY-PLUS-SF-VETERANS"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SWORDS-TO-PLOWSHARES"
+          }
+        ]
       }
     ],
     "litigation_judicial": [],
@@ -825,6 +955,55 @@
         "limitations": "Modeled, not observed, outcomes. Inputs combine observational studies, administrative records and prior models. Differences between housing states may reflect pre-existing health differences. Transition parameters come from LA County, not Oakland/Alameda. Criminal-justice costs are excluded. Results rest on structural assumptions. Not peer reviewed.",
         "funding": "NIDA grants R37-DA15612 and R01-DA064386. The authors state the funders had no role and declare no competing interests.",
         "relationships": []
+      },
+      {
+        "id": "RES-BAYAREA-2026-TERNER-EXPANDING-INTERIM-HOUSING",
+        "title": "Expanding Interim Housing: Recent Trends in the Bay Area (Taking Stock of Interim Housing, Report 1 of 3)",
+        "authors": [
+          "Ryan Finnigan",
+          "Bryson Christy",
+          "Siena Elvins"
+        ],
+        "institution": "Terner Center for Housing Innovation, UC Berkeley (study partner: All Home)",
+        "publication_type": "INSTITUTIONAL_RESEARCH_REPORT_NOT_PEER_REVIEWED",
+        "publication_date": "2026-08",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://ternercenter.berkeley.edu/wp-content/uploads/2026/08/ExpandingInterimHousing2026.pdf",
+          "https://www.allhomeca.org/2026/10/14/new-research-on-interim-housing-in-the-bay-area/",
+          "https://files.hudexchange.info/reports/published/CoC_HIC_CoC_CA-502-2024_CA_2024.pdf"
+        ],
+        "evidence_tier": 4,
+        "geography": [
+          "Bay Area",
+          "Alameda County",
+          "California"
+        ],
+        "study_period": "HUD Housing Inventory Counts 2007-2024 (supply snapshot: last week of January 2024); interviews 2022-2026; stakeholder convening June 2025",
+        "method": "Descriptive analysis of HUD Housing Inventory Count (HIC) data for emergency shelter, transitional housing and safe haven projects in the nine Bay Area counties, with HIC projects at the same address combined into 333 programs and each site classified (congregate vs. non-congregate, structure type) from public documents and operator or government input. 257 site-based programs geocoded and compared with 2019-23 ACS tract data and amenity locations. Qualitative material from interviews with five provider organizations in five counties, 39 Bay Area interviewees from a 2022 study, a six-member lived-experience advisory board and a 45-person convening.",
+        "reported_findings": "About 16,100 interim beds in the Bay Area in early 2024 (11,047 adults-only, 4,353 families with children, 709 other), up about 5,500 (roughly 50%) from 2018; about 2.4 people counted in the 2024 PIT per interim bed (38,891 people vs. 16,109 beds); 62% of beds non-congregate (81% of family beds, 56% of adult beds); programs in 53 of 101 municipalities; two-thirds of beds in five cities; 75% of mappable beds within half a mile of high-quality transit; about 40% of site-based beds on government-owned land; $755 million to Bay Area interim housing from Homekey ($423M, 2020-23 awards), HHAP ($300M, six rounds) and the Encampment Resolution Fund ($32M). Alameda County: 3,724 beds in 2024, +1,881 since 2018 (described as a doubling), against a 2024 PIT count of 9,450.",
+        "limitations": "Descriptive, not causal: the report does not test whether more beds reduced unsheltered homelessness. Bed counts are a one-night January 2024 snapshot; the authors note supply fluctuates and many programs have opened or closed since. HIC data are self-reported by Continuums of Care and not independently verified by HUD; PIT counts undercount homelessness. Motel-voucher and victim-service programs are excluded from the location analysis. Structure classification involved judgment (e.g., 'semi-congregate' rooms classed as non-congregate). Homekey awards could not be fully matched to HIC programs. Interview sample is small (five providers, five counties). Not peer reviewed.",
+        "funding": "Acknowledged funders of the Terner Center's interim-housing work: Crankstart, Heising-Simons Foundation, Conrad N. Hilton Foundation, Marin Community Foundation, David & Lucile Packard Foundation, Charles and Helen Schwab Foundation, Silicon Valley Community Foundation, Sobrato Philanthropies and Yardi Systems. All Home (study partner) advocates for interim housing, and provider partners COTS, DignityMoves, Insight Housing, LifeMoves and Reach for Home shared data; Sobrato Philanthropies is also cited in the report as a $5M donor to a Palo Alto LifeMoves site it profiles. These are disclosed relationships, not evidence of error.",
+        "independent_check": "Bay Evidence compared the report's Alameda County figures with HUD's 2024 HIC report for CA-502 (Oakland, Berkeley/Alameda County CoC): family beds 720 and 'other' beds 284 (12 child-only + 260 seasonal + 12 overflow) match exactly; HUD shows 2,740 adult-only year-round beds vs. the report's 2,720, so HUD's total is 3,744 vs. the report's 3,724 (a 20-bed, 0.5% difference not explained in the report, possibly from its program de-duplication). The 2018 baseline and other counties were not independently checked.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "ORG-TERNER-CENTER"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALL-HOME"
+          },
+          {
+            "type": "corroborates",
+            "target": "DATA-ALAMEDA-2024-HIC-INTERIM-BEDS"
+          },
+          {
+            "type": "associated_with",
+            "target": "CLM-BAYAREA-INTERIM-BEDS-RATIO-FRAMING"
+          }
+        ]
       }
     ],
     "data_releases_metrics": [
@@ -851,6 +1030,33 @@
           {
             "type": "associated_with",
             "target": "COR-006"
+          }
+        ]
+      },
+      {
+        "id": "DATA-ALAMEDA-2024-HIC-INTERIM-BEDS",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://files.hudexchange.info/reports/published/CoC_HIC_CoC_CA-502-2024_CA_2024.pdf"
+        ],
+        "evidence_tier": 1,
+        "metric": "Interim housing beds (emergency shelter, safe haven, transitional housing) reported in the Housing Inventory Count",
+        "value": 3744,
+        "unit": "beds",
+        "geography": [
+          "Alameda County"
+        ],
+        "period": "2024-01 (HIC point in time, last week of January 2024)",
+        "denominator": "Beds available for occupancy on the night of the count in CA-502 (Oakland, Berkeley/Alameda County CoC); beds under development excluded",
+        "breakdown": "Year-round 3,472 (family 720 in 240 units; adult-only 2,740; child-only 12) + seasonal 260 + overflow/voucher 12. Emergency shelter 2,440 year-round; transitional 1,018; safe haven 14.",
+        "revision_status": "PUBLISHED_HUD_REPORT",
+        "source_locator": "HUD 2024 CoC Housing Inventory Count Report, CA-502, 'Emergency, Safe Haven and Transitional Housing' summary row",
+        "limitations": "Self-reported by the CoC and not independently verified by HUD (per the report's notes). One-night inventory; does not measure occupancy, length of stay or exits. Superseded for current-supply purposes by any later HIC (2025/2026 not reviewed here).",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "ORG-US-HUD"
           }
         ]
       }
@@ -1018,6 +1224,27 @@
             "target": "DEV-OAK-2026-10-20-PROP1-SUPPORT-PROP43-OPPOSITION"
           }
         ]
+      },
+      {
+        "id": "CLM-BAYAREA-INTERIM-BEDS-RATIO-FRAMING",
+        "claim": "All Home's October 14, 2026 announcement says there were 'about 2.4 people experiencing unsheltered homelessness for every interim housing bed' in the Bay Area in 2024.",
+        "assessment": "DISPUTED by the underlying report. The Terner Center report's 2.4 figure is total people counted in the 2024 PIT (38,891, sheltered and unsheltered) per interim bed (16,109). Using the report's own estimate of about 25,000 unsheltered people, the unsheltered ratio is about 1.6 per bed. Bay Evidence uses the report's wording.",
+        "status": "DISPUTED",
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://www.allhomeca.org/2026/10/14/new-research-on-interim-housing-in-the-bay-area/",
+          "https://ternercenter.berkeley.edu/wp-content/uploads/2026/08/ExpandingInterimHousing2026.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "contradicts",
+            "target": "RES-BAYAREA-2026-TERNER-EXPANDING-INTERIM-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALL-HOME"
+          }
+        ]
       }
     ],
     "organizations_agencies": [
@@ -1179,6 +1406,67 @@
           {
             "type": "associated_with",
             "target": "DEV-OAK-2026-10-20-PROP1-SUPPORT-PROP43-OPPOSITION"
+          }
+        ]
+      },
+      {
+        "id": "ORG-TERNER-CENTER",
+        "name": "Terner Center for Housing Innovation, UC Berkeley",
+        "type": "University research center",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://ternercenter.berkeley.edu/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "RES-BAYAREA-2026-TERNER-EXPANDING-INTERIM-HOUSING"
+          }
+        ]
+      },
+      {
+        "id": "ORG-ALL-HOME",
+        "name": "All Home",
+        "type": "Regional nonprofit advocacy and policy organization (perspective: advocates expanding interim housing alongside permanent housing and prevention)",
+        "geography": [
+          "Bay Area"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://www.allhomeca.org/",
+          "https://www.allhomeca.org/2026/10/14/new-research-on-interim-housing-in-the-bay-area/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "RES-BAYAREA-2026-TERNER-EXPANDING-INTERIM-HOUSING"
+          }
+        ]
+      },
+      {
+        "id": "ORG-CITY-OF-FREMONT",
+        "name": "City of Fremont",
+        "type": "City government",
+        "geography": [
+          "Fremont",
+          "Alameda County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://www.fremont.gov/",
+          "https://www.fremont.gov/Home/Components/News/News/1944/1067"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-FREMONT-2026-10-23-WINTER-RELIEF-YEAR-ROUND"
           }
         ]
       }
@@ -1499,6 +1787,34 @@
           {
             "type": "supersedes",
             "target": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION"
+          }
+        ]
+      },
+      {
+        "last_verified": "2026-10-27",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-legislative-update-9-18-26/",
+          "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB113"
+        ],
+        "evidence_tier": 1,
+        "id": "COR-009",
+        "status": "VERIFIED",
+        "prior_value": "SB 113 identified as the enacted 2026 Budget Act amendment supporting the Bay Area pass-through appropriations recorded in September 2026.",
+        "new_value": "AB 113 (Chapter 248, Statutes of 2026) is the enacted Budget Act of 2026 amendment. The dollar amounts and item-level directions were not changed by this correction.",
+        "reason": "A fresh enactment check found the Governor's September 18 signing notice and chapter history identify AB 113, not SB 113. Source URLs and narrative labels were corrected. Existing stable IDs that contain 'SB113' are retained to avoid breaking published relationships; those ID strings no longer assert the legal citation.",
+        "public_url": "https://bayevidence.com/corrections#COR-009",
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "POL-CA-SB113-BAY-HOUSING-ALLOCATIONS"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER-DSS"
           }
         ]
       }
@@ -1835,6 +2151,102 @@
           "item": "NBC Bay Area: federal grant cuts threaten South Bay clinic housing program (40 patients)",
           "label": "UNVERIFIED",
           "decision": "Lead only; not read in full; grant instrument not identified"
+        }
+      ]
+    },
+    {
+      "review_date": "2026-10-27",
+      "window": "2026-10-26T08:30-07:00/2026-10-27T08:00-07:00",
+      "ledger": "newsroom run 2026-10-27 (07:22 PT section)",
+      "dispositions": [
+        {
+          "item": "Budget Act legal-instrument identifier in the September pass-through ledger and today's Fremont brief",
+          "label": "VERIFIED",
+          "decision": "Correction published: AB 113 (Chapter 248, Statutes of 2026) is the enacted measure; replaced SB 113 narrative labels and source URLs while retaining stable IDs to preserve links. Amounts and item directions unchanged.",
+          "record": "COR-009"
+        },
+        {
+          "item": "Fremont $3M state funding to make Winter Relief year-round; Washington Blvd/Osgood underpass closure planned late January (City release 10-23, NBC Bay Area 10-26)",
+          "label": "VERIFIED",
+          "decision": "Publish as news brief: appropriation verified in AB 113 ($2M HCD Item 2240-107-0001 + $1M DSS Item 5180-151-0001); City program plan and closure timeline attributed as DOCUMENTED_CLAIM; receipt/spending not verified. Ledger gap fixed: 2026-09 record carried only the $2M HCD item",
+          "record": "DEV-FREMONT-2026-10-23-WINTER-RELIEF-YEAR-ROUND"
+        },
+        {
+          "item": "Terner Center / All Home 'Expanding Interim Housing: Recent Trends in the Bay Area' (Aug 2026; All Home post 10-14)",
+          "label": "PARTIALLY_VERIFIED",
+          "decision": "Publish as analysis brief with methods, limitations and funders; Alameda row checked against HUD 2024 HIC CA-502 (families and other match; adults-only 20 beds lower than HUD); All Home's 'unsheltered' framing of the 2.4 ratio recorded as DISPUTED",
+          "record": "RES-BAYAREA-2026-TERNER-EXPANDING-INTERIM-HOUSING"
+        },
+        {
+          "item": "State Homekey+ awards 10-26 incl. San Francisco/Swords to Plowshares (~$18.7M, 63-unit rehab, 44 veteran homes)",
+          "label": "VERIFIED",
+          "decision": "Publish as brief; award announced, not contracted or disbursed; Governor's statewide reduction claims attributed only",
+          "record": "DEV-CA-2026-10-26-HOMEKEY-PLUS-SF-VETERANS"
+        },
+        {
+          "item": "Oakland 27-0135 GO bond ordinance at 10-27 Special Finance & Management Committee (event 9600)",
+          "label": "VERIFIED",
+          "decision": "No publication; agenda final, no action recorded at review time (meeting 9:00 AM); already covered as scheduled; re-check outcome"
+        },
+        {
+          "item": "Oakland 27-0113 / 27-0037 (final passage / continued to 11-10)",
+          "label": "VERIFIED",
+          "decision": "No change since 10-26; watch 11-10"
+        },
+        {
+          "item": "Oakland matters introduced 10-26 (27-0177 data-center moratorium extension, 27-0179/0180/0181 emergency renewals incl. homelessness, appointments 27-0186-0188, 26-0818 nuisance penalties)",
+          "label": "VERIFIED",
+          "decision": "No publication; routine renewals/appointments, not yet acted on"
+        },
+        {
+          "item": "Alameda BOS 10-27 (event 8153) agenda incl. items 16, 20 and Measure W contracts",
+          "label": "VERIFIED",
+          "decision": "No change: agenda byte-identical to 10-26; already covered as proposals (#228); outcome not yet posted"
+        },
+        {
+          "item": "Alameda Health Committee 10-26 outcome (event 8150)",
+          "label": "UNVERIFIED",
+          "decision": "Hold; no minutes posted"
+        },
+        {
+          "item": "Alameda BOS 10-20 nine H&H positions",
+          "label": "PARTIALLY_VERIFIED",
+          "decision": "Hold; Granicus still shows no minutes (clip 10519)"
+        },
+        {
+          "item": "Alameda County PIT hub page became password-protected (modified 2026-10-26 15:59 PT)",
+          "label": "UNVERIFIED",
+          "decision": "Hold; possible pending update of the detailed report. Initial-results document still resolves. External link from county-rooms/sources now hits a password prompt (external-link warning); do not change links preemptively; re-check next run"
+        },
+        {
+          "item": "San Jose Arena Hotel 26-1035",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold; Legistar still 'Agenda Ready', no history"
+        },
+        {
+          "item": "Winter Nights (Contra Costa) board decision not to open family shelter and to dissolve, relayed by Church of the Resurrection Pleasant Hill (posted 10-01, updated 10-24)",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold; tier-5 relay only, no statement on cccwinternights.org; next: primary board statement or Contra Costa H3/CoC confirmation"
+        },
+        {
+          "item": "SF Chronicle welfare-exemption investigation (Oct 5)",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold; only secondary reprints read; original not accessed; outside window"
+        },
+        {
+          "item": "Berkeley 10-27 Council resolution on 600-ft encampment buffer around preschools/daycares",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold until vote (meeting tonight)"
+        },
+        {
+          "item": "3403 Piedmont Ave tower proposal",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "No publication; already logged; proposal only, no new action"
+        },
+        {
+          "item": "Hoodline 10-20 RV towing near Coliseum BART",
+          "label": "UNVERIFIED",
+          "decision": "Lead only; aggregator, before window"
         }
       ]
     }
