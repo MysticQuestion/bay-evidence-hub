@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-27T08:00:00-07:00",
+  "generated_through": "2026-10-28T08:35:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -564,6 +564,46 @@
             "target": "FUND-CA-HOMEKEYPLUS-2026-10-26-SF-VETERANS"
           }
         ]
+      },
+      {
+        "id": "DEV-CA-2026-10-28-PRELIMINARY-PIT",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-10-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/10/28/historic-turnaround-californias-unsheltered-homelessness-drops-for-second-consecutive-year-under-governor-newsom/",
+          "https://data.ca.gov/topics/housing-community-development/homelessness"
+        ],
+        "evidence_tier": 1,
+        "headline": "California publishes a preliminary 2026 statewide homelessness estimate before HUD's national release",
+        "date": "2026-10-28",
+        "geography": [
+          "California"
+        ],
+        "what_changed": "Prior state: HUD-confirmed 2025 PIT data were the latest statewide comparison. New state: the Governor's office released a preliminary 2026 estimate using new unsheltered counts from 37 Continuums of Care and carry-forward values for seven regions that did not conduct a 2026 count. It reports a 7.3% decline within the 37 new-count regions; across all 44 regions, it estimates unsheltered homelessness down 6.5% and total homelessness down 3.4% from reported 2025 figures.",
+        "authority": "Office of Governor Gavin Newsom, using locally reported Continuum of Care PIT counts; final national PIT publication authority rests with HUD.",
+        "operative_stage": "PRELIMINARY_AGGREGATE_RELEASED_INPUT_TABLE_AND_HUD_CONFIRMATION_PENDING",
+        "why_it_matters": "Analysis: the aggregate suggests a second year of decline, but the absent jurisdiction-level table prevents independent reproduction and obscures where change occurred. The release does not by itself establish why the counts changed.",
+        "unresolved": [
+          "The 44-region input table, absolute totals and calculation workbook",
+          "Which 37 regions supplied 2026 counts and which seven values were carried forward",
+          "Jurisdiction-level revisions, methods and confidence/quality notes",
+          "HUD's final 2026 national PIT release and any changes to the state estimate",
+          "Whether observed change persisted outside the one-night count"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DATA-CA-2026-PIT-PRELIMINARY-ESTIMATE"
+          },
+          {
+            "type": "associated_with",
+            "target": "CLM-CA-2026-PIT-STATEWIDE-DECLINE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-CA-HCD"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -1059,6 +1099,38 @@
             "target": "ORG-US-HUD"
           }
         ]
+      },
+      {
+        "id": "DATA-CA-2026-PIT-PRELIMINARY-ESTIMATE",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-10-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/10/28/historic-turnaround-californias-unsheltered-homelessness-drops-for-second-consecutive-year-under-governor-newsom/",
+          "https://data.ca.gov/topics/housing-community-development/homelessness"
+        ],
+        "evidence_tier": 1,
+        "metric": "Preliminary change in unsheltered homelessness",
+        "value": -6.5,
+        "unit": "percent change",
+        "geography": [
+          "California"
+        ],
+        "period": "Reported 2025 figures to preliminary 2026 statewide estimate",
+        "denominator": "All 44 California Continuums of Care in the statewide estimate: 37 with new 2026 unsheltered counts plus last reported unsheltered counts carried forward for seven regions without a 2026 count",
+        "breakdown": "Within the 37 new-count regions: -7.3% versus each region's most recent prior count (2024 or 2025). Statewide total homelessness estimate: -3.4% versus reported 2025 figures. Preliminary 2024–2026 statewide estimates: unsheltered -12.8%; total -6%.",
+        "revision_status": "PRELIMINARY_STATE_ESTIMATE_INPUT_TABLE_NOT_PUBLISHED",
+        "source_locator": "Governor's release, paragraphs under 'California is leading with results' (October 28, 2026)",
+        "limitations": "Aggregate institutional release, not independently reproducible from the materials published with it. No jurisdiction table, absolute statewide totals, workbook or revision history. PIT counts are one-night estimates based on local methods and can undercount people. Descriptive change does not establish causation or housing retention.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-10-28-PRELIMINARY-PIT"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-2026-PIT-STATEWIDE-DECLINE"
+          }
+        ]
       }
     ],
     "programs_interventions": [
@@ -1243,6 +1315,27 @@
           {
             "type": "associated_with",
             "target": "ORG-ALL-HOME"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-2026-PIT-STATEWIDE-DECLINE",
+        "claim": "California's preliminary 2026 statewide estimate shows unsheltered homelessness down 6.5% and total homelessness down 3.4% from reported 2025 figures.",
+        "assessment": "PARTIALLY_VERIFIED. The Governor's office states the calculation method at a high level—37 new counts plus seven carried-forward unsheltered counts—and reports the percentages. The state has not published the jurisdiction-level input table, absolute totals or workbook needed to reproduce the estimate. The reported decline is therefore preserved as an institutional aggregate claim, not an independently verified final statistic. The release's causal attribution to state policy is not established by descriptive PIT data.",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-10-28",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/10/28/historic-turnaround-californias-unsheltered-homelessness-drops-for-second-consecutive-year-under-governor-newsom/",
+          "https://data.ca.gov/topics/housing-community-development/homelessness"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DATA-CA-2026-PIT-PRELIMINARY-ESTIMATE"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-10-28-PRELIMINARY-PIT"
           }
         ]
       }
@@ -2247,6 +2340,49 @@
           "item": "Hoodline 10-20 RV towing near Coliseum BART",
           "label": "UNVERIFIED",
           "decision": "Lead only; aggregator, before window"
+        }
+      ]
+    },
+    {
+      "review_date": "2026-10-28",
+      "window": "2026-10-27T08:00-07:00/2026-10-28T08:35-07:00",
+      "ledger": "newsroom run 2026-10-28",
+      "dispositions": [
+        {
+          "item": "California preliminary 2026 statewide PIT estimate (Governor's office, October 28)",
+          "label": "PARTIALLY_VERIFIED",
+          "decision": "Publish with the aggregate method, denominators and limitations explicit; preserve policy-causation language as an institutional claim; jurisdiction table and HUD confirmation remain pending.",
+          "record": "DEV-CA-2026-10-28-PRELIMINARY-PIT"
+        },
+        {
+          "item": "Oakland file 27-0135 GO bond remaining-authorization ordinance after October 27 Finance & Management Committee",
+          "label": "UNVERIFIED",
+          "decision": "Hold outcome; the official meeting page says actions/minutes are not finalized and records no result. Docket summaries are not primary evidence. File now shows a December 1 Council agenda date."
+        },
+        {
+          "item": "Berkeley Ashby BART East Lot developer selection (October 27 Council agenda)",
+          "label": "VERIFIED (agenda only)",
+          "decision": "Hold outcome; the official agenda establishes the proposed SAHA-team selection and $1 million reservation, but no annotated agenda or adopted action was located."
+        },
+        {
+          "item": "Alameda County October 27 Board items including 500 Lake Park and 3135 San Pablo",
+          "label": "VERIFIED (agenda only)",
+          "decision": "Hold approval status; no official action summary or minutes were located."
+        },
+        {
+          "item": "San Jose Arena Hotel file 26-1035",
+          "label": "OUTDATED_LEAD",
+          "decision": "No action; surfaced material still points to the October 6 agenda and does not establish a new post-meeting action."
+        },
+        {
+          "item": "Daily Crossref queue: Lagos displacement, Australian students, Texas supportive-housing tobacco intervention, Kenya tourism/homestays",
+          "label": "OUTSIDE_GEOGRAPHIC_PRIORITY_OR_METADATA_ONLY",
+          "decision": "No publication. All four are bibliographic metadata leads without a material Bay Area/California/federal nexus established; full methods were not reviewed."
+        },
+        {
+          "item": "Lovable branding regression check",
+          "label": "VERIFIED",
+          "decision": "No public-facing Lovable badge or branding was found in source/deployment checks; preserve existing guard."
         }
       ]
     }
