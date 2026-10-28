@@ -76,7 +76,7 @@ function DataPage() {
             period="January 2026 counts; Alameda primary release, other rows July synthesis"
             unit="People counted · local estimate, not a census"
             verified="Alameda: 2026-10-19; other rows: 2026-07-24"
-            source="Alameda County Health initial-results sheet; regional synthesis for other counties. Separate from the standardized HUD CoC series."
+            source="Alameda County 2026 Point-in-Time Count report (full report, October 2026); regional synthesis for other counties. Separate from the standardized HUD CoC series."
             caveat="Methods differ by county. San Francisco changed enumeration timing and is not shown as a standalone bar because the current local source note does not carry one. The six-county regional figure should not be added to the bars below."
           >
             <div

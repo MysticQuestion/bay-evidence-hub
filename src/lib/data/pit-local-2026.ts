@@ -10,7 +10,8 @@
  * morning count. Treat every number as a local estimate, not a finalized
  * comparable census.
  *
- * Alameda was corrected against the county initial-results sheet on 19 October 2026.
+ * Alameda was corrected against the county initial-results sheet on 19 October 2026
+ * and confirmed against the county's full 2026 PIT report on 28 October 2026.
  * Other county entries retain their July verification dates.
  * Source of record for the remaining entries:
  * https://www.sfchronicle.com/bayarea/article/homelessness-decline-san-mateo-rise-22354832.php
@@ -40,13 +41,14 @@ export const PIT_LOCAL_2026: LocalPit2026Note[] = [
     status: "released",
     total: 8201,
     priorComparator: "9,450 (2024)",
-    directionNote: "Initial county results report a decline from 2024.",
+    directionNote:
+      "The full county report (October 2026) confirms a 13% decline from 2024: 5,202 unsheltered (down 18%) and 2,999 sheltered (down about 3%).",
     methodologyNote:
-      "January 22, 2026 single-night estimate; initial results, not a census or causal evaluation. Corrected October 19 from 9,200; see COR-006.",
-    sourceLabel: "Alameda County Health initial-results sheet",
+      "Sheltered count for the night of January 21, 2026; unsheltered enumeration the morning of January 22 (the report uses both dates). Single-night estimate, not a census or causal evaluation. The survey was extended to sheltered people for the first time, and the chronic-homelessness method changed between 2024 and 2026. Corrected October 19 from 9,200 (COR-006); confirmed against the full report October 28.",
+    sourceLabel: "Alameda County 2026 Point-in-Time Count report (full report)",
     sourceUrl:
-      "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?dbid=0&id=484&repo=ACH-DocumentLibrary",
-    asOf: "2026-10-19",
+      "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=2520&dbid=0&repo=ACH-DocumentLibrary",
+    asOf: "2026-10-28",
   },
   {
     county: "Contra Costa",

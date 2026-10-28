@@ -263,7 +263,7 @@
       {
         "id": "DEV-OAK-2026-10-27-GO-BOND-REMAINING-AUTHORIZATION-ORDINANCE",
         "status": "VERIFIED",
-        "last_verified": "2026-10-22",
+        "last_verified": "2026-10-28",
         "source_urls": [
           "https://oakland.legistar.com/LegislationDetail.aspx?ID=8280979&GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869",
           "https://oakland.legistar1.com/oakland/attachments/6b834a6f-1226-4846-b7c6-6af4e3ae272f.pdf",
@@ -276,14 +276,14 @@
           "Oakland",
           "Alameda County"
         ],
-        "what_changed": "File 27-0135, a Finance Department ordinance, is on the final agenda for the October 27, 2026 Special Finance & Management Committee (Legistar status: In Committee). It would authorize the borrowing of the remaining voter-approved general obligation bond authority: $35,755,000 under Measure DD, $32,465,000 under Measure KK and $463,800,000 under Measure U, for $532,020,000 in total. The October 5 agenda report plans a first series (Series 2027) of up to $300,000,000. Its estimate table lists $50,000,000 under Measure U for HCD affordable housing, alongside Measure U city facilities ($81,460,084) and streets ($125,315,000). The report's proposed schedule is first reading December 1, 2026; second reading December 15, 2026; Council resolutions approving projects and financing documents around February 2, 2027 (marked tentative); pricing the week of March 1, 2027; and closing the week of March 15, 2027.",
-        "operative_stage": "PROPOSED_ORDINANCE_COMMITTEE_SCHEDULED",
+        "what_changed": "File 27-0135, a Finance Department ordinance, is on the final agenda for the October 27, 2026 Special Finance & Management Committee (Legistar status: In Committee). It would authorize the borrowing of the remaining voter-approved general obligation bond authority: $35,755,000 under Measure DD, $32,465,000 under Measure KK and $463,800,000 under Measure U, for $532,020,000 in total. The October 5 agenda report plans a first series (Series 2027) of up to $300,000,000. Its estimate table lists $50,000,000 under Measure U for HCD affordable housing, alongside Measure U city facilities ($81,460,084) and streets ($125,315,000). The report's proposed schedule is first reading December 1, 2026; second reading December 15, 2026; Council resolutions approving projects and financing documents around February 2, 2027 (marked tentative); pricing the week of March 1, 2027; and closing the week of March 15, 2027. Update October 28: Legistar records that on October 27 the Special Finance & Management Committee approved the staff recommendation 4-0 (Ramachandran, Wang, Brown, Unger) and forwarded the ordinance to the Concurrent Meeting of the Oakland Redevelopment Successor Agency and the City Council, to be heard December 1, 2026.",
+        "operative_stage": "COMMITTEE_APPROVED_FORWARDED_TO_COUNCIL",
         "why_it_matters": "Analysis: the $50M affordable-housing allocation Oakland adopted on October 20 (27-0112) is contingent on issuance and sale of Measure U Tranche 3 bonds, although the allocation may also include non-bond funds. The 27-0135 report lists a separate $50M Measure U affordable-housing line within a proposed bond series, which could supply some or all of the bond-funded portion; the report does not call that line Tranche 3 or directly tie it to 27-0112. Separate Council resolutions would still be needed to approve projects and financing documents. Staff currently targets bond closing for the week of March 15, 2027; that schedule may change.",
         "unresolved": [
-          "Committee action on October 27 and the Council readings",
           "Final per-measure amounts, which the report says the City Administrator or Finance Director will determine",
           "The project and financing resolutions (target around February 2, 2027)",
-          "Whether the sale closes on the proposed schedule"
+          "Whether the sale closes on the proposed schedule",
+          "Council first reading December 1 and second reading (staff target December 15)"
         ],
         "relationships": [
           {
@@ -602,6 +602,41 @@
           {
             "type": "associated_with",
             "target": "ORG-CA-HCD"
+          }
+        ]
+      },
+      {
+        "id": "DEV-ALAMEDA-2026-10-27-PIT-FULL-REPORT-POSTED",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-28",
+        "source_urls": [
+          "https://health.alamedacountyca.gov/data-and-reports/point-in-time-count/",
+          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=2520&dbid=0&repo=ACH-DocumentLibrary"
+        ],
+        "evidence_tier": 1,
+        "headline": "Alameda County posts its full 2026 Point-in-Time Count report: 8,201 people, down 13%; Oakland 54% of the count",
+        "date": "2026-10-27",
+        "geography": [
+          "Alameda County",
+          "Oakland"
+        ],
+        "what_changed": "The County's PIT hub, password-protected when checked October 27, was public again on October 28 (modified October 27) with a '2026 Homeless Point-in-Time Count Report' section linking the full report (WebLink document 2520). Prior state: Bay Evidence carried only the initial-results sheet (document 484). The full report confirms the initial totals and adds city, household, shelter-occupancy, demographic and subpopulation detail.",
+        "operative_stage": "FINAL_COUNTY_REPORT_PUBLISHED",
+        "why_it_matters": "It is the primary source for Alameda County's and Oakland's 2026 homelessness figures and the County's stated reasons for the decline. The County attributes the decline in part to outreach, shelter, housing and Encampment Resolution Fund work ('likely contributed'); that is an attributed interpretation, not an established cause.",
+        "unresolved": [
+          "HUD's published 2026 CoC PIT and HIC figures for CA-502",
+          "Why the report's since-2022 percentages differ from its counts",
+          "Jurisdiction infographics for 2026 (only 2024 versions are linked on the hub)",
+          "Comparable chronic-homelessness trend given the method change"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DATA-ALAMEDA-2026-PIT-FULL-REPORT"
+          },
+          {
+            "type": "associated_with",
+            "target": "CLM-ALAMEDA-PIT-2026-SINCE-2022-PERCENTS"
           }
         ]
       }
@@ -1131,6 +1166,43 @@
             "target": "CLM-CA-2026-PIT-STATEWIDE-DECLINE"
           }
         ]
+      },
+      {
+        "id": "DATA-ALAMEDA-2026-PIT-FULL-REPORT",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-28",
+        "source_urls": [
+          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=2520&dbid=0&repo=ACH-DocumentLibrary",
+          "https://health.alamedacountyca.gov/data-and-reports/point-in-time-count/"
+        ],
+        "evidence_tier": 1,
+        "metric": "Overall homelessness (Point-in-Time Count)",
+        "value": 8201,
+        "unit": "people",
+        "geography": [
+          "Alameda County"
+        ],
+        "period": "2026-01-21/2026-01-22 (sheltered: night of January 21; unsheltered enumeration: morning of January 22)",
+        "denominator": "All people counted or estimated in emergency shelter, transitional housing, safe haven, or unsheltered locations in CA-502; excludes doubled-up and couch-surfing people",
+        "breakdown": "Unsheltered 5,202 (2024: 6,343; 2022: 7,135). Sheltered 2,999 (2024: 3,107; 2022: 2,612): emergency shelter 2,269 of 2,952 beds, transitional 704 of 887, safe haven 26 of 38 (77.4% overall occupancy of 3,877 beds). Household type: adult-only 7,524; adults with children 663 in 206 households; child-only 14. Oakland 4,410 (1,715 sheltered, 2,695 unsheltered; 53.8%). Black, African American or African 3,476 (42.4%). Veterans 535. Chronically homeless 4,096 (method changed from 2024).",
+        "revision_status": "FINAL_COUNTY_REPORT",
+        "source_locator": "Final Alameda County 2026 PIT Report (81 pp., PDF created 2026-10-26): Executive Summary p.11-16; Table 1 p.19; Table 4 and Figure 5 p.22; Table 5 p.23; Table 6 p.27; chronic p.37; veterans p.38",
+        "limitations": "Single-night estimate using sampled low-probability census block groups and vehicle/makeshift-shelter multipliers; not an annual count. Survey extended to sheltered people for the first time (2,074 responses), and chronic-homelessness and disability methods changed between 2024 and 2026, limiting trend comparisons for those measures. The report gives both January 21 and January 22 as the count date. HUD's published 2026 CoC PIT figures not yet checked.",
+        "independent_check": "Components sum for all three years (2,612+7,135=9,747; 3,107+6,343=9,450; 2,999+5,202=8,201); Table 1 sums to 8,201; Oakland city figures match Table 4 percentages (1,715/2,999=57.2%; 2,695/5,202=51.8%). The report's 13%, 18% and 3% changes from 2024 match. Its 17% (overall) and 28% (unsheltered) declines since 2022 do not match its own counts (15.9% and 27.1%); see CLM-ALAMEDA-PIT-2026-SINCE-2022-PERCENTS.",
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DATA-ALAMEDA-2026-PIT-INITIAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "COR-006"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-10-27-PIT-FULL-REPORT-POSTED"
+          }
+        ]
       }
     ],
     "programs_interventions": [
@@ -1336,6 +1408,22 @@
           {
             "type": "associated_with",
             "target": "DEV-CA-2026-10-28-PRELIMINARY-PIT"
+          }
+        ]
+      },
+      {
+        "id": "CLM-ALAMEDA-PIT-2026-SINCE-2022-PERCENTS",
+        "claim": "The 2026 Alameda County PIT report says overall homelessness declined 'a total of 17% since 2022' and unsheltered homelessness is 'down 28% since 2022'.",
+        "assessment": "DISPUTED by the report's own counts: overall 9,747 (2022) to 8,201 (2026) is a 15.9% decline; unsheltered 7,135 to 5,202 is 27.1%. Bay Evidence reports the counts and the computed changes, and notes the discrepancy.",
+        "status": "DISPUTED",
+        "last_verified": "2026-10-28",
+        "source_urls": [
+          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=2520&dbid=0&repo=ACH-DocumentLibrary"
+        ],
+        "relationships": [
+          {
+            "type": "contradicts",
+            "target": "DATA-ALAMEDA-2026-PIT-FULL-REPORT"
           }
         ]
       }
