@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
   {
+    id: "NA-2026-10-28-CA-PRELIMINARY-PIT",
+    publishedAt: "2026-10-28",
+    title: "California says preliminary 2026 estimate shows unsheltered homelessness down 6.5% statewide; 37 new counts drive the estimate",
+    publisher: "Office of Governor Gavin Newsom · California Interagency Council on Homelessness data context",
+    geography: "California",
+    county: "California",
+    topic: "Point-in-Time count · Unsheltered homelessness · Preliminary statewide estimate",
+    articleType: "analysis",
+    sourceUrl: "https://www.gov.ca.gov/2026/10/28/historic-turnaround-californias-unsheltered-homelessness-drops-for-second-consecutive-year-under-governor-newsom/",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "PARTIALLY VERIFIED · Tier 1 institutional release · Reviewed October 28. The Governor's office reports that 37 Continuums of Care with new 2026 unsheltered Point-in-Time counts recorded a 7.3% decline from each region's most recent prior count, which could be from 2024 or 2025. Those 37 regions represented nearly 90% of California's 2025 reported unsheltered population. For a statewide estimate covering all 44 regions, the state combined the 37 new counts with the last reported unsheltered counts for seven regions that did not count in 2026; on that basis it reports unsheltered homelessness down 6.5% and total homelessness down 3.4% from reported 2025 figures. It also estimates unsheltered homelessness down 12.8% and total homelessness down 6% from 2024 to 2026. What changed: the prior documented state was HUD-confirmed 2025 data; the state has now released an earlier, preliminary 2026 aggregate before HUD's national release. The press release does not provide the 44-region input table, jurisdiction-level values, absolute statewide totals, calculation workbook or revision history, so Bay Evidence cannot independently reproduce the percentages. The state's statement that policy actions produced the decline is an institutional causal claim, not established by these descriptive counts. PIT counts are one-night estimates, may undercount people, use locally reported data, and are not a measure of housing retention. Next evidence: the jurisdiction-level table and methods, HUD's 2026 PIT release, later revisions, and local CoC reports.",
+  },
+  {
     id: "NA-2026-10-27-FREMONT-WINTER-RELIEF-YEAR-ROUND",
     publishedAt: "2026-10-27",
     title: "Fremont to run Winter Relief year-round with $3M in state budget money, starting with the Washington Boulevard underpass encampment",
