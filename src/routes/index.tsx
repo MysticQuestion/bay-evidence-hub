@@ -619,7 +619,7 @@ function HomePage() {
                 Regional source synthesis ↗
               </a>
               <p className="text-xs leading-relaxed">
-                January 2026 · people counted. Alameda checked October 19; other rows retain July 24 source dates.{" "}
+                January 2026 · people counted. Alameda confirmed against the county's full report October 28; other rows retain July 24 source dates.{" "}
                 <a href={PIT_LOCAL_2026[0].sourceUrl} className="underline">Alameda primary record</a>
                 {" · "}<a href="/corrections#COR-006" className="underline">Correction note</a>
               </p>

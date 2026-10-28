@@ -27,6 +27,34 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
   {
+    id: "NA-2026-10-28-ALAMEDA-PIT-2026-FULL-REPORT",
+    publishedAt: "2026-10-28",
+    title: "Alameda County's full 2026 homeless count report confirms 8,201 people, down 13%; Oakland holds 54% of the count",
+    publisher: "Alameda County Health · Housing and Homelessness Services (2026 Point-in-Time Count report)",
+    geography: "Alameda County · Oakland",
+    county: "Alameda",
+    topic: "Point-in-Time Count · Homelessness data · Shelter capacity",
+    articleType: "reporting",
+    sourceUrl: "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=2520&dbid=0&repo=ACH-DocumentLibrary",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED (county report figures; the County's explanations for the decline are a DOCUMENTED CLAIM) · Tier 1 · Reviewed October 28. Alameda County Health posted the full 2026 Point-in-Time Count report on its PIT page by October 27 (PDF metadata: 'Final Alameda County 2026 PIT Report', 81 pages, prepared with Focus Strategies, Simtech Solutions and View Community Advisors, created October 26). It confirms the initial results Bay Evidence carried since the October 19 correction (COR-006): 8,201 people, down 13% from 9,450 in 2024. Of those, 5,202 were unsheltered (down 18% from 6,343) and 2,999 were sheltered (down about 3% from 3,107), so 37% were sheltered. Bay Evidence checked that the components add up for 2022, 2024 and 2026 and that the 13%, 18% and 3% changes match the counts. New in the full report: Oakland accounted for about 54% of the county count, 4,410 people (1,715 sheltered, 2,695 unsheltered), against roughly 25% of the county's population; the report says the largest decreases were in Oakland and Mid County, while East County's share grew. Fremont's share of the unsheltered count rose from 9.6% to 12.7% and Berkeley's from 7.0% to 8.8%. On the count night 2,999 of 3,877 shelter, transitional and safe-haven beds were occupied (77%); the report says more than 250 shelter beds added at the end of 2025 were not yet occupied in January. Black, African American or African residents were 3,476 people, 42.4% of the count, versus about 9.6% of the county population. The report counts 535 veterans (6.8% of adults) and 4,096 chronically homeless people, up from 3,832 in 2024, but it says the chronic-homelessness and disability methods changed between counts, so that rise is not a like-for-like comparison. For the first time the survey (2,074 responses) included sheltered people, which also limits comparisons with earlier survey findings. Two discrepancies in the report: it says overall homelessness fell 17% and unsheltered homelessness 28% since 2022, but its own counts (9,747 and 7,135 in 2022) give about 16% and 27%. It also dates the count both January 21 and 'the morning of January 22'; the sheltered figures are for the night of January 21 and the unsheltered enumeration was the morning of January 22. Boundaries: a single-night estimate, not an annual count; people who are doubled up or couch surfing are excluded. The report says outreach, shelter, housing and the Encampment Resolution Fund 'likely contributed' to the decline; that is the County's interpretation, and the count cannot establish cause. The report says the counts were submitted to HUD by May 30 and reviewed by HUD technical-assistance providers; HUD's published 2026 CoC figures have not been checked.",
+  },
+  {
+    id: "NA-2026-10-28-OAK-GO-BOND-COMMITTEE-FORWARDS",
+    publishedAt: "2026-10-28",
+    title: "Oakland bond ordinance for remaining Measure U, KK and DD authority clears committee 4-0; Council hearing Dec. 1",
+    publisher: "City of Oakland · Special Finance & Management Committee (Legistar file 27-0135)",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Affordable housing finance · Measure U bonds · Public debt",
+    articleType: "reporting",
+    sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?ID=8280979&GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED (committee action; not adopted) · Tier 1 · Reviewed October 28. Legistar records that on October 27 the Special Finance & Management Committee voted 4-0 (Ramachandran, Wang, Brown, Unger) to approve the staff recommendation on file 27-0135 and forward it to the full Council, to be heard December 1, 2026, matching the staff schedule for a first reading. The ordinance would authorize borrowing Oakland's remaining voter-approved general obligation bond authority: $463.8M under Measure U, $32.5M under Measure KK and $35.8M under Measure DD. The staff report plans a first series of up to $300M, including an estimated $50M of Measure U money for affordable housing, and targets closing the week of March 15, 2027. An ordinance needs two Council readings; staff targets the second on December 15. No bond sale, project award or expenditure is established. See the October 22 brief for how this relates to the $50M allocation adopted October 20 (27-0112).",
+  },
+  {
     id: "NA-2026-10-27-FREMONT-WINTER-RELIEF-YEAR-ROUND",
     publishedAt: "2026-10-27",
     title: "Fremont to run Winter Relief year-round with $3M in state budget money, starting with the Washington Boulevard underpass encampment",
