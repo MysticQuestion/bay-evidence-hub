@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-29T08:30-07:00",
+  "generated_through": "2026-10-29T08:55:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1154,6 +1154,39 @@
             "target": "CLM-BAYAREA-INTERIM-BEDS-RATIO-FRAMING"
           }
         ]
+      },
+      {
+        "id": "RES-OAKLAND-2026-KAUR-ENCAMPMENT-CLOSURES-GRANTS-PASS",
+        "title": "Homeless Encampment Closures Before and After City of Grants Pass v Johnson",
+        "authors": [
+          "Prabhleen Kaur",
+          "C. J. Gabbe",
+          "Katherine B. Saxton",
+          "Micah R. Lattanner",
+          "Jamie Suki Chang"
+        ],
+        "institution": "American Journal of Public Health; authors affiliated with UC Berkeley, Santa Clara University, and the University of Wisconsin",
+        "publication_type": "PEER_REVIEWED_JOURNAL_ARTICLE",
+        "publication_date": "2026-05-28",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-10-29",
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/42208012/",
+          "https://doi.org/10.2105/AJPH.2026.308473",
+          "https://socialwelfare.berkeley.edu/node/1785"
+        ],
+        "evidence_tier": 4,
+        "geography": [
+          "Oakland",
+          "Alameda County",
+          "California"
+        ],
+        "study_period": "January 2021 through December 2024; pre-period January 2021-June 2024 and post-period July-December 2024",
+        "method": "Descriptive statistics and geospatial analysis of 785 publicly reported Oakland encampment-closure records, comparing activity before and after the June 2024 Grants Pass decision. The authors geocoded closure locations, evaluated repeated closures, and compared the census-tract distribution of activity.",
+        "reported_findings": "The accessible abstract reports a significant post-decision increase and broader spatial distribution. Institutional summaries report mean monthly closures rising from 14.4 before the decision to 32.2 during the six-month post-period; 156 sites were reportedly closed more than once, one as many as 18 times, and the geographic center of closure activity shifted about 1.5 miles toward East Oakland. Post-period activity occurred in tracts with lower household incomes, higher poverty, larger Hispanic and Black shares, and smaller White and Asian or Pacific Islander shares.",
+        "limitations": "Observational before-and-after design with only six post-decision months. The study cannot isolate the Supreme Court ruling from Oakland policy, staffing, reporting, seasonal, or other contemporaneous changes. Closure reports are not counts of unique encampments or people, and repeat reports may reflect re-formation, incomplete closure, or reporting practices. The accessible materials do not measure housing placement, health outcomes, displacement destinations, or reductions in homelessness. The authors' statement that repeated closures are ineffective is an interpretation of recurrence, not a causal outcome evaluation.",
+        "funding": "PubMed classifies the article as non-US-government-supported research. Specific grant amounts, sponsor roles, and author conflict disclosures were not available in the accessible abstract and require full-text confirmation.",
+        "relationships": []
       }
     ],
     "data_releases_metrics": [
@@ -2591,7 +2624,7 @@
     },
     {
       "review_date": "2026-10-29",
-      "window": "2026-10-28T07:40-07:00/2026-10-29T08:00-07:00",
+      "window": "2026-10-28T07:40:00-07:00/2026-10-29T08:55:00-07:00",
       "ledger": "newsroom run 2026-10-29",
       "dispositions": [
         {
@@ -2623,8 +2656,9 @@
         },
         {
           "item": "Public Health Post summary of Kaur et al. study on Oakland encampment closures after Grants Pass (October 27)",
-          "label": "UNVERIFIED",
-          "decision": "Hold; secondary summary. Locate the underlying paper and review methods, period and data before any research entry."
+          "label": "PARTIALLY_VERIFIED",
+          "decision": "Add the peer-reviewed AJPH article to the research corpus after reviewing PubMed metadata, the abstract and institutional methods summaries. Record the reported increase and geographic shift as descriptive findings; do not infer that Grants Pass alone caused the change or that closure reports measure unique encampments, people, housing outcomes or reductions in homelessness.",
+          "record": "RES-OAKLAND-2026-KAUR-ENCAMPMENT-CLOSURES-GRANTS-PASS"
         },
         {
           "item": "Transparent.city analysis of Oakland 311 encampment reports (October 23)",
