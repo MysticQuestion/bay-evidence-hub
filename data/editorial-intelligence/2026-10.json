@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-28T08:35:00-07:00",
+  "generated_through": "2026-10-29T09:18:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -639,6 +639,44 @@
             "target": "CLM-ALAMEDA-PIT-2026-SINCE-2022-PERCENTS"
           }
         ]
+      },
+      {
+        "id": "DEV-BERKELEY-2026-10-27-ASHBY-EAST-LOT-ENRA",
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-10-29",
+        "source_urls": [
+          "https://berkeleyca.gov/sites/default/files/2026-10-27%20Item%2030%20Ashby%20BART%20East%20Lot%20Developer%20Selection.pdf",
+          "https://berkeleyca.gov/your-government/city-council/city-council-agendas/city-council-2026-10-27",
+          "https://www.berkeleyside.org/2026/10/28/ashby-bart-housing-south-berkeley-affordable"
+        ],
+        "evidence_tier": 3,
+        "headline": "Berkeley Council reportedly authorizes exclusive negotiations with SAHA team for 174 affordable homes at Ashby BART east lot",
+        "date": "2026-10-27",
+        "geography": [
+          "Berkeley",
+          "Alameda County"
+        ],
+        "what_changed": "Prior state: the October 27 action-calendar staff report (item 30) recommended an Exclusive Negotiating Rights Agreement with the SAHA team (Related California/The Kelsey as alternate) and a $1 million predevelopment reservation; Bay Evidence held the outcome on October 28. Berkeleyside (October 28) reports the Council approved it unanimously. Berkeley's annotated agenda was not yet posted when checked October 29, so the vote is a documented claim.",
+        "operative_stage": "EXCLUSIVE_NEGOTIATION_AUTHORIZED_REPORTED",
+        "why_it_matters": "The east lot is one of two Ashby BART housing sites; the SAHA proposal is 174 units (341 bedrooms), 100% affordable, including 12 for-sale townhomes. Staff report affordability mix: 48 units at 30% AMI, 51 at 50%, 62 at 60%, 12 for-sale at 70% (Berkeleyside reports 80%). 25% of units set aside for residents with disabilities. The staff report's listed affordability categories total 173 units against its stated 174; it does not identify the remaining unit.",
+        "unresolved": [
+          "Annotated agenda or adopted resolutions confirming the vote",
+          "ENRA execution and terms",
+          "City acquisition of the east lot from BART",
+          "Whether the additional $7 million ('may also be eligible' per staff report) is later committed",
+          "Townhome AMI level (staff report 70% vs Berkeleyside 80%)",
+          "Why the listed affordability categories total 173 units against the stated 174-unit proposal"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "ORG-BERKELEY-CITY"
+          },
+          {
+            "type": "associated_with",
+            "target": "JRN-NICO-SAVIDGE"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -947,7 +985,45 @@
         ]
       }
     ],
-    "litigation_judicial": [],
+    "litigation_judicial": [
+      {
+        "id": "JUD-US-9C-2026-10-26-BERKELEY-HARRISON-STAY",
+        "case_names": [
+          "Berkeley Homeless Union v. City of Berkeley, Nos. 25-7341, 26-842, 26-2755, 26-2820, 26-6170, 26-6177",
+          "Prado v. City of Berkeley, No. 26-2823"
+        ],
+        "court": "U.S. Court of Appeals for the Ninth Circuit",
+        "decision_date": "2026-10-26",
+        "holding_or_stage": "Published per curiam order (Thomas, Christen, Bumatay; Bumatay concurring in part and dissenting in part). Stay pending appeal GRANTED to the extent the district court's orders prevent the City from abating and clearing the Eighth-and-Harrison encampment (leptospirosis public-health risk) or removing remaining vehicles; otherwise DENIED without prejudice, leaving in place the ADA interactive-process relocation requirements for seven disabled BHU members and the property-handling requirements. The City's Article III challenge to the citywide scope of the final judgment was rejected on the current record. Appeals consolidated and placed on the February calendar; administrative stay denied as moot.",
+        "authority_boundary": "Interim stay ruling only; no merits decision on the ADA, Fourth Amendment or state-created-danger claims; no finding on housing placements or on current conditions at the site.",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-29",
+        "evidence_tier": 1,
+        "source_urls": [
+          "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/10/26/26-2820.pdf",
+          "https://www.ca9.uscourts.gov/decisions/opinions/",
+          "https://www.dailycal.org/news/city/appeals-court-rules-berkeley-can-close-harrison-encampment-but-must-keep-protections-in-place/article_be19fb00-e8c6-4ec2-aae9-0aea621d812d.html"
+        ],
+        "relationships": [
+          {
+            "type": "affects",
+            "target": "DEV-BERKELEY-2026-09-15-EIGHTH-HARRISON"
+          },
+          {
+            "type": "affects",
+            "target": "PROG-BERKELEY-2026-HARRISON-CLOSURE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-BERKELEY-CITY"
+          },
+          {
+            "type": "associated_with",
+            "target": "CLM-BERKELEY-2026-LEPTOSPIROSIS-LOCATION"
+          }
+        ]
+      }
+    ],
     "research_literature": [
       {
         "id": "RES-CA-2026-VSSR-FINAL-EVALUATION",
@@ -1079,6 +1155,39 @@
             "target": "CLM-BAYAREA-INTERIM-BEDS-RATIO-FRAMING"
           }
         ]
+      },
+      {
+        "id": "RES-OAKLAND-2026-KAUR-ENCAMPMENT-CLOSURES-GRANTS-PASS",
+        "title": "Homeless Encampment Closures Before and After City of Grants Pass v Johnson",
+        "authors": [
+          "Prabhleen Kaur",
+          "C. J. Gabbe",
+          "Katherine B. Saxton",
+          "Micah R. Lattanner",
+          "Jamie Suki Chang"
+        ],
+        "institution": "American Journal of Public Health; authors affiliated with UC Berkeley, Santa Clara University, and the University of Wisconsin",
+        "publication_type": "PEER_REVIEWED_JOURNAL_ARTICLE",
+        "publication_date": "2026-05-28",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-10-29",
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/42208012/",
+          "https://doi.org/10.2105/AJPH.2026.308473",
+          "https://socialwelfare.berkeley.edu/node/1785"
+        ],
+        "evidence_tier": 4,
+        "geography": [
+          "Oakland",
+          "Alameda County",
+          "California"
+        ],
+        "study_period": "January 2021 through December 2024; pre-period January 2021-June 2024 and post-period July-December 2024",
+        "method": "Descriptive statistics and geospatial analysis of 785 publicly reported Oakland encampment-closure records, comparing activity before and after the June 2024 Grants Pass decision. The authors geocoded closure locations, evaluated repeated closures, and compared the census-tract distribution of activity.",
+        "reported_findings": "The accessible abstract reports a significant post-decision increase and broader spatial distribution. Institutional summaries report mean monthly closures rising from 14.4 before the decision to 32.2 during the six-month post-period; 156 sites were reportedly closed more than once, one as many as 18 times, and the geographic center of closure activity shifted about 1.5 miles toward East Oakland. Post-period activity occurred in tracts with lower household incomes, higher poverty, larger Hispanic and Black shares, and smaller White and Asian or Pacific Islander shares.",
+        "limitations": "Observational before-and-after design with only six post-decision months. The study cannot isolate the Supreme Court ruling from Oakland policy, staffing, reporting, seasonal, or other contemporaneous changes. Closure reports are not counts of unique encampments or people, and repeat reports may reflect re-formation, incomplete closure, or reporting practices. The accessible materials do not measure housing placement, health outcomes, displacement destinations, or reductions in homelessness. The authors' statement that repeated closures are ineffective is an interpretation of recurrence, not a causal outcome evaluation.",
+        "funding": "PubMed classifies the article as non-US-government-supported research. Specific grant amounts, sponsor roles, and author conflict disclosures were not available in the accessible abstract and require full-text confirmation.",
+        "relationships": []
       }
     ],
     "data_releases_metrics": [
@@ -1926,6 +2035,46 @@
             "target": "POL-CA-2026-AB1924"
           }
         ]
+      },
+      {
+        "id": "JRN-NICO-SAVIDGE",
+        "name": "Nico Savidge",
+        "outlet": "Berkeleyside",
+        "public_role": "Reporter covering housing and development in Berkeley",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-29",
+        "source_urls": [
+          "https://www.berkeleyside.org/author/nico-savidge"
+        ],
+        "public_profile_url": "https://www.berkeleyside.org/author/nico-savidge",
+        "geography": [
+          "Berkeley",
+          "Alameda County"
+        ],
+        "topics": [
+          "Housing",
+          "Development",
+          "Transit-oriented development"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Ashby BART housing: Berkeley advances 174-unit affordable project",
+            "publication_date": "2026-10-28",
+            "url": "https://www.berkeleyside.org/2026/10/28/ashby-bart-housing-south-berkeley-affordable",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "DEV-BERKELEY-2026-10-27-ASHBY-EAST-LOT-ENRA"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-BERKELEY-2026-10-27-ASHBY-EAST-LOT-ENRA"
+          }
+        ]
       }
     ],
     "photo_media_assets": [],
@@ -2471,6 +2620,61 @@
           "item": "Lovable branding regression check",
           "label": "VERIFIED",
           "decision": "No public-facing Lovable badge or branding was found in source/deployment checks; preserve existing guard."
+        }
+      ]
+    },
+    {
+      "review_date": "2026-10-29",
+      "window": "2026-10-28T07:40:00-07:00/2026-10-29T08:55:00-07:00",
+      "ledger": "newsroom run 2026-10-29",
+      "dispositions": [
+        {
+          "item": "Ninth Circuit order, Berkeley Homeless Union v. City of Berkeley (Nos. 25-7341 et al.), filed October 26",
+          "label": "VERIFIED",
+          "decision": "Publish a brief from the published order: stay granted for clearing the Harrison encampment and removing vehicles; denied for ADA relocation and property protections; appeals on the February calendar. Union attorney's characterization kept attributed.",
+          "record": "JUD-US-9C-2026-10-26-BERKELEY-HARRISON-STAY"
+        },
+        {
+          "item": "Berkeley Ashby BART East Lot developer selection, October 27 Council",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Publish an attributed journalism entry (Berkeleyside reports unanimous approval) anchored to the Tier 1 staff report; annotated agenda not yet posted. Staff report and Berkeleyside differ on townhome AMI (70% vs 80%) and on whether $7M is committed.",
+          "record": "DEV-BERKELEY-2026-10-27-ASHBY-EAST-LOT-ENRA"
+        },
+        {
+          "item": "Alameda County October 27 Board items 20 (vendor pool, 50 vendors), 33 (500 Lake Park $3.2M) and 34 (3135 San Pablo $4.375M)",
+          "label": "UNVERIFIED (outcome)",
+          "decision": "Hold. Granicus says minutes 'have not been published'; only the agenda and staff letters are available. Search-engine summaries asserting approval are not evidence. Next: recheck Granicus minutes; if still absent by November 2, use the meeting video index or Clerk of the Board."
+        },
+        {
+          "item": "Oakland Rules & Legislation October 29 (27-0164 Rent Board appointment; 27-0135 scheduling)",
+          "label": "VERIFIED (agenda only)",
+          "decision": "No publication; meeting is later today and the items are scheduling/appointment matters."
+        },
+        {
+          "item": "Oakland 27-0181 homelessness emergency renewal (Assembly docket summary)",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "No publication; routine 14-day renewal, docket summaries are not primary evidence."
+        },
+        {
+          "item": "Public Health Post summary of Kaur et al. study on Oakland encampment closures after Grants Pass (October 27)",
+          "label": "PARTIALLY_VERIFIED",
+          "decision": "Add the peer-reviewed AJPH article to the research corpus after reviewing PubMed metadata, the abstract and institutional methods summaries. Record the reported increase and geographic shift as descriptive findings; do not infer that Grants Pass alone caused the change or that closure reports measure unique encampments, people, housing outcomes or reductions in homelessness.",
+          "record": "RES-OAKLAND-2026-KAUR-ENCAMPMENT-CLOSURES-GRANTS-PASS"
+        },
+        {
+          "item": "Transparent.city analysis of Oakland 311 encampment reports (October 23)",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Hold as a data lead; 311 report counts are not encampment counts. Next: reproduce from the Oakland open-data 311 dataset before use."
+        },
+        {
+          "item": "Local discovery run (GitHub Actions unavailable): 3 Crossref candidates (oral health pilot, Barcelona realist protocol, wall-material AHP)",
+          "label": "OUTSIDE_GEOGRAPHIC_PRIORITY_OR_METADATA_ONLY",
+          "decision": "No publication; no Bay Area or California nexus established."
+        },
+        {
+          "item": "Carried holds: Oakland 27-0113/27-0037 (November 10), Berkeley preschool encampment buffer (reported November 17), San Jose 26-1035, Winter Nights, SF Chronicle welfare exemption, 3403 Piedmont",
+          "label": "UNCHANGED",
+          "decision": "Not rechecked this run beyond Oakland Legistar; next action dates unchanged."
         }
       ]
     }
