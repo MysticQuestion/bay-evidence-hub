@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-29T08:55:00-07:00",
+  "generated_through": "2026-10-29T09:18:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -658,13 +658,14 @@
         ],
         "what_changed": "Prior state: the October 27 action-calendar staff report (item 30) recommended an Exclusive Negotiating Rights Agreement with the SAHA team (Related California/The Kelsey as alternate) and a $1 million predevelopment reservation; Bay Evidence held the outcome on October 28. Berkeleyside (October 28) reports the Council approved it unanimously. Berkeley's annotated agenda was not yet posted when checked October 29, so the vote is a documented claim.",
         "operative_stage": "EXCLUSIVE_NEGOTIATION_AUTHORIZED_REPORTED",
-        "why_it_matters": "The east lot is one of two Ashby BART housing sites; the SAHA proposal is 174 units (341 bedrooms), 100% affordable, including 12 for-sale townhomes. Staff report affordability mix: 48 units at 30% AMI, 51 at 50%, 62 at 60%, 12 for-sale at 70% (Berkeleyside reports 80%). 25% of units set aside for residents with disabilities.",
+        "why_it_matters": "The east lot is one of two Ashby BART housing sites; the SAHA proposal is 174 units (341 bedrooms), 100% affordable, including 12 for-sale townhomes. Staff report affordability mix: 48 units at 30% AMI, 51 at 50%, 62 at 60%, 12 for-sale at 70% (Berkeleyside reports 80%). 25% of units set aside for residents with disabilities. The staff report's listed affordability categories total 173 units against its stated 174; it does not identify the remaining unit.",
         "unresolved": [
           "Annotated agenda or adopted resolutions confirming the vote",
           "ENRA execution and terms",
           "City acquisition of the east lot from BART",
           "Whether the additional $7 million ('may also be eligible' per staff report) is later committed",
-          "Townhome AMI level (staff report 70% vs Berkeleyside 80%)"
+          "Townhome AMI level (staff report 70% vs Berkeleyside 80%)",
+          "Why the listed affordability categories total 173 units against the stated 174-unit proposal"
         ],
         "relationships": [
           {
@@ -999,7 +1000,7 @@
         "last_verified": "2026-10-29",
         "evidence_tier": 1,
         "source_urls": [
-          "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/10/26/25-7341.pdf",
+          "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/10/26/26-2820.pdf",
           "https://www.ca9.uscourts.gov/decisions/opinions/",
           "https://www.dailycal.org/news/city/appeals-court-rules-berkeley-can-close-harrison-encampment-but-must-keep-protections-in-place/article_be19fb00-e8c6-4ec2-aae9-0aea621d812d.html"
         ],
