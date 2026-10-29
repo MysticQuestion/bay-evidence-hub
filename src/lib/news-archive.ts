@@ -27,6 +27,34 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
   {
+    id: "NA-2026-10-29-BERKELEY-HARRISON-NINTH-CIRCUIT-STAY",
+    publishedAt: "2026-10-29",
+    title: "Ninth Circuit lets Berkeley finish clearing Eighth and Harrison encampment but keeps disability relocation and property protections",
+    publisher: "U.S. Court of Appeals for the Ninth Circuit (Berkeley Homeless Union v. City of Berkeley, No. 25-7341 et al.)",
+    geography: "Berkeley · Alameda County",
+    county: "Alameda",
+    topic: "Encampment litigation · Disability accommodation · Public health",
+    articleType: "reporting",
+    sourceUrl: "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/10/26/25-7341.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED · Tier 1 (published Ninth Circuit order) · Reviewed October 29. On October 26 a Ninth Circuit panel (Judges Sidney R. Thomas, Morgan B. Christen and Patrick J. Bumatay) ruled on Berkeley's emergency motion in the consolidated Berkeley Homeless Union appeals (Nos. 25-7341, 26-842, 26-2755, 26-2820, 26-6170, 26-6177, and the related Prado v. City of Berkeley appeal, 26-2823). The stay pending appeal was granted in part and denied in part without prejudice; the administrative stay was denied as moot. Granted: to the extent Judge Edward Chen's orders prevent the City from abating and clearing the Eighth-and-Harrison encampment, citing the public-health risk from leptospirosis the City detected in the camp, and from removing any vehicles that remain. The panel said the City 'may clear the Harrison Encampment without delay.' Denied: the City did not show irreparable harm from the district court's requirements that it run an ADA interactive process to help seven disabled Berkeley Homeless Union members relocate within Berkeley, and that it not summarily destroy disabled members' property without relocation assistance and storage (staff need not handle observably contaminated items). The panel also rejected, on the current record, the City's argument that the final judgment improperly extended protection to all union members citywide, noting the City agreed to that form of judgment at a July 17 hearing. Context from the order: primary abatement work took place September 15-17; the City told the district court on October 20 that at least a few union members remained. The appeals were consolidated and set for the court's February calendar at the parties' joint request; merits briefing is incomplete. Judge Bumatay concurred in part and dissented in part, saying the stay should have been granted in full. Boundaries: this is an interim stay ruling, not a decision on the merits, and it does not establish housing placements for people who lived at the site. Bay Evidence's earlier note stands: Berkeley's June 10 health memo placed the two severe human leptospirosis cases in an RV about a mile away, not at Harrison; the order describes leptospirosis detected in the camp. Daily Californian coverage (October 29) quotes the union's attorney calling the result a historic citywide injunction; that characterization is the union's.",
+  },
+  {
+    id: "NA-2026-10-29-BERKELEY-ASHBY-EAST-LOT-SAHA",
+    publishedAt: "2026-10-29",
+    title: "Berkeley moves to negotiate 174 affordable homes at Ashby BART east lot with SAHA team",
+    publisher: "Berkeleyside (Nico Savidge) · City of Berkeley staff report",
+    geography: "Berkeley · Alameda County",
+    county: "Alameda",
+    topic: "Affordable housing · Transit-oriented development · Homeownership",
+    articleType: "reporting",
+    sourceUrl: "https://www.berkeleyside.org/2026/10/28/ashby-bart-housing-south-berkeley-affordable",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "DOCUMENTED CLAIM (Council vote reported by Berkeleyside; Berkeley's annotated agenda not yet posted) · Proposal VERIFIED from the City staff report (Tier 1) · Reviewed October 29. Berkeleyside reports that on October 27 the City Council unanimously authorized exclusive negotiations with the SAHA team (Satellite Affordable Housing Associates, Habitat for Humanity East Bay/Silicon Valley and Deborah D. Matthews Consulting) for the 1.9-acre Ashby BART east lot, with Related California and The Kelsey as the alternate team. The staff report (Action item 30) recommended an Exclusive Negotiating Rights Agreement and reserving $1 million in Affordable Housing Mitigation Fees for master planning and predevelopment. It describes the SAHA proposal as 174 units with 341 bedrooms in two phases: a 100% affordable rental building with 48 units at 30% of area median income, 51 at 50% and 62 at 60%, plus 12 for-sale townhomes at 70% AMI (Berkeleyside reports 80% for the townhomes; the staff report says 70%). 25% of units are to be set aside for residents with disabilities. The staff report says the team 'may also be eligible' for another $7 million in reserved City development funds later; Berkeleyside describes that money as committed. Officials told Berkeleyside construction could finish at the end of 2031. Boundaries: an exclusive negotiating right and predevelopment reservation are not a development approval, a land transfer, a loan agreement or construction financing. The City is still to acquire the east lot from BART. The proposal does not set aside units specifically for people experiencing homelessness.",
+  },
+  {
     id: "NA-2026-10-28-ALAMEDA-PIT-2026-FULL-REPORT",
     publishedAt: "2026-10-28",
     title: "Alameda County's full 2026 homeless count report confirms 8,201 people, down 13%; Oakland holds 54% of the count",
