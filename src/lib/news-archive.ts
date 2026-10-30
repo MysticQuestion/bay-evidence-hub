@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
   {
+    id: "NA-2026-10-30-OAKLAND-LIBERATION-PARK-CONSTRUCTION",
+    publishedAt: "2026-10-30",
+    title: "East Oakland's 119-unit Residences at Liberation Park starts construction, with 30 homes set aside for special-needs and homeless households",
+    publisher: "The Oaklandside (Natalie Orenstein) · Commercial Observer · CTCAC/CDLAC staff report CA-25-822",
+    geography: "East Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Affordable housing · Supportive housing · Public financing",
+    articleType: "reporting",
+    sourceUrl: "https://oaklandside.org/2026/10/28/liberation-park-residences-east-oakland-groundbreaking/",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "PARTIALLY VERIFIED \u00b7 Project terms VERIFIED from Tier 1 public records; construction start and the Wells Fargo financing are DOCUMENTED CLAIMS (Tier 3 reporting) \u00b7 Reviewed October 30. The Oaklandside (Natalie Orenstein, October 28) reports that the Residences at Liberation Park, a Black Cultural Zone and Eden Housing project at Foothill Boulevard and 73rd Avenue next to Eastmont Town Center, broke ground October 28. Commercial Observer (October 28) reports that Wells Fargo is providing $82 million in construction debt and $57 million in Low-Income Housing Tax Credit equity, that $135 million in development costs is financed with other public and private sources including Alameda County, the City of Oakland, California HCD and the Oakland Housing Authority, and that construction will take about three years. Public records: the CTCAC/CDLAC staff report for project CA-25-822 (December 10, 2025) recommended $6,173,038 in annual federal 4% tax credits and $35,680,881 in tax-exempt bond cap for 119 units at 2751 73rd Avenue (118 restricted plus one manager's unit; 10 studios, 44 one-bedroom, 33 two-bedroom, 32 three-bedroom) affordable at 20% to 60% of area median income: 19 units at 20% AMI, 24 at 30%, 25 at 40%, 29 at 50% and 21 at 60%. It restricts 30 units (25%) to special-needs populations under the homeless set-aside. Its application-stage budget was $126,627,376, with permanent sources of $35 million HCD AHSC, $7,767,171 Infill Infrastructure Grant (Catalytic) through the City, $28 million City of Oakland Measure U, $3.75 million general-partner equity and $52,110,205 tax-credit equity. Oakland's New Construction NOFA award list (January 14, 2025) shows the $28 million Measure U award to Eden Housing's Liberation Park Residences, 118 affordable units with 30 for people experiencing homelessness. Discrepancies preserved: the state report lists Chase Bank as construction lender and bond purchaser, while Commercial Observer reports Wells Fargo; the reported $135 million cost exceeds the $126.6 million application budget; Commercial Observer's $82 million, $57 million and $78 million figures should not be added together (a construction loan is normally repaid by permanent sources); The Oaklandside reports incomes of 30% to 80% AMI, but the state report's restrictions run from 20% to 60%; the state report projected completion in February 2028 while Commercial Observer's 'about three years' implies 2029. Boundaries: a groundbreaking is not housing delivered. No units are available yet, tenant selection has not begun, and the market hall phase is separate and not financed by these sources.",
+  },
+  {
     id: "NA-2026-10-29-BERKELEY-HARRISON-NINTH-CIRCUIT-STAY",
     publishedAt: "2026-10-29",
     title: "Ninth Circuit lets Berkeley finish clearing Eighth and Harrison encampment but keeps disability relocation and property protections",
