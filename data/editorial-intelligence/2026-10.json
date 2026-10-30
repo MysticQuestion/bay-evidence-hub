@@ -686,7 +686,8 @@
           "https://www.treasurer.ca.gov/sites/default/files/ctcac/CA-25-822.pdf",
           "https://cao-94612.s3.us-west-2.amazonaws.com/documents/2024-NOFA-Awards-and-Pipeline-as-of-January-14-2025.pdf",
           "https://oaklandside.org/2026/10/28/liberation-park-residences-east-oakland-groundbreaking/",
-          "https://commercialobserver.com/2026/10/wells-fargo-construction-financing-oakland-affordable-housing/"
+          "https://commercialobserver.com/2026/10/wells-fargo-construction-financing-oakland-affordable-housing/",
+          "https://oakland.legistar.com/LegislationDetail.aspx?G=15529D0E-EFE8-4C09-817E-C&GUID=59F8CC6B-42A1-4460-BCB9-4D35EB4B254E&ID=8252686&Options=&Search="
         ],
         "evidence_tier": 1,
         "headline": "Residences at Liberation Park (2751 73rd Ave., East Oakland) reportedly starts construction: 119 units, 30 homeless/special-needs set-aside",
@@ -703,6 +704,7 @@
           "Construction lender: Chase Bank in the CTCAC report vs Wells Fargo per Commercial Observer",
           "Total development cost: $126.6 million at application vs $135 million reported",
           "Income range: CTCAC 20%-60% AMI vs The Oaklandside 30%-80%",
+          "Unit mix: CTCAC lists 44 one-bedroom units; Eden Housing and Black Cultural Zone pages list 40, making their displayed bedroom counts total 115 rather than 119",
           "Completion date: February 2028 (CTCAC projection) vs about three years (Commercial Observer)",
           "How the 30 set-aside units will be referred (Coordinated Entry or other)"
         ],
@@ -718,6 +720,10 @@
           {
             "type": "associated_with",
             "target": "FUND-OAKLAND-MEASURE-U-LIBERATION-PARK"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-OAKLAND-AHSC-LIBERATION-PARK"
           }
         ]
       }
@@ -1042,6 +1048,31 @@
         "currency": "USD",
         "monetary_stage": "AWARDED",
         "outcome_boundary": "Award and state reservation documented. Loan execution, disbursement and the reported October 2026 financing close are not independently confirmed from public records.",
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "DEV-OAKLAND-2026-10-28-LIBERATION-PARK-CONSTRUCTION-START"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-OAKLAND-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-OAKLAND-AHSC-LIBERATION-PARK",
+        "name": "City of Oakland AHSC acceptance and appropriation authority: Residences at Liberation Park",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-30",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?G=15529D0E-EFE8-4C09-817E-C&GUID=59F8CC6B-42A1-4460-BCB9-4D35EB4B254E&ID=8252686&Options=&Search="
+        ],
+        "evidence_tier": 1,
+        "amount": 44661404,
+        "amount_text": "Up to $44,661,404 in loan and grant funds under California's Round 8 Affordable Housing and Sustainable Communities program",
+        "currency": "USD",
+        "monetary_stage": "AUTHORIZED_TO_ACCEPT_AND_APPROPRIATE",
+        "outcome_boundary": "Oakland Legistar records Resolution No. 91372 C.M.S. as passed October 20, 2026. The authority is not proof of receipt, disbursement, expenditure, construction completion, occupancy or outcome.",
         "relationships": [
           {
             "type": "funds",
