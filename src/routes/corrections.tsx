@@ -17,6 +17,17 @@ export const Route = createFileRoute("/corrections")({
 
 const CORRECTIONS = [
   {
+    id: "COR-010",
+    date: "2026-10-30",
+    subject: "Ashby BART east-lot action verification status",
+    sourceUrl:
+      "https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-10-27%20Annotated%20Agenda%20-%20Council.pdf",
+    correction:
+      "The October 27 Ashby BART east-lot archive item has been upgraded from DOCUMENTED_CLAIM to VERIFIED after Berkeley posted its official annotated agenda recording adoption of Resolutions 72,500-N.S. and 72,501-N.S. by all ayes.",
+    note:
+      "The verification upgrade confirms the development-team selection and fee reservation. It does not establish execution of an exclusive-negotiating agreement, financing, entitlements, construction, occupancy, or outcomes.",
+  },
+  {
     id: "COR-009",
     date: "2026-10-27",
     subject: "California 2026 Budget Act amendment identifier",
