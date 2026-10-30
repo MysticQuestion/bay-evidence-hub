@@ -2305,6 +2305,26 @@
             "target": "FUND-CA-SB113-FREMONT-SHELTER-DSS"
           }
         ]
+      },
+      {
+        "last_verified": "2026-10-30",
+        "source_urls": [
+          "https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-10-27%20Annotated%20Agenda%20-%20Council.pdf",
+          "https://berkeleyca.gov/sites/default/files/legislation/1.1%20Ashby%20BART%20ENRA_0.pdf"
+        ],
+        "evidence_tier": 1,
+        "id": "COR-010",
+        "status": "VERIFIED",
+        "prior_value": "DOCUMENTED_CLAIM — the October 27 Ashby BART east-lot development-team selection was supported by the staff report and contemporaneous reporting, while the official annotated agenda was not yet available.",
+        "new_value": "VERIFIED — Berkeley's posted annotated agenda records adoption of Resolutions 72,500-N.S. and 72,501-N.S. by all ayes, approving the development team and reserving specified fees.",
+        "reason": "The October 30 availability of the official annotated agenda supplies the controlling meeting-action record. Bay Evidence upgraded the existing development and archive note without changing the bounded stage: exclusive negotiation is authorized; later financing, entitlements, construction, occupancy, and outcomes are not established.",
+        "public_url": "https://bayevidence.com/corrections#COR-010",
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "DEV-BERKELEY-2026-10-27-ASHBY-EAST-LOT-ENRA"
+          }
+        ]
       }
     ]
   },
