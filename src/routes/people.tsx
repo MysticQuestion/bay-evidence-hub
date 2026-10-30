@@ -17,6 +17,40 @@ export const Route = createFileRoute("/people")({
 });
 
 const JOURNALISTS = [
+  {
+    id: "JRN-NATALIE-ORENSTEIN",
+    name: "Natalie Orenstein",
+    outlet: "The Oaklandside",
+    role: "Reporter covering housing and homelessness in Oakland",
+    geographies: ["Oakland", "Alameda County"],
+    topics: ["Housing", "Homelessness", "Affordable housing"],
+    profile: "https://oaklandside.org/author/natalie-orenstein/",
+    lastVerified: "October 30, 2026",
+    articles: [
+      {
+        title: "Affordable housing rising on long-vacant Eastmont lot",
+        date: "2026-10-28",
+        url: "https://oaklandside.org/2026/10/28/liberation-park-residences-east-oakland-groundbreaking/",
+      },
+    ],
+  },
+  {
+    id: "JRN-NICO-SAVIDGE",
+    name: "Nico Savidge",
+    outlet: "Berkeleyside",
+    role: "Reporter covering housing and development in Berkeley",
+    geographies: ["Berkeley", "Alameda County"],
+    topics: ["Housing", "Development", "Transit-oriented development"],
+    profile: "https://www.berkeleyside.org/author/nico-savidge",
+    lastVerified: "October 29, 2026",
+    articles: [
+      {
+        title: "Ashby BART housing: Berkeley advances 174-unit affordable project",
+        date: "2026-10-28",
+        url: "https://www.berkeleyside.org/2026/10/28/ashby-bart-housing-south-berkeley-affordable",
+      },
+    ],
+  },
 {
   "id": "JRN-JOYCE-CHU",
   "name": "Joyce Chu",
