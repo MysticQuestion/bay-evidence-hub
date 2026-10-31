@@ -27,6 +27,21 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- OCTOBER 2026 ----------
   {
+    id: "NA-2026-10-31-MARIN-RITTER-BHCIP-OPERATIONAL",
+    publishedAt: "2026-10-31",
+    title: "San Rafael's Ritter Center is operating as California's first announced Bond BHCIP Round 1 service site",
+    publisher: "California DHCS · Governor's Office · Ritter Center",
+    geography: "San Rafael · Marin County",
+    county: "Marin",
+    topic: "Behavioral health infrastructure · Proposition 1 · Homelessness services",
+    articleType: "reporting",
+    sourceUrl:
+      "https://www.dhcs.ca.gov/news/after-record-reductions-in-homelessness-governor-newsom-announces-opening-of-first-prop-1-funded-behavioral-health-facility/",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED operating stage · Statewide first-project and capacity figures are DOCUMENTED CLAIMS · Tier 1 and 2 · Reviewed October 31. On October 30, the Governor's Office and DHCS identified Ritter Center's new Health and Wellness Center at 800 A Street as the first Bond BHCIP Round 1 project to open and begin serving Californians. Ritter Center's own timeline says case management reopened at the new address June 3 and its medical clinic and behavioral-health departments opened there July 13; Downtown San Rafael records a grand-opening ceremony on October 15. The state announcement is therefore a formal program milestone, not the facility's first documented service day. Funding boundary: Ritter Center reported a $10,448,269.44 Bond BHCIP Round 1 award in 2025, and the state confirms the project is Bond BHCIP-funded; Bay Evidence has not reconciled the award against an executed agreement, disbursement or expenditure ledger. Capacity boundary: the state's 1,412 outpatient treatment slots and more than 7,000 people served annually are projections, not observed unduplicated utilization or outcomes. The state also reports 6,948 residential beds and 27,868 outpatient slots across Bond BHCIP and describes those as 102% and 104% of program goals. DHCS says its aggregate figures are grantee-reported estimates subject to change, so they should not be read as occupied beds, completed treatment episodes, housing placements or durable outcomes. Next evidence: executed funding documents, definitions for slots and people served, utilization by service and housing status, wait times, clinical and housing outcomes, and independent confirmation of the statewide first-project designation.",
+  },
+  {
     id: "NA-2026-10-30-OAKLAND-LIBERATION-PARK-CONSTRUCTION",
     publishedAt: "2026-10-30",
     title: "East Oakland's 119-unit Residences at Liberation Park starts construction, with 30 homes set aside for special-needs and homeless households",
@@ -778,7 +793,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
       "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
     intakeSource: "Manual editorial review",
     editorNote:
-      "Updated October 24, 2026 · VERIFIED · Tier 1. The original submission deadline was October 13; the current City RFQ page and procurement record show an extended deadline of October 30, 2026 at 2:00 p.m. PT, and the City has posted Addendum 01. Qualification creates eligibility for later opportunities as funding becomes available; it is not a contract award, appropriation, expenditure, service output, or outcome.",
+      "Updated October 31, 2026 · VERIFIED · Tier 1. The submission window closed after the extended October 30 deadline. The City page still identifies the 2026–2028 qualification process, but no respondent list, evaluation result or qualified-provider pool was located. Closure is not provider qualification, contract award, appropriation, expenditure, service output or outcome.",
   },
   {
     id: "NA-2026-09-07-048",
