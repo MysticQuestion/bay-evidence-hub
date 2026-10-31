@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-30T07:30:00-07:00",
+  "generated_through": "2026-10-31T08:54:00-07:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -414,7 +414,7 @@
       {
         "id": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION",
         "status": "VERIFIED",
-        "last_verified": "2026-10-24",
+        "last_verified": "2026-10-31",
         "source_urls": [
           "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
           "https://apps.oaklandca.gov/ContractOpportunities/Opportunity?num=428547",
@@ -427,15 +427,16 @@
           "Oakland",
           "Alameda County"
         ],
-        "prior_state": "The City RFQ and Bay Evidence archive record identified October 13, 2026 at 2:00 p.m. Pacific time as the submission deadline.",
-        "new_state": "The current City RFQ page and Oakland procurement record identify October 30, 2026 at 2:00 p.m. Pacific time as the submission deadline; the City page also links Addendum 01.",
-        "what_changed": "The submission window was extended by 17 calendar days, from October 13 to October 30. The procurement remains an open qualification process; the update is not a contract award or funding action.",
-        "operative_stage": "PROCUREMENT_OPEN_DEADLINE_EXTENDED",
-        "why_it_matters": "Analysis: prospective providers have additional time to submit qualifications for the 2026–2028 provider pool. Entry into the pool would establish eligibility for later opportunities as funding becomes available; it would not itself authorize, award, or spend money or demonstrate services or outcomes.",
+        "prior_state": "The City extended the Homelessness Services 2026–2028 RFQ submission deadline from October 13 to October 30, 2026 at 2:00 p.m. Pacific time.",
+        "new_state": "The October 30 deadline has passed. The City page still identifies the qualification process and deadline, but no respondent list, evaluation result, qualified-provider pool, project solicitation or contract award was located.",
+        "what_changed": "The procurement moved from an open, extended submission window to a closed submission stage. Closure of the window is not provider qualification, contract award, appropriation, expenditure, service output or outcome.",
+        "operative_stage": "PROCUREMENT_CLOSED_EVALUATION_PENDING",
+        "why_it_matters": "Analysis: the next consequential evidence is the qualified-provider list and any later project-specific solicitation or agreement. The closed deadline alone does not establish which providers applied or will receive work.",
         "unresolved": [
-          "The reason and exact terms of the extension stated in Addendum 01",
-          "Number and identity of qualified respondents after evaluation",
-          "Later solicitations, contracts, award amounts, expenditures, service outputs, and outcomes"
+          "Number and identity of respondents",
+          "Evaluation criteria application and scores",
+          "Qualified-provider list and notices",
+          "Later solicitations, contracts, award amounts, expenditures, service outputs and outcomes"
         ],
         "relationships": []
       },
@@ -724,6 +725,58 @@
           {
             "type": "associated_with",
             "target": "FUND-OAKLAND-AHSC-LIBERATION-PARK"
+          }
+        ]
+      },
+      {
+        "id": "DEV-MARIN-2026-10-30-RITTER-BHCIP-OPERATIONAL",
+        "headline": "California formally designates San Rafael's operating Ritter Center as the first Bond BHCIP Round 1 project to begin serving Californians",
+        "date": "2026-10-30",
+        "geography": [
+          "San Rafael",
+          "Marin County",
+          "California"
+        ],
+        "prior_state": "Ritter Center had received a Bond BHCIP Round 1 award, moved services to 800 A Street in stages, and says its medical clinic and behavioral-health departments opened there on July 13, 2026. A local downtown organization records a grand opening on October 15.",
+        "new_state": "On October 30, the Governor's Office and DHCS formally identified Ritter Center as the first Bond BHCIP Round 1 project to begin serving Californians. The milestone announcement postdates the facility's own reported operational opening and ceremony.",
+        "what_changed": "The state moved the project from an awarded infrastructure project to an officially announced operational milestone. The facility is open; the state's 1,412 outpatient slots and more than 7,000 people served annually are projections, not observed utilization or outcomes.",
+        "authority": "California Department of Health Care Services and Governor's Office October 30 announcement; Ritter Center operational timeline.",
+        "operative_stage": "FACILITY_OPERATING_STATE_MILESTONE_DESIGNATION_ANNOUNCED",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: a Bay Area Bond BHCIP project has advanced to service delivery, creating a concrete implementation record for Proposition 1. Future reporting should test actual access, utilization, continuity, funding, housing-service connections and patient outcomes rather than treating projected capacity as delivered impact.",
+        "unresolved": [
+          "Executed grant agreement and state disbursement history",
+          "Definition and denominator for the 1,412 outpatient treatment slots",
+          "Unduplicated patients served, service mix, wait times and continuity",
+          "How many clients are experiencing homelessness or housing insecurity",
+          "Observed behavioral-health, housing, hospitalization and justice-system outcomes",
+          "Independent confirmation that no other Bond BHCIP Round 1 project began service earlier"
+        ],
+        "last_verified": "2026-10-31",
+        "source_urls": [
+          "https://www.dhcs.ca.gov/news/after-record-reductions-in-homelessness-governor-newsom-announces-opening-of-first-prop-1-funded-behavioral-health-facility/",
+          "https://www.gov.ca.gov/2026/10/30/after-record-reductions-in-homelessness-governor-newsom-announces-opening-of-first-prop-1-funded-behavioral-health-facility/",
+          "https://rittercenter.org/moving/",
+          "https://downtownsanrafael.org/ritter-move/"
+        ],
+        "news_archive_id": "NA-2026-10-31-MARIN-RITTER-BHCIP-OPERATIONAL",
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-MARIN-RITTER-INTEGRATED-BEHAVIORAL-HEALTH"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-CA-BHCIP-RITTER-CENTER"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-CA-BHCIP-RITTER-FIRST-ROUND1-OPEN"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-RITTER-CENTER"
           }
         ]
       }
@@ -1081,6 +1134,46 @@
           {
             "type": "associated_with",
             "target": "ORG-OAKLAND-HCD"
+          }
+        ]
+      },
+      {
+        "id": "FUND-CA-BHCIP-RITTER-CENTER",
+        "name": "Bond BHCIP Round 1 award for Ritter Center integrated behavioral-health facility",
+        "date": "2025-05-15",
+        "geography": [
+          "San Rafael",
+          "Marin County",
+          "California"
+        ],
+        "amount": 10448269.44,
+        "unit": "USD",
+        "funding_source": "Behavioral Health Infrastructure Bond Act of 2024 through Bond BHCIP Round 1: Launch Ready",
+        "financial_stage": "AWARD_REPORTED_FACILITY_OPERATING_DISBURSEMENT_NOT_RECONCILED",
+        "what_changed": "The recipient reported a $10,448,269.44 award in 2025. By October 2026 the funded facility was operating, but Bay Evidence has not reconciled the award against executed agreement, payment or expenditure records.",
+        "status": "PARTIALLY_VERIFIED",
+        "evidence_tier": 2,
+        "last_verified": "2026-10-31",
+        "source_urls": [
+          "https://rittercenter.org/wp-content/uploads/2025/05/RITTER-CENTER_PRESS-RELEASE_BHCIP-GRANT.pdf",
+          "https://www.dhcs.ca.gov/behavioral-health-continuum-infrastructure-program/",
+          "https://www.gov.ca.gov/2026/10/30/after-record-reductions-in-homelessness-governor-newsom-announces-opening-of-first-prop-1-funded-behavioral-health-facility/"
+        ],
+        "why_it_matters": "Analysis: an operating facility establishes implementation beyond a conditional award, but the public record reviewed here does not establish how much state money was disbursed or spent, whether final costs matched the award, or what outcomes followed.",
+        "unresolved": [
+          "Executed grant agreement",
+          "Disbursement and expenditure ledger",
+          "Final eligible project cost and non-state sources",
+          "Audit, closeout and performance reporting"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "PROG-MARIN-RITTER-INTEGRATED-BEHAVIORAL-HEALTH"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-RITTER-CENTER"
           }
         ]
       }
@@ -1469,6 +1562,38 @@
             "target": "ORG-SWORDS-TO-PLOWSHARES"
           }
         ]
+      },
+      {
+        "id": "PROG-MARIN-RITTER-INTEGRATED-BEHAVIORAL-HEALTH",
+        "name": "Ritter Center integrated Health and Wellness Center at 800 A Street",
+        "geography": [
+          "San Rafael",
+          "Marin County"
+        ],
+        "population": "Marin County residents seeking primary care, behavioral-health, substance-use, housing-support, food and related services, including people experiencing homelessness and poverty.",
+        "implementation_status": "Operating. Ritter Center says case management reopened at the new site June 3 and medical and behavioral-health departments opened there July 13; a grand opening was held October 15.",
+        "outcome_boundary": "The state projects 1,412 outpatient treatment slots and more than 7,000 people served annually. Those are capacity projections, not verified unduplicated utilization, housing outcomes, clinical outcomes or durability.",
+        "status": "VERIFIED",
+        "last_verified": "2026-10-31",
+        "source_urls": [
+          "https://rittercenter.org/moving/",
+          "https://downtownsanrafael.org/ritter-move/",
+          "https://www.dhcs.ca.gov/news/after-record-reductions-in-homelessness-governor-newsom-announces-opening-of-first-prop-1-funded-behavioral-health-facility/"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-MARIN-2026-10-30-RITTER-BHCIP-OPERATIONAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-RITTER-CENTER"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-BHCIP-RITTER-CENTER"
+          }
+        ]
       }
     ],
     "claims_verification": [
@@ -1542,9 +1667,9 @@
       {
         "id": "CLM-OAK-HOMELESSNESS-RFQ-DEADLINE-2026-10-30",
         "claim": "Oakland's Homelessness Services 2026–2028 RFQ submission deadline is October 30, 2026 at 2:00 p.m. Pacific time, replacing the original October 13 deadline.",
-        "assessment": "The current official City RFQ page and Oakland contract-opportunity record independently display the October 30 deadline, and the City page links Addendum 01. The verified claim is limited to the procurement timetable.",
+        "assessment": "The official City RFQ page displays the October 30 deadline and the submission window has passed. The verified claim is limited to the procurement timetable and closed stage; no respondent, qualification, contract or funding result is established.",
         "status": "VERIFIED",
-        "last_verified": "2026-10-24",
+        "last_verified": "2026-10-31",
         "source_urls": [
           "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
           "https://apps.oaklandca.gov/ContractOpportunities/Opportunity?num=428547",
@@ -1651,6 +1776,28 @@
           {
             "type": "contradicts",
             "target": "DEV-OAKLAND-2026-10-28-LIBERATION-PARK-CONSTRUCTION-START"
+          }
+        ]
+      },
+      {
+        "id": "CLM-CA-BHCIP-RITTER-FIRST-ROUND1-OPEN",
+        "claim": "Ritter Center is the first Bond BHCIP Round 1 project to open and begin serving Californians, with 1,412 outpatient treatment slots projected to serve more than 7,000 people annually.",
+        "assessment": "The Governor's Office and DHCS make the statewide first-project designation and capacity projection. Ritter Center independently documents that clinical services at 800 A Street opened July 13, before the October 15 ceremony and October 30 state announcement. Bay Evidence verifies that the facility is operating and preserves the statewide first-project designation and annual-capacity figures as state claims that have not been independently reproduced across all awardees.",
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-10-31",
+        "source_urls": [
+          "https://www.gov.ca.gov/2026/10/30/after-record-reductions-in-homelessness-governor-newsom-announces-opening-of-first-prop-1-funded-behavioral-health-facility/",
+          "https://www.dhcs.ca.gov/news/after-record-reductions-in-homelessness-governor-newsom-announces-opening-of-first-prop-1-funded-behavioral-health-facility/",
+          "https://rittercenter.org/moving/"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-MARIN-2026-10-30-RITTER-BHCIP-OPERATIONAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-RITTER-CENTER"
           }
         ]
       }
@@ -1875,6 +2022,35 @@
           {
             "type": "associated_with",
             "target": "DEV-FREMONT-2026-10-23-WINTER-RELIEF-YEAR-ROUND"
+          }
+        ]
+      },
+      {
+        "id": "ORG-RITTER-CENTER",
+        "name": "Ritter Center",
+        "type": "Federally qualified health center and nonprofit service provider",
+        "geography": [
+          "San Rafael",
+          "Marin County"
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-10-31",
+        "source_urls": [
+          "https://rittercenter.org/",
+          "https://rittercenter.org/moving/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-MARIN-2026-10-30-RITTER-BHCIP-OPERATIONAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-MARIN-RITTER-INTEGRATED-BEHAVIORAL-HEALTH"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-BHCIP-RITTER-CENTER"
           }
         ]
       }
@@ -2902,6 +3078,45 @@
           "item": "Carried holds: Oakland 27-0113/27-0037 (November 10), Berkeley preschool buffer (special hearing November 17, per Daily Californian), Transparent.city 311 analysis, San Jose 26-1035, Winter Nights, 3403 Piedmont",
           "label": "UNCHANGED",
           "decision": "Not re-verified beyond searches this run; next-action dates unchanged."
+        }
+      ]
+    },
+    {
+      "review_date": "2026-10-31",
+      "window": "2026-10-30T07:30:00-07:00/2026-10-31T08:54:00-07:00",
+      "ledger": "newsroom run 2026-10-31",
+      "dispositions": [
+        {
+          "item": "Ritter Center Bond BHCIP Round 1 facility in San Rafael",
+          "label": "VERIFIED operating stage; statewide first-project and capacity figures DOCUMENTED_CLAIM",
+          "decision": "Publish a Marin County implementation brief. Preserve July 13 service opening, October 15 ceremony and October 30 state announcement as separate dates; preserve annual-capacity figures as projections.",
+          "record": "DEV-MARIN-2026-10-30-RITTER-BHCIP-OPERATIONAL"
+        },
+        {
+          "item": "Oakland Homelessness Services 2026–2028 RFQ",
+          "label": "VERIFIED",
+          "decision": "Update the existing record from open/extended to PROCUREMENT_CLOSED_EVALUATION_PENDING after the October 30 deadline. No respondent or qualification result found.",
+          "record": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION"
+        },
+        {
+          "item": "San José file 26-1107, HomeFirst overnight-warming grant",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold. Official Legistar still shows Agenda Ready and no final action; third-party summaries do not substitute for a City action record."
+        },
+        {
+          "item": "Alameda County October 27 Board items 20, 33 and 34",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold. The official meeting portal still lacked posted minutes in this review window."
+        },
+        {
+          "item": "DHCS October 30 conditional Bond BHCIP awards in Los Angeles and Shasta counties",
+          "label": "VERIFIED conditional awards",
+          "decision": "No Bay Evidence reader brief. Specific projects are outside the geographic priority and the dashboard had not yet incorporated them; retain as California monthly-digest intake only."
+        },
+        {
+          "item": "Oakland Commission on Homelessness October 28 meeting",
+          "label": "VERIFIED meeting listing only",
+          "decision": "No publication; no finalized action record or consequential operative change located."
         }
       ]
     }
