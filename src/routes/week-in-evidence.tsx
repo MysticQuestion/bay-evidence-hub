@@ -1,450 +1,166 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
-import { PUBLIC_CORPUS_RECORDS } from "@/lib/corpus-ledger";
 
 export const Route = createFileRoute("/week-in-evidence")({
   head: () => ({
     meta: [
-      { title: "Monthly Evidence Digest · Bay Evidence" },
-      {
-        name: "description",
-        content:
-          "Bay Evidence's final, source-linked September 2026 Monthly Evidence Digest.",
-      },
+      { title: "October 2026 Monthly Evidence Digest · Bay Evidence" },
+      { name: "description", content: "Bay Evidence's final, source-linked October 2026 Monthly Evidence Digest for homelessness, housing insecurity, public spending and accountability." },
     ],
   }),
   component: MonthlyEvidenceDigestPage,
 });
 
-const DEVELOPMENTS = [
+const COUNTS = [["Developments", "19"], ["Policies and initiatives", "5"], ["Funding records", "9"], ["Judicial records", "1"], ["Research records", "4"], ["Data records", "4"], ["Corrections and supersessions", "5"]] as const;
+
+const BAY_AREA_DEVELOPMENTS = [
   {
-    status: "VERIFIED · ENACTED · STRATEGY DUE JULY 2028",
-    date: "September 29 · verified September 30",
-    geography: "California · Bay Area",
-    title: "AB 1924 creates a dated statewide homelessness-prevention planning mandate",
-    changed:
-      "The California Interagency Council on Homelessness must add a statewide prevention strategy to its public action plan by July 1, 2028, including agency action plans, resource inventories, goals, metrics, model practices and—where feasible—a baseline estimate of first-time homelessness.",
-    boundary:
-      "The statute makes no appropriation and confines agency participation to existing authority, activities, data and resources. A required strategy is not delivered financial assistance, legal services, case management or a demonstrated reduction in homelessness entries.",
-    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1924",
+    status: "VERIFIED · BOARD RATIFICATION", geography: "Oakland",
+    title: "OUSD ratified a $30,000 housing-navigation agreement for families facing homelessness",
+    changed: "The school board approved an agreement with the Oakland Public Education Fund for housing navigation during the 2026-27 school year.",
+    boundary: "Ratification establishes a contract and ceiling, not expenditure, households served, placements or housing retention.",
+    source: "https://ousd.legistar.com/LegislationDetail.aspx?GUID=FC8B3D8A-9243-49B0-BA4B-DC205C35D4E6&ID=8219538&Options=&Search=",
   },
   {
-    status: "VERIFIED · ENACTED · FUNDING ELIGIBILITY",
-    date: "September 29 · verified September 30",
-    geography: "California · Bay Area",
-    title: "AB 1556 defines conditions for state-funded recovery housing",
-    changed:
-      "Qualifying recovery housing may receive state homelessness funding if it remains Housing First-compliant and meets choice, medication-access, overdose-response, relapse-support, placement and return-to-use requirements.",
-    boundary:
-      "The statute makes no appropriation or award, creates no beds, does not authorize clinical treatment and does not establish implementation or effectiveness.",
-    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1556",
+    status: "PARTIALLY VERIFIED · TRANSFERS PENDING", geography: "San Francisco",
+    title: "HomeRise announced an orderly wind-down of its supportive-housing portfolio",
+    changed: "The nonprofit said it would transfer properties and services rather than continue as operator.",
+    boundary: "The announcement does not establish completed transfers, successor contracts, resident outcomes or the final financial reconciliation.",
+    source: "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
   },
   {
-    status: "VERIFIED · ENACTED · LIMITED TAX PILOT",
-    date: "September 29 · verified September 30",
-    geography: "Alameda County · San Francisco · California",
-    title: "AB 1294 creates a moderate-income rental property-tax pilot",
-    changed:
-      "Qualifying nonprofit rental projects newly constructed or converted from commercial use in 2027–2029 in Alameda County, Sacramento County or San Francisco may claim a partial welfare exemption for 15 consecutive lien dates, subject to rent, income, use-of-savings and 55-year restriction conditions.",
-    boundary:
-      "The tax levy takes effect immediately but does not approve a project, appropriate construction funds, reimburse local revenue losses, create units or demonstrate that the incentive changes development feasibility.",
-    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1294",
+    status: "VERIFIED · RESOLUTION ADOPTED", geography: "Oakland",
+    title: "Council allocated up to $50 million for affordable housing",
+    changed: "The adopted resolution directs a Measure U tranche and other available housing funds to the City's affordable-housing pipeline.",
+    boundary: "Allocation authority is not a project award, bond sale, contract, expenditure, completed unit or occupancy result.",
+    source: "https://oakland.legistar.com/LegislationDetail.aspx?ID=8252825&GUID=89342A82-D28C-4BE4-9134-931828969ADA",
   },
   {
-    status: "VERIFIED · ENACTED URGENCY STATUTE",
-    date: "September 29 · verified September 30",
-    geography: "Concord · Contra Costa County",
-    title: "SB 328 changes the Concord base-reuse legal pathway",
-    changed:
-      "The law creates a surplus-land exemption for the Concord Naval Weapons Station subject to a disposition agreement reserving at least 25% of permitted residential units for lower-income households, narrows later CEQA review for area-plan-consistent projects and requires annual development reporting.",
-    boundary:
-      "The statute is not a disposition agreement or project approval, does not guarantee the publicly described 10,000-home plan, makes no appropriation and does not establish financing, construction or completed affordable units.",
-    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB328",
+    status: "VERIFIED · AUDIT ISSUED", geography: "Palo Alto",
+    title: "A city audit identified affordability-retention and monitoring risks in the below-market-rate ownership program",
+    changed: "The audit documented control weaknesses and management concurrence with corrective recommendations.",
+    boundary: "An accepted recommendation is not completed remediation or proof of future compliance.",
+    source: "https://cityofpaloalto.primegov.com/viewer/preview?id=0&type=8&uid=822f9fac-c159-4276-89fc-bbb36d98da4e",
   },
   {
-    status: "VERIFIED REPORT · SITE ACTION PENDING",
-    date: "September 29",
-    geography: "San Francisco",
-    title: "City analyst screens 147 public properties for further review",
-    changed:
-      "The Budget and Legislative Analyst reviewed property held by 28 City agencies, SFUSD and City College and identified 147 properties across 15 departments that met preliminary criteria. The report also found that no new sites entered the City's surplus-property process from FY 2017–18 through FY 2025–26.",
-    boundary:
-      "The screening does not make any property surplus or available, legally permit housing, establish General Plan consistency, complete feasibility review, provide funding, approve a project, commit units or schedule construction.",
-    source: "https://www.sf.gov/documents/63941/BLA.Underutilized_Property.092926.pdf",
+    status: "VERIFIED · COMMITTEE ACTION", geography: "Oakland",
+    title: "Finance Committee advanced remaining Measure U, KK and DD bond authority",
+    changed: "The ordinance moved to the Council; staff described an initial issuance of up to $300 million in March 2027.",
+    boundary: "Committee approval is not final enactment, issuance, receipt, project allocation or expenditure.",
+    source: "https://oakland.legistar.com/LegislationDetail.aspx?ID=8280979&GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869",
   },
   {
-    status: "VERIFIED PROPOSAL · APPROVAL PENDING",
-    date: "September 29",
-    geography: "San Francisco",
-    title: "Conard House supportive-housing hotel amendment introduced",
-    changed:
-      "Board File 261043 proposes adding $9,997,868 to the HSH agreement for support services, property management and master-lease stewardship at the Allen, Aranda and McAllister Hotels, setting a new not-to-exceed total of $32,803,756 and extending the total term through June 30, 2029.",
-    boundary:
-      "The introduced resolution is not committee or board approval, an executed amendment, an obligation or expenditure record, or evidence of occupancy, service delivery, housing stability or retention.",
-    source: "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=21C38B47-46C4-4C5C-B683-006B06671973&ID=8219356&Options=&Search=",
+    status: "VERIFIED · PROPOSALS PENDING BOARD ACTION", geography: "Alameda County and Oakland",
+    title: "County staff advanced Measure W capital, operating-subsidy and vendor-pool proposals",
+    changed: "The October docket included $7.575 million for two Oakland housing projects, a proposed second capital RFP of about $119 million, about $6 million in operating support and a proposed 50-vendor services pool.",
+    boundary: "The October records establish staff recommendations and scheduled action, not final Board approval where minutes were unavailable, executed contracts or spending.",
+    source: "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8153",
   },
   {
-    status: "VERIFIED PROPOSAL · COUNCIL ACTION PENDING",
-    date: "September 23 · verified September 29",
-    geography: "Alameda · Alameda County",
-    title: "Alameda staff proposes a $275,000 winter warming shelter agreement",
-    changed:
-      "File 2026-6283 recommends an October 6 council authorization for operations from December 1 through April 30, with up to 25 nightly places, hotel or motel vouchers, meals, showers and a dedicated case manager.",
-    boundary:
-      "Staff recommendation and identified budget funding are not council authorization, an executed agreement, expenditure, permanent capacity, people served, housing placements or retention.",
-    source: "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search=",
+    status: "PARTIALLY VERIFIED · CURRENT DEADLINE CONFLICT", geography: "Oakland",
+    title: "The homelessness-services RFQ now displays a November 10 deadline",
+    changed: "A current City page capture displays November 10, 2026 at 2:00 p.m. PT after the page, procurement record and Addendum 01 had shown October 30.",
+    boundary: "Bay Evidence retracts its October 31 closed-stage conclusion. The later date remains partially verified until an updated addendum is retrieved; qualification still is not an award.",
+    source: "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
   },
   {
-    "status": "VERIFIED · CHAPTERED",
-    "date": "September 27 · chapter status verified September 29",
-    "geography": "California · Bay Area",
-    "title": "California chaptered five housing-security measures",
-    "changed": "California Legislative Information now identifies AB 1573 as Chapter 524, AB 2118 as Chapter 579, AB 2162 as Chapter 582, AB 2348 as Chapter 600 and SB 1160 as Chapter 681. Each page records approval and filing on September 27, superseding the September 28 enrolled-status note.",
-    "boundary": "Chaptering confirms enactment, not implementation or outcomes. AB 2162 and SB 1160 remain funding-dependent; AB 2348 does not make every community support mandatory; none of the measures establishes housing production, service use, eviction reduction or housing outcomes.",
-    "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573"
+    status: "VERIFIED · APPROPRIATION AND CITY PLAN", geography: "Fremont",
+    title: "Fremont described a $3 million path to year-round transitional shelter",
+    changed: "Enacted state budget items supply one-time funds and the City announced a plan focused on the Washington Boulevard and Osgood Road underpass population.",
+    boundary: "Appropriation and program planning do not establish receipt, expenditure, operating capacity, enrollment, housing exits or retention.",
+    source: "https://www.fremont.gov/Home/Components/News/News/1944/1067",
   },
   {
-    "status": "VERIFIED OFFICIAL FISCAL ANALYSIS",
-    "date": "September 18 · added September 28",
-    "geography": "California · Bay Area",
-    "title": "The 2026–27 budget provides $890 million for HHAP round 7",
-    "changed": "The Legislative Analyst reports that the budget added $390 million to $500 million previously approved for HHAP round 7. It also provides $200 million one-time General Fund for the Multifamily Housing Program and authorizes $500 million in additional state low-income housing tax credits.",
-    "boundary": "These figures represent statewide appropriation and tax-credit authority. They are not Bay Area allocations, executed grants or loans, tax-credit reservations, cash receipt, obligations, expenditures, completed units, people housed or measured outcomes.",
-    "source": "https://lao.ca.gov/publications/report/5199"
+    status: "VERIFIED · COUNTY REPORT PUBLISHED", geography: "Alameda County",
+    title: "The final 2026 PIT report counted 8,201 people and placed 54 percent of the county total in Oakland",
+    changed: "The county replaced its initial release with a fuller report and methodology record.",
+    boundary: "PIT is a one-night cross-sectional estimate; year-to-year change is not a causal measure of program effectiveness or durable housing exits.",
+    source: "https://health.alamedacountyca.gov/data-and-reports/point-in-time-count/",
   },
   {
-    status: "VERIFIED",
-    date: "September 23 · primary text verified September 27",
-    geography: "San Francisco Bay Area",
-    title: "SB 113 directs $27.34 million to 13 Bay Area housing and homelessness allocations",
-    changed:
-      "A local announcement led to review of the enacted budget text. Amended item 2240-107-0001 directs HCD to allocate and pass through at least $27.34 million across identified Bay Area housing, shelter, services, preservation, tenant-protection, and homeownership allocations, including $750,000 for Oakland's Holland facility.",
-    boundary:
-      "Appropriation and pass-through direction are verified. Recipient receipt, grant agreements, contracts, encumbrance, expenditure, completed capacity, services, housing placements, displacement prevention, retention, and outcomes are not.",
-    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB113",
+    status: "VERIFIED · EXCLUSIVE NEGOTIATION AUTHORIZED", geography: "Berkeley",
+    title: "Council selected the SAHA team for 174 planned affordable homes at Ashby BART",
+    changed: "The annotated agenda records adoption of the team-selection and fee-reservation resolutions.",
+    boundary: "The action authorizes negotiation; it is not an executed agreement, land transfer, financing, entitlement, construction start or completed housing.",
+    source: "https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-10-27%20Annotated%20Agenda%20-%20Council.pdf",
   },
   {
-    status: "VERIFIED",
-    date: "September 26",
-    geography: "California · Bay Area veterans",
-    title: "AB 1775 created veterans’ housing-support grant authority",
-    changed:
-      "Chapter 467 added Military and Veterans Code section 886, directing the California Department of Veterans Affairs to establish a grant program for providers offering veterans housing supports at no cost and to develop criteria, procedures, and accountability measures.",
-    boundary:
-      "The law is a non-appropriation measure and makes funding subject to legislative appropriation. It establishes no funding amount, provider award, service delivery, housing placement, housing unit, expenditure, or outcome.",
-    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1775",
+    status: "PARTIALLY VERIFIED · CONSTRUCTION START REPORTED", geography: "Oakland",
+    title: "Residences at Liberation Park reportedly began construction",
+    changed: "Public financing records support a 119-unit project with a 30-unit homeless and special-needs set-aside; journalism reported the groundbreaking.",
+    boundary: "Construction start, financing totals, affordability mix and completion date remain partly dependent on attributed reporting and are not occupancy outcomes.",
+    source: "https://www.treasurer.ca.gov/sites/default/files/ctcac/CA-25-822.pdf",
   },
   {
-    status: "VERIFIED",
-    date: "September 18",
-    geography: "United States · Bay Area Continuums of Care",
-    title: "HUD reopened the FY 2026 CoC competition with a September 30 deadline",
-    changed:
-      "Version 5 of the federal grant listing, updated September 18, reopened the Continuum of Care and Youth Homelessness Demonstration Program competition and requires electronic applications by 8 p.m. Eastern on September 30.",
-    boundary:
-      "The listing identifies $4.04 billion in program funding and 7,000 expected awards. Those are competition parameters—not awards, obligations, expenditures, a final merits ruling, or evidence of housing outcomes. The First Circuit appeal remains pending.",
-    source: "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
-  },
-  {
-    status: "VERIFIED",
-    date: "September 21",
-    geography: "California · Bay Area",
-    title: "California declared a statewide emergency for El Niño preparedness",
-    changed:
-      "The signed proclamation authorizes coordinated statewide preparation, streamlined emergency procurement, expedited permitting, staged flood resources, National Guard readiness including shelter support, and accessible multilingual communications.",
-    boundary:
-      "It identifies people experiencing homelessness as facing disproportionate risk, but does not itself open shelters, require local outreach, specify shelter capacity, appropriate homelessness-specific funds, or establish future storm impacts.",
-    source:
-      "https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGNED_Super-El-Nino-SOE-9-21-26.pdf",
-  },
-  {
-    status: "VERIFIED",
-    date: "September 20",
-    geography: "Sacramento County · California",
-    title: "SB 802 created a binding deadline for a regional homelessness authority",
-    changed:
-      "Chapter 417 requires Sacramento County and five cities to establish a housing-and-homelessness joint powers authority by January 1, 2028, with specified regional coordination, public-meeting, performance-goal, data-system, and Continuum of Care functions.",
-    boundary:
-      "The law does not apply to the Bay Area, appropriate money, create shelter or housing capacity, award contracts, or establish outcomes. Local governments retain final control over their own funds, programs, and land-use decisions.",
-    source: "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB802",
-  },
-  {
-    status: "VERIFIED",
-    date: "September 16",
-    geography: "United States · Santa Clara County and Bay Area CoCs",
-    title: "First Circuit changed the operative posture of HUD's FY 2026 CoC set-aside",
-    changed:
-      "A stay pending appeal lets HUD implement a $1.3 billion set-aside for transitional-housing and supportive-services-only projects while the appeal proceeds.",
-    boundary:
-      "The order is interim. It is not a final merits decision, a grant award, an expenditure, or evidence that the funded models improve housing outcomes.",
-    source:
-      "https://fingfx.thomsonreuters.com/gfx/legaldocs/myvmromropr/09162026hud.pdf",
-  },
-  {
-    status: "VERIFIED",
-    date: "September 15",
-    geography: "Oakland · Alameda County",
-    title: "Oakland accepted and appropriated $1 million for a work-and-housing pilot",
-    changed:
-      "Resolution 91319 C.M.S. funds setup of an approximately 20-person pilot pairing paid part-time work with interim housing and services, and authorizes acceptance of up to $2 million in later outside funding.",
-    boundary:
-      "The additional authority is not an award. The estimated $2.50 million budget is not fully financed, and final design, provider selection, enrollment, expenditure, employment, and permanent-housing outcomes remain pending.",
-    source:
-      "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search=",
-  },
-  {
-    status: "PARTIALLY VERIFIED",
-    date: "September 15",
-    geography: "Berkeley · Alameda County",
-    title: "Berkeley began the Eighth-and-Harrison closure",
-    changed:
-      "Reporting documented work on the first block after notice and under disability accommodations. A city health memo separately shifted its response from geographic zones to conditions-based sanitation, vector-control, and outreach work.",
-    boundary:
-      "Available records do not establish permanent-housing placements. The city memo locates two severe human leptospirosis cases about one mile away and reports no human cases at Harrison.",
-    source:
-      "https://www.sfchronicle.com/bayarea/article/berkeley-encampment-closure-22433480.php",
-  },
-  {
-    status: "VERIFIED",
-    date: "September 14",
-    geography: "California",
-    title: "AB 2161 added safeguards to Medi-Cal work-rule implementation",
-    changed:
-      "The chaptered statute requires data confirmation before adverse action, multi-format notice, continued coverage during a 30-day verification period, review of other eligibility bases, and specified good cause.",
-    boundary:
-      "It does not repeal the federal requirement, appropriate implementation money, or establish who will retain or lose coverage when implementation begins no sooner than January 1, 2027.",
-    source:
-      "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2161",
-  },
-  {
-    status: "VERIFIED",
-    date: "September 14",
-    geography: "California",
-    title: "AB 2766 expanded campus-housing protections",
-    changed:
-      "The chaptered statute expands priority, application, payment-timing, and break-housing protections for eligible students where campus housing exists.",
-    boundary:
-      "It creates no beds or appropriation, does not forgive the ultimate charge, and applies specified UC provisions only if the Regents act.",
-    source:
-      "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2766",
-  },
-  {
-    status: "DOCUMENTED CLAIM",
-    date: "September 10",
-    geography: "San Francisco",
-    title: "Tenant package announced; legislation and spending remain pending",
-    changed:
-      "The mayor announced six proposed ordinances and more than $30 million across eviction counsel, voucher support, tenant education, Ellis Act payments, nonpayment rules, banked increases, and notices.",
-    boundary:
-      "The announcement does not establish enacted ordinances, appropriations, expenditure, households served, or housing retention.",
-    source:
-      "https://www.sf.gov/news-mayor-lurie-unveils-sweeping-package-with-immediate-actions-to-address-san-franciscos-rent-emergency",
-  },
-  {
-    status: "VERIFIED",
-    date: "September 10",
-    geography: "Oakland · Alameda County",
-    title: "Oakland opened a qualification process for homelessness-service providers",
-    changed:
-      "A city RFQ now covers nine service categories for a 2026–28 qualified-provider pool.",
-    boundary:
-      "Qualification establishes eligibility for later opportunities; it is not a contract award, expenditure, placement, or outcome.",
-    source:
-      "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
-  },
-  {
-    status: "DOCUMENTED CLAIM",
-    date: "September 9",
-    geography: "Point Reyes Station · Marin County",
-    title: "A tax-credit award advanced 54 planned affordable homes",
-    changed:
-      "Marin County reported that low-income housing tax credits are expected to generate approximately $27 million in equity for Tamalko Homes.",
-    boundary:
-      "The county announcement is not financial closing, construction, occupancy, or evidence of completed housing outcomes.",
-    source:
-      "https://www.marincounty.gov/news-releases/27-million-tax-credits-clears-path-affordable-housing-former-coast-guard-site",
-  },
-  {
-    status: "VERIFIED",
-    date: "September 11",
-    geography: "United States · Bay Area CoCs",
-    title: "HUD opened comment on proposed CoC funding incentives",
-    changed:
-      "After federal court orders halted similar FY 2026 set-asides, HUD published a notice proposing incentives or bonuses in future Continuum of Care funding competitions.",
-    boundary:
-      "The notice does not create a new CoC component, eligible activity, current grant condition, or award. Comments are due October 13.",
-    source: "https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18555.htm",
+    status: "VERIFIED · FACILITY OPERATING", geography: "San Rafael and Marin County",
+    title: "Ritter Center became the first Bond BHCIP Round 1 project designated as serving Californians",
+    changed: "The facility opened services in July; the state announced the Proposition 1 milestone on October 30.",
+    boundary: "Projected annual capacity is an institutional estimate, not measured utilization, clinical improvement, housing stability or cost effectiveness.",
+    source: "https://www.dhcs.ca.gov/news/after-record-reductions-in-homelessness-governor-newsom-announces-opening-of-first-prop-1-funded-behavioral-health-facility/",
   },
 ] as const;
 
-const LITERATURE_WATCH = [
-  {
-    status: "VERIFIED MIXED-METHODS FINDINGS",
-    title: "Towards culturally safe holistic healthcare for Indigenous peoples experiencing homelessness in Montréal",
-    note:
-      "A September 23 single-hospital study combined a survey of 151 healthcare workers with interviews of 19 managers and clinicians. Staff reported limited practical knowledge, partial understanding of colonial trauma, stereotypes and racism, while community collaboration emerged as a proposed strategy. A 29% survey response, nonprobability sampling, social-desirability and service-selection bias, one site, and no patient outcome measures preclude causal or effectiveness claims. The study supplies international comparative evidence, not a Bay Area estimate.",
-    source: "https://doi.org/10.1186/s12913-026-15574-z",
-  },
-  {
-    status: "VERIFIED QUALITATIVE FINDINGS",
-    title: "Harm Reduction Vending Machines in Supportive Housing for Veterans",
-    note:
-      "A September 21 study interviewed 44 formerly homeless veteran residents and 16 staff across six San Francisco Bay Area supportive-housing buildings. Participants described perceived access, health, safety, and community benefits alongside privacy, stigma, enabling, and placement concerns. Purposive sampling, self-report, one VA system, and no measured clinical or housing outcome preclude causal or effectiveness claims.",
-    source: "https://doi.org/10.1001/jamanetworkopen.2026.35246",
-  },
-  {
-    status: "VERIFIED ASSOCIATION",
-    title: "Examining the Relation Between Intimate Partner Violence and Housing Instability by Gender",
-    note:
-      "A September 21 cross-sectional analysis of 163,284 adult electronic health records found that each measured form of intimate-partner violence was associated with recorded homelessness. The design cannot establish temporal order or causation, the single-system sample limits generalization, model sensitivity was poor for some outcomes, and no Bay Area estimate was reported.",
-    source: "https://doi.org/10.1007/s10896-026-01162-6",
-  },
-  {
-    status: "VERIFIED",
-    title: "Who Super-Commutes in the Largest Western U.S. Metros?",
-    note:
-      "A September 15 latent-class analysis of 2019 American Community Survey microdata identifies four distinct types of workers with one-way commutes of at least 90 minutes in the Bay Area and Greater Los Angeles. The study is descriptive, predates the pandemic, and does not establish that housing costs caused a commute pattern.",
-    source: "https://doi.org/10.32866/001c.168778",
-  },
-  {
-    status: "PARTIALLY VERIFIED",
-    title: "The Effect of Source of Income Policies on Recipients of Non-Voucher Categories of Protected Income",
-    note:
-      "An accepted article using 2006–2021 ACS PUMA-year event studies reports estimates close to zero for mobility, rent, household size, and crowding among likely affected nonvoucher recipients. The publisher's final methods and tables remain to be reviewed before treating the result as conclusive.",
-    source: "https://doi.org/10.1007/s11293-026-09859-1",
-  },
-  {
-    status: "PARTIALLY VERIFIED",
-    title: "Homelessness and alcohol-related inpatient diagnoses across intersecting social positions in the United States, 2016–2023",
-    note:
-      "A national administrative-discharge analysis reports a substantially higher predicted prevalence of alcohol-related diagnoses among records coded for homelessness. Discharges are not people; homelessness is undercaptured by diagnosis codes; the design is associational; the 18-state sample and full methods require review.",
-    source: "https://doi.org/10.1136/jech-2026-226672",
-  },
-  {
-    status: "SOURCE NEEDED",
-    title: "Homeless Court Programs in the United States",
-    note:
-      "The bibliographic record is relevant to court-system responses to homelessness, but accessible metadata did not establish the program sample, methods, outcomes, or Bay Area applicability. No public findings are stated here.",
-    source: "https://doi.org/10.5206/ijoh.2026.2.25543",
-  },
+const CALIFORNIA_AND_FEDERAL = [
+  { status: "VERIFIED · AWARD ANNOUNCED", geography: "California and San Francisco", title: "Homekey+ announced five awards totaling $115.2 million, including nearly $18.7 million for a San Francisco veterans project", boundary: "An award announcement is not a signed agreement, disbursement, completed rehabilitation, occupancy or housing retention.", source: "https://www.hcd.ca.gov/about-hcd/newsroom/hkplus-10-26" },
+  { status: "PARTIALLY VERIFIED · PRELIMINARY ESTIMATE", geography: "California", title: "The state released a preliminary estimate of a 6.5 percent decline in unsheltered homelessness", boundary: "The jurisdiction table and HUD's standardized national release were not yet available; causal claims remain institutional claims.", source: "https://www.gov.ca.gov/2026/10/28/historic-turnaround-californias-unsheltered-homelessness-drops-for-second-consecutive-year-under-governor-newsom/" },
+  { status: "VERIFIED · INTERIM APPELLATE ORDER", geography: "Ninth Circuit and Berkeley", title: "The Ninth Circuit partly stayed restrictions on Berkeley's Harrison encampment operation", boundary: "The order is interim and claim-specific: it did not finally resolve the merits and left ADA-relocation and property protections in place.", source: "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/10/26/26-2820.pdf" },
 ] as const;
+
+const POLICIES = [
+  ["SHIFT Senior ADU pilot", "VERIFIED", "Administrator procurement closed; evaluation and any recommendation remain pending.", "https://www.achcd.org/shift/"],
+  ["Home Together 2030 draft", "DOCUMENTED CLAIM", "Comment period closed; final county plan was still anticipated later in 2026.", "https://health.alamedacountyca.gov/program/home-together/"],
+  ["Oakland Affordable Housing Trust Fund ordinance", "VERIFIED", "Council action updated the local trust-fund framework; implementation and allocations remain separate.", "https://oakland.legistar.com/LegislationDetail.aspx?ID=8252826&GUID=EF631B4B-0D6B-48DE-A4BA-BE9DDACCEAF2"],
+  ["AB 1924 homelessness-prevention strategy", "VERIFIED", "Enacted planning mandate; strategy due in 2028 and no direct appropriation.", "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1924"],
+  ["Proposition 1 housing bond", "VERIFIED", "$11.25 billion voter-authorization measure scheduled for November 3; no proceeds unless approved and issued.", "https://www.lao.ca.gov/ballot/2026/prop1-110326.pdf"],
+] as const;
+
+const FUNDING = [
+  ["OUSD housing navigation", "$30,000", "Contract ceiling", "Board-ratified agreement; expenditure and outcomes not established."],
+  ["Oakland affordable housing", "Up to $50 million", "Allocation authority", "Adopted resolution; project awards and bond proceeds remain separate."],
+  ["Oakland rehabilitation", "$2 million", "Additional allocation", "Program authority; no expenditure or completed rehabilitation established."],
+  ["Alameda Measure W Oakland projects", "$7.575 million", "Proposed contracts", "Staff letters and agenda verified; final Board action not established in October record."],
+  ["Fremont year-round shelter", "$3 million", "State appropriations", "Two enacted budget items; receipt and expenditure not reconciled."],
+  ["San Francisco Homekey+ veterans project", "Nearly $18.7 million", "Award announced", "Agreement, disbursement and rehabilitation pending."],
+  ["Liberation Park Measure U", "$28 million", "City award", "Award record verified; construction and occupancy are separate stages."],
+  ["Liberation Park AHSC", "$44,661,404", "Acceptance and appropriation authority", "Authority is not a cash-expenditure record."],
+  ["Ritter Center BHCIP", "$10,448,269.44", "Award reported; facility operating", "Disbursement and final cost reconciliation not established."],
+] as const;
+
+const RESEARCH = [
+  ["Beyond a Room and a Key", "PARTIALLY VERIFIED", "Longitudinal program evaluation without an identified randomized or matched comparison. Reported pre/post changes and exits do not by themselves establish causal impact.", "https://www.swords-to-plowshares.org/pilot"],
+  ["Housing access for people with OUD", "DOCUMENTED CLAIM", "Cost-effectiveness preprint/modeling record. Peer review, assumptions and sensitivity results require full review before policy-effectiveness claims.", "https://doi.org/10.64898/2026.10.15.26365505"],
+  ["Expanding Interim Housing", "PARTIALLY VERIFIED", "Descriptive Bay Area inventory and trends. A denominator/framing dispute prevents treating its capacity ratio as a clean unsheltered-population comparison.", "https://ternercenter.berkeley.edu/wp-content/uploads/2026/08/ExpandingInterimHousing2026.pdf"],
+  ["Oakland encampment closures before and after Grants Pass", "PARTIALLY VERIFIED", "Administrative/event data show changes in reports and geography; they do not identify unique encampments or people, housing outcomes, or Grants Pass as the sole cause.", "https://pubmed.ncbi.nlm.nih.gov/42208012/"],
+] as const;
+
+function SectionHeading({ eyebrow, title, id }: { eyebrow: string; title: string; id: string }) {
+  return <div className="border-b-2 border-[var(--stone-ink)] pb-3"><div className="small-caps text-xs text-[var(--stone-olive-dark)]">{eyebrow}</div><h2 id={id} className="mt-2 font-serif text-4xl">{title}</h2></div>;
+}
+
+function DevelopmentList({ items }: { items: readonly { status: string; geography: string; title: string; boundary: string; source: string; changed?: string }[] }) {
+  return <div className="divide-y divide-border border-b border-border">{items.map((item) => <article key={item.title} className="grid gap-4 py-7 md:grid-cols-[11rem_1fr]"><div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground"><div>{item.status}</div><div className="mt-2">{item.geography}</div></div><div><h3 className="font-serif text-2xl">{item.title}</h3>{item.changed ? <p className="mt-3 text-sm leading-relaxed text-foreground/90">{item.changed}</p> : null}<p className="mt-2 text-sm leading-relaxed text-muted-foreground"><strong className="text-foreground">Evidence boundary:</strong> {item.boundary}</p><a href={item.source} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm font-semibold text-brick hover:underline">Inspect the supporting record ↗</a></div></article>)}</div>;
+}
 
 function MonthlyEvidenceDigestPage() {
-  const current = PUBLIC_CORPUS_RECORDS
-    .filter((record) => record.year === 2026)
-    .sort((a, b) => b.legacyId - a.legacyId);
-
-  return (
-    <>
-      <PageHeader
-        eyebrow="September 2026 · Final issue · Version 1.0"
-        title="Monthly Evidence Digest"
-        lede="The final September 2026 evidence digest. Each entry states what changed, what the source establishes, and what remains unproven. Verified through September 30 and published October 5, 2026."
-      />
-      <main className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
-        <section aria-labelledby="development-register">
-          <div className="border-b-2 border-[var(--stone-ink)] pb-3">
-            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">What changed</div>
-            <h2 id="development-register" className="mt-2 font-serif text-4xl">Verified and attributed developments</h2>
-          </div>
-          <div className="divide-y divide-border border-b border-border">
-            {DEVELOPMENTS.map((item) => (
-              <article key={item.source} className="grid gap-4 py-7 md:grid-cols-[9rem_1fr]">
-                <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                  <div>{item.status}</div>
-                  <div className="mt-2">{item.date}</div>
-                  <div className="mt-2">{item.geography}</div>
-                </div>
-                <div>
-                  <h3 className="font-serif text-2xl">{item.title}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-foreground/90">{item.changed}</p>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    <strong className="text-foreground">Evidence boundary:</strong> {item.boundary}
-                  </p>
-                  <a
-                    href={item.source}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-3 inline-block text-sm font-semibold text-brick hover:underline"
-                  >
-                    Inspect the primary record ↗
-                  </a>
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section aria-labelledby="literature-watch">
-          <div className="border-b-2 border-[var(--stone-ink)] pb-3">
-            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Literature watch</div>
-            <h2 id="literature-watch" className="mt-2 font-serif text-4xl">Research, methods and evidence limits</h2>
-          </div>
-          <div className="mt-6 grid gap-6 md:grid-cols-2">
-            {LITERATURE_WATCH.map((item) => (
-              <article key={item.source} className="border-t border-border pt-5">
-                <div className="font-mono text-[10px] uppercase tracking-wider text-brick">{item.status}</div>
-                <h3 className="mt-2 font-serif text-2xl">{item.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.note}</p>
-                <a
-                  href={item.source}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-3 inline-block text-sm font-semibold text-brick hover:underline"
-                >
-                  Publisher record ↗
-                </a>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section aria-labelledby="method">
-          <div className="border-b-2 border-[var(--stone-ink)] pb-3">
-            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Method and publication status</div>
-            <h2 id="method" className="mt-2 font-serif text-4xl">Publication status and method</h2>
-          </div>
-          <div className="mt-5 max-w-4xl space-y-4 text-sm leading-relaxed text-foreground/85">
-            <p>
-              This final September issue preserves chronology, monetary stages, legal status, source links, bibliography, corrections and evidence limits. No chart is included because the verified records mix dollars, legal authorities, proposed capacity, research samples and different geographies that cannot be defensibly combined.
-            </p>
-            <p>
-              The downloadable version carries publication date and version metadata and uses the approved Bay Evidence mark as a subtle watermark. Later corrections and supersessions remain attached to the public record.
-            </p>
-            <div className="flex flex-wrap gap-x-6 gap-y-3 pt-2 font-semibold">\n              <a href="/documents/Bay_Evidence_Monthly_Digest_September_2026.pdf" className="text-brick hover:underline">Download September digest (PDF) →</a>
-              <Link to="/news" className="text-brick hover:underline">Browse the news archive →</Link>
-              <Link to="/library" className="text-brick hover:underline">Inspect the evidence library →</Link>
-              <Link to="/corrections" className="text-brick hover:underline">Review corrections and advisories →</Link>
-            </div>
-          </div>
-        </section>
-
-        <section aria-labelledby="source-register">
-          <div className="border-b-2 border-[var(--stone-ink)] pb-3">
-            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Source register</div>
-            <h2 id="source-register" className="mt-2 font-serif text-4xl">Recent 2026 evidence already indexed</h2>
-          </div>
-          <div className="divide-y divide-border border-b border-border">
-            {current.map((record) => (
-              <article key={record.legacyId} className="grid gap-4 py-6 md:grid-cols-[1fr_15rem_10rem]">
-                <div>
-                  <a
-                    href={record.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-serif text-xl leading-snug hover:text-brick hover:underline"
-                  >
-                    {record.title} ↗
-                  </a>
-                  <div className="mt-2 text-xs text-muted-foreground">{record.jurisdiction}</div>
-                </div>
-                <div className="text-sm text-muted-foreground">{record.publisher}</div>
-                <div className="font-mono text-xs text-muted-foreground">2026</div>
-              </article>
-            ))}
-          </div>
-        </section>
-      </main>
-    </>
-  );
+  return <>
+    <PageHeader eyebrow="October 2026 · Final issue · Version 1.0" title="Monthly Evidence Digest" lede="October's record is defined by implementation-stage changes: local allocations and procurements moved forward, a Marin behavioral-health facility became operational, Alameda County published a fuller PIT report, and a federal appellate order changed the Harrison encampment case. Verified through October 31; published November 1, 2026." />
+    <main className="mx-auto max-w-6xl space-y-16 px-6 py-10 md:py-14">
+      <section aria-labelledby="executive-summary">
+        <SectionHeading eyebrow="Executive summary" title="What the October evidence establishes" id="executive-summary" />
+        <div className="mt-6 max-w-4xl space-y-4 text-sm leading-relaxed text-foreground/85"><p>Bay Area governments advanced money, procurement and development decisions, but the strongest October evidence still stops well before durable outcomes. Oakland adopted affordable-housing allocation authority; Alameda County staff advanced capital and services proposals; Fremont linked enacted state appropriations to a year-round shelter plan; Berkeley authorized exclusive negotiation at Ashby BART; and San Rafael's Ritter Center reached an operating stage.</p><p>The data record improved when Alameda County published its full 2026 PIT report. California's statewide estimate remains preliminary. The month's legal record is an interim Ninth Circuit order, not a final merits judgment. Four research records add useful descriptive, longitudinal and modeled evidence, but none supports a simple claim that a single policy caused a statewide or Bay Area change.</p><p>A November 1 source check superseded Bay Evidence's October 31 statement that Oakland's homelessness-services RFQ had closed. The City's current page advertises November 10, while an accessible cached page and prior addendum still show October 30. The discrepancy is public in <Link to="/corrections" hash="COR-011" className="font-semibold text-brick hover:underline">COR-011</Link>.</p></div>
+        <div className="mt-8 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">{COUNTS.map(([label, value]) => <div key={label} className="bg-background p-5"><div className="font-serif text-3xl">{value}</div><div className="mt-1 text-xs text-muted-foreground">{label}</div></div>)}</div>
+        <p className="mt-3 text-xs leading-relaxed text-muted-foreground">Source note: Bay Evidence October 2026 structured ledger. Period: October 1-31, 2026. Units: records, not people or dollars. Last verified November 1, 2026.</p>
+      </section>
+      <section aria-labelledby="bay-area-developments"><SectionHeading eyebrow="Bay Area developments" title="Local decisions, implementation and data" id="bay-area-developments" /><DevelopmentList items={BAY_AREA_DEVELOPMENTS} /></section>
+      <section aria-labelledby="california-federal"><SectionHeading eyebrow="California and federal" title="Statewide and judicial developments" id="california-federal" /><DevelopmentList items={CALIFORNIA_AND_FEDERAL} /></section>
+      <section aria-labelledby="policies"><SectionHeading eyebrow="Laws and policies" title="Operative stage and what remains" id="policies" /><div className="mt-6 overflow-x-auto"><table className="w-full min-w-[760px] border-collapse text-left text-sm"><thead><tr className="border-y border-border bg-muted/50"><th className="p-3">Policy</th><th className="p-3">Status</th><th className="p-3">October position</th><th className="p-3">Source</th></tr></thead><tbody>{POLICIES.map(([name,status,position,source]) => <tr key={name} className="border-b border-border"><td className="p-3 font-semibold">{name}</td><td className="p-3 font-mono text-[10px] uppercase">{status}</td><td className="p-3 text-muted-foreground">{position}</td><td className="p-3"><a href={source} target="_blank" rel="noopener noreferrer" className="font-semibold text-brick hover:underline">Primary record ↗</a></td></tr>)}</tbody></table></div></section>
+      <section aria-labelledby="funding"><SectionHeading eyebrow="Funding and contracts" title="Keep every monetary stage separate" id="funding" /><div className="mt-6 overflow-x-auto"><table className="w-full min-w-[800px] border-collapse text-left text-sm"><thead><tr className="border-y border-border bg-muted/50"><th className="p-3">Record</th><th className="p-3">Amount</th><th className="p-3">Stage</th><th className="p-3">Boundary</th></tr></thead><tbody>{FUNDING.map(([name,amount,stage,boundary]) => <tr key={name} className="border-b border-border"><td className="p-3 font-semibold">{name}</td><td className="p-3 tabular-nums">{amount}</td><td className="p-3">{stage}</td><td className="p-3 text-muted-foreground">{boundary}</td></tr>)}</tbody></table></div><p className="mt-3 text-xs leading-relaxed text-muted-foreground">Source note: Bay Evidence Funding and Contracts Ledger; amounts preserve their recorded legal or administrative stage. No total is shown because contract ceilings, allocation authority, appropriations, awards and acceptance authority are not additive spending. Period: October 2026. Last verified November 1, 2026.</p></section>
+      <section aria-labelledby="research"><SectionHeading eyebrow="Research literature" title="Design, findings and limitations" id="research" /><div className="mt-6 grid gap-6 md:grid-cols-2">{RESEARCH.map(([title,status,note,source]) => <article key={title} className="border-t border-border pt-5"><div className="font-mono text-[10px] uppercase tracking-wider text-brick">{status}</div><h3 className="mt-2 font-serif text-2xl">{title}</h3><p className="mt-3 text-sm leading-relaxed text-muted-foreground">{note}</p><a href={source} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm font-semibold text-brick hover:underline">Inspect the research record ↗</a></article>)}</div></section>
+      <section aria-labelledby="data-and-uncertainty"><SectionHeading eyebrow="Data and uncertainty" title="Revised metrics, contradictions and open questions" id="data-and-uncertainty" /><div className="mt-6 grid gap-8 md:grid-cols-2"><div><h3 className="font-serif text-2xl">Data releases</h3><ul className="mt-4 space-y-3 text-sm leading-relaxed text-foreground/85"><li><strong>Alameda County:</strong> 8,201 people in the 2026 PIT report, with Oakland representing 54 percent of the county count. The county's initial and full reports agree on the overall total.</li><li><strong>Interim housing baseline:</strong> 3,744 beds in the 2024 HUD Housing Inventory Count for CA-502. This is a bed inventory, not utilization or exit performance.</li><li><strong>California:</strong> the state's preliminary estimate reports a 6.5 percent decline in unsheltered homelessness. Jurisdiction-level inputs and HUD confirmation remain pending.</li></ul></div><div><h3 className="font-serif text-2xl">Contradictions and open questions</h3><ul className="mt-4 space-y-3 text-sm leading-relaxed text-foreground/85"><li>Oakland's RFQ deadline currently conflicts across official page versions and the older addendum.</li><li>Alameda County's October 27 proposals lacked posted minutes during the October review window; proposed contracts are not treated as approved.</li><li>Liberation Park financing, unit mix and completion details vary across public and reported records.</li><li>The statewide PIT estimate is preliminary and cannot establish why the estimate changed.</li><li>Ritter Center's projected annual reach remains a forecast rather than measured service or outcome data.</li></ul></div></div></section>
+      <section aria-labelledby="journalism"><SectionHeading eyebrow="Notable journalism" title="Reporting that advanced the evidence record" id="journalism" /><p className="mt-5 max-w-4xl text-sm leading-relaxed text-foreground/85">October reporting by Jessica Roy, Ethan Varian, Riley Cooke, Joyce Chu, Nico Savidge and Natalie Orenstein supplied leads or direct reporting on supportive housing, development, audits and implementation. Bay Evidence used that work as reporting or a lead, then separated it from controlling agendas, resolutions, audits, court orders, award records and datasets. The <Link to="/journalists" className="font-semibold text-brick hover:underline">Journalist Directory</Link> preserves public professional profiles and indexed articles.</p></section>
+      <section aria-labelledby="month-change-watch"><SectionHeading eyebrow="Continuity" title="What changed from September and what to watch" id="month-change-watch" /><div className="mt-6 grid gap-8 md:grid-cols-2"><div><h3 className="font-serif text-2xl">What changed</h3><p className="mt-3 text-sm leading-relaxed text-muted-foreground">September's dominant evidence involved enactment, appropriation and planning authority. October supplied more local implementation evidence: board and council allocations, procurement stages, a detailed county PIT release, a facility in operation and project-specific development actions. The evidence still rarely reaches expenditure, occupancy, retention or causal outcome.</p></div><div><h3 className="font-serif text-2xl">What to watch next</h3><ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted-foreground"><li>Oakland's updated RFQ addendum and eventual qualified-provider list.</li><li>Final Alameda County October 27 action records and executed Measure W agreements.</li><li>Oakland's final bond ordinance and any 2027 issuance documents.</li><li>HUD's standardized 2026 PIT release and California jurisdiction table.</li><li>Homekey+ agreements, Ritter Center utilization and Liberation Park construction milestones.</li></ul></div></div></section>
+      <section aria-labelledby="methodology"><SectionHeading eyebrow="Methodology and bibliography" title="How this digest was verified" id="methodology" /><div className="mt-5 max-w-4xl space-y-4 text-sm leading-relaxed text-foreground/85"><p>Bay Evidence reviewed primary legal, fiscal, procurement, meeting, court, award and data records first. Institutional statements are treated as claims about the institution's action or position, not independent proof of effectiveness. Journalism and research are linked where they materially advanced the record.</p><p>Every consequential record carries a stable ID, status, verification date, source URLs and relationships. Monetary records preserve authorization, appropriation, allocation, award, contract and expenditure as different stages. Research records preserve design and limitations. Corrections remain public rather than being silently overwritten.</p><p>The complete source register is available through the linked primary records above, the <Link to="/library" className="font-semibold text-brick hover:underline">Evidence Library</Link>, the <Link to="/news" className="font-semibold text-brick hover:underline">News Archive</Link> and the downloadable digest. Exact count and funding tables are used instead of a chart because the underlying units and fiscal stages are not commensurable.</p></div><div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 font-semibold"><a href="/documents/Bay_Evidence_Monthly_Digest_October_2026.pdf" className="text-brick hover:underline">Download October digest PDF →</a><Link to="/corrections" className="text-brick hover:underline">Corrections and advisories →</Link><Link to="/standards" className="text-brick hover:underline">Editorial standards →</Link></div></section>
+      <section aria-labelledby="archive"><SectionHeading eyebrow="Monthly archive" title="Durable digest editions" id="archive" /><div className="mt-6 divide-y divide-border border-y border-border"><article className="grid gap-3 py-6 md:grid-cols-[8rem_1fr_12rem]"><div className="font-mono text-xs">2026-10</div><div><h3 className="font-serif text-2xl">October 2026</h3><p className="mt-2 text-sm text-muted-foreground">Final issue · Version 1.0 · Published November 1, 2026</p></div><a href="/documents/Bay_Evidence_Monthly_Digest_October_2026.pdf" className="font-semibold text-brick hover:underline">Download PDF →</a></article><article className="grid gap-3 py-6 md:grid-cols-[8rem_1fr_12rem]"><div className="font-mono text-xs">2026-09</div><div><h3 className="font-serif text-2xl">September 2026</h3><p className="mt-2 text-sm text-muted-foreground">Final issue · Version 1.0 · Published October 5, 2026</p></div><a href="/documents/Bay_Evidence_Monthly_Digest_September_2026.pdf" className="font-semibold text-brick hover:underline">Download PDF →</a></article></div></section>
+    </main>
+  </>;
 }

@@ -17,6 +17,17 @@ export const Route = createFileRoute("/corrections")({
 
 const CORRECTIONS = [
   {
+    id: "COR-011",
+    date: "2026-11-01",
+    subject: "Oakland Homelessness Services 2026-2028 RFQ deadline",
+    sourceUrl:
+      "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+    correction:
+      "Bay Evidence retracts its October 31 statement that the RFQ had moved to a closed procurement stage. A current City of Oakland page capture now displays November 10, 2026 at 2:00 p.m. Pacific time, after the page, procurement record and Addendum 01 had displayed October 30.",
+    note:
+      "The November 10 date is PARTIALLY VERIFIED because an accessible cached page and the previously reviewed addendum still show October 30 and an updated addendum was not retrieved. Qualification remains distinct from a contract award, appropriation, expenditure, service output or outcome.",
+  },
+  {
     id: "COR-010",
     date: "2026-10-30",
     subject: "Ashby BART east-lot action verification status",
@@ -219,3 +230,4 @@ function CorrectionsPage() {
     </>
   );
 }
+
