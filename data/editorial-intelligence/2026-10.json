@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-10",
-  "generated_through": "2026-10-31T08:54:00-07:00",
+  "generated_through": "2026-11-01T09:01:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -29,7 +29,7 @@
     "associated_with",
     "affects"
   ],
-  "publication_note": "Rolling October public evidence register and internal synthesis package. Inclusion is not a finding of causation or final monthly publication approval.",
+  "publication_note": "Final October 2026 Monthly Evidence Digest package, published November 1, 2026, with source-linked evidence boundaries, corrections, bibliography, and archive metadata.",
   "records": {
     "developments": [
       {
@@ -413,26 +413,27 @@
       },
       {
         "id": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION",
-        "status": "VERIFIED",
-        "last_verified": "2026-10-31",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-11-01",
         "source_urls": [
           "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
           "https://apps.oaklandca.gov/ContractOpportunities/Opportunity?num=428547",
           "https://www.oaklandca.gov/files/assets/city/v/1/human-services/documents/unhoused/addendum-01-rfq-for-homelessness-services-2026-2028.pdf"
         ],
         "evidence_tier": 1,
-        "headline": "Oakland extends the Homelessness Services 2026–2028 RFQ deadline to October 30",
+        "headline": "Oakland RFQ record now displays a November 10 deadline after previously showing October 30",
         "date": "2026-10-24",
         "geography": [
           "Oakland",
           "Alameda County"
         ],
-        "prior_state": "The City extended the Homelessness Services 2026–2028 RFQ submission deadline from October 13 to October 30, 2026 at 2:00 p.m. Pacific time.",
-        "new_state": "The October 30 deadline has passed. The City page still identifies the qualification process and deadline, but no respondent list, evaluation result, qualified-provider pool, project solicitation or contract award was located.",
-        "what_changed": "The procurement moved from an open, extended submission window to a closed submission stage. Closure of the window is not provider qualification, contract award, appropriation, expenditure, service output or outcome.",
-        "operative_stage": "PROCUREMENT_CLOSED_EVALUATION_PENDING",
-        "why_it_matters": "Analysis: the next consequential evidence is the qualified-provider list and any later project-specific solicitation or agreement. The closed deadline alone does not establish which providers applied or will receive work.",
+        "prior_state": "The City page, procurement record and Addendum 01 previously displayed October 30, 2026 at 2:00 p.m. Pacific time as the extended deadline.",
+        "new_state": "A current City of Oakland page search capture now displays November 10, 2026 at 2:00 p.m. Pacific time, while an accessible cached page and the previously reviewed addendum still display October 30. Bay Evidence therefore retracts the closed-stage conclusion and treats November 10 as the current advertised deadline pending retrieval of an updated procurement addendum.",
+        "what_changed": "The public timetable changed after the October 30 close-stage review. The November 10 date is officially displayed but the operative addendum was not independently retrieved, so the new date is partially rather than fully verified.",
+        "operative_stage": "PROCUREMENT_DEADLINE_CONFLICT_CURRENT_CITY_PAGE_SHOWS_2026_11_10",
+        "why_it_matters": "Analysis: providers may still have time to submit, and a closed-procurement characterization could mislead readers. Qualification remains distinct from contract award, appropriation, expenditure, service output and outcome.",
         "unresolved": [
+          "Updated addendum or iSupplier notice establishing the November 10 extension",
           "Number and identity of respondents",
           "Evaluation criteria application and scores",
           "Qualified-provider list and notices",
@@ -1667,9 +1668,9 @@
       {
         "id": "CLM-OAK-HOMELESSNESS-RFQ-DEADLINE-2026-10-30",
         "claim": "Oakland's Homelessness Services 2026–2028 RFQ submission deadline is October 30, 2026 at 2:00 p.m. Pacific time, replacing the original October 13 deadline.",
-        "assessment": "The official City RFQ page displays the October 30 deadline and the submission window has passed. The verified claim is limited to the procurement timetable and closed stage; no respondent, qualification, contract or funding result is established.",
-        "status": "VERIFIED",
-        "last_verified": "2026-10-31",
+        "assessment": "October 30 was documented in the City page, procurement record and Addendum 01, but a current City page search capture now displays November 10, 2026 at 2:00 p.m. Pacific time. The prior closed-stage conclusion is withdrawn. The current deadline is treated as November 10 with PARTIALLY_VERIFIED status until the updated procurement addendum is retrieved.",
+        "status": "SUPERSEDED",
+        "last_verified": "2026-11-01",
         "source_urls": [
           "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
           "https://apps.oaklandca.gov/ContractOpportunities/Opportunity?num=428547",
@@ -2412,7 +2413,225 @@
       }
     ],
     "photo_media_assets": [],
-    "monthly_digests": [],
+    "monthly_digests": [
+      {
+        "id": "DIGEST-2026-10",
+        "period": "2026-10",
+        "status": "FINAL_PUBLISHED",
+        "publication_date": "2026-11-01",
+        "version": "1.0",
+        "public_url": "https://bayevidence.com/week-in-evidence",
+        "download_urls": [
+          "https://bayevidence.com/documents/Bay_Evidence_Monthly_Digest_October_2026.pdf"
+        ],
+        "last_verified": "2026-11-01",
+        "evidence_tier": 1,
+        "completeness_note": "Final October issue verified through October 31 and published November 1. COR-011 is incorporated; the Oakland RFQ deadline remains partially verified because current official page and cached addendum records conflict.",
+        "source_urls": [],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-OUSD-2026-10-14-HOUSING-NAVIGATION"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-10-09-SHIFT-SENIOR-ADU-RFQ"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-10-16-SHELTER-PROPOSAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-20-MEASURE-U-AFFORDABLE-HOUSING-ALLOCATION"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-PALO-ALTO-2026-09-22-BMR-AUDIT"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-27-GO-BOND-REMAINING-AUTHORIZATION-ORDINANCE"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-10-27-MEASURE-W-OAKLAND-CAPITAL-CONTRACTS"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-10-26-MEASURE-W-SECOND-CAPITAL-RFP-OAKLAND-COORDINATION"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-10-27-HOUSING-HOMELESSNESS-SERVICES-VENDOR-POOL"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-20-PROP1-SUPPORT-PROP43-OPPOSITION"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-FREMONT-2026-10-23-WINTER-RELIEF-YEAR-ROUND"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-10-26-HOMEKEY-PLUS-SF-VETERANS"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-CA-2026-10-28-PRELIMINARY-PIT"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-10-27-PIT-FULL-REPORT-POSTED"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-BERKELEY-2026-10-27-ASHBY-EAST-LOT-ENRA"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAKLAND-2026-10-28-LIBERATION-PARK-CONSTRUCTION-START"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-MARIN-2026-10-30-RITTER-BHCIP-OPERATIONAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-ALAMEDA-SHIFT-SENIOR-ADU-PILOT"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-ALAMEDA-HOME-TOGETHER-2030-DRAFT"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-OAK-2026-AFFORDABLE-HOUSING-TRUST-FUND-ORDINANCE"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-2026-AB1924"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-CA-2026-PROP1-HOUSING-BOND"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-OUSD-2026-26-2082"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-OAK-2026-MEASURE-U-TRANCHE-3-AFFORDABLE-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-OAK-2026-HEALTH-SAFETY-REHAB-ADDITION"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-ALAMEDA-2026-MEASURE-W-HTF-OAKLAND-CAPITAL-CONTRACTS"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-SB113-FREMONT-SHELTER-DSS"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-HOMEKEYPLUS-2026-10-26-SF-VETERANS"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-OAKLAND-MEASURE-U-LIBERATION-PARK"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-OAKLAND-AHSC-LIBERATION-PARK"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-BHCIP-RITTER-CENTER"
+          },
+          {
+            "type": "associated_with",
+            "target": "JUD-US-9C-2026-10-26-BERKELEY-HARRISON-STAY"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-CA-2026-VSSR-FINAL-EVALUATION"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-CA-2026-LING-HOUSING-OUD-COST-EFFECTIVENESS"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-BAYAREA-2026-TERNER-EXPANDING-INTERIM-HOUSING"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-OAKLAND-2026-KAUR-ENCAMPMENT-CLOSURES-GRANTS-PASS"
+          },
+          {
+            "type": "associated_with",
+            "target": "DATA-ALAMEDA-2026-PIT-INITIAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "DATA-ALAMEDA-2024-HIC-INTERIM-BEDS"
+          },
+          {
+            "type": "associated_with",
+            "target": "DATA-CA-2026-PIT-PRELIMINARY-ESTIMATE"
+          },
+          {
+            "type": "associated_with",
+            "target": "DATA-ALAMEDA-2026-PIT-FULL-REPORT"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-ALAMEDA-SHIFT-SENIOR-ADU"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-CA-VSSR-PILOT"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-MARIN-RITTER-INTEGRATED-BEHAVIORAL-HEALTH"
+          },
+          {
+            "type": "associated_with",
+            "target": "COR-006"
+          },
+          {
+            "type": "associated_with",
+            "target": "COR-008"
+          },
+          {
+            "type": "associated_with",
+            "target": "COR-009"
+          },
+          {
+            "type": "associated_with",
+            "target": "COR-010"
+          },
+          {
+            "type": "associated_with",
+            "target": "COR-011"
+          }
+        ]
+      }
+    ],
     "corrections_supersessions": [
       {
         "last_verified": "2026-10-19",
@@ -2499,6 +2718,31 @@
           {
             "type": "supersedes",
             "target": "DEV-BERKELEY-2026-10-27-ASHBY-EAST-LOT-ENRA"
+          }
+        ]
+      },
+      {
+        "last_verified": "2026-11-01",
+        "source_urls": [
+          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028",
+          "https://apps.oaklandca.gov/ContractOpportunities/Opportunity?num=428547",
+          "https://www.oaklandca.gov/files/assets/city/v/1/human-services/documents/unhoused/addendum-01-rfq-for-homelessness-services-2026-2028.pdf"
+        ],
+        "evidence_tier": 1,
+        "id": "COR-011",
+        "status": "PARTIALLY_VERIFIED",
+        "prior_value": "Procurement closed after October 30, 2026 at 2:00 p.m. Pacific time.",
+        "new_value": "The current City page search capture displays November 10, 2026 at 2:00 p.m. Pacific time. Bay Evidence retracts the closed-stage statement and treats the deadline as extended or reopened pending an updated addendum.",
+        "reason": "The City's public page now advertises a later date than the previously reviewed page, procurement record and Addendum 01. The contradiction is disclosed rather than silently resolved.",
+        "public_url": "https://bayevidence.com/corrections#COR-011",
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "CLM-OAK-HOMELESSNESS-RFQ-DEADLINE-2026-10-30"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION"
           }
         ]
       }
@@ -3117,6 +3361,40 @@
           "item": "Oakland Commission on Homelessness October 28 meeting",
           "label": "VERIFIED meeting listing only",
           "decision": "No publication; no finalized action record or consequential operative change located."
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-01",
+      "window": "2026-10-31T08:54:00-07:00/2026-11-01T09:01:00-08:00",
+      "ledger": "October 2026 monthly close and newsroom run 2026-11-01",
+      "dispositions": [
+        {
+          "item": "October 2026 Monthly Evidence Digest",
+          "label": "FINAL_PUBLISHED",
+          "decision": "Finalize the October package with 19 developments, 5 policy records, 9 funding records, 1 judicial record, 4 research records, 4 data records and 5 correction/supersession records; publish durable web, PDF and archive entries.",
+          "record": "DIGEST-2026-10"
+        },
+        {
+          "item": "Oakland Homelessness Services 2026-2028 RFQ deadline",
+          "label": "PARTIALLY_VERIFIED / SUPERSEDED",
+          "decision": "Publish COR-011. Current official page search capture shows November 10 at 2:00 p.m. PT, while an accessible cached page and Addendum 01 show October 30. Retract the closed-stage statement and await an updated addendum.",
+          "record": "COR-011"
+        },
+        {
+          "item": "Oakland Homeless Mobile Outreach Services RFP lead (identifier 436561)",
+          "label": "UNVERIFIED",
+          "decision": "Hold. A third-party procurement feed surfaced the lead, but no controlling City solicitation document or official opportunity page was located in this review window."
+        },
+        {
+          "item": "October chart package",
+          "label": "NO_ACTION",
+          "decision": "Use exact record-count and comparison tables only. Monetary records mix allocation, award, appropriation and authority stages and therefore are not totaled into a misleading chart."
+        },
+        {
+          "item": "Lovable branding regression check",
+          "label": "PARTIALLY_VERIFIED",
+          "decision": "Application source and hydrated public pages retain the suppression guard, but the Lovable hosting layer still injects a raw HTML badge before hydration. Keep GitHub issue 224 open; do not claim the production-source regression is resolved."
         }
       ]
     }
