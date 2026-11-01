@@ -1,7 +1,205 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-27T18:15:56.741Z",
+  "updatedAt": "2026-11-01T18:33:54.059Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-61d85bbc286f57d4",
+      "dedupeKey": "doi:10.68258/synthetic_biology.65799",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "RETURN AS REDISTRIBUTION: HOUSING, LAND AND POLITICAL COALITIONS IN SOUTH SUDAN’S POST-DISPLACEMENT TOWNS",
+      "authors": [
+        "Abraham Kuol Nyuon"
+      ],
+      "publisher": "GEMTECH Research and Data Analysis",
+      "doi": "10.68258/synthetic_biology.65799",
+      "canonicalUrl": "https://doi.org/10.68258/synthetic_biology.65799",
+      "publicationDate": "2026-10-30",
+      "retrievalDate": "2026-11-01T18:33:54.059Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4cf3114be7fa7108",
+      "dedupeKey": "doi:10.1016/j.jcjd.2026.08.064",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Food Skills Needs of People With Lived Experiences of Homelessness Who Are Currently Residing in Supportive Housing: A Qualitative Study",
+      "authors": [
+        "JULIA MACLAREN",
+        "DAVID CAMPBELL",
+        "SARINA ARYAL",
+        "EMMA BILLINGTON",
+        "MUBASHIR ARAIN",
+        "CEILEANN REGAN"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jcjd.2026.08.064",
+      "canonicalUrl": "https://doi.org/10.1016/j.jcjd.2026.08.064",
+      "publicationDate": "2026-11",
+      "retrievalDate": "2026-11-01T18:33:54.059Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-bbcfb157aa46c6ef",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMieEFVX3lxTE83ZkxndEhoMFNDbGF1REVfRmtXbFlESDVsOFJSU1F2dm12NWpXYXVwb1pVbVlHZ3BXWFpNQnNYMU03UXZaNzdScWJDanMwcmJkdHNmVzZSR0VIeEJ6Y0RESXZPWkozOG5qUkM4S0YxM043R1Jfc2NKWQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Alameda County housing shelter displacement",
+      "title": "California Reports Decline in Homelessness, but Thousands More Remain Unhoused Than When Newsom Took Office - Davis Vanguard",
+      "authors": [],
+      "publisher": "Davis Vanguard",
+      "publisherUrl": "https://davisvanguard.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83ZkxndEhoMFNDbGF1REVfRmtXbFlESDVsOFJSU1F2dm12NWpXYXVwb1pVbVlHZ3BXWFpNQnNYMU03UXZaNzdScWJDanMwcmJkdHNmVzZSR0VIeEJ6Y0RESXZPWkozOG5qUkM4S0YxM043R1Jfc2NKWQ?oc=5",
+      "publicationDate": "2026-11-01T12:10:00.000Z",
+      "retrievalDate": "2026-11-01T18:33:54.059Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-94f31aeae6e4323b",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi5wFBVV95cUxObUkwb3RvOEw4ZktYSms4ODdtb1c1SlFHU2E4Z0ZQUl9WMzIzdTBPaTkwMUo0bDBpOWNNTldrSTdPdjhLdm1jRjliU0lsclBHMVJnZ2FEU0I0XzBxVVpOV2Q1SE01eWF6Q2k1SFA5c3UteWJRbmdYN0MwVTZTSFVHUGxtcXpUZElEekc4SmxpUnZXNHBqbnBya3RPVVZRVzdlTFhLeEk5dXUxSlNlNXdOTFJKUTlNazl3VF9EMnVuYk13S3RTX3dHMWY4M1ZSRmU5YXRkNmVibFR3UzkxbnJ3clE1OE1xOHM?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "San Francisco housing shelter displacement public spending",
+      "title": "Grants Pass Cannot Blame Its Way Out of Homelessness: The $1.2 Million Lesson That Exposed a Community’s Failure to Plan - Grants Pass Tribune",
+      "authors": [],
+      "publisher": "Grants Pass Tribune",
+      "publisherUrl": "https://www.grantspasstribune.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObUkwb3RvOEw4ZktYSms4ODdtb1c1SlFHU2E4Z0ZQUl9WMzIzdTBPaTkwMUo0bDBpOWNNTldrSTdPdjhLdm1jRjliU0lsclBHMVJnZ2FEU0I0XzBxVVpOV2Q1SE01eWF6Q2k1SFA5c3UteWJRbmdYN0MwVTZTSFVHUGxtcXpUZElEekc4SmxpUnZXNHBqbnBya3RPVVZRVzdlTFhLeEk5dXUxSlNlNXdOTFJKUTlNazl3VF9EMnVuYk13S3RTX3dHMWY4M1ZSRmU5YXRkNmVibFR3UzkxbnJ3clE1OE1xOHM?oc=5",
+      "publicationDate": "2026-11-01T12:25:39.000Z",
+      "retrievalDate": "2026-11-01T18:33:54.059Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-f0965ac85b80be02",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcE83dmY0bDJMdEEwVHBvaEl0QTlZUHRoQ1VzdGNzVDNLelBxSXkxRGZKQ1JELVRueXFhbjRoNTlFNHFlSE5PTTVoTU1oUVAwMzQ0dEJWNl9UTDhKOWRXb3o3Ty1VSnNRbjROOFdrX0lBQnpFNGVYNWIxSXhOd2Z6UDZCd256RXJhMWE2cDM2Q01UV1A5aEcwMHlpOGdsZG5aS2c5ZjNPRXZJcE5sbG5YNzR2dUFwTzNCMVY1Q3RfQ1hDdw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "On San Rafael visit, Newsom makes his final pitch for $11.25B affordable housing bond - Local News Matters",
+      "authors": [],
+      "publisher": "Local News Matters",
+      "publisherUrl": "https://localnewsmatters.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcE83dmY0bDJMdEEwVHBvaEl0QTlZUHRoQ1VzdGNzVDNLelBxSXkxRGZKQ1JELVRueXFhbjRoNTlFNHFlSE5PTTVoTU1oUVAwMzQ0dEJWNl9UTDhKOWRXb3o3Ty1VSnNRbjROOFdrX0lBQnpFNGVYNWIxSXhOd2Z6UDZCd256RXJhMWE2cDM2Q01UV1A5aEcwMHlpOGdsZG5aS2c5ZjNPRXZJcE5sbG5YNzR2dUFwTzNCMVY1Q3RfQ1hDdw?oc=5",
+      "publicationDate": "2026-10-31T16:00:00.000Z",
+      "retrievalDate": "2026-11-01T18:33:54.059Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-f413d0d1a9e677b7",
       "dedupeKey": "doi:10.21203/rs.3.rs-10934286/v1",
