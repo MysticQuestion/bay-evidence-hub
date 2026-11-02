@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "coverage_period": "2026-11",
+  "generated_through": "2026-11-02T08:25:10-08:00",
+  "geography_order": [
+    "Bay Area",
+    "California",
+    "United States"
+  ],
+  "verification_vocabulary": [
+    "VERIFIED",
+    "DOCUMENTED_CLAIM",
+    "PARTIALLY_VERIFIED",
+    "DISPUTED",
+    "UNVERIFIED",
+    "OUTDATED",
+    "SUPERSEDED"
+  ],
+  "relationship_vocabulary": [
+    "responds_to",
+    "implements",
+    "funds",
+    "litigates",
+    "evaluates",
+    "supersedes",
+    "contradicts",
+    "corroborates",
+    "follows_from",
+    "associated_with",
+    "affects"
+  ],
+  "publication_note": "Rolling November 2026 evidence register and monthly synthesis intake. Inclusion in the review log is not publication or a causal finding.",
+  "records": {
+    "developments": [],
+    "laws_policies_initiatives": [],
+    "funding_contracts": [],
+    "litigation_judicial": [],
+    "research_literature": [],
+    "data_releases_metrics": [],
+    "programs_interventions": [],
+    "claims_verification": [],
+    "organizations_agencies": [],
+    "journalists_contributors": [],
+    "photo_media_assets": [],
+    "monthly_digests": [],
+    "corrections_supersessions": []
+  },
+  "review_log": [
+    {
+      "review_date": "2026-11-02",
+      "window": "2026-11-01T09:01:00-08:00/2026-11-02T08:25:10-08:00",
+      "ledger": "newsroom run 2026-11-02",
+      "dispositions": [
+        {
+          "item": "California preliminary 2026 Point-in-Time estimates",
+          "label": "PARTIALLY_VERIFIED / CONTINUITY",
+          "decision": "No new brief. The current Governor's Office record confirms the figures already preserved in the October package: a 7.3% unsheltered decline among 37 new-count regions, a 6.5% estimated statewide unsheltered decline across all 44 regions, and a 3.4% estimated statewide total decline. The release remains preliminary and does not publish the jurisdiction input table, calculation workbook, or revision history.",
+          "responds_to": [
+            "DEV-CA-2026-10-28-PRELIMINARY-PIT",
+            "DATA-CA-2026-PIT-PRELIMINARY-ESTIMATE",
+            "CLM-CA-2026-PIT-STATEWIDE-DECLINE"
+          ],
+          "source_urls": [
+            "https://www.gov.ca.gov/2026/10/28/historic-turnaround-californias-unsheltered-homelessness-drops-for-second-consecutive-year-under-governor-newsom/"
+          ]
+        },
+        {
+          "item": "Alameda County full 2026 Point-in-Time report and dashboards",
+          "label": "VERIFIED / CONTINUITY",
+          "decision": "No new brief. The complete report, dashboards, 8,201-person total, Oakland share and methodological limits were incorporated into the October digest. Today's official pages did not establish a revision, correction or new implementation outcome.",
+          "responds_to": [
+            "DEV-ALAMEDA-2026-10-27-PIT-FULL-REPORT-POSTED",
+            "DATA-ALAMEDA-2026-PIT-FULL-REPORT"
+          ],
+          "source_urls": [
+            "https://health.alamedacountyca.gov/data-and-reports/point-in-time-count/",
+            "https://www.alamedacountyca.gov/government/news/"
+          ]
+        },
+        {
+          "item": "Oakland Homelessness Strategic Action Plan page",
+          "label": "OUTDATED_LEAD / CONTINUITY",
+          "decision": "No publication. The page and its $284.3 million annual-gap estimate were not newly issued in this review window, and no new adoption, appropriation, contract, expenditure or measured outcome was located.",
+          "source_urls": [
+            "https://www.oaklandca.gov/Community/The-Unhoused-Community/Oaklands-Homelessness-Strategy"
+          ]
+        },
+        {
+          "item": "Automated research candidate queue",
+          "label": "UNVERIFIED / OUTSIDE_GEOGRAPHIC_PRIORITY / DUPLICATE",
+          "decision": "No publication. South Sudan and Grants Pass items are outside priority; the supportive-housing food-skills record lacks a verified Bay Area or California geography and reviewed methods; the California PIT article is continuity coverage; and the Proposition 1 campaign article does not supersede controlling ballot and fiscal records.",
+          "source_urls": []
+        },
+        {
+          "item": "October digest Journalist Directory link",
+          "label": "VERIFIED TECHNICAL FIX",
+          "decision": "No editorial correction required. PR 248 changed the digest link from the nonexistent /journalists route to the existing /people directory. The current Vercel production deployment is READY for commit 292ff064de5a4163daf93100c065483786263a9c.",
+          "source_urls": [
+            "https://github.com/MysticQuestion/bay-evidence-hub/pull/248",
+            "https://bayevidence.com/week-in-evidence",
+            "https://bayevidence.com/people"
+          ]
+        },
+        {
+          "item": "Lovable branding regression check",
+          "label": "PARTIALLY_VERIFIED",
+          "decision": "Repository and Vercel-rendered application HTML contain no visible Lovable branding. The hosting-layer raw-markup concern remains tracked in issue 224 and is not represented as resolved.",
+          "source_urls": [
+            "https://github.com/MysticQuestion/bay-evidence-hub/issues/224"
+          ]
+        }
+      ]
+    }
+  ]
+}
