@@ -1,7 +1,353 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-01T18:33:54.059Z",
+  "updatedAt": "2026-11-02T22:27:44.609Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-a35ee98e5f992dcc",
+      "dedupeKey": "doi:10.16881/jss.2026.10.37.4.21",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Housing Instability, Perceived Social Support, and Depression among Young Wage Workers",
+      "authors": [
+        "Ah-Young Choi"
+      ],
+      "publisher": "Institute of Social Sciences, Chungnam National University",
+      "doi": "10.16881/jss.2026.10.37.4.21",
+      "canonicalUrl": "https://doi.org/10.16881/jss.2026.10.37.4.21",
+      "publicationDate": "2026-10-31",
+      "retrievalDate": "2026-11-02T22:27:44.609Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-12a92985353ed394",
+      "dedupeKey": "doi:10.1080/13698575.2026.2752448",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Negotiating gendered risks and dilemmas in homelessness frontline practice",
+      "authors": [
+        "Carolin Hess",
+        "Jess Harris",
+        "Annette Boaz",
+        "Jill Manthorpe"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/13698575.2026.2752448",
+      "canonicalUrl": "https://doi.org/10.1080/13698575.2026.2752448",
+      "publicationDate": "2026-10-30",
+      "retrievalDate": "2026-11-02T22:27:44.609Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2a1c2a970295328a",
+      "dedupeKey": "doi:10.1037/sah0000592",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Multiple discriminatory threats and well-being among youth experiencing homelessness.",
+      "authors": [
+        "Mia Budescu",
+        "Gina C. Torino",
+        "Amanda Sisselman-Borgia"
+      ],
+      "publisher": "American Psychological Association (APA)",
+      "doi": "10.1037/sah0000592",
+      "canonicalUrl": "https://doi.org/10.1037/sah0000592",
+      "publicationDate": "2026-11",
+      "retrievalDate": "2026-11-02T22:27:44.609Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a5d73347c84715db",
+      "dedupeKey": "doi:10.1037/sah0000587",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Mitigating homelessness stigma: Induced hypocrisy as an intervention to foster humanness attributions and contact intentions.",
+      "authors": [
+        "Maxime Mauduy",
+        "Pauline Rasset"
+      ],
+      "publisher": "American Psychological Association (APA)",
+      "doi": "10.1037/sah0000587",
+      "canonicalUrl": "https://doi.org/10.1037/sah0000587",
+      "publicationDate": "2026-11",
+      "retrievalDate": "2026-11-02T22:27:44.609Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b7d1bd9581bc35ae",
+      "dedupeKey": "doi:10.1136/bmjnph-2026-001637",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Nutrition screening tools for people experiencing homelessness: a scoping review of existing evidence",
+      "authors": [
+        "Ghislaine Swinburn",
+        "Hannah Style",
+        "Adrian Brown"
+      ],
+      "publisher": "BMJ",
+      "doi": "10.1136/bmjnph-2026-001637",
+      "canonicalUrl": "https://doi.org/10.1136/bmjnph-2026-001637",
+      "publicationDate": "2026-11-02",
+      "retrievalDate": "2026-11-02T22:27:44.609Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1d068b16f5179f57",
+      "dedupeKey": "doi:10.1353/hpu.2026.a1005875",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Dirt, Disorder, and Homelessness: The Language of Being Unhoused in North America",
+      "authors": [
+        "Luke Johnson",
+        "Lauren Chong",
+        "Emma Lo",
+        "Jeremy Weleff"
+      ],
+      "publisher": "Project MUSE",
+      "doi": "10.1353/hpu.2026.a1005875",
+      "canonicalUrl": "https://doi.org/10.1353/hpu.2026.a1005875",
+      "publicationDate": "2026-11",
+      "retrievalDate": "2026-11-02T22:27:44.609Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-092b9452b5dca622",
+      "dedupeKey": "doi:10.1016/j.jaad.2026.07.076",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Preserving dignity and public health in the care of patients experiencing homelessness with arthropod bites",
+      "authors": [
+        "Sophia Ma",
+        "Tarek Zieneldien",
+        "Jane M. Grant-Kels"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jaad.2026.07.076",
+      "canonicalUrl": "https://doi.org/10.1016/j.jaad.2026.07.076",
+      "publicationDate": "2026-11",
+      "retrievalDate": "2026-11-02T22:27:44.609Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2db5475f350147b8",
+      "dedupeKey": "doi:10.1016/j.pmedr.2026.103681",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Social and environmental factors impacting the health in adults experiencing episodic homelessness in Houston, Texas",
+      "authors": [
+        "Neki Yazdi",
+        "Laura Porterfield",
+        "Namita Bhardwaj",
+        "Kendall M. Campbell",
+        "Truong Lam",
+        "Emily Rodgers",
+        "Geraldo Hernandez",
+        "Audrey Nath"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.pmedr.2026.103681",
+      "canonicalUrl": "https://doi.org/10.1016/j.pmedr.2026.103681",
+      "publicationDate": "2026-11",
+      "retrievalDate": "2026-11-02T22:27:44.609Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-36cea1a0d3dfed78",
+      "dedupeKey": "doi:10.53819/81018102t4434",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Project Planning Practices and the Performance of Affordable Housing Projects in Nairobi County, Kenya: Evidence from Construction Professionals",
+      "authors": [
+        "Whitney Weringa"
+      ],
+      "publisher": "Stratford Peer Reviewed Journal & Book Publishing",
+      "doi": "10.53819/81018102t4434",
+      "canonicalUrl": "https://doi.org/10.53819/81018102t4434",
+      "publicationDate": "2026-10-30",
+      "retrievalDate": "2026-11-02T22:27:44.609Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-61d85bbc286f57d4",
       "dedupeKey": "doi:10.68258/synthetic_biology.65799",
