@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "node scripts/validate-editorial-integrity.mjs && vite build",
+    "build": "node scripts/validate-editorial-integrity.mjs && node scripts/check-internal-links.mjs && vite build",
     "site:validate": "node scripts/validate-editorial-integrity.mjs",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
@@ -17,7 +17,8 @@
     "corpus:verify": "node scripts/generate-corpus-manifest.mjs --verify",
     "source:check": "node scripts/check-source-freshness.mjs",
     "research:discover": "node scripts/discover-research.mjs",
-    "assets:check": "node scripts/check-public-assets.mjs"
+    "assets:check": "node scripts/check-public-assets.mjs",
+    "links:check": "node scripts/check-internal-links.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

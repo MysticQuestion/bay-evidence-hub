@@ -29,7 +29,7 @@
     "associated_with",
     "affects"
   ],
-  "publication_note": "Rolling November 2026 evidence register and monthly synthesis intake. Inclusion in the review log is not publication or a causal finding.",
+  "publication_note": "November 2026 month-to-date evidence package. Incomplete and not current as a digest; it records reviews and holds until new records are verified. The October 2026 package is final in 2026-10.json. Rolling November 2026 evidence register and monthly synthesis intake. Inclusion in the review log is not publication or a causal finding.",
   "records": {
     "developments": [],
     "laws_policies_initiatives": [],
@@ -108,6 +108,41 @@
           "source_urls": [
             "https://github.com/MysticQuestion/bay-evidence-hub/issues/224"
           ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors October 27 items 16, 20, 33 and 34 (CoC services agreements, Housing and Homelessness Services Vendor Pool, Measure W contracts for 500 Lake Park and 3135 San Pablo)",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold. The official Granicus meeting listing still shows an agenda and video but no minutes, and the video has no index points. Search-engine summaries describing the items as approved are derived from agenda recommendations and do not substitute for an action record. Next: request the Clerk's action summary or review the meeting video for the votes."
+        },
+        {
+          "item": "Oakland Homelessness Services 2026-2028 RFQ deadline",
+          "label": "PARTIALLY_VERIFIED",
+          "decision": "No change to COR-011. The official page fetched November 2 still lists November 10, 2026 at 2:00 p.m. PT; no addendum superseding Addendum 01 was located."
+        },
+        {
+          "item": "San Jose file 26-1107, HomeFirst overnight-warming grant",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold. Legistar API still shows Agenda Ready with no passed date (last modified October 15)."
+        },
+        {
+          "item": "Oakland ordinance 27-0113 (redevelopment trust-fund uses)",
+          "label": "VERIFIED stage",
+          "decision": "No action. Legistar still shows Introduced; final passage is scheduled November 10."
+        },
+        {
+          "item": "San Francisco Homelessness Oversight Commission November 5 agenda (Brilliant Corners FHSP amendment, Larkin Street Bridge Transitional Housing at Aarti grant) and Board of Supervisors housing-nonprofit loan",
+          "label": "DOCUMENTED_CLAIM (proposed agenda items)",
+          "decision": "Intake only. These are proposals for meetings later this week; recheck for actions after November 5."
+        },
+        {
+          "item": "Gilroy City Council November 2 review of homelessness options including Camp Hope (San Jose Spotlight, October 30)",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold until the November 2 meeting record is posted."
+        },
+        {
+          "item": "Proposition 1 ($11.25 billion housing bond) final campaign events",
+          "label": "NO_ACTION",
+          "decision": "Existing October 20 Oakland resolution brief already explains the measure; recheck official results after the November 3 election."
         }
       ]
     }
