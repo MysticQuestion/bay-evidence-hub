@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-02T08:25:10-08:00",
+  "generated_through": "2026-11-03T08:05:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -143,6 +143,87 @@
           "item": "Proposition 1 ($11.25 billion housing bond) final campaign events",
           "label": "NO_ACTION",
           "decision": "Existing October 20 Oakland resolution brief already explains the measure; recheck official results after the November 3 election."
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-03",
+      "window": "2026-11-02T08:25:10-08:00/2026-11-03T08:05:00-08:00",
+      "ledger": "newsroom run 2026-11-03",
+      "dispositions": [
+        {
+          "item": "Alameda County Board of Supervisors October 27 items 16, 20, 33 and 34 (CoC services agreements, Housing and Homelessness Services Vendor Pool, Measure W contracts for 500 Lake Park and 3135 San Pablo)",
+          "label": "UNVERIFIED outcome",
+          "decision": "Still held. On November 3 the Granicus archive for the October 27 meeting listed agenda, audio and video only; the minutes feed has no 2026 entries. The alternative path of reviewing the archived recording failed: the archive media host returned an HTTP 403 block page instead of audio or video. Search-engine summaries saying the items were 'approved' restate agenda recommendations and are not treated as outcome evidence. Next action: recheck for minutes or an action summary; an editor may obtain the recording or a clerk confirmation.",
+          "responds_to": [],
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2",
+            "https://alamedacountyca.gov/board/bos_calendar/documents/GranicusAgenda_10_27_26.pdf"
+          ]
+        },
+        {
+          "item": "Alameda County emergency-shelter transition from the Social Services Agency to Alameda County Health Housing and Homelessness Services on January 1, 2027",
+          "label": "DOCUMENTED_CLAIM (planned transition; proposed rates)",
+          "decision": "Intake, no brief yet. County documents state that 813 Social Services Agency-funded shelter beds have been paid a static $36.42 bed-night rate since 2019, that one-time Home Together funds stabilize those contracts through December 2026, and that new contracts with higher standard rates are planned from January 1, 2027. The rates in the work-session deck are proposals; no Board approval of the new shelter contracts or rates was located. Next action: watch November and December Board agendas for the shelter contracts and publish when the Board acts or a rate schedule is adopted.",
+          "responds_to": [],
+          "source_urls": [
+            "https://alamedacountyca.gov/board/bos_calendar/documents/H_H_BOS_Work_Session_Update.pdf",
+            "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_09_15_26/GENERAL%20ADMINISTRATION/Regular%20Calendar/CDA_SSA_410890.pdf"
+          ]
+        },
+        {
+          "item": "La Vista Apartments, 722 Tennyson Road, Hayward (Eden Housing and The Pacific Companies, 176 affordable homes)",
+          "label": "DOCUMENTED_CLAIM (developer media alert)",
+          "decision": "Intake, no brief. Eden Housing's November 2 media alert announces a November 6 grand-opening event and describes 176 homes for households at 30% to 80% of area median income. A media alert for a future event is not evidence of completion, occupancy or funding sources. Next action: after November 6, confirm completion and funding through City of Hayward or state financing records before a development entry.",
+          "responds_to": [],
+          "source_urls": [
+            "https://edenhousing.org/eden-updates/eden-housing-and-the-pacific-companies-celebrate-the-grand-opening-of-la-vista-apartments-in-hayward/"
+          ]
+        },
+        {
+          "item": "Gilroy City Council November 2 review of homelessness options including Camp Hope",
+          "label": "UNVERIFIED outcome",
+          "decision": "Still held. The meeting was scheduled for November 2 at 6 p.m.; no minutes, action summary or outlet report of council action was located by the morning of November 3. Next action: recheck the city's meeting record and San Jose Spotlight.",
+          "responds_to": [],
+          "source_urls": [
+            "https://cityofgilroy.org/Calendar.aspx?EID=3334"
+          ]
+        },
+        {
+          "item": "San Francisco Zoo Road RV residents (KGO story republished by La Vie Zine with a November 3 date)",
+          "label": "OUTDATED",
+          "decision": "No action. The text describes events dated in August (\"As of August 13\"); the November 3 date reflects republication, not a new development.",
+          "responds_to": [],
+          "source_urls": [
+            "https://www.laviezine.com/1674973/residents-living-in-rvs-on-zoo-road-near-san-francisco-zoo-leave-amid-fears-of-being-towed/"
+          ]
+        },
+        {
+          "item": "San Jose Parkmoor Community Apartments loan restructuring",
+          "label": "UNVERIFIED / OUTSIDE_GEOGRAPHIC_PRIORITY",
+          "decision": "Intake only. Known from a meeting-summary podcast, not from the council record; no brief until the Legistar action is read.",
+          "responds_to": [],
+          "source_urls": [
+            "https://bayarea.civic.fm/episodes/2026-11-01"
+          ]
+        },
+        {
+          "item": "CalMatters/KALW November 2 story on California's preliminary Point-in-Time decline",
+          "label": "CONTINUITY",
+          "decision": "No new brief. The figures match the preliminary estimates already recorded; the story adds advocate skepticism but no new data.",
+          "responds_to": [
+            "DATA-CA-2026-PIT-PRELIMINARY-ESTIMATE"
+          ],
+          "source_urls": [
+            "https://www.kalw.org/bay-area-news/2026-11-02/californias-homeless-numbers-decline-but-questions-remain"
+          ]
+        },
+        {
+          "item": "Proposition 1 ($11.25 billion housing bond)",
+          "label": "NO_ACTION",
+          "decision": "Election Day. No results exist at review time; recheck the Secretary of State count on November 4.",
+          "responds_to": [],
+          "source_urls": []
         }
       ]
     }
