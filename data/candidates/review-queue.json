@@ -1,7 +1,85 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-03T20:16:48.649Z",
+  "updatedAt": "2026-11-04T20:32:18.472Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-f29e8b673c7a7ce1",
+      "dedupeKey": "doi:10.1177/10664807261502394",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Emotionally Focused Couple Therapy Within Contexts of Homelessness and Structural Instability: A Clinical Case Conceptualization",
+      "authors": [
+        "Carlota Azpiazu Osorio"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/10664807261502394",
+      "canonicalUrl": "https://doi.org/10.1177/10664807261502394",
+      "publicationDate": "2026-11-04",
+      "retrievalDate": "2026-11-04T20:32:18.472Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ca0664b50d45e8a4",
+      "dedupeKey": "doi:10.1108/ijhma-07-2026-0226",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Housing finance and affordable housing delivery: evidence from Punjab, Pakistan",
+      "authors": [
+        "Khurram Shahzad",
+        "Sikander Zishan",
+        "Mamuna Iqbal",
+        "Noor-ul-Amin Mengal"
+      ],
+      "publisher": "Emerald",
+      "doi": "10.1108/ijhma-07-2026-0226",
+      "canonicalUrl": "https://doi.org/10.1108/ijhma-07-2026-0226",
+      "publicationDate": "2026-11-04",
+      "retrievalDate": "2026-11-04T20:32:18.472Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-471873905e2d2b12",
       "dedupeKey": "doi:10.31235/osf.io/3az29",
