@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-03T07:25:00-08:00",
+  "generated_through": "2026-11-04T08:00:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,7 +32,136 @@
   "publication_note": "November 2026 month-to-date evidence package. Incomplete and not current as a digest; it records reviews and holds until new records are verified. The October 2026 package is final in 2026-10.json. Rolling November 2026 evidence register and monthly synthesis intake. Inclusion in the review log is not publication or a causal finding.",
   "records": {
     "developments": [],
-    "laws_policies_initiatives": [],
+    "laws_policies_initiatives": [
+      {
+        "id": "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+        "name": "Proposition 1 (Nov. 3, 2026) housing bond: preliminary result",
+        "authority": "Legislatively referred bond act (SB 417); majority voter approval required.",
+        "geography": [
+          "California",
+          "Alameda County"
+        ],
+        "date_basis": "Election November 3, 2026; Alameda County Registrar update November 4, 2:07 a.m. PT; statewide call reported election night.",
+        "prior_state": "On the ballot, not decided (POL-CA-2026-PROP1-HOUSING-BOND, October 2026 ledger).",
+        "what_changed": "Alameda County preliminary count: 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT); Exa election data showed 59.4% yes with about 58% of expected vote counted.",
+        "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
+        "funding_boundary": "Voter authorization only. No bonds sold, appropriated, awarded or spent. Repayment and capacity estimates remain the LAO's.",
+        "status": "PARTIALLY_VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "If certified, the bond replenishes state gap-financing programs that Bay Area affordable and supportive housing typically relies on (LAO program categories; capacity estimates are 'up to').",
+        "unresolved": [
+          "Certified statewide result (Secretary of State results page blocked automated access on Nov. 4)",
+          "Timing and size of first bond sales",
+          "Program guidelines and NOFAs",
+          "Bay Area and Oakland awards"
+        ],
+        "last_verified": "2026-11-04",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/rovresults/260/",
+          "https://www.cbsnews.com/losangeles/news/california-proposition-1-state-bonds-housing-affordability/",
+          "https://exa.ai/library/election/contest/87qwj5ndzgm"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "POL-CA-2026-PROP1-HOUSING-BOND"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-20-PROP1-SUPPORT-PROP43-OPPOSITION"
+          }
+        ]
+      },
+      {
+        "id": "POL-CA-2026-PROP43-RESULT",
+        "name": "Proposition 43 (Nov. 3, 2026) two-thirds vote for voter-proposed local special taxes: preliminary result",
+        "authority": "Statewide constitutional amendment on the November 3, 2026 ballot.",
+        "geography": [
+          "California",
+          "Alameda County"
+        ],
+        "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
+        "prior_state": "On the ballot; Oakland City Council adopted a resolution opposing it on October 20 (see the October 2026 ledger).",
+        "what_changed": "Alameda County preliminary: 100,979 yes (33.65%), 199,108 no (66.35%). Statewide per Exa election data: 45.1% yes, 54.9% no with about 57% of expected vote counted; CalMatters and KQED reported it trailing.",
+        "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
+        "funding_boundary": "No direct appropriation; the measure would have changed vote thresholds for future voter-proposed special taxes starting January 1, 2027.",
+        "status": "PARTIALLY_VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Voter-proposed local special taxes for housing and homelessness, which currently can pass by simple majority, would face a two-thirds threshold if Prop 43 passed.",
+        "unresolved": [
+          "Certified statewide result"
+        ],
+        "last_verified": "2026-11-04",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/rovresults/260/",
+          "https://exa.ai/library/election/contest/360szgdtymf",
+          "https://calmatters.org/politics/2026/11/california-election-2026-prop-43/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-OAK-2026-10-20-PROP1-SUPPORT-PROP43-OPPOSITION"
+          }
+        ]
+      },
+      {
+        "id": "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX",
+        "name": "Oakland Measure FF (Nov. 3, 2026): remove the foreclosure exemption from the real property transfer tax",
+        "authority": "City of Oakland ballot measure amending the Real Property Transfer Tax Ordinance; simple majority.",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
+        "prior_state": "Not previously recorded by Bay Evidence.",
+        "what_changed": "Preliminary: 56,505 yes (79.30%), 14,753 no (20.70%). Per KQED's guide, banks under $10 billion in assets, homeowners and office-to-affordable-housing conversions stay exempt; the City estimates up to $13 million a year.",
+        "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
+        "funding_boundary": "Revenue estimate is the City's projection, as reported by KQED; general-fund revenue, not dedicated to housing; nothing collected yet.",
+        "status": "PARTIALLY_VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Applies Oakland's transfer tax to foreclosure transfers by large lenders and investors, a displacement-adjacent revenue change.",
+        "unresolved": [
+          "Certified result",
+          "Effective date and City implementation",
+          "Primary-source measure text and City revenue analysis not yet reviewed by Bay Evidence"
+        ],
+        "last_verified": "2026-11-04",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/rovresults/260/",
+          "https://www.kqed.org/voterguide/alameda/measure-ff",
+          "https://oaklandside.org/2026/09/24/measure-ff-oakland-foreclosure-real-estate-transfer-tax/"
+        ],
+        "relationships": []
+      },
+      {
+        "id": "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS",
+        "name": "Berkeley Measure X (Nov. 3, 2026): Rent Stabilization Ordinance amendments including a 10% annual rent-increase cap",
+        "authority": "Council-placed measure amending the Rent Stabilization and Eviction for Just Cause Ordinance (June 30, 2026 Council item 45); simple majority.",
+        "geography": [
+          "Berkeley",
+          "Alameda County"
+        ],
+        "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
+        "prior_state": "Not previously recorded by Bay Evidence.",
+        "what_changed": "Preliminary: 17,270 yes (67.51%), 8,310 no (32.49%). Per the City's June 30 Council item and reporting, the measure caps rent increases at 10% in any 12-month period, including banked annual adjustments.",
+        "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
+        "funding_boundary": "No appropriation.",
+        "status": "PARTIALLY_VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Limits the size of single-year rent increases for covered Berkeley tenants, including when landlords bank prior annual adjustments.",
+        "unresolved": [
+          "Certified result",
+          "Effective date",
+          "Full list of other ordinance amendments not yet reviewed by Bay Evidence"
+        ],
+        "last_verified": "2026-11-04",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/rovresults/260/",
+          "https://www.sfgate.com/news/bayarea/article/berkeley-measure-x-would-cap-rent-increases-at-22498558.php"
+        ],
+        "relationships": []
+      }
+    ],
     "funding_contracts": [],
     "litigation_judicial": [],
     "research_literature": [],
@@ -222,6 +351,40 @@
           "item": "Proposition 1 ($11.25 billion housing bond)",
           "label": "NO_ACTION",
           "decision": "Election Day. No results exist at review time; recheck the Secretary of State count on November 4.",
+          "responds_to": [],
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-04",
+      "window": "2026-11-03T07:25:00-08:00/2026-11-04T08:00:00-08:00",
+      "ledger": "newsroom run 2026-11-04",
+      "dispositions": [
+        {
+          "item": "November 3 election: Prop 1, Prop 43, Oakland Measures EE/FF, Berkeley Measure X",
+          "label": "PARTIALLY_VERIFIED (preliminary, uncertified)",
+          "decision": "Brief prepared (NA-2026-11-04-ELECTION-HOUSING-MEASURES) and four records added. County figures are Tier 1 from the Registrar's 2:07 a.m. update; the statewide Prop 1 call and Prop 43 figures are attributed to news and election-data outlets because the Secretary of State results page blocked automated access. Next action: recheck Registrar updates and certification; update the records when certified.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors October 27 items 16, 20, 33 and 34",
+          "label": "UNVERIFIED outcome",
+          "decision": "Still held. On November 4 the Granicus archive still lists the October 27 meeting with agenda and video but no minutes, while October 20 now has minutes. Next action unchanged; an editor may obtain a clerk confirmation.",
+          "responds_to": [],
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "Daily research discovery additions of November 3 (four research-literature candidates, including 'Housing Resources and Chronic Homelessness Across U.S. Communities, 2014-2024')",
+          "label": "UNVERIFIED",
+          "decision": "Intake only; methods, sample and funding not yet appraised. Not national-to-local publishable without appraisal.",
           "responds_to": [],
           "source_urls": []
         }
