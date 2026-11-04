@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "checkedAt": "2026-10-21T18:07:04.664Z",
+  "checkedAt": "2026-11-03T15:18:01.154Z",
   "sources": {
     "SRC-HUD-AHAR": {
       "status": 202,
@@ -18,7 +18,7 @@
       "lastModified": null,
       "contentLength": 55909,
       "sha256": "7e30119a00c5433d23443f9f3ff9cbbf101bfccea692b5ce4ba0c90d9e248202",
-      "checkedAt": "2026-10-21T18:07:04.664Z",
+      "checkedAt": "2026-11-03T15:18:01.154Z",
       "blockedReason": null
     }
   }

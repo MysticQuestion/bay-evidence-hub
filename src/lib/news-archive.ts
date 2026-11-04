@@ -25,6 +25,21 @@ export type NewsArchiveItem = {
  * signal, not an endorsement of the underlying reporting.
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
+  // ---------- NOVEMBER 2026 ----------
+  {
+    id: "NA-2026-11-04-ELECTION-HOUSING-MEASURES",
+    publishedAt: "2026-11-04",
+    title: "Early returns: Prop 1 housing bond leads statewide and with 70% in Alameda County; Oakland's foreclosure transfer tax and Berkeley's 10% rent-increase cap lead in preliminary counts",
+    publisher: "Alameda County Registrar of Voters (preliminary results, Nov. 4, 2:07 a.m.) · Associated Press projection as reported by CBS Los Angeles · Exa election data · KQED voter guide",
+    geography: "Alameda County · Oakland · Berkeley · California",
+    county: "Alameda",
+    topic: "Ballot measures · State housing bond · Local revenue · Rent stabilization",
+    articleType: "reporting",
+    sourceUrl: "https://www.alamedacountyca.gov/rovresults/260/",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "PARTIALLY VERIFIED (preliminary, uncertified results) · Tier 1 county results; Tier 3 for the statewide call · Reviewed November 4. These are early counts, not final outcomes. The Alameda County Registrar's 2:07 a.m. November 4 update lists 314,731 ballots cast, 31.99% of registered voters; California's Secretary of State says vote-by-mail ballots postmarked by Election Day and received through November 10 may still be counted, so totals will change. In Alameda County, Proposition 1, the $11.25 billion state housing bond, had 211,346 yes votes (69.86%) to 91,167 no (30.14%). Proposition 43, which would require a two-thirds vote for voter-proposed local special taxes, had 33.65% yes and 66.35% no in the county. Statewide, CBS Los Angeles reported late on November 3 that the Associated Press projects Prop 1 has passed, and Exa's election tracker showed it at 59.4% yes with about 58% of the expected vote counted. Exa's election tracker showed Prop 43 trailing 45.1% yes to 54.9% no with about 57% counted. Bay Evidence could not read the Secretary of State's results page, which blocked automated access, so the statewide figures are attributed rather than independently checked. Oakland Measure FF, which removes the foreclosure exemption from the City's real property transfer tax (per KQED's guide, banks under $10 billion in assets, homeowners and office-to-affordable conversions stay exempt, and the City estimates up to $13 million a year), had 56,505 yes votes (79.30%) to 14,753 no; it needs a simple majority. Berkeley Measure X, which amends the Rent Stabilization Ordinance and caps rent increases at 10% in any 12-month period, including banked annual adjustments, had 17,270 yes (67.51%) to 8,310 no. Oakland's strong-mayor charter amendment, Measure EE, had 73.76% yes. A yes vote on Prop 1 authorizes bonds; it does not sell, appropriate or award them. Measure FF revenue estimates are the City's projection, not collected revenue. Next check: the Registrar's daily updates and certification.",
+  },
   // ---------- OCTOBER 2026 ----------
   {
     id: "NA-2026-10-31-MARIN-RITTER-BHCIP-OPERATIONAL",
