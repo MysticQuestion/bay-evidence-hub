@@ -1,7 +1,237 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-04T20:32:18.472Z",
+  "updatedAt": "2026-11-05T20:49:01.064Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-3ded1a84886df360",
+      "dedupeKey": "doi:10.21203/rs.3.rs-11245160/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Enhancing Interprofessional Community Engagement through Community-Based Participatory Research Strategies: Care Transitions for Patients Experiencing Housing Instability",
+      "authors": [
+        "Chinwe E. Eze",
+        "Gretta M. Rempel Fisher",
+        "Amy C. Buckenmeyer"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-11245160/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-11245160/v1",
+      "publicationDate": "2026-11-05",
+      "retrievalDate": "2026-11-05T20:49:01.064Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7ba519bf997fb2fe",
+      "dedupeKey": "doi:10.1787/92488f27-en",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Measuring Unsheltered and Hidden Homelessness in Germany",
+      "authors": [],
+      "publisher": "OECD Publishing",
+      "doi": "10.1787/92488f27-en",
+      "canonicalUrl": "https://doi.org/10.1787/92488f27-en",
+      "publicationDate": "2026-11-05",
+      "retrievalDate": "2026-11-05T20:49:01.064Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "shelter systems",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6d7af2cdae672b92",
+      "dedupeKey": "doi:10.1186/isrctn15392005",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Holistic health and care support for people experiencing homelessness in temporary accommodations (REACH)",
+      "authors": [
+        "Vibhu Paudyal",
+        "Lena Johansson"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/isrctn15392005",
+      "canonicalUrl": "https://doi.org/10.1186/isrctn15392005",
+      "publicationDate": "2026-11-05",
+      "retrievalDate": "2026-11-05T20:49:01.064Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c6027529c6d3c743",
+      "dedupeKey": "doi:10.1080/07351690.2026.2751896",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Alone Across Cultural Worlds: Internal Homelessness and Borrowed Belonging",
+      "authors": [
+        "Kris Yi"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/07351690.2026.2751896",
+      "canonicalUrl": "https://doi.org/10.1080/07351690.2026.2751896",
+      "publicationDate": "2026-11-04",
+      "retrievalDate": "2026-11-05T20:49:01.064Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4f3deb1f1b2c7470",
+      "dedupeKey": "doi:10.1001/jamahealthforum.2026.5301",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Five Ways to Help People With Mental Illness Who Are Experiencing Homelessness",
+      "authors": [
+        "Stuart M. Butler"
+      ],
+      "publisher": "American Medical Association (AMA)",
+      "doi": "10.1001/jamahealthforum.2026.5301",
+      "canonicalUrl": "https://doi.org/10.1001/jamahealthforum.2026.5301",
+      "publicationDate": "2026-11-05",
+      "retrievalDate": "2026-11-05T20:49:01.064Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-80b9e010b0bd0f5c",
+      "dedupeKey": "doi:10.1186/s12903-026-10398-z",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Food insecurity and homelessness are associated with worse oral health among emerging adult college students",
+      "authors": [
+        "Ryan J. Gamba",
+        "Hallie F. Sullivan",
+        "Joseph Garo",
+        "Samuel Bankole",
+        "Malenah Lewis",
+        "Matthew Magaling",
+        "Samuel Appiah",
+        "Natasha L. Burke",
+        "Giovanna Rafanello",
+        "Elizabeth T. Couch",
+        "Alison K. Cohen",
+        "Lindsay Till Hoyt",
+        "Benjamin W. Chaffee"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12903-026-10398-z",
+      "canonicalUrl": "https://doi.org/10.1186/s12903-026-10398-z",
+      "publicationDate": "2026-11-04",
+      "retrievalDate": "2026-11-05T20:49:01.064Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-f29e8b673c7a7ce1",
       "dedupeKey": "doi:10.1177/10664807261502394",
