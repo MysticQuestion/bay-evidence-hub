@@ -33,6 +33,7 @@ const NAV = [
   { to: "/documents", label: "Documents" },
   { to: "/counties", label: "Places" },
   { to: "/get-help", label: "Get Help" },
+  { to: "/resources/shelter-recovery", label: "Free guides" },
 ] as const;
 
 export function SiteHeader() {
@@ -206,6 +207,7 @@ export function SiteFooter() {
               <Link to="/library">Evidence library</Link>
               <Link to="/source-landscape">Public source map</Link>
               <Link to="/documents">Primary documents</Link>
+              <Link to="/resources/shelter-recovery">Free shelter & recovery guides</Link>
               <Link to="/follow-the-money">Follow the Money · partial ledger</Link>
               <Link to="/timeline">Chronology</Link>
               <Link to="/changes">Changes</Link>

@@ -157,6 +157,21 @@ function GetHelpPage() {
           Mental health or suicide crisis: call or text <a href="tel:988" className="underline">988</a>.
         </div>
 
+        <div className="border-b border-brick/30 bg-background">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-4 text-sm sm:px-6">
+            <p className="max-w-3xl text-foreground/85">
+              Prefer a printable pack? Free shelter and recovery guides cover Alameda, San Francisco,
+              and Contra Costa — no email required.
+            </p>
+            <Link
+              to="/resources/shelter-recovery"
+              className="inline-flex min-h-10 shrink-0 items-center border border-brick px-3 py-2 font-semibold text-brick hover:bg-brick hover:text-white"
+            >
+              Free guides
+            </Link>
+          </div>
+        </div>
+
         <main className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 sm:py-12">
           <div className="mb-3 small-caps text-xs text-brick">Bay Evidence · Public service directory</div>
           <h1 className="font-serif text-4xl leading-tight sm:text-5xl">Get Help in the three-county coverage area</h1>

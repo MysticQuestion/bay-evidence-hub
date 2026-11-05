@@ -134,10 +134,29 @@ function ResourcesPage() {
     <>
       <PageHeader
         eyebrow="Public resources"
-        title="Resources are one layer of the evidence system"
-        lede="Bay Evidence does not reduce the entire institution to a page of links. This gateway routes residents, journalists, researchers, advocates, and public employees into the appropriate evidence, document, service, and research infrastructure."
+        title="Help finding shelter, services, and the records behind them"
+        lede="Start with free printable guides for Alameda, San Francisco, and Contra Costa, or jump into service directories, documents, and research tools."
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
+        <section className="mb-10 border border-brick/40 bg-background p-6 sm:p-8">
+          <div className="font-mono text-[10px] uppercase tracking-[.18em] text-brick">
+            Free downloads · no email required
+          </div>
+          <h2 className="mt-3 font-serif text-3xl leading-tight">
+            Shelter and recovery guides
+          </h2>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/85">
+            A 52-page shelter guide, one-page emergency card, 95-row directory spreadsheet, and an
+            educational recovery manual for three counties. Sources were checked on November 5, 2026.
+            Verify before you travel. Not medical care.
+          </p>
+          <Link
+            to="/resources/shelter-recovery"
+            className="mt-5 inline-flex min-h-11 items-center border border-brick bg-brick px-4 py-2 text-sm font-semibold text-white hover:bg-transparent hover:text-brick"
+          >
+            Open free guides
+          </Link>
+        </section>
         <section aria-labelledby="internal-resources">
           <h2 id="internal-resources" className="sr-only">Bay Evidence resources</h2>
           <div className="divide-y divide-border border-y border-border">

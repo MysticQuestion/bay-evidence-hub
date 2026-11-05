@@ -81,6 +81,7 @@ import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
 import { Route as QuestionsSlugRouteImport } from './routes/questions.$slug'
 import { Route as Reports2026PitDemographicDivergenceRouteImport } from './routes/reports.2026-pit-demographic-divergence'
 import { Route as ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport } from './routes/reports.california-at-edge-of-the-american-housing-crisis'
+import { Route as ResourcesShelterRecoveryRouteImport } from './routes/resources.shelter-recovery'
 import { Route as CitizensTransparencyProjectsProjectRouteImport } from './routes/citizens-transparency.projects.$project'
 
 const IndexRoute = IndexRouteImport.update({
@@ -449,6 +450,12 @@ const ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute =
     path: '/california-at-edge-of-the-american-housing-crisis',
     getParentRoute: () => ReportsRoute,
   } as any)
+const ResourcesShelterRecoveryRoute =
+  ResourcesShelterRecoveryRouteImport.update({
+    id: '/shelter-recovery',
+    path: '/shelter-recovery',
+    getParentRoute: () => ResourcesRoute,
+  } as any)
 const CitizensTransparencyProjectsProjectRoute =
   CitizensTransparencyProjectsProjectRouteImport.update({
     id: '/projects/$project',
@@ -500,7 +507,7 @@ export interface FileRoutesByFullPath {
   '/questions': typeof QuestionsRouteWithChildren
   '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
-  '/resources': typeof ResourcesRoute
+  '/resources': typeof ResourcesRouteWithChildren
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/source-landscape': typeof SourceLandscapeRoute
   '/sources': typeof SourcesRoute
@@ -528,6 +535,7 @@ export interface FileRoutesByFullPath {
   '/questions/$slug': typeof QuestionsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
+  '/resources/shelter-recovery': typeof ResourcesShelterRecoveryRoute
   '/programs/': typeof ProgramsIndexRoute
   '/citizens-transparency/projects/$project': typeof CitizensTransparencyProjectsProjectRoute
 }
@@ -575,7 +583,7 @@ export interface FileRoutesByTo {
   '/questions': typeof QuestionsRouteWithChildren
   '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
-  '/resources': typeof ResourcesRoute
+  '/resources': typeof ResourcesRouteWithChildren
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/source-landscape': typeof SourceLandscapeRoute
   '/sources': typeof SourcesRoute
@@ -603,6 +611,7 @@ export interface FileRoutesByTo {
   '/questions/$slug': typeof QuestionsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
+  '/resources/shelter-recovery': typeof ResourcesShelterRecoveryRoute
   '/programs': typeof ProgramsIndexRoute
   '/citizens-transparency/projects/$project': typeof CitizensTransparencyProjectsProjectRoute
 }
@@ -651,7 +660,7 @@ export interface FileRoutesById {
   '/questions': typeof QuestionsRouteWithChildren
   '/reports': typeof ReportsRouteWithChildren
   '/research-domains': typeof ResearchDomainsRoute
-  '/resources': typeof ResourcesRoute
+  '/resources': typeof ResourcesRouteWithChildren
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/source-landscape': typeof SourceLandscapeRoute
   '/sources': typeof SourcesRoute
@@ -679,6 +688,7 @@ export interface FileRoutesById {
   '/questions/$slug': typeof QuestionsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
+  '/resources/shelter-recovery': typeof ResourcesShelterRecoveryRoute
   '/programs/': typeof ProgramsIndexRoute
   '/citizens-transparency/projects/$project': typeof CitizensTransparencyProjectsProjectRoute
 }
@@ -756,6 +766,7 @@ export interface FileRouteTypes {
     | '/questions/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
+    | '/resources/shelter-recovery'
     | '/programs/'
     | '/citizens-transparency/projects/$project'
   fileRoutesByTo: FileRoutesByTo
@@ -831,6 +842,7 @@ export interface FileRouteTypes {
     | '/questions/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
+    | '/resources/shelter-recovery'
     | '/programs'
     | '/citizens-transparency/projects/$project'
   id:
@@ -906,6 +918,7 @@ export interface FileRouteTypes {
     | '/questions/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
+    | '/resources/shelter-recovery'
     | '/programs/'
     | '/citizens-transparency/projects/$project'
   fileRoutesById: FileRoutesById
@@ -954,7 +967,7 @@ export interface RootRouteChildren {
   QuestionsRoute: typeof QuestionsRouteWithChildren
   ReportsRoute: typeof ReportsRouteWithChildren
   ResearchDomainsRoute: typeof ResearchDomainsRoute
-  ResourcesRoute: typeof ResourcesRoute
+  ResourcesRoute: typeof ResourcesRouteWithChildren
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SourceLandscapeRoute: typeof SourceLandscapeRoute
   SourcesRoute: typeof SourcesRoute
@@ -1479,6 +1492,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport
       parentRoute: typeof ReportsRoute
     }
+    '/resources/shelter-recovery': {
+      id: '/resources/shelter-recovery'
+      path: '/shelter-recovery'
+      fullPath: '/resources/shelter-recovery'
+      preLoaderRoute: typeof ResourcesShelterRecoveryRouteImport
+      parentRoute: typeof ResourcesRoute
+    }
     '/citizens-transparency/projects/$project': {
       id: '/citizens-transparency/projects/$project'
       path: '/projects/$project'
@@ -1574,6 +1594,18 @@ const ReportsRouteChildren: ReportsRouteChildren = {
 const ReportsRouteWithChildren =
   ReportsRoute._addFileChildren(ReportsRouteChildren)
 
+interface ResourcesRouteChildren {
+  ResourcesShelterRecoveryRoute: typeof ResourcesShelterRecoveryRoute
+}
+
+const ResourcesRouteChildren: ResourcesRouteChildren = {
+  ResourcesShelterRecoveryRoute: ResourcesShelterRecoveryRoute,
+}
+
+const ResourcesRouteWithChildren = ResourcesRoute._addFileChildren(
+  ResourcesRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
@@ -1618,7 +1650,7 @@ const rootRouteChildren: RootRouteChildren = {
   QuestionsRoute: QuestionsRouteWithChildren,
   ReportsRoute: ReportsRouteWithChildren,
   ResearchDomainsRoute: ResearchDomainsRoute,
-  ResourcesRoute: ResourcesRoute,
+  ResourcesRoute: ResourcesRouteWithChildren,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SourceLandscapeRoute: SourceLandscapeRoute,
   SourcesRoute: SourcesRoute,
