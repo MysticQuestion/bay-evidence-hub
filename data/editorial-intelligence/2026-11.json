@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-04T08:00:00-08:00",
+  "generated_through": "2026-11-05T08:00:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -43,7 +43,7 @@
         ],
         "date_basis": "Election November 3, 2026; Alameda County Registrar update November 4, 2:07 a.m. PT; statewide call reported election night.",
         "prior_state": "On the ballot, not decided (POL-CA-2026-PROP1-HOUSING-BOND, October 2026 ledger).",
-        "what_changed": "Alameda County preliminary count: 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT); Exa election data showed 59.4% yes with about 58% of expected vote counted.",
+        "what_changed": "Alameda County preliminary count: 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT); Exa election data showed 59.4% yes with about 58% of expected vote counted. Update November 5: Exa election data showed 59.6% yes (4,684,780 to 3,174,582) with about 60% of expected vote counted (updated Nov. 4, 6 p.m. PT). The Alameda County Registrar had not posted a new update after Nov. 4, 2:07 a.m. as of the morning of Nov. 5.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "Voter authorization only. No bonds sold, appropriated, awarded or spent. Repayment and capacity estimates remain the LAO's.",
         "status": "PARTIALLY_VERIFIED",
@@ -55,7 +55,7 @@
           "Program guidelines and NOFAs",
           "Bay Area and Oakland awards"
         ],
-        "last_verified": "2026-11-04",
+        "last_verified": "2026-11-05",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.cbsnews.com/losangeles/news/california-proposition-1-state-bonds-housing-affordability/",
@@ -82,7 +82,7 @@
         ],
         "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
         "prior_state": "On the ballot; Oakland City Council adopted a resolution opposing it on October 20 (see the October 2026 ledger).",
-        "what_changed": "Alameda County preliminary: 100,979 yes (33.65%), 199,108 no (66.35%). Statewide per Exa election data: 45.1% yes, 54.9% no with about 57% of expected vote counted; CalMatters and KQED reported it trailing.",
+        "what_changed": "Alameda County preliminary: 100,979 yes (33.65%), 199,108 no (66.35%). Statewide per Exa election data: 45.1% yes, 54.9% no with about 57% of expected vote counted; CalMatters and KQED reported it trailing. Update November 5: Exa election data showed 44.8% yes, 55.2% no with about 60% counted (updated Nov. 4, 6 p.m. PT); The Center Square (via Just The News) reported voters rejected it. No Associated Press call was located; certified result pending.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "No direct appropriation; the measure would have changed vote thresholds for future voter-proposed special taxes starting January 1, 2027.",
         "status": "PARTIALLY_VERIFIED",
@@ -91,11 +91,12 @@
         "unresolved": [
           "Certified statewide result"
         ],
-        "last_verified": "2026-11-04",
+        "last_verified": "2026-11-05",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://exa.ai/library/election/contest/360szgdtymf",
-          "https://calmatters.org/politics/2026/11/california-election-2026-prop-43/"
+          "https://calmatters.org/politics/2026/11/california-election-2026-prop-43/",
+          "https://justthenews.com/nation/states/center-square/billionaire-tax-fails-bond-measures-pass-california"
         ],
         "relationships": [
           {
@@ -167,7 +168,30 @@
     "research_literature": [],
     "data_releases_metrics": [],
     "programs_interventions": [],
-    "claims_verification": [],
+    "claims_verification": [
+      {
+        "id": "CLM-OAKLAND-LIBERATION-PARK-DEVELOPER-LENDER-STATEMENT",
+        "claim": "Black Cultural Zone CDC, Eden Housing and Wells Fargo state (ACCESS Newswire release, November 3, 2026) that they broke ground on the $135 million, 119-home Residences at Liberation Park, affordable to households at 20% to 60% of Alameda County AMI, with 25% of homes reserved for special-needs populations, and that Wells Fargo provided an $82 million construction loan and $57 million in LIHTC equity.",
+        "assessment": "DOCUMENTED_CLAIM (Tier 2: the developers' and lender's own attributed statement). It corroborates the CTCAC 20%-60% AMI restrictions against The Oaklandside's 30%-80% and is the lender's own confirmation of the Wells Fargo financing Commercial Observer reported. It does not explain why the December 2025 CTCAC report named Chase Bank, or the $135 million total versus the $126.6 million application budget. The release gives no groundbreaking date and no recorded closing documents.",
+        "status": "DOCUMENTED_CLAIM",
+        "evidence_tier": 2,
+        "last_verified": "2026-11-05",
+        "source_urls": [
+          "https://www.morningstar.com/news/accesswire/1246066msn/black-cultural-zone-cdc-and-eden-housing-break-ground-on-135-million-affordable-housing-development-in-east-oakland",
+          "https://www.treasurer.ca.gov/sites/default/files/ctcac/CA-25-822.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-OAKLAND-2026-10-28-LIBERATION-PARK-CONSTRUCTION-START"
+          },
+          {
+            "type": "contradicts",
+            "target": "CLM-OAKLAND-LIBERATION-PARK-AMI-RANGE"
+          }
+        ]
+      }
+    ],
     "organizations_agencies": [],
     "journalists_contributors": [],
     "photo_media_assets": [],
@@ -387,6 +411,63 @@
           "decision": "Intake only; methods, sample and funding not yet appraised. Not national-to-local publishable without appraisal.",
           "responds_to": [],
           "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-05",
+      "window": "2026-11-04T08:00:00-08:00/2026-11-05T08:00:00-08:00",
+      "ledger": "newsroom run 2026-11-05",
+      "dispositions": [
+        {
+          "item": "Residences at Liberation Park developer and lender release (ACCESS Newswire, November 3)",
+          "label": "DOCUMENTED_CLAIM",
+          "decision": "Append an update to the October 30 brief and add CLM-OAKLAND-LIBERATION-PARK-DEVELOPER-LENDER-STATEMENT. The release supports the CTCAC 20%-60% AMI range and the Wells Fargo financing; the Chase Bank, total-cost, unit-mix and completion-date discrepancies remain open.",
+          "responds_to": [
+            "DEV-OAKLAND-2026-10-28-LIBERATION-PARK-CONSTRUCTION-START"
+          ],
+          "source_urls": [
+            "https://www.morningstar.com/news/accesswire/1246066msn/black-cultural-zone-cdc-and-eden-housing-break-ground-on-135-million-affordable-housing-development-in-east-oakland"
+          ]
+        },
+        {
+          "item": "November 3 election statewide counts (Prop 1, Prop 43)",
+          "label": "PARTIALLY_VERIFIED (preliminary)",
+          "decision": "Update the two result records and the brief with the later statewide counts (about 60% counted). The county Registrar has posted nothing after the November 4, 2:07 a.m. update. Next action: recheck the Registrar's update schedule and certification.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/",
+            "https://exa.ai/library/election/contest/87qwj5ndzgm",
+            "https://exa.ai/library/election/contest/360szgdtymf"
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors October 27 items 16, 20, 33 and 34",
+          "label": "UNVERIFIED outcome",
+          "decision": "Still held. On November 5 the Granicus archive still lists October 27 without minutes. Alternative path for an editor: request the clerk's action summary.",
+          "responds_to": [],
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "Daily research discovery additions of November 4 (two research-literature candidates: couple therapy within homelessness; housing finance in Punjab, Pakistan)",
+          "label": "UNVERIFIED",
+          "decision": "Not published. Neither has a Bay Area or California tie; intake only.",
+          "responds_to": [],
+          "source_urls": []
+        },
+        {
+          "item": "Public Health Post summary (October 27) of the Kaur et al. Oakland encampment-closure study",
+          "label": "UNVERIFIED (secondary summary)",
+          "decision": "No new item; the study is already recorded as RES-OAKLAND-2026-KAUR-ENCAMPMENT-CLOSURES-GRANTS-PASS.",
+          "responds_to": [],
+          "source_urls": [
+            "https://publichealthpost.org/health-equity/the-ineffectiveness-of-homeless-encampment-closures/"
+          ]
         }
       ]
     }
