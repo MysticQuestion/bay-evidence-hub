@@ -43,14 +43,14 @@
         ],
         "date_basis": "Election November 3, 2026; Alameda County Registrar update November 4, 2:07 a.m. PT; statewide call reported election night.",
         "prior_state": "On the ballot, not decided (POL-CA-2026-PROP1-HOUSING-BOND, October 2026 ledger).",
-        "what_changed": "Alameda County preliminary count: 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT); Exa election data showed 59.4% yes with about 58% of expected vote counted. Update November 5: Exa election data showed 59.6% yes (4,684,780 to 3,174,582) with about 60% of expected vote counted (updated Nov. 4, 6 p.m. PT). The Alameda County Registrar had not posted a new update after Nov. 4, 2:07 a.m. as of the morning of Nov. 5.",
+        "what_changed": "Alameda County preliminary count: 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT). Update November 5: KQED's Associated Press results page showed 4,684,780 yes (59.6%) to 3,174,582 no (40.3%), with AP estimating 60.81% counted; it lists the race as called at 10:58 p.m. PT November 3. The Alameda County Registrar had not posted a new update after November 4, 2:07 a.m. as of the morning of November 5.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "Voter authorization only. No bonds sold, appropriated, awarded or spent. Repayment and capacity estimates remain the LAO's.",
         "status": "PARTIALLY_VERIFIED",
         "evidence_tier": 1,
         "why_it_matters": "If certified, the bond replenishes state gap-financing programs that Bay Area affordable and supportive housing typically relies on (LAO program categories; capacity estimates are 'up to').",
         "unresolved": [
-          "Certified statewide result (Secretary of State results page blocked automated access on Nov. 4)",
+          "Certified statewide result",
           "Timing and size of first bond sales",
           "Program guidelines and NOFAs",
           "Bay Area and Oakland awards"
@@ -59,7 +59,7 @@
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.cbsnews.com/losangeles/news/california-proposition-1-state-bonds-housing-affordability/",
-          "https://exa.ai/library/election/contest/87qwj5ndzgm"
+          "https://www.kqed.org/elections/results/california/proposition-1/"
         ],
         "relationships": [
           {
@@ -82,7 +82,7 @@
         ],
         "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
         "prior_state": "On the ballot; Oakland City Council adopted a resolution opposing it on October 20 (see the October 2026 ledger).",
-        "what_changed": "Alameda County preliminary: 100,979 yes (33.65%), 199,108 no (66.35%). Statewide per Exa election data: 45.1% yes, 54.9% no with about 57% of expected vote counted; CalMatters and KQED reported it trailing. Update November 5: Exa election data showed 44.8% yes, 55.2% no with about 60% counted (updated Nov. 4, 6 p.m. PT); The Center Square (via Just The News) reported voters rejected it. No Associated Press call was located; certified result pending.",
+        "what_changed": "Alameda County preliminary: 100,979 yes (33.65%), 199,108 no (66.35%). Statewide, CalMatters and KQED reported it trailing. Update November 5: KQED's Associated Press results page showed 3,491,097 yes (44.8%) to 4,297,974 no (55.1%), with AP estimating 60.4% counted; the page was updated November 4 at 6:00 p.m. PT and did not display a race call. Certified result pending.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "No direct appropriation; the measure would have changed vote thresholds for future voter-proposed special taxes starting January 1, 2027.",
         "status": "PARTIALLY_VERIFIED",
@@ -94,9 +94,8 @@
         "last_verified": "2026-11-05",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
-          "https://exa.ai/library/election/contest/360szgdtymf",
-          "https://calmatters.org/politics/2026/11/california-election-2026-prop-43/",
-          "https://justthenews.com/nation/states/center-square/billionaire-tax-fails-bond-measures-pass-california"
+          "https://www.kqed.org/elections/results/california/proposition-43/",
+          "https://calmatters.org/politics/2026/11/california-election-2026-prop-43/"
         ],
         "relationships": [
           {
@@ -440,8 +439,8 @@
           ],
           "source_urls": [
             "https://www.alamedacountyca.gov/rovresults/260/",
-            "https://exa.ai/library/election/contest/87qwj5ndzgm",
-            "https://exa.ai/library/election/contest/360szgdtymf"
+            "https://www.kqed.org/elections/results/california/proposition-1/",
+            "https://www.kqed.org/elections/results/california/proposition-43/"
           ]
         },
         {
