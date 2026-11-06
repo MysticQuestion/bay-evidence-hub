@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-05T08:00:00-08:00",
+  "generated_through": "2026-11-06T07:15:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -31,7 +31,35 @@
   ],
   "publication_note": "November 2026 month-to-date evidence package. Incomplete and not current as a digest; it records reviews and holds until new records are verified. The October 2026 package is final in 2026-10.json. Rolling November 2026 evidence register and monthly synthesis intake. Inclusion in the review log is not publication or a causal finding.",
   "records": {
-    "developments": [],
+    "developments": [
+      {
+        "id": "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING",
+        "status": "PARTIALLY_VERIFIED",
+        "last_verified": "2026-11-06",
+        "source_urls": [
+          "https://calhfa.ca.gov/multifamily/mixedincome/approved/20221020-LaVista-Residential.pdf",
+          "https://edenhousing.org/eden-updates/eden-housing-and-the-pacific-companies-celebrate-the-grand-opening-of-la-vista-apartments-in-hayward/",
+          "https://edenhousing.org/properties/la-vista-apartments/"
+        ],
+        "evidence_tier": 1,
+        "headline": "Hayward's La Vista Apartments (722 Tennyson Rd.): 176-unit affordable modular family project schedules November 6 grand opening; applications open",
+        "date": "2026-11-06",
+        "geography": [
+          "Hayward",
+          "Alameda County"
+        ],
+        "what_changed": "Prior state: Eden Housing's November 2 media alert announced a November 6 grand-opening ceremony and described 176 homes at 30%-80% AMI; Bay Evidence held for post-event and financing confirmation. New: CalHFA Final Commitment Staff Report (project 21-033-A/X/N, SLC 10/5/2022, Board 10/20/2022) verifies project terms for La Vista Residential at NE of Tennyson Road & Mission Boulevard, Hayward: 176 total family units (174 restricted 30%-80% Alameda County AMI; 2 manager units), unit mix 38 studio / 47 one- bedroom / 44 two-bedroom / 47 three-bedroom, co-developers Eden Housing and Pacific West Communities, construction lenders JPMorgan Chase and Bonneville, equity investor CREA, CalHFA permanent loan $24.3 million plus $8.27 million MIP subsidy, CDLAC/CTCAC 4% federal and state credits allocated June 15, 2022. Eden's property page lists applications open via RentCafe. The grand-opening ceremony itself (Friday, November 6 at noon) remains a DOCUMENTED_CLAIM from the developer's media alert as of the morning review before the event.",
+        "operative_stage": "GRAND_OPENING_SCHEDULED_APPLICATIONS_OPEN",
+        "why_it_matters": "Adds 174 income-restricted family homes near South Hayward BART on a former Caltrans/City parcel in the Mission Boulevard corridor. CalHFA's final-commitment budget put permanent sources at about $102.7 million (about $583,600 per unit). A ceremony and open applications are not the same as full lease-up or independently confirmed permanent conversion.",
+        "unresolved": [
+          "Independent confirmation that the November 6 ceremony occurred and that permanent loan conversion closed",
+          "Current lease-up / occupancy counts",
+          "Whether any AMI or unit-mix terms changed after the October 2022 CalHFA final commitment",
+          "City of Hayward recorded affordability covenants or certificate of occupancy not yet reviewed"
+        ],
+        "relationships": []
+      }
+    ],
     "laws_policies_initiatives": [
       {
         "id": "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
@@ -43,7 +71,7 @@
         ],
         "date_basis": "Election November 3, 2026; Alameda County Registrar update November 4, 2:07 a.m. PT; statewide call reported election night.",
         "prior_state": "On the ballot, not decided (POL-CA-2026-PROP1-HOUSING-BOND, October 2026 ledger).",
-        "what_changed": "Alameda County preliminary count: 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT). Update November 5: KQED's Associated Press results page showed 4,684,780 yes (59.6%) to 3,174,582 no (40.3%), with AP estimating 60.81% counted; it lists the race as called at 10:58 p.m. PT November 3. The Alameda County Registrar had not posted a new update after November 4, 2:07 a.m. as of the morning of November 5.",
+        "what_changed": "Alameda County preliminary count (Registrar update November 4, 2:07 a.m. PT): 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT). Update November 5 morning: KQED's Associated Press results page showed 4,684,780 yes (59.6%) to 3,174,582 no (40.3%), with AP estimating 60.81% counted. Update November 6 morning: KQED's Associated Press results page showed 5,121,221 yes (60.0%) to 3,411,305 no (39.9%), with AP estimating 63.75% counted; the page still lists the race as called at 10:58 p.m. PT November 3. The Alameda County Registrar still showed Last Updated Wednesday, November 4, 2026; 2:07 AM as of the morning of November 6, with a next scheduled update Friday, November 6 (end of day).",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "Voter authorization only. No bonds sold, appropriated, awarded or spent. Repayment and capacity estimates remain the LAO's.",
         "status": "PARTIALLY_VERIFIED",
@@ -55,11 +83,12 @@
           "Program guidelines and NOFAs",
           "Bay Area and Oakland awards"
         ],
-        "last_verified": "2026-11-05",
+        "last_verified": "2026-11-06",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.cbsnews.com/losangeles/news/california-proposition-1-state-bonds-housing-affordability/",
-          "https://www.kqed.org/elections/results/california/proposition-1/"
+          "https://www.kqed.org/elections/results/california/proposition-1/",
+          "https://theballotbook.com/results?category=propositions"
         ],
         "relationships": [
           {
@@ -82,7 +111,7 @@
         ],
         "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
         "prior_state": "On the ballot; Oakland City Council adopted a resolution opposing it on October 20 (see the October 2026 ledger).",
-        "what_changed": "Alameda County preliminary: 100,979 yes (33.65%), 199,108 no (66.35%). Statewide, CalMatters and KQED reported it trailing. Update November 5: KQED's Associated Press results page showed 3,491,097 yes (44.8%) to 4,297,974 no (55.1%), with AP estimating 60.4% counted; the page was updated November 4 at 6:00 p.m. PT and did not display a race call. Certified result pending.",
+        "what_changed": "Alameda County preliminary (Registrar November 4, 2:07 a.m. PT): 100,979 yes (33.65%), 199,108 no (66.35%). Update November 5 morning: KQED's Associated Press results page showed 3,491,097 yes (44.8%) to 4,297,974 no (55.1%), with AP estimating 60.4% counted; the page was updated November 4 at 6:00 p.m. PT and did not display a race call. Update November 6 morning: KQED's Associated Press results page showed 3,743,736 yes (44.2%) to 4,711,023 no (55.7%), with AP estimating 63.73% counted; the page was updated at 6:58 p.m. PT November 5 and still did not display a race call. Certified result pending. Alameda County Registrar still unchanged after the November 4, 2:07 a.m. update as of the morning of November 6.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "No direct appropriation; the measure would have changed vote thresholds for future voter-proposed special taxes starting January 1, 2027.",
         "status": "PARTIALLY_VERIFIED",
@@ -91,11 +120,12 @@
         "unresolved": [
           "Certified statewide result"
         ],
-        "last_verified": "2026-11-05",
+        "last_verified": "2026-11-06",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.kqed.org/elections/results/california/proposition-43/",
-          "https://calmatters.org/politics/2026/11/california-election-2026-prop-43/"
+          "https://calmatters.org/politics/2026/11/california-election-2026-prop-43/",
+          "https://theballotbook.com/results?category=propositions"
         ],
         "relationships": [
           {
@@ -187,6 +217,24 @@
           {
             "type": "contradicts",
             "target": "CLM-OAKLAND-LIBERATION-PARK-AMI-RANGE"
+          }
+        ]
+      },
+      {
+        "id": "CLM-HAYWARD-LA-VISTA-GRAND-OPENING-ALERT",
+        "claim": "Eden Housing and The Pacific Companies state (media alert dated November 2, 2026) that they are celebrating the grand opening of La Vista Apartments, 722 Tennyson Road, Hayward, on Friday, November 6 at noon, that the project offers 176 affordable homes for households earning 30% to 80% of area median income (approximately $32,000 to $88,000 for a two-person household), and that funders/partners include the City of Hayward, J.P. Morgan, CREA, CalHFA, CTCAC and CDLAC.",
+        "assessment": "DOCUMENTED_CLAIM (Tier 2: developers' own attributed media alert). Project size (176), AMI band (30%-80%), address, and named partners are consistent with CalHFA Final Commitment 21-033-A/X/N (Tier 1). The alert does not prove the ceremony occurred, that units are leased, or that permanent conversion closed. Reviewed the morning of November 6 before the scheduled noon event.",
+        "status": "DOCUMENTED_CLAIM",
+        "evidence_tier": 2,
+        "last_verified": "2026-11-06",
+        "source_urls": [
+          "https://edenhousing.org/eden-updates/eden-housing-and-the-pacific-companies-celebrate-the-grand-opening-of-la-vista-apartments-in-hayward/",
+          "https://calhfa.ca.gov/multifamily/mixedincome/approved/20221020-LaVista-Residential.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING"
           }
         ]
       }
@@ -466,6 +514,102 @@
           "responds_to": [],
           "source_urls": [
             "https://publichealthpost.org/health-equity/the-ineffectiveness-of-homeless-encampment-closures/"
+          ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-06",
+      "window": "2026-11-05T08:00:00-08:00/2026-11-06T07:15:00-08:00",
+      "ledger": "newsroom run 2026-11-06",
+      "dispositions": [
+        {
+          "item": "November 3 election statewide counts (Prop 1, Prop 43) \u2014 later AP/KQED update",
+          "label": "PARTIALLY_VERIFIED (preliminary)",
+          "decision": "Update the two result records and the election brief with the November 5 evening KQED/AP counts (Prop 1 ~60.0% yes with 63.75% counted; Prop 43 ~44.2% yes / 55.7% no with 63.73% counted). Alameda County Registrar still unchanged after November 4, 2:07 a.m.; next scheduled update is end of day November 6. Certification still pending.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT"
+          ],
+          "source_urls": [
+            "https://www.kqed.org/elections/results/california/proposition-1/",
+            "https://www.kqed.org/elections/results/california/proposition-43/",
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "La Vista Apartments, 722 Tennyson Road, Hayward (Eden Housing / Pacific Companies, 176 homes) \u2014 Nov 6 grand opening",
+          "label": "PARTIALLY_VERIFIED (project terms) / DOCUMENTED_CLAIM (ceremony)",
+          "decision": "Publish a development brief and add DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING plus CLM-HAYWARD-LA-VISTA-GRAND-OPENING-ALERT. CalHFA Final Commitment 21-033-A/X/N verifies unit count, AMI band, unit mix and financing stack; the noon November 6 ceremony is the developers' claim, reviewed before the event. Next: confirm ceremony coverage and permanent conversion / occupancy.",
+          "responds_to": [
+            "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING"
+          ],
+          "source_urls": [
+            "https://calhfa.ca.gov/multifamily/mixedincome/approved/20221020-LaVista-Residential.pdf",
+            "https://edenhousing.org/eden-updates/eden-housing-and-the-pacific-companies-celebrate-the-grand-opening-of-la-vista-apartments-in-hayward/",
+            "https://edenhousing.org/properties/la-vista-apartments/"
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors October 27 items 16, 20, 33 and 34",
+          "label": "UNVERIFIED outcome",
+          "decision": "Still held. Granicus archive for October 27 still lists Agenda and Video only (no Minutes link); October 20 and earlier 2026 regular meetings show Minutes. Next: clerk action summary or minutes post.",
+          "responds_to": [],
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "San Francisco Homelessness Oversight Commission meeting November 5, 2026",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold. Agenda confirmed (2026 PIT presentation; Civil Grand Jury draft response; Brilliant Corners FHSP amendment adding about $17.9 million; Larkin Street Bridge Transitional Housing grant about $15.2 million). No posted minutes or action summary located the morning after. Intake only.",
+          "responds_to": [],
+          "source_urls": [
+            "https://www.sf.gov/meeting--november-2026-homelessness-oversight-commission-meeting"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0203 \u2014 amend Resolution 91092 for up to $35,873,066 AHSC Round 9 funds for 285 12th Street",
+          "label": "DOCUMENTED_CLAIM (agenda stage)",
+          "decision": "Intake only. Docket/Rules listing shows Introduced November 2; Rules & Legislation November 5 scheduled the item onto the November 17 Special Public Works and Transportation Committee agenda. Not an acceptance, appropriation, award or expenditure.",
+          "responds_to": [],
+          "source_urls": [
+            "https://www.docketcity.com/ca/oakland/legislation/27-0203",
+            "https://bayarearegistry.com/bar-news-daily-oakland-110526/"
+          ]
+        },
+        {
+          "item": "Oakland Homelessness Services 2026-2028 RFQ deadline; Oakland ordinance 27-0113; San Jos\u00e9 26-1107",
+          "label": "CONTINUITY",
+          "decision": "RFQ page still lists submission deadline November 10, 2026 at 2:00 p.m. PT. 27-0113 final passage still scheduled November 10. San Jos\u00e9 26-1107 not rechecked beyond prior Agenda Ready hold. Recheck after those dates.",
+          "responds_to": [],
+          "source_urls": [
+            "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028"
+          ]
+        },
+        {
+          "item": "Lake Merritt BART Block One 'One Fallon' revised affordable application (SF YIMBY Nov 4)",
+          "label": "UNVERIFIED (secondary reporting)",
+          "decision": "Hold / intake. SF YIMBY reports EBALDC filed updated plans shifting from a mostly market-rate 28-story tower to a fully affordable eight-story, 112-unit One Fallon. No Bay Evidence review yet of the primary planning application. Next: locate Oakland planning/permit record before a development entry.",
+          "responds_to": [],
+          "source_urls": [
+            "https://sfyimby.com/2026/11/plans-change-for-lake-merritt-bart-redevelopment-oakland.html"
+          ]
+        },
+        {
+          "item": "Bot research-queue refresh 1b38ffc (2026-11-05 ~12:49 PT) \u2014 Bay/CA-tagged candidates",
+          "label": "UNVERIFIED",
+          "decision": "No publication. Queue refresh added predominantly academic/book chapters with false-positive Bay Area geography tags or future publication dates; no new Tier 1 Oakland/Alameda housing-homelessness primary document ready for a brief. Strongest local newsroom leads handled separately above.",
+          "responds_to": [],
+          "source_urls": []
+        },
+        {
+          "item": "Independent News (Nov 5) restatement of Alameda County 2026 PIT full report",
+          "label": "SUPERSEDED / already recorded",
+          "decision": "No new item. Figures and geography shift already covered in the October 28 PIT brief and October package.",
+          "responds_to": [],
+          "source_urls": [
+            "https://www.independentnews.com/news/regional_and_ca/county-area-homelessness-continues-steady-decline/article_ad64d919-6aac-4619-83a6-07bcda749394.html"
           ]
         }
       ]
