@@ -1,7 +1,248 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-05T20:49:01.064Z",
+  "updatedAt": "2026-11-06T20:05:07.428Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-2860035c7b95758d",
+      "dedupeKey": "doi:10.3389/frsc.2026.1964710",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Housing insecurity, displacement, and the right to adequate housing in the Gaza Strip: a mixed-methods study amid protracted conflict",
+      "authors": [
+        "Faisal Yousef Sabah"
+      ],
+      "publisher": "Frontiers Media SA",
+      "doi": "10.3389/frsc.2026.1964710",
+      "canonicalUrl": "https://doi.org/10.3389/frsc.2026.1964710",
+      "publicationDate": "2026-11-06",
+      "retrievalDate": "2026-11-06T20:05:07.428Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-39df678fb47dd784",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdS1KeGxkU2JRdGNpd1Nic3lRQUh6VjhQR3ZlRW8yN1M2N3Bsck1kaWpTS281a0xrOHp0V1JyZ0NPY3l4am1ZZjFVQ1Z3ZjhDUjFRYlpDaXlEVVF2aXJDR0xXUm9UbW82NmxlOG9jdHBNQVFYTUUwWTZRb1pNSnJnNEpXSmpEYk9hZzNiVkQwY2FGMC1PU05KZ04tanRPMU80Sk04b1RCLU5DclBzSTY0d1IyeUYwaFpqaGUxOFM1aXQ4MkZlZ21LUmtOTmNEMnZfRnpZRFh6T1o?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Sacramento’s self-proclaimed “boring” mayor gives updates on homelessness, immigration, data centers - capradio.org",
+      "authors": [],
+      "publisher": "capradio.org",
+      "publisherUrl": "https://www.capradio.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdS1KeGxkU2JRdGNpd1Nic3lRQUh6VjhQR3ZlRW8yN1M2N3Bsck1kaWpTS281a0xrOHp0V1JyZ0NPY3l4am1ZZjFVQ1Z3ZjhDUjFRYlpDaXlEVVF2aXJDR0xXUm9UbW82NmxlOG9jdHBNQVFYTUUwWTZRb1pNSnJnNEpXSmpEYk9hZzNiVkQwY2FGMC1PU05KZ04tanRPMU80Sk04b1RCLU5DclBzSTY0d1IyeUYwaFpqaGUxOFM1aXQ4MkZlZ21LUmtOTmNEMnZfRnpZRFh6T1o?oc=5",
+      "publicationDate": "2026-11-05T23:51:22.000Z",
+      "retrievalDate": "2026-11-06T20:05:07.428Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9882a5140a26f7b6",
+      "dedupeKey": "doi:10.20944/preprints202611.0365.v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Volunteers’ Perspectives on Mental Health and Care Coordination for People Experiencing Homelessness: A Qualitative Focus Group Study",
+      "authors": [
+        "Bárbara Santamarta-Fernández",
+        "Elena Andina-Díaz",
+        "Estefanía Vázquez-García",
+        "Elena Fernández-Martínez"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.20944/preprints202611.0365.v1",
+      "canonicalUrl": "https://doi.org/10.20944/preprints202611.0365.v1",
+      "publicationDate": "2026-11-04",
+      "retrievalDate": "2026-11-06T20:05:07.428Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-822ec93ab0dae8ed",
+      "dedupeKey": "doi:10.1007/s10389-026-02920-y",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Experiences of health, care access, and recovery in people experiencing homelessness: a multi-perspective qualitative study",
+      "authors": [
+        "Sandra León-Herrera",
+        "Mª Pilar Rodríguez-Pérez",
+        "Carmen Vicente-García",
+        "I Lamiquiz",
+        "Claudia Tomey-Guillén",
+        "Ángela Asensio-Martínez",
+        "Diana García-Mosquera",
+        "Laura Alconchel-Valero",
+        "Marta Domínguez-García",
+        "Bárbara Oliván-Blázquez"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10389-026-02920-y",
+      "canonicalUrl": "https://doi.org/10.1007/s10389-026-02920-y",
+      "publicationDate": "2026-11-06",
+      "retrievalDate": "2026-11-06T20:05:07.428Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-12602538649e0b2a",
+      "dedupeKey": "doi:10.20944/preprints202611.0482.v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "When a Nearby Pantry Is Not a Usable Opportunity: Scheduled Round-Trip Food Access from Affordable Housing in Chester County, Pennsylvania",
+      "authors": [
+        "Arjun Neel Mohanan"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.20944/preprints202611.0482.v1",
+      "canonicalUrl": "https://doi.org/10.20944/preprints202611.0482.v1",
+      "publicationDate": "2026-11-05",
+      "retrievalDate": "2026-11-06T20:05:07.428Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b5d3d08867ea3241",
+      "dedupeKey": "doi:10.68715/ijpdas.v3.i2.a162",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "EFFECT OF PARTICIPATORY APPROACHES ON THE IMPLEMENTATION OF THE 2024 AFFORDABLE HOUSING LEVY POLICY IN NAIROBI CITY COUNTY, KENYA",
+      "authors": [
+        "Faith Ketter",
+        "Thenya Muchiri"
+      ],
+      "publisher": "Academic Publishers",
+      "doi": "10.68715/ijpdas.v3.i2.a162",
+      "canonicalUrl": "https://doi.org/10.68715/ijpdas.v3.i2.a162",
+      "publicationDate": "2026-11-04",
+      "retrievalDate": "2026-11-06T20:05:07.428Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "encampment policy",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-3ded1a84886df360",
       "dedupeKey": "doi:10.21203/rs.3.rs-11245160/v1",
