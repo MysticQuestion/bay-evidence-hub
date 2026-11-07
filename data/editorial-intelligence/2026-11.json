@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-06T07:15:00-08:00",
+  "generated_through": "2026-11-07T08:15:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -71,7 +71,7 @@
         ],
         "date_basis": "Election November 3, 2026; Alameda County Registrar update November 4, 2:07 a.m. PT; statewide call reported election night.",
         "prior_state": "On the ballot, not decided (POL-CA-2026-PROP1-HOUSING-BOND, October 2026 ledger).",
-        "what_changed": "Alameda County preliminary count (Registrar update November 4, 2:07 a.m. PT): 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT). Update November 5 morning: KQED's Associated Press results page showed 4,684,780 yes (59.6%) to 3,174,582 no (40.3%), with AP estimating 60.81% counted. Update November 6 morning: KQED's Associated Press results page showed 5,121,221 yes (60.0%) to 3,411,305 no (39.9%), with AP estimating 63.75% counted; the page still lists the race as called at 10:58 p.m. PT November 3. The Alameda County Registrar still showed Last Updated Wednesday, November 4, 2026; 2:07 AM as of the morning of November 6, with a next scheduled update Friday, November 6 (end of day).",
+        "what_changed": "Alameda County preliminary count (Registrar update November 4, 2:07 a.m. PT): 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT). Update November 5 morning: KQED's Associated Press results page showed 4,684,780 yes (59.6%) to 3,174,582 no (40.3%), with AP estimating 60.81% counted. Update November 6 morning: KQED's Associated Press results page showed 5,121,221 yes (60.0%) to 3,411,305 no (39.9%), with AP estimating 63.75% counted; the page still lists the race as called at 10:58 p.m. PT November 3. The Alameda County Registrar still showed Last Updated Wednesday, November 4, 2026; 2:07 AM as of the morning of November 6, with a next scheduled update Friday, November 6 (end of day). Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased total ballots cast from 314,731 to 432,486. Proposition 1 increased to 295,475 yes (71.05%) and 120,391 no (28.95%). KQED's Associated Press statewide index showed 5,859,133 yes (60.5%) to 3,810,738 no (39.4%), with AP estimating 72.06% counted. County and statewide totals remain preliminary; the next Alameda County update is scheduled for November 9.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "Voter authorization only. No bonds sold, appropriated, awarded or spent. Repayment and capacity estimates remain the LAO's.",
         "status": "PARTIALLY_VERIFIED",
@@ -83,7 +83,7 @@
           "Program guidelines and NOFAs",
           "Bay Area and Oakland awards"
         ],
-        "last_verified": "2026-11-06",
+        "last_verified": "2026-11-07",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.cbsnews.com/losangeles/news/california-proposition-1-state-bonds-housing-affordability/",
@@ -111,7 +111,7 @@
         ],
         "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
         "prior_state": "On the ballot; Oakland City Council adopted a resolution opposing it on October 20 (see the October 2026 ledger).",
-        "what_changed": "Alameda County preliminary (Registrar November 4, 2:07 a.m. PT): 100,979 yes (33.65%), 199,108 no (66.35%). Update November 5 morning: KQED's Associated Press results page showed 3,491,097 yes (44.8%) to 4,297,974 no (55.1%), with AP estimating 60.4% counted; the page was updated November 4 at 6:00 p.m. PT and did not display a race call. Update November 6 morning: KQED's Associated Press results page showed 3,743,736 yes (44.2%) to 4,711,023 no (55.7%), with AP estimating 63.73% counted; the page was updated at 6:58 p.m. PT November 5 and still did not display a race call. Certified result pending. Alameda County Registrar still unchanged after the November 4, 2:07 a.m. update as of the morning of November 6.",
+        "what_changed": "Alameda County preliminary (Registrar November 4, 2:07 a.m. PT): 100,979 yes (33.65%), 199,108 no (66.35%). Update November 5 morning: KQED's Associated Press results page showed 3,491,097 yes (44.8%) to 4,297,974 no (55.1%), with AP estimating 60.4% counted; the page was updated November 4 at 6:00 p.m. PT and did not display a race call. Update November 6 morning: KQED's Associated Press results page showed 3,743,736 yes (44.2%) to 4,711,023 no (55.7%), with AP estimating 63.73% counted; the page was updated at 6:58 p.m. PT November 5 and still did not display a race call. Certified result pending. Alameda County Registrar still unchanged after the November 4, 2:07 a.m. update as of the morning of November 6. Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased Proposition 43 to 130,526 yes (31.63%) and 282,153 no (68.37%). KQED's Associated Press statewide index showed 4,162,940 yes (43.4%) to 5,418,233 no (56.5%), with AP estimating 72.04% counted. No race call was displayed on KQED's dedicated page; certification remains pending. The next Alameda County update is scheduled for November 9.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "No direct appropriation; the measure would have changed vote thresholds for future voter-proposed special taxes starting January 1, 2027.",
         "status": "PARTIALLY_VERIFIED",
@@ -120,7 +120,7 @@
         "unresolved": [
           "Certified statewide result"
         ],
-        "last_verified": "2026-11-06",
+        "last_verified": "2026-11-07",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.kqed.org/elections/results/california/proposition-43/",
@@ -524,7 +524,7 @@
       "ledger": "newsroom run 2026-11-06",
       "dispositions": [
         {
-          "item": "November 3 election statewide counts (Prop 1, Prop 43) \u2014 later AP/KQED update",
+          "item": "November 3 election statewide counts (Prop 1, Prop 43) — later AP/KQED update",
           "label": "PARTIALLY_VERIFIED (preliminary)",
           "decision": "Update the two result records and the election brief with the November 5 evening KQED/AP counts (Prop 1 ~60.0% yes with 63.75% counted; Prop 43 ~44.2% yes / 55.7% no with 63.73% counted). Alameda County Registrar still unchanged after November 4, 2:07 a.m.; next scheduled update is end of day November 6. Certification still pending.",
           "responds_to": [
@@ -538,7 +538,7 @@
           ]
         },
         {
-          "item": "La Vista Apartments, 722 Tennyson Road, Hayward (Eden Housing / Pacific Companies, 176 homes) \u2014 Nov 6 grand opening",
+          "item": "La Vista Apartments, 722 Tennyson Road, Hayward (Eden Housing / Pacific Companies, 176 homes) — Nov 6 grand opening",
           "label": "PARTIALLY_VERIFIED (project terms) / DOCUMENTED_CLAIM (ceremony)",
           "decision": "Publish a development brief and add DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING plus CLM-HAYWARD-LA-VISTA-GRAND-OPENING-ALERT. CalHFA Final Commitment 21-033-A/X/N verifies unit count, AMI band, unit mix and financing stack; the noon November 6 ceremony is the developers' claim, reviewed before the event. Next: confirm ceremony coverage and permanent conversion / occupancy.",
           "responds_to": [
@@ -569,7 +569,7 @@
           ]
         },
         {
-          "item": "Oakland file 27-0203 \u2014 amend Resolution 91092 for up to $35,873,066 AHSC Round 9 funds for 285 12th Street",
+          "item": "Oakland file 27-0203 — amend Resolution 91092 for up to $35,873,066 AHSC Round 9 funds for 285 12th Street",
           "label": "DOCUMENTED_CLAIM (agenda stage)",
           "decision": "Intake only. Docket/Rules listing shows Introduced November 2; Rules & Legislation November 5 scheduled the item onto the November 17 Special Public Works and Transportation Committee agenda. Not an acceptance, appropriation, award or expenditure.",
           "responds_to": [],
@@ -579,9 +579,9 @@
           ]
         },
         {
-          "item": "Oakland Homelessness Services 2026-2028 RFQ deadline; Oakland ordinance 27-0113; San Jos\u00e9 26-1107",
+          "item": "Oakland Homelessness Services 2026-2028 RFQ deadline; Oakland ordinance 27-0113; San José 26-1107",
           "label": "CONTINUITY",
-          "decision": "RFQ page still lists submission deadline November 10, 2026 at 2:00 p.m. PT. 27-0113 final passage still scheduled November 10. San Jos\u00e9 26-1107 not rechecked beyond prior Agenda Ready hold. Recheck after those dates.",
+          "decision": "RFQ page still lists submission deadline November 10, 2026 at 2:00 p.m. PT. 27-0113 final passage still scheduled November 10. San José 26-1107 not rechecked beyond prior Agenda Ready hold. Recheck after those dates.",
           "responds_to": [],
           "source_urls": [
             "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028"
@@ -597,7 +597,7 @@
           ]
         },
         {
-          "item": "Bot research-queue refresh 1b38ffc (2026-11-05 ~12:49 PT) \u2014 Bay/CA-tagged candidates",
+          "item": "Bot research-queue refresh 1b38ffc (2026-11-05 ~12:49 PT) — Bay/CA-tagged candidates",
           "label": "UNVERIFIED",
           "decision": "No publication. Queue refresh added predominantly academic/book chapters with false-positive Bay Area geography tags or future publication dates; no new Tier 1 Oakland/Alameda housing-homelessness primary document ready for a brief. Strongest local newsroom leads handled separately above.",
           "responds_to": [],
@@ -611,6 +611,45 @@
           "source_urls": [
             "https://www.independentnews.com/news/regional_and_ca/county-area-homelessness-continues-steady-decline/article_ad64d919-6aac-4619-83a6-07bcda749394.html"
           ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-07",
+      "window": "2026-11-06T07:15:00-08:00/2026-11-07T08:15:00-08:00",
+      "ledger": "newsroom run 2026-11-07",
+      "dispositions": [
+        {
+          "item": "November 3 election — Alameda County post-election update #1 and later AP/KQED statewide counts",
+          "label": "PARTIALLY_VERIFIED (preliminary)",
+          "decision": "Update the existing Proposition 1 and Proposition 43 records and the durable election brief. Tier 1 county change: 432,486 ballots cast (43.96% turnout), up 117,755 from the November 4 update; Prop 1 295,475 yes / 120,391 no; Prop 43 130,526 yes / 282,153 no. Tier 3 statewide index: Prop 1 5,859,133 yes / 3,810,738 no (72.06% counted); Prop 43 4,162,940 yes / 5,418,233 no (72.04% counted). All totals remain preliminary and uncertified. Next county update November 9.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/",
+            "https://www.kqed.org/elections/results/california"
+          ]
+        },
+        {
+          "item": "La Vista Apartments, Hayward — scheduled November 6 grand opening",
+          "label": "DOCUMENTED_CLAIM (unchanged)",
+          "decision": "No promotion to VERIFIED. Eden Housing's event alert remains the only located ceremony source; no post-event City, developer, or independent account established that the ceremony occurred, and no new occupancy or permanent-conversion evidence was located. Preserve the existing boundary and recheck.",
+          "responds_to": [
+            "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING"
+          ],
+          "source_urls": [
+            "https://edenhousing.org/eden-updates/eden-housing-and-the-pacific-companies-celebrate-the-grand-opening-of-la-vista-apartments-in-hayward/",
+            "https://hayward.legistar.com/View.ashx?GUID=015cf509-62df-4053-b87e-2ccc3313a2f7&ID=175174&M=AO&N=Q0VEQyBBcHJpbCAyMDI2IFJlZ3VsYXIgTWVldGluZyBBZ2VuZGEgUGFja2V0"
+          ]
+        },
+        {
+          "item": "November 6 research-candidate refresh",
+          "label": "UNVERIFIED / NO PUBLICATION",
+          "decision": "Queue additions were largely out-of-geography studies, bibliographic-only records, or secondary journalism without reviewed primary documents. No candidate met the Bay Area priority and evidence threshold for a new brief.",
+          "responds_to": [],
+          "source_urls": []
         }
       ]
     }
