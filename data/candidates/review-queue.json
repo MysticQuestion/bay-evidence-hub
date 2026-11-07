@@ -1,7 +1,43 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-06T20:05:07.428Z",
+  "updatedAt": "2026-11-07T18:18:16.824Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-88f57bcd80166647",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEtxYjJLWG4zNjczcUJZUkF0anV5OTlNaERoRF80aEd0SlhYdVNBQ0JlSXRzUzB3N1lhTzFPUFZ6TENYSXRrUDNHQ0xmYnF0OXQ5UE13NVVLSlRydk9lWlMwYW4zeS1KanpZNExLSDZTeElJRy05MjFhdHVpUGhNYzZTN2NOMWpDRkhXSEhtbjNlTmh6b3lzX29zWE5hSDg?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Youth Homelessness In Crisis Where To Find Help A Turn To Tara Guide - News12 | Long Island",
+      "authors": [],
+      "publisher": "News12 | Long Island",
+      "publisherUrl": "https://longisland.news12.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEtxYjJLWG4zNjczcUJZUkF0anV5OTlNaERoRF80aEd0SlhYdVNBQ0JlSXRzUzB3N1lhTzFPUFZ6TENYSXRrUDNHQ0xmYnF0OXQ5UE13NVVLSlRydk9lWlMwYW4zeS1KanpZNExLSDZTeElJRy05MjFhdHVpUGhNYzZTN2NOMWpDRkhXSEhtbjNlTmh6b3lzX29zWE5hSDg?oc=5",
+      "publicationDate": "2026-11-07T11:18:53.000Z",
+      "retrievalDate": "2026-11-07T18:18:16.824Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-2860035c7b95758d",
       "dedupeKey": "doi:10.3389/frsc.2026.1964710",
