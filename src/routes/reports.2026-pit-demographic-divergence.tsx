@@ -56,8 +56,8 @@ const FINDINGS = [
     text: "San Francisco, Alameda County, Contra Costa County, and neighboring jurisdictions reported different directional changes. Shelter supply, housing production, enforcement, and count methods may contribute, but the published counts do not isolate their effects.",
   },
   {
-    title: "Methodology limits the strength of causal claims.",
-    text: "San Francisco changed the timing and field procedures for its 2026 count. Until the city publishes a bridge analysis showing how the new method compares with 2024, the reported decline should be treated as significant but not perfectly comparable.",
+    title: "The full report documents a changed method, not a bridge to 2024.",
+    text: "The city's full report describes a survey-first canvass from 5 a.m. to 10 a.m., 373 direct interviews, HMIS matching that expanded demographic data to 796 people, and weighting for vehicles and structures. It does not quantify how those procedures compare with 2024, so causal and trend claims still require caution.",
   },
 ] as const;
 
@@ -89,6 +89,10 @@ const FACTORS = [
 ] as const;
 
 const SOURCES = [
+  [
+    "San Francisco 2026 Point-in-Time Count full community report",
+    "https://media.api.sf.gov/documents/San_Francisco_2026_Point-in-Time_Count_Report.pdf",
+  ],
   [
     "San Francisco 2026 PIT preliminary results",
     "https://www.sf.gov/2026-point-in-time-count-preliminary-results",
@@ -151,11 +155,12 @@ function ReportPage() {
                 The records do not establish that the same people moved between those categories.
               </p>
               <p className="mt-5 max-w-3xl border-l-2 border-brick pl-4 text-sm leading-relaxed text-foreground/85">
-                <strong>Evidence status · updated September 13, 2026:</strong> This brief does not contain
-                person-level longitudinal housing-retention data. It cannot establish that visible street
-                reductions produced durable housing exits or isolate the effect of shelter expansion,
-                enforcement, mobility, or count-method changes. The downloadable July PDF retains its original
-                subtitle while this interpretive framing is under revision.
+                <strong>Evidence status · updated November 8, 2026:</strong> San Francisco's full 57-page
+                community report now verifies the count composition, survey-first field method, sample sizes,
+                HMIS matching, and weighting approach. It still does not provide person-level longitudinal
+                housing-retention data, a causal evaluation, or a bridge analysis quantifying comparability
+                with 2024. The downloadable July PDF remains the original publication; this page carries the
+                later documentary update.
               </p>
             </div>
 

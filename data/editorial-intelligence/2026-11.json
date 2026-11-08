@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-07T08:15:00-08:00",
+  "generated_through": "2026-11-08T08:57:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -71,7 +71,7 @@
         ],
         "date_basis": "Election November 3, 2026; Alameda County Registrar update November 4, 2:07 a.m. PT; statewide call reported election night.",
         "prior_state": "On the ballot, not decided (POL-CA-2026-PROP1-HOUSING-BOND, October 2026 ledger).",
-        "what_changed": "Alameda County preliminary count (Registrar update November 4, 2:07 a.m. PT): 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT). Update November 5 morning: KQED's Associated Press results page showed 4,684,780 yes (59.6%) to 3,174,582 no (40.3%), with AP estimating 60.81% counted. Update November 6 morning: KQED's Associated Press results page showed 5,121,221 yes (60.0%) to 3,411,305 no (39.9%), with AP estimating 63.75% counted; the page still lists the race as called at 10:58 p.m. PT November 3. The Alameda County Registrar still showed Last Updated Wednesday, November 4, 2026; 2:07 AM as of the morning of November 6, with a next scheduled update Friday, November 6 (end of day). Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased total ballots cast from 314,731 to 432,486. Proposition 1 increased to 295,475 yes (71.05%) and 120,391 no (28.95%). KQED's Associated Press statewide index showed 5,859,133 yes (60.5%) to 3,810,738 no (39.4%), with AP estimating 72.06% counted. County and statewide totals remain preliminary; the next Alameda County update is scheduled for November 9.",
+        "what_changed": "Alameda County preliminary count (Registrar update November 4, 2:07 a.m. PT): 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT). Update November 5 morning: KQED's Associated Press results page showed 4,684,780 yes (59.6%) to 3,174,582 no (40.3%), with AP estimating 60.81% counted. Update November 6 morning: KQED's Associated Press results page showed 5,121,221 yes (60.0%) to 3,411,305 no (39.9%), with AP estimating 63.75% counted; the page still lists the race as called at 10:58 p.m. PT November 3. The Alameda County Registrar still showed Last Updated Wednesday, November 4, 2026; 2:07 AM as of the morning of November 6, with a next scheduled update Friday, November 6 (end of day). Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased total ballots cast from 314,731 to 432,486. Proposition 1 increased to 295,475 yes (71.05%) and 120,391 no (28.95%). KQED's Associated Press statewide index showed 5,859,133 yes (60.5%) to 3,810,738 no (39.4%), with AP estimating 72.06% counted. County and statewide totals remain preliminary; the next Alameda County update is scheduled for November 9. Update November 8: KQED's Associated Press statewide index showed 6,123,493 yes (60.7%) to 3,949,569 no (39.2%), with AP estimating 75.01% counted. The AP call remains unchanged; county and statewide results are not certified.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "Voter authorization only. No bonds sold, appropriated, awarded or spent. Repayment and capacity estimates remain the LAO's.",
         "status": "PARTIALLY_VERIFIED",
@@ -83,7 +83,7 @@
           "Program guidelines and NOFAs",
           "Bay Area and Oakland awards"
         ],
-        "last_verified": "2026-11-07",
+        "last_verified": "2026-11-08",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.cbsnews.com/losangeles/news/california-proposition-1-state-bonds-housing-affordability/",
@@ -103,7 +103,7 @@
       },
       {
         "id": "POL-CA-2026-PROP43-RESULT",
-        "name": "Proposition 43 (Nov. 3, 2026) two-thirds vote for voter-proposed local special taxes: preliminary result",
+        "name": "Proposition 43 (Nov. 3, 2026) two-thirds vote for voter-proposed local special taxes: AP-projected rejection, uncertified",
         "authority": "Statewide constitutional amendment on the November 3, 2026 ballot.",
         "geography": [
           "California",
@@ -111,8 +111,8 @@
         ],
         "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
         "prior_state": "On the ballot; Oakland City Council adopted a resolution opposing it on October 20 (see the October 2026 ledger).",
-        "what_changed": "Alameda County preliminary (Registrar November 4, 2:07 a.m. PT): 100,979 yes (33.65%), 199,108 no (66.35%). Update November 5 morning: KQED's Associated Press results page showed 3,491,097 yes (44.8%) to 4,297,974 no (55.1%), with AP estimating 60.4% counted; the page was updated November 4 at 6:00 p.m. PT and did not display a race call. Update November 6 morning: KQED's Associated Press results page showed 3,743,736 yes (44.2%) to 4,711,023 no (55.7%), with AP estimating 63.73% counted; the page was updated at 6:58 p.m. PT November 5 and still did not display a race call. Certified result pending. Alameda County Registrar still unchanged after the November 4, 2:07 a.m. update as of the morning of November 6. Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased Proposition 43 to 130,526 yes (31.63%) and 282,153 no (68.37%). KQED's Associated Press statewide index showed 4,162,940 yes (43.4%) to 5,418,233 no (56.5%), with AP estimating 72.04% counted. No race call was displayed on KQED's dedicated page; certification remains pending. The next Alameda County update is scheduled for November 9.",
-        "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
+        "what_changed": "Alameda County preliminary (Registrar November 4, 2:07 a.m. PT): 100,979 yes (33.65%), 199,108 no (66.35%). Update November 5 morning: KQED's Associated Press results page showed 3,491,097 yes (44.8%) to 4,297,974 no (55.1%), with AP estimating 60.4% counted; the page was updated November 4 at 6:00 p.m. PT and did not display a race call. Update November 6 morning: KQED's Associated Press results page showed 3,743,736 yes (44.2%) to 4,711,023 no (55.7%), with AP estimating 63.73% counted; the page was updated at 6:58 p.m. PT November 5 and still did not display a race call. Certified result pending. Alameda County Registrar still unchanged after the November 4, 2:07 a.m. update as of the morning of November 6. Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased Proposition 43 to 130,526 yes (31.63%) and 282,153 no (68.37%). KQED's Associated Press statewide index showed 4,162,940 yes (43.4%) to 5,418,233 no (56.5%), with AP estimating 72.04% counted. No race call was displayed on KQED's dedicated page; certification remains pending. The next Alameda County update is scheduled for November 9. Update November 8: KQED's Associated Press statewide index showed 4,309,938 yes (43.1%) to 5,669,139 no (56.8%), with AP estimating 74.98% counted, and listed the race as called at 5:35 p.m. PT November 7. This is a media projection, not certification. Alameda County's next scheduled update remains November 9.",
+        "implementation_status": "AP_PROJECTED_REJECTED_UNCERTIFIED",
         "funding_boundary": "No direct appropriation; the measure would have changed vote thresholds for future voter-proposed special taxes starting January 1, 2027.",
         "status": "PARTIALLY_VERIFIED",
         "evidence_tier": 1,
@@ -120,7 +120,7 @@
         "unresolved": [
           "Certified statewide result"
         ],
-        "last_verified": "2026-11-07",
+        "last_verified": "2026-11-08",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.kqed.org/elections/results/california/proposition-43/",
@@ -195,7 +195,39 @@
     "funding_contracts": [],
     "litigation_judicial": [],
     "research_literature": [],
-    "data_releases_metrics": [],
+    "data_releases_metrics": [
+      {
+        "id": "DATA-SF-2026-11-08-PIT-FULL-REPORT",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-08",
+        "source_urls": [
+          "https://media.api.sf.gov/documents/San_Francisco_2026_Point-in-Time_Count_Report.pdf",
+          "https://www.sf.gov/san-francisco-point-time-pit-count"
+        ],
+        "evidence_tier": 1,
+        "title": "San Francisco publishes full 2026 Point-in-Time Count community report",
+        "date": "2026-11-08",
+        "geography": [
+          "San Francisco"
+        ],
+        "prior_state": "Bay Evidence's July brief relied on preliminary results, commission slides and reporting; the city had not yet supplied a full community report with complete methods and tables.",
+        "what_changed": "The 57-page HSH/Simtech report is now available. It confirms 7,973 people counted on January 28, 2026, down 4% from 2024; 57% were sheltered, up from 48%. Family households increased 15% to 465, comprising 1,474 people including 773 children. Veteran homelessness declined from 587 to 327. The report documents a survey-first unsheltered canvass from 5 a.m. to 10 a.m. on January 29, with limited follow-up counts during the next seven days; 373 people were directly interviewed, and HMIS matching expanded demographic information to 796 people, more than 20% of the estimated unsheltered population. A separate community survey covered 1,674 respondents, with a 103-person youth addendum.",
+        "methodology": "Descriptive cross-sectional PIT and HIC report prepared by Simtech Solutions for San Francisco HSH. Sheltered counts use HMIS and provider submissions. Unsheltered estimates combine direct interviews, observations, HMIS matching and locally derived weighting factors for vehicles and structures.",
+        "limitations": [
+          "A single-night estimate does not measure annual prevalence, person-level movement, housing retention or returns to homelessness.",
+          "Most unsheltered characteristics were estimated from directly interviewed or HMIS-matched records; the report does not supply a bridge analysis quantifying how the survey-first 2026 method compares with the 2024 procedure.",
+          "The city's explanations for changes are institutional interpretations, not a causal evaluation.",
+          "Youth-count changes are partly attributed by the report to a method change intended to reduce duplicate counting."
+        ],
+        "why_it_matters": "The report strengthens the documentary basis for Bay Evidence's existing analysis while narrowing what can be claimed. It verifies the count composition and methods but does not establish that the visible street decline represents durable housing exits or isolate the effects of shelter expansion, enforcement, relocation, or methodology.",
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "CLM-SF-2026-PIT-FULL-REPORT-METHOD"
+          }
+        ]
+      }
+    ],
     "programs_interventions": [],
     "claims_verification": [
       {
@@ -235,6 +267,37 @@
           {
             "type": "corroborates",
             "target": "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING"
+          }
+        ]
+      },
+      {
+        "id": "CLM-SF-2026-PIT-FULL-REPORT-METHOD",
+        "claim": "San Francisco's full 2026 PIT community report verifies the published count composition and documents a survey-first unsheltered-count method, but it does not provide person-level longitudinal outcomes, a causal evaluation, or a bridge analysis quantifying comparability with 2024.",
+        "claim_type": "methodology and interpretive boundary",
+        "status": "VERIFIED",
+        "geography": [
+          "San Francisco"
+        ],
+        "claimed_by": "San Francisco Department of Homelessness and Supportive Housing / Simtech Solutions",
+        "evidence_for": [
+          "The report states that 7,973 people were counted on January 28, 2026, with 57% sheltered.",
+          "Appendix A documents the January 29 survey-first canvass, 373 direct interviews, HMIS matching to 796 unsheltered people with demographic data, and weighting for vehicles and structures.",
+          "The report expressly describes PIT as a single-night snapshot and presents institutional explanations as context rather than an evaluation."
+        ],
+        "evidence_against_or_limits": [
+          "No person-level longitudinal housing-retention or returns-to-homelessness dataset is included.",
+          "No causal design isolates shelter expansion, enforcement, relocation, housing placements, mobility, or field-method changes.",
+          "No bridge analysis quantifies the effect of changed procedures on comparison with 2024."
+        ],
+        "last_verified": "2026-11-08",
+        "source_urls": [
+          "https://media.api.sf.gov/documents/San_Francisco_2026_Point-in-Time_Count_Report.pdf",
+          "https://www.sf.gov/san-francisco-point-time-pit-count"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DATA-SF-2026-11-08-PIT-FULL-REPORT"
           }
         ]
       }
@@ -650,6 +713,65 @@
           "decision": "Queue additions were largely out-of-geography studies, bibliographic-only records, or secondary journalism without reviewed primary documents. No candidate met the Bay Area priority and evidence threshold for a new brief.",
           "responds_to": [],
           "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-08",
+      "window": "2026-11-07T08:15:00-08:00/2026-11-08T08:57:00-08:00",
+      "ledger": "newsroom run 2026-11-08",
+      "dispositions": [
+        {
+          "item": "San Francisco 2026 Point-in-Time Count full community report",
+          "label": "VERIFIED data release; institutional interpretations treated as claims",
+          "decision": "Add DATA-SF-2026-11-08-PIT-FULL-REPORT and update the durable Beyond Visibility page. The full report verifies tables, methods and sample sizes; it does not provide person-level longitudinal outcomes, a causal evaluation, or a 2024-to-2026 bridge analysis.",
+          "responds_to": [
+            "BE-2026-PIT-DEMOGRAPHIC-DIVERGENCE"
+          ],
+          "source_urls": [
+            "https://media.api.sf.gov/documents/San_Francisco_2026_Point-in-Time_Count_Report.pdf",
+            "https://www.sf.gov/san-francisco-point-time-pit-count"
+          ]
+        },
+        {
+          "item": "November 3 election — AP call for Proposition 43 and later statewide counts",
+          "label": "PARTIALLY_VERIFIED (media projection; uncertified)",
+          "decision": "Update the existing Prop 43 record and durable election brief: AP called Prop 43 as rejected at 5:35 p.m. PT November 7. KQED's AP index shows 4,309,938 yes / 5,669,139 no with 74.98% counted. Update Prop 1 statewide totals to 6,123,493 yes / 3,949,569 no with 75.01% counted. Certification remains pending; Alameda County's next update is November 9.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT"
+          ],
+          "source_urls": [
+            "https://www.kqed.org/elections/results/california",
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "La Vista Apartments November 6 grand opening",
+          "label": "DOCUMENTED_CLAIM (unchanged)",
+          "decision": "No promotion. No post-event official or independent account, occupancy count or permanent-conversion record was located.",
+          "responds_to": [
+            "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING"
+          ],
+          "source_urls": [
+            "https://edenhousing.org/eden-updates/eden-housing-and-the-pacific-companies-celebrate-the-grand-opening-of-la-vista-apartments-in-hayward/"
+          ]
+        },
+        {
+          "item": "November 7 research-candidate refresh",
+          "label": "UNVERIFIED / NO PUBLICATION",
+          "decision": "The only new queue entry was a Long Island youth-homelessness help story misrouted by a Bay Area query. It has no Bay Area or California nexus and was not promoted.",
+          "responds_to": [],
+          "source_urls": []
+        },
+        {
+          "item": "California Homeless Data Integration System source monitor",
+          "label": "UNVERIFIED availability event",
+          "decision": "The source-fingerprint bot received HTTP 503 on November 7. Treat as a transient access failure, not evidence that the dataset changed or was withdrawn; no public update.",
+          "responds_to": [],
+          "source_urls": [
+            "https://calich.ca.gov/hdis.html"
+          ]
         }
       ]
     }
