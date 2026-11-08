@@ -223,11 +223,7 @@
         "relationships": [
           {
             "type": "corroborates",
-            "target": "BE-2026-PIT-DEMOGRAPHIC-DIVERGENCE"
-          },
-          {
-            "type": "supersedes",
-            "target": "San Francisco 2026 PIT preliminary results"
+            "target": "CLM-SF-2026-PIT-FULL-REPORT-METHOD"
           }
         ]
       }
@@ -271,6 +267,37 @@
           {
             "type": "corroborates",
             "target": "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING"
+          }
+        ]
+      },
+      {
+        "id": "CLM-SF-2026-PIT-FULL-REPORT-METHOD",
+        "claim": "San Francisco's full 2026 PIT community report verifies the published count composition and documents a survey-first unsheltered-count method, but it does not provide person-level longitudinal outcomes, a causal evaluation, or a bridge analysis quantifying comparability with 2024.",
+        "claim_type": "methodology and interpretive boundary",
+        "status": "VERIFIED",
+        "geography": [
+          "San Francisco"
+        ],
+        "claimed_by": "San Francisco Department of Homelessness and Supportive Housing / Simtech Solutions",
+        "evidence_for": [
+          "The report states that 7,973 people were counted on January 28, 2026, with 57% sheltered.",
+          "Appendix A documents the January 29 survey-first canvass, 373 direct interviews, HMIS matching to 796 unsheltered people with demographic data, and weighting for vehicles and structures.",
+          "The report expressly describes PIT as a single-night snapshot and presents institutional explanations as context rather than an evaluation."
+        ],
+        "evidence_against_or_limits": [
+          "No person-level longitudinal housing-retention or returns-to-homelessness dataset is included.",
+          "No causal design isolates shelter expansion, enforcement, relocation, housing placements, mobility, or field-method changes.",
+          "No bridge analysis quantifies the effect of changed procedures on comparison with 2024."
+        ],
+        "last_verified": "2026-11-08",
+        "source_urls": [
+          "https://media.api.sf.gov/documents/San_Francisco_2026_Point-in-Time_Count_Report.pdf",
+          "https://www.sf.gov/san-francisco-point-time-pit-count"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DATA-SF-2026-11-08-PIT-FULL-REPORT"
           }
         ]
       }
