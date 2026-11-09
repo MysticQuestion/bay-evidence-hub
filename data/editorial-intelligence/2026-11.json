@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-08T08:57:00-08:00",
+  "generated_through": "2026-11-09T09:05:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -71,7 +71,7 @@
         ],
         "date_basis": "Election November 3, 2026; Alameda County Registrar update November 4, 2:07 a.m. PT; statewide call reported election night.",
         "prior_state": "On the ballot, not decided (POL-CA-2026-PROP1-HOUSING-BOND, October 2026 ledger).",
-        "what_changed": "Alameda County preliminary count (Registrar update November 4, 2:07 a.m. PT): 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT). Update November 5 morning: KQED's Associated Press results page showed 4,684,780 yes (59.6%) to 3,174,582 no (40.3%), with AP estimating 60.81% counted. Update November 6 morning: KQED's Associated Press results page showed 5,121,221 yes (60.0%) to 3,411,305 no (39.9%), with AP estimating 63.75% counted; the page still lists the race as called at 10:58 p.m. PT November 3. The Alameda County Registrar still showed Last Updated Wednesday, November 4, 2026; 2:07 AM as of the morning of November 6, with a next scheduled update Friday, November 6 (end of day). Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased total ballots cast from 314,731 to 432,486. Proposition 1 increased to 295,475 yes (71.05%) and 120,391 no (28.95%). KQED's Associated Press statewide index showed 5,859,133 yes (60.5%) to 3,810,738 no (39.4%), with AP estimating 72.06% counted. County and statewide totals remain preliminary; the next Alameda County update is scheduled for November 9. Update November 8: KQED's Associated Press statewide index showed 6,123,493 yes (60.7%) to 3,949,569 no (39.2%), with AP estimating 75.01% counted. The AP call remains unchanged; county and statewide results are not certified.",
+        "what_changed": "Alameda County preliminary count (Registrar update November 4, 2:07 a.m. PT): 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT). Update November 5 morning: KQED's Associated Press results page showed 4,684,780 yes (59.6%) to 3,174,582 no (40.3%), with AP estimating 60.81% counted. Update November 6 morning: KQED's Associated Press results page showed 5,121,221 yes (60.0%) to 3,411,305 no (39.9%), with AP estimating 63.75% counted; the page still lists the race as called at 10:58 p.m. PT November 3. The Alameda County Registrar still showed Last Updated Wednesday, November 4, 2026; 2:07 AM as of the morning of November 6, with a next scheduled update Friday, November 6 (end of day). Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased total ballots cast from 314,731 to 432,486. Proposition 1 increased to 295,475 yes (71.05%) and 120,391 no (28.95%). KQED's Associated Press statewide index showed 5,859,133 yes (60.5%) to 3,810,738 no (39.4%), with AP estimating 72.06% counted. County and statewide totals remain preliminary; the next Alameda County update is scheduled for November 9. Update November 8: KQED's Associated Press statewide index showed 6,123,493 yes (60.7%) to 3,949,569 no (39.2%), with AP estimating 75.01% counted. The AP call remains unchanged; county and statewide results are not certified. Update November 9 morning: KQED's Associated Press statewide index showed 6,216,179 yes (60.9%) to 3,987,352 no (39.0%), with AP estimating 76.58% counted. The AP call remains unchanged. Alameda County had not posted its scheduled November 9 update as of this review.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "Voter authorization only. No bonds sold, appropriated, awarded or spent. Repayment and capacity estimates remain the LAO's.",
         "status": "PARTIALLY_VERIFIED",
@@ -83,7 +83,7 @@
           "Program guidelines and NOFAs",
           "Bay Area and Oakland awards"
         ],
-        "last_verified": "2026-11-08",
+        "last_verified": "2026-11-09",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.cbsnews.com/losangeles/news/california-proposition-1-state-bonds-housing-affordability/",
@@ -111,7 +111,7 @@
         ],
         "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
         "prior_state": "On the ballot; Oakland City Council adopted a resolution opposing it on October 20 (see the October 2026 ledger).",
-        "what_changed": "Alameda County preliminary (Registrar November 4, 2:07 a.m. PT): 100,979 yes (33.65%), 199,108 no (66.35%). Update November 5 morning: KQED's Associated Press results page showed 3,491,097 yes (44.8%) to 4,297,974 no (55.1%), with AP estimating 60.4% counted; the page was updated November 4 at 6:00 p.m. PT and did not display a race call. Update November 6 morning: KQED's Associated Press results page showed 3,743,736 yes (44.2%) to 4,711,023 no (55.7%), with AP estimating 63.73% counted; the page was updated at 6:58 p.m. PT November 5 and still did not display a race call. Certified result pending. Alameda County Registrar still unchanged after the November 4, 2:07 a.m. update as of the morning of November 6. Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased Proposition 43 to 130,526 yes (31.63%) and 282,153 no (68.37%). KQED's Associated Press statewide index showed 4,162,940 yes (43.4%) to 5,418,233 no (56.5%), with AP estimating 72.04% counted. No race call was displayed on KQED's dedicated page; certification remains pending. The next Alameda County update is scheduled for November 9. Update November 8: KQED's Associated Press statewide index showed 4,309,938 yes (43.1%) to 5,669,139 no (56.8%), with AP estimating 74.98% counted, and listed the race as called at 5:35 p.m. PT November 7. This is a media projection, not certification. Alameda County's next scheduled update remains November 9.",
+        "what_changed": "Alameda County preliminary (Registrar November 4, 2:07 a.m. PT): 100,979 yes (33.65%), 199,108 no (66.35%). Update November 5 morning: KQED's Associated Press results page showed 3,491,097 yes (44.8%) to 4,297,974 no (55.1%), with AP estimating 60.4% counted; the page was updated November 4 at 6:00 p.m. PT and did not display a race call. Update November 6 morning: KQED's Associated Press results page showed 3,743,736 yes (44.2%) to 4,711,023 no (55.7%), with AP estimating 63.73% counted; the page was updated at 6:58 p.m. PT November 5 and still did not display a race call. Certified result pending. Alameda County Registrar still unchanged after the November 4, 2:07 a.m. update as of the morning of November 6. Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased Proposition 43 to 130,526 yes (31.63%) and 282,153 no (68.37%). KQED's Associated Press statewide index showed 4,162,940 yes (43.4%) to 5,418,233 no (56.5%), with AP estimating 72.04% counted. No race call was displayed on KQED's dedicated page; certification remains pending. The next Alameda County update is scheduled for November 9. Update November 8: KQED's Associated Press statewide index showed 4,309,938 yes (43.1%) to 5,669,139 no (56.8%), with AP estimating 74.98% counted, and listed the race as called at 5:35 p.m. PT November 7. This is a media projection, not certification. Alameda County's next scheduled update remains November 9. Update November 9 morning: KQED's Associated Press statewide index showed 4,349,879 yes (43.0%) to 5,757,562 no (56.9%), with AP estimating 76.55% counted. The AP projection of rejection remains unchanged. Alameda County had not posted its scheduled November 9 update as of this review.",
         "implementation_status": "AP_PROJECTED_REJECTED_UNCERTIFIED",
         "funding_boundary": "No direct appropriation; the measure would have changed vote thresholds for future voter-proposed special taxes starting January 1, 2027.",
         "status": "PARTIALLY_VERIFIED",
@@ -120,7 +120,7 @@
         "unresolved": [
           "Certified statewide result"
         ],
-        "last_verified": "2026-11-08",
+        "last_verified": "2026-11-09",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.kqed.org/elections/results/california/proposition-43/",
@@ -226,6 +226,37 @@
             "target": "CLM-SF-2026-PIT-FULL-REPORT-METHOD"
           }
         ]
+      },
+      {
+        "id": "DATA-US-2026-11-06-HUD-PIT-NATIONAL-PRELIMINARY",
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-11-09",
+        "source_urls": [
+          "https://www.hud.gov/news/hud-no-26-090",
+          "https://www.hud.gov/news/hud-no-26-037"
+        ],
+        "evidence_tier": 1,
+        "title": "HUD announces a preliminary 2026 national Point-in-Time total without publishing the underlying AHAR tables",
+        "date": "2026-11-06",
+        "geography": [
+          "United States"
+        ],
+        "prior_state": "HUD's published 2025 Annual Homelessness Assessment Report counted 745,652 people experiencing homelessness on a single night in January 2025.",
+        "what_changed": "HUD's November 6 press release says the January 2026 nationwide Point-in-Time count found 698,425 people experiencing homelessness, 47,227 fewer than the 2025 total. The implied decline is 6.33%, consistent with HUD's stated 6.3% after rounding. Bay Evidence could not locate the 2026 AHAR Part 1 report, jurisdiction tables, data workbook, methodology, revision notes, sheltered/unsheltered breakdown or Continuum of Care results.",
+        "methodology": "HUD describes the figure as the nationwide January 2026 Point-in-Time count. The press release does not provide enough methodological detail to evaluate coverage, comparability, revisions or local contributions.",
+        "limitations": [
+          "The located source is a HUD press release, not the underlying 2026 AHAR report or dataset.",
+          "No national sheltered/unsheltered, household, demographic, state or Continuum of Care tables were located.",
+          "The arithmetic verifies the stated year-over-year percentage against HUD's 2025 total; it does not independently verify the 2026 numerator.",
+          "A one-night descriptive count cannot by itself identify why the total changed or evaluate policy effects."
+        ],
+        "why_it_matters": "The preliminary national decline will influence federal funding and policy arguments that materially affect California and Bay Area Continuums of Care. The missing tables mean local effects, subgroup changes and comparability cannot yet be assessed.",
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "CLM-US-2026-HUD-PIT-CAUSAL-ATTRIBUTION"
+          }
+        ]
       }
     ],
     "programs_interventions": [],
@@ -298,6 +329,36 @@
           {
             "type": "corroborates",
             "target": "DATA-SF-2026-11-08-PIT-FULL-REPORT"
+          }
+        ]
+      },
+      {
+        "id": "CLM-US-2026-HUD-PIT-CAUSAL-ATTRIBUTION",
+        "claim": "HUD attributes the announced 2025-to-2026 national PIT decline to border enforcement, local encampment authority and a shift from Housing First toward Treatment First.",
+        "claim_type": "institutional causal attribution",
+        "status": "UNVERIFIED",
+        "geography": [
+          "United States"
+        ],
+        "claimed_by": "U.S. Department of Housing and Urban Development",
+        "evidence_for": [
+          "HUD's November 6 press release explicitly makes the attribution and states the 2026 total.",
+          "The stated 6.3% decline is arithmetically consistent with HUD's published 2025 total and the new announced total."
+        ],
+        "evidence_against_or_limits": [
+          "The press release provides no causal design, counterfactual analysis or jurisdiction-level model connecting the cited policies to the count change.",
+          "The underlying 2026 AHAR tables and methodology were not located, preventing review of where and among whom the change occurred.",
+          "PIT counts are descriptive one-night estimates and do not isolate migration, shelter capacity, housing placements, enforcement, methodology or other concurrent changes."
+        ],
+        "last_verified": "2026-11-09",
+        "source_urls": [
+          "https://www.hud.gov/news/hud-no-26-090",
+          "https://www.hud.gov/news/hud-no-26-037"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DATA-US-2026-11-06-HUD-PIT-NATIONAL-PRELIMINARY"
           }
         ]
       }
@@ -772,6 +833,55 @@
           "source_urls": [
             "https://calich.ca.gov/hdis.html"
           ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-09",
+      "window": "2026-11-08T08:57:00-08:00/2026-11-09T09:05:00-08:00",
+      "ledger": "newsroom run 2026-11-09",
+      "dispositions": [
+        {
+          "item": "HUD November 6 announcement of 2026 nationwide Point-in-Time total",
+          "label": "DOCUMENTED_CLAIM; causal attribution UNVERIFIED",
+          "decision": "Add DATA-US-2026-11-06-HUD-PIT-NATIONAL-PRELIMINARY and CLM-US-2026-HUD-PIT-CAUSAL-ATTRIBUTION. HUD reports 698,425 people, 47,227 fewer than its published 2025 total of 745,652; the implied 6.33% decline corroborates the stated 6.3% after rounding. Do not promote the new numerator or HUD's causal explanation to VERIFIED because the 2026 AHAR report, tables, workbook and methodology were not located.",
+          "responds_to": [
+            "DATA-US-2026-11-06-HUD-PIT-NATIONAL-PRELIMINARY",
+            "CLM-US-2026-HUD-PIT-CAUSAL-ATTRIBUTION"
+          ],
+          "source_urls": [
+            "https://www.hud.gov/news/hud-no-26-090",
+            "https://www.hud.gov/news/hud-no-26-037"
+          ]
+        },
+        {
+          "item": "November 3 election — later AP/KQED statewide counts",
+          "label": "PARTIALLY_VERIFIED (preliminary, uncertified)",
+          "decision": "Update Prop 1 to 6,216,179 yes / 3,987,352 no (76.58% counted) and Prop 43 to 4,349,879 yes / 5,757,562 no (76.55% counted). Calls are unchanged. Alameda County had not posted its scheduled November 9 update as of the morning review.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT"
+          ],
+          "source_urls": [
+            "https://www.kqed.org/elections/results/california",
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "California Homeless Data Integration System source monitor",
+          "label": "NO DATA REVISION",
+          "decision": "The source monitor returned HTTP 200 on November 8 after the November 7 HTTP 503. Treat this as restored availability, not evidence that the HDIS dataset changed; no public update.",
+          "responds_to": [],
+          "source_urls": [
+            "https://calich.ca.gov/hdis.html"
+          ]
+        },
+        {
+          "item": "November 8 research-candidate refresh",
+          "label": "UNVERIFIED / NO PUBLICATION",
+          "decision": "The queue timestamp refreshed but yielded no new Bay Area-priority primary-source development. Out-of-geography, secondary-only and bibliographic-only candidates were not promoted.",
+          "responds_to": [],
+          "source_urls": []
         }
       ]
     }
