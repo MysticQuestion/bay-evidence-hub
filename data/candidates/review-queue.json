@@ -1,7 +1,43 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-08T18:29:45.608Z",
+  "updatedAt": "2026-11-09T23:09:12.179Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-73d15d82cab48d2e",
+      "dedupeKey": "doi:10.1007/s10611-026-10312-2",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Employment, property offenses, and homelessness: a quantitative analysis of structural disadvantage and arrest outcomes",
+      "authors": [
+        "Tremaine Sails-Dunbar",
+        "Serita Whiting"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10611-026-10312-2",
+      "canonicalUrl": "https://doi.org/10.1007/s10611-026-10312-2",
+      "publicationDate": "2026-11-09",
+      "retrievalDate": "2026-11-09T23:09:12.179Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-88f57bcd80166647",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEtxYjJLWG4zNjczcUJZUkF0anV5OTlNaERoRF80aEd0SlhYdVNBQ0JlSXRzUzB3N1lhTzFPUFZ6TENYSXRrUDNHQ0xmYnF0OXQ5UE13NVVLSlRydk9lWlMwYW4zeS1KanpZNExLSDZTeElJRy05MjFhdHVpUGhNYzZTN2NOMWpDRkhXSEhtbjNlTmh6b3lzX29zWE5hSDg?oc=5",
