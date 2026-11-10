@@ -877,6 +877,60 @@
           ]
         },
         {
+          "item": "Proposed Unincorporated Alameda County Housing Trust Fund (District 4 / My Eden Voice one-pager on the County agenda-documents site, November 5 Fairview MAC)",
+          "label": "DOCUMENTED_CLAIM (proposal stage)",
+          "decision": "Intake only, no publication. The two-page brief proposes an acquisition-rehab fund for 2-40 unit buildings and mobile home parks prioritizing community land trusts and co-ops, $150,000-$200,000 per unit, with a $3-4 million initial investment and possible Measure W or in-lieu-fee sources. Nothing is authorized, appropriated or awarded. Its need statistics cite a 2023 My Eden Voice/EBHO advocacy report (Tier 5). Next: Eden MAC November 10, HCDAC November 18, Unincorporated Services Committee December 2; the full research paper is promised for November.",
+          "responds_to": [],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_11_5_26/Item_1_Housing%20Trust%20Fund%20rpt.pdf"
+          ]
+        },
+        {
+          "item": "Oakland ordinance 27-0113 (redevelopment trust-fund uses)",
+          "label": "VERIFIED stage",
+          "decision": "No change. Legistar shows Approved On Introduction October 20 and final passage on the November 10 agenda. A secondary summary (Assembly) describing the measure as 'approved' refers to introduction, not adoption. Recheck after November 10.",
+          "responds_to": [],
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/matters/37615/histories"
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors October 27 items 16, 20, 33, 34",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold. Granicus still lists the October 27 meeting with an agenda and video but no minutes as of November 9 morning. Next action: recheck minutes; editor may request a clerk action summary.",
+          "responds_to": [],
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "Oakland Homelessness Services 2026-2028 RFQ deadline",
+          "label": "CONTINUITY (tool-access failure)",
+          "decision": "The City page returned HTTP 403 to automated access on November 9; the last verified deadline remains November 10, 2026 at 2:00 p.m. PT. Recheck after the deadline for an addendum or results.",
+          "responds_to": [],
+          "source_urls": [
+            "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028"
+          ]
+        },
+        {
+          "item": "Alameda County 2026 PIT secondary coverage (Hoodline, November 7)",
+          "label": "SUPERSEDED",
+          "decision": "Restates the October 28 full report already recorded as Tier 1 in the October package; no new evidence.",
+          "responds_to": [],
+          "source_urls": [
+            "https://hoodline.com/2026/11/alameda-county-homelessness-falls-13-marking-second-straight-yearly-drop/"
+          ]
+        },
+        {
+          "item": "Oakland District 3 encampment 311 report counts (Transparent.city, November 3)",
+          "label": "UNVERIFIED",
+          "decision": "Hold. Derived analysis of Oakland 311 data; 311 reports measure complaints, not encampment counts. Needs a direct pull of the City open-data set before any use.",
+          "responds_to": [],
+          "source_urls": [
+            "https://transparent.city/c/oakland/stories/_YRq0Hqj"
+          ]
+        },
+        {
           "item": "November 8 research-candidate refresh",
           "label": "UNVERIFIED / NO PUBLICATION",
           "decision": "The queue timestamp refreshed but yielded no new Bay Area-priority primary-source development. Out-of-geography, secondary-only and bibliographic-only candidates were not promoted.",
