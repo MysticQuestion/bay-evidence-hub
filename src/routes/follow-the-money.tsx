@@ -64,8 +64,8 @@ function FollowMoneyPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Fiscal Accountability · Framework + Partial Ledger"
-        title="Follow the money all the way to durable outcomes"
+        eyebrow="Funding records"
+        title="Public spending"
         lede="This is a published method and a partial ledger, not yet a comprehensive expenditure-to-outcome database. A spending total does not show what was delivered or whether conditions improved."
       />
       <main className="mx-auto max-w-6xl space-y-12 px-6 py-10">
@@ -152,7 +152,7 @@ function FollowMoneyPage() {
           <div className="small-caps text-xs text-brick">
             Where the public record usually breaks
           </div>
-          <h2 className="mt-2 font-serif text-3xl">Chain breaks</h2>
+          <h2 className="mt-2 font-serif text-3xl">Gaps in the spending record</h2>
           <div className="mt-6 divide-y divide-border border-y border-border">
             {CHAIN_BREAKS.map((item) => (
               <div key={item.break} className="grid gap-2 py-5 md:grid-cols-[16rem_1fr]">
