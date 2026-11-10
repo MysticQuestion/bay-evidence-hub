@@ -52,7 +52,7 @@ function DataPage() {
     <>
       <PageHeader
         eyebrow="Data"
-        title="Counts, indicators, comparisons, and change over time"
+        title="Housing and homelessness data"
         lede="Use public data carefully. A count, rate, service total, spending figure, or housing outcome means little without its definition, geography, time period, and method."
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
