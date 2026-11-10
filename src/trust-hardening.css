@@ -462,3 +462,53 @@ html body #lovable-badge{display:none!important;visibility:hidden!important;poin
     display: none;
   }
 }
+/* Compact editorial homepage; detailed tables remain on their dedicated pages. */
+.home-page {
+  width: min(100% - 3rem, 68rem);
+  margin-inline: auto;
+  padding-bottom: 2rem;
+}
+.home-intro { padding-block: 2rem 1.5rem; }
+.home-intro h1 {
+  max-width: 28ch;
+  font-family: Georgia, serif;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -.02em;
+}
+.home-intro p { margin-top: .75rem; line-height: 1.5; }
+.home-page section { border-top: 1px solid var(--line); padding-block: 1.25rem 1.75rem; }
+.home-section-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; }
+.home-section-heading h2 { font-family: Georgia, serif; font-size: 1.5rem; line-height: 1.25; }
+.home-section-heading > a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: .2em; }
+.home-section-note, .home-meta { color: var(--fg-2); line-height: 1.5; }
+.home-section-note { margin-top: .25rem; font-size: .9rem; }
+.home-meta { font-size: .8rem; }
+.home-headlines, .home-resource-list { list-style: none; margin: 0; padding: 0; }
+.home-headlines li { padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.home-headlines li:last-child { border-bottom: 0; padding-bottom: 0; }
+.home-page h3 { margin-top: .4rem; font-family: Georgia, serif; font-size: 1.3rem; line-height: 1.35; font-weight: 600; }
+.home-page h3 a { display: block; min-height: 44px; }
+.home-page a:hover { text-decoration: underline; text-underline-offset: .15em; }
+.home-page a:focus-visible, .footer-disclosure summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.home-report-list, .home-resource-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; margin-top: 1rem; }
+.home-report-list article > p:last-child, .home-resource-list p { margin-top: .5rem; line-height: 1.6; }
+.home-resource-list a { display: flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
+.home-page * { overflow-wrap: anywhere; }
+.footer-disclosure summary { cursor: pointer; min-height: 44px; padding-block: .75rem; font-weight: 600; font-size: 1rem; }
+.footer-disclosure nav a { display: flex; align-items: center; min-height: 44px; }
+.footer-featured-links { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin-top: 1rem; }
+.footer-featured-links a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; }
+@media (max-width: 760px) {
+  .home-page { width: calc(100% - 2rem); }
+  .home-intro { padding-block: 1.25rem; }
+  .home-page section { padding-block: 1rem 1.5rem; }
+  .home-report-list, .home-resource-list { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .home-section-heading h2 { font-size: 1.35rem; }
+  .home-page h3 { font-size: 1.2rem; }
+  .prime-actions > .prime-utility { display: none; }
+  .prime-actions button { min-width: 44px; min-height: 44px; }
+  .mobile-app-nav span { font-size: .75rem; }
+  .prime-footer > div { padding: 1.5rem 1rem; }
+  .prime-footer > div > .grid { gap: .75rem; }
+}
