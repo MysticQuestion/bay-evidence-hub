@@ -125,11 +125,6 @@ function DataPage() {
           ))}
         </div>
 
-        <p className="mt-8 border-l-4 border-brick pl-4 text-sm leading-relaxed text-muted-foreground">
-          Geographic visualization will return only when Bay Evidence has an actual map product
-          worth publishing. The former placeholder route now redirects here rather than presenting
-          an unfinished room.
-        </p>
       </main>
     </>
   );
