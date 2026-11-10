@@ -291,7 +291,38 @@ function HomePage() {
             </article>
           ))}
         </div>
+        <aside className="mx-auto mt-10 max-w-7xl border border-brick/40 bg-background px-6 py-8">
+          <div className="font-mono text-[10px] uppercase tracking-[.18em] text-brick">
+            Free downloads · no email required
+          </div>
+          <h2 className="mt-3 max-w-3xl font-serif text-3xl leading-tight md:text-4xl">
+            Shelter and recovery guides for Alameda, San Francisco, and Contra Costa
+          </h2>
+          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-foreground/85">
+            Printable shelter guide, one-page emergency card, directory spreadsheet, and an educational
+            recovery manual. Published sources were checked on November 5, 2026 — always verify before
+            you travel. Not medical care and not a live bed list.
+          </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link
+              to="/resources/shelter-recovery"
+              className="inline-flex min-h-11 items-center border border-brick bg-brick px-4 py-2 text-sm font-semibold text-white hover:bg-transparent hover:text-brick"
+            >
+              Get the free guides
+            </Link>
+            <Link
+              to="/get-help"
+              className="inline-flex min-h-11 items-center border border-border px-4 py-2 text-sm font-semibold hover:border-brick"
+            >
+              Browse Get help
+            </Link>
+          </div>
+        </aside>
         <nav className="home-tools" aria-label="Explore Bay Evidence">
+          <Link to="/resources/shelter-recovery">
+            <strong>Free guides</strong>
+            <span>Shelter & recovery downloads for three counties</span>
+          </Link>
           <Link to="/library">
             <strong>Evidence library</strong>
             <span>Find the source behind a claim</span>

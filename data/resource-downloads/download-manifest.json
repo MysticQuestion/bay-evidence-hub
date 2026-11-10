@@ -1,0 +1,141 @@
+{
+  "version": "v2026-11-05",
+  "edition": "1.1",
+  "publishedAt": "2026-11-05",
+  "packageSlug": "shelter-recovery-guides",
+  "title": "Shelter and recovery guides for Alameda, San Francisco, and Contra Costa",
+  "summary": "Free printable and downloadable guides for finding shelter pathways and recovery information in three Bay Area counties. Published sources were checked on November 5, 2026. Always verify hours, eligibility, and availability before you travel. Bay Evidence does not provide medical care or clinical endorsement.",
+  "scope": {
+    "counties": [
+      "Alameda",
+      "Contra Costa",
+      "San Francisco"
+    ],
+    "notCovered": "These guides do not cover Marin, Napa, San Mateo, Santa Clara, Solano, or Sonoma counties, and they are not a live bed inventory."
+  },
+  "disclaimer": "Educational public-interest resources only. Not medical advice, not a clinical endorsement, and not a guarantee of shelter availability. Call or check the listed source before traveling. Some directory rows are only partially verified or unverified.",
+  "verificationNote": "Directory rows: 25 verified, 66 partially verified, 3 unverified, 1 corrected (web sources checked Nov 5, 2026 \u2014 not phone-confirmed).",
+  "assets": [
+    {
+      "id": "RDL-SHELTER-GUIDE",
+      "slug": "shelter-guide",
+      "label": "The Bay Area Homelessness & Shelter Survival Guide",
+      "description": "Revised field manual for Alameda, Contra Costa, and San Francisco shelter/CES navigation. Educational; no live beds.",
+      "format": "pdf",
+      "path": "/downloads/resources/v2026-11-05/bay-evidence-shelter-guide-v1-1-2026-11-05.pdf",
+      "filename": "bay-evidence-shelter-guide-v1-1-2026-11-05.pdf",
+      "bytes": 341926,
+      "sha256": "8f757263d207e277c05c9041372d3c84e37e1d72ec2df7a9beaa5ae3983ca3f4",
+      "mime": "application/pdf",
+      "pages": 52,
+      "kind": "full-guide"
+    },
+    {
+      "id": "RDL-EMERGENCY-CARD",
+      "slug": "emergency-card",
+      "label": "Bay Evidence Shelter Emergency Route Card",
+      "description": "Standalone one-page emergency contacts and denial questions for three counties.",
+      "format": "pdf",
+      "path": "/downloads/resources/v2026-11-05/bay-evidence-shelter-emergency-card-v1-1-2026-11-05.pdf",
+      "filename": "bay-evidence-shelter-emergency-card-v1-1-2026-11-05.pdf",
+      "bytes": 48921,
+      "sha256": "b95413ff23c1e9137881cf91c35c84a9f01bcaf193ffcc5fc606caa384affff4",
+      "mime": "application/pdf",
+      "pages": 1,
+      "kind": "one-pager"
+    },
+    {
+      "id": "RDL-SHELTER-DIRECTORY-CSV",
+      "slug": "shelter-directory-csv",
+      "label": "Bay Evidence Shelter Directory (structured)",
+      "description": "Companion CSV for the shelter guide; verification_status per row.",
+      "format": "csv",
+      "path": "/downloads/resources/v2026-11-05/bay-evidence-shelter-directory-v1-1-2026-11-05.csv",
+      "filename": "bay-evidence-shelter-directory-v1-1-2026-11-05.csv",
+      "bytes": 48908,
+      "sha256": "4e5774e18de4c303775ede342a78179ef94805923d482e99c3b894b1c01faa5b",
+      "mime": "text/csv",
+      "rows": 95,
+      "kind": "directory-csv"
+    },
+    {
+      "id": "RDL-FENTANYL-RECOVERY-MANUAL",
+      "slug": "fentanyl-recovery-manual",
+      "label": "The Fentanyl Recovery & Wellness Manual",
+      "description": "Educational recovery/withdrawal manual with 29-ref ledger; MOUD-first; no DIY dosing.",
+      "format": "pdf",
+      "path": "/downloads/resources/v2026-11-05/bay-evidence-fentanyl-recovery-manual-v1-1-2026-11-05.pdf",
+      "filename": "bay-evidence-fentanyl-recovery-manual-v1-1-2026-11-05.pdf",
+      "bytes": 196420,
+      "sha256": "83b0cbc2d4e319b29896ad149bef7195c8085e8525a2e0e2cd2713901dd0ff4f",
+      "mime": "application/pdf",
+      "pages": 30,
+      "kind": "recovery-guide"
+    },
+    {
+      "id": "RDL-FENTANYL-RECOVERY-MANUAL-MD",
+      "slug": "fentanyl-recovery-manual-md",
+      "label": "Fentanyl Recovery Manual (Markdown)",
+      "description": "Fentanyl Recovery Manual (Markdown)",
+      "format": "md",
+      "path": "/downloads/resources/v2026-11-05/bay-evidence-fentanyl-recovery-manual-v1-1-2026-11-05.md",
+      "filename": "bay-evidence-fentanyl-recovery-manual-v1-1-2026-11-05.md",
+      "bytes": 84972,
+      "sha256": "b4e020e3325b8123e4792638c4c1e4e93cdd1750a50937d377bc5c9de6a27d54",
+      "mime": "text/markdown",
+      "kind": "editable-text"
+    },
+    {
+      "id": "RDL-FENTANYL-RECOVERY-MANUAL-HTML",
+      "slug": "fentanyl-recovery-manual-html",
+      "label": "Fentanyl Recovery Manual (HTML)",
+      "description": "Fentanyl Recovery Manual (HTML)",
+      "format": "html",
+      "path": "/downloads/resources/v2026-11-05/bay-evidence-fentanyl-recovery-manual-v1-1-2026-11-05.html",
+      "filename": "bay-evidence-fentanyl-recovery-manual-v1-1-2026-11-05.html",
+      "bytes": 102639,
+      "sha256": "03ab4fbe8bacd273516e72be9c243e36e5422447361ad5b41ec59bd4c38432f4",
+      "mime": "text/html",
+      "kind": "html-read"
+    },
+    {
+      "id": "RDL-SHELTER-GUIDE-MD",
+      "slug": "shelter-guide-md",
+      "label": "Shelter Guide (Markdown)",
+      "description": "Shelter Guide (Markdown)",
+      "format": "md",
+      "path": "/downloads/resources/v2026-11-05/bay-evidence-shelter-guide-v1-1-2026-11-05.md",
+      "filename": "bay-evidence-shelter-guide-v1-1-2026-11-05.md",
+      "bytes": 163793,
+      "sha256": "77c01e43f03f5d2b47a1435a2e0ef21d2e9b59c2f30c33961b4d01bbcec167c9",
+      "mime": "text/markdown",
+      "kind": "editable-text"
+    },
+    {
+      "id": "RDL-SHELTER-GUIDE-HTML",
+      "slug": "shelter-guide-html",
+      "label": "Shelter Guide (HTML)",
+      "description": "Shelter Guide (HTML)",
+      "format": "html",
+      "path": "/downloads/resources/v2026-11-05/bay-evidence-shelter-guide-v1-1-2026-11-05.html",
+      "filename": "bay-evidence-shelter-guide-v1-1-2026-11-05.html",
+      "bytes": 181662,
+      "sha256": "af5007f394b3eaf497e5c540b9b786a7be55455c0fd1ff1dce5d953c177342bc",
+      "mime": "text/html",
+      "kind": "html-read"
+    },
+    {
+      "id": "RDL-EMERGENCY-CARD-HTML",
+      "slug": "emergency-card-html",
+      "label": "Emergency Card (HTML)",
+      "description": "Emergency Card (HTML)",
+      "format": "html",
+      "path": "/downloads/resources/v2026-11-05/bay-evidence-shelter-emergency-card-v1-1-2026-11-05.html",
+      "filename": "bay-evidence-shelter-emergency-card-v1-1-2026-11-05.html",
+      "bytes": 4565,
+      "sha256": "bf68650710678716f117493d5f7a29dc71196d4c115633521ef63af012ba1460",
+      "mime": "text/html",
+      "kind": "html-read"
+    }
+  ]
+}

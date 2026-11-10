@@ -1,0 +1,1381 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><title>Bay Evidence Homelessness &amp; Shelter Survival Guide v1.1</title>
+<style>
+@font-face { font-family:'Lato'; src:url('file:///workspace/bayevidence/resources-2026-11-05/evidence/fonts/Lato-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'Lato'; src:url('file:///workspace/bayevidence/resources-2026-11-05/evidence/fonts/Lato-Bold.ttf'); font-weight:700; }
+@font-face { font-family:'Lato'; src:url('file:///workspace/bayevidence/resources-2026-11-05/evidence/fonts/Lato-Black.ttf'); font-weight:900; }
+@font-face { font-family:'Lato'; src:url('file:///workspace/bayevidence/resources-2026-11-05/evidence/fonts/Lato-Italic.ttf'); font-weight:400; font-style:italic; }
+@font-face { font-family:'LibSerif'; src:url('file:///workspace/bayevidence/resources-2026-11-05/evidence/fonts/LiberationSerif-Regular.ttf'); font-weight:400; }
+@font-face { font-family:'LibSerif'; src:url('file:///workspace/bayevidence/resources-2026-11-05/evidence/fonts/LiberationSerif-Bold.ttf'); font-weight:700; }
+@font-face { font-family:'LibSerif'; src:url('file:///workspace/bayevidence/resources-2026-11-05/evidence/fonts/LiberationSerif-Italic.ttf'); font-weight:400; font-style:italic; }
+@page {
+  size: letter;
+  margin: 0.75in 0.7in 0.85in 0.7in;
+  @top-left {
+    content: url('file:///workspace/bayevidence/resources-2026-11-05/evidence/bay-evidence-lockup.png');
+    width: 2.1in;
+    vertical-align: middle;
+  }
+  @top-right {
+    content: "NOVEMBER 2026 · v1.1";
+    font-family: Lato, sans-serif; font-size: 8pt; color:#556;
+    vertical-align: middle; padding-top: 8pt;
+  }
+  @bottom-left {
+    content: "Verify before travel · No live bed inventory · Educational use";
+    font-family: Lato, sans-serif; font-size: 7.2pt; color:#667;
+  }
+  @bottom-right {
+    content: "Page " counter(page) " of " counter(pages);
+    font-family: Lato, sans-serif; font-size: 8pt; color:#556;
+  }
+}
+@page :first {
+  margin: 0;
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+html,body { font-family: LibSerif, Georgia, serif; font-size: 10.5pt; line-height: 1.42; color:#1a1f24; }
+h1,h2,h3,h4 { font-family: Lato, Helvetica, sans-serif; color:#0b3d4a; page-break-after: avoid; letter-spacing: 0; }
+h1 { font-size: 22pt; font-weight: 900; }
+h2 { font-size: 13.5pt; font-weight: 700; border-bottom: 1.5px solid #c5d0d4; padding-bottom: .12em; margin-top: 1.25em; }
+h3 { font-size: 11.5pt; font-weight: 700; color:#134e5c; margin-top: .9em; }
+h4 { font-size: 11pt; font-weight: 700; color:#0e5c5a; margin: 0 0 .25em; letter-spacing:0; }
+p { margin: .42em 0; orphans:3; widows:3; }
+a { color:#0e5c5a; text-decoration:none; }
+ul { margin: .4em 0 .4em 1.2em; }
+li { margin: .18em 0; }
+.cover { background:#1a2a36; color:#fff; min-height:11in; padding: .9in .9in; page-break-after: always; }
+.cover.recovery { background:#1b2430; }
+.cover img.lockup { height: 52px; width: auto; display:block; margin-bottom: 1.6in; }
+.cover .eyebrow { font-family:Lato,sans-serif; font-size:9pt; letter-spacing:.12em; text-transform:uppercase; color:#9ec5c2; }
+.cover h1 { color:#fff; font-size:32pt; line-height:1.05; margin:.4em 0 0; }
+.cover h1 .accent { color:#2a9d8f; }
+.cover.recovery h1 .accent { color:#e07a5f; }
+.cover .subtitle { margin-top:1em; font-size:12pt; color:#e8eef1; max-width:5.6in; }
+.cover .meta { margin-top:2in; border-top:1px solid #4a6670; padding-top:.7em; font-family:Lato,sans-serif; font-size:9pt; color:#c9d5da; }
+.callout { background:#fdf6f5; border-left:4px solid #c0392b; padding:.55em .7em; margin:.7em 0; }
+.callout.info { background:#f2f8f7; border-left-color:#0e5c5a; }
+.dir-card { border:1px solid #d0d8dc; border-radius:4px; padding:.55em .7em; margin:.5em 0; page-break-inside:avoid; }
+.badge { display:inline-block; font-family:Lato,sans-serif; font-size:7.5pt; background:#e8f3f1; color:#0e5c5a; padding:.1em .45em; border-radius:3px; margin-right:.3em; }
+.badge.warn { background:#fdecea; color:#8b1e1e; }
+.toc a { color:#1a1f24; }
+code { font-family: DejaVu Sans Mono, monospace; font-size: 8.5pt; word-break: break-all; }
+</style></head><body>
+<section class="cover"><img class="lockup" src="file:///workspace/bayevidence/resources-2026-11-05/evidence/bay-evidence-lockup-dark.png" alt="Bay Evidence"/>
+<div class="eyebrow" style="border-left:3px solid #2a9d8f;padding-left:.5em;">Bay Evidence · Public Resource Library</div>
+<h1>THE BAY AREA<br>HOMELESSNESS<br>&amp; SHELTER<br><span class="accent">SURVIVAL GUIDE</span></h1>
+<p class="subtitle">A county-organized field manual for accessing shelter, coordinated entry, safe parking, basic needs, supportive housing, and rights-based assistance.</p>
+<div class="meta">VERSION 1.1 · REVISED November 5, 2026<br>
+95 documented resource and access records<br>
+No live bed availability or phone-audited verification claimed · Verify before travel</div></section>
+<article><h1 id="the-bay-area-homelessness-shelter-survival-guide">THE BAY AREA HOMELESSNESS &amp; SHELTER SURVIVAL GUIDE</h1>
+<p><strong>Version 1.1 · Revised November 5, 2026 (America/Los_Angeles)</strong> · Bay Evidence</p>
+<p><strong>Cross-check:</strong> Web-published contacts/addresses/access rules rechecked where primary pages could be opened or confirmed on November 5, 2026. No telephone or live-bed claims.</p>
+<p><strong>Bay Evidence | Public Resource Library | November 2026 | First researched edition</strong></p>
+<h2 id="publication-note-safety-scope-and-evidence-rules">PUBLICATION NOTE | Safety, scope, and evidence rules</h2>
+<p>This publication is a field manual for people experiencing homelessness, people at imminent risk of losing housing, advocates, street outreach workers, and the public. Its directory covers <strong>Alameda, Contra Costa, and San Francisco counties</strong>. It describes publicly documented programs and contact routes; it <strong>does not report live shelter-bed inventory</strong>, guarantee eligibility or placement, or establish that an address is safe for unannounced arrival. Every service listing is accompanied by the evidence identifiers used in the references. The online version should be updated continuously; a printed copy becomes less reliable over time.</p>
+<div class="callout"><strong>Emergency:</strong> Call 911 for immediate danger, serious injury, overdose or a life-threatening medical condition. For suicide-related or emotional crisis, call or text 988. If fleeing violence, do not publish or share a confidential shelter location; ask a safety-focused advocate about confidential placement. Outreach and housing-assessment teams are not substitutes for emergency dispatch.</div>
+<p><strong>Evidence labels:</strong> <strong>Directly documented</strong> means an official county/city or provider page describes the service. <strong>Access confirmed in published guidance</strong> means official instructions identify the referral method, not that a bed is available. <strong>Verify before travel</strong> means there is a conflicting address, a dated source, a seasonal service, or changing schedule. <strong>Not a walk-in</strong> means an address may be administrative or assigned only after a referral. <strong>Confidential</strong> means the location is intentionally omitted for safety. The book uses no unverified occupancy claims.</p>
+<p><strong>Publication review:</strong> This first edition is verified against published online sources as of <strong>November 5, 2026</strong>, not by direct telephone calls or in-person audits. Bay Evidence should make a local verification call before distributing the guide as a current outreach directory. Legislation and policies can change; sections explaining rights are educational, not individualized legal advice. The directory is also supplied as a structured CSV so updates are possible without rewriting the entire publication.</p>
+<h2 id="first-24-hours-where-to-start-when-there-is-nowhere-safe-to-sleep">FIRST 24 HOURS | Where to start when there is nowhere safe to sleep</h2>
+<h3 id="five-decisions-before-making-the-first-call">Five decisions before making the first call</h3>
+<div class="callout"><strong>Are you in immediate danger?</strong> For chest pain, trouble breathing, serious injury, major bleeding, suspected overdose, uncontrolled hypothermia, heat illness, or threats of violence, call 911. Describe the medical condition and location; do not assume a homeless outreach team is dispatched as an ambulance. Where a person is experiencing an emotional crisis without immediate physical danger, 988 may provide crisis guidance. Safety comes before housing paperwork.</div>
+<p><strong>What county are you actually sleeping in tonight?</strong> The three counties maintain distinct entry systems. In Alameda County, start with 211 or a Housing Resource Center; in Contra Costa, 211, CORE street outreach, or a CARE Center; in San Francisco, 311 and the appropriate adult, family, or youth Coordinated Entry/temporary-shelter pathway. If you crossed a county line, tell intake staff where you slept last night, where you have community connections, and whether travel will create a safety risk. Do not misrepresent a residence; ask about cross-county eligibility and alternatives. <a href="#src-A02">[A02]</a><a href="#src-C01">[C01]</a><a href="#src-F01">[F01]</a></p>
+<p><strong>What household are you part of?</strong> The correct referral differs for a single adult, a parent with minor children, a pregnant person, a youth age 18-24, a veteran, a person with a disability, or someone escaping violence. Say if keeping a partner, children, caregiver, or animal together is essential to safety. Some sites are designed for particular populations; a wrong intake counter can consume an entire day.</p>
+<p><strong>What is the most serious practical barrier?</strong> Missing ID, no functioning phone, limited mobility, a pet, a large mobility device, inability to use communal showers, an ongoing medical treatment, a job shift, or an unsafe former shelter may all change which referral is feasible. A response like &quot;no beds&quot; should be followed by requests for alternatives, a new time to call, connection to a day center, a warm handoff to another agency, and the grievance or accommodation procedure.</p>
+<p><strong>What can you do before business hours close?</strong> Prioritize contact with a housing assessor, medical treatment, replacement medication, benefits access, charging your phone, finding a safe toilet and shower, storing critical documents, and making one reliable appointment. Save every referral as a text or handwritten note. Do not spend scarce money traveling to a shelter that only accepts referrals unless intake staff tells you to go.</p>
+<h3 id="essential-county-contacts-to-keep-on-paper">Essential county contacts to keep on paper</h3>
+<p><strong>Alameda County:</strong> 211 for countywide referrals; Housing Resource Centers for assessments; City of Alameda engagement team 510-747-6886 for Alameda-specific services; Operation Dignity veteran contact 510-287-8465. <strong>Contra Costa County:</strong> 211; text HOPE to 20121; request CORE when unsheltered, or visit GRIP or Trinity CARE Centers. <strong>San Francisco:</strong> 311 for city services and shelter information; (628) 652-8000 for SF shelter/outreach access; access points for adults, families, and youth as detailed later. National Veterans Homeless Hotline 877-424-3838; National Domestic Violence Hotline 800-799-7233. Verify service hours before travel. <a href="#src-A05">[A05]</a><a href="#src-A11">[A11]</a><a href="#src-C01">[C01]</a><a href="#src-F02">[F02]</a><a href="#src-F07">[F07]</a><a href="#src-X06">[X06]</a><a href="#src-X07">[X07]</a></p>
+<h3 id="the-two-hour-crisis-sequence">The two-hour crisis sequence</h3>
+<p><strong>0-15 minutes:</strong> Identify danger, urgent care, whether children/pets are safe, and a reachable location. <strong>15-30:</strong> Call your county entry route. Ask for an explicit intake appointment or referral number. <strong>30-60:</strong> Arrange transit, safe waiting place, phone charging, food and hydration; decide whether another call is needed if the first route fails. <strong>60-120:</strong> Complete or schedule housing problem-solving and crisis assessment, get a day-center contact, confirm exact next steps and return time. If only a recording answers, use a second channel or in-person access center where applicable. A successful day may end with a documented assessment and follow-up rather than a bed; that distinction should be acknowledged, not disguised.</p>
+<h2 id="chapter-01-how-the-homelessness-response-system-really-works">CHAPTER 01 | How the homelessness response system really works</h2>
+<h3 id="seven-different-interventions-often-described-as-housing">Seven different interventions often described as &#x27;housing&#x27;</h3>
+<div class="callout"><strong>Emergency shelter</strong> is temporary sleeping space and services, often congregate. A bed may be assigned through coordinated entry, an outreach team, a 311 process, or a specialized provider&#x27;s direct intake. <strong>Navigation centers</strong> are interim settings oriented toward housing navigation; some offer lower barriers for partners, pets or belongings, but policies vary by facility. <strong>Transitional housing</strong> provides time-limited housing and support to populations such as veterans, youth, or families, often with a formal intake. <strong>Safe parking</strong> provides approved overnight or 24-hour vehicle accommodation with rules for vehicle types, capacity, access and services. <strong>Rapid rehousing (RRH)</strong> is time-limited rental assistance and housing-search support, not a shelter bed. <strong>Permanent supportive housing (PSH)</strong> combines long-term housing subsidies with services for eligible households with significant barriers and often disability-related need. <strong>Affordable housing</strong> typically uses an income-qualified application, housing-authority list or lottery and can be entirely separate from homeless coordinated entry. <a href="#src-A02">[A02]</a><a href="#src-C05">[C05]</a><a href="#src-F01">[F01]</a></div>
+<p>A <strong>day center or drop-in center</strong> may offer showers, meals, bathrooms, mail, computer use, case management, and coordinated entry access without providing overnight sleeping. <strong>Medical respite</strong> provides recuperative care to patients who do not need a hospital bed but cannot safely recover on the street; many programs require hospital referral and cannot accept walk-ins. <strong>Street outreach</strong> brings staff to unsheltered people and may help initiate assessments or referrals but normally cannot provide an emergency medical response. Referrals are a service; housing placement is a distinct later event.</p>
+<h3 id="coordinated-entry-is-an-administrative-pathway-not-a-reservation-desk">Coordinated Entry is an administrative pathway, not a reservation desk</h3>
+<p>Coordinated Entry (CE or CES) seeks a standardized way to screen, assess, prioritize, and match people to scarce interventions. A person may be included in a database yet remain unhoused; may be eligible for emergency shelter but not PSH; or may be referred to diversion or problem solving rather than an opening. Many systems maintain separate crisis and permanent-housing queues. Eligibility depends on household composition, homelessness status, local criteria, disability and program rules, available inventory, and prioritization. <strong>Never interpret an assessment score or queue placement as an entitlement to a specific unit.</strong> Ask what was recorded, what type of queue applies, and how to correct missing or inaccurate facts. <a href="#src-A02">[A02]</a><a href="#src-C05">[C05]</a><a href="#src-F20">[F20]</a></p>
+<p><strong>Housing problem solving</strong> refers to structured attempts to identify safe, sustainable exits without relying only on scarce shelter stock: mediation, a verified family or friend arrangement, transportation when safe and voluntary, a one-time deposit or flexible assistance, benefit applications or housing search. Problem solving should not become pressure to return to violence, accept unsafe overcrowding, or abandon important healthcare; people can explain why a proposed arrangement is not safe or feasible.</p>
+<h3 id="why-a-no-can-mean-several-different-things">Why a &#x27;no&#x27; can mean several different things</h3>
+<p>&quot;Not eligible&quot; means criteria were not met; &quot;not prioritized&quot; means the system ranked other households for a scarce opening; &quot;no vacancy&quot; means capacity is unavailable at that moment; &quot;cannot refer from this counter&quot; means another program controls referrals; and &quot;no documentation&quot; may mean a specific proof is needed later. Each has a different remedy. Ask the worker to identify the exact reason, in writing if possible, and what appeal, reassessment, transfer, accommodation, or alternative exists. A worker may have little control over bed supply; a precise question improves the chance of a meaningful next step.</p>
+<h2 id="chapter-02-assessment-documentation-eligibility-and-privacy">CHAPTER 02 | Assessment, documentation, eligibility and privacy</h2>
+<h3 id="prepare-a-compact-intake-packet-but-seek-help-even-without-one">Prepare a compact intake packet, but seek help even without one</h3>
+<p>Useful documents include photo ID; birth certificates; Social Security numbers/cards if applicable; proof of benefits or income; medical coverage; disability-related paperwork if available; veterans&#x27; discharge records (DD-214) when relevant; children&#x27;s records or school documents; eviction notices; police or victim-services reports where safe; a safe email and phone number; and brief documentation of where you have stayed. <strong>Do not delay contact with a crisis access point merely because these documents are missing.</strong> Intake, initial eligibility, and final lease-up may require different levels of documentation. Ask for assistance replacing documents and for alternatives to conventional proof. <a href="#src-A02">[A02]</a><a href="#src-C05">[C05]</a><a href="#src-F20">[F20]</a></p>
+<h3 id="document-homelessness-without-exposing-yourself-to-further-harm">Document homelessness without exposing yourself to further harm</h3>
+<p>Keep a chronological log: dates and places slept (street, vehicle, shelter, couch, institution), program contact names, assessment dates, disability accommodation requests, application and referral IDs, and consequences of not receiving service. Photographs or letters from outreach workers can sometimes support documentation, but exact proof requirements vary. Do not send unnecessary medical details, survivor locations, immigration files, or identifying photos through unverified messaging apps. If a provider stores details in HMIS or SF&#x27;s ONE System, ask for its privacy notice, who can see the data, how to update errors, and whether you can restrict disclosures where permissible.</p>
+<h3 id="what-happens-during-prioritization">What happens during prioritization</h3>
+<p>Staff may ask about how long you have been homeless, whether you can stay safe tonight, health limitations, domestic violence, recent hospitalization, mobility, age, children, and barriers to maintaining housing. Give accurate, complete information; do not minimize important medical risk, but do not invent symptoms or dates. A high vulnerability score may improve priority in some programs without ensuring a referral. Ask whether you were screened for both <strong>crisis resources</strong> and <strong>permanent housing</strong>, since the processes may be distinct. In Alameda County, the county describes separate crisis and housing queues; Contra Costa uses CARE and CORE; San Francisco distinguishes household types. <a href="#src-A02">[A02]</a><a href="#src-C01">[C01]</a><a href="#src-F01">[F01]</a></p>
+<h3 id="using-an-advocate-and-requesting-accommodations">Using an advocate and requesting accommodations</h3>
+<p>Bring a trusted support person, interpreter, peer navigator, social worker or case manager if you want one. Request an accessible meeting space or remote intake if mobility limits make the site unreachable; a language interpreter if needed; a private setting for sensitive disclosures; an accessible restroom; a lower bunk or noncongregate accommodation when medically necessary and reasonably available; or more time to understand forms. Disability accommodation rights depend on the service and governing law, but a blanket refusal to discuss accommodation should be documented and escalated. Ask for the ADA coordinator or appropriate grievance contact. <a href="#src-X02">[X02]</a></p>
+<h3 id="when-a-case-is-marked-inactive">When a case is marked &#x27;inactive&#x27;</h3>
+<p>A common operational failure occurs when an old phone number remains in the system and the program cannot reach a household. Make one reliable contact method part of every case review: trusted voicemail, a day-center mailbox, caseworker&#x27;s number, or reachable email. Ask the provider how often to update your record, whether missed calls affect placement, how to reactivate a case, and whether you must complete a new assessment after a housing change. A place on a list is only useful if someone can reach you when an opportunity appears.</p>
+<h2 id="chapter-03-shelter-admissions-the-practical-questions-most-directories-omit">CHAPTER 03 | Shelter admissions: the practical questions most directories omit</h2>
+<p>Before accepting transportation or traveling, ask whether entry is <strong>walk-in, scheduled, direct self-referral, 211/311 placement, CORE referral, HRC match, hospital discharge, or outreach-only</strong>. Ask about admissions hours, day-of-week restrictions, languages available, whether a photo ID or TB clearance is actually needed at that phase, whether the program can offer accessible transportation, and what happens if you arrive after the admission window. Do not confuse front-office hours with 24-hour residence operations.</p>
+<p>Ask about: bed or mat versus private room; length of stay and extension policy; daily curfew and how to keep employment or medical appointments; meals and dietary limitations; medication storage and whether prescribed medications are permitted; bathroom/shower access; laundry; lockers and possessions; partners and family composition; service animals versus pets; vaccination or behavior requirements for animals; guest searches; privacy; staff and resident conduct rules; security; how allegations of harassment are handled; and whether participation in religious services, sobriety programs, or counseling is required. Program rules vary, and assumptions can result in a failed referral.</p>
+<p>If you are experiencing dangerous heat or cold, explain why standard first-come arrangements are not medically safe and ask about warming/cooling activation, a medical referral, or an accessible option. If you are discharged from a hospital, ask the discharge planner about <strong>medical respite</strong>, transport, medications, and an actual receiving provider; a printed brochure does not constitute a safe discharge plan.</p>
+<h3 id="a-warm-handoff-is-more-valuable-than-a-name-on-a-list">A warm handoff is more valuable than a name on a list</h3>
+<p>A <strong>cold referral</strong> is merely a telephone number. A <strong>warm handoff</strong> is when one provider calls another with you, verifies eligibility and next steps, transfers relevant information with your permission, and confirms who is responsible for follow-up. Ask for a warm handoff when you have limited battery, transportation, literacy, language access, or a medical vulnerability. If a site requires CORE or county matching, do not expend your last bus fare traveling to the sleeping location: contact the actual referring agency first.</p>
+<h3 id="how-to-respond-when-a-placement-does-not-meet-your-needs">How to respond when a placement does not meet your needs</h3>
+<p>Be specific about the constraint: &quot;I cannot use an upper bunk due to mobility limits&quot;; &quot;I need to remain with my minor child&quot;; &quot;I am afraid of a named individual at this site&quot;; &quot;my prescribed oxygen equipment requires power&quot;; or &quot;my dog is a trained service animal&quot;. Ask what alternative can preserve your place in the referral process and whether refusing an unsafe option has any effect on your status. Avoid a blanket statement that all shelters are unsafe; identifying a documented barrier allows the program to explore accommodations or another referral.</p>
+<h2 id="chapter-04-surviving-safely-when-there-is-no-available-bed">CHAPTER 04 | Surviving safely when there is no available bed</h2>
+<h3 id="build-a-next-night-plan-instead-of-ending-the-search-at-no-availability">Build a next-night plan instead of ending the search at &#x27;no availability&#x27;</h3>
+<p>The immediate plan should identify a safe place to spend daytime hours, a nighttime emergency escalation route, water, food, restroom access, medication, charging, dry clothing, transportation, and a way for the navigator to call back. If you have not slept, are delirious or medically unstable, seek health assessment rather than attempting dangerous travel. In hot weather, prioritize cooling centers and hydration; during rain and cold, check official warming center activation, dry layers, foot care and medical conditions. Service activation is not necessarily the same as a routine shelter opening.</p>
+<h3 id="hygiene-and-health-protect-options-for-the-following-week">Hygiene and health protect options for the following week</h3>
+<p>Regular showers and clean clothing are not luxuries. They lower skin infection risk, preserve dignity, and make interviews or appointments more feasible. Wash and dry socks and foot coverings, change damp clothing quickly, use public toilets rather than unsafe spaces, and seek care for painful blisters, spreading skin infections, severe cough or unusual wounds. Mobile services may operate only one day each week; plan the route around verified time windows. Store essential medications away from heat and ask providers about refrigeration and secure storage.</p>
+<h3 id="money-food-and-transportation">Money, food, and transportation</h3>
+<p>Apply for or maintain food and health benefits through the appropriate county system; ask whether you qualify for expedited CalFresh, cash assistance, transit assistance, disability-related transport, reduced-fare passes, and provider-paid travel to a confirmed shelter placement. When you have a fixed amount of money, prioritize safe shelter access, food, phone service, prescribed medicine and transport to appointments over long trips to an unconfirmed program. Ask a food bank for the nearest distribution that can be reached without a car; not every food pantry has the same documentation or household requirements.</p>
+<h3 id="protect-identification-records-and-electronic-access">Protect identification, records and electronic access</h3>
+<p>Carry a waterproof envelope with one page of essential numbers and IDs if safely possible. Make digital copies only in a password-protected place, and do not photograph documents for strangers or unverified &#x27;housing application&#x27; links. Charging stations, libraries and day centers can help maintain an email address and phone number, but public Wi-Fi and shared computers demand sign-out discipline. If records are stolen, ask a case manager to help obtain replacement IDs and consider identity-theft protections.</p>
+<h2 id="chapter-05-alameda-county-understanding-the-real-access-pathway">CHAPTER 05 | Alameda County: understanding the real access pathway</h2>
+<h3 id="a-significant-2026-transition-in-housing-resource-centers">A significant 2026 transition in Housing Resource Centers</h3>
+<p>Alameda County announced an expansion of Housing Resource Center (HRC) hours and functions beginning July 1, 2026, with provider/location changes in subsequent months. Importantly, the county identified <strong>the Women&#x27;s Daytime Drop-In Center on Acton Street, BOSS Casa Maria, EOCP Crossroads, and BACS Hedco</strong> as sites no longer serving as HRC access points. These organizations may still offer other services; &quot;no longer an HRC&quot; does not mean &quot;closed&quot;. New or changed county listings included BACS Peralta, BACS East Oakland, Alameda Main Library, and Abode/La Familia in Hayward. <strong>The county page and BACS provider site show conflicting West and East Oakland street addresses</strong>. The directory reports both and instructs readers to call the provider. This is a verifiable editorial discrepancy, not a detail to conceal. <a href="#src-A01">[A01]</a><a href="#src-A04">[A04]</a></p>
+<h3 id="what-a-housing-resource-center-can-do">What a Housing Resource Center can do</h3>
+<p>The HRC is a point to access housing problem solving, crisis or housing assessments, benefit support and other services. Residents of Berkeley can use the North County HRC at 2809 Telegraph Avenue, Suite 202, where Berkeley&#x27;s official page says appointments are not required. A separate young-adult HRC at Covenant House in Oakland supports the needs of transition-age youth. In some parts of the county a city library, wellness center or provider office hosts access hours; calling the number ahead of time avoids confusing a parent organization&#x27;s administrative address with an actual assessment counter. <a href="#src-A04">[A04]</a><a href="#src-A07">[A07]</a></p>
+<h3 id="emergency-shelters-and-hotel-vouchers">Emergency shelters and hotel vouchers</h3>
+<p>Alameda County&#x27;s Social Services Agency says a person needing emergency shelter may contact an SSA social worker, visit a Housing Resource Center, or call 211. Hotel vouchers may be available to some clients in certain circumstances; do not assume a voucher is a universal entitlement or a standing nightly benefit. Describe family composition, immediate safety, disability, whether you sleep in a vehicle, and recent discharge from an institution. Ask for the specific basis if a voucher is denied and which program might offer another resource. <a href="#src-A03">[A03]</a></p>
+<h3 id="crisis-queue-and-permanent-housing-queue">Crisis queue and permanent housing queue</h3>
+<p>The county&#x27;s published CE workflow routes housing-problem-solving participants to screening, with potential crisis assessments for interim housing, navigation centers or safe parking, and housing assessments for PSH, RRH or dedicated affordable housing. Not every person appears on both queues. Ask: &quot;Was I screened for interim housing as well as permanent housing? When will my assessment be updated? Which HRC is responsible for the next contact?&quot; An HRC can coordinate referral opportunities, but vacancy and program-specific criteria control admission. <a href="#src-A02">[A02]</a></p>
+<h3 id="oakland-alameda-berkeley-and-the-south-county-each-differ">Oakland, Alameda, Berkeley and the South County each differ</h3>
+<p>Oakland residents may encounter city-run or nonprofit cabin and transitional programs that do <strong>not</strong> have general walk-in admissions, even when a building is visible. The City of Alameda publishes unusually specific instructions for Anchor Village, safe parking, meals and showers. Berkeley directs people to its North County HRC and also maintains a distinct Shelter Plus Care program for qualifying chronically homeless residents with disabilities. Fremont, Hayward, San Leandro, Union City and Livermore use geographically distributed access points and safe-parking arrangements; verify the referral method before crossing town. <a href="#src-A05">[A05]</a><a href="#src-A07">[A07]</a><a href="#src-A20">[A20]</a></p>
+<h3 id="the-county-s-housing-resources-are-broader-than-shelter">The county&#x27;s housing resources are broader than &#x27;shelter&#x27;</h3>
+<p>Medi-Cal-related Housing Community Supports can provide transition navigation, housing deposits and tenancy-sustaining supports to eligible individuals. Beginning July 2026, the Home Together Move-In Assistance Fund became an additional provider-administered pathway for qualifying move-in costs. These are not cash handouts obtainable merely by asking a shelter; the relevant authorized provider or health plan must determine eligibility and submit applications where required. <a href="#src-A17">[A17]</a></p>
+<h2 id="chapter-06-contra-costa-county-core-care-and-referral-differences">CHAPTER 06 | Contra Costa County: CORE, CARE, and referral differences</h2>
+<p>Contra Costa describes three principal entry routes: <strong>call 211 or text HOPE to 20121</strong>, walk into a <strong>CARE Center</strong>, or request <strong>CORE</strong> outreach through 211. The CORE program is designed for people living outdoors or in vehicles; it connects them to assessments, shelter and other services, but is not a 24-hour emergency response. The two county-named CARE Centers are GRIP in Richmond and Trinity Center in Walnut Creek. They provide basic needs and housing-focused case management. County guidance distinguishes <strong>self-referrals</strong> to some programs from <strong>CORE-only referrals</strong> to others. <a href="#src-C01">[C01]</a><a href="#src-C02">[C02]</a></p>
+<h3 id="the-self-referral-versus-core-distinction-is-crucial">The self-referral versus CORE distinction is crucial</h3>
+<p>The county lists Brookside Shelter, Concord Shelter, Delta Landing and Mountain View Family Shelter as CORE-routed; it lists Bay Area Rescue Mission, Calli House, the Winter Nights programs, and some specialized services as self-referral pathways. The Philip Dorn Medical Respite Center accepts only hospital referrals. Even when a facility has a public address or office phone, arrival there does not substitute for authorized referral. Ask 211 to connect you to CORE option 3 after your language selection when appropriate. <a href="#src-C01">[C01]</a><a href="#src-C07">[C07]</a></p>
+<h3 id="why-east-county-residents-need-an-explicit-transportation-plan">Why east-county residents need an explicit transportation plan</h3>
+<p>Contra Costa stretches from Richmond and El Cerrito to Walnut Creek, Concord, Pittsburg and far East County. A resident living in Antioch may not have the money, physical capacity or time to travel to Richmond simply to obtain a shower or a referral. Request the nearest route, whether CORE can come to you, and whether transportation to a confirmed placement is available. Seasonal emergency shelters are not operational year-round; the county identifies Winter Nights as a seasonal family program and a separate year-round safe-parking service in Antioch. <a href="#src-C01">[C01]</a><a href="#src-C05">[C05]</a></p>
+<h3 id="permanent-supportive-housing-is-matched-not-selected-from-a-list-of-buildings">Permanent supportive housing is matched, not selected from a list of buildings</h3>
+<p>Contra Costa states that PSH combines housing with voluntary support for adults with disabilities and is accessed through CE, CARE or CORE. Rapid rehousing provides temporary rental assistance and a housing plan for households for whom the temporary subsidy can make a stable exit possible. A caseworker should explain which route fits, when an assessment was performed, whether an income plan is required, and whether program-specific preferences change the available referral pool. Waiting for PSH does not prevent applying separately for affordable housing opportunities through other appropriate channels. <a href="#src-C05">[C05]</a><a href="#src-C06">[C06]</a></p>
+<h2 id="chapter-07-san-francisco-shelter-coordinated-entry-and-the-separate-systems">CHAPTER 07 | San Francisco: shelter, Coordinated Entry and the separate systems</h2>
+<p>San Francisco&#x27;s homelessness system is unusually segmented. Adult housing assessments, adult shelter access, family Coordinated Entry and youth access points serve different purposes. <strong>A completed Adult Coordinated Entry assessment is not the same as an emergency shelter reservation.</strong> The city directs people to 311 and its homeless access infrastructure; some existing adult shelter programs use designated reservation/waitlist procedures, while outreach teams assign people to other beds or navigation centers. Confirm the <em>current</em> adult shelter process rather than following old CHANGES-era instructions found online. <a href="#src-F01">[F01]</a><a href="#src-F02">[F02]</a><a href="#src-F03">[F03]</a><a href="#src-F07">[F07]</a></p>
+<h3 id="adults-without-minor-children">Adults without minor children</h3>
+<p>As of an July 2026 city treatment-navigation guide, ECS at 123 10th Street, Mission Action at 2645 Mission Street, Pretrial Diversion at 1200 Folsom Street and Swords to Plowshares at 1060 Howard Street were adult access points, each serving distinct circumstances and hours. Swords to Plowshares is veteran-focused, and Pretrial is justice-involvement-focused. These access points conduct CE screening and problem solving; they are not guaranteed one-night beds. For adult shelter referral, MSC South directs people to 311, online registration, or SFHOT/Adult Shelter Access Line at 628-652-8000. <a href="#src-F03">[F03]</a><a href="#src-F07">[F07]</a></p>
+<h3 id="families-with-children">Families with children</h3>
+<p>Compass Central City Access Point at 37 Grove Street is an official family gateway; Compass warns that capacity for assessments can fill in a day. Catholic Charities operates Mission and Bayview family access points. Family shelter programs, including Raphael House, may receive placements via the family system rather than maintain independent public waitlists. Ask staff for the family&#x27;s next-step plan, custody and pregnancy eligibility rules, immediate safe-night alternatives, and whether the family was entered or re-entered in the correct queue. <a href="#src-F04">[F04]</a><a href="#src-F05">[F05]</a><a href="#src-F06">[F06]</a><a href="#src-F14">[F14]</a></p>
+<h3 id="youth-and-young-adults">Youth and young adults</h3>
+<p>Young adults generally ages 18-24 can seek youth-specific assistance through Larkin Street and other TAY access points; city materials describe eligibility through age 27 in some intake situations. Larkin Street&#x27;s current Engagement and Community Center offers meals, showers, laundry, daytime rest facilities and youth housing navigation. Older city youth-access-point documents supply additional names and addresses but some telephone details date to 2024; those entries are labeled accordingly. <a href="#src-F11">[F11]</a><a href="#src-F16">[F16]</a><a href="#src-F21">[F21]</a></p>
+<h3 id="navigation-centers-pets-partners-and-belongings">Navigation centers, pets, partners and belongings</h3>
+<p>Certain San Francisco navigation centers use low-barrier models intended to help people enter shelter without being separated from partners, pets or necessary belongings; the city&#x27;s 2025 Embarcadero Navigation Center overview explicitly names all three. This does <strong>not</strong> mean all city shelters accept all animals or that a public drop-in will receive an assignment. Ask outreach about size and behavior limits, proof of vaccination, cleaning expectations, the difference between a trained service animal and a companion pet, and a backup plan if a specific site cannot accommodate a household. <a href="#src-F19">[F19]</a></p>
+<h3 id="the-day-center-system-is-a-survival-infrastructure">The day-center system is a survival infrastructure</h3>
+<p>A person without a bed still needs water, a place to sit, a working mailing address, showers, food, and a method of maintaining contact with intake staff. St. Anthony&#x27;s Hygiene Hub offers showers and laundry; Felton Bayview Drop-In Center provides lockers, mail, laundry, showers and meals in a long daily service window; GLIDE offers broad resource assistance. Services are not interchangeable: some require an intake, some accept anyone in need, some restrict age, and some offer only particular hours for each activity. <a href="#src-F08">[F08]</a><a href="#src-F09">[F09]</a><a href="#src-F10">[F10]</a></p>
+<h2 id="chapter-08-safe-parking-rvs-towing-and-vehicle-based-homelessness">CHAPTER 08 | Safe parking, RVs, towing, and vehicle-based homelessness</h2>
+<p>A vehicle is often both shelter and the means to keep employment and medical appointments. Losing it to towing can push a person from vehicular homelessness into street homelessness. Safe-parking sites may offer a designated location, bathrooms, case management, limited mechanical help, and sometimes daytime parking; conditions and eligible vehicle types differ. Alameda County&#x27;s Fairmont program advertises 24-hour safe parking with advance registration. Fremont has a church-partner program for passenger vehicles; Alameda&#x27;s Anchor Village offers nighttime parking; Oakland and Union City have other arrangements. Contra Costa&#x27;s Winter Nights program operates a safe-parking option in Antioch. <a href="#src-A06">[A06]</a><a href="#src-A05">[A05]</a><a href="#src-C05">[C05]</a></p>
+<h3 id="verify-before-moving-the-vehicle">Verify before moving the vehicle</h3>
+<p>Ask whether the program accepts RVs, oversize vehicles, passenger cars, vehicles with noncurrent registration, pets, couples, or families. Ask about proof of insurance, driver&#x27;s license, vehicle condition, curfew, prohibition on repairs, identification, registration date, and whether any daytime exit is mandatory. Do not give a confidential or rotating parking site to unrelated people or publish it online. A quoted capacity is not a live count. Avoid using unrelated commercial parking lots or a signed church lot without clear permission.</p>
+<h3 id="if-a-vehicle-may-be-towed">If a vehicle may be towed</h3>
+<p>Read the posted notice and ask the relevant parking or enforcement agency about the reason, deadline, hearing process, fee waivers or reductions, and personal-property retrieval. Record date, time, vehicle identifying details and notice number. Oakland adopted a new <strong>Encampment Abatement Policy in April 2026</strong>, distinct from its prior encampment policy, with inhabited vehicles subject to vehicle-code enforcement. Do not rely on prior policies, or on a general understanding of sidewalk encampments, to determine vehicle enforcement risk. Seek current legal help if necessary. <a href="#src-A10">[A10]</a></p>
+<h3 id="safe-parking-is-not-permanent-housing">Safe parking is not permanent housing</h3>
+<p>Use parking stability to complete the next assessment, preserve income, maintain hygiene and save for appropriate housing where feasible. Request a housing plan with realistic milestones: ID replacement, vehicle maintenance, benefits, medical follow-up, housing applications, deposits, and a schedule for updating the case. If the safe-parking program ends or moves, ask for a transition referral before the final night.</p>
+<h2 id="chapter-09-food-showers-laundry-clothing-toilets-and-storage">CHAPTER 09 | Food, showers, laundry, clothing, toilets and storage</h2>
+<h3 id="build-a-geographic-routine-not-an-impossible-daily-itinerary">Build a geographic routine, not an impossible daily itinerary</h3>
+<p>The most useful directory is one that tells you <strong>when and how</strong> a service is used. A clinic open during business hours may not have public showers; a laundry room may be reserved for enrolled clients; and an overnight drop-in may stop accepting new arrivals at midnight. Combine one food source, one hygiene source and one place to maintain phone/mail access within a reachable transit corridor. Ask whether bathrooms remain available during meal lines and whether there is a safe area for mobility aids, backpacks and pets.</p>
+<h3 id="alameda-examples">Alameda examples</h3>
+<p>The City of Alameda lists showers at Christ Church on Sundays and mobile WeHOPE shower/laundry at Anchor Village on Wednesdays, along with an Alameda Food Bank distribution point and rotating Dine &amp; Connect meals. Berkeley publishes a West Campus Pool shower program. In Oakland, CityTeam publishes daily meal and residential-service information; county Shelter Health visits selected partner sites. All schedules are subject to staff capacity and seasonal changes. Call ahead when travel requires more than one bus. <a href="#src-A05">[A05]</a><a href="#src-A08">[A08]</a><a href="#src-A13">[A13]</a><a href="#src-A15">[A15]</a></p>
+<h3 id="contra-costa-examples">Contra Costa examples</h3>
+<p>GRIP&#x27;s Richmond CARE Center and Trinity Center in Walnut Creek offer meals, showers, laundry and mail or case management. Food Bank of Contra Costa and Solano maintains a city-by-city lookup with partner pantry and soup-kitchen details. Not all public food distributions require proof of exact income, but special programs such as senior food services may ask for ID or an address; read the program-specific instructions. <a href="#src-C01">[C01]</a><a href="#src-C09">[C09]</a><a href="#src-C10">[C10]</a></p>
+<h3 id="san-francisco-examples">San Francisco examples</h3>
+<p>St. Anthony&#x27;s Hygiene Hub serves people in need with showers, laundry and personal items; signups can begin much earlier than the main operating hours. Felton&#x27;s Bayview Drop-In Center describes free laundry, lockers, mail and daily meals, and gives detailed cutoff times. Larkin Street offers youth shower/laundry access. GLIDE helps with clothing, blankets, ID vouchers and connections to services. The former LavaMae mobile shower nonprofit states it no longer provides direct services; its partner directory may still be useful, but should not be misrepresented as a LavaMae-operated truck schedule. <a href="#src-F08">[F08]</a><a href="#src-F09">[F09]</a><a href="#src-F10">[F10]</a><a href="#src-F11">[F11]</a><a href="#src-F15">[F15]</a></p>
+<h3 id="storage-theft-prevention-and-mail">Storage, theft prevention and mail</h3>
+<p>A locker in a day center may not be a long-term storage lease; ask about hours, permitted property, access after midnight, expiration rules, and disposal of unclaimed items. Keep medications, identification and legal papers in a separate small waterproof bag if safe. Ask about accepted mailing-address formats and whether package delivery is possible. A place that accepts letters may not accept identity documents, medication shipments or packages. Photograph contents and obtain receipts when any program holds belongings, if doing so is safe and allowed.</p>
+<h2 id="chapter-10-pets-service-animals-families-couples-and-accessibility">CHAPTER 10 | Pets, service animals, families, couples and accessibility</h2>
+<h3 id="pets-and-animals-should-be-asked-about-before-a-referral-is-made">Pets and animals should be asked about before a referral is made</h3>
+<p>Different sites may permit only service animals, may have limited pet capacity, or may allow companion animals in designated units. Do not advise anyone to abandon a pet to receive shelter. Instead, disclose the animal&#x27;s species and approximate size, ask about site-specific accommodation, veterinary care or foster arrangements, and request a placement that keeps the household safe. Trained service animals are governed by disability law, while emotional-support and companion animals may be treated differently in short-term shelters. A program&#x27;s individual rules and applicable law matter. <a href="#src-X02">[X02]</a><a href="#src-F19">[F19]</a></p>
+<h3 id="couples-and-family-preservation">Couples and family preservation</h3>
+<p>A family intake should include which children are legally in the household, where they currently sleep, school attendance, childcare, and safety concerns. Ask about rooming together, age restrictions for teenagers, and whether a partner can be accommodated. For someone who is pregnant or parenting without custody, ask which system applies instead of assuming the family pathway. Do not provide a child&#x27;s confidential information in unsecured referral posts.</p>
+<h3 id="accessibility-requests-are-not-a-request-for-special-favors">Accessibility requests are not a request for special favors</h3>
+<p>A person using a wheelchair, walker, service animal, oxygen equipment or mobility-related medical device may require a particular location, bathroom configuration, electrical access, transportation, lower bunk or modified curfew. Explain the functional need; an accommodation request can be made without sharing an entire medical history with every employee. Ask how it will be documented and who decides. If a request is denied, ask for written reasons, the ADA or disability grievance process, and another referral while the complaint is reviewed. <a href="#src-X02">[X02]</a></p>
+<h3 id="youth-older-adults-and-people-leaving-institutions">Youth, older adults and people leaving institutions</h3>
+<p>Young adults may have access to youth-specialized entry routes, and older adults may need care supports beyond ordinary congregate shelter. A person being discharged from a hospital, rehabilitation center, foster-care placement, or jail may need a specialized referral and bridge assistance before exit. Obtain a named receiving provider and appointment when possible. If a discharge route requires intensive support, ask for medical respite or case management rather than relying only on a public hotline.</p>
+<h2 id="chapter-11-permanent-supportive-housing-rapid-rehousing-and-affordable-applications">CHAPTER 11 | Permanent supportive housing, rapid rehousing and affordable applications</h2>
+<h3 id="permanent-supportive-housing-and-chronic-homelessness">Permanent supportive housing and chronic homelessness</h3>
+<p>PSH may prioritize people with disabilities and long histories of homelessness, but each funding stream and development has specific rules. It is designed to support stable tenancy, not a time-limited shelter stay. A home may be a unit in a building, scattered-site apartment, or subsidized placement managed by a partner. In Alameda and Contra Costa, CE manages many matches; San Francisco&#x27;s ONE/CE system is part of its referral process. A person can pursue other affordable-housing applications at the same time, depending on program rules. <a href="#src-A02">[A02]</a><a href="#src-C06">[C06]</a><a href="#src-F01">[F01]</a></p>
+<h3 id="rapid-rehousing-and-the-end-of-subsidies">Rapid rehousing and the end of subsidies</h3>
+<p>RRH generally helps households obtain housing quickly with time-limited rental aid and services. Ask how long the subsidy may last, how the tenant share changes, what income will be needed after assistance ends, what happens with an eviction notice, and whether there is ongoing help with utilities or landlord disputes. RRH is not risk-free: a plan that depends on income growth should account for benefits reductions, disability constraints and rent increases. Do not sign an unaffordable lease based solely on a projected raise.</p>
+<h3 id="affordable-housing-applications-beyond-ce">Affordable housing applications beyond CE</h3>
+<p>City-sponsored affordable housing lotteries, housing authority vouchers, nonprofit housing providers and regional portals may run independently from homelessness CE. They may require income documentation, credit/housing history, occupancy limits and regular contact. Ask for application fees, waitlist status, preferences and whether disability accommodations are available. Avoid anyone asking for a &#x27;guaranteed placement&#x27; fee or offering a voucher in exchange for gift cards. San Francisco&#x27;s DAHLIA portal and the regional Doorway housing portal are useful for available applications, not same-night shelter.</p>
+<h3 id="housing-is-the-start-of-stabilization-not-its-finish">Housing is the start of stabilization, not its finish</h3>
+<p>After move-in, prioritize a lease copy, renter&#x27;s insurance if feasible, utilities, safe storage, treatment/medical continuity, address change, benefit updates, emergency rent reserve and a way to request repairs. Ask housing caseworkers how to access tenancy-sustaining services before rent arrears or conflict develops. PSH services are generally intended to help preserve tenancy, and housing-first principles should not be confused with absence of expectations under a lease.</p>
+<h2 id="chapter-12-what-to-do-if-you-are-denied-shelter-or-assistance">CHAPTER 12 | What to do if you are denied shelter or assistance</h2>
+<h3 id="a-five-step-response-that-preserves-options">A five-step response that preserves options</h3>
+<p><strong>Step 1: Distinguish denial from delay.</strong> Is the program full, is your county/household outside its scope, is a referral missing, was a rule allegedly violated, or did an assessment not qualify you for a particular queue? Ask for the full name of the program, the date and the specific decision. <strong>Step 2: Request immediate alternatives.</strong> Ask for another site, another intake time, transportation, day services, safety planning, emergency medical care or different referral route. <strong>Step 3: Obtain the decision and policy.</strong> Request written reason, shelter rules, reasonable-accommodation procedure and grievance process. <strong>Step 4: Preserve proof and witnesses.</strong> Record dates, names, calls, letters, reference numbers and relevant medical or accessibility needs without recording others unlawfully. <strong>Step 5: Seek assistance with appeal, re-screening or transfer.</strong> A caseworker, legal advocate or peer navigator may help and may secure an interim safety plan.</p>
+<h3 id="alameda-county-an-actual-county-grievance-pathway">Alameda County: an actual county grievance pathway</h3>
+<p>Alameda&#x27;s CE system explicitly includes grievance procedures. Its published grievance policy says Access Points should explain their internal complaint process and the right to appeal through the county system, including alleged procedural failures or discrimination. The county&#x27;s 2025 CE policies address denials of shelter admission and require a shelter operator to notify the referring HRC promptly, allowing consideration for other resources. Verify current policy details with the Access Point; do not assume a 2021 policy is unchanged. <a href="#src-A02">[A02]</a><a href="#src-A22">[A22]</a></p>
+<h3 id="contra-costa-follow-the-provider-and-coc-process">Contra Costa: follow the provider and CoC process</h3>
+<p>Ask the CARE Center, CORE worker or shelter for the applicable complaint procedure and the county Continuum of Care contact if the matter concerns Coordinated Entry. Contra Costa publishes a nondiscrimination commitment for CE providers and recognizes reasonable accommodation. If you were sent to a CORE-only site without a CORE referral, ask staff to create or correct that referral rather than treating the unsuccessful arrival as a final eligibility decision. <a href="#src-C01">[C01]</a><a href="#src-C11">[C11]</a></p>
+<h3 id="san-francisco-shelter-grievance-is-not-the-same-as-housing-prioritization">San Francisco: shelter grievance is not the same as housing prioritization</h3>
+<p>San Francisco has a formal Shelter Grievance Policy for city-funded shelters and navigation centers, and a separate administrative process for other HSH issues. Request the shelter rules, the complaint timeline, hearing/appeal information, available client advocacy and whether a proposed denial of service is immediate or permanent. The city&#x27;s family shelter reform materials explain that a family can challenge an extension denial through the shelter program&#x27;s grievance route and, after exhausting provider options, may contact HSH. Disability-related grievances have additional pathways. If a person is unsafe tonight, the appeal cannot be the only safety strategy. <a href="#src-F18">[F18]</a><a href="#src-F25">[F25]</a></p>
+<h3 id="the-concise-request-for-reconsideration">The concise request for reconsideration</h3>
+<p>&quot;On [date] I requested [specific shelter/assessment/service]. I was told [exact words and reason]. I am sleeping [general situation] and have [documented safety/access need]. Please tell me in writing whether this was an eligibility decision, a lack-of-vacancy decision, or an admission restriction; the applicable policy; how to request accommodation or appeal; and the next available alternative today. Please correct any inaccurate information in my record and confirm a reachable follow-up contact.&quot;</p>
+<h2 id="chapter-13-violence-exploitation-and-confidential-shelter">CHAPTER 13 | Violence, exploitation, and confidential shelter</h2>
+<p>Not every person can safely enter a congregate shelter or return to an address proposed during housing problem solving. Survivors of intimate-partner violence, sexual assault, stalking or trafficking may need confidential location handling, an advocate, secure communications and an individualized safety plan. The National Domestic Violence Hotline (800-799-7233) and local programs such as Building Futures (Alameda) or STAND! (Contra Costa) provide routes into specialized support. Confidential shelter addresses must not be copied into public directories. <a href="#src-A05">[A05]</a><a href="#src-C01">[C01]</a><a href="#src-X07">[X07]</a></p>
+<p>If a person is being followed or monitored, do not assume a phone or cloud account is private. Ask a specialist about a safe device, a secure contact method, whether the abusive person controls benefits or documents, and how to handle children and pets. Housing workers should not automatically contact an alleged abuser or family member in the name of reunification or &#x27;problem solving&#x27;. A documented safety objection should be taken seriously without demanding public disclosure of traumatic details.</p>
+<div class="callout">For youth, unaccompanied minors and survivors of exploitation, use the specialist referral route rather than treating them as adult drop-in cases. For suspected trafficking or coercion, prioritize immediate safety, medical needs and confidential expert assistance. Avoid publicly posting identifying photographs, camp locations or any program&#x27;s protected address. In an immediate emergency, call 911.</div>
+<h2 id="chapter-14-healthcare-while-unhoused-medications-treatment-and-respite">CHAPTER 14 | Healthcare while unhoused: medications, treatment and respite</h2>
+<p>Homelessness can interrupt refrigeration, prescriptions, wound care, surgery recovery, diabetes management, sleep and access to medical equipment. A hospital discharge does not automatically include safe transportation, shelter, or medical respite. If someone is too ill for an ordinary shelter, ask the discharge team to evaluate recuperative care placement. Contra Costa&#x27;s Philip Dorn Medical Respite Center explicitly accepts referrals from hospitals only; Alameda provides Shelter Health and geographically zoned Street Health teams; San Francisco DPH provides care within shelters and navigation centers. <a href="#src-C07">[C07]</a><a href="#src-A14">[A14]</a><a href="#src-A15">[A15]</a><a href="#src-F13">[F13]</a></p>
+<p>Ask how to obtain Medi-Cal enrollment or reinstatement, emergency prescriptions, low-cost pharmacy refills, mental-health care and treatment for substance use disorders. Tell providers about allergies, important medications, a need for refrigeration, wound or infection symptoms, and mobility challenges. Do not leave controlled medication or irreplaceable prescriptions in unattended property storage; request secure storage procedures. Ask about CalAIM housing transition services when appropriate, but do not assume every Medi-Cal member qualifies for every housing subsidy.</p>
+<h3 id="red-flag-symptoms">Red-flag symptoms</h3>
+<p>Seek urgent medical evaluation for shortness of breath, chest pain, fever with major infection signs, severe dehydration, confusion, uncontrolled blood sugar symptoms, inability to walk, or spreading painful skin lesions. A person with a recent surgery, IV antibiotics, oxygen equipment, or severe disability may not be medically suited to an ordinary congregate bed. Ask clinicians to document the functional needs and the medically appropriate level of care without broadcasting a full diagnosis to unrelated staff.</p>
+<h2 id="chapter-15-employment-benefits-identification-education-and-income">CHAPTER 15 | Employment, benefits, identification, education and income</h2>
+<p>Housing stability depends partly on reliable income and documentation. People experiencing homelessness may qualify for food benefits, Medi-Cal, General Assistance, CalWORKs for eligible families, disability benefits, veterans assistance, childcare subsidies and employment services. Many benefits programs have separate filing requirements and appeal deadlines. Ask for help filing applications electronically or by phone and for a receipt or case number. <strong>A referral from a shelter does not substitute for submitting the benefit application.</strong> <a href="#src-X05">[X05]</a></p>
+<p>Keep a log of all benefit notices, recertification dates, scheduled interviews and missed-mail concerns. Ask a day center or benefits office whether mail service is available, and update the county when a phone or address changes. A case manager may help replace identity records; a public library may offer printing and computer access. For a person working during shelter hours, request accommodations for shifts or employer documentation where appropriate. The inability to attend daytime appointments should not automatically be treated as unwillingness to participate.</p>
+<p>Families with school-aged children should contact a school district&#x27;s homeless education liaison about enrollment, transportation and the federal McKinney-Vento framework. Housing instability includes situations beyond visible street sleeping for some education protections. A student should not lose access to school merely because housing is temporary or conventional proof of residence is unavailable. Contact the school district for fact-specific eligibility and transport details. <a href="#src-X08">[X08]</a></p>
+<p>Veterans should seek both county CE and veteran-specific services. Operation Dignity in Alameda County says eligible veterans can call 510-287-8465 and may need VA eligibility verification; for an emergency bed it directs people to the VA Oakland Homeless Triage Line. The national VA homeless call center can provide another route if the local line is not reachable. Ask about discharge documentation, VA benefits, healthcare and HUD-VASH when relevant. <a href="#src-A11">[A11]</a><a href="#src-X06">[X06]</a></p>
+<h2 id="chapter-16-how-to-use-this-directory-without-wasting-your-last-bus-fare">CHAPTER 16 | How to use this directory without wasting your last bus fare</h2>
+<p>Every record in the county directories includes service type, population, published contact, location or geographic area, access method, core services, limitations and a primary source code. <strong>A street address can be an office, a day-center entrance, an assessment point or a private residential site; the access field is more important than the address.</strong> Call when a site is referral-only, changing, seasonal, or otherwise uncertain.</p>
+<p>Some entries intentionally have no public location. Domestic-violence programs often protect addresses for safety. Rotating parking and family-shelter sites may assign locations only to participants. Other listings are not individual buildings at all: a county street-health program or PSH matching queue is a service pathway. Publishing false coordinates for such programs would actively harm people. Directory entries do not indicate whether the current waitlist is open or a bed exists tonight.</p>
+<p>An online edition can later incorporate live verification logs. A <strong>web-source review date</strong> is not the same as a <strong>telephone confirmation date</strong>; Bay Evidence should display both separately. When the county and provider disagree about an address, both are included and marked. A directory correction should identify its source and date, preserve the historical record, and update the human-readable PDF and machine-readable data together.</p>
+<h2 id="chapter-17-the-first-7-30-and-90-days-a-realistic-housing-plan">CHAPTER 17 | The first 7, 30 and 90 days: a realistic housing plan</h2>
+<p><strong>Day one:</strong> Reach the correct county entry point and secure a safety plan. Seek hygiene, meals, medication and a way to receive callbacks. <strong>Days two-seven:</strong> Confirm the case is in the correct queue, apply for benefits and replacement ID, seek legal help for urgent deadlines, attend assessments, check a shelter&#x27;s rules before accepting transport, and identify a safe communications channel. If an assessment is pending, ask the provider what is needed to complete it.</p>
+<p><strong>Days eight-thirty:</strong> Follow up according to the provider&#x27;s schedule; ask whether PSH, RRH, prevention funding, medical respite, a veteran route, or income-qualified housing application is a genuine option. Keep copies of documents and referrals. If the first program is a poor fit, request a case conference or warm transfer rather than simply disappearing. Preserve healthcare, employment and school continuity.</p>
+<p><strong>Days thirty-one-ninety:</strong> Track progress in meaningful terms: completed ID, benefits, case contacts, health visits, stable safe nights, submitted applications, verified income, housing leads, moves from temporary to longer-term placements, and complaint resolution. A long wait does not necessarily mean the individual has failed. Ask the agency what it is responsible for next and what actions the person can realistically control. A real plan includes the possibility that no permanent unit becomes available during this period.</p>
+<h3 id="case-management-works-best-when-the-handoff-is-documented">Case management works best when the handoff is documented</h3>
+<p>Write each action as a triplet: <strong>task</strong>, <strong>responsible person</strong>, <strong>due date</strong>. &quot;Obtain ID&quot; is inadequate; &quot;Navigator sends DMV voucher request Tuesday; client brings available documents Thursday; navigator calls to confirm result Friday&quot; is a workable plan. Record any inability to comply due to transport, disability, childcare or safety. Revisit dates when circumstances change.</p>
+<h2 id="chapter-18-how-bay-evidence-should-maintain-the-directory">CHAPTER 18 | How Bay Evidence should maintain the directory</h2>
+<h3 id="minimum-verification-standard">Minimum verification standard</h3>
+<p>For every publicly distributed record, preserve: a canonical provider name; a link to the primary agency page; phone; address if safe to publish; type of service; whether walk-in, phone self-referral, coordinated entry, CORE, hospital, or confidential; intended population; time limitations; last published source review; last successful telephone verification; and a notes field for conflicts. Source URLs alone do not constitute a verified current opening. A live staff conversation should distinguish available appointments from overnight beds.</p>
+<h3 id="reverification-intervals">Reverification intervals</h3>
+<p>For emergency shelter, safe parking, warming sites and outreach: review at least weekly when possible during active publishing and immediately after a major program transition. For showers, meal times and day centers: verify monthly or sooner during holidays and weather emergencies. For legal policy, housing applications and program rules: review quarterly and after major regulatory changes. These are proposed editorial operating standards, <strong>not claims that Bay Evidence has already implemented them</strong>.</p>
+<h3 id="a-public-correction-workflow">A public correction workflow</h3>
+<p>Offer a low-friction way to report a wrong number or closed site without disclosing personal health or housing history. Ask reporters for the name, date, agency and what they directly observed. Mark unverified reports as such, contact the provider, log the response, update source date and both PDF/CSV, and explain what changed. Do not publish allegations about individual employees without an editorial review and verification process. Give readers a fallback route (211/311) where a specific listing has become uncertain.</p>
+<h3 id="privacy-by-design">Privacy by design</h3>
+<p>Do not publish hidden domestic-violence shelter addresses, private outreach-worker numbers, the exact location of vulnerable people, confidential patient lists or real-time positions of individuals. Do not require an account, email or geolocation consent to download a public survival manual. If an interactive directory later collects personal information, minimize and protect that data and provide clear deletion and retention procedures. A resource library can be public without becoming another system of surveillance.</p>
+<h2 id="service-directory-how-to-interpret-these-95-records">SERVICE DIRECTORY | How to interpret these 95 records</h2>
+<p>This directory has <strong>95 service and access records</strong>: <strong>40 Alameda County</strong>, <strong>23 Contra Costa County</strong>, and <strong>32 San Francisco County</strong>. Records are an editorial inventory of organizations, programs, access channels, and some specialized pathways. They are <strong>not 88 open shelters</strong>. A 211 line, housing assessment office, daytime shower, and permanent supportive housing pathway are categorically different. Source notes at the end identify the government or provider page supporting each listing.</p>
+<p><strong>Critical: No live vacancy, walk-in access, active hours, eligibility decision, or phone response is confirmed here.</strong> These records were researched against web-published information, not independently telephone-audited. A published address may be an office, a formerly used site, a confidential location, a service corridor, or a referral-only address. For conflicting or old information, begin at the county&#x27;s own entry line and verify before departing. In San Francisco, several 2024 youth and daytime-service listings require a fresh provider check. In Alameda County, a July 2026 restructuring creates discrepancies between county and provider addresses. A directory record is not a reservation or an offer of a bed. <a href="#src-A01">[A01]</a><a href="#src-A02">[A02]</a><a href="#src-F03">[F03]</a><a href="#src-F21">[F21]</a></p>
+<div class="callout"><strong>Priority status:</strong> an access line is a first contact, not proof of bed availability; the &#x27;how to access&#x27; field is drawn from public listings and should be confirmed with staff. Call 911 for medical emergencies and immediate danger rather than attempting to reach a shelter through an outdated contact. For disability, language, caregiver, or animal accommodation, ask for individualized review before any travel, and record the response. Service providers often change hours during emergencies and holidays.</div>
+<h2 id="directory-alameda-county-40-records">DIRECTORY | ALAMEDA COUNTY (40 records)</h2>
+<div class="dir-card"><h4>01. Alameda County 211 / Bay Area Helpline</h4>
+<div><span class="badge">Category</span> First contact · Countywide</div>
+<div><span class="badge">Population</span> Anyone needing housing and service navigation</div>
+<div><span class="badge">Contact</span> 211; text ZIP to 898211</div>
+<div><span class="badge">Location</span> Phone / online</div>
+<div><span class="badge">Access</span> Call for local shelter, HRC, food, safety and benefit referrals</div>
+<div><span class="badge">Services</span> Referrals, emergency housing information, crisis connections</div>
+<div><span class="badge">Restrictions</span> Information/referrals are not guarantees of placement</div>
+<div><span class="badge">Sources</span> <a href="#src-A03">[A03]</a> <a href="#src-A19">[A19]</a></div>
+</div>
+<div class="dir-card"><h4>02. BACS Towne House HRC</h4>
+<div><span class="badge">Category</span> Coordinated entry · Oakland</div>
+<div><span class="badge">Population</span> Adults and households needing HRC assessment</div>
+<div><span class="badge">Contact</span> 510-658-9480</div>
+<div><span class="badge">Location</span> 629 Oakland Ave, Oakland</div>
+<div><span class="badge">Access</span> Visit during provider service hours; Saturday drop-in listed</div>
+<div><span class="badge">Services</span> Housing problem solving, benefits and coordinated entry</div>
+<div><span class="badge">Restrictions</span> Check HRC service window; address is also a wellness center</div>
+<div><span class="badge">Sources</span> <a href="#src-A04">[A04]</a></div>
+</div>
+<div class="dir-card"><h4>03. BACS North County HRC</h4>
+<div><span class="badge">Category</span> Coordinated entry · Berkeley</div>
+<div><span class="badge">Population</span> Berkeley and northern county residents</div>
+<div><span class="badge">Contact</span> 510-495-0131</div>
+<div><span class="badge">Location</span> 2809 Telegraph Ave, Suite 202, Berkeley</div>
+<div><span class="badge">Access</span> Walk in; appointment not required per Berkeley City</div>
+<div><span class="badge">Services</span> Assessment, navigation, benefit help, housing referrals</div>
+<div><span class="badge">Restrictions</span> Prioritization not equivalent to receiving a subsidy</div>
+<div><span class="badge">Sources</span> <a href="#src-A04">[A04]</a> <a href="#src-A07">[A07]</a></div>
+</div>
+<div class="dir-card"><h4>04. BACS West Oakland HRC</h4>
+<div><span class="badge">Category</span> Coordinated entry · West Oakland</div>
+<div><span class="badge">Population</span> People needing West Oakland regional assessment</div>
+<div><span class="badge">Contact</span> 510-567-4149</div>
+<div><span class="badge">Location</span> County HRC transition page lists <strong>920 Peralta St, Oakland</strong>; some provider materials still show 912 Peralta St — call before travel</div>
+<div><span class="badge">Access</span> Phone for current entrance before travel</div>
+<div><span class="badge">Services</span> Housing navigation, problem solving and CES access</div>
+<div><span class="badge">Restrictions</span> Address discrepancy between county and provider pages; verify with staff</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A01">[A01]</a> <a href="#src-A04">[A04]</a></div>
+</div>
+<div class="dir-card"><h4>05. BACS East Oakland HRC</h4>
+<div><span class="badge">Category</span> Coordinated entry · East Oakland</div>
+<div><span class="badge">Population</span> East Oakland households</div>
+<div><span class="badge">Contact</span> 510-903-8177</div>
+<div><span class="badge">Location</span> County HRC page lists <strong>9629 Holly St, Oakland</strong>; provider materials may still show 9628 International Blvd — call before travel</div>
+<div><span class="badge">Access</span> Call first to resolve address</div>
+<div><span class="badge">Services</span> Housing navigation, basic referrals, coordinated entry</div>
+<div><span class="badge">Restrictions</span> Explicit provider/county address discrepancy requires live confirmation</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A01">[A01]</a> <a href="#src-A04">[A04]</a></div>
+</div>
+<div class="dir-card"><h4>06. BACS East County HRC</h4>
+<div><span class="badge">Category</span> Coordinated entry · Livermore</div>
+<div><span class="badge">Population</span> East County households</div>
+<div><span class="badge">Contact</span> 510-250-2022</div>
+<div><span class="badge">Location</span> 3311 Pacific Ave, Livermore</div>
+<div><span class="badge">Access</span> Visit/call for HRC hours</div>
+<div><span class="badge">Services</span> Housing assessment and navigation</div>
+<div><span class="badge">Restrictions</span> Check site hours before traveling from distant communities</div>
+<div><span class="badge">Sources</span> <a href="#src-A04">[A04]</a></div>
+</div>
+<div class="dir-card"><h4>07. BACS Fremont Homeless Wellness Center</h4>
+<div><span class="badge">Category</span> Coordinated entry / day center · Fremont</div>
+<div><span class="badge">Population</span> South Alameda households</div>
+<div><span class="badge">Contact</span> 510-657-7425</div>
+<div><span class="badge">Location</span> 40963 Grimmer Blvd, Fremont</div>
+<div><span class="badge">Access</span> Visit or phone</div>
+<div><span class="badge">Services</span> Coordinated entry, peer support, classes and resource connection</div>
+<div><span class="badge">Restrictions</span> Confirm HRC intake availability versus wellness hours</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A04">[A04]</a></div>
+</div>
+<div class="dir-card"><h4>08. Abode/La Familia HRC access point</h4>
+<div><span class="badge">Category</span> Coordinated entry · Hayward</div>
+<div><span class="badge">Population</span> Mid County households</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> 22366 Fuller Ave, Hayward</div>
+<div><span class="badge">Access</span> Confirm drop-in through county 211</div>
+<div><span class="badge">Services</span> CES entry point after August 2026 transfer</div>
+<div><span class="badge">Restrictions</span> Older Hedco listing is no longer HRC per county notice</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A01">[A01]</a></div>
+</div>
+<div class="dir-card"><h4>09. Alameda HRC: main library / Anchor Village</h4>
+<div><span class="badge">Category</span> Coordinated entry · Alameda</div>
+<div><span class="badge">Population</span> Alameda residents without stable housing</div>
+<div><span class="badge">Contact</span> 510-747-6886</div>
+<div><span class="badge">Location</span> 1550 Oak St Monday; 431 Stardust Pl Wednesday</div>
+<div><span class="badge">Access</span> Mon 10am-1pm library; Wed 10am-1pm Anchor Village per city</div>
+<div><span class="badge">Services</span> HRC intake, housing problem solving, referrals</div>
+<div><span class="badge">Restrictions</span> Drop-in windows differ from Anchor Village shelter hours</div>
+<div><span class="badge">Sources</span> <a href="#src-A05">[A05]</a></div>
+</div>
+<div class="dir-card"><h4>10. Covenant House TAY HRC</h4>
+<div><span class="badge">Category</span> Youth coordinated entry · Oakland</div>
+<div><span class="badge">Population</span> Young people, generally ages 18-24</div>
+<div><span class="badge">Contact</span> 510-379-1010</div>
+<div><span class="badge">Location</span> 200 Harrison St, Oakland</div>
+<div><span class="badge">Access</span> Mon-Thu 12:30-4pm drop-in listed</div>
+<div><span class="badge">Services</span> TAY housing navigation and wellness</div>
+<div><span class="badge">Restrictions</span> Ask about age eligibility and TAY assessment</div>
+<div><span class="badge">Sources</span> <a href="#src-A01">[A01]</a></div>
+</div>
+<div class="dir-card"><h4>11. St. Vincent de Paul Oakland community center</h4>
+<div><span class="badge">Category</span> Shelter / day help · Oakland</div>
+<div><span class="badge">Population</span> Adults needing night shelter information and essentials</div>
+<div><span class="badge">Contact</span> 510-638-7600</div>
+<div><span class="badge">Location</span> 2272 San Pablo Ave, Oakland</div>
+<div><span class="badge">Access</span> Call shelter contact and verify center hours</div>
+<div><span class="badge">Services</span> Meal/hygiene and emergency shelter connection</div>
+<div><span class="badge">Restrictions</span> Bed intake may differ from day-center services</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A09">[A09]</a></div>
+</div>
+<div class="dir-card"><h4>12. East Oakland Community Project Crossroads</h4>
+<div><span class="badge">Category</span> Shelter / transitional · East Oakland</div>
+<div><span class="badge">Population</span> Individuals and families in housing crisis</div>
+<div><span class="badge">Contact</span> 510-532-3211</div>
+<div><span class="badge">Location</span> 7515 International Blvd, Oakland</div>
+<div><span class="badge">Access</span> Contact EOCP / CES for placement</div>
+<div><span class="badge">Services</span> Emergency and transitional housing plus case management</div>
+<div><span class="badge">Restrictions</span> County says this location ceased serving as an HRC in 2026; shelter services separate</div>
+<div><span class="badge">Sources</span> <a href="#src-A01">[A01]</a> <a href="#src-A18">[A18]</a></div>
+</div>
+<div class="dir-card"><h4>13. CityTeam Oakland</h4>
+<div><span class="badge">Category</span> Meals / residential · Oakland</div>
+<div><span class="badge">Population</span> Adults and families needing meals or residential recovery supports</div>
+<div><span class="badge">Contact</span> 510-452-3758</div>
+<div><span class="badge">Location</span> Oakland program locations; ask current distribution site</div>
+<div><span class="badge">Access</span> Phone for services, daily meals and residential intake</div>
+<div><span class="badge">Services</span> Food, vocational and residential programs</div>
+<div><span class="badge">Restrictions</span> Residential programs have their own eligibility and may be faith-oriented</div>
+<div><span class="badge">Sources</span> <a href="#src-A13">[A13]</a></div>
+</div>
+<div class="dir-card"><h4>14. Operation Dignity veteran housing</h4>
+<div><span class="badge">Category</span> Veterans / transitional · Oakland / Alameda</div>
+<div><span class="badge">Population</span> Veterans and eligible dependents</div>
+<div><span class="badge">Contact</span> 510-287-8465; VA Oakland Homeless Triage 510-453-8478</div>
+<div><span class="badge">Location</span> 318 Harrison St, Ste 302, Oakland (office)</div>
+<div><span class="badge">Access</span> Phone/VA referral; paperwork may be needed</div>
+<div><span class="badge">Services</span> Veteran emergency shelter, transitional housing and PSH navigation</div>
+<div><span class="badge">Restrictions</span> Nonveteran capacity very limited; office not same as shelter</div>
+<div><span class="badge">Sources</span> <a href="#src-A11">[A11]</a> <a href="#src-A12">[A12]</a></div>
+</div>
+<div class="dir-card"><h4>15. Anchor Village</h4>
+<div><span class="badge">Category</span> Day center / overnight · Alameda</div>
+<div><span class="badge">Population</span> Unhoused people in Alameda</div>
+<div><span class="badge">Contact</span> 510-747-6886</div>
+<div><span class="badge">Location</span> 431 Stardust Pl, Alameda</div>
+<div><span class="badge">Access</span> Day program 7am-7pm; overnight via city/APD/211 referrals</div>
+<div><span class="badge">Services</span> Indoor day space, services and 17-person overnight site</div>
+<div><span class="badge">Restrictions</span> Overnight shelter not a guaranteed walk-in</div>
+<div><span class="badge">Sources</span> <a href="#src-A05">[A05]</a></div>
+</div>
+<div class="dir-card"><h4>16. Anchor Village Safe Parking</h4>
+<div><span class="badge">Category</span> Safe parking · Alameda</div>
+<div><span class="badge">Population</span> People sleeping in cars or vans</div>
+<div><span class="badge">Contact</span> 510-747-6886</div>
+<div><span class="badge">Location</span> 431 Stardust Pl parking lot, Alameda</div>
+<div><span class="badge">Access</span> 7pm-7am daily; request entry through city outreach</div>
+<div><span class="badge">Services</span> Bathroom/washing facilities and housing navigation</div>
+<div><span class="badge">Restrictions</span> Confirm vehicle criteria, capacity and registration before arriving</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A05">[A05]</a></div>
+</div>
+<div class="dir-card"><h4>17. Alameda County Fairmont Safe Parking</h4>
+<div><span class="badge">Category</span> Safe parking · San Leandro</div>
+<div><span class="badge">Population</span> Eligible residents living in vehicles</div>
+<div><span class="badge">Contact</span> 973-315-6000</div>
+<div><span class="badge">Location</span> Fairmont Campus, San Leandro</div>
+<div><span class="badge">Access</span> Register by phone or alcosafeparking.com</div>
+<div><span class="badge">Services</span> 24-hour vehicle parking plus housing support</div>
+<div><span class="badge">Restrictions</span> Registration required; call to confirm current vehicle restrictions</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A06">[A06]</a></div>
+</div>
+<div class="dir-card"><h4>18. Fremont church-partner Safe Parking</h4>
+<div><span class="badge">Category</span> Safe parking · Fremont</div>
+<div><span class="badge">Population</span> People in passenger cars</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> Multiple participating Fremont church sites</div>
+<div><span class="badge">Access</span> Access through city/county service partners</div>
+<div><span class="badge">Services</span> Night parking through faith/community partners</div>
+<div><span class="badge">Restrictions</span> Capacity is limited; addresses not published as open walk-in lots</div>
+<div><span class="badge">Sources</span> <a href="#src-A06">[A06]</a></div>
+</div>
+<div class="dir-card"><h4>19. Interfaith Council Safe Car Park</h4>
+<div><span class="badge">Category</span> Safe parking · West Oakland</div>
+<div><span class="badge">Population</span> People living in cars, including families</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> Oakland; contact for current authorized lot</div>
+<div><span class="badge">Access</span> Referral or organizer contact</div>
+<div><span class="badge">Services</span> Overnight parking, minor car repairs, DMV assistance, showers</div>
+<div><span class="badge">Restrictions</span> Do not assume any church lot permits overnight parking</div>
+<div><span class="badge">Sources</span> <a href="#src-A06">[A06]</a></div>
+</div>
+<div class="dir-card"><h4>20. CAREavan Safe Parking</h4>
+<div><span class="badge">Category</span> Safe parking · Union City</div>
+<div><span class="badge">Population</span> Households living in vehicles</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> Union City; confidential/rotating approved sites</div>
+<div><span class="badge">Access</span> Contact city/community partners via 211</div>
+<div><span class="badge">Services</span> Overnight rest and referrals</div>
+<div><span class="badge">Restrictions</span> Site location, vehicle types and space require confirmation</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A06">[A06]</a></div>
+</div>
+<div class="dir-card"><h4>21. Hayward Navigation Center</h4>
+<div><span class="badge">Category</span> Navigation / interim · Hayward</div>
+<div><span class="badge">Population</span> Adults needing interim housing referral</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> Hayward; program intake not a public walk-up address</div>
+<div><span class="badge">Access</span> Through Coordinated Entry assessment</div>
+<div><span class="badge">Services</span> Temporary housing, wellness and housing navigation</div>
+<div><span class="badge">Restrictions</span> Referral-only; not the same as 24-hour public drop-in</div>
+<div><span class="badge">Sources</span> <a href="#src-A04">[A04]</a></div>
+</div>
+<div class="dir-card"><h4>22. Fremont Navigation Center</h4>
+<div><span class="badge">Category</span> Navigation / interim · Fremont</div>
+<div><span class="badge">Population</span> Adults with coordinated entry referral</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> Downtown Fremont; request referral via HRC</div>
+<div><span class="badge">Access</span> CES referral</div>
+<div><span class="badge">Services</span> Interim housing and transition assistance</div>
+<div><span class="badge">Restrictions</span> No direct walk-in bed promise</div>
+<div><span class="badge">Sources</span> <a href="#src-A04">[A04]</a></div>
+</div>
+<div class="dir-card"><h4>23. Dignity Village</h4>
+<div><span class="badge">Category</span> Interim supportive · Alameda</div>
+<div><span class="badge">Population</span> Individuals matched to City of Alameda interim program</div>
+<div><span class="badge">Contact</span> 510-747-6886</div>
+<div><span class="badge">Location</span> Alameda; ask city about referrals</div>
+<div><span class="badge">Access</span> City/county coordinated process</div>
+<div><span class="badge">Services</span> 24-hour staff and case management</div>
+<div><span class="badge">Restrictions</span> Not a publicly available day-to-day bed directory</div>
+<div><span class="badge">Sources</span> <a href="#src-A05">[A05]</a></div>
+</div>
+<div class="dir-card"><h4>24. Operation Dignity Dignity Commons / Dignity Village</h4>
+<div><span class="badge">Category</span> Transitional / supportive · Oakland</div>
+<div><span class="badge">Population</span> Veterans, including some parents with children</div>
+<div><span class="badge">Contact</span> 510-287-8465</div>
+<div><span class="badge">Location</span> Alameda; housing sites separate from office</div>
+<div><span class="badge">Access</span> Veteran eligibility review and intake</div>
+<div><span class="badge">Services</span> Transitional and permanent housing</div>
+<div><span class="badge">Restrictions</span> Unit count and eligibility do not indicate vacancy</div>
+<div><span class="badge">Sources</span> <a href="#src-A12">[A12]</a></div>
+</div>
+<div class="dir-card"><h4>25. Operation Dignity Ashby House</h4>
+<div><span class="badge">Category</span> Veteran transitional · Berkeley</div>
+<div><span class="badge">Population</span> Eligible LGBTQ+ veterans</div>
+<div><span class="badge">Contact</span> 510-287-8465</div>
+<div><span class="badge">Location</span> Berkeley; call for location/intake</div>
+<div><span class="badge">Access</span> Veteran program referral</div>
+<div><span class="badge">Services</span> Transitional housing with supports</div>
+<div><span class="badge">Restrictions</span> Do not publish confidential housing site details if not official</div>
+<div><span class="badge">Sources</span> <a href="#src-A12">[A12]</a></div>
+</div>
+<div class="dir-card"><h4>26. Berkeley Shelter Plus Care</h4>
+<div><span class="badge">Category</span> Permanent supportive · Berkeley</div>
+<div><span class="badge">Population</span> Chronically homeless people with qualifying disability</div>
+<div><span class="badge">Contact</span> 510-981-5363</div>
+<div><span class="badge">Location</span> Berkeley city program; housing varies</div>
+<div><span class="badge">Access</span> Call 211 and complete CES intake</div>
+<div><span class="badge">Services</span> Rental subsidy + supportive services</div>
+<div><span class="badge">Restrictions</span> Strict program criteria; no direct vacant-unit application</div>
+<div><span class="badge">Sources</span> <a href="#src-A20">[A20]</a></div>
+</div>
+<div class="dir-card"><h4>27. Housing Community Supports / Home Together</h4>
+<div><span class="badge">Category</span> Housing navigation / deposits · Countywide</div>
+<div><span class="badge">Population</span> Eligible Medi-Cal members / unhoused households</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> Provider network; no single public intake counter</div>
+<div><span class="badge">Access</span> Ask provider/managed-care plan for authorized referral</div>
+<div><span class="badge">Services</span> Transition navigation, deposits, tenancy sustainment</div>
+<div><span class="badge">Restrictions</span> Home Together applications are provider-submitted</div>
+<div><span class="badge">Sources</span> <a href="#src-A17">[A17]</a></div>
+</div>
+<div class="dir-card"><h4>28. Alameda Food Bank</h4>
+<div><span class="badge">Category</span> Food / groceries · Alameda</div>
+<div><span class="badge">Population</span> Community members needing food</div>
+<div><span class="badge">Contact</span> 510-523-5850</div>
+<div><span class="badge">Location</span> 677 W Ranger Ave, Alameda</div>
+<div><span class="badge">Access</span> Monday, Friday 10am-4pm; Wednesday 10am-7pm per city</div>
+<div><span class="badge">Services</span> Groceries and mobile pantry referrals</div>
+<div><span class="badge">Restrictions</span> Distribution schedule can change; confirm holiday hours</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A05">[A05]</a></div>
+</div>
+<div class="dir-card"><h4>29. Alameda Dine &amp; Connect</h4>
+<div><span class="badge">Category</span> Meals / outreach · Alameda</div>
+<div><span class="badge">Population</span> Unhoused guests</div>
+<div><span class="badge">Contact</span> 510-747-6886</div>
+<div><span class="badge">Location</span> Rotating Alameda churches; city web page lists locations</div>
+<div><span class="badge">Access</span> Monday 4-5pm monthly rotating sites</div>
+<div><span class="badge">Services</span> Meal and on-site housing service linkage</div>
+<div><span class="badge">Restrictions</span> Confirm week&#x27;s host; fourth/fifth Mondays vary</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A05">[A05]</a></div>
+</div>
+<div class="dir-card"><h4>30. Christ Church shower and laundry</h4>
+<div><span class="badge">Category</span> Hygiene / meals · Alameda</div>
+<div><span class="badge">Population</span> People needing showers and clothing</div>
+<div><span class="badge">Contact</span> 510-522-4663</div>
+<div><span class="badge">Location</span> 1700 Santa Clara Ave, Alameda</div>
+<div><span class="badge">Access</span> Sunday 1:30-4:30pm per city; parking-lot entrance</div>
+<div><span class="badge">Services</span> Showers, laundry, food and clothing</div>
+<div><span class="badge">Restrictions</span> Confirm before travel; church schedule may change</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A05">[A05]</a></div>
+</div>
+<div class="dir-card"><h4>31. Dignity on Wheels at Anchor Village</h4>
+<div><span class="badge">Category</span> Mobile hygiene · Alameda</div>
+<div><span class="badge">Population</span> Unhoused residents</div>
+<div><span class="badge">Contact</span> 510-747-6886</div>
+<div><span class="badge">Location</span> Stardust Pl / Rainbow Ct near 431 Stardust, Alameda</div>
+<div><span class="badge">Access</span> Wednesday 9:30am-12:30pm per city</div>
+<div><span class="badge">Services</span> Mobile showers and laundry</div>
+<div><span class="badge">Restrictions</span> Schedule is location-specific, may be paused</div>
+<div><span class="badge">Sources</span> <a href="#src-A05">[A05]</a> <a href="#src-A16">[A16]</a></div>
+</div>
+<div class="dir-card"><h4>32. West Campus Pool shower service</h4>
+<div><span class="badge">Category</span> Hygiene · Berkeley</div>
+<div><span class="badge">Population</span> People in need of showers</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> Berkeley West Campus Pool (confirm access entrance)</div>
+<div><span class="badge">Access</span> Daily 7:15-8:15pm according to city</div>
+<div><span class="badge">Services</span> Shower access</div>
+<div><span class="badge">Restrictions</span> Verify hours and any temporary closure</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A08">[A08]</a></div>
+</div>
+<div class="dir-card"><h4>33. County Street Health teams</h4>
+<div><span class="badge">Category</span> Street outreach / healthcare · Oakland / Berkeley</div>
+<div><span class="badge">Population</span> Unsheltered people needing clinical care</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> Mobile teams by geographic zone</div>
+<div><span class="badge">Access</span> Ask 211/local team for outreach connection</div>
+<div><span class="badge">Services</span> Wound care, health screening, mobile primary-care links</div>
+<div><span class="badge">Restrictions</span> Not emergency response; teams cover designated zones</div>
+<div><span class="badge">Sources</span> <a href="#src-A14">[A14]</a></div>
+</div>
+<div class="dir-card"><h4>34. Alameda County Shelter Health</h4>
+<div><span class="badge">Category</span> Healthcare outreach · Countywide</div>
+<div><span class="badge">Population</span> People staying in shelters/recuperative care</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> Multiple shelter and day program stops</div>
+<div><span class="badge">Access</span> No-appointment care at scheduled sites</div>
+<div><span class="badge">Services</span> Free clinical visits, basic healthcare and linkages</div>
+<div><span class="badge">Restrictions</span> Schedule changes; confirm site and session</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A15">[A15]</a></div>
+</div>
+<div class="dir-card"><h4>35. Building Futures with Women and Children</h4>
+<div><span class="badge">Category</span> Confidential shelter / safety support · Hayward / countywide</div>
+<div><span class="badge">Population</span> Women and children in crisis; confirm exact eligibility</div>
+<div><span class="badge">Contact</span> 866-292-9688</div>
+<div><span class="badge">Location</span> Confidential shelter locations; do not attempt a street address</div>
+<div><span class="badge">Access</span> Phone intake, crisis assessment and referral</div>
+<div><span class="badge">Services</span> Emergency shelters, counseling and housing connections</div>
+<div><span class="badge">Restrictions</span> Confidential and safety-sensitive; no walk-in guarantee; county listing must be confirmed</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A23">[A23]</a></div>
+</div>
+<div class="dir-card"><h4>36. Family Emergency Shelter Coalition (FESCO)</h4>
+<div><span class="badge">Category</span> Family shelter / housing · Hayward</div>
+<div><span class="badge">Population</span> Families experiencing homelessness; verify household eligibility</div>
+<div><span class="badge">Contact</span> 510-581-3223</div>
+<div><span class="badge">Location</span> 21455 Birch St, Suite 5, Hayward (listed service/office location)</div>
+<div><span class="badge">Access</span> Call for screening and admission availability before traveling</div>
+<div><span class="badge">Services</span> Shelter, family housing support and service navigation</div>
+<div><span class="badge">Restrictions</span> Published address may be office; placement only if intake accepted; confirm current provider details</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A23">[A23]</a></div>
+</div>
+<div class="dir-card"><h4>37. First Presbyterian Church seasonal overnight shelter</h4>
+<div><span class="badge">Category</span> Overnight shelter / seasonal · Castro Valley / Hayward</div>
+<div><span class="badge">Population</span> Adults seeking an overnight mat</div>
+<div><span class="badge">Contact</span> 510-581-6203</div>
+<div><span class="badge">Location</span> 2490 Grove Way, Castro Valley</div>
+<div><span class="badge">Access</span> Call about season, nightly lottery and times before arriving</div>
+<div><span class="badge">Services</span> County-published nightly mat program; meals, showers, laundry, benefits and medical navigation</div>
+<div><span class="badge">Restrictions</span> Seasonal and bed-lottery dependent; older county resource listing; verify 2026 operations</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A23">[A23]</a></div>
+</div>
+<div class="dir-card"><h4>38. Ruby&#x27;s Place crisis shelter</h4>
+<div><span class="badge">Category</span> Confidential shelter / women and minors · Hayward / southern county</div>
+<div><span class="badge">Population</span> Women and minors in housing or abuse crisis; phone assessment required</div>
+<div><span class="badge">Contact</span> 888-339-7233</div>
+<div><span class="badge">Location</span> County listing gives 1180 B St, Hayward; confirm whether this is public intake only</div>
+<div><span class="badge">Access</span> Call first for safety assessment, admissions and referrals</div>
+<div><span class="badge">Services</span> Short-term crisis shelter and counseling in published county listing</div>
+<div><span class="badge">Restrictions</span> Safety-sensitive site, intake rules and former program details may have changed; never arrive unannounced</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A23">[A23]</a></div>
+</div>
+<div class="dir-card"><h4>39. Alameda County Safe Parking Program (Ashland)</h4>
+<div><span class="badge">Category</span> Safe parking / case management · Ashland / unincorporated</div>
+<div><span class="badge">Population</span> People living in vehicles, subject to program criteria</div>
+<div><span class="badge">Contact</span> 510-593-4660</div>
+<div><span class="badge">Location</span> Ashland area; call for exact location</div>
+<div><span class="badge">Access</span> Call for waitlist, vehicle eligibility and current authorized location</div>
+<div><span class="badge">Services</span> County-published overnight/daytime vehicle space and housing-search support</div>
+<div><span class="badge">Restrictions</span> Location and program capacity may change; call first; no guarantee of safe-parking enrollment</div>
+<div><span class="badge">Sources</span> <a href="#src-A23">[A23]</a></div>
+</div>
+<div class="dir-card"><h4>40. First Presbyterian Hayward Safe Parking</h4>
+<div><span class="badge">Category</span> Safe parking · Castro Valley</div>
+<div><span class="badge">Population</span> People living in cars, subject to program eligibility</div>
+<div><span class="badge">Contact</span> 510-634-4750</div>
+<div><span class="badge">Location</span> 2490 Grove Way, Castro Valley</div>
+<div><span class="badge">Access</span> Call for vehicle criteria, program access and waiting list</div>
+<div><span class="badge">Services</span> County-published safe overnight vehicle location</div>
+<div><span class="badge">Restrictions</span> Verify current operating status; do not assume unscheduled entry or parking permission</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-A23">[A23]</a></div>
+</div>
+<h2 id="directory-contra-costa-county-23-records">DIRECTORY | CONTRA COSTA COUNTY (23 records)</h2>
+<div class="dir-card"><h4>01. Contra Costa 211 / Crisis Center</h4>
+<div><span class="badge">Category</span> First contact · Countywide</div>
+<div><span class="badge">Population</span> Anyone needing shelter or basic services</div>
+<div><span class="badge">Contact</span> 211; 800-830-5380; text HOPE to 20121</div>
+<div><span class="badge">Location</span> Phone / text / online</div>
+<div><span class="badge">Access</span> 24/7 information and referrals</div>
+<div><span class="badge">Services</span> Shelter access, CARE, CORE, meals and urgent referrals</div>
+<div><span class="badge">Restrictions</span> 211 cannot guarantee a shelter opening</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a> <a href="#src-C08">[C08]</a></div>
+</div>
+<div class="dir-card"><h4>02. CORE mobile outreach</h4>
+<div><span class="badge">Category</span> Street outreach · West / Countywide</div>
+<div><span class="badge">Population</span> Unsheltered individuals and families</div>
+<div><span class="badge">Contact</span> 211, then option 3 after selecting language</div>
+<div><span class="badge">Location</span> Mobile outreach, not a walk-in site</div>
+<div><span class="badge">Access</span> Referral through 211</div>
+<div><span class="badge">Services</span> Street engagement, triage, shelter matching and transport links</div>
+<div><span class="badge">Restrictions</span> Not 24/7 and not crisis or ambulance response</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a> <a href="#src-C02">[C02]</a></div>
+</div>
+<div class="dir-card"><h4>03. GRIP CARE Center</h4>
+<div><span class="badge">Category</span> Coordinated entry / day · Richmond</div>
+<div><span class="badge">Population</span> Adults and families experiencing homelessness</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> 165 22nd St, Richmond</div>
+<div><span class="badge">Access</span> Mon-Fri 9am-3pm; Sat-Sun 8am-2pm per county</div>
+<div><span class="badge">Services</span> CE, case management, mail, showers, meals, laundry</div>
+<div><span class="badge">Restrictions</span> One of two named CARE centers; service windows may vary</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a> <a href="#src-C05">[C05]</a></div>
+</div>
+<div class="dir-card"><h4>04. Trinity CARE Center</h4>
+<div><span class="badge">Category</span> Coordinated entry / day · Walnut Creek</div>
+<div><span class="badge">Population</span> Adults experiencing homelessness</div>
+<div><span class="badge">Contact</span> 925-949-8712</div>
+<div><span class="badge">Location</span> 1888 Trinity Ave, Walnut Creek</div>
+<div><span class="badge">Access</span> Mon-Fri 8am-4pm</div>
+<div><span class="badge">Services</span> CE help, case management, meals, hygiene, laundry, mail</div>
+<div><span class="badge">Restrictions</span> CARE center listed for adults; no night shelter outside seasonal plan</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a> <a href="#src-C09">[C09]</a></div>
+</div>
+<div class="dir-card"><h4>05. Concord Adult Shelter</h4>
+<div><span class="badge">Category</span> Emergency shelter · Concord</div>
+<div><span class="badge">Population</span> Adults experiencing unsheltered homelessness</div>
+<div><span class="badge">Contact</span> 211, CORE option 3</div>
+<div><span class="badge">Location</span> Concord, referral managed through CORE</div>
+<div><span class="badge">Access</span> CORE matching; not open walk-in intake</div>
+<div><span class="badge">Services</span> Emergency shelter, meals, laundry, case management</div>
+<div><span class="badge">Restrictions</span> Call 211; street address alone is not an intake route</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a> <a href="#src-C03">[C03]</a></div>
+</div>
+<div class="dir-card"><h4>06. Brookside Shelter</h4>
+<div><span class="badge">Category</span> Emergency shelter · Richmond</div>
+<div><span class="badge">Population</span> Adults</div>
+<div><span class="badge">Contact</span> 211, CORE option 3</div>
+<div><span class="badge">Location</span> Richmond; access via CORE</div>
+<div><span class="badge">Access</span> Referral through CORE</div>
+<div><span class="badge">Services</span> Emergency shelter, meals, health and case management</div>
+<div><span class="badge">Restrictions</span> Do not travel directly expecting bed admission</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a> <a href="#src-C03">[C03]</a></div>
+</div>
+<div class="dir-card"><h4>07. Delta Landing</h4>
+<div><span class="badge">Category</span> Interim shelter · Pittsburg</div>
+<div><span class="badge">Population</span> Adults experiencing homelessness</div>
+<div><span class="badge">Contact</span> 211, CORE option 3</div>
+<div><span class="badge">Location</span> Pittsburg; CORE referral location</div>
+<div><span class="badge">Access</span> Referral from CORE</div>
+<div><span class="badge">Services</span> Interim housing and pathways to longer-term housing</div>
+<div><span class="badge">Restrictions</span> Not a direct self-referral facility per county</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a> <a href="#src-C05">[C05]</a></div>
+</div>
+<div class="dir-card"><h4>08. Bay Area Rescue Mission men</h4>
+<div><span class="badge">Category</span> Emergency / residential · Richmond</div>
+<div><span class="badge">Population</span> Single men</div>
+<div><span class="badge">Contact</span> 510-215-4868</div>
+<div><span class="badge">Location</span> Richmond; call for intake location</div>
+<div><span class="badge">Access</span> Self-refer by phone for pre-intake</div>
+<div><span class="badge">Services</span> Shelter and residential supports</div>
+<div><span class="badge">Restrictions</span> Religious content/policy and screening terms should be asked about</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a></div>
+</div>
+<div class="dir-card"><h4>09. Bay Area Rescue Mission women and families</h4>
+<div><span class="badge">Category</span> Emergency / residential · Richmond</div>
+<div><span class="badge">Population</span> Single women and women with children</div>
+<div><span class="badge">Contact</span> 510-215-4860</div>
+<div><span class="badge">Location</span> Richmond; contact for location</div>
+<div><span class="badge">Access</span> Self-refer by phone for pre-intake</div>
+<div><span class="badge">Services</span> Emergency shelter, meals and case support</div>
+<div><span class="badge">Restrictions</span> Ask about eligibility, children, couples, pets and bed availability</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a></div>
+</div>
+<div class="dir-card"><h4>10. Calli House youth shelter</h4>
+<div><span class="badge">Category</span> Youth shelter · Richmond</div>
+<div><span class="badge">Population</span> Young people ages 18-24</div>
+<div><span class="badge">Contact</span> 510-374-3134 (referral county); 510-236-9612 (program)</div>
+<div><span class="badge">Location</span> Richmond; call for exact entry instructions</div>
+<div><span class="badge">Access</span> Youth can self-refer</div>
+<div><span class="badge">Services</span> Short-term shelter, clinic, counseling, hygiene and employment</div>
+<div><span class="badge">Restrictions</span> Two official pages give different numbers; try both and confirm</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a> <a href="#src-C04">[C04]</a></div>
+</div>
+<div class="dir-card"><h4>11. GRIP family shelter</h4>
+<div><span class="badge">Category</span> Family shelter · Richmond</div>
+<div><span class="badge">Population</span> Families with minor children</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> 165 22nd St, Richmond (CARE Center entry)</div>
+<div><span class="badge">Access</span> Self-refer through CARE; outside hours CORE</div>
+<div><span class="badge">Services</span> Family shelter referral and case management</div>
+<div><span class="badge">Restrictions</span> CARE Center is an entry site, not necessarily assigned sleeping address</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a></div>
+</div>
+<div class="dir-card"><h4>12. Mountain View Family Shelter</h4>
+<div><span class="badge">Category</span> Family shelter · Martinez</div>
+<div><span class="badge">Population</span> Families with minor children</div>
+<div><span class="badge">Contact</span> 211, CORE option 3</div>
+<div><span class="badge">Location</span> Martinez; referral only</div>
+<div><span class="badge">Access</span> CORE referral</div>
+<div><span class="badge">Services</span> Family emergency shelter and housing support</div>
+<div><span class="badge">Restrictions</span> No direct bed reservation by arriving at facility</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a></div>
+</div>
+<div class="dir-card"><h4>13. Philip Dorn Medical Respite</h4>
+<div><span class="badge">Category</span> Medical respite · Concord</div>
+<div><span class="badge">Population</span> Homeless adults recently discharged from hospital</div>
+<div><span class="badge">Contact</span> 925-646-5309 (program)</div>
+<div><span class="badge">Location</span> 2047 Arnold Industrial Way, Suite D, Concord</div>
+<div><span class="badge">Access</span> Hospital discharge/referral only</div>
+<div><span class="badge">Services</span> Recuperative medical support, benefits and housing search</div>
+<div><span class="badge">Restrictions</span> No walk-ins or self-referrals</div>
+<div><span class="badge">Sources</span> <a href="#src-C07">[C07]</a></div>
+</div>
+<div class="dir-card"><h4>14. Northern CA Family Center</h4>
+<div><span class="badge">Category</span> Youth / minors · Countywide</div>
+<div><span class="badge">Population</span> Unaccompanied minors</div>
+<div><span class="badge">Contact</span> 800-718-4357</div>
+<div><span class="badge">Location</span> Multiple / location confidential</div>
+<div><span class="badge">Access</span> Phone self-referral</div>
+<div><span class="badge">Services</span> Youth shelter and safety resource</div>
+<div><span class="badge">Restrictions</span> Confirm age and safeguarding/consent requirements</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a></div>
+</div>
+<div class="dir-card"><h4>15. Rollie Mullen / STAND! domestic violence shelter</h4>
+<div><span class="badge">Category</span> Confidential shelter · Countywide</div>
+<div><span class="badge">Population</span> Survivors of domestic or family violence</div>
+<div><span class="badge">Contact</span> 888-215-5555</div>
+<div><span class="badge">Location</span> Undisclosed for safety</div>
+<div><span class="badge">Access</span> Hotline self-referral</div>
+<div><span class="badge">Services</span> Confidential shelter and support</div>
+<div><span class="badge">Restrictions</span> Do not publish address, require safety planning</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a> <a href="#src-C05">[C05]</a></div>
+</div>
+<div class="dir-card"><h4>16. Winter Nights Safe Parking</h4>
+<div><span class="badge">Category</span> Safe parking · Antioch</div>
+<div><span class="badge">Population</span> People sleeping in passenger vehicles, families/couples</div>
+<div><span class="badge">Contact</span> 925-435-2074</div>
+<div><span class="badge">Location</span> Antioch; assigned site upon acceptance</div>
+<div><span class="badge">Access</span> Phone self-referral</div>
+<div><span class="badge">Services</span> Safe overnight parking, bathroom and links to support</div>
+<div><span class="badge">Restrictions</span> Year-round per county FAQ; capacity and car requirements limited</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a> <a href="#src-C05">[C05]</a></div>
+</div>
+<div class="dir-card"><h4>17. Winter Nights Family Shelter</h4>
+<div><span class="badge">Category</span> Seasonal family shelter · Rotating</div>
+<div><span class="badge">Population</span> Families with minor children</div>
+<div><span class="badge">Contact</span> 925-435-2074</div>
+<div><span class="badge">Location</span> Rotating partner locations</div>
+<div><span class="badge">Access</span> Phone self-referral; September-June per county</div>
+<div><span class="badge">Services</span> Temporary family shelter, meals and support</div>
+<div><span class="badge">Restrictions</span> Seasonal; no assurance of current opening</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a></div>
+</div>
+<div class="dir-card"><h4>18. Trinity seasonal winter shelter</h4>
+<div><span class="badge">Category</span> Seasonal overnight · Walnut Creek</div>
+<div><span class="badge">Population</span> Adults</div>
+<div><span class="badge">Contact</span> 925-949-8712</div>
+<div><span class="badge">Location</span> Walnut Creek, call for current seasonal site</div>
+<div><span class="badge">Access</span> Call; December-April per county</div>
+<div><span class="badge">Services</span> Seasonal overnight shelter</div>
+<div><span class="badge">Restrictions</span> Not year-round; ask for 211 alternative</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a> <a href="#src-C09">[C09]</a></div>
+</div>
+<div class="dir-card"><h4>19. County CARE/CORE coordinated housing pathway</h4>
+<div><span class="badge">Category</span> Permanent supportive / rapid rehousing · East / Central / West</div>
+<div><span class="badge">Population</span> Households prioritized for matching</div>
+<div><span class="badge">Contact</span> 211; text HOPE 20121</div>
+<div><span class="badge">Location</span> CARE and CORE service network</div>
+<div><span class="badge">Access</span> Assessment, queue and match rather than walk-in unit</div>
+<div><span class="badge">Services</span> PSH and RRH referrals, benefits and housing planning</div>
+<div><span class="badge">Restrictions</span> Assessment does not ensure placement; eligibility and vacancy matter</div>
+<div><span class="badge">Sources</span> <a href="#src-C05">[C05]</a> <a href="#src-C06">[C06]</a></div>
+</div>
+<div class="dir-card"><h4>20. Trinity day meals, laundry and mail</h4>
+<div><span class="badge">Category</span> Meals / hygiene / mail · Walnut Creek</div>
+<div><span class="badge">Population</span> Unhoused adults</div>
+<div><span class="badge">Contact</span> 925-949-8712</div>
+<div><span class="badge">Location</span> 1888 Trinity Ave, Walnut Creek</div>
+<div><span class="badge">Access</span> Mon-Fri 8am-4pm</div>
+<div><span class="badge">Services</span> Breakfast/lunch, showers, laundry, phone, clothing, casework</div>
+<div><span class="badge">Restrictions</span> No promise of same-day laundry capacity</div>
+<div><span class="badge">Sources</span> <a href="#src-C09">[C09]</a></div>
+</div>
+<div class="dir-card"><h4>21. GRIP basic needs and hygiene</h4>
+<div><span class="badge">Category</span> Meals / hygiene / mail · Richmond</div>
+<div><span class="badge">Population</span> Unhoused adults and families</div>
+<div><span class="badge">Contact</span> 211</div>
+<div><span class="badge">Location</span> 165 22nd St, Richmond</div>
+<div><span class="badge">Access</span> CARE Center hours</div>
+<div><span class="badge">Services</span> Food, laundry, showers, case management and mail</div>
+<div><span class="badge">Restrictions</span> Confirm meal cutoff and availability</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-C01">[C01]</a></div>
+</div>
+<div class="dir-card"><h4>22. Food Bank of Contra Costa and Solano</h4>
+<div><span class="badge">Category</span> Groceries / meals · Countywide</div>
+<div><span class="badge">Population</span> Residents needing food</div>
+<div><span class="badge">Contact</span> 855-309-3663</div>
+<div><span class="badge">Location</span> Distributions across county</div>
+<div><span class="badge">Access</span> Use city lookup or call for closest site</div>
+<div><span class="badge">Services</span> Produce, partner pantries, CalFresh support</div>
+<div><span class="badge">Restrictions</span> Individual programs have different eligibility and schedules</div>
+<div><span class="badge">Sources</span> <a href="#src-C10">[C10]</a></div>
+</div>
+<div class="dir-card"><h4>23. Contra Costa Health Care for the Homeless</h4>
+<div><span class="badge">Category</span> Health outreach · Countywide</div>
+<div><span class="badge">Population</span> Unhoused residents</div>
+<div><span class="badge">Contact</span> 211; county referral</div>
+<div><span class="badge">Location</span> County clinic and outreach network</div>
+<div><span class="badge">Access</span> Ask CORE/CARE for nearest service</div>
+<div><span class="badge">Services</span> Physical health, behavioral health, linkage to care</div>
+<div><span class="badge">Restrictions</span> Services provided by schedule/referral; not emergency response</div>
+<div><span class="badge">Sources</span> <a href="#src-C13">[C13]</a></div>
+</div>
+<h2 id="directory-san-francisco-county-32-records">DIRECTORY | SAN FRANCISCO COUNTY (32 records)</h2>
+<div class="dir-card"><h4>01. 311 San Francisco</h4>
+<div><span class="badge">Category</span> First contact · Citywide</div>
+<div><span class="badge">Population</span> Anyone needing shelter or city resource navigation</div>
+<div><span class="badge">Contact</span> 311; 415-701-2311 (outside SF)</div>
+<div><span class="badge">Location</span> Phone and online</div>
+<div><span class="badge">Access</span> 24/7 information and service routing</div>
+<div><span class="badge">Services</span> Shelter access assistance, city questions, street requests</div>
+<div><span class="badge">Restrictions</span> 311 referral is not necessarily Coordinated Entry enrollment or housing offer</div>
+<div><span class="badge">Sources</span> <a href="#src-F02">[F02]</a> <a href="#src-F12">[F12]</a></div>
+</div>
+<div class="dir-card"><h4>02. SF Homeless Outreach Team / adult shelter access</h4>
+<div><span class="badge">Category</span> Street outreach / shelter · Citywide</div>
+<div><span class="badge">Population</span> Adults seeking shelter and outreach help</div>
+<div><span class="badge">Contact</span> 628-652-8000</div>
+<div><span class="badge">Location</span> Outreach by location; no single public bed door</div>
+<div><span class="badge">Access</span> Call for shelter/outreach support</div>
+<div><span class="badge">Services</span> Shelter waitlist help, connection and transport options</div>
+<div><span class="badge">Restrictions</span> Service hours and specific placement process may vary</div>
+<div><span class="badge">Sources</span> <a href="#src-F07">[F07]</a> <a href="#src-F14">[F14]</a></div>
+</div>
+<div class="dir-card"><h4>03. ECS Adult Coordinated Entry</h4>
+<div><span class="badge">Category</span> Adult housing assessment · SoMa</div>
+<div><span class="badge">Population</span> Adults 18+, without minor children in care</div>
+<div><span class="badge">Contact</span> 628-626-1386</div>
+<div><span class="badge">Location</span> 123 10th St, San Francisco</div>
+<div><span class="badge">Access</span> Drop-in; Mon Tue Thu Fri 9am-noon /12:30-3:45pm, Wed 9am-noon/2-3:45pm as of 2026 city guide (reconfirm hours)</div>
+<div><span class="badge">Services</span> CE assessment, prioritization, problem solving</div>
+<div><span class="badge">Restrictions</span> Assessments are not walk-in shelter bed assignments</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F03">[F03]</a></div>
+</div>
+<div class="dir-card"><h4>04. Mission Action Adult Access Point</h4>
+<div><span class="badge">Category</span> Adult housing assessment · Mission</div>
+<div><span class="badge">Population</span> Adults 18+, without minor children in care</div>
+<div><span class="badge">Contact</span> 415-857-7762</div>
+<div><span class="badge">Location</span> 2645 Mission St, San Francisco</div>
+<div><span class="badge">Access</span> Drop-in weekdays 9am-3:15pm per 2026 city guide (reconfirm hours)</div>
+<div><span class="badge">Services</span> Adult CES, housing problem solving</div>
+<div><span class="badge">Restrictions</span> Do not confuse with Catholic Charities family Mission access point at 2871 Mission</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F03">[F03]</a></div>
+</div>
+<div class="dir-card"><h4>05. Pretrial Diversion Adult Access Point</h4>
+<div><span class="badge">Category</span> Adult housing assessment · SoMa</div>
+<div><span class="badge">Population</span> Justice-involved adults experiencing homelessness</div>
+<div><span class="badge">Contact</span> 415-522-7592</div>
+<div><span class="badge">Location</span> 1200 Folsom St, San Francisco</div>
+<div><span class="badge">Access</span> Weekdays drop-in 9am-3:45pm per 2026 city guide (reconfirm hours)</div>
+<div><span class="badge">Services</span> Coordinated entry for justice-involved adults</div>
+<div><span class="badge">Restrictions</span> Population-specific access point</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F03">[F03]</a></div>
+</div>
+<div class="dir-card"><h4>06. Swords to Plowshares Veteran Access Point</h4>
+<div><span class="badge">Category</span> Veteran housing assessment · SoMa</div>
+<div><span class="badge">Population</span> Veterans experiencing homelessness</div>
+<div><span class="badge">Contact</span> 415-727-8387</div>
+<div><span class="badge">Location</span> 1060 Howard St, San Francisco</div>
+<div><span class="badge">Access</span> Mon 9am-3:45pm; Tue-Fri 8am-3:45pm per 2026 city guide (reconfirm hours)</div>
+<div><span class="badge">Services</span> CES, veteran-specific housing navigation</div>
+<div><span class="badge">Restrictions</span> Do not assume immediate VA housing voucher</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F03">[F03]</a></div>
+</div>
+<div class="dir-card"><h4>07. Compass Central City Family Access Point</h4>
+<div><span class="badge">Category</span> Family coordinated entry · Civic Center</div>
+<div><span class="badge">Population</span> Families with at least one minor child (confirm pregnancy eligibility)</div>
+<div><span class="badge">Contact</span> 415-644-0151</div>
+<div><span class="badge">Location</span> 37 Grove St, San Francisco</div>
+<div><span class="badge">Access</span> Mon Wed Thu Fri 9am-noon /1-5pm; Tue 9am-noon per access-point page</div>
+<div><span class="badge">Services</span> Family CE eligibility, problem solving, housing/shelter referrals</div>
+<div><span class="badge">Restrictions</span> Provider warns assessment capacity fills; arrive early</div>
+<div><span class="badge">Sources</span> <a href="#src-F04">[F04]</a> <a href="#src-F17">[F17]</a></div>
+</div>
+<div class="dir-card"><h4>08. Catholic Charities Mission Family Access Point</h4>
+<div><span class="badge">Category</span> Family coordinated entry · Mission</div>
+<div><span class="badge">Population</span> Families with minor children / eligible households</div>
+<div><span class="badge">Contact</span> 415-972-1200 (central agency)</div>
+<div><span class="badge">Location</span> 2871 Mission St, San Francisco</div>
+<div><span class="badge">Access</span> Mon-Fri 7am-5pm except last Thu 7am-noon</div>
+<div><span class="badge">Services</span> Family housing screening, eviction prevention, childcare</div>
+<div><span class="badge">Restrictions</span> Family access location; do not confuse with 2645 Mission adult site</div>
+<div><span class="badge">Sources</span> <a href="#src-F05">[F05]</a></div>
+</div>
+<div class="dir-card"><h4>09. Catholic Charities Bayview Family Access Point</h4>
+<div><span class="badge">Category</span> Family coordinated entry · Bayview</div>
+<div><span class="badge">Population</span> Families experiencing homelessness</div>
+<div><span class="badge">Contact</span> 415-972-1200 (agency); ask for Bayview access point</div>
+<div><span class="badge">Location</span> 1641 LaSalle Ave (2025 city listing; verify current address)</div>
+<div><span class="badge">Access</span> Call to confirm local access point and hours</div>
+<div><span class="badge">Services</span> Family CE, housing problem-solving and childcare</div>
+<div><span class="badge">Restrictions</span> Website describes service but not current street address; confirm before travel</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F06">[F06]</a> <a href="#src-F22">[F22]</a></div>
+</div>
+<div class="dir-card"><h4>10. Larkin Street Youth Engagement and Community Center</h4>
+<div><span class="badge">Category</span> Youth CE / day center · Tenderloin</div>
+<div><span class="badge">Population</span> Ages 18-24</div>
+<div><span class="badge">Contact</span> 415-673-0911</div>
+<div><span class="badge">Location</span> 134 Golden Gate Ave, San Francisco</div>
+<div><span class="badge">Access</span> Walk-in Mon-Fri 10am-noon; appointments 1-4pm</div>
+<div><span class="badge">Services</span> Meals, showers, laundry, naps, health care and youth navigation</div>
+<div><span class="badge">Restrictions</span> Youth-specific age range; case-management prerequisite for housing intake</div>
+<div><span class="badge">Sources</span> <a href="#src-F11">[F11]</a></div>
+</div>
+<div class="dir-card"><h4>11. 3rd Street Youth Center &amp; Clinic Youth Access Point</h4>
+<div><span class="badge warn">UNCONFIRMED TO READER — verify with 311/provider before travel</span></div>
+<div><span class="badge">Category</span> Youth coordinated entry · Bayview</div>
+<div><span class="badge">Population</span> Young adults generally 18-24</div>
+<div><span class="badge">Contact</span> 211 / city list</div>
+<div><span class="badge">Location</span> 5688 3rd St, San Francisco (older city list)</div>
+<div><span class="badge">Access</span> Call 311 for current intake schedule</div>
+<div><span class="badge">Services</span> Youth CE and referrals</div>
+<div><span class="badge">Restrictions</span> 2024 list only; current details require provider confirmation</div>
+<div><span class="badge">Flag</span> UNCONFIRMED for readers as of 2026-11-05 — 2024/Feb 2026 CE lists only; call 311 before travel.</div>
+<div><span class="badge">Sources</span> <a href="#src-F16">[F16]</a> <a href="#src-F21">[F21]</a></div>
+</div>
+<div class="dir-card"><h4>12. SF LGBT Center Youth Access Point</h4>
+<div><span class="badge warn">UNCONFIRMED TO READER — verify with 311/provider before travel</span></div>
+<div><span class="badge">Category</span> Youth coordinated entry · Castro</div>
+<div><span class="badge">Population</span> Youth eligible for TAY services</div>
+<div><span class="badge">Contact</span> 415-865-5612 (2024 listing)</div>
+<div><span class="badge">Location</span> 1800 Market St, San Francisco</div>
+<div><span class="badge">Access</span> Contact to confirm current CE dates/hours</div>
+<div><span class="badge">Services</span> Youth navigation and affirming service referral</div>
+<div><span class="badge">Restrictions</span> 2024 source; verify before travel</div>
+<div><span class="badge">Flag</span> UNCONFIRMED for readers as of 2026-11-05 — 2024 listing; confirm with provider/311 before travel.</div>
+<div><span class="badge">Sources</span> <a href="#src-F16">[F16]</a> <a href="#src-F21">[F21]</a></div>
+</div>
+<div class="dir-card"><h4>13. LYRIC Youth Access Point</h4>
+<div><span class="badge warn">UNCONFIRMED TO READER — verify with 311/provider before travel</span></div>
+<div><span class="badge">Category</span> Youth coordinated entry · Mission</div>
+<div><span class="badge">Population</span> Youth eligible for TAY services</div>
+<div><span class="badge">Contact</span> 415-322-9048 (2024 listing)</div>
+<div><span class="badge">Location</span> 198 Potrero Ave, San Francisco (2024 location)</div>
+<div><span class="badge">Access</span> Call/confirm hours and eligibility</div>
+<div><span class="badge">Services</span> Youth housing navigation and services</div>
+<div><span class="badge">Restrictions</span> 2024 address may have changed; high-priority re-verification</div>
+<div><span class="badge">Flag</span> UNCONFIRMED for readers as of 2026-11-05 — 2024 location may have changed; confirm before travel.</div>
+<div><span class="badge">Sources</span> <a href="#src-F16">[F16]</a> <a href="#src-F21">[F21]</a></div>
+</div>
+<div class="dir-card"><h4>14. MSC South shelter</h4>
+<div><span class="badge">Category</span> Emergency adult shelter · SoMa</div>
+<div><span class="badge">Population</span> Adults experiencing homelessness</div>
+<div><span class="badge">Contact</span> 415-597-7960; placement 311/628-652-8000</div>
+<div><span class="badge">Location</span> 525 5th St, San Francisco</div>
+<div><span class="badge">Access</span> Get placement through 311 or shelter access line</div>
+<div><span class="badge">Services</span> Shelter, showers, meals, case management and health</div>
+<div><span class="badge">Restrictions</span> Direct building phone is not confirmation of available bed</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F07">[F07]</a></div>
+</div>
+<div class="dir-card"><h4>15. Dolores Shelter Program</h4>
+<div><span class="badge">Category</span> Overnight walk-up · Mission</div>
+<div><span class="badge">Population</span> Adults seeking overnight place</div>
+<div><span class="badge">Contact</span> 311</div>
+<div><span class="badge">Location</span> 1050 South Van Ness Ave, San Francisco</div>
+<div><span class="badge">Access</span> Provider lists walk-up line starting 5:30pm, shelter 6pm-8am</div>
+<div><span class="badge">Services</span> Overnight sleeping, link to shelter services</div>
+<div><span class="badge">Restrictions</span> Provider page may be older; call 311 to verify operation</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F14">[F14]</a></div>
+</div>
+<div class="dir-card"><h4>16. Embarcadero SAFE Navigation Center</h4>
+<div><span class="badge">Category</span> Navigation / interim · Embarcadero</div>
+<div><span class="badge">Population</span> Adults offered referral</div>
+<div><span class="badge">Contact</span> 311 or 628-652-8000</div>
+<div><span class="badge">Location</span> Embarcadero; exact placement through outreach</div>
+<div><span class="badge">Access</span> Referral based, not public check-in</div>
+<div><span class="badge">Services</span> Shelter model accepts partners, pets and belongings; meals/shower/laundry</div>
+<div><span class="badge">Restrictions</span> Pet accommodation depends on site rules and current space; no walk-up promise</div>
+<div><span class="badge">Sources</span> <a href="#src-F19">[F19]</a></div>
+</div>
+<div class="dir-card"><h4>17. Division Circle Navigation Center</h4>
+<div><span class="badge">Category</span> Navigation / pet friendly · SoMa</div>
+<div><span class="badge">Population</span> Adults referred through city shelter systems</div>
+<div><span class="badge">Contact</span> 415-268-4004; placement 311 or 628-652-8000</div>
+<div><span class="badge">Location</span> 224 South Van Ness Ave, San Francisco</div>
+<div><span class="badge">Access</span> City placement route; no self-guaranteed walk-in</div>
+<div><span class="badge">Services</span> 24-hour low-barrier care, guests with pets and partners, showers, laundry and storage</div>
+<div><span class="badge">Restrictions</span> Provider expressly lists pet-friendly accommodation; ask current pet requirements and vacancies</div>
+<div><span class="badge">Sources</span> <a href="#src-F23">[F23]</a></div>
+</div>
+<div class="dir-card"><h4>18. Other navigation centers / cabins</h4>
+<div><span class="badge">Category</span> Navigation / interim · Citywide</div>
+<div><span class="badge">Population</span> People engaged by outreach or CES</div>
+<div><span class="badge">Contact</span> 311 / 628-652-8000</div>
+<div><span class="badge">Location</span> Citywide sites change</div>
+<div><span class="badge">Access</span> Ask SFHOT, 311 or caseworker for screening</div>
+<div><span class="badge">Services</span> Low-barrier interim shelter and services</div>
+<div><span class="badge">Restrictions</span> Programs/shelter sites may not accept independent walk-ins</div>
+<div><span class="badge">Sources</span> <a href="#src-F01">[F01]</a> <a href="#src-F12">[F12]</a></div>
+</div>
+<div class="dir-card"><h4>19. GLIDE Welcome Center</h4>
+<div><span class="badge">Category</span> Drop-in / basic needs · Tenderloin</div>
+<div><span class="badge">Population</span> People needing essential resources</div>
+<div><span class="badge">Contact</span> 415-674-6179 (rental help)</div>
+<div><span class="badge">Location</span> 330 Ellis St, San Francisco</div>
+<div><span class="badge">Access</span> Welcome Center weekday service hours on provider website</div>
+<div><span class="badge">Services</span> Hygiene kits, IDs, benefits, housing applications, casework</div>
+<div><span class="badge">Restrictions</span> Rental aid may have workshop requirements; availability varies</div>
+<div><span class="badge">Sources</span> <a href="#src-F10">[F10]</a></div>
+</div>
+<div class="dir-card"><h4>20. St. Anthony Hygiene Hub</h4>
+<div><span class="badge">Category</span> Showers / laundry · Tenderloin</div>
+<div><span class="badge">Population</span> People needing free hygiene</div>
+<div><span class="badge">Contact</span> 415-241-2600</div>
+<div><span class="badge">Location</span> 150 Golden Gate Ave, 1st floor; signups 133 Golden Gate Ave</div>
+<div><span class="badge">Access</span> Mon Tue Thu Fri 7:30am-3:30pm, Wed 7:30am-noon; early signup begins 6am per provider</div>
+<div><span class="badge">Services</span> Individual showers, self-service laundry, clothing</div>
+<div><span class="badge">Restrictions</span> High demand; confirm cutoff and holiday rules</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F09">[F09]</a></div>
+</div>
+<div class="dir-card"><h4>21. Felton Bayview Drop-In Center / Mother Brown&#x27;s Kitchen</h4>
+<div><span class="badge">Category</span> Overnight drop-in / meals / showers / storage · Bayview</div>
+<div><span class="badge">Population</span> Adults 18+ unstably housed</div>
+<div><span class="badge">Contact</span> 415-671-1100</div>
+<div><span class="badge">Location</span> 2111 Jennings St, San Francisco</div>
+<div><span class="badge">Access</span> Daily evening lounge 3:30pm-7:30am; showers 8am-midnight per provider</div>
+<div><span class="badge">Services</span> Laundry, lockers, mail, meals, accessible showers</div>
+<div><span class="badge">Restrictions</span> Midnight walk-in cutoff; lockers subject to usage rules</div>
+<div><span class="badge">Sources</span> <a href="#src-F08">[F08]</a></div>
+</div>
+<div class="dir-card"><h4>22. Larkin Street Youth hygiene and daytime support</h4>
+<div><span class="badge">Category</span> Showers / laundry / youth · Tenderloin</div>
+<div><span class="badge">Population</span> Youth 18-24</div>
+<div><span class="badge">Contact</span> 415-673-0911</div>
+<div><span class="badge">Location</span> 134 Golden Gate Ave, San Francisco</div>
+<div><span class="badge">Access</span> Showers and laundry 9am-3pm, walk-in consultation 10am-noon</div>
+<div><span class="badge">Services</span> Showers, laundry, food, youth health</div>
+<div><span class="badge">Restrictions</span> Youth only; first-come facilities</div>
+<div><span class="badge">Sources</span> <a href="#src-F11">[F11]</a></div>
+</div>
+<div class="dir-card"><h4>23. Mission Neighborhood Resource Center</h4>
+<div><span class="badge">Category</span> Day center / hygiene · Mission</div>
+<div><span class="badge">Population</span> Adults needing hygiene and support</div>
+<div><span class="badge">Contact</span> 415-552-3870</div>
+<div><span class="badge">Location</span> 165 Capp St, San Francisco</div>
+<div><span class="badge">Access</span> Call to verify schedule; partner service guide provides hours</div>
+<div><span class="badge">Services</span> Shower services and resource connections</div>
+<div><span class="badge">Restrictions</span> Third-party schedule may differ; do not promise time slots</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F15">[F15]</a></div>
+</div>
+<div class="dir-card"><h4>24. CityTeam San Francisco daytime showers</h4>
+<div><span class="badge">Category</span> Hygiene · SoMa</div>
+<div><span class="badge">Population</span> People needing a shower</div>
+<div><span class="badge">Contact</span> 888-248-9832</div>
+<div><span class="badge">Location</span> 164 6th St, San Francisco</div>
+<div><span class="badge">Access</span> Partner directory lists limited weekday sessions</div>
+<div><span class="badge">Services</span> Showers and resource help</div>
+<div><span class="badge">Restrictions</span> Schedule needs direct provider confirmation</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F15">[F15]</a></div>
+</div>
+<div class="dir-card"><h4>25. San Francisco Shelter Health</h4>
+<div><span class="badge">Category</span> Clinical outreach · Citywide</div>
+<div><span class="badge">Population</span> Shelter or navigation-center guests</div>
+<div><span class="badge">Contact</span> 311</div>
+<div><span class="badge">Location</span> Within city shelters and navigation centers</div>
+<div><span class="badge">Access</span> Request at shelter</div>
+<div><span class="badge">Services</span> Wound care, vaccinations, screenings, healthcare referrals</div>
+<div><span class="badge">Restrictions</span> On-site for shelter guests; not general public clinic</div>
+<div><span class="badge">Sources</span> <a href="#src-F13">[F13]</a></div>
+</div>
+<div class="dir-card"><h4>26. Compass family basic-needs distribution</h4>
+<div><span class="badge">Category</span> Food / baby supplies · Citywide</div>
+<div><span class="badge">Population</span> Families enrolled with Compass</div>
+<div><span class="badge">Contact</span> 415-644-0504</div>
+<div><span class="badge">Location</span> 1240 Market St, San Francisco</div>
+<div><span class="badge">Access</span> Wed selected hours; Compass enrollment required</div>
+<div><span class="badge">Services</span> Groceries, diapers, formula, toiletries</div>
+<div><span class="badge">Restrictions</span> Not general public drop-in pantry; confirm eligibility</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F17">[F17]</a></div>
+</div>
+<div class="dir-card"><h4>27. GLIDE basics and referral</h4>
+<div><span class="badge">Category</span> Food / clothes / essentials · Tenderloin</div>
+<div><span class="badge">Population</span> People in need</div>
+<div><span class="badge">Contact</span> 311</div>
+<div><span class="badge">Location</span> 330 Ellis St, San Francisco</div>
+<div><span class="badge">Access</span> Provider Welcome Center weekdays</div>
+<div><span class="badge">Services</span> Hygiene supplies, clothing, ID vouchers, referral</div>
+<div><span class="badge">Restrictions</span> Service supplies and hours fluctuate</div>
+<div><span class="badge">Sources</span> <a href="#src-F10">[F10]</a></div>
+</div>
+<div class="dir-card"><h4>28. SF food / hygiene resource locator</h4>
+<div><span class="badge">Category</span> Directory · Citywide</div>
+<div><span class="badge">Population</span> People needing meals and showers</div>
+<div><span class="badge">Contact</span> 311; 211</div>
+<div><span class="badge">Location</span> Citywide mobile and stationary sites</div>
+<div><span class="badge">Access</span> Call 311 or browse sfserviceguide.org</div>
+<div><span class="badge">Services</span> Meal and resource navigation</div>
+<div><span class="badge">Restrictions</span> Directory information is not real-time capacity</div>
+<div><span class="badge">Sources</span> <a href="#src-F02">[F02]</a></div>
+</div>
+<div class="dir-card"><h4>29. San Francisco Permanent Supportive Housing pathway</h4>
+<div><span class="badge">Category</span> Permanent supportive · Citywide</div>
+<div><span class="badge">Population</span> People prioritized through CES</div>
+<div><span class="badge">Contact</span> 311; use adult/family/youth access points</div>
+<div><span class="badge">Location</span> Units throughout San Francisco</div>
+<div><span class="badge">Access</span> Complete corresponding CE evaluation</div>
+<div><span class="badge">Services</span> Permanent housing plus services, housing matching</div>
+<div><span class="badge">Restrictions</span> No walk-in application for a particular HSH PSH unit</div>
+<div><span class="badge">Sources</span> <a href="#src-F01">[F01]</a> <a href="#src-F20">[F20]</a></div>
+</div>
+<div class="dir-card"><h4>30. DAHLIA affordable housing portal</h4>
+<div><span class="badge">Category</span> Affordable housing applications · Citywide</div>
+<div><span class="badge">Population</span> Households meeting specific rental eligibility</div>
+<div><span class="badge">Contact</span> 311</div>
+<div><span class="badge">Location</span> housing.sfgov.org</div>
+<div><span class="badge">Access</span> Online search and application as listings open</div>
+<div><span class="badge">Services</span> Below-market-rate housing opportunities outside some CE placements</div>
+<div><span class="badge">Restrictions</span> Lottery/application eligibility and wait times separate from shelter queue</div>
+<div><span class="badge">Sources</span> <a href="#src-F22">[F22]</a></div>
+</div>
+<div class="dir-card"><h4>31. Emergency shelter grievance procedures</h4>
+<div><span class="badge">Category</span> Grievance / appeal · Citywide</div>
+<div><span class="badge">Population</span> People in city-funded shelter or navigation facilities</div>
+<div><span class="badge">Contact</span> 311; program grievance officer</div>
+<div><span class="badge">Location</span> Site where incident occurred</div>
+<div><span class="badge">Access</span> Request current shelter grievance procedure</div>
+<div><span class="badge">Services</span> Document complaint, request resolution and appeal rights</div>
+<div><span class="badge">Restrictions</span> Do not assume grievance process is same as CES assessment appeal</div>
+<div><span class="badge">Sources</span> <a href="#src-F18">[F18]</a></div>
+</div>
+<div class="dir-card"><h4>32. St Vincent de Paul TAY Urgent Accommodation</h4>
+<div><span class="badge">Category</span> Youth temporary accommodation · Citywide / confidential</div>
+<div><span class="badge">Population</span> Unhoused or unstably housed young adults ages 18-27 per provider</div>
+<div><span class="badge">Contact</span> 415-350-4913</div>
+<div><span class="badge">Location</span> Confidential location; provider-assisted placement</div>
+<div><span class="badge">Access</span> Call youth program to confirm intake, eligibility and voucher rules</div>
+<div><span class="badge">Services</span> Provider describes limited short-term hotel vouchers of up to 14 days and navigation</div>
+<div><span class="badge">Restrictions</span> Hotel vouchers depend on eligibility and current funding; confidential site not for direct arrival</div>
+<div><span class="badge">Flag</span> Reconfirm the address, hours, referral process, and eligibility with the provider or county before traveling.</div>
+<div><span class="badge">Sources</span> <a href="#src-F26">[F26]</a></div>
+</div>
+<h2 id="field-appendix-a-one-page-emergency-route-card">FIELD APPENDIX A | One-page emergency route card</h2>
+<p><em>Standalone one-page version for field use is also published separately as <code>bay-evidence-shelter-emergency-card-v1-1-2026-11-05.pdf</code> (not a numbered interior page).</em></p>
+<div class="callout"><strong>IF THERE IS IMMEDIATE MEDICAL DANGER:</strong> CALL 911. For suicide or emotional crisis: call or text <strong>988</strong>. An outreach team or 211/311 line does not replace paramedics.</div>
+<p><strong>ALAMEDA COUNTY:</strong> Call <strong>211</strong> for homeless resources, current HRCs, and shelter assessment. Berkeley North County HRC: <strong>2809 Telegraph Ave, Suite 202</strong>, <strong>510-495-0131</strong>. City of Alameda outreach: <strong>510-747-6886</strong>. A shelter or safe-parking referral may require HRC matching, even if the address is public.</p>
+<p><strong>CONTRA COSTA COUNTY:</strong> Call <strong>211</strong> or text <strong>HOPE</strong> to <strong>20121</strong>. Ask to speak with <strong>CORE outreach</strong> for a person living outside; CORE is not an emergency medical team. CARE drop-ins: <strong>GRIP, 165 22nd St, Richmond</strong>; <strong>Trinity, 1888 Trinity Ave, Walnut Creek</strong>. Some programs allow direct self-referral, while others require CORE.</p>
+<p><strong>SAN FRANCISCO:</strong> Call <strong>311</strong> for city services and shelter navigation; <strong>628-652-8000</strong> for SFHOT/adult shelter access. Adults without minor children: ECS <strong>123 10th St</strong>, or Mission Action <strong>2645 Mission St</strong>; families: Compass <strong>37 Grove St</strong>, Catholic Charities Mission <strong>2871 Mission St</strong>; youth: Larkin Street <strong>134 Golden Gate Ave</strong>. Confirm access-point hours and whether the appointment addresses housing assessment or emergency shelter.</p>
+<p><strong>IF DENIED:</strong> Ask (1) &quot;Is this no vacancy or an eligibility decision?&quot; (2) &quot;Who can refer me somewhere else tonight?&quot; (3) &quot;Can you put the next step in writing?&quot; (4) &quot;How do I request an accommodation or appeal?&quot; (5) &quot;What date should I return or call?&quot;</p>
+<p><strong>LOCAL SPACE FOR OUTREACH TEAM / AGENCY STAMP:</strong> ______________________________________________________</p>
+<p><strong>OTHER SAFE CONTACT / PHONE:</strong> _________________________________________ <strong>LAST UPDATED:</strong> _____________</p>
+<h2 id="field-appendix-b-intake-and-documentation-checklist">FIELD APPENDIX B | Intake and documentation checklist</h2>
+<p><strong>First contact information:</strong> County / city slept in last night __________; safe contact phone __________; alternate contact __________; person helping with navigation __________; date and time __________.</p>
+<p><strong>Household and accessibility:</strong> Adults ___; minors ___; pregnant person? ___; youth eligibility? ___; veteran? ___; service animal or companion pet? ___; wheelchair/medical device? ___; safety-related separation concern? ___; translation or interpretation needed? ___.</p>
+<p><strong>Documentation available now:</strong> Photo ID ___; Social Security or alternate identity proof ___; children’s records ___; benefit records ___; income or employment proof ___; housing-loss notice ___; relevant medical accommodation letter ___; veteran proof ___; other ___. Missing documents are a support need, not a reason to avoid asking for initial assistance.</p>
+<p><strong>Assessment record:</strong> Agency __________; staff/ID __________; date __________; crisis assessment completed? ___; housing assessment completed? ___; queue and next step __________; contact update entered? ___; alternate shelter referrals made? ___; receipt or reference number __________.</p>
+<p><strong>Survival requirements:</strong> Safe place tonight ___; medications ___; food ___; water ___; restroom ___; shower ___; laundry ___; storage ___; charge phone ___; transportation ___; urgent medical appointment ___; childcare/school ___; pet care ___; benefits __________.</p>
+<p><strong>Before leaving the counter:</strong> Who calls whom? __________; on what date? __________; which number? __________; if no answer, next site __________; disability accommodation pending? __________; written denial/reassessment if any __________.</p>
+<h2 id="field-appendix-c-what-to-say-when-asking-for-help">FIELD APPENDIX C | What to say when asking for help</h2>
+<h3 id="script-1-first-shelter-contact">Script 1: first shelter contact</h3>
+<p>&quot;I am experiencing homelessness in [county/city]. I slept [street/vehicle/shelter/couch] last night. My household includes [people/children] and I have [specific accessibility or safety concerns]. What is the correct intake or coordinated-entry process today? Does this location take walk-ins, or do I need a referral? If there is no bed, what is the next safe option and who can directly refer me?&quot;</p>
+<h3 id="script-2-requesting-a-disability-accommodation">Script 2: requesting a disability accommodation</h3>
+<p>&quot;I need a reasonable accommodation so I can access this program. My functional limitation is [brief description, such as cannot climb stairs or needs power for medical equipment]. I am requesting [accessible space / adjusted check-in / remote intake / safe placement of service animal]. Who evaluates this request, and can I receive confirmation and any denial in writing?&quot;</p>
+<h3 id="script-3-safe-parking">Script 3: safe parking</h3>
+<p>&quot;I am currently living in a [car / van / RV] in [city]. Is the program accepting that type of vehicle? How do I register, what documents are required, and what hours must I enter or leave? Do you allow a partner, children, and an animal? If the lot is full, what other approved site or housing navigator can you refer me to?&quot;</p>
+<h3 id="script-4-shelter-denied-admission">Script 4: shelter denied admission</h3>
+<p>&quot;Please clarify whether my referral was denied because of eligibility, a program rule, a safety concern, unavailable space, or incomplete documentation. I would like the written reason, the applicable rule, the grievance or appeal procedure, and a safe alternative referral. Can you contact the referring worker while I am here so this doesn&#x27;t close my other options?&quot;</p>
+<h3 id="script-5-permanent-supportive-housing-follow-up">Script 5: permanent supportive housing follow-up</h3>
+<p>&quot;I completed a Coordinated Entry assessment on [date]. Was it a crisis assessment, a permanent housing assessment, or both? Which queue am I in, what contact information is on file, and what should I update if my situation changes? Are there other housing applications I should pursue while waiting? What happens if a referral is missed because my phone service changes?&quot;</p>
+<h3 id="script-6-healthcare-discharge">Script 6: healthcare discharge</h3>
+<p>&quot;I do not have a safe place to recuperate after discharge. Please assess my need for medical respite or another medically appropriate placement and arrange a confirmed referral. My care plan requires [medication / equipment / dressings / appointment / mobility support]. Who will receive me, how will I travel there, and what is the plan if the referral is declined?&quot;</p>
+<h3 id="script-7-caseworker-contact-after-missed-calls">Script 7: caseworker contact after missed calls</h3>
+<p>&quot;My prior phone number is no longer reliable. Please update my current number and alternative contact in the housing record. I need to know whether I missed any referral, whether the case remains active, and what I need to do to restore contact. Please confirm the date and name of the person responsible for follow-up.&quot;</p>
+<h2 id="field-appendix-d-seven-day-survival-and-case-navigation-worksheet">FIELD APPENDIX D | Seven-day survival and case-navigation worksheet</h2>
+<p><strong>Day 1 - safety and access:</strong> Emergency triage completed ___; county entry contacted ___; shelter/parking referral requested ___; location and name of navigator recorded ___; urgent food/medical needs addressed ___.</p>
+<p><strong>Day 2 - assessment:</strong> Correct household pathway confirmed ___; crisis/housing assessment questions asked ___; safety accommodations documented ___; documents requested ___; next contact date set ___.</p>
+<p><strong>Day 3 - documents and benefits:</strong> Photo ID/replacement plan ___; benefit application status ___; reliable mail/phone arrangement ___; transit assistance ___; childcare/school stability ___.</p>
+<p><strong>Day 4 - medical and hygiene:</strong> Shower ___; laundry ___; wound/chronic illness assessment ___; medication supply ___; animal/veterinary needs ___; weather plan ___.</p>
+<p><strong>Day 5 - housing search:</strong> Housing navigator contacted ___; affordable application list reviewed ___; potential rapid rehousing/PSH route explained ___; realistic rent plan discussed ___; deposits or assistance eligibility checked ___.</p>
+<p><strong>Day 6 - unresolved problems:</strong> Unanswered referral escalated ___; accommodation or grievance requested ___; records updated ___; referral contacts reverified ___; alternative nights identified ___.</p>
+<p><strong>Day 7 - review:</strong> Three measurable next steps: 1. __________________; 2. __________________; 3. __________________. Responsible worker __________________; next appointment __________________; alternative if unavailable __________________.</p>
+<h2 id="field-appendix-e-safety-and-accommodations-decision-sheet">FIELD APPENDIX E | Safety and accommodations decision sheet</h2>
+<p><strong>Unaccompanied adult:</strong> Ask whether the entry point serves single adults and which shelter access system is separate from housing assessment. <strong>Family with children:</strong> Verify family eligibility, age and custody issues, safe sleeping arrangements, and whether children can remain together. <strong>Teenager or unaccompanied minor:</strong> Ask for youth-specific and child-welfare-informed services, not generic adult dormitory intake. <strong>Transition-age youth:</strong> Ask about the age-specific CE path and any youth day center with longer service hours. <strong>Veteran:</strong> Ask about VA homeless triage and county CE in parallel. <strong>Domestic violence survivor:</strong> Use confidential referral channels, not a published shelter address. <strong>Disability:</strong> Request program-level and accessible transport accommodations in writing. <strong>Pets:</strong> Ask about species, size, vaccination, behavior, service animal law, and whether the referred unit has animal capacity. <strong>Vehicle:</strong> Confirm legal parking and vehicle criteria before driving to a site. <strong>Medically fragile:</strong> Ask for clinical assessment and respite, not just a bed. <strong>LGBTQ+ safety:</strong> Disclose placement needs to a trained worker and ask about affirming housing/shelter options and grievance routes. <strong>Working person:</strong> Ask about curfew exceptions, secure work gear and commute costs.</p>
+<p><strong>A provider must not turn the guide&#x27;s source categories into rigid assumptions.</strong> For example, a family may include a pregnant person and be served differently across counties; a person with a disability does not automatically meet every PSH funding rule; a person with a dog may need an accessibility accommodation, pet-friendly program, or temporary foster resource, depending on the circumstances. Request an individualized assessment.</p>
+<h2 id="field-appendix-f-verification-correction-and-update-log">FIELD APPENDIX F | Verification, correction and update log</h2>
+<p><strong>Record ID/name:</strong> __________________ County: __________________ Category: __________________</p>
+<p>Published source URL: __________________________________________________________________________</p>
+<p>Published source checked (date): __________ Telephone verified (date): __________ Contact role: __________</p>
+<p>Confirmed phone: __________________ Confirmed address or area: _____________________________________</p>
+<p>Walk-in / phone self-referral / CE matching / CORE / hospital / confidential: ___________________________</p>
+<p>Hours, population, pet rules, accessibility, available capacity [separate from enrollment]: ________________</p>
+<p>Reported conflict: __________________ Provider response: __________________ Next check: ______________</p>
+<p>Reviewer initials: __________________ Editor approval: __________________ Revision posted: ____________</p>
+<p><strong>Do not report an occupied bed count or a current vacancy based solely on a business map, search snippet or dated PDF.</strong> If a provider cannot verify its own public number or location, mark the record as needing verification and route people to the county&#x27;s formal entry channel. Remove outdated times rather than replacing them with guesses. For an emergency public-facing directory, a fewer number of high-confidence entries can be safer than a longer unverified list.</p>
+<h2 id="field-appendix-g-glossary-of-housing-and-referral-terminology">FIELD APPENDIX G | Glossary of housing and referral terminology</h2>
+<p><strong>211:</strong> Statewide-style community information and human-services navigation, locally operated and subject to routing by geography. <strong>311:</strong> San Francisco municipal service/navigation contact and other city non-emergency reporting channels; not a countywide Coordinated Entry enrollment across all three counties. <strong>Access Point:</strong> A provider or team authorized to conduct some or all CE steps. <strong>Assessment:</strong> Information collection for eligibility, need and prioritization. <strong>CARE Center:</strong> Contra Costa drop-in hub offering essentials and Coordinated Entry. <strong>CORE:</strong> Contra Costa outreach and referral team for unsheltered people. <strong>Coordinated Entry:</strong> Structured access, assessment, prioritization and matching system. <strong>Crisis queue:</strong> Interim housing or shelter matching list, not always the same as permanent-housing queue. <strong>Day center:</strong> Place offering services such as food, showers and case management, generally without a bed. <strong>Diversion / Problem solving:</strong> Attempts to end a housing crisis with available safe options and flexible support. <strong>Housing First:</strong> Approach that prioritizes access to housing without making behavioral-health treatment a universal prerequisite. <strong>HRC:</strong> Alameda County Housing Resource Center. <strong>HMIS:</strong> Homeless Management Information System; data collection and case management infrastructure. <strong>Low barrier:</strong> Services designed to reduce obstacles to entry; not a promise that all programs allow every item, animal or behavior. <strong>Medical respite:</strong> Recuperative care after hospitalization or for medically fragile people when a hospital bed is unnecessary. <strong>Navigation center:</strong> Interim program with housing navigation. <strong>ONE System:</strong> San Francisco&#x27;s HSH data/Coordinated Entry infrastructure. <strong>OTP:</strong> Opioid treatment program; not itself a homeless shelter. <strong>PSH:</strong> Permanent supportive housing; long-term housing plus services. <strong>Rapid rehousing:</strong> Time-limited rental assistance and housing navigation. <strong>Reasonable accommodation:</strong> Modification of policy, practice or service access appropriate to disability-related needs under applicable law. <strong>Safe parking:</strong> Authorized overnight/24-hour vehicle accommodation, usually with rules and sometimes support services. <strong>TAY:</strong> Transitional-age youth, commonly ages 18-24, with local variations. <strong>Warm handoff:</strong> A provider contacts another provider with you, confirms the route, and obtains concrete next steps.</p>
+<h2 id="field-appendix-h-local-agency-stamp-and-corrections-page">FIELD APPENDIX H | Local agency stamp and corrections page</h2>
+<p>LOCAL EMERGENCY / MOBILE CRISIS CONTACT: ___________________________________________________</p>
+<p>PRIMARY HOUSING / COORDINATED ENTRY NAVIGATOR: _____________________________________________</p>
+<p>SAFE PARKING / TRANSPORTATION RESOURCE: __________________________________________________</p>
+<p>LOCAL MEALS / SHOWERS / DAY CENTER: _________________________________________________________</p>
+<p>DISABILITY / LANGUAGE ACCESS CONTACT: _____________________________________________________</p>
+<p>LOCAL LEGAL ADVOCACY / GRIEVANCES: ________________________________________________________</p>
+<p>PETS / VETERINARY CARE / TEMPORARY FOSTER: __________________________________________________</p>
+<p>DISTRIBUTING AGENCY: __________________________ REVIEW DATE: __________ PHONE: ______________</p>
+<p>READER CORRECTION REQUEST: If a phone number is disconnected, an address is wrong, or a service requires a referral not described here, write the provider name, the observed issue, date, and source. Do not disclose anyone&#x27;s confidential shelter location, personal health record, or other sensitive information. An updated edition should identify the change and preserve the ability to verify it.</p>
+<h2 id="verification-addendum-november-5-2026">VERIFICATION ADDENDUM | November 5, 2026</h2>
+<p>Bay Evidence rechecked publicly posted county, city, and provider pages for the directory and emergency card on November 5, 2026 (America/Los_Angeles). Status labels used in the companion CSV and review ledger: <strong>VERIFIED</strong> (fact matches a primary page opened this date), <strong>PARTIALLY VERIFIED</strong> (core route confirmed; hours/address/detail incomplete or conflicting), <strong>UNVERIFIED</strong> (page blocked, missing, or not opened this date), <strong>CORRECTED</strong> (entry changed from v1.0). No telephone audits, no form submissions, and no live bed counts were performed. Entries with unresolved address conflicts keep a verify-before-travel flag.</p>
+<h2 id="source-register-official-and-provider-references">SOURCE REGISTER | Official and provider references</h2>
+<p><strong>Bibliographic and verification note.</strong> Sources identify published claims, not live operations or a phone-audited finding. Provider webpages may change or disappear. Archived or dated pages are marked in service cautions; confirm all street-level details before distribution. No shelter is presumed to have vacant beds. Legal information is general, not case-specific advice. Cite the publisher and original URL when adapting a listing.</p>
+<p><strong><a href="#src-A01">[A01]</a> Alameda County Housing Resource Centers, 2026 transition.</strong> https://health.alamedacountyca.gov/program/housing-resource-center-hrc-access-points/</p>
+<p><strong><a href="#src-A02">[A02]</a> Alameda County Coordinated Entry overview and grievance.</strong> https://health.alamedacountyca.gov/unit/coordinated-entry/</p>
+<p><strong><a href="#src-A03">[A03]</a> Alameda County emergency shelters and vouchers.</strong> https://socialservices.alamedacountyca.gov/our-services/Shelter-and-Housing/Other-Support/emergency-shelters</p>
+<p><strong><a href="#src-A04">[A04]</a> Bay Area Community Services Alameda programs and HRC contacts.</strong> https://bayareacs.org/alameda-county/</p>
+<p><strong><a href="#src-A05">[A05]</a> City of Alameda homeless programs and service schedules.</strong> https://www.alamedaca.gov/CITYWIDE-PROJECTS/Programs-and-Services-Addressing-Homelessness</p>
+<p><strong><a href="#src-A06">[A06]</a> Alameda County Safe Parking program and city partners.</strong> https://health.alamedacountyca.gov/program/safe-parking/</p>
+<p><strong><a href="#src-A07">[A07]</a> City of Berkeley services, shelter and coordinated entry.</strong> https://berkeleyca.gov/safety-health/homeless-services/services-shelter-and-housing-unhoused-people</p>
+<p><strong><a href="#src-A08">[A08]</a> City of Berkeley general homeless resources and shower access.</strong> https://berkeleyca.gov/safety-health/homeless-services</p>
+<p><strong><a href="#src-A09">[A09]</a> City of Oakland: Find a Shelter.</strong> https://www.oaklandca.gov/Community/The-Unhoused-Community/Find-a-Shelter</p>
+<p><strong><a href="#src-A10">[A10]</a> City of Oakland encampment policy (2026).</strong> https://www.oaklandca.gov/Community/The-Unhoused-Community/Homelessness-and-Encampment-Response</p>
+<p><strong><a href="#src-A11">[A11]</a> Operation Dignity: veteran and non-veteran assistance.</strong> https://operationdignity.org/need-assistance/</p>
+<p><strong><a href="#src-A12">[A12]</a> Operation Dignity: transitional and permanent supportive sites.</strong> https://operationdignity.org/our-programs/permanent-supportive-housing/</p>
+<p><strong><a href="#src-A13">[A13]</a> CityTeam Oakland: food and residential programs.</strong> https://www.cityteam.org/get-help/oakland</p>
+<p><strong><a href="#src-A14">[A14]</a> Alameda County Street Health service zones.</strong> https://health.alamedacountyca.gov/program/about-street-health/</p>
+<p><strong><a href="#src-A15">[A15]</a> Alameda County Shelter Health mobile clinics.</strong> https://health.alamedacountyca.gov/program/shelter-health/</p>
+<p><strong><a href="#src-A16">[A16]</a> WeHOPE mobile shower and laundry services.</strong> https://wehope.org/mobilehomelessservices</p>
+<p><strong><a href="#src-A17">[A17]</a> Alameda County Housing Community Supports and Move-In Fund.</strong> https://health.alamedacountyca.gov/program/housing-community-supports/</p>
+<p><strong><a href="#src-A18">[A18]</a> East Oakland Community Project community housing services.</strong> https://www.eocp.net/community-based-services/</p>
+<p><strong><a href="#src-A19">[A19]</a> Alameda County official shelter and housing hub.</strong> https://health.alamedacountyca.gov/need-assistance/shelter-and-housing/</p>
+<p><strong><a href="#src-A20">[A20]</a> Berkeley Shelter Plus Care eligibility and referrals.</strong> https://berkeleyca.gov/safety-health/homeless-services/shelter-plus-care</p>
+<p><strong><a href="#src-A21">[A21]</a> Alameda County HRC county planning and expanded services.</strong> https://health.alamedacountyca.gov/department/housing-homelessness-services/</p>
+<p><strong><a href="#src-C01">[C01]</a> Contra Costa Health Get Help: 211, CORE, CARE, shelter referrals.</strong> https://www.cchealth.org/services-and-programs/homeless-services/get-help</p>
+<p><strong><a href="#src-C02">[C02]</a> Contra Costa Health CORE outreach.</strong> https://www.cchealth.org/services-and-programs/homeless-services/c-o-r-e-outreach</p>
+<p><strong><a href="#src-C03">[C03]</a> Contra Costa Health: adult emergency shelters.</strong> https://www.cchealth.org/services-and-programs/homeless-services/adult-services/emergency-shelter-for-adults</p>
+<p><strong><a href="#src-C04">[C04]</a> Contra Costa Health: Calli House youth program.</strong> https://www.cchealth.org/services-and-programs/homeless-services/youth-services/drop-in-and-shelter</p>
+<p><strong><a href="#src-C05">[C05]</a> Contra Costa Health homelessness FAQs.</strong> https://www.cchealth.org/services-and-programs/homeless-services/homelessness-faqs</p>
+<p><strong><a href="#src-C06">[C06]</a> Contra Costa Health permanent supportive housing.</strong> https://www.cchealth.org/services-and-programs/homeless-services/adult-services/supportive-housing</p>
+<p><strong><a href="#src-C07">[C07]</a> Contra Costa Health Philip Dorn medical respite.</strong> https://www.cchealth.org/services-and-programs/homeless-services/adult-services/respite-center</p>
+<p><strong><a href="#src-C08">[C08]</a> Contra Costa Crisis Center / 211 network (page path changed).</strong> Prefer county Get Help + 211cc.org; Crisis Center site root https://www.crisis-center.org/ (former /get-help/homeless-services/ returned 404 on 2026-11-05).</p>
+<p><strong><a href="#src-C09">[C09]</a> Trinity Center official programs and daily services.</strong> https://www.trinitycenterwc.org/programs/</p>
+<p><strong><a href="#src-C10">[C10]</a> Contra Costa and Solano Food Bank service locator.</strong> https://www.foodbankccs.org/find-food/foodbycity/</p>
+<p><strong><a href="#src-C11">[C11]</a> Contra Costa Health permanent housing and CoC entry.</strong> https://www.cchealth.org/services-and-programs/homeless-services/continuum-of-care</p>
+<p><strong><a href="#src-C12">[C12]</a> Contra Costa Employment &amp; Human Services housing providers.</strong> https://ehsd.org/overview/housing-homeless-services/</p>
+<p><strong><a href="#src-C13">[C13]</a> Contra Costa Health service system and 2026 policies.</strong> https://www.cchealth.org/services-and-programs/homeless-services</p>
+<p><strong><a href="#src-C14">[C14]</a> Contra Costa Health 2026 point-in-time research.</strong> https://www.cchealth.org/Home/Components/News/News/1073/415</p>
+<p><strong><a href="#src-F01">[F01]</a> San Francisco homelessness emergency and CE overview.</strong> https://www.homesanfrancisco.org/emergency/</p>
+<p><strong><a href="#src-F02">[F02]</a> San Francisco resource directory and 311/211.</strong> https://www.homesanfrancisco.org/resources-for-the-unhoused/</p>
+<p><strong><a href="#src-F03">[F03]</a> ECS Adult Coordinated Entry access point and city clinical locations (2026 guide).</strong> https://media.api.sf.gov/documents/Treatment_Navigation_Guide.pdf</p>
+<p><strong><a href="#src-F04">[F04]</a> Compass: Central City family Access Point.</strong> https://www.compass-sf.org/emergency-housing-assitance</p>
+<p><strong><a href="#src-F05">[F05]</a> Catholic Charities: Mission Family Access Point.</strong> https://catholiccharitiessf.org/mission-access-point/</p>
+<p><strong><a href="#src-F06">[F06]</a> Catholic Charities: Bayview family Access Point.</strong> https://catholiccharitiessf.org/bayview-access-point/</p>
+<p><strong><a href="#src-F07">[F07]</a> San Francisco adult shelter placements: MSC South.</strong> https://svdp-sf.org/programs-and-services/homeless-services/msc-south/</p>
+<p><strong><a href="#src-F08">[F08]</a> Felton Institute Bayview Drop-In Center current hours.</strong> https://felton.org/social-services/adult/bayview-drop-in-center/</p>
+<p><strong><a href="#src-F09">[F09]</a> St. Anthony Hygiene Hub current schedule and access.</strong> https://www.stanthonysf.org/services/hygiene-hub/</p>
+<p><strong><a href="#src-F10">[F10]</a> GLIDE Welcome Center resource services.</strong> https://www.glide.org/programs/welcome-center/</p>
+<p><strong><a href="#src-F11">[F11]</a> Larkin Street Youth engagement and community center.</strong> https://larkinstreetyouth.org/drop-in/</p>
+<p><strong><a href="#src-F12">[F12]</a> San Francisco coordinated street response 311.</strong> https://www.sf.gov/coordinated-street-response-program-1</p>
+<p><strong><a href="#src-F13">[F13]</a> San Francisco DPH shelter health.</strong> https://www.sf.gov/shelter-health</p>
+<p><strong><a href="#src-F14">[F14]</a> City family homeless resources and shelter access (Raphael House).</strong> https://www.raphaelhouse.org/help-for-homeless-families-individuals/</p>
+<p><strong><a href="#src-F15">[F15]</a> LavaMae: guide to partner showers; no longer operates direct services.</strong> https://www.lavamae.org/local</p>
+<p><strong><a href="#src-F16">[F16]</a> San Francisco Homeless Youth Coordinated Entry list.</strong> https://hsh.archive.sf.gov/wp-content/uploads/2024/01/LHCBCE_1.9.24.pdf</p>
+<p><strong><a href="#src-F17">[F17]</a> Compass San Francisco: services and family basics.</strong> https://www.compass-sf.org/get-help</p>
+<p><strong><a href="#src-F18">[F18]</a> San Francisco Shelter Grievance Policy ordinance (archived regulations).</strong> https://hsh.archive.sf.gov/wp-content/uploads/2023/06/SGO-Regulations.pdf</p>
+<p><strong><a href="#src-F19">[F19]</a> 2025 Embarcadero SAFE Navigation Center overview.</strong> https://media.api.sf.gov/documents/August_2025_HSH_Embarcadero_Written_Report.pdf</p>
+<p><strong><a href="#src-F20">[F20]</a> San Francisco Coordinated Entry problem-solving guide.</strong> https://www.sf.gov/documents/38075/HSH_Problem_Solving_Guide_7.1.24_V2.pdf</p>
+<p><strong><a href="#src-F21">[F21]</a> 2026 San Francisco coordinated-entry provider list.</strong> https://media.api.sf.gov/documents/LHCBCE_2.10.2026_v1.pdf</p>
+<p><strong><a href="#src-F23">[F23]</a> Division Circle Navigation Center current pet-friendly operator page.</strong> https://svdp-sf.org/programs-and-services/homeless-services/division-circle/</p>
+<p><strong><a href="#src-F24">[F24]</a> San Francisco navigation center case-by-case referral and pet guidance.</strong> https://sfpublicworks.org/navigationcenter</p>
+<p><strong><a href="#src-F25">[F25]</a> San Francisco shelter formal grievance policy (2021, verify current).</strong> https://www.sf.gov/sites/default/files/2024-12/Shelter%20Grievance%20Policy%20Final%208-18-21.pdf</p>
+<p><strong><a href="#src-A22">[A22]</a> Alameda county CE grievance policy.</strong> https://homelessness.acgov.org/homelessness-assets/docs/coordinated-entry/CE-Grievance-Policy-2021.04.14.pdf</p>
+<p><strong><a href="#src-F22">[F22]</a> San Francisco rental help / older provider contact directory (verify currency).</strong> https://www.sf.gov/sites/default/files/2023-07/598%20Rental%20Assistance%20Referral%20List%207.12.23%5B8%5D.pdf</p>
+<p><strong><a href="#src-F22b">[F22b]</a> San Francisco DAHLIA housing portal (applications).</strong> https://housing.sfgov.org/ — distinct from the rental-assistance referral PDF previously used as F22.</p>
+<p><strong><a href="#src-X01">[X01]</a> U.S. HUD coordinated entry reference.</strong> https://www.hudexchange.info/homelessness-assistance/coordinated-entry/</p>
+<p><strong><a href="#src-X02">[X02]</a> HUD Fair Housing: disability rights.</strong> https://www.hud.gov/program_offices/fair_housing_equal_opp/disability_overview</p>
+<p><strong><a href="#src-X03">[X03]</a> HUD emergency housing vouchers and housing discrimination reference.</strong> https://www.hud.gov/program_offices/fair_housing_equal_opp</p>
+<p><strong><a href="#src-X04">[X04]</a> California 211 network.</strong> https://211ca.org/</p>
+<p><strong><a href="#src-X05">[X05]</a> CalFresh BenefitsCal.</strong> https://benefitscal.com/</p>
+<p><strong><a href="#src-X06">[X06]</a> VA National Call Center for Homeless Veterans.</strong> https://www.va.gov/homeless/nationalcallcenter.asp</p>
+<p><strong><a href="#src-X07">[X07]</a> National Domestic Violence Hotline.</strong> https://www.thehotline.org/</p>
+<p><strong><a href="#src-X08">[X08]</a> California School Homeless Education: McKinney-Vento.</strong> https://www.cde.ca.gov/sp/hs/</p>
+<p><strong><a href="#src-X09">[X09]</a> California Homeless Coordinating and Financing Council.</strong> https://bcsh.ca.gov/calich/</p>
+<p><strong><a href="#src-A23">[A23]</a> Alameda County Housing &amp; Community Development: Shelters, safe parking and support (live resource list).</strong> https://www.acgov.org/cda/get-help.htm</p>
+<p><strong><a href="#src-F26">[F26]</a> St Vincent de Paul Society SF: MSC, Division Circle and TAY Urgent Accommodation (provider).</strong> https://svdp-sf.org/programs-and-services/homeless-services/</p></article>
+</body></html>
