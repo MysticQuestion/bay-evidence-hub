@@ -1,7 +1,47 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-09T23:09:12.179Z",
+  "updatedAt": "2026-11-10T20:36:12.660Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-ea17b61f5c2f9bd4",
+      "dedupeKey": "doi:10.1177/17579139261502674",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "The health and wellbeing impacts of creative activity for people who have experienced homelessness: a rapid scoping review",
+      "authors": [
+        "F Riley",
+        "C Cooper",
+        "M Lhussier",
+        "C Bilby",
+        "T Astley"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/17579139261502674",
+      "canonicalUrl": "https://doi.org/10.1177/17579139261502674",
+      "publicationDate": "2026-11-10",
+      "retrievalDate": "2026-11-10T20:36:12.660Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-73d15d82cab48d2e",
       "dedupeKey": "doi:10.1007/s10611-026-10312-2",
