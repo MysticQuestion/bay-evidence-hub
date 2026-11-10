@@ -51,60 +51,16 @@ const REPORTS = [
   },
 ] as const;
 
-const SERIES = [
-  {
-    name: "Evidence Brief",
-    question: "What does the current record and research show, and with what confidence?",
-    cadence: "Bi-weekly (same interval as Follow the Money)",
-    filename: "evidence-brief-YYYY-MM-DD.pdf",
-  },
-  {
-    name: "Follow the Money Brief",
-    question:
-      "Where did the dollars go, who controlled them, and what durable result is documented?",
-    cadence: "Bi-weekly (same interval as Evidence Brief)",
-    filename: "follow-the-money-brief-YYYY-MM-DD.pdf",
-  },
-] as const;
-
 function ReportsArchivePage() {
   return (
     <>
       <PageHeader
-        eyebrow="Citizens Transparency Institute · Saga Solutions Research"
+        eyebrow="Bay Evidence"
         title="Research Reports"
-        lede="Published research and evidence briefs are separated from documents still under editorial review, with status, scope, sources, limitations, and available formats stated for each work."
+        lede="Published research on housing insecurity and homelessness, with sources, methods, and downloadable editions."
       />
 
       <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
-        <section aria-labelledby="series-title" className="mb-16">
-          <div className="border-b-2 border-[var(--stone-ink)] pb-3">
-            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">
-              Publication system
-            </div>
-            <h2 id="series-title" className="mt-2 font-serif text-4xl">
-              Two recurring research formats
-            </h2>
-          </div>
-          <div className="mt-8 grid gap-6 md:grid-cols-2">
-            {SERIES.map((s) => (
-              <article key={s.name} className="border border-border p-6">
-                <div className="small-caps text-xs text-brick">{s.name}</div>
-                <p className="mt-3 font-serif text-xl leading-snug">{s.question}</p>
-                <p className="mt-4 text-sm text-muted-foreground">{s.cadence}</p>
-                <p className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                  {s.filename}
-                </p>
-              </article>
-            ))}
-          </div>
-          <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            Each publication should identify its evidentiary status and provide only formats that
-            are actually available. Internal production plans remain in the repository rather than
-            on public pages.
-          </p>
-        </section>
-
         <section aria-labelledby="published-reports-title">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
             <div>
@@ -175,7 +131,7 @@ function ReportsArchivePage() {
         <section className="mt-14 grid gap-5 border-t border-border pt-8 md:grid-cols-2 lg:grid-cols-4">
           <ArchiveLink
             to="/source-landscape"
-            title="Source Landscape"
+            title="Source directory"
             text="Review the principal national, California, research, advocacy, legal, service, and journalism sources by evidentiary role."
           />
           <ArchiveLink
@@ -190,8 +146,8 @@ function ReportsArchivePage() {
           />
           <ArchiveLink
             to="/follow-the-money"
-            title="Follow the Money"
-            text="Accountability chain, chain breaks, and verified spend anchors."
+            title="Public spending"
+            text="Funding allocations, contracts, and expenditure records."
           />
         </section>
       </main>

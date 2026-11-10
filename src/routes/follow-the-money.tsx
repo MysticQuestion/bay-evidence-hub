@@ -6,7 +6,7 @@ import { SPEND_ROWS, HHAP_HOMEKEY_TOTAL } from "@/lib/data/spending";
 export const Route = createFileRoute("/follow-the-money")({
   head: () => ({
     meta: [
-      { title: "Follow the Money · Framework + Partial Ledger · Bay Evidence" },
+      { title: "Public spending · Bay Evidence" },
       {
         name: "description",
         content:
@@ -29,22 +29,22 @@ const QUESTIONS = [
 
 const CHAIN_BREAKS = [
   {
-    break: "Appropriation ≠ expenditure",
+    break: "Spending authority and payments",
     detail:
       "Adopted budgets and award notices state authority to spend. They do not prove dollars left the treasury or reached a provider.",
   },
   {
-    break: "Expenditure ≠ people served",
+    break: "Payments and service delivery",
     detail:
       "Contract payments can be made without a published count of unique individuals who received the funded service in the same period.",
   },
   {
-    break: "Placement ≠ retention",
+    break: "Housing placement and retention",
     detail:
       "A housing placement is an output. Durable outcome requires retention and return-to-homelessness measures over defined intervals.",
   },
   {
-    break: "State program totals ≠ local outcome trails",
+    break: "Statewide totals and local outcomes",
     detail:
       "The California State Auditor (Report 2023-102.1) found Cal ICH had not continued statewide cost-and-outcome tracking after its 2023 assessment covering FY 2018–19 through 2020–21.",
   },
@@ -64,26 +64,22 @@ function FollowMoneyPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Fiscal Accountability · Framework + Partial Ledger"
-        title="Follow the money all the way to durable outcomes"
+        eyebrow="Funding records"
+        title="Public spending"
         lede="This is a published method and a partial ledger, not yet a comprehensive expenditure-to-outcome database. A spending total does not show what was delivered or whether conditions improved."
       />
       <main className="mx-auto max-w-6xl space-y-12 px-6 py-10">
         <section className="border-l-4 border-brick bg-muted/20 p-5 text-sm leading-relaxed text-foreground/85">
-          <strong>Current status:</strong> framework + partial ledger. The page is intentionally
-          explicit about where the chain breaks. Rows are not described as complete unless
-          appropriation, expenditure, delivery, people served, and durable outcome evidence can be
+          <strong>Coverage:</strong> this ledger is partial. A complete record requires
+          appropriation, expenditure, delivery, people served, and durable outcome evidence to be
           matched for the same program and period.
         </section>
 
         <section className="border border-border p-6">
-          <div className="small-caps text-xs text-brick">Publication track</div>
+          <div className="small-caps text-xs text-brick">Related records</div>
           <p className="mt-3 text-sm leading-relaxed text-foreground/85">
-            Follow the Money briefs may be published alongside Evidence Briefs when the source
-            record is strong enough. One series asks what the evidence record shows; this series
-            asks where the dollars went and what durable result is documented. The on-site ledger
-            remains partial until that chain can be demonstrated across more programs and
-            jurisdictions.
+            Published reports and the program ledger provide additional funding records,
+            source documents, and limitations.
           </p>
           <div className="mt-4 flex flex-wrap gap-4 text-sm">
             <Link to="/reports" className="font-semibold text-brick hover:underline">
@@ -96,7 +92,7 @@ function FollowMoneyPage() {
         </section>
 
         <section>
-          <div className="small-caps text-xs text-brick">The accountability chain</div>
+          <div className="small-caps text-xs text-brick">Funding and outcome records</div>
           <div className="mt-5 flex flex-wrap items-center gap-2">
             {MONEY_CHAIN.map((step, index) => (
               <span key={step} className="contents">
@@ -113,30 +109,9 @@ function FollowMoneyPage() {
           </div>
         </section>
 
-        <section className="grid gap-8 md:grid-cols-2">
-          <div className="border border-border p-6">
-            <div className="small-caps text-xs text-brick">The weak question</div>
-            <p className="mt-3 font-serif text-2xl">“How much did government spend?”</p>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Appropriation does not establish expenditure. Expenditure does not establish access.
-              Access does not establish a durable result.
-            </p>
-          </div>
-          <div className="border border-border p-6">
-            <div className="small-caps text-xs text-brick">The stronger question</div>
-            <p className="mt-3 font-serif text-2xl">
-              “What did the money buy, who delivered it, who received it, and what happened next?”
-            </p>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              The answer should identify the population served, the time period, the outcome
-              measured, and whether the result lasted.
-            </p>
-          </div>
-        </section>
-
         <section>
           <div className="small-caps text-xs text-brick">
-            Seven questions for every funding claim
+            Review criteria
           </div>
           <ol className="mt-5 divide-y divide-border border-y border-border">
             {QUESTIONS.map((question, index) => (
@@ -150,9 +125,9 @@ function FollowMoneyPage() {
 
         <section>
           <div className="small-caps text-xs text-brick">
-            Where the public record usually breaks
+            Record limitations
           </div>
-          <h2 className="mt-2 font-serif text-3xl">Chain breaks</h2>
+          <h2 className="mt-2 font-serif text-3xl">Gaps in the spending record</h2>
           <div className="mt-6 divide-y divide-border border-y border-border">
             {CHAIN_BREAKS.map((item) => (
               <div key={item.break} className="grid gap-2 py-5 md:grid-cols-[16rem_1fr]">

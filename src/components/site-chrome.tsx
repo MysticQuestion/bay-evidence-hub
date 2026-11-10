@@ -20,18 +20,18 @@ function applyTheme(theme: "light" | "dark") {
 const MOBILE_NAV = [
   { to: "/", label: "Home", icon: Home },
   { to: "/news", label: "News", icon: Newspaper },
-  { to: "/library", label: "Evidence", icon: Library },
+  { to: "/library", label: "Library", icon: Library },
   { to: "/reports", label: "Reports", icon: BookOpen },
   { to: "/get-help", label: "Get help", icon: LifeBuoy },
 ] as const;
 
 const NAV = [
-  { to: "/changes", label: "Latest" },
-  { to: "/reports", label: "Investigations" },
-  { to: "/library", label: "Evidence" },
+  { to: "/news", label: "News" },
+  { to: "/reports", label: "Reports" },
+  { to: "/library", label: "Library" },
   { to: "/data", label: "Data" },
   { to: "/documents", label: "Documents" },
-  { to: "/counties", label: "Places" },
+  { to: "/counties", label: "Counties" },
   { to: "/get-help", label: "Get Help" },
 ] as const;
 
@@ -147,9 +147,7 @@ export function SiteFooter() {
             />
             <div className="font-serif text-3xl font-semibold">Bay Evidence</div>
             <p className="prime-footer-muted mt-3 max-w-xl leading-relaxed">
-              Independent investigative research, public records, data, and accountability reporting
-              on homelessness, housing instability, displacement, and the public systems responding
-              to them in the San Francisco Bay Area.
+              Independent reporting and research on housing and homelessness in the Bay Area.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
               Published by Pure Street™
@@ -158,10 +156,8 @@ export function SiteFooter() {
               {EDITORIAL_EMAIL}
             </a>
           </div>
-          <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
-              Trust & standards
-            </div>
+          <details className="footer-disclosure">
+            <summary>Publication policies</summary>
             <nav className="prime-footer-muted mt-4 grid gap-2" aria-label="Publication policies">
               <Link to="/standards">Editorial standards</Link>
               <Link to="/about-contact">About and contact</Link>
@@ -171,11 +167,9 @@ export function SiteFooter() {
               <Link to="/privacy">Privacy</Link>
               <Link to="/terms">Terms</Link>
             </nav>
-          </div>
-          <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
-              Governance & funding
-            </div>
+          </details>
+          <details className="footer-disclosure">
+            <summary>Funding</summary>
             <nav
               className="prime-footer-muted mt-4 grid gap-2"
               aria-label="Governance and funding links"
@@ -192,21 +186,17 @@ export function SiteFooter() {
                 Public policy files ↗
               </a>
             </nav>
-          </div>
-          <div>
-            <div className="font-mono text-[10px] uppercase tracking-[.16em]">
-              Evidence infrastructure
-            </div>
+          </details>
+          <details className="footer-disclosure">
+            <summary>Research and archives</summary>
             <nav
               className="prime-footer-muted mt-4 grid gap-2"
-              aria-label="Evidence infrastructure links"
+              aria-label="Research and archives links"
             >
-              <Link to="/week-in-evidence">Monthly Evidence Digest</Link>
-              <Link to="/people">Journalist Directory</Link>
               <Link to="/library">Evidence library</Link>
               <Link to="/source-landscape">Public source map</Link>
               <Link to="/documents">Primary documents</Link>
-              <Link to="/follow-the-money">Follow the Money · partial ledger</Link>
+              <Link to="/follow-the-money">Public spending · partial ledger</Link>
               <Link to="/timeline">Chronology</Link>
               <Link to="/changes">Changes</Link>
               <Link to="/citizens-transparency">Citizens Transparency project</Link>
@@ -218,8 +208,12 @@ export function SiteFooter() {
             <a className="mt-4 inline-block" href={SUPPORT_URL}>
               Project support ↗
             </a>
-          </div>
+          </details>
         </div>
+        <nav className="footer-featured-links" aria-label="Publication directories">
+          <Link to="/week-in-evidence">Monthly Evidence Digest</Link>
+          <Link to="/people">Journalist Directory</Link>
+        </nav>
         <div className="prime-footer-muted mt-10 flex flex-wrap justify-between gap-3 border-t border-current pt-5 font-mono text-[10px] uppercase tracking-[.12em]">
           <span>© {new Date().getFullYear()} Bay Evidence</span>
           <span>No display advertising · Project support is not represented as tax-deductible</span>

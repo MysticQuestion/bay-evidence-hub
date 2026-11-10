@@ -71,7 +71,7 @@ function LibraryPage() {
     <>
       <PageHeader
         eyebrow="Evidence Library"
-        title="Research, records, and reporting"
+        title="Evidence library"
         lede="Search public data, audits, scholarship, policy research, journalism, documentary work, and official records used by Bay Evidence. Core editorial coverage begins with Alameda, San Francisco, and Contra Costa; regional and California sources remain when they materially inform those questions."
       />
       <main className="mx-auto max-w-7xl px-6 py-10">

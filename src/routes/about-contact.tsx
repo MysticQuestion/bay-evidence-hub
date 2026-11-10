@@ -9,7 +9,7 @@ const PUBLICATION_DESKS = [
   ["Evidence", "/library", "Research, audits, records, and literature"],
   ["Data", "/data", "Counts, comparisons, trends, and data quality"],
   ["Public systems", "/follow-the-money", "Funding, contracts, implementation, and outcomes"],
-  ["Places", "/counties", "County and city evidence rooms"],
+  ["Places", "/counties", "County and city reporting"],
   ["Help", "/get-help", "Practical resources and public-service information"],
 ] as const;
 
@@ -40,7 +40,7 @@ function AboutContactPage() {
         <section className="grid gap-8 md:grid-cols-[1fr_1fr]">
           <div>
             <div className="small-caps text-xs text-brick">Purpose</div>
-            <h2 className="mt-3 font-serif text-3xl">A focused regional evidence record</h2>
+            <h2 className="mt-3 font-serif text-3xl">Coverage</h2>
             <p className="mt-4 leading-relaxed text-foreground/85">
               Bay Evidence brings together research, public data, audits, official records,
               journalism, and original analysis concerning housing instability, homelessness,
@@ -65,7 +65,7 @@ function AboutContactPage() {
 
         <section className="border-y border-border py-8">
           <div className="small-caps text-xs text-brick">Publication desks</div>
-          <h2 className="mt-3 font-serif text-3xl">How the public record is organized</h2>
+          <h2 className="mt-3 font-serif text-3xl">Sections</h2>
           <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">
             Bay Evidence separates investigations, source material, data, fiscal accountability,
             place-based research, and practical resources so readers can move from a claim to the
@@ -103,7 +103,7 @@ function AboutContactPage() {
 
         <section className="border-b border-border pb-8">
           <div className="small-caps text-xs text-brick">Funding and conflicts</div>
-          <h2 className="mt-3 font-serif text-3xl">Independence should be inspectable</h2>
+          <h2 className="mt-3 font-serif text-3xl">Funding and conflicts of interest</h2>
           <div className="mt-4 max-w-4xl space-y-3 text-sm leading-relaxed text-foreground/85">
             <p>
               Bay Evidence is currently independently supported. The project may pursue research
@@ -124,14 +124,14 @@ function AboutContactPage() {
           <div className="small-caps text-xs text-brick">Editorial standards</div>
           <div className="mt-5 grid gap-6 md:grid-cols-3">
             <article>
-              <h2 className="font-serif text-2xl">Evidence before certainty</h2>
+              <h2 className="font-serif text-2xl">Source verification</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 Claims are linked to sources, evidence tiers, methodology notes, and unresolved
                 questions.
               </p>
             </article>
             <article>
-              <h2 className="font-serif text-2xl">Corrections are public</h2>
+              <h2 className="font-serif text-2xl">Corrections policy</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 Substantive corrections are logged rather than silently disappearing into revised
                 copy.
@@ -150,7 +150,7 @@ function AboutContactPage() {
         <section className="grid gap-8 md:grid-cols-2">
           <div>
             <div className="small-caps text-xs text-brick">Editorial contact</div>
-            <h2 className="mt-3 font-serif text-3xl">There is a direct desk address</h2>
+            <h2 className="mt-3 font-serif text-3xl">Contact the editorial desk</h2>
             <p className="mt-4 leading-relaxed text-foreground/85">
               Journalists, records custodians, researchers, sources, readers seeking a correction,
               and people with publication or privacy questions can contact the editorial desk
@@ -175,7 +175,7 @@ function AboutContactPage() {
           </div>
           <div>
             <div className="small-caps text-xs text-brick">Methods and policies</div>
-            <h2 className="mt-3 font-serif text-3xl">Review the public standards</h2>
+            <h2 className="mt-3 font-serif text-3xl">Publication policies</h2>
             <div className="mt-5 flex flex-col items-start gap-3 text-sm">
               <Link to="/methodology" className="font-semibold text-brick hover:underline">
                 Methodology →

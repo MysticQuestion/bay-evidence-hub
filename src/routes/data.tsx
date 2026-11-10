@@ -52,7 +52,7 @@ function DataPage() {
     <>
       <PageHeader
         eyebrow="Data"
-        title="Counts, indicators, comparisons, and change over time"
+        title="Housing and homelessness data"
         lede="Use public data carefully. A count, rate, service total, spending figure, or housing outcome means little without its definition, geography, time period, and method."
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
@@ -125,11 +125,6 @@ function DataPage() {
           ))}
         </div>
 
-        <p className="mt-8 border-l-4 border-brick pl-4 text-sm leading-relaxed text-muted-foreground">
-          Geographic visualization will return only when Bay Evidence has an actual map product
-          worth publishing. The former placeholder route now redirects here rather than presenting
-          an unfinished room.
-        </p>
       </main>
     </>
   );
