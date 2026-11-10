@@ -27,15 +27,15 @@ function CountiesPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Places"
-        title="Three counties, finished before expansion"
+        eyebrow="Local reporting"
+        title="County coverage"
         lede="Bay Evidence begins with Alameda, San Francisco, and Contra Costa: a connected regional corridor with distinct homelessness systems, housing markets, public agencies, and accountability records. Broader Bay Area coverage will be added only when the source base is strong enough to support it."
       />
       <main className="mx-auto max-w-6xl px-6 py-10">
         <section className="mb-10">
           <div className="stone-section-kicker">The region is the jurisdiction</div>
           <h2 className="mt-3 max-w-3xl font-serif text-3xl">
-            Public systems cross water, county lines, funding streams, and agency boundaries.
+            Regional agencies and shared programs
           </h2>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
             Bay Evidence uses place as an analytical unit rather than scenery. County evidence rooms
@@ -55,7 +55,7 @@ function CountiesPage() {
           <div className="stone-section-kicker">Oakland depth desk</div>
           <div className="mt-3 grid gap-8 lg:grid-cols-[1fr_1.2fr]">
             <div>
-              <h2 className="font-serif text-3xl">One city, several public systems</h2>
+              <h2 className="font-serif text-3xl">City and county responsibilities</h2>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                 Oakland is a depth area inside a regional publication. Service requests, spending,
                 housing, encampment policy, contracts, workforce initiatives, and public records are
