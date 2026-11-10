@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-09T09:05:00-08:00",
+  "generated_through": "2026-11-10T07:45:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -71,7 +71,7 @@
         ],
         "date_basis": "Election November 3, 2026; Alameda County Registrar update November 4, 2:07 a.m. PT; statewide call reported election night.",
         "prior_state": "On the ballot, not decided (POL-CA-2026-PROP1-HOUSING-BOND, October 2026 ledger).",
-        "what_changed": "Alameda County preliminary count (Registrar update November 4, 2:07 a.m. PT): 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT). Update November 5 morning: KQED's Associated Press results page showed 4,684,780 yes (59.6%) to 3,174,582 no (40.3%), with AP estimating 60.81% counted. Update November 6 morning: KQED's Associated Press results page showed 5,121,221 yes (60.0%) to 3,411,305 no (39.9%), with AP estimating 63.75% counted; the page still lists the race as called at 10:58 p.m. PT November 3. The Alameda County Registrar still showed Last Updated Wednesday, November 4, 2026; 2:07 AM as of the morning of November 6, with a next scheduled update Friday, November 6 (end of day). Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased total ballots cast from 314,731 to 432,486. Proposition 1 increased to 295,475 yes (71.05%) and 120,391 no (28.95%). KQED's Associated Press statewide index showed 5,859,133 yes (60.5%) to 3,810,738 no (39.4%), with AP estimating 72.06% counted. County and statewide totals remain preliminary; the next Alameda County update is scheduled for November 9. Update November 8: KQED's Associated Press statewide index showed 6,123,493 yes (60.7%) to 3,949,569 no (39.2%), with AP estimating 75.01% counted. The AP call remains unchanged; county and statewide results are not certified. Update November 9 morning: KQED's Associated Press statewide index showed 6,216,179 yes (60.9%) to 3,987,352 no (39.0%), with AP estimating 76.58% counted. The AP call remains unchanged. Alameda County had not posted its scheduled November 9 update as of this review.",
+        "what_changed": "Alameda County preliminary count (Registrar update November 4, 2:07 a.m. PT): 211,346 yes (69.86%), 91,167 no (30.14%). Statewide: CBS Los Angeles reported an Associated Press projection that Prop 1 passed (Nov. 3, 11:06 p.m. PT). Update November 5 morning: KQED's Associated Press results page showed 4,684,780 yes (59.6%) to 3,174,582 no (40.3%), with AP estimating 60.81% counted. Update November 6 morning: KQED's Associated Press results page showed 5,121,221 yes (60.0%) to 3,411,305 no (39.9%), with AP estimating 63.75% counted; the page still lists the race as called at 10:58 p.m. PT November 3. The Alameda County Registrar still showed Last Updated Wednesday, November 4, 2026; 2:07 AM as of the morning of November 6, with a next scheduled update Friday, November 6 (end of day). Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased total ballots cast from 314,731 to 432,486. Proposition 1 increased to 295,475 yes (71.05%) and 120,391 no (28.95%). KQED's Associated Press statewide index showed 5,859,133 yes (60.5%) to 3,810,738 no (39.4%), with AP estimating 72.06% counted. County and statewide totals remain preliminary; the next Alameda County update is scheduled for November 9. Update November 8: KQED's Associated Press statewide index showed 6,123,493 yes (60.7%) to 3,949,569 no (39.2%), with AP estimating 75.01% counted. The AP call remains unchanged; county and statewide results are not certified. Update November 9 morning: KQED's Associated Press statewide index showed 6,216,179 yes (60.9%) to 3,987,352 no (39.0%), with AP estimating 76.58% counted. The AP call remains unchanged. Alameda County had not posted its scheduled November 9 update as of this review. Update November 10 morning: Alameda County post-election update #2 (Registrar, posted November 9 at 4:59 p.m. PT; 562,851 ballots cast, 57.20% turnout; next updates November 13 and 16): 384,503 yes (71.35%) to 154,400 no (28.65%). KQED's Associated Press statewide index showed 6,727,926 yes (61.0%) to 4,292,877 no (38.9%), with AP estimating 83.28% counted; the AP call is unchanged. November 10 is the last day vote-by-mail ballots postmarked by Election Day can arrive; county and statewide results remain preliminary and uncertified.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "Voter authorization only. No bonds sold, appropriated, awarded or spent. Repayment and capacity estimates remain the LAO's.",
         "status": "PARTIALLY_VERIFIED",
@@ -83,7 +83,7 @@
           "Program guidelines and NOFAs",
           "Bay Area and Oakland awards"
         ],
-        "last_verified": "2026-11-09",
+        "last_verified": "2026-11-10",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.cbsnews.com/losangeles/news/california-proposition-1-state-bonds-housing-affordability/",
@@ -111,7 +111,7 @@
         ],
         "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
         "prior_state": "On the ballot; Oakland City Council adopted a resolution opposing it on October 20 (see the October 2026 ledger).",
-        "what_changed": "Alameda County preliminary (Registrar November 4, 2:07 a.m. PT): 100,979 yes (33.65%), 199,108 no (66.35%). Update November 5 morning: KQED's Associated Press results page showed 3,491,097 yes (44.8%) to 4,297,974 no (55.1%), with AP estimating 60.4% counted; the page was updated November 4 at 6:00 p.m. PT and did not display a race call. Update November 6 morning: KQED's Associated Press results page showed 3,743,736 yes (44.2%) to 4,711,023 no (55.7%), with AP estimating 63.73% counted; the page was updated at 6:58 p.m. PT November 5 and still did not display a race call. Certified result pending. Alameda County Registrar still unchanged after the November 4, 2:07 a.m. update as of the morning of November 6. Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased Proposition 43 to 130,526 yes (31.63%) and 282,153 no (68.37%). KQED's Associated Press statewide index showed 4,162,940 yes (43.4%) to 5,418,233 no (56.5%), with AP estimating 72.04% counted. No race call was displayed on KQED's dedicated page; certification remains pending. The next Alameda County update is scheduled for November 9. Update November 8: KQED's Associated Press statewide index showed 4,309,938 yes (43.1%) to 5,669,139 no (56.8%), with AP estimating 74.98% counted, and listed the race as called at 5:35 p.m. PT November 7. This is a media projection, not certification. Alameda County's next scheduled update remains November 9. Update November 9 morning: KQED's Associated Press statewide index showed 4,349,879 yes (43.0%) to 5,757,562 no (56.9%), with AP estimating 76.55% counted. The AP projection of rejection remains unchanged. Alameda County had not posted its scheduled November 9 update as of this review.",
+        "what_changed": "Alameda County preliminary (Registrar November 4, 2:07 a.m. PT): 100,979 yes (33.65%), 199,108 no (66.35%). Update November 5 morning: KQED's Associated Press results page showed 3,491,097 yes (44.8%) to 4,297,974 no (55.1%), with AP estimating 60.4% counted; the page was updated November 4 at 6:00 p.m. PT and did not display a race call. Update November 6 morning: KQED's Associated Press results page showed 3,743,736 yes (44.2%) to 4,711,023 no (55.7%), with AP estimating 63.73% counted; the page was updated at 6:58 p.m. PT November 5 and still did not display a race call. Certified result pending. Alameda County Registrar still unchanged after the November 4, 2:07 a.m. update as of the morning of November 6. Update November 7: Alameda County's Tier 1 Registrar post-election update (posted November 6 at 5:32 p.m. PT) increased Proposition 43 to 130,526 yes (31.63%) and 282,153 no (68.37%). KQED's Associated Press statewide index showed 4,162,940 yes (43.4%) to 5,418,233 no (56.5%), with AP estimating 72.04% counted. No race call was displayed on KQED's dedicated page; certification remains pending. The next Alameda County update is scheduled for November 9. Update November 8: KQED's Associated Press statewide index showed 4,309,938 yes (43.1%) to 5,669,139 no (56.8%), with AP estimating 74.98% counted, and listed the race as called at 5:35 p.m. PT November 7. This is a media projection, not certification. Alameda County's next scheduled update remains November 9. Update November 9 morning: KQED's Associated Press statewide index showed 4,349,879 yes (43.0%) to 5,757,562 no (56.9%), with AP estimating 76.55% counted. The AP projection of rejection remains unchanged. Alameda County had not posted its scheduled November 9 update as of this review. Update November 10 morning: Alameda County post-election update #2 (Registrar, posted November 9 at 4:59 p.m. PT; 562,851 ballots cast, 57.20% turnout; next updates November 13 and 16): 165,188 yes (30.87%) to 369,984 no (69.13%). KQED's Associated Press statewide index showed 4,663,802 yes (42.7%) to 6,252,556 no (57.2%), with AP estimating 83.23% counted; the AP projection of rejection is unchanged. Results remain preliminary and uncertified.",
         "implementation_status": "AP_PROJECTED_REJECTED_UNCERTIFIED",
         "funding_boundary": "No direct appropriation; the measure would have changed vote thresholds for future voter-proposed special taxes starting January 1, 2027.",
         "status": "PARTIALLY_VERIFIED",
@@ -120,7 +120,7 @@
         "unresolved": [
           "Certified statewide result"
         ],
-        "last_verified": "2026-11-09",
+        "last_verified": "2026-11-10",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.kqed.org/elections/results/california/proposition-43/",
@@ -144,7 +144,7 @@
         ],
         "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
         "prior_state": "Not previously recorded by Bay Evidence.",
-        "what_changed": "Preliminary: 56,505 yes (79.30%), 14,753 no (20.70%). Per KQED's guide, banks under $10 billion in assets, homeowners and office-to-affordable-housing conversions stay exempt; the City estimates up to $13 million a year.",
+        "what_changed": "Preliminary: 56,505 yes (79.30%), 14,753 no (20.70%). Per KQED's guide, banks under $10 billion in assets, homeowners and office-to-affordable-housing conversions stay exempt; the City estimates up to $13 million a year. Update November 10 morning: Alameda County post-election update #2 (Registrar, posted November 9 at 4:59 p.m. PT; 562,851 ballots cast, 57.20% turnout; next updates November 13 and 16): 110,701 yes (81.28%) to 25,492 no (18.72%). The measure needs a simple majority; the result is preliminary and uncertified, and the City's revenue figure remains a projection, not collected revenue.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "Revenue estimate is the City's projection, as reported by KQED; general-fund revenue, not dedicated to housing; nothing collected yet.",
         "status": "PARTIALLY_VERIFIED",
@@ -155,7 +155,7 @@
           "Effective date and City implementation",
           "Primary-source measure text and City revenue analysis not yet reviewed by Bay Evidence"
         ],
-        "last_verified": "2026-11-04",
+        "last_verified": "2026-11-10",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.kqed.org/voterguide/alameda/measure-ff",
@@ -173,7 +173,7 @@
         ],
         "date_basis": "Election November 3, 2026; county update November 4, 2:07 a.m. PT.",
         "prior_state": "Not previously recorded by Bay Evidence.",
-        "what_changed": "Preliminary: 17,270 yes (67.51%), 8,310 no (32.49%). Per the City's June 30 Council item and reporting, the measure caps rent increases at 10% in any 12-month period, including banked annual adjustments.",
+        "what_changed": "Preliminary: 17,270 yes (67.51%), 8,310 no (32.49%). Per the City's June 30 Council item and reporting, the measure caps rent increases at 10% in any 12-month period, including banked annual adjustments. Update November 10 morning: Alameda County post-election update #2 (Registrar, posted November 9 at 4:59 p.m. PT; 562,851 ballots cast, 57.20% turnout; next updates November 13 and 16): 31,722 yes (69.93%) to 13,643 no (30.07%). The measure needs a simple majority; the result is preliminary and uncertified.",
         "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
         "funding_boundary": "No appropriation.",
         "status": "PARTIALLY_VERIFIED",
@@ -184,7 +184,7 @@
           "Effective date",
           "Full list of other ordinance amendments not yet reviewed by Bay Evidence"
         ],
-        "last_verified": "2026-11-04",
+        "last_verified": "2026-11-10",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.sfgate.com/news/bayarea/article/berkeley-measure-x-would-cap-rent-increases-at-22498558.php"
@@ -936,6 +936,112 @@
           "decision": "The queue timestamp refreshed but yielded no new Bay Area-priority primary-source development. Out-of-geography, secondary-only and bibliographic-only candidates were not promoted.",
           "responds_to": [],
           "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-10",
+      "window": "2026-11-09T09:05:00-08:00/2026-11-10T07:45:00-08:00",
+      "ledger": "newsroom run 2026-11-10",
+      "dispositions": [
+        {
+          "item": "November 3 election — Alameda County post-election update #2 and later AP/KQED statewide counts",
+          "label": "PARTIALLY_VERIFIED (preliminary, uncertified)",
+          "decision": "Append to the election brief and the Prop 1, Prop 43, Measure FF and Measure X records. County update #2 (November 9, 4:59 p.m. PT): 562,851 ballots, 57.20% turnout; Prop 1 384,503 yes (71.35%) / 154,400 no; Prop 43 165,188 yes (30.87%) / 369,984 no; Measure FF 110,701 yes (81.28%) / 25,492 no; Measure X 31,722 yes (69.93%) / 13,643 no. Statewide AP via KQED: Prop 1 6,727,926 yes / 4,292,877 no (83.28% counted); Prop 43 4,663,802 yes / 6,252,556 no (83.23% counted). Calls unchanged. Next county updates November 13 and 16.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT",
+            "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX",
+            "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/",
+            "https://www.kqed.org/elections/results/california/proposition-1/",
+            "https://www.kqed.org/elections/results/california/proposition-43/"
+          ]
+        },
+        {
+          "item": "Oakland ordinance 27-0113 (Affordable Housing Trust Fund uses)",
+          "label": "VERIFIED stage (introduced, not adopted)",
+          "decision": "No change. Legistar histories still end at Approved On Introduction and Scheduled for Final Passage (October 20). Final passage is on the November 10 Council agenda; an Assembly summary saying Oakland 'approved' the changes refers to introduction. Recheck November 11.",
+          "responds_to": [],
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/matters/37615/histories",
+            "https://www.assemblyusa.org/entry/oakland/27-0113"
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors October 27 items 16, 20, 33, 34",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold. Granicus still lists the October 27 regular meeting with agenda and video but no minutes as of November 10 morning (October 20 and earlier have minutes). Alternative path: editor may request a clerk action summary.",
+          "responds_to": [],
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors Health Committee, November 9 (HealthPAC policy update; federal response coordination)",
+          "label": "DOCUMENTED_CLAIM (informational items only)",
+          "decision": "Intake, no publication. Both items are informational; no action was scheduled. HealthPAC is the County's coverage program for uninsured residents and is relevant to public-benefits coverage. Next action: read attachments and any minutes before summarizing.",
+          "responds_to": [],
+          "source_urls": [
+            "https://alamedacounty.granicus.com/DocumentViewer.php?file=alamedacounty_07e7d55b8cb9ae5910ee006a5b0b3b77.pdf&view=1"
+          ]
+        },
+        {
+          "item": "Home Together 2030 adoption timing",
+          "label": "DOCUMENTED_CLAIM (scheduled, not adopted)",
+          "decision": "No change. The September 29 work-session deck says the plan goes to the Board for adoption in November 2026; AC Health's plan page says the final plan is expected by year-end. No Board agenda item located yet. Recheck November Board agendas.",
+          "responds_to": [],
+          "source_urls": [
+            "https://alamedacountyca.gov/board/bos_calendar/documents/H_H_BOS_Work_Session_Update.pdf",
+            "https://health.alamedacountyca.gov/home-together-strategic-plan/home-together-2030/"
+          ]
+        },
+        {
+          "item": "Oakland Homelessness Services 2026-2028 RFQ deadline",
+          "label": "CONTINUITY (tool-access failure)",
+          "decision": "City page still returns HTTP 403 to automated access. Last verified deadline is today, November 10, 2:00 p.m. PT. Recheck for addenda or a responder list after the deadline.",
+          "responds_to": [],
+          "source_urls": [
+            "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028"
+          ]
+        },
+        {
+          "item": "San Francisco Tenant Right to Counsel capacity (San Francisco Standard, November 9)",
+          "label": "DOCUMENTED_CLAIM (Tier 3)",
+          "decision": "Intake only. Reports eviction filings on track for nearly 4,000 in 2026 against a program designed for about 2,500 cases, and $3 million in new funding. Needs the Budget and Legislative Analyst report and MOHCD figures before a sourced entry.",
+          "responds_to": [],
+          "source_urls": [
+            "https://sfstandard.com/2026/11/09/tenant-right-to-counsel-program-stretched-rental-eviction-crisis/"
+          ]
+        },
+        {
+          "item": "San Jose Casa de Novo supportive housing proposal, 2188 The Alameda (Hoodline citing Mercury News, November 9)",
+          "label": "DOCUMENTED_CLAIM (proposal stage)",
+          "decision": "Intake only. A 59-unit AB 2162 application replacing 27 transitional units; no approval. Needs the City planning file.",
+          "responds_to": [],
+          "source_urls": [
+            "https://hoodline.com/2026/11/san-jose-developers-eye-six-story-59-unit-supportive-housing-project-near-rose-garden/"
+          ]
+        },
+        {
+          "item": "Homekey+ $115.2 million awards (California City News, November 8)",
+          "label": "SUPERSEDED",
+          "decision": "Restates the October 26 Governor/HCD announcement already in the October package; no new evidence.",
+          "responds_to": [],
+          "source_urls": [
+            "https://www.hcd.ca.gov/about-hcd/newsroom/hkplus-10-26"
+          ]
+        },
+        {
+          "item": "November 9 research-candidate refresh (Springer, employment/property offenses and arrest outcomes)",
+          "label": "UNVERIFIED / NO PUBLICATION",
+          "decision": "Bibliographic metadata only, no geography; not Bay Area priority. Not promoted.",
+          "responds_to": [],
+          "source_urls": [
+            "https://doi.org/10.1007/s10611-026-10312-2"
+          ]
         }
       ]
     }
