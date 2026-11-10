@@ -28,7 +28,7 @@ function HomePage() {
         <ul className="home-headlines">
           {recent.map((item) => (
             <li key={item.id}>
-              <p className="home-meta">{item.county} · Source published <time dateTime={item.publishedAt}>{item.publishedAt}</time></p>
+              <p className="home-meta">{item.geography} · Source published <time dateTime={item.publishedAt}>{item.publishedAt}</time></p>
               <h3><Link to="/news" hash={item.id}>{item.title}</Link></h3>
             </li>
           ))}
