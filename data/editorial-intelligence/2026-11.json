@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-10T08:07:00-08:00",
+  "generated_through": "2026-11-11T08:11:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -33,6 +33,36 @@
   "records": {
     "developments": [
       {
+        "id": "DEV-OAKLAND-2026-11-10-AHTF-ORDINANCE-PASSED",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-11",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=EF631B4B-0D6B-48DE-A4BA-BE9DDACCEAF2&ID=8252826&Options=&Search="
+        ],
+        "evidence_tier": 1,
+        "headline": "Oakland passes ordinance expanding permitted uses of redevelopment trust-fund revenue",
+        "date": "2026-11-10",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "what_changed": "Prior state: Oakland file 27-0113 had been introduced on first reading and was scheduled for final passage on November 10. New state: the City's official Legistar record now lists the ordinance as Passed and gives November 10, 2026 as the final-action date. The amendment allows Affordable Housing Trust Fund revenue distributed under redevelopment-dissolution laws to be used for operating and rental subsidies for housing serving people experiencing homelessness and households with extremely low incomes, and removes the 2027 sunset on using those funds for anti-displacement and homelessness-prevention services.",
+        "operative_stage": "PASSED_EFFECTIVE_DATE_NOT_YET_VERIFIED",
+        "why_it_matters": "The ordinance expands what a defined revenue source may legally support and makes the anti-displacement and homelessness-prevention authority durable beyond 2027. It does not itself appropriate, allocate, award, contract, or spend any money.",
+        "unresolved": [
+          "Signed or conformed ordinance number and effective date",
+          "Final roll-call or consent-calendar action detail",
+          "Amount of redevelopment-dissolution revenue available for these uses",
+          "Future appropriations, program allocations, contracts, expenditures, outputs and outcomes"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-OAKLAND-2026-AHTF-ELI-OPERATING-SUBSIDIES"
+          }
+        ]
+      },
+      {
         "id": "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING",
         "status": "PARTIALLY_VERIFIED",
         "last_verified": "2026-11-06",
@@ -61,6 +91,38 @@
       }
     ],
     "laws_policies_initiatives": [
+      {
+        "id": "POL-OAKLAND-2026-AHTF-ELI-OPERATING-SUBSIDIES",
+        "name": "Oakland Affordable Housing Trust Fund permitted-use amendment (file 27-0113)",
+        "authority": "Oakland City Council ordinance amending Oakland Municipal Code Chapter 15.62",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "date_basis": "Official Legistar status: Passed; final action November 10, 2026",
+        "prior_state": "The ordinance was introduced on first reading; final passage remained scheduled and unverified.",
+        "what_changed": "The official legislative record now lists file 27-0113 as Passed with final action on November 10. The ordinance permits specified redevelopment-dissolution revenue in the Affordable Housing Trust Fund to support operating and rental subsidies for housing serving people experiencing homelessness and extremely low-income households, and removes the 2027 sunset on the use of those funds for anti-displacement and homelessness-prevention services.",
+        "implementation_status": "PASSED_EFFECTIVE_DATE_NOT_YET_VERIFIED",
+        "funding_boundary": "Permitted-use change only. No appropriation, allocation, contract award, expenditure, output or outcome is established by this passage record.",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "The change broadens and extends the City's legal authority to use a defined trust-fund revenue stream for ongoing housing operations, rental assistance, displacement prevention and homelessness prevention. Actual service levels depend on later revenue availability and separate fiscal actions.",
+        "unresolved": [
+          "Ordinance number, mayoral action if required, publication and effective date",
+          "Available fund balance and projected redevelopment-dissolution revenue",
+          "Separate budget and contracting actions"
+        ],
+        "last_verified": "2026-11-11",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=EF631B4B-0D6B-48DE-A4BA-BE9DDACCEAF2&ID=8252826&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-OAKLAND-2026-11-10-AHTF-ORDINANCE-PASSED"
+          }
+        ]
+      },
       {
         "id": "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
         "name": "Proposition 1 (Nov. 3, 2026) housing bond: preliminary result",
@@ -261,6 +323,23 @@
     ],
     "programs_interventions": [],
     "claims_verification": [
+      {
+        "id": "CLM-OAKLAND-27-0113-PASSED",
+        "claim": "Oakland file 27-0113 passed on November 10, 2026, expanding permitted uses of specified Affordable Housing Trust Fund revenue and removing the 2027 sunset for anti-displacement and homelessness-prevention uses.",
+        "assessment": "VERIFIED as to passage status, final-action date and the amendment's stated scope through Oakland's official Legistar record. Not yet verified as to ordinance number, effective date, roll-call detail, available revenue, appropriation, award, expenditure or effect.",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-11-11",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=EF631B4B-0D6B-48DE-A4BA-BE9DDACCEAF2&ID=8252826&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "POL-OAKLAND-2026-AHTF-ELI-OPERATING-SUBSIDIES"
+          }
+        ]
+      },
       {
         "id": "CLM-OAKLAND-LIBERATION-PARK-DEVELOPER-LENDER-STATEMENT",
         "claim": "Black Cultural Zone CDC, Eden Housing and Wells Fargo state (ACCESS Newswire release, November 3, 2026) that they broke ground on the $135 million, 119-home Residences at Liberation Park, affordable to households at 20% to 60% of Alameda County AMI, with 25% of homes reserved for special-needs populations, and that Wells Fargo provided an $82 million construction loan and $57 million in LIHTC equity.",
@@ -934,6 +1013,58 @@
           "responds_to": [
             "DATA-ALAMEDA-2026-PIT-FULL"
           ],
+          "source_urls": [
+            "https://health.alamedacountyca.gov/data-and-reports/point-in-time-count/"
+          ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-11",
+      "window": "2026-11-10T08:08:00-08:00/2026-11-11T08:11:00-08:00",
+      "ledger": "newsroom run 2026-11-11",
+      "dispositions": [
+        {
+          "item": "Oakland file 27-0113 — Affordable Housing Trust Fund permitted-use amendment",
+          "label": "VERIFIED passage / EFFECTIVE DATE UNRESOLVED",
+          "decision": "Publish an update and add linked development, policy and claim records. Official Legistar now lists Passed with final action November 10. Treat this as a change in permitted uses only; do not infer an appropriation, allocation, award, expenditure or outcome.",
+          "responds_to": [
+            "DEV-OAKLAND-2026-11-10-AHTF-ORDINANCE-PASSED",
+            "POL-OAKLAND-2026-AHTF-ELI-OPERATING-SUBSIDIES",
+            "CLM-OAKLAND-27-0113-PASSED"
+          ],
+          "source_urls": [
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=EF631B4B-0D6B-48DE-A4BA-BE9DDACCEAF2&ID=8252826&Options=&Search="
+          ]
+        },
+        {
+          "item": "Oakland Homelessness Services 2026-2028 RFQ",
+          "label": "DEADLINE PASSED / NO AWARD",
+          "decision": "No publication. The official page still establishes only a November 10, 2026 at 2:00 p.m. submission deadline and a future qualified-provider pool. No respondent list, qualification decision, contract award, funding commitment or expenditure was located.",
+          "source_urls": [
+            "https://www.oaklandca.gov/Community/The-Unhoused-Community/Request-for-Qualifications-RFQ-for-Homelessness-services-2026-2028"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0181 — local emergency on homelessness",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold. The November 10 agenda placed the renewal on consent, but the official meeting page still lacks action detail and minutes. Agenda placement is not treated as proof of adoption.",
+          "source_urls": [
+            "https://oakland.legistar.com/MeetingDetail.aspx?GUID=16E1117A-B7DC-4995-8060-55D73A168005&ID=1456405&Options=info%7C&Search="
+          ]
+        },
+        {
+          "item": "Alameda County November 3 election results",
+          "label": "CONTINUITY",
+          "decision": "No new numerical update. The Registrar still lists Post Election Update #2 from November 9 at 4:59 p.m.; the next scheduled update is November 13. Results remain preliminary and uncertified.",
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "Alameda County 2026 PIT full report and dashboards",
+          "label": "DUPLICATE / NO NEW STATE CHANGE",
+          "decision": "No publication. The full report and dashboards remain incorporated in the October evidence package; no correction, revision or new implementation outcome was located.",
           "source_urls": [
             "https://health.alamedacountyca.gov/data-and-reports/point-in-time-count/"
           ]
