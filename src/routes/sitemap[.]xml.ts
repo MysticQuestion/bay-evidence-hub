@@ -122,6 +122,11 @@ const STATIC_PATHS: SitemapEntry[] = [
   // Public downloads that are verified to open (see scripts/check-public-assets.mjs).
   // beyond-visibility-july-2026.pdf is omitted until an intact copy is restored.
   {
+    path: "/documents/Bay_Evidence_Monthly_Digest_October_2026.pdf",
+    changefreq: "yearly",
+    priority: "0.6",
+  },
+  {
     path: "/documents/Bay_Evidence_Monthly_Digest_September_2026.pdf",
     changefreq: "yearly",
     priority: "0.6",
