@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- NOVEMBER 2026 ----------
   {
+    id: "NA-2026-11-10-OAKLAND-AHTF-ORDINANCE",
+    publishedAt: "2026-11-10",
+    title: "Oakland expands permitted uses of redevelopment trust-fund revenue for homelessness and anti-displacement services",
+    publisher: "City of Oakland · Legistar file 27-0113",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Affordable Housing Trust Fund · Rental subsidies · Homelessness prevention · Anti-displacement",
+    articleType: "documentary",
+    sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?GUID=EF631B4B-0D6B-48DE-A4BA-BE9DDACCEAF2&ID=8252826&Options=&Search=",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED passage status and amendment scope · Tier 1 official legislative record · Reviewed November 11. Oakland's official Legistar record lists file 27-0113 as Passed with final action on November 10, 2026. The ordinance amends Oakland Municipal Code Chapter 15.62 to allow Affordable Housing Trust Fund revenue distributed under redevelopment-dissolution laws to support operating and rental subsidies for housing serving people experiencing homelessness and households with extremely low incomes. It also removes the 2027 sunset on using those funds for anti-displacement and homelessness-prevention services. This changes permitted uses; it does not itself appropriate, allocate, award, contract or spend money. The record did not yet provide a conformed ordinance number, effective date or final vote detail. Those items, available revenue and all later fiscal and implementation actions remain unresolved.",
+  },
+  {
     id: "NA-2026-11-06-HUD-2026-PIT-PRELIMINARY",
     publishedAt: "2026-11-06",
     title: "HUD says national homelessness fell 6.3% in 2026, but the underlying AHAR tables are not yet available",
@@ -43,7 +57,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-11-04-ELECTION-HOUSING-MEASURES",
     publishedAt: "2026-11-04",
-    title: "Early returns: Prop 1 housing bond leads statewide and with 70% in Alameda County; Oakland's foreclosure transfer tax and Berkeley's 10% rent-increase cap lead in preliminary counts",
+    title: "Preliminary election results: Proposition 1, Oakland Measure FF, and Berkeley Measure X lead; Proposition 43 trails",
     publisher: "Alameda County Registrar of Voters (Post Election Update #2, Nov. 9, 4:59 p.m.) · KQED / Associated Press live results · KQED voter guide",
     geography: "Alameda County · Oakland · Berkeley · California",
     county: "Alameda",
