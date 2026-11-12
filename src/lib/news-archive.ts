@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- NOVEMBER 2026 ----------
   {
+    id: "NA-2026-11-09-CA-FLEX-POOLS-RFA",
+    publishedAt: "2026-11-09",
+    title: "California opens up to $60 million in flexible housing subsidy grants for county behavioral-health agencies",
+    publisher: "California Department of Health Care Services",
+    geography: "California · Bay Area eligibility",
+    county: "California",
+    topic: "Housing subsidies · Behavioral health · Homelessness prevention · Grant funding",
+    articleType: "documentary",
+    sourceUrl: "https://www.dhcs.ca.gov/news/stakeholder-news-november-9-2026/",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED application stage · Tier 1 state source · Reviewed November 12. DHCS says it released the Flexible Housing Subsidy Pools Investment Grant Request for Applications on November 2, making up to $60 million available to help communities launch or expand Flex Pools serving people with behavioral-health needs who are experiencing or at risk of homelessness. County behavioral-health agencies may apply, and Tribes may participate as Tribal funding partners. DHCS lists an all-applicant webinar on November 12, a Tribal-partner webinar on November 17, office hours on December 3, and an application deadline of December 17, 2026 at 5:00 p.m. PT. The $60 million is a competitive maximum available through the RFA, not a Bay Area allocation, award, executed agreement, disbursement, expenditure, household count or outcome. The linked RFA file returned an access error during review, so detailed scoring, award-range and allowable-cost provisions remain unresolved. Next evidence: accessible RFA text, applications, award notices, agreements, payments, placements and housing-retention measures.",
+  },
+  {
     id: "NA-2026-11-10-OAKLAND-AHTF-ORDINANCE",
     publishedAt: "2026-11-10",
     title: "Oakland expands permitted uses of redevelopment trust-fund revenue for homelessness and anti-displacement services",
