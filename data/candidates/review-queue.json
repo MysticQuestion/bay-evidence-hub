@@ -1,7 +1,317 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-10T20:36:12.660Z",
+  "updatedAt": "2026-11-12T21:05:37.220Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-eead3c0495c0a632",
+      "dedupeKey": "doi:10.1080/19491247.2026.2757274",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Couchsurfing and sleep health: a qualitative study among young Australians experiencing homelessness",
+      "authors": [
+        "Katie Hail-Jares",
+        "Danielle Groton",
+        "Christine Spadola"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/19491247.2026.2757274",
+      "canonicalUrl": "https://doi.org/10.1080/19491247.2026.2757274",
+      "publicationDate": "2026-11-11",
+      "retrievalDate": "2026-11-12T21:05:37.220Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-396608ad1c63f7c4",
+      "dedupeKey": "doi:10.1177/0739456x261484152",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "The Federal Section 811 Programs: Two Paths to Community-Based Supportive Housing for People with Disabilities",
+      "authors": [
+        "Atticus Jaramillo",
+        "Nora Louise Schwaller"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/0739456x261484152",
+      "canonicalUrl": "https://doi.org/10.1177/0739456x261484152",
+      "publicationDate": "2026-11-11",
+      "retrievalDate": "2026-11-12T21:05:37.220Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2158f239d31326b8",
+      "dedupeKey": "doi:10.1177/15404153261504777",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Promoting Equitable Access to Addiction Recovery among Hispanic/Latino Men Experiencing Homelessness",
+      "authors": [
+        "Mary Lashley"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/15404153261504777",
+      "canonicalUrl": "https://doi.org/10.1177/15404153261504777",
+      "publicationDate": "2026-11-12",
+      "retrievalDate": "2026-11-12T21:05:37.220Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d257bd6b44f756a4",
+      "dedupeKey": "doi:10.1080/10530789.2026.2763171",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Multidimensional exclusion, depressive symptoms, and self-Rated health among homeless persons in Spain: a social determinants analysis of the 2022 survey of homeless persons",
+      "authors": [
+        "Fernando Pinto",
+        "María José García-López",
+        "Alfredo Cabezas Ares",
+        "Miguel Ángel García Díaz"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2763171",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2763171",
+      "publicationDate": "2026-11-12",
+      "retrievalDate": "2026-11-12T21:05:37.220Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "behavioral health housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ba7700ccfceeac1a",
+      "dedupeKey": "doi:10.1007/s11524-026-01087-x",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Characterization of Major Health Consequences of People Experiencing Homelessness in Chile",
+      "authors": [
+        "Francisco Idalsoaga",
+        "Luis Antonio Diaz",
+        "Fernanda Contreras",
+        "Oscar Gatica",
+        "Josefina Marcenaro",
+        "Dominga García",
+        "Diego Bustos",
+        "Barbara Ricouz",
+        "David Salinas",
+        "Valentina Espinoza",
+        "Miguel Harfagar",
+        "Pía Venegas",
+        "María Paz Medel",
+        "Carolina Ramirez-Cadiz",
+        "Hanna Blaney",
+        "Maria Spencer-Sandino",
+        "Abe Oudshoorn",
+        "Marco Arrese",
+        "Juan Pablo Arab"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s11524-026-01087-x",
+      "canonicalUrl": "https://doi.org/10.1007/s11524-026-01087-x",
+      "publicationDate": "2026-11-11",
+      "retrievalDate": "2026-11-12T21:05:37.220Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a7b332815ada5b73",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPejJnTjB3X1A0V1ZKNDVFM0FaWE9vYTBYeTFIVnVyTklGZEFVS2prX2U0emRLZVpEcTJsa1h4c1RiNkFRSDY4eTJUX1FkRzY2TEEyMkVuc0h6eHpuOVIyTmRadlBEMWVzdEgydUVIRWlYN3dTbVA1Mk5ESjhxX0dCVGZ2cUxXRUM4WFpJcXVQUkcxeHoxdFFScU1IcE5PM2NRdlZtWkFhX0U?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Local nonprofit's plan to end veteran homelessness in San Francisco is already paying off - The Business Journals",
+      "authors": [],
+      "publisher": "The Business Journals",
+      "publisherUrl": "https://www.bizjournals.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPejJnTjB3X1A0V1ZKNDVFM0FaWE9vYTBYeTFIVnVyTklGZEFVS2prX2U0emRLZVpEcTJsa1h4c1RiNkFRSDY4eTJUX1FkRzY2TEEyMkVuc0h6eHpuOVIyTmRadlBEMWVzdEgydUVIRWlYN3dTbVA1Mk5ESjhxX0dCVGZ2cUxXRUM4WFpJcXVQUkcxeHoxdFFScU1IcE5PM2NRdlZtWkFhX0U?oc=5",
+      "publicationDate": "2026-11-12T18:06:00.000Z",
+      "retrievalDate": "2026-11-12T21:05:37.220Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8b43fdb8be7ca754",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09qUkhsZWk0QmEwdGU4V21LWFFWM3hSdG1aTHRrZGY0aWE0MVJMcmhZeUNoWEsxR0R5dHpEbXZJVHhkam5YU3JCTXJ4cW1XRTMtTDJtbVBjWTRpRThVdDloZkpBcXlRc3RDRFJqM1BER0RjRFlCdmlqcHJzOFJ4SmxVLWtrQzNfaldCaUdvcEQtSGRFeW1Uel9mOWt4Z3MwalExY0I4QW9Sd0JIUHljZjNWQWc?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "$19.3M Detroit project to house homeless residents with disabilities - MLive.com",
+      "authors": [],
+      "publisher": "MLive.com",
+      "publisherUrl": "https://www.mlive.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb09qUkhsZWk0QmEwdGU4V21LWFFWM3hSdG1aTHRrZGY0aWE0MVJMcmhZeUNoWEsxR0R5dHpEbXZJVHhkam5YU3JCTXJ4cW1XRTMtTDJtbVBjWTRpRThVdDloZkpBcXlRc3RDRFJqM1BER0RjRFlCdmlqcHJzOFJ4SmxVLWtrQzNfaldCaUdvcEQtSGRFeW1Uel9mOWt4Z3MwalExY0I4QW9Sd0JIUHljZjNWQWc?oc=5",
+      "publicationDate": "2026-11-12T15:00:00.000Z",
+      "retrievalDate": "2026-11-12T21:05:37.220Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a124e9a296148dae",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMingJBVV95cUxNMmNFSjczUzBmckxGT3FOelBUcUpoTjBicVFqWnFuS1Zzak4tM0MzdklKNVJGREF0aS1vcWNGT1ZmREY3MWEzWlhoQ3ZMd2RreUh1WURqeVUycFc3QlJuSlRoT05sd2ZtNEZHdXV1RjFRSmQ0Tm5iOFpOd1BRLUc4X1p3NXBTQ2VhcXdsRWtncGVTTjJPLU5Pc1ltVDktWDdaRWc5S3VZZW9wUEltaDBBdm9xaGFPNmZ6MjhnUkNNY2pvbC1fMVVwSDlObHRCRXFPelB5dHZvUHM4LWlFbUVEREVXVG55QXNmMzNXYXlEcXB5MGg3RmhOZkk4U0ZyMXVSbmNtMlRhQnBqc3A4MF9MejFlWTNJbzVJOFlHWjhR0gGjAkFVX3lxTE1aT2kwb0g3c2hsR05rVnlZQ1RVTEpLTVJTdWkwQ01YazFXNXFZVmpDS2JEbW5zSTU4SzFPUEZFLWxqTlZOS0pUdXJBTHhSUFNnTzgzNzN0TWgyeFoxdXY5VWNDZWg1OGh1N0xxeHRxa3NZeDdFTWRXYVh0aElxOG8wYmVPTC1xUzJvWS1NLVVTay0wbmFIanF4bDc5VERlMTZEVTdBbE1qQ0wtXzEtSkFHZVg4NXRMTkd6M3RDZmJYbHJRRnozWkpELXAxUm42bEV6ZWhKanlqYnd4UG9kb2h6TUw1VmNvSk0tY3NwTlZaM2hXMm14c0hMQ2lseFVwWjBZZ29BRlYwMEYwd1Z6alB3ZUxpWUg4Ry1rdkxJZlpHZW94SQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Salinas officials report $9.7 million in homeless services spending, and look at more potential solutions. - Monterey County Weekly",
+      "authors": [],
+      "publisher": "Monterey County Weekly",
+      "publisherUrl": "https://www.montereycountynow.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxNMmNFSjczUzBmckxGT3FOelBUcUpoTjBicVFqWnFuS1Zzak4tM0MzdklKNVJGREF0aS1vcWNGT1ZmREY3MWEzWlhoQ3ZMd2RreUh1WURqeVUycFc3QlJuSlRoT05sd2ZtNEZHdXV1RjFRSmQ0Tm5iOFpOd1BRLUc4X1p3NXBTQ2VhcXdsRWtncGVTTjJPLU5Pc1ltVDktWDdaRWc5S3VZZW9wUEltaDBBdm9xaGFPNmZ6MjhnUkNNY2pvbC1fMVVwSDlObHRCRXFPelB5dHZvUHM4LWlFbUVEREVXVG55QXNmMzNXYXlEcXB5MGg3RmhOZkk4U0ZyMXVSbmNtMlRhQnBqc3A4MF9MejFlWTNJbzVJOFlHWjhR0gGjAkFVX3lxTE1aT2kwb0g3c2hsR05rVnlZQ1RVTEpLTVJTdWkwQ01YazFXNXFZVmpDS2JEbW5zSTU4SzFPUEZFLWxqTlZOS0pUdXJBTHhSUFNnTzgzNzN0TWgyeFoxdXY5VWNDZWg1OGh1N0xxeHRxa3NZeDdFTWRXYVh0aElxOG8wYmVPTC1xUzJvWS1NLVVTay0wbmFIanF4bDc5VERlMTZEVTdBbE1qQ0wtXzEtSkFHZVg4NXRMTkd6M3RDZmJYbHJRRnozWkpELXAxUm42bEV6ZWhKanlqYnd4UG9kb2h6TUw1VmNvSk0tY3NwTlZaM2hXMm14c0hMQ2lseFVwWjBZZ29BRlYwMEYwd1Z6alB3ZUxpWUg4Ry1rdkxJZlpHZW94SQ?oc=5",
+      "publicationDate": "2026-11-11T21:46:00.000Z",
+      "retrievalDate": "2026-11-12T21:05:37.220Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "public spending housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-ea17b61f5c2f9bd4",
       "dedupeKey": "doi:10.1177/17579139261502674",
