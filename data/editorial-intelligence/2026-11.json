@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-11T08:11:00-08:00",
+  "generated_through": "2026-11-12T08:30:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -250,6 +250,35 @@
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.sfgate.com/news/bayarea/article/berkeley-measure-x-would-cap-rent-increases-at-22498558.php"
+        ],
+        "relationships": []
+      },
+      {
+        "id": "POL-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL",
+        "name": "Oakland renews its declaration of a local emergency on homelessness (file 27-0181)",
+        "authority": "City Council resolution, Office of the Council President.",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "date_basis": "Council action November 10, 2026 per Legistar matter history; checked November 12.",
+        "prior_state": "Oakland had an existing local emergency declaration on homelessness that requires periodic renewal.",
+        "what_changed": "Legistar matter history lists action 'Adopted' on November 10, 2026, and matter status 'Passed'. This continues the existing declaration.",
+        "implementation_status": "ADOPTED",
+        "funding_boundary": "No appropriation, award or expenditure; a renewal does not by itself fund or start a program.",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Keeps emergency-declaration tools in place for Oakland's homelessness response.",
+        "unresolved": [
+          "Vote tally",
+          "Resolution number",
+          "Renewal period",
+          "Approved minutes"
+        ],
+        "last_verified": "2026-11-12",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?ID=37684&GUID=4074B14B-5601-4ADA-AE2A-F8087B6E8036",
+          "https://webapi.legistar.com/v1/oakland/matters/37684/histories"
         ],
         "relationships": []
       }
@@ -1067,6 +1096,71 @@
           "decision": "No publication. The full report and dashboards remain incorporated in the October evidence package; no correction, revision or new implementation outcome was located.",
           "source_urls": [
             "https://health.alamedacountyca.gov/data-and-reports/point-in-time-count/"
+          ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-12",
+      "window": "2026-11-11T08:11:00-08:00/2026-11-12T08:30:00-08:00",
+      "ledger": "newsroom run 2026-11-12",
+      "dispositions": [
+        {
+          "item": "Statewide Prop 1 / Prop 43 counts (KQED/AP index, updated 2026-11-12 7:00 a.m. PT)",
+          "label": "PARTIALLY VERIFIED (Tier 3, preliminary)",
+          "decision": "Update election entry: Prop 1 7,307,908 yes (61.0%) / 4,661,628 no, 90.76% counted; Prop 43 5,041,104 yes (42.5%) / 6,815,334 no, 90.74% counted. Calls unchanged.",
+          "source_urls": [
+            "https://www.kqed.org/elections/results/california"
+          ]
+        },
+        {
+          "item": "Alameda County ROV",
+          "label": "NO CHANGE",
+          "decision": "Still Post Election Update #2 (Nov 9, 4:59 p.m.; 562,851 ballots). Next updates Nov 13 and 16.",
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0181 homelessness emergency renewal",
+          "label": "VERIFIED (action) / TALLY UNVERIFIED",
+          "decision": "Add policy record and a dated update to the 27-0113 entry. Carried from closed PR #265 after #266 landed the 27-0113 record on main; the 8-aye tally in #265 is not repeated because Legistar's public API and page text did not show it today.",
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/matters/37684/histories"
+          ]
+        },
+        {
+          "item": "Oakland Rules & Legislation Committee, Nov 12 agenda",
+          "label": "SCHEDULING ONLY",
+          "decision": "No publication; includes HCD request for a $19,728 County subaward for staff costs (scheduling item, not an action).",
+          "source_urls": [
+            "https://oakland.legistar1.com/oakland/meetings/2026/11/9610_A__Rules___Legislation_Committee_26-11-12__Agenda.pdf"
+          ]
+        },
+        {
+          "item": "Begins with Home press list dated 'Nov 11, 2026' (regional $20B bond, constitutional amendment, church-land housing)",
+          "label": "OUTDATED",
+          "decision": "No publication. Dates on the aggregator do not match the underlying articles (e.g., the CalMatters amendment piece is from Aug 2023; RM4 was withdrawn Aug 2024). The current regional item is BAHFA's 2028 measure planning (Hoodline, Nov 2026), already in the candidate queue as plan-stage.",
+          "source_urls": [
+            "https://www.beginswithhome.org/news-and-press/",
+            "https://calmatters.org/housing/2023/08/housing-bonds/",
+            "https://hoodline.com/2026/11/bay-area-housing-groups-draft-2028-ballot-measure-after-2024-bond-withdrawal/"
+          ]
+        },
+        {
+          "item": "SF Standard, tenant right-to-counsel strain (Nov 9)",
+          "label": "DOCUMENTED CLAIM (Tier 3)",
+          "decision": "Hold for intake; SF, lower priority than Oakland/Alameda; would need SF MOHCD/Rent Board figures before a brief.",
+          "source_urls": [
+            "https://sfstandard.com/2026/11/09/tenant-right-to-counsel-program-stretched-rental-eviction-crisis/"
+          ]
+        },
+        {
+          "item": "Alameda BOS 10-27 minutes / Home Together 2030 adoption",
+          "label": "UNVERIFIED",
+          "decision": "Hold; minutes still not located.",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
           ]
         }
       ]
