@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-12T08:26:00-08:00",
+  "generated_through": "2026-11-13T08:45:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1208,6 +1208,65 @@
           "source_urls": [
             "https://www.alamedacountyca.gov/rovresults/260/"
           ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-13",
+      "window": "2026-11-12T08:27:00-08:00/2026-11-13T08:45:00-08:00",
+      "ledger": "newsroom run 2026-11-13",
+      "dispositions": [
+        {
+          "item": "California Senate Committee on Budget and Fiscal Review — 2026 Budget Act Final Action Report",
+          "label": "VERIFIED CORROBORATION / NO NEW OPERATIVE STAGE",
+          "decision": "Use the newly published official report to corroborate existing September records for the $890 million one-time General Fund appropriation for HHAP Round 7 and its governing conditions. The report confirms that 97 percent is designated for large cities, counties and continuums of care and 3 percent for tribal entities; initial and remaining disbursements depend on specified fiscal, housing-element, pro-housing, matching-fund, encampment-policy and performance prerequisites. It also confirms Bay Area pass-through appropriations already recorded from enacted AB 113. No new allocation, award, grant agreement, payment, expenditure, service output or housing outcome is established.",
+          "responds_to": [
+            "DEV-CA-2026-09-18-LAO-HOUSING-BUDGET",
+            "POL-CA-FY2026-27-HOUSING-HOMELESSNESS-BUDGET",
+            "FUND-CA-FY2026-27-HHAP7",
+            "PROG-CA-HHAP7",
+            "CLM-CA-FY2026-27-BUDGET-SPENDING-BOUNDARY"
+          ],
+          "source_urls": [
+            "https://sbud.senate.ca.gov/system/files/2026-11/final-action-report-a-summary-of-the-2026-budget-act.pdf"
+          ]
+        },
+        {
+          "item": "Alameda County November 3 election results",
+          "label": "CONTINUITY / NO MORNING UPDATE",
+          "decision": "The Registrar remained on Preliminary/Unofficial Post Election Update #2 during the morning review. The next scheduled release is November 13 at the end of day, so existing Proposition 1, Proposition 43, Oakland Measure FF and Berkeley Measure X totals remain preliminary and uncertified.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT",
+            "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX",
+            "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0181 — November 10 homelessness-emergency renewal",
+          "label": "UNVERIFIED OUTCOME",
+          "decision": "Hold. The official meeting page now displays draft-minutes links but expressly warns that the minutes are not final and that legislation actions and results are unavailable. A third-party meeting index labels the item Adopted/Pass, but that is not the controlling City record. Do not promote the renewal until official action detail, a readable City minutes document or the adopted resolution is available.",
+          "source_urls": [
+            "https://oakland.legistar.com/MeetingDetail.aspx?G=15529D0E-EFE8-4C09-817E-CE554309072E&GID=134&LEGID=9609",
+            "https://www.docketcity.com/ca/oakland/meeting/499798"
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors October 27 housing and homelessness items",
+          "label": "UNVERIFIED OUTCOME",
+          "decision": "Hold. The official archive still provides the agenda and video but no posted minutes. Recommendations and indexed video text do not establish adopted action, vote, effective date, agreement execution or expenditure.",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "Bay Area, California and federal development scan through November 13 morning",
+          "label": "NO ADDITIONAL ACTIONABLE CHANGE",
+          "decision": "No other newly located source established a consequential stage change that was both in scope and sufficiently verified. Previously incorporated PIT releases, standing service directories, older funding pages and duplicated reporting were not republished.",
+          "source_urls": []
         }
       ]
     }
