@@ -448,10 +448,11 @@
           "Bay Area obligations, expenditures, outputs and housing-retention outcomes",
           "Actual Greenhouse Gas Reduction Fund revenue for the affordable-housing component"
         ],
-        "last_verified": "2026-09-28",
+        "last_verified": "2026-11-13",
         "source_urls": [
           "https://lao.ca.gov/publications/report/5199",
-          "https://www.hcd.ca.gov/funding/hhap"
+          "https://www.hcd.ca.gov/funding/hhap",
+          "https://sbud.senate.ca.gov/system/files/2026-11/final-action-report-a-summary-of-the-2026-budget-act.pdf"
         ],
         "relationships": [
           {
@@ -1427,10 +1428,11 @@
         ],
         "authority_boundary": "The official fiscal analysis establishes statewide appropriations, tax-credit authority and policy changes. It does not establish local allocations, awards, grant execution, tax-credit reservations, cash receipt, expenditure, housing production, placements, retention or causal effects.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-28",
+        "last_verified": "2026-11-13",
         "source_urls": [
           "https://lao.ca.gov/publications/report/5199",
-          "https://www.hcd.ca.gov/funding/hhap"
+          "https://www.hcd.ca.gov/funding/hhap",
+          "https://sbud.senate.ca.gov/system/files/2026-11/final-action-report-a-summary-of-the-2026-budget-act.pdf"
         ],
         "relationships": [
           {
@@ -1899,10 +1901,11 @@
         "stage": "APPROPRIATED_ONE_TIME_GENERAL_FUND_ALLOCATION_AWARDS_AND_SPENDING_NOT_VERIFIED",
         "authorized_vs_spent": "The 2026–27 budget added $390 million to $500 million approved in the prior budget, bringing HHAP round 7 to $890 million. This is statewide appropriation authority—not a Bay Area allocation, executed grant, cash receipt, obligation, expenditure, person served, placement or outcome.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-28",
+        "last_verified": "2026-11-13",
         "source_urls": [
           "https://lao.ca.gov/publications/report/5199",
-          "https://www.hcd.ca.gov/funding/hhap"
+          "https://www.hcd.ca.gov/funding/hhap",
+          "https://sbud.senate.ca.gov/system/files/2026-11/final-action-report-a-summary-of-the-2026-budget-act.pdf"
         ],
         "relationships": [
           {
@@ -3002,10 +3005,11 @@
         "implementation_status": "The enacted 2026–27 budget provides $890 million statewide. HCD states HHAP 7 funds are available to eligible HHAP 6 grantees that meet program criteria. Local eligibility, allocations, agreements, obligations and expenditures require separate verification.",
         "outcome_boundary": "Statewide appropriation and program availability do not establish a Bay Area award, executed agreement, expenditure, service count, permanent-housing placement, retention result or reduction in homelessness.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-28",
+        "last_verified": "2026-11-13",
         "source_urls": [
           "https://lao.ca.gov/publications/report/5199",
-          "https://www.hcd.ca.gov/funding/hhap"
+          "https://www.hcd.ca.gov/funding/hhap",
+          "https://sbud.senate.ca.gov/system/files/2026-11/final-action-report-a-summary-of-the-2026-budget-act.pdf"
         ],
         "relationships": [
           {
@@ -3545,10 +3549,11 @@
         "claim": "The $890 million HHAP round, $200 million Multifamily Housing Program appropriation and $500 million tax-credit authorization have already been awarded, spent and converted into housing outcomes.",
         "assessment": "The official spending-plan analysis establishes statewide appropriation and tax-credit authority at distinct fiscal stages. It does not establish Bay Area allocations, grant or loan awards, tax-credit reservations, cash receipt, obligations, expenditures, completed housing, people housed or causal outcomes.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-28",
+        "last_verified": "2026-11-13",
         "source_urls": [
           "https://lao.ca.gov/publications/report/5199",
-          "https://www.hcd.ca.gov/funding/hhap"
+          "https://www.hcd.ca.gov/funding/hhap",
+          "https://sbud.senate.ca.gov/system/files/2026-11/final-action-report-a-summary-of-the-2026-budget-act.pdf"
         ],
         "relationships": [
           {
