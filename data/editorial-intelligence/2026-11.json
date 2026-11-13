@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-12T08:26:00-08:00",
+  "generated_through": "2026-11-13T07:45:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -69,9 +69,10 @@
       {
         "id": "DEV-OAKLAND-2026-11-10-AHTF-ORDINANCE-PASSED",
         "status": "VERIFIED",
-        "last_verified": "2026-11-11",
+        "last_verified": "2026-11-13",
         "source_urls": [
-          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=EF631B4B-0D6B-48DE-A4BA-BE9DDACCEAF2&ID=8252826&Options=&Search="
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=EF631B4B-0D6B-48DE-A4BA-BE9DDACCEAF2&ID=8252826&Options=&Search=",
+          "https://oakland.legistar1.com/oakland/meetings/2026/11/9609_M_Special_Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_City_Council_26-11-10_Meeting_Minutes.pdf"
         ],
         "evidence_tier": 1,
         "headline": "Oakland passes ordinance expanding permitted uses of redevelopment trust-fund revenue",
@@ -80,14 +81,14 @@
           "Oakland",
           "Alameda County"
         ],
-        "what_changed": "Prior state: Oakland file 27-0113 had been introduced on first reading and was scheduled for final passage on November 10. New state: the City's official Legistar record now lists the ordinance as Passed and gives November 10, 2026 as the final-action date. The amendment allows Affordable Housing Trust Fund revenue distributed under redevelopment-dissolution laws to be used for operating and rental subsidies for housing serving people experiencing homelessness and households with extremely low incomes, and removes the 2027 sunset on using those funds for anti-displacement and homelessness-prevention services.",
+        "what_changed": "Prior state: Oakland file 27-0113 had been introduced on first reading and was scheduled for final passage on November 10. New state: the City's official Legistar record now lists the ordinance as Passed and gives November 10, 2026 as the final-action date. The amendment allows Affordable Housing Trust Fund revenue distributed under redevelopment-dissolution laws to be used for operating and rental subsidies for housing serving people experiencing homelessness and households with extremely low incomes, and removes the 2027 sunset on using those funds for anti-displacement and homelessness-prevention services. Draft minutes posted by November 13 list the item on the consent agenda, approved for final passage on a consent-agenda vote of 8 ayes (Gallo, Ramachandran, Unger, Fife, Jenkins, Houston, Brown, Wang), 0 noes.",
         "operative_stage": "PASSED_EFFECTIVE_DATE_NOT_YET_VERIFIED",
         "why_it_matters": "The ordinance expands what a defined revenue source may legally support and makes the anti-displacement and homelessness-prevention authority durable beyond 2027. It does not itself appropriate, allocate, award, contract, or spend any money.",
         "unresolved": [
           "Signed or conformed ordinance number and effective date",
-          "Final roll-call or consent-calendar action detail",
           "Amount of redevelopment-dissolution revenue available for these uses",
-          "Future appropriations, program allocations, contracts, expenditures, outputs and outcomes"
+          "Future appropriations, program allocations, contracts, expenditures, outputs and outcomes",
+          "Approval of the draft minutes"
         ],
         "relationships": [
           {
@@ -284,6 +285,35 @@
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.sfgate.com/news/bayarea/article/berkeley-measure-x-would-cap-rent-increases-at-22498558.php"
+        ],
+        "relationships": []
+      },
+      {
+        "id": "POL-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL",
+        "name": "Oakland renews its declaration of a local emergency on homelessness (file 27-0181)",
+        "authority": "City Council resolution, Office of the Council President.",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "date_basis": "Council action November 10, 2026 per Legistar matter history and the City Clerk's draft minutes; checked November 13.",
+        "prior_state": "Oakland had an existing local emergency declaration on homelessness that requires periodic renewal.",
+        "what_changed": "Legistar matter history lists action 'Adopted' on November 10, 2026, and matter status 'Passed'. This continues the existing declaration. The City Clerk's draft minutes for November 10, posted by November 13, list the resolution as item 6.3 on the consent agenda, which was approved 8 ayes, 0 noes. The minutes are a draft until the Council approves them.",
+        "implementation_status": "ADOPTED",
+        "funding_boundary": "No appropriation, award or expenditure; a renewal does not by itself fund or start a program.",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Keeps emergency-declaration tools in place for Oakland's homelessness response.",
+        "unresolved": [
+          "Resolution number",
+          "Renewal period",
+          "Council approval of the draft minutes"
+        ],
+        "last_verified": "2026-11-13",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?ID=37684&GUID=4074B14B-5601-4ADA-AE2A-F8087B6E8036",
+          "https://webapi.legistar.com/v1/oakland/matters/37684/histories",
+          "https://oakland.legistar1.com/oakland/meetings/2026/11/9609_M_Special_Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_City_Council_26-11-10_Meeting_Minutes.pdf"
         ],
         "relationships": []
       }
@@ -1159,6 +1189,71 @@
     },
     {
       "review_date": "2026-11-12",
+      "window": "2026-11-11T08:11:00-08:00/2026-11-12T07:30:00-08:00",
+      "ledger": "newsroom run 2026-11-12",
+      "dispositions": [
+        {
+          "item": "Statewide Prop 1 / Prop 43 counts (KQED/AP index, updated 2026-11-12 7:00 a.m. PT)",
+          "label": "PARTIALLY VERIFIED (Tier 3, preliminary)",
+          "decision": "Update election entry: Prop 1 7,307,908 yes (61.0%) / 4,661,628 no, 90.76% counted; Prop 43 5,041,104 yes (42.5%) / 6,815,334 no, 90.74% counted. Calls unchanged.",
+          "source_urls": [
+            "https://www.kqed.org/elections/results/california"
+          ]
+        },
+        {
+          "item": "Alameda County ROV",
+          "label": "NO CHANGE",
+          "decision": "Still Post Election Update #2 (Nov 9, 4:59 p.m.; 562,851 ballots). Next updates Nov 13 and 16.",
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0181 homelessness emergency renewal",
+          "label": "VERIFIED (action) / TALLY UNVERIFIED",
+          "decision": "Add policy record and a dated update to the 27-0113 entry. Carried from closed PR #265 after #266 landed the 27-0113 record on main; the 8-aye tally in #265 is not repeated because Legistar's public API and page text did not show it today.",
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/matters/37684/histories"
+          ]
+        },
+        {
+          "item": "Oakland Rules & Legislation Committee, Nov 12 agenda",
+          "label": "SCHEDULING ONLY",
+          "decision": "No publication; includes HCD request for a $19,728 County subaward for staff costs (scheduling item, not an action).",
+          "source_urls": [
+            "https://oakland.legistar1.com/oakland/meetings/2026/11/9610_A__Rules___Legislation_Committee_26-11-12__Agenda.pdf"
+          ]
+        },
+        {
+          "item": "Begins with Home press list dated 'Nov 11, 2026' (regional $20B bond, constitutional amendment, church-land housing)",
+          "label": "OUTDATED",
+          "decision": "No publication. Dates on the aggregator do not match the underlying articles (e.g., the CalMatters amendment piece is from Aug 2023; RM4 was withdrawn Aug 2024). The current regional item is BAHFA's 2028 measure planning (Hoodline, Nov 2026), already in the candidate queue as plan-stage.",
+          "source_urls": [
+            "https://www.beginswithhome.org/news-and-press/",
+            "https://calmatters.org/housing/2023/08/housing-bonds/",
+            "https://hoodline.com/2026/11/bay-area-housing-groups-draft-2028-ballot-measure-after-2024-bond-withdrawal/"
+          ]
+        },
+        {
+          "item": "SF Standard, tenant right-to-counsel strain (Nov 9)",
+          "label": "DOCUMENTED CLAIM (Tier 3)",
+          "decision": "Hold for intake; SF, lower priority than Oakland/Alameda; would need SF MOHCD/Rent Board figures before a brief.",
+          "source_urls": [
+            "https://sfstandard.com/2026/11/09/tenant-right-to-counsel-program-stretched-rental-eviction-crisis/"
+          ]
+        },
+        {
+          "item": "Alameda BOS 10-27 minutes / Home Together 2030 adoption",
+          "label": "UNVERIFIED",
+          "decision": "Hold; minutes still not located.",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-12",
       "window": "2026-11-11T08:12:00-08:00/2026-11-12T08:26:00-08:00",
       "ledger": "newsroom run 2026-11-12",
       "dispositions": [
@@ -1207,6 +1302,70 @@
           "decision": "No update before the Registrar's scheduled November 13 release. Existing figures remain preliminary and uncertified.",
           "source_urls": [
             "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-13",
+      "window": "2026-11-12T08:26:00-08:00/2026-11-13T07:45:00-08:00",
+      "ledger": "newsroom run 2026-11-13",
+      "dispositions": [
+        {
+          "item": "Oakland City Council November 10 draft minutes (new)",
+          "label": "VERIFIED (draft official record, Tier 1)",
+          "decision": "Draft minutes show the consent agenda, including 27-0113 (final passage) and 27-0181 (emergency renewal), approved 8 ayes, 0 noes. Updated both records and the 27-0113 news entry. This resolves the same-day conflict between the two November 12 dispositions on 27-0181: Legistar's matter history (Adopted, Passed) was correct; the meeting page had not yet updated. Minutes stay labeled draft until approved.",
+          "source_urls": [
+            "https://oakland.legistar1.com/oakland/meetings/2026/11/9609_M_Special_Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_City_Council_26-11-10_Meeting_Minutes.pdf",
+            "https://webapi.legistar.com/v1/oakland/matters/37684/histories"
+          ]
+        },
+        {
+          "item": "Statewide Prop 1 / Prop 43 counts (KQED/AP index, updated 2026-11-12 6:51 p.m. PT)",
+          "label": "PARTIALLY VERIFIED (Tier 3, preliminary)",
+          "decision": "Update election entry: Prop 1 7,518,829 yes (61.0%) / 4,799,193 no, 93.53% counted; Prop 43 5,182,479 yes (42.4%) / 7,018,090 no, 93.51% counted. Calls unchanged.",
+          "source_urls": [
+            "https://www.kqed.org/elections/results/california"
+          ]
+        },
+        {
+          "item": "Alameda County ROV",
+          "label": "NO CHANGE (as of 07:20 PT)",
+          "decision": "Still Post Election Update #2 (Nov 9, 4:59 p.m.; 562,851 ballots). Update #3 is scheduled by end of day November 13; next run picks it up.",
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "Cicero Institute analysis: California could lose $160M-$225M a year in federal homelessness funding under HUD FY2026 changes (Nov 12 press release)",
+          "label": "DOCUMENTED CLAIM (Tier 5, perspective-labeled; projection)",
+          "decision": "Hold. A projection by an advocacy think tank, not a HUD award result. Needs the full methodology and HUD's CA-502 (Oakland, Berkeley/Alameda County CoC) award data before any coverage.",
+          "source_urls": [
+            "https://www.globenewswire.com/news-release/2026/11/12/3402065/0/en/california-could-lose-up-to-225-million-a-year-in-federal-homelessness-funding-under-hud-s-fy2026-overhaul.html"
+          ]
+        },
+        {
+          "item": "Alameda County 2026 PIT full report (Alameda Post, Hoodline, Independent coverage)",
+          "label": "DUPLICATE",
+          "decision": "No publication; figures (8,201 total, 5,202 unsheltered) match the October package.",
+          "source_urls": [
+            "https://alamedapost.com/news/latest-point-in-time-count-reveals-countywide-drop-in-homelessness/"
+          ]
+        },
+        {
+          "item": "SF Chronicle: Bay Area suburbs furthest behind on housing goals (candidate queue)",
+          "label": "UNVERIFIED (Tier 3 lead)",
+          "decision": "Hold; needs state HCD annual progress report data before any entry.",
+          "source_urls": [
+            "https://www.sfchronicle.com/bayarea/article/housing-goal-bay-area-city-22331059.php"
+          ]
+        },
+        {
+          "item": "Alameda BOS 10-27 minutes / Home Together 2030 adoption",
+          "label": "UNVERIFIED",
+          "decision": "Hold. Granicus archive still lists agenda and video only. Archive history shows Board minutes often post months after meetings, so daily rechecks are not productive; switching to a weekly check and recommending a request to the Clerk of the Board for the action summary.",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
           ]
         }
       ]

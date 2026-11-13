@@ -65,6 +65,25 @@ for (const file of sourceFiles) {
   }
 }
 
+// Phone numbers must normalize to a dialable tel: link (3-4 digit service code or a
+// 10-digit US number, with any extension kept separate). Added after "510-923-9600 ext. 297"
+// rendered as tel:5109239600297 on /get-help.
+const phonePattern = /\bphone:\s*"([^"]+)"/g;
+let phonesChecked = 0;
+for (const file of sourceFiles) {
+  const source = await readFile(file, "utf8");
+  for (const match of source.matchAll(phonePattern)) {
+    phonesChecked += 1;
+    const value = match[1].trim();
+    if (/^\d{3,4}$/.test(value)) continue;
+    const [main] = value.split(/\s*(?:\bext\.?|\bextension|\bx(?=\s*\d))\s*/i);
+    const digits = main.replace(/\D/g, "");
+    if (digits.length === 10 || (digits.length === 11 && digits.startsWith("1"))) continue;
+    const line = source.slice(0, match.index).split("\n").length;
+    failures.push(`${path.relative(root, file)}:${line} phone "${value}" does not normalize to a dialable number`);
+  }
+}
+
 if (failures.length) {
   console.error("Internal link check failed:");
   for (const f of failures) console.error(`- ${f}`);
