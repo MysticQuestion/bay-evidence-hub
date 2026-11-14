@@ -1,7 +1,86 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-13T20:38:50.283Z",
+  "updatedAt": "2026-11-14T18:51:00.630Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-360c1e963967c2c2",
+      "dedupeKey": "doi:10.1177/08404704261502950",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Addressing Social Determinants of Health Through Permanent Supportive Housing: Lessons From Leadership",
+      "authors": [
+        "Natasha Thuemler",
+        "Emily Angus",
+        "Nick Hayhow",
+        "Ashlynn Prokop",
+        "Steve Rolfe",
+        "Jess Brand"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/08404704261502950",
+      "canonicalUrl": "https://doi.org/10.1177/08404704261502950",
+      "publicationDate": "2026-11-13",
+      "retrievalDate": "2026-11-14T18:51:00.630Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-749223e2a5628170",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMilwJBVV95cUxOb2Y3WnB5MVEyWmNBS2puQzljZS1DODdoc1Y4cGVHQThhemJyMzV5eEotbzFxNWowZHRjNmVYV1BWN0EzQmhoS2tRYXcwdGIxNXczWEl6RXlseXZEMm5EdnFjNmpkQnBnc3p0QjRlcjdTWklDczNObk9GMF9mVkItYXNsY3F3OHNweHhJVEhDZEc4Tm55Yy1Bak9lQnhGMmplU3BtUDNtSVBXQkFqd3B6V05zSkhhMHZIc09qVUt3RnBxNXFUMkNhNXpqc3RqNTRNaHhTTVFOMmxRMGl5ZUJaWEU0M3lJZlpLbWQ0V0NLS2NSeWd3WXM1dVVHQUdVNVVYVEpVbERXbUs5YzJYNVFWc3FmSnlTcUHSAZwCQVVfeXFMUF9vRjhxT2MxNWNDblgyN0xKZHozYWpNM05PWV9CWmVBZS1LX0pGNjZVem1OY2hkdXJMQzYxTFpSaGN4V1dZdXRGTnhqcFdyc0h6ZThMVWdPblU4X0k5c0lGb2V6cG45ZUQ2TWdaeG41NEN5SlY1bEc5eXMxX0ZFTmNUZTMxcUJwRldYaU5WalZVVTBTVzg3ZVZuMG9uRVBqOXlhNm82WHdHZjF0Mm5nNFVpR3NIbzduamRtUTVBWlRYcy0xSzAxcFJwNUUzaWEybWlzaEljaTJmQzdzLW5NcEg1VGlUZWhsci0xTmRBOHlnUnNBTTBPTkstR3J3OFZNOG9DM1dkMXNjYWtRY0UxWVdwWDh4RDI0Q1YzcFA?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Salinas officials report $9.7 million in homeless services spending, and look at more potential solutions. (copy) - Monterey County Weekly",
+      "authors": [],
+      "publisher": "Monterey County Weekly",
+      "publisherUrl": "https://www.montereycountynow.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOb2Y3WnB5MVEyWmNBS2puQzljZS1DODdoc1Y4cGVHQThhemJyMzV5eEotbzFxNWowZHRjNmVYV1BWN0EzQmhoS2tRYXcwdGIxNXczWEl6RXlseXZEMm5EdnFjNmpkQnBnc3p0QjRlcjdTWklDczNObk9GMF9mVkItYXNsY3F3OHNweHhJVEhDZEc4Tm55Yy1Bak9lQnhGMmplU3BtUDNtSVBXQkFqd3B6V05zSkhhMHZIc09qVUt3RnBxNXFUMkNhNXpqc3RqNTRNaHhTTVFOMmxRMGl5ZUJaWEU0M3lJZlpLbWQ0V0NLS2NSeWd3WXM1dVVHQUdVNVVYVEpVbERXbUs5YzJYNVFWc3FmSnlTcUHSAZwCQVVfeXFMUF9vRjhxT2MxNWNDblgyN0xKZHozYWpNM05PWV9CWmVBZS1LX0pGNjZVem1OY2hkdXJMQzYxTFpSaGN4V1dZdXRGTnhqcFdyc0h6ZThMVWdPblU4X0k5c0lGb2V6cG45ZUQ2TWdaeG41NEN5SlY1bEc5eXMxX0ZFTmNUZTMxcUJwRldYaU5WalZVVTBTVzg3ZVZuMG9uRVBqOXlhNm82WHdHZjF0Mm5nNFVpR3NIbzduamRtUTVBWlRYcy0xSzAxcFJwNUUzaWEybWlzaEljaTJmQzdzLW5NcEg1VGlUZWhsci0xTmRBOHlnUnNBTTBPTkstR3J3OFZNOG9DM1dkMXNjYWtRY0UxWVdwWDh4RDI0Q1YzcFA?oc=5",
+      "publicationDate": "2026-11-11T21:46:00.000Z",
+      "retrievalDate": "2026-11-14T18:51:00.630Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "public spending housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-9333b54832aa8939",
       "dedupeKey": "doi:10.1093/haschl/qxag321",
