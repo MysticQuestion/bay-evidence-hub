@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-11-13-homerise-service-transition",
+    kind: "News",
+    publishedAt: "2026-11-13",
+    title: "San Francisco schedules supportive-service handoffs at four HomeRise properties",
+    publisher: "San Francisco HSH · San Francisco Chronicle",
+    geography: "San Francisco",
+    summary:
+      "HSH says three expiring service agreements at four properties will move to new providers on January 1 after an interim hiring and handoff period. Longer-term agreements remain subject to January commission review, and the separate property-operations transition is unresolved.",
+    url: "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf",
+    fallbackImage: "housing",
+  },
+  {
     id: "home-2026-10-01-homerise-wind-down",
     kind: "News",
     publishedAt: "2026-10-01",
