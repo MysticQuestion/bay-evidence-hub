@@ -131,7 +131,7 @@ const JOURNALISTS = [
     geographies: ["San Francisco", "Bay Area"],
     topics: ["Supportive housing", "Nonprofit oversight", "Public spending"],
     profile: "https://www.sfchronicle.com/author/matthew-mitchell/",
-    lastVerified: "October 3, 2026",
+    lastVerified: "November 15, 2026",
     articles: [
       {
         title: "Troubled S.F. housing nonprofit is shutting down amid investigation into deaths, financial dysfunction",
@@ -142,6 +142,11 @@ const JOURNALISTS = [
         title: "S.F. nonprofit HomeRise ignored conflict of interest as it issued hundreds of thousands in payments",
         date: "2026-10-03",
         url: "https://www.sfchronicle.com/bayarea/article/homerise-housing-nonprofit-san-francisco-22455081.php",
+      },
+      {
+        title: "San Francisco schedules supportive-service handoffs at four HomeRise properties",
+        date: "2026-11-13",
+        url: "https://www.sfchronicle.com/sf/article/homerise-replacements-22528208.php",
       },
     ],
   },
@@ -175,7 +180,7 @@ const JOURNALISTS = [
     geographies: ["San Francisco", "Bay Area"],
     topics: ["Investigations", "Supportive housing", "Public accountability"],
     profile: "https://www.sfchronicle.com/author/susie-neilson/",
-    lastVerified: "October 3, 2026",
+    lastVerified: "November 15, 2026",
     articles: [
       {
         title: "Troubled S.F. housing nonprofit is shutting down amid investigation into deaths, financial dysfunction",
@@ -186,6 +191,11 @@ const JOURNALISTS = [
         title: "S.F. nonprofit HomeRise ignored conflict of interest as it issued hundreds of thousands in payments",
         date: "2026-10-03",
         url: "https://www.sfchronicle.com/bayarea/article/homerise-housing-nonprofit-san-francisco-22455081.php",
+      },
+      {
+        title: "San Francisco schedules supportive-service handoffs at four HomeRise properties",
+        date: "2026-11-13",
+        url: "https://www.sfchronicle.com/sf/article/homerise-replacements-22528208.php",
       },
     ],
   },

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-14T08:32:00-08:00",
+  "generated_through": "2026-11-15T08:34:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,65 @@
   "publication_note": "November 2026 month-to-date evidence package. Incomplete and not current as a digest; it records reviews and holds until new records are verified. The October 2026 package is final in 2026-10.json. Rolling November 2026 evidence register and monthly synthesis intake. Inclusion in the review log is not publication or a causal finding.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-SF-2026-11-13-HOMERISE-SERVICE-TRANSITION",
+        "headline": "San Francisco schedules supportive-service handoffs at four HomeRise properties",
+        "date": "2026-11-13",
+        "geography": [
+          "San Francisco"
+        ],
+        "prior_state": "HomeRise had announced an organization-wide wind-down, and San Francisco had said it would transition properties and contracts building by building. Replacement providers and handoff dates were not yet identified in Bay Evidence's record.",
+        "what_changed": "HSH's November Homelessness Oversight Commission director report identifies a first transition phase covering three expiring service agreements at four supportive-housing properties. It says residents will remain housed, interim agreements will support hiring and handoff work in November and December, new providers will begin services January 1, 2027, and longer-term agreements are expected February 1 subject to January commission review. The San Francisco Chronicle reports that Abode Services is assigned to Arnett Watson Apartments, Catholic Charities to Island Bay Homes, and Felton Institute to Essex and Zygmunt Arendt Apartments.",
+        "authority": "San Francisco Department of Homelessness and Supportive Housing director report presented to the Homelessness Oversight Commission; replacement-provider names and estimated agreement value reported by the San Francisco Chronicle after a City announcement.",
+        "operative_stage": "PHASE_ONE_SERVICE_HANDOFF_SCHEDULED_INTERIM_AGREEMENTS_AND_LONG_TERM_APPROVALS_NOT_REVIEWED",
+        "status": "PARTIALLY_VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: the transition has advanced from general wind-down planning to property-specific service assignments and a dated handoff schedule. This concerns supportive services only; property operations, ownership, subsidy administration and resident outcomes remain separate.",
+        "unresolved": [
+          "Executed interim agreements, scopes, staffing plans and payment terms",
+          "January Homelessness Oversight Commission action and executed long-term agreements",
+          "Whether service delivery begins on schedule and remains continuous",
+          "MOHCD property-operations transition and any ownership or management transfers",
+          "Resident notice, staffing continuity, vacancies, evictions, housing retention and displacement outcomes",
+          "Primary contract records supporting the reported combined $8.2 million estimate"
+        ],
+        "last_verified": "2026-11-15",
+        "source_urls": [
+          "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf",
+          "https://www.sfchronicle.com/sf/article/homerise-replacements-22528208.php"
+        ],
+        "news_archive_id": "NA-2026-11-13-SF-HOMERISE-SERVICE-TRANSITION",
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+          },
+          {
+            "type": "implements",
+            "target": "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-HOMERISE"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-SF-HSH"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-SF-2026-11-HOMERISE-SERVICE-TRANSITION-STAGE"
+          },
+          {
+            "type": "associated_with",
+            "target": "JRN-MATTHEW-MITCHELL"
+          },
+          {
+            "type": "associated_with",
+            "target": "JRN-SUSIE-NEILSON"
+          }
+        ]
+      },
       {
         "id": "DEV-CA-2026-11-02-FLEX-POOLS-INVESTMENT-RFA",
         "status": "VERIFIED",
@@ -409,6 +468,30 @@
       }
     ],
     "claims_verification": [
+      {
+        "id": "CLM-SF-2026-11-HOMERISE-SERVICE-TRANSITION-STAGE",
+        "claim": "San Francisco has scheduled the first supportive-service handoffs at four HomeRise properties for January 1, 2027, while longer-term agreements remain subject to later commission review.",
+        "status": "PARTIALLY_VERIFIED",
+        "verification_date": "2026-11-15",
+        "claimed_by": "San Francisco Department of Homelessness and Supportive Housing; San Francisco Chronicle reporting on the named providers",
+        "evidence": "The HSH director report establishes the four-property scope, expiring agreements, resident-housing continuity, interim preparation period, January 1 service start and planned January review for February long-term agreements. The Chronicle identifies the three replacement providers. Bay Evidence did not locate the executed interim agreements or primary contract records for the reported combined value.",
+        "uncertainty": "A scheduled handoff is not completed service delivery. The property-operations transition is separate, and the source record does not establish staffing continuity, uninterrupted services, payments or resident outcomes.",
+        "source_urls": [
+          "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf",
+          "https://www.sfchronicle.com/sf/article/homerise-replacements-22528208.php"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-SF-2026-11-13-HOMERISE-SERVICE-TRANSITION"
+          },
+          {
+            "type": "follows_from",
+            "target": "CLM-SF-HOMERISE-WIND-DOWN-STAGE"
+          }
+        ],
+        "last_verified": "2026-11-15"
+      },
       {
         "id": "CLM-OAKLAND-27-0113-PASSED",
         "claim": "Oakland file 27-0113 passed on November 10, 2026, expanding permitted uses of specified Affordable Housing Trust Fund revenue and removing the 2027 sunset for anti-displacement and homelessness-prevention uses.",
@@ -1320,6 +1403,65 @@
           "label": "NO ADDITIONAL ACTIONABLE CHANGE",
           "decision": "No other newly located source established a consequential in-scope stage change with adequate primary evidence. Existing PIT releases, older NOFO pages, standing resource directories and duplicated budget reporting were not republished.",
           "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-15",
+      "window": "2026-11-14T08:33:00-08:00/2026-11-15T08:34:00-08:00",
+      "ledger": "newsroom run 2026-11-15",
+      "dispositions": [
+        {
+          "item": "HomeRise phase-one supportive-services transition at four San Francisco properties",
+          "label": "PARTIALLY_VERIFIED IMPLEMENTATION SCHEDULE",
+          "decision": "Update the existing HomeRise evidence set and publish a formal archive/feed item. HSH's director report establishes the four-property scope, resident-housing continuity, interim preparation period, January 1 service start and later commission-review stage. Attribute the replacement-provider names to Chronicle reporting. Do not treat temporary or long-term agreements as executed without the contract records; do not treat the reported $8.2 million estimate as verified spending; keep property operations and ownership separate.",
+          "responds_to": [
+            "DEV-SF-2026-11-13-HOMERISE-SERVICE-TRANSITION",
+            "DEV-SF-2026-10-01-HOMERISE-WIND-DOWN",
+            "CLM-SF-2026-11-HOMERISE-SERVICE-TRANSITION-STAGE"
+          ],
+          "source_urls": [
+            "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf",
+            "https://www.sfchronicle.com/sf/article/homerise-replacements-22528208.php"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0181 — November 10 homelessness-emergency renewal",
+          "label": "UNVERIFIED OUTCOME",
+          "decision": "Hold. The official City meeting record still shows draft minutes status and no action detail. Third-party indexes continue to label the item Adopted/Pass, but they do not replace the controlling City action record.",
+          "source_urls": [
+            "https://oakland.legistar.com/MeetingDetail.aspx?G=15529D0E-EFE8-4C09-817E-CE554309072E&GID=134&LEGID=9609"
+          ]
+        },
+        {
+          "item": "San Francisco Brilliant Corners Flexible Housing Subsidy Pool amendment — file 261211",
+          "label": "PENDING LEGISLATIVE ACTION",
+          "decision": "Hold. The Board record remains Pending Committee Action. Do not describe the proposed $28,831,105 not-to-exceed amendment as approved, executed or spent.",
+          "source_urls": [
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=1F69B98C-FC8A-4010-9C8E-1660704D6174&ID=8311706&Options=&Search="
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors October 27 housing and homelessness items",
+          "label": "UNVERIFIED OUTCOME",
+          "decision": "Hold. The official archive still exposes agenda and video records without posted minutes establishing final action.",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "November 3 election — Alameda County housing-related measures",
+          "label": "CONTINUITY",
+          "decision": "Post Election Update #3 remains current. County figures remain preliminary and unofficial; the Registrar schedules its next update for November 16.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT",
+            "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX",
+            "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
         }
       ]
     }

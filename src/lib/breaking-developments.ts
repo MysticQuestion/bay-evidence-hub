@@ -75,20 +75,20 @@ export const BREAKING_DEVELOPMENTS: BreakingDevelopment[] = [
     id: "BE-2026-10-01-069",
     rank: 69,
     status: "IMPLEMENTATION",
-    title: "HomeRise begins an orderly wind-down across 17 San Francisco supportive-housing properties",
+    title: "San Francisco schedules supportive-service handoffs at four HomeRise properties",
     summary:
-      "HomeRise's board announced a resident-centered dissolution expected to take one to two years after San Francisco declined to renew four of nine supportive-services contracts. The city says it will transition properties and remaining contracts building by building; roughly 1,500 residents and about 150 employees are affected by the operating transition.",
+      "San Francisco's homelessness department says three expiring service agreements at four HomeRise properties will move to new providers on January 1, 2027. An interim hiring and handoff period is underway; longer-term agreements are expected February 1 subject to January commission review.",
     whyItMatters:
-      "The prior documented state was a four-contract nonrenewal affecting more than 400 residents. The new state is organization-wide wind-down and transfer planning across the 17-property portfolio. The announcement does not establish replacement operators, executed transfers, uninterrupted staffing, resident outcomes, or final ownership arrangements.",
+      "The prior documented state was organization-wide wind-down planning without named successors or a handoff date. The first phase now has property-specific assignments and a schedule. The change concerns supportive services only; property operations, ownership, executed agreements, payments and resident outcomes remain separate.",
     watch:
-      "Written wind-down plan; resident notices and participation; replacement-provider solicitations, awards and executed contracts; property ownership and subsidy transfers; staffing continuity; vacancies, incidents, evictions, housing retention and resident displacement; City Attorney and Controller findings.",
+      "Executed interim agreements and staffing plans; January Homelessness Oversight Commission action; executed long-term agreements; January service start and continuity; resident notice; MOHCD property-operations transition; vacancies, evictions, housing retention and displacement outcomes.",
     geography: "San Francisco",
     sourceClass:
-      "Corroborated institutional statements and investigative reporting · wind-down decision documented; transition contracts, property transfers and resident outcomes pending",
+      "Primary HSH director report establishes scope and schedule; Chronicle reporting identifies replacement providers · executed agreements, service continuity, property transfers and resident outcomes pending",
     publishedAt: "2026-10-01",
-    updatedAt: "2026-10-03T08:41:00-07:00",
+    updatedAt: "2026-11-15T08:34:00-08:00",
     sourceUrl:
-      "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
+      "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf",
   },
   {
     "id": "BE-2026-09-29-068",
