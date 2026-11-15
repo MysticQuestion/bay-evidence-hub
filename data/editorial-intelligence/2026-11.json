@@ -489,7 +489,8 @@
             "type": "follows_from",
             "target": "CLM-SF-HOMERISE-WIND-DOWN-STAGE"
           }
-        ]
+        ],
+        "last_verified": "2026-11-15"
       },
       {
         "id": "CLM-OAKLAND-27-0113-PASSED",
