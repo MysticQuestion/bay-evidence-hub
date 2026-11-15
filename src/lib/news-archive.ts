@@ -27,6 +27,20 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- NOVEMBER 2026 ----------
   {
+    id: "NA-2026-11-13-SF-HOMERISE-SERVICE-TRANSITION",
+    publishedAt: "2026-11-13",
+    title: "San Francisco schedules supportive-service handoffs at four HomeRise properties",
+    publisher: "San Francisco Department of Homelessness and Supportive Housing · San Francisco Chronicle",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Permanent supportive housing · Provider transition · Contract oversight",
+    articleType: "reporting",
+    sourceUrl: "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "PARTIALLY VERIFIED implementation schedule · Tier 1 HSH director report; Tier 3 reporting for named replacement providers · Reviewed November 15. HSH's November Homelessness Oversight Commission director report says three HomeRise service agreements covering four supportive-housing properties expire December 31. It identifies an interim hiring and handoff period in November and December, a January 1 start for new providers, and planned January commission review of longer-term agreements expected to begin February 1. The report says residents will remain housed. The San Francisco Chronicle identifies Abode Services for Arnett Watson Apartments, Catholic Charities for Island Bay Homes, and Felton Institute for Essex and Zygmunt Arendt Apartments. This is a supportive-services transition, not a completed property-operations or ownership transfer. Bay Evidence did not locate executed interim agreements, primary contract records supporting the reported combined $8.2 million estimate, staffing records, payments or outcome data. A scheduled handoff does not establish uninterrupted services or resident outcomes.",
+  },
+  {
     id: "NA-2026-11-09-CA-FLEX-POOLS-RFA",
     publishedAt: "2026-11-09",
     title: "California opens up to $60 million in flexible housing subsidy grants for county behavioral-health agencies",
