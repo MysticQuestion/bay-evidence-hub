@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-15T08:34:00-08:00",
+  "generated_through": "2026-11-16T08:48:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1462,6 +1462,66 @@
           "source_urls": [
             "https://www.alamedacountyca.gov/rovresults/260/"
           ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-16",
+      "window": "2026-11-15T08:35:00-08:00/2026-11-16T08:48:00-08:00",
+      "ledger": "newsroom run 2026-11-16",
+      "dispositions": [
+        {
+          "item": "November 3 election — Alameda County housing-related measures",
+          "label": "CONTINUITY / SCHEDULED UPDATE PENDING",
+          "decision": "Post Election Update #3 remains the current controlling county release. Proposition 1, Proposition 43, Oakland Measure FF and Berkeley Measure X figures remain preliminary and unofficial. The Registrar schedules the next results release for November 16 by the end of day; do not replace the existing figures before that release.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT",
+            "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX",
+            "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0181 — November 10 homelessness-emergency renewal",
+          "label": "UNVERIFIED OUTCOME",
+          "decision": "Hold. Oakland's official meeting page still states that the minutes have not been finalized and that legislative actions and results are unavailable. The meeting remains in draft-minutes status. Third-party adopted/pass labels are not substituted for the controlling City record.",
+          "source_urls": [
+            "https://oakland.legistar.com/MeetingDetail.aspx?G=15529D0E-EFE8-4C09-817E-CE554309072E&GID=134&LEGID=9609"
+          ]
+        },
+        {
+          "item": "San Francisco Brilliant Corners Flexible Housing Subsidy Pool amendment — file 261211",
+          "label": "PENDING COMMITTEE ACTION",
+          "decision": "Hold. The official Board record remains Pending Committee Action, with no agenda date, final action, enactment date or enactment number. The proposed increase to a $28,831,105 not-to-exceed amount is not treated as approved, executed, disbursed or spent.",
+          "source_urls": [
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=1F69B98C-FC8A-4010-9C8E-1660704D6174&ID=8311706&Options=&Search="
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors October 27 housing and homelessness items",
+          "label": "UNVERIFIED OUTCOME",
+          "decision": "Hold. The Board archive continues to provide the agenda and recording but no posted summary action minutes for the October 27 regular meeting. Recommendations and video indexing do not establish final Board action or executed agreements.",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "California HCD Encampment Resolution Funding quarterly reporting",
+          "label": "NO ACTIONABLE DATA REVISION",
+          "decision": "No publication. HCD's reporting schedule says the quarter ending September 30 was to be posted November 13, but the public ERF program page still labels its downloadable grantee self-reported outcome file as current only through March 31, 2026. Do not infer new obligations, expenditures, encampment status or participant outcomes from the posting schedule alone.",
+          "source_urls": [
+            "https://www.hcd.ca.gov/funding/erf/reporting",
+            "https://www.hcd.ca.gov/funding/erf"
+          ]
+        },
+        {
+          "item": "Bay Area, California and federal development scan through November 16 morning",
+          "label": "NO ADDITIONAL ACTIONABLE CHANGE",
+          "decision": "No newly located source established another consequential in-scope stage change with adequate primary evidence. Existing PIT releases, standing assistance pages, previously recorded HSH performance material, procurement pages and duplicate reporting were not republished.",
+          "source_urls": []
         }
       ]
     }
