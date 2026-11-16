@@ -1,7 +1,110 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-15T19:27:29.563Z",
+  "updatedAt": "2026-11-16T23:01:20.002Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-9668cd477352c90f",
+      "dedupeKey": "doi:10.54825/drsv6468",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Costa-Hawkins: The Law that Produces Homelessness and Renter Stress in California",
+      "authors": [
+        "William J. Kelleher"
+      ],
+      "publisher": "Radical Housing Journal",
+      "doi": "10.54825/drsv6468",
+      "canonicalUrl": "https://doi.org/10.54825/drsv6468",
+      "publicationDate": "2026-11-16",
+      "retrievalDate": "2026-11-16T23:01:20.002Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a8a2b91091627e6e",
+      "dedupeKey": "doi:10.54825/oziw2684",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Book Review - Debt Trap Nation: Family Homelessness in a Failing State by Katherine Brickell and Mel Nowicki, 2025",
+      "authors": [
+        "Aysegul Can"
+      ],
+      "publisher": "Radical Housing Journal",
+      "doi": "10.54825/oziw2684",
+      "canonicalUrl": "https://doi.org/10.54825/oziw2684",
+      "publicationDate": "2026-11-16",
+      "retrievalDate": "2026-11-16T23:01:20.002Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b75efada69c6ae61",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiowFBVV95cUxNMnIySVpqQkp2UERoUkZFWWtsSHdKc1VqX0x0YzdOS3pRRF9RN0U4cXNVWWxiVTNTYWNCcEZkRXlCdG8wQ1lLX1V2Ym03MGhHd1FMQjVVcW5ZSUpOQ0gydV91bFZ1LW5FNjFyY2Rtd0Q1OTlzcjRicjZYVXdGS1hYSVR3TmRXdUdqYVktQzVXa3dqakk4ckptMTVuc2pGd0lHMEp3?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Advocates blast 'cruel' shutdown of free homeless camp - Sunshine Coast News",
+      "authors": [],
+      "publisher": "Sunshine Coast News",
+      "publisherUrl": "https://www.sunshinecoastnews.com.au",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMnIySVpqQkp2UERoUkZFWWtsSHdKc1VqX0x0YzdOS3pRRF9RN0U4cXNVWWxiVTNTYWNCcEZkRXlCdG8wQ1lLX1V2Ym03MGhHd1FMQjVVcW5ZSUpOQ0gydV91bFZ1LW5FNjFyY2Rtd0Q1OTlzcjRicjZYVXdGS1hYSVR3TmRXdUdqYVktQzVXa3dqakk4ckptMTVuc2pGd0lHMEp3?oc=5",
+      "publicationDate": "2026-11-15T20:53:13.000Z",
+      "retrievalDate": "2026-11-16T23:01:20.002Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-360c1e963967c2c2",
       "dedupeKey": "doi:10.1177/08404704261502950",
