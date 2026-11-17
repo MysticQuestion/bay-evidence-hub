@@ -16,10 +16,7 @@ const warnings = [];
 // for a problem already being tracked. An allowlisted file that becomes valid
 // is reported so its entry can be removed. An allowlisted file is still a
 // reader-facing defect wherever it is linked. Fix the file; do not hide it.
-const KNOWN_DEFECTS = {
-  "public/reports/beyond-visibility-july-2026.pdf":
-    "Truncated upload (7,563 bytes). Still linked from /reports and /reports/2026-pit-demographic-divergence. The intact original must come from the editor. See newsroom ledgers 2026-10-15 onward.",
-};
+const KNOWN_DEFECTS = {};
 
 function walk(dir, out = []) {
   if (!existsSync(dir)) return out;
