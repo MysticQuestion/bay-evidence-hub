@@ -1,7 +1,129 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-16T23:01:20.002Z",
+  "updatedAt": "2026-11-17T21:54:04.123Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-783be1e62bbba08a",
+      "dedupeKey": "doi:10.1080/10530789.2026.2763166",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Predictors of stable housing and lease signing among youth experiencing homelessness",
+      "authors": [
+        "Andrew Ghastine",
+        "Natasha Slesnick",
+        "Xin Feng",
+        "Kelly Kelleher"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2763166",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2763166",
+      "publicationDate": "2026-11-16",
+      "retrievalDate": "2026-11-17T21:54:04.123Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-810ddab9d5b13a4b",
+      "dedupeKey": "doi:10.1080/02673037.2026.2760813",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Excluded by design? How Taiwan’s hybrid model of social housing rations access for homeless individuals",
+      "authors": [
+        "Hao-Che Pei"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02673037.2026.2760813",
+      "canonicalUrl": "https://doi.org/10.1080/02673037.2026.2760813",
+      "publicationDate": "2026-11-17",
+      "retrievalDate": "2026-11-17T21:54:04.123Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-2ec152e28374a587",
+      "dedupeKey": "doi:10.12688/f1000research.183321.2",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Housing Insecurity and Housing Governance in Australia: Rethinking SDG 11 and Urban Inequality",
+      "authors": [
+        "David Mhlanga"
+      ],
+      "publisher": "F1000 Research Ltd",
+      "doi": "10.12688/f1000research.183321.2",
+      "canonicalUrl": "https://doi.org/10.12688/f1000research.183321.2",
+      "publicationDate": "2026-11-17",
+      "retrievalDate": "2026-11-17T21:54:04.123Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-9668cd477352c90f",
       "dedupeKey": "doi:10.54825/drsv6468",
