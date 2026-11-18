@@ -181,6 +181,36 @@
           "City of Hayward recorded affordability covenants or certificate of occupancy not yet reviewed"
         ],
         "relationships": []
+      },
+      {
+        "id": "DEV-OAKLAND-2026-11-17-ANTI-DISPLACEMENT-REPORT-RECEIVED",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-18",
+        "source_urls": [
+          "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9614&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+          "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf"
+        ],
+        "evidence_tier": 1,
+        "headline": "Oakland CED Committee receives FY 2025-26 anti-displacement and Rent Adjustment Program report, forwards it to Council for December 1",
+        "date": "2026-11-17",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "what_changed": "Prior state: Oakland file 27-0162 had been scheduled by the Rules & Legislation Committee on October 15. New state: Oakland's Legistar record shows the Special Community & Economic Development Committee received the informational report on November 17 (motion by Carroll Fife, seconded by Zac Unger) and forwarded it to the December 1, 2026 concurrent City Council meeting. Meeting minutes remain in draft; the vote tally was not published in the API record reviewed.",
+        "operative_stage": "INFORMATIONAL_REPORT_RECEIVED_FORWARDED",
+        "why_it_matters": "It is the City's first annual performance report under the Anti-Displacement Strategic Action Plan accepted in March 2026, and the required annual Rent Adjustment Program report, with Oakland's FY 2025-26 eviction-notice, petition and homelessness-prevention figures.",
+        "unresolved": [
+          "Full Council action on December 1",
+          "Final minutes and vote tally",
+          "Reconciliation of eviction-notice totals across Tables 22-24"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DATA-OAKLAND-2026-11-17-FY2526-ANTI-DISPLACEMENT-METRICS"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -440,6 +470,42 @@
             "target": "CLM-US-2026-HUD-PIT-CAUSAL-ATTRIBUTION"
           }
         ]
+      },
+      {
+        "id": "DATA-OAKLAND-2026-11-17-FY2526-ANTI-DISPLACEMENT-METRICS",
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-11-18",
+        "source_urls": [
+          "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf"
+        ],
+        "evidence_tier": 1,
+        "title": "Oakland HCD FY 2025-26 anti-displacement metrics: prevention assistance, RAP petitions and Just Cause eviction notices",
+        "date": "2026-10-29",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "prior_state": "Bay Evidence had not recorded Oakland's FY 2025-26 anti-displacement or Rent Adjustment Program annual figures. The report gives FY 2024-25 comparisons of 5,042 eviction notices and 328 RAP petitions.",
+        "what_changed": "The October 29 staff report (City Administrator approval November 9) states: targeted homelessness prevention, all funding sources, 884 households assisted with $3,774,923.02 disbursed ($4,614.82 average); 580 of 884 (65.6%) Black; City-funded 496 households against a contractual goal of 347; 65 of 70 survey respondents (of 375 three-month surveys sent, 19% response) still housed. RAP: 292 petitions (down 36), 164 tenant petitions citing decreased housing services, 317 petitions resolved (111 involuntary dismissals), about $13.63 million revenue and $8.8 million expenses, an estimated 36,234 covered units. Just Cause eviction notices: 5,599 in FY 2025-26 versus 5,042 in FY 2024-25 (+557, +11.0%) and 6,714 in FY 2018-19; 91.2% of notices by stated reason were for failure to pay rent; ZIP 94612 had the most notices (1,377).",
+        "methodology": "City-reported administrative program data and filings landlords must submit to RAP within ten days of serving a notice. Bay Evidence checked internal arithmetic: 580/884 = 65.6%; 5,599-5,042 = 557 (11.0%); 5,068/5,557 = 91.2%; $13.63M - $8.8M = $4.83M reported surplus; 5,485 to 4,410 PIT = -19.6%.",
+        "limitations": [
+          "Eviction notices are not evictions; HCD does not track how many become unlawful-detainer filings or removals.",
+          "The report's eviction-notice tables do not reconcile: 5,599 total (Table 22), 5,588 summed by ZIP code (Table 23), 5,557 summed by stated reason (Table 24).",
+          "The 93% stayed-housed figure covers only 70 survey respondents of 375 surveys sent; non-respondent outcomes are unknown.",
+          "The report's narrative says the program kept 'more than 880 families' housed, but Table 1 counts households that received financial assistance, not verified housing outcomes for all 884.",
+          "Program outputs are self-reported by the City and its contractors and were not independently audited."
+        ],
+        "why_it_matters": "Eviction notices rose for the second time in three years, to a level between FY 2018-19 (6,714) and FY 2019-20 (4,696), and were most concentrated in ZIP codes 94612 (1,377), 94606 (716) and 94607 (691), while City-funded prevention reached several hundred households. The figures set a baseline for the Trust Fund permitted-use change (27-0113) and future prevention funding decisions.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-OAKLAND-2026-11-17-ANTI-DISPLACEMENT-REPORT-RECEIVED"
+          },
+          {
+            "type": "affects",
+            "target": "POL-OAKLAND-2026-AHTF-ELI-OPERATING-SUBSIDIES"
+          }
+        ]
       }
     ],
     "programs_interventions": [
@@ -607,6 +673,36 @@
           {
             "type": "corroborates",
             "target": "DATA-US-2026-11-06-HUD-PIT-NATIONAL-PRELIMINARY"
+          }
+        ]
+      },
+      {
+        "id": "CLM-OAKLAND-2026-PREVENTION-PIT-DECLINE-ATTRIBUTION",
+        "claim": "Oakland HCD's report links the City's 19.6% Point-in-Time decline (2024 to 2026) in part to targeted homelessness prevention, citing Alameda County's 2026 PIT report listing expanded prevention among likely contributing factors.",
+        "claim_type": "institutional causal attribution",
+        "status": "UNVERIFIED",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "claimed_by": "City of Oakland Housing & Community Development Department",
+        "evidence_for": [
+          "The PIT figures cited (5,485 to 4,410) are arithmetically consistent with the stated 19.6% decline.",
+          "The program served 884 households in FY 2025-26, prioritized by a risk-based tool."
+        ],
+        "evidence_against_or_limits": [
+          "The report presents no counterfactual or causal analysis connecting prevention volume to the PIT change.",
+          "PIT counts are one-night descriptive estimates; shelter capacity, placements, methodology and other concurrent changes are not isolated.",
+          "'Likely contributing factor' language in the County report is not an effect estimate."
+        ],
+        "last_verified": "2026-11-18",
+        "source_urls": [
+          "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DATA-OAKLAND-2026-11-17-FY2526-ANTI-DISPLACEMENT-METRICS"
           }
         ]
       }
@@ -1544,6 +1640,15 @@
             "https://www.alamedacountyca.gov/rovresults/260/",
             "https://www.kqed.org/elections/results/california/proposition-1/",
             "https://www.kqed.org/elections/results/california/proposition-43/"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0162 — FY 2025-26 Anti-Displacement Programs and Rent Adjustment Program annual report",
+          "label": "VERIFIED committee action; DOCUMENTED_CLAIM program data",
+          "decision": "Publish a documentary archive entry and structured development, data and claim records. Report figures as City-reported; flag the eviction-notice table inconsistency, the 19% survey response behind the 93% housed figure, and that notices are not evictions; do not adopt the PIT causal attribution. Full Council hearing December 1.",
+          "source_urls": [
+            "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9614&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+            "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf"
           ]
         },
         {
