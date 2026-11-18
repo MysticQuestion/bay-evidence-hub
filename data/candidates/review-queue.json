@@ -1,7 +1,130 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-17T21:54:04.123Z",
+  "updatedAt": "2026-11-18T21:35:24.535Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-abc48d3591c08855",
+      "dedupeKey": "doi:10.12927/hcq.2026.27970",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Improving Equity in Access to Palliative Care for Communities Experiencing Homelessness or Vulnerable Housing",
+      "authors": [],
+      "publisher": "Longwoods Publishing",
+      "doi": "10.12927/hcq.2026.27970",
+      "canonicalUrl": "https://doi.org/10.12927/hcq.2026.27970",
+      "publicationDate": "2026-11-18",
+      "retrievalDate": "2026-11-18T21:35:24.535Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9cdd5605257288eb",
+      "dedupeKey": "doi:10.1007/s10900-026-01646-y",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Addressing Housing Instability Through Community Health Workers: Findings From a Statewide Initiative",
+      "authors": [
+        "Holly C. Pope",
+        "Adrienne Parkinson",
+        "Nicholas Yell",
+        "Pamela S. Gillam",
+        "Julie Smithwick",
+        "Sarah Covington-Kolb"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10900-026-01646-y",
+      "canonicalUrl": "https://doi.org/10.1007/s10900-026-01646-y",
+      "publicationDate": "2026-11-18",
+      "retrievalDate": "2026-11-18T21:35:24.535Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ab1c8f6ab9c7e61f",
+      "dedupeKey": "doi:10.1177/21676968261509668",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "The Prevalence of Safety and Belonging: A Secondary Qualitative Analysis of Third Places Among Young Adults in Permanent Supportive Housing",
+      "authors": [
+        "Denae J. Cook",
+        "Danielle Maude Littman"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/21676968261509668",
+      "canonicalUrl": "https://doi.org/10.1177/21676968261509668",
+      "publicationDate": "2026-11-17",
+      "retrievalDate": "2026-11-18T21:35:24.535Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-783be1e62bbba08a",
       "dedupeKey": "doi:10.1080/10530789.2026.2763166",
