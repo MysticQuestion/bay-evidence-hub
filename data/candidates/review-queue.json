@@ -1,7 +1,318 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-18T21:35:24.535Z",
+  "updatedAt": "2026-11-19T21:48:41.352Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-10006bcd0afd5760",
+      "dedupeKey": "doi:10.54825/gpwe8609",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Book Review - From Need to Price and Back Again? Excavating the Myth of Affordable Housing by Quintin Bradley, 2026",
+      "authors": [
+        "Neil Gray"
+      ],
+      "publisher": "Radical Housing Journal",
+      "doi": "10.54825/gpwe8609",
+      "canonicalUrl": "https://doi.org/10.54825/gpwe8609",
+      "publicationDate": "2026-11-16",
+      "retrievalDate": "2026-11-19T21:48:41.352Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9594c6d227936326",
+      "dedupeKey": "doi:10.58806/ijirme.2026.v5i11n05",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Beyond Concrete: Evaluating the Adoption Potential of Indigenous Building Materials for Sustainable and Affordable Housing in Ado-Ekiti, Nigeria",
+      "authors": [
+        "Oladejo, Samuel Olugbemiga",
+        "Apanisile, Anthony Smart",
+        "Olanrewaju, Tayewo Segun"
+      ],
+      "publisher": "IJSSHMR Publication",
+      "doi": "10.58806/ijirme.2026.v5i11n05",
+      "canonicalUrl": "https://doi.org/10.58806/ijirme.2026.v5i11n05",
+      "publicationDate": "2026-11-16",
+      "retrievalDate": "2026-11-19T21:48:41.352Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-874af0ea966cc614",
+      "dedupeKey": "doi:10.59765/bgy7f5",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Influence of Sustainable Local Materials Management  Practices on the Success of Gisozi Affordable Housing  Project in Gasabo District, Rwanda",
+      "authors": [],
+      "publisher": "Journal of Research Innovation and Implications in Education",
+      "doi": "10.59765/bgy7f5",
+      "canonicalUrl": "https://doi.org/10.59765/bgy7f5",
+      "publicationDate": "2026-11-17",
+      "retrievalDate": "2026-11-19T21:48:41.352Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6846537623f8edc9",
+      "dedupeKey": "doi:10.56201/rjpst.v7.no1.2024.pg1.13",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Evaluating the Accessibility of Affordable Housing for LowIncome Workers in Port Harcourt, Rivers State",
+      "authors": [
+        "Kelechukwu DIMKPA, PhD"
+      ],
+      "publisher": "IIARD Publication Co.",
+      "doi": "10.56201/rjpst.v7.no1.2024.pg1.13",
+      "canonicalUrl": "https://doi.org/10.56201/rjpst.v7.no1.2024.pg1.13",
+      "publicationDate": "2026-11-18",
+      "retrievalDate": "2026-11-19T21:48:41.352Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-436c1d494b894c38",
+      "dedupeKey": "doi:10.26437/9q93b137",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Optimisation of Quality Parameters in Affordable Housing Using the Taguchi Design of Experiments",
+      "authors": [
+        "S. Kasulkar",
+        "M. Rajesh",
+        "P. Gadge"
+      ],
+      "publisher": "Arca Academic Publisher",
+      "doi": "10.26437/9q93b137",
+      "canonicalUrl": "https://doi.org/10.26437/9q93b137",
+      "publicationDate": "2026-11-18",
+      "retrievalDate": "2026-11-19T21:48:41.352Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d9ac95f67b400963",
+      "dedupeKey": "doi:10.26437/0gt1f291",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Comparative Evaluation of Multi-Criteria Decision-Making Techniques for Quality Optimisation in Affordable Housing",
+      "authors": [
+        "S. Kasulkar",
+        "M. Rajesh",
+        "P. Gadge"
+      ],
+      "publisher": "Arca Academic Publisher",
+      "doi": "10.26437/0gt1f291",
+      "canonicalUrl": "https://doi.org/10.26437/0gt1f291",
+      "publicationDate": "2026-11-18",
+      "retrievalDate": "2026-11-19T21:48:41.352Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ae27e68f37a10f39",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMihAFBVV95cUxPRWtELXZiS0lET3RVcGhSVEFJQ3FraFVkbi1Eb2JEbDFlWG5ybVAtbkNQTmg2bVhLMjZXcTRKbzROalZKRGJabTFyOE9sOGNDcTMyZklqLS1EbHNEZmZyYWhUX0hsMlIzd1ZHMlZZanp1S2pyMF9tcWY0YVo0NXhkZWZXa0o?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Local symposium sounds alarm of threats to long-term housing for homeless people - The Press Democrat",
+      "authors": [],
+      "publisher": "The Press Democrat",
+      "publisherUrl": "https://www.pressdemocrat.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRWtELXZiS0lET3RVcGhSVEFJQ3FraFVkbi1Eb2JEbDFlWG5ybVAtbkNQTmg2bVhLMjZXcTRKbzROalZKRGJabTFyOE9sOGNDcTMyZklqLS1EbHNEZmZyYWhUX0hsMlIzd1ZHMlZZanp1S2pyMF9tcWY0YVo0NXhkZWZXa0o?oc=5",
+      "publicationDate": "2026-11-19T00:00:44.000Z",
+      "retrievalDate": "2026-11-19T21:48:41.352Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a8c443a8a3829eb8",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMilwFBVV95cUxQdU9TSjVsRi1SeXZTMVFCVUxpZE9jM3hTQ2JzYUpCb3YyR0p1LS1LQlVjMHFkcFFNdVFmX09lTTdRV1ZMeUxxRGRKMF9wb2pNUU85TjFrTDNKUTVjeXdpMDlQOExQc2lCX3ZLM2N3bHRVNjNuLVVjUEt3aTRDcFUwT2ZRMG5MMXJXbTR2OFJueVNnWFpLQjFr?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Councils lose safe parking bid for homeless - Sunshine Coast News",
+      "authors": [],
+      "publisher": "Sunshine Coast News",
+      "publisherUrl": "https://www.sunshinecoastnews.com.au",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdU9TSjVsRi1SeXZTMVFCVUxpZE9jM3hTQ2JzYUpCb3YyR0p1LS1LQlVjMHFkcFFNdVFmX09lTTdRV1ZMeUxxRGRKMF9wb2pNUU85TjFrTDNKUTVjeXdpMDlQOExQc2lCX3ZLM2N3bHRVNjNuLVVjUEt3aTRDcFUwT2ZRMG5MMXJXbTR2OFJueVNnWFpLQjFr?oc=5",
+      "publicationDate": "2026-11-19T18:00:24.000Z",
+      "retrievalDate": "2026-11-19T21:48:41.352Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-abc48d3591c08855",
       "dedupeKey": "doi:10.12927/hcq.2026.27970",
