@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-18T07:45:00-08:00",
+  "generated_through": "2026-11-19T07:40:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -211,6 +211,49 @@
             "target": "DATA-OAKLAND-2026-11-17-FY2526-ANTI-DISPLACEMENT-METRICS"
           }
         ]
+      },
+      {
+        "id": "DEV-ALAMEDA-2026-10-27-BOS-HOUSING-ACTIONS-MINUTES",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-19",
+        "source_urls": [
+          "https://alamedacounty.granicus.com/DocumentViewer.php?file=alamedacounty_d9b4859dc809784fa8980de19d493d37.pdf&view=1",
+          "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+        ],
+        "evidence_tier": 1,
+        "headline": "Alameda County minutes: supervisors approved $7.575M in Measure W contracts for two Oakland projects and $4.45M in homeless-service agreements on Oct. 27; the 50-vendor homelessness pool was withdrawn",
+        "date": "2026-10-27",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "what_changed": "The Board of Supervisors' summary action minutes for the October 27, 2026 regular meeting (32 pages; file last modified November 18, 2026 at 2:57 p.m. PT) were posted to the County's Granicus archive after three weeks in which only the agenda and video were available. The Regular Calendar passed on a single motion (Tam, seconded by Miley) with 5 ayes. Item 33, Procurement Contract 30695 with Lake Park Oakland, L.P. (EAH Inc.) for $3,200,000 for 500 Lake Park, and item 34, Procurement Contract 30737 with Plaza Housing, L.P. (Satellite Affordable Housing Associates) for $4,375,000 for 3135 San Pablo, are each recorded 'Approved as recommended', with authority for the agency director to wire funds into escrow for loan closings. Item 16 is recorded 'Approved as recommended': Housing Authority of the City of Alameda $585,434 (8/1/26-7/31/27), Building Futures $883,467 (12/1/26-11/30/27) and Five Keys $2,983,770 for rental subsidies and services at the OakDays Homekey site (12/1/26-11/30/27), a combined $4,452,671. Item 20, the resolution creating a Housing and Homelessness Services Vendor Pool with non-standard procurement through 6/30/29 and selecting 50 vendors, is recorded 'Withdrawn'.",
+        "operative_stage": "BOARD_APPROVED_ITEMS_16_33_34; ITEM_20_WITHDRAWN",
+        "why_it_matters": "It closes a three-week hold. The two Oakland projects (53 and 73 units, with 20 and 25 Coordinated Entry set-asides per the October board letters) now have Board-approved Measure W capital contracts. Board approval authorizes the contracts and escrow funding; it does not establish executed loan documents, construction-finance closing or disbursement. The County's proposed overhaul of how it buys homelessness services did not happen on October 27: the minutes give no reason for withdrawing item 20 and no return date, and the 2019 Housing Solutions for Health pool it would have replaced runs to 6/30/27.",
+        "unresolved": [
+          "Construction-finance closing and disbursement dates for 500 Lake Park and 3135 San Pablo",
+          "Operating Subsidy Agreements ($450,000 and $1,250,000) still to return to the Board",
+          "Reason for withdrawing item 20 and whether it will be re-agendized",
+          "November 17 Board actions (minutes not yet posted)"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-ALAMEDA-2026-10-27-MEASURE-W-OAKLAND-CAPITAL-CONTRACTS"
+          },
+          {
+            "type": "follows_from",
+            "target": "DEV-ALAMEDA-2026-10-27-HOUSING-HOMELESSNESS-SERVICES-VENDOR-POOL"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-ALAMEDA-2026-10-27-MEASURE-W-OAKLAND-CAPITAL-CONTRACTS-APPROVED"
+          },
+          {
+            "type": "associated_with",
+            "target": "ORG-ALAMEDA-HCD"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -402,6 +445,32 @@
           {
             "type": "associated_with",
             "target": "DEV-CA-2026-11-02-FLEX-POOLS-INVESTMENT-RFA"
+          }
+        ]
+      },
+      {
+        "id": "FUND-ALAMEDA-2026-10-27-MEASURE-W-OAKLAND-CAPITAL-CONTRACTS-APPROVED",
+        "name": "Measure W Home Together Fund capital contracts approved Oct. 27: 500 Lake Park ($3.2M, C-30695) and 3135 San Pablo ($4.375M, C-30737)",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-19",
+        "source_urls": [
+          "https://alamedacounty.granicus.com/DocumentViewer.php?file=alamedacounty_d9b4859dc809784fa8980de19d493d37.pdf&view=1"
+        ],
+        "evidence_tier": 1,
+        "amount": 7575000,
+        "currency": "USD",
+        "monetary_stage": "BOARD_APPROVED_CONTRACTS_EXECUTION_CLOSING_AND_DISBURSEMENT_NOT_VERIFIED",
+        "period": "2026-10-27/2031-10-27",
+        "expenditure": null,
+        "outcome_boundary": "Board approval recorded in the October 27 summary action minutes. The amount is contracted capital authority, not money disbursed or spent; no executed loan documents, escrow wire, construction closing or unit completion is established. Operating-subsidy portions ($450,000 and $1,250,000) are separate and not yet before the Board.",
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "FUND-ALAMEDA-2026-MEASURE-W-HTF-OAKLAND-CAPITAL-CONTRACTS"
+          },
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-10-27-BOS-HOUSING-ACTIONS-MINUTES"
           }
         ]
       }
@@ -1656,6 +1725,81 @@
           "label": "NOT APPRAISED",
           "decision": "No publication. The three added research items (youth housing-stability predictors, Taiwan social-housing access, Australian housing governance) are outside the Bay Area priority or have not had methods, sample, geography and limitations reviewed.",
           "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-19",
+      "window": "2026-11-18T07:45:00-08:00/2026-11-19T07:40:00-08:00",
+      "ledger": "newsroom run 2026-11-19",
+      "dispositions": [
+        {
+          "item": "Alameda County Board of Supervisors October 27 items 16, 20, 33 and 34 — summary action minutes posted",
+          "label": "VERIFIED (Board action record)",
+          "decision": "Publish. Minutes record items 16, 33 and 34 approved as recommended and item 20 (50-vendor Housing and Homelessness Services Vendor Pool) withdrawn. Earlier search-engine summaries describing item 20 as approved were correctly not used: they restated the agenda recommendation. Approval is not treated as execution, closing or disbursement.",
+          "responds_to": [
+            "DEV-ALAMEDA-2026-10-27-MEASURE-W-OAKLAND-CAPITAL-CONTRACTS",
+            "DEV-ALAMEDA-2026-10-27-HOUSING-HOMELESSNESS-SERVICES-VENDOR-POOL"
+          ],
+          "source_urls": [
+            "https://alamedacounty.granicus.com/DocumentViewer.php?file=alamedacounty_d9b4859dc809784fa8980de19d493d37.pdf&view=1",
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors November 17 regular meeting (item 14 shelter master contract 902012 to $53,781,282; item 39 1247 McKay Ave $12,426,828; item 9; item 36)",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold. On November 19 the Granicus archive lists the November 16 Procurement & Contracting Policy Committee but not the November 17 regular meeting. Search summaries saying the items were approved cite the agenda PDF, not an action record; the October 27 minutes show why that is not enough (item 20 was withdrawn despite a CAO recommendation to approve).",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2",
+            "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_11_17_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_413730.pdf",
+            "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_11_17_26/GENERAL%20ADMINISTRATION/Regular%20Calendar/CDA_413640.pdf"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0203 — amend Resolution 91092 for up to $35,873,066 AHSC Round 9 funds for 285 12th Street",
+          "label": "VERIFIED committee stage",
+          "decision": "Record only. Legistar history shows the November 17 Special Public Works and Transportation Committee approved staff's recommendation and forwarded it (status In Council); a Bay Area Registry docket item reports a December 1 Council date. Not an acceptance, appropriation or expenditure until Council adopts it.",
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/matters/37706/histories",
+            "https://bayarearegistry.com/bar-news-daily-oakland-111826/"
+          ]
+        },
+        {
+          "item": "Oakland Rules & Legislation Committee November 19 agenda (27-0215 Rent Board appointment; scheduling of committee items)",
+          "label": "DOCUMENTED_CLAIM (agenda)",
+          "decision": "No publication. Meeting is later today; scheduling actions are not policy outcomes.",
+          "source_urls": [
+            "https://oakland.legistar.com/calendar.aspx"
+          ]
+        },
+        {
+          "item": "November 3 election — Alameda County and AP statewide counts",
+          "label": "PARTIALLY_VERIFIED (preliminary, unofficial)",
+          "decision": "No change. Registrar still at Post Election Update #4 (November 16, 6:53 p.m. PT); next update November 25. KQED/AP: Prop 1 61.1% yes (98.54% counted), Prop 43 42.3% yes (98.53%), the same shares already published.",
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/",
+            "https://www.kqed.org/elections/results/california/proposition-1/",
+            "https://www.kqed.org/elections/results/california/proposition-43/"
+          ]
+        },
+        {
+          "item": "HUD FY2026 Continuum of Care awards (due December 1)",
+          "label": "NO NEW ACTION",
+          "decision": "No publication. No award announcement located; the Cicero Institute $160M-$225M California loss estimate remains a perspective-labeled projection already held.",
+          "source_urls": [
+            "https://ciceroinstitute.org/research/californias-exposure-under-the-fy2026-homelessness-assistance-continuum-of-care-nofo/"
+          ]
+        },
+        {
+          "item": "Daily research candidate queue additions (November 18)",
+          "label": "NOT APPRAISED",
+          "decision": "No publication. Three added items (palliative care access for homeless communities in Healthcare Quarterly; a community-health-worker housing-instability statewide initiative; third places among young adults in permanent supportive housing) have no Bay Area geography recorded and their methods, samples and limitations have not been reviewed.",
+          "source_urls": [
+            "https://doi.org/10.12927/hcq.2026.27970",
+            "https://doi.org/10.1007/s10900-026-01646-y",
+            "https://doi.org/10.1177/21676968261509668"
+          ]
         }
       ]
     }
