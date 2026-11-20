@@ -12,7 +12,9 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
-  const recent = [...NEWS_ARCHIVE].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 3);
+  const recent = [...NEWS_ARCHIVE]
+    .sort((a, b) => (b.updatedAt ?? b.publishedAt).localeCompare(a.updatedAt ?? a.publishedAt))
+    .slice(0, 3);
   return (
     <div className="home-page">
       <header className="home-intro">
@@ -28,7 +30,10 @@ function HomePage() {
         <ul className="home-headlines">
           {recent.map((item) => (
             <li key={item.id}>
-              <p className="home-meta">{item.geography} · Source published <time dateTime={item.publishedAt}>{item.publishedAt}</time></p>
+              <p className="home-meta">
+                {item.geography} · {item.updatedAt ? "Updated" : "Source published"}{" "}
+                <time dateTime={item.updatedAt ?? item.publishedAt}>{item.updatedAt ?? item.publishedAt}</time>
+              </p>
               <h3><Link to="/news" hash={item.id}>{item.title}</Link></h3>
             </li>
           ))}
