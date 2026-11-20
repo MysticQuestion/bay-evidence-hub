@@ -55,6 +55,20 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   },
   // ---------- NOVEMBER 2026 ----------
   {
+    id: "NA-2026-11-19-OAKLAND-EL-NINO-EMERGENCY-SHELTER-PLANS",
+    publishedAt: "2026-11-19",
+    title: "Oakland schedules Dec. 1 vote on an El Niño emergency proclamation that cites emergency-shelter plans; the document is unsigned and dated Nov. 24",
+    publisher: "City of Oakland · Legistar file 27-0271 · Rules and Legislation Committee, November 19, 2026",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Emergency shelter · Winter storm preparedness · Local government",
+    articleType: "documentary",
+    sourceUrl: "https://oakland.legistar1.com/oakland/attachments/fe709f53-d467-4754-9f1a-6e4edd1d2262.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "DOCUMENTED CLAIM (proposed, unsigned) · Tier 1 official legislative record; Tier 3 corroboration · Reviewed November 20. On November 19 the Rules and Legislation Committee scheduled file 27-0271, a City Administrator resolution to ratify a proclamation of local emergency for the developing 2026-27 El Niño event and winter storm season, for the December 1 City Council meeting. Legistar lists the matter as In Committee. The attached proclamation says the Interim City Administrator has determined that indoor locations are needed for residents to shelter from flooding, wind and cold, that the City is developing plans for some City facilities to serve as emergency shelters, and that some may need expedited approvals, repairs or upgrades. It names no facility, capacity, opening trigger, budget or provider, and it appropriates no money. Discrepancy: the proclamation and the November 19 cover memo both give November 24, 2026 as the date of issuance, which has not yet occurred, and the proclamation's signature and attestation lines are blank. Bay Evidence therefore treats it as a prepared, unsigned document, not as an emergency that is in effect; it has not verified that any proclamation has been issued. The document says a proclamation lapses after seven days unless Council ratifies it. Separately, local reporting (Local News Matters, November 17, citing a City news release) says the City would open temporary emergency shelters at the Ira Jinkins Recreation Center, 9175 Edes Ave., and the Willie Keyes Recreation Center, 3131 Union St., if homeless encampments require emergency evacuation; the recreation-center names do not appear in the Legistar file. NBC Bay Area (November 9, updated November 11) quoted Mayor Barbara Lee as saying the City would soon declare an emergency. Not established: any vote, Council ratification, shelter activation, capacity, funding or outcome for unhoused residents. Next evidence: the December 1 Council agenda and minutes, the signed proclamation, any facility or funding action.",
+  },
+  {
     id: "NA-2026-11-10-OAKLAND-HOMELESSNESS-EMERGENCY-RENEWAL",
     publishedAt: "2026-11-10",
     title: "Oakland records passage of homelessness-emergency renewal",

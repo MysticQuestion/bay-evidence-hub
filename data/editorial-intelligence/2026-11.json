@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-19T08:15:00-08:00",
+  "generated_through": "2026-11-20T07:50:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,39 @@
   "publication_note": "November 2026 month-to-date evidence package. Incomplete and not current as a digest; it records reviews and holds until new records are verified. The October 2026 package is final in 2026-10.json. Rolling November 2026 evidence register and monthly synthesis intake. Inclusion in the review log is not publication or a causal finding.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-OAKLAND-2026-11-19-EL-NINO-EMERGENCY-PROCLAMATION-RATIFICATION-SCHEDULED",
+        "headline": "Oakland schedules Dec. 1 vote on ratifying an El Niño local-emergency proclamation that cites emergency-shelter plans",
+        "date": "2026-11-19",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "prior_state": "Not previously tracked. Mayor Barbara Lee was reported on November 9-11 (NBC Bay Area) as saying the City would soon declare an emergency; the City said temporary emergency shelters would open at two recreation centers if encampments require evacuation (Local News Matters, Nov. 17).",
+        "what_changed": "Legistar file 27-0271 (City Administrator resolution ratifying a proclamation of local emergency for the 2026-27 El Niño event) was introduced November 19 and scheduled by the Rules and Legislation Committee for the December 1 Council meeting. The attached proclamation recites that the City is developing plans for some City facilities to serve as emergency shelters.",
+        "authority": "Oakland City Administrator (Oakland Municipal Code 8.50.050.C.3 as cited in the proclamation); ratification requires City Council.",
+        "operative_stage": "PROPOSED_UNSIGNED_PROCLAMATION_COUNCIL_RATIFICATION_SCHEDULED_DEC_1",
+        "status": "DOCUMENTED_CLAIM",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: if issued and ratified, the declaration would be the legal basis for expedited procurement and for repurposing City facilities as emergency shelters this winter. The documents name no facility, capacity, trigger, budget or provider.",
+        "unresolved": [
+          "Date discrepancy: the proclamation and the Nov. 19 cover memo give Nov. 24, 2026 as the issuance date (a future date); signature and attestation lines are blank",
+          "Whether a proclamation has been issued, and Council ratification on Dec. 1",
+          "Which facilities, capacity, activation triggers, staffing, provider and funding apply; the recreation-center names appear only in press coverage, not in the Legistar file",
+          "Whether any shelter is activated and how many unhoused residents are served"
+        ],
+        "last_verified": "2026-11-20",
+        "source_urls": [
+          "https://oakland.legistar1.com/oakland/attachments/fe709f53-d467-4754-9f1a-6e4edd1d2262.pdf",
+          "https://oakland.legistar1.com/oakland/attachments/2f8060bf-ded1-4f3e-8c10-e35a8cfd7242.pdf",
+          "https://webapi.legistar.com/v1/oakland/matters/37775",
+          "https://webapi.legistar.com/v1/oakland/events/9617/eventitems",
+          "https://localnewsmatters.org/2026/11/17/all-hands-on-deck-oakland-ramps-up-preparations-for-potentially-stormy-winter/",
+          "https://www.nbcbayarea.com/news/local/oakland-el-nino-winter-preparations/4172959/"
+        ],
+        "news_archive_id": "NA-2026-11-19-OAKLAND-EL-NINO-EMERGENCY-SHELTER-PLANS",
+        "relationships": []
+      },
       {
         "id": "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED",
         "headline": "Oakland records passage of homelessness-emergency renewal",
@@ -1958,6 +1991,82 @@
           "item": "Bay Area, California and federal development scan through November 19 morning",
           "label": "NO ADDITIONAL ACTIONABLE CHANGE",
           "decision": "No other newly located source established a consequential in-scope stage change with adequate primary evidence. Duplicate reporting, standing assistance pages, previously recorded materials and proposals without action were not republished.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-20",
+      "window": "2026-11-19T07:40:00-08:00/2026-11-20T07:50:00-08:00",
+      "ledger": "newsroom run 2026-11-20 (editorial/review desk)",
+      "dispositions": [
+        {
+          "item": "Oakland file 27-0271 — ratify El Niño local-emergency proclamation (emergency-shelter plans)",
+          "label": "DOCUMENTED_CLAIM (proposed, unsigned)",
+          "decision": "Publish as a documentary entry. Scheduled for Dec. 1 Council by Rules 11-19. Proclamation and memo date issuance Nov. 24 (future) and the signature lines are blank, so it is reported as a prepared, unsigned document, not an emergency in effect. No facility, capacity, funding or outcome is established.",
+          "responds_to": [
+            "DEV-OAKLAND-2026-11-19-EL-NINO-EMERGENCY-PROCLAMATION-RATIFICATION-SCHEDULED"
+          ],
+          "source_urls": [
+            "https://oakland.legistar1.com/oakland/attachments/fe709f53-d467-4754-9f1a-6e4edd1d2262.pdf",
+            "https://oakland.legistar1.com/oakland/attachments/2f8060bf-ded1-4f3e-8c10-e35a8cfd7242.pdf",
+            "https://webapi.legistar.com/v1/oakland/matters/37775",
+            "https://webapi.legistar.com/v1/oakland/events/9617/eventitems"
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors November 17 regular meeting (item 14 shelter master contract $45,001,009 to $53,781,282; item 39 1247 McKay Ave; items 9, 36)",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold. Granicus archive on Nov. 20 lists the Nov. 17 Regular Meeting with agenda, video and audio but no Minutes link; the Oct. 27 minutes took three weeks. A 4h18m recording is not read as an action record.",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "Oakland Rules & Legislation Committee Nov. 19 outcomes (27-0215 Rent Board appointment; scheduling of 27-0203, 27-0162 and others)",
+          "label": "VERIFIED committee action (Legistar)",
+          "decision": "Record only, in the 27-0271 entry's context. 27-0215 (Rent Board appointment of Monique Doryland) approved and forwarded to Dec. 1 Council; 27-0203 (285 12th St AHSC up to $35,873,066) and 27-0162 (anti-displacement report) scheduled for Dec. 1. Committee scheduling is not Council action. Meeting minutes still DRAFT.",
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/events/9617/eventitems"
+          ]
+        },
+        {
+          "item": "Alameda County ROV Post Election Update #4",
+          "label": "PARTIALLY_VERIFIED (preliminary, unofficial)",
+          "decision": "No change. Still Update #4 (Nov. 16, 6:53 PM); next update Nov. 25.",
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "City of Oakland lawsuit against landlord Elizabeth Williams (City Attorney release Nov. 19; filed Nov. 18)",
+          "label": "DOCUMENTED_CLAIM (allegations)",
+          "decision": "Hold for editor review. Allegations against a named individual in a filed complaint; the complaint itself has not been read.",
+          "source_urls": [
+            "https://www.oaklandcityattorney.org/city-of-oakland-sues-landlord-who-owns-dozens-of-properties-over-two-decades-of-unsafe-and-substandard-rental-housing/"
+          ]
+        },
+        {
+          "item": "UC Berkeley Letters & Science feature on encampment closures (Nov. 19)",
+          "label": "NOT APPRAISED",
+          "decision": "No publication. Methods, sample and period of the underlying study not reviewed; the quoted Oakland deep-clean counts (14 vs 300+) are unverified.",
+          "source_urls": [
+            "https://ls.berkeley.edu/news/cleared-streets-not-crisis"
+          ]
+        },
+        {
+          "item": "HUD FY2026 CoC awards (due Dec. 1) and LAHSA settlement (Nov. 16-17)",
+          "label": "NO NEW ACTION",
+          "decision": "No Bay Area award announced. The LAHSA-HUD settlement is Los Angeles-specific; no publication.",
+          "source_urls": [
+            "https://www.hud.gov/hud-partners/coc-program-competition",
+            "https://www.hud.gov/news/hud-no-26-093"
+          ]
+        },
+        {
+          "item": "Oakland 311 encampment lead",
+          "label": "UNVERIFIED",
+          "decision": "Hold; no new primary record located.",
           "source_urls": []
         }
       ]
