@@ -1,7 +1,90 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-19T21:48:41.352Z",
+  "updatedAt": "2026-11-20T21:31:38.382Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-a09b9a8a70c34c70",
+      "dedupeKey": "doi:10.1177/02750740261506495",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "The Urban Politics of Homelessness Management: Municipal Decision-Making and Spatial Displacement",
+      "authors": [
+        "Mingqiu Jiang",
+        "Janson Peter",
+        "Yunpeng Fu"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/02750740261506495",
+      "canonicalUrl": "https://doi.org/10.1177/02750740261506495",
+      "publicationDate": "2026-11-20",
+      "retrievalDate": "2026-11-20T21:31:38.382Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "displacement",
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c10416b180e965d3",
+      "dedupeKey": "doi:10.3390/buildings16224634",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Feasibility of a Multimodal Assessment of Dignified Design in Permanent Supportive Housing",
+      "authors": [
+        "Stephanie Rachel Speer",
+        "Jennifer Wilson",
+        "Rachelle Macur",
+        "Yelena McLane",
+        "Becca Mann",
+        "Jillian B. Bussey",
+        "Daniel Brisson"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/buildings16224634",
+      "canonicalUrl": "https://doi.org/10.3390/buildings16224634",
+      "publicationDate": "2026-11-20",
+      "retrievalDate": "2026-11-20T21:31:38.382Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-10006bcd0afd5760",
       "dedupeKey": "doi:10.54825/gpwe8609",
