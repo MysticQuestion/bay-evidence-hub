@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-19T08:15:00-08:00",
+  "generated_through": "2026-11-20T08:22:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,62 @@
   "publication_note": "November 2026 month-to-date evidence package. Incomplete and not current as a digest; it records reviews and holds until new records are verified. The October 2026 package is final in 2026-10.json. Rolling November 2026 evidence register and monthly synthesis intake. Inclusion in the review log is not publication or a causal finding.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-ALAMEDA-2026-11-20-OCT27-HOUSING-CONTRACT-ACTIONS",
+        "headline": "Alameda County minutes confirm five housing contracts totaling $12,027,671",
+        "date": "2026-10-27",
+        "geography": [
+          "Alameda County",
+          "Oakland",
+          "Alameda",
+          "San Leandro"
+        ],
+        "prior_state": "The October 27 agenda proposed two Measure W capital contracts totaling $7,575,000, three housing-and-supportive-services agreements totaling $4,452,671, and a 50-vendor homelessness-services pool. Bay Evidence held all outcomes because the Board had not posted summary minutes.",
+        "what_changed": "Summary minutes posted by November 20 record approval as recommended of the two Measure W capital contracts: $3,200,000 for 500 Lake Park and $4,375,000 for 3135 San Pablo. The minutes also record approval of three standard services agreements: $585,434 with the Housing Authority of the City of Alameda; $883,467 with Building Futures; and $2,983,770 with Five Keys for rental subsidies and supportive services at OakDays Homekey. The separate 50-vendor Housing and Homelessness Services Vendor Pool proposal was withdrawn.",
+        "authority": "Alameda County Board of Supervisors October 27, 2026 summary action minutes.",
+        "operative_stage": "BOARD_APPROVED_CONTRACTS_EXECUTION_DISBURSEMENT_EXPENDITURE_AND_OUTCOMES_NOT_VERIFIED_VENDOR_POOL_WITHDRAWN",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: the County advanced five identified housing and homelessness agreements from proposal to Board-approved contract authority while declining to advance a broader procurement pool. Approval does not establish execution, payment, service delivery, completed housing or participant outcomes.",
+        "unresolved": [
+          "Executed copies and filing dates for contracts 30695, 30737, 30011, 30015 and 30013",
+          "Escrow transfers and construction-finance or permanent-loan closings for 500 Lake Park and 3135 San Pablo",
+          "Invoices, disbursements and actual expenditures under the three service agreements",
+          "Households served, rental subsidies issued, housing retention and other outcomes",
+          "Reason for withdrawal and possible return of the 50-vendor proposal"
+        ],
+        "last_verified": "2026-11-20",
+        "source_urls": [
+          "https://alamedacounty.granicus.com/MinutesViewer.php?clip_id=10526&doc_id=db9c6c8c-e3a3-11f1-9c50-005056a84798&view_id=2"
+        ],
+        "news_archive_id": "NA-2026-10-27-ALAMEDA-HOUSING-CONTRACT-ACTIONS",
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-ALAMEDA-2026-10-27-MEASURE-W-OAKLAND-CAPITAL-CONTRACTS"
+          },
+          {
+            "type": "supersedes",
+            "target": "DEV-ALAMEDA-2026-10-27-HOUSING-HOMELESSNESS-SERVICES-VENDOR-POOL"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-ALAMEDA-2026-10-27-HOUSING-CONTRACT-ACTIONS"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-ALAMEDA-2026-CONTRACT-30011"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-ALAMEDA-2026-CONTRACT-30015"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-ALAMEDA-2026-CONTRACT-30013"
+          }
+        ]
+      },
       {
         "id": "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED",
         "headline": "Oakland records passage of homelessness-emergency renewal",
@@ -423,6 +479,72 @@
     ],
     "funding_contracts": [
       {
+        "id": "FUND-ALAMEDA-2026-CONTRACT-30013",
+        "name": "Five Keys OakDays Homekey rental-subsidy and supportive-services agreement",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-20",
+        "source_urls": [
+          "https://alamedacounty.granicus.com/MinutesViewer.php?clip_id=10526&doc_id=db9c6c8c-e3a3-11f1-9c50-005056a84798&view_id=2"
+        ],
+        "evidence_tier": 1,
+        "amount": 2983770,
+        "currency": "USD",
+        "monetary_stage": "BOARD_APPROVED_CONTRACT_EXECUTION_DISBURSEMENT_AND_EXPENDITURE_NOT_VERIFIED",
+        "period": "2026-12-01/2027-11-30",
+        "expenditure": null,
+        "outcome_boundary": "Board approval is verified. The minutes do not establish contract execution, rental-subsidy issuance, payment, expenditure, service delivery, occupancy or housing-retention outcomes.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-11-20-OCT27-HOUSING-CONTRACT-ACTIONS"
+          }
+        ]
+      },
+      {
+        "id": "FUND-ALAMEDA-2026-CONTRACT-30015",
+        "name": "Building Futures housing and supportive-services agreement",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-20",
+        "source_urls": [
+          "https://alamedacounty.granicus.com/MinutesViewer.php?clip_id=10526&doc_id=db9c6c8c-e3a3-11f1-9c50-005056a84798&view_id=2"
+        ],
+        "evidence_tier": 1,
+        "amount": 883467,
+        "currency": "USD",
+        "monetary_stage": "BOARD_APPROVED_CONTRACT_EXECUTION_DISBURSEMENT_AND_EXPENDITURE_NOT_VERIFIED",
+        "period": "2026-12-01/2027-11-30",
+        "expenditure": null,
+        "outcome_boundary": "Board approval is verified. The minutes do not establish contract execution, payment, expenditure, people served, housing placements or retention outcomes.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-11-20-OCT27-HOUSING-CONTRACT-ACTIONS"
+          }
+        ]
+      },
+      {
+        "id": "FUND-ALAMEDA-2026-CONTRACT-30011",
+        "name": "Housing Authority of the City of Alameda housing and supportive-services agreement",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-20",
+        "source_urls": [
+          "https://alamedacounty.granicus.com/MinutesViewer.php?clip_id=10526&doc_id=db9c6c8c-e3a3-11f1-9c50-005056a84798&view_id=2"
+        ],
+        "evidence_tier": 1,
+        "amount": 585434,
+        "currency": "USD",
+        "monetary_stage": "BOARD_APPROVED_CONTRACT_EXECUTION_DISBURSEMENT_AND_EXPENDITURE_NOT_VERIFIED",
+        "period": "2026-08-01/2027-07-31",
+        "expenditure": null,
+        "outcome_boundary": "Board approval is verified. The minutes do not establish contract execution, payment, expenditure, people served, housing placements or retention outcomes.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-11-20-OCT27-HOUSING-CONTRACT-ACTIONS"
+          }
+        ]
+      },
+      {
         "id": "FUND-CA-DHCS-2026-FLEX-POOLS-INVESTMENT",
         "name": "DHCS Flexible Housing Subsidy Pools Investment Grant RFA",
         "status": "VERIFIED",
@@ -542,6 +664,23 @@
       }
     ],
     "claims_verification": [
+      {
+        "id": "CLM-ALAMEDA-2026-10-27-HOUSING-CONTRACT-ACTIONS",
+        "claim": "Alameda County approved five housing and homelessness contracts totaling $12,027,671 on October 27, 2026, while withdrawing the proposed 50-vendor Housing and Homelessness Services Vendor Pool.",
+        "assessment": "VERIFIED from the posted summary action minutes as to Board approval, contract amounts and withdrawal. Contract execution, disbursement, expenditure, service delivery and outcomes remain unverified.",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-11-20",
+        "source_urls": [
+          "https://alamedacounty.granicus.com/MinutesViewer.php?clip_id=10526&doc_id=db9c6c8c-e3a3-11f1-9c50-005056a84798&view_id=2"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-ALAMEDA-2026-11-20-OCT27-HOUSING-CONTRACT-ACTIONS"
+          }
+        ]
+      },
       {
         "id": "CLM-OAKLAND-27-0181-PASSED",
         "claim": "Oakland file 27-0181 passed on November 10, 2026, renewing and continuing the local emergency due to the homelessness crisis.",
@@ -710,7 +849,20 @@
     "journalists_contributors": [],
     "photo_media_assets": [],
     "monthly_digests": [],
-    "corrections_supersessions": []
+    "corrections_supersessions": [
+      {
+        "id": "SUP-ALAMEDA-2026-11-20-VENDOR-POOL-WITHDRAWN",
+        "date": "2026-11-20",
+        "record_id": "DEV-ALAMEDA-2026-10-27-HOUSING-HOMELESSNESS-SERVICES-VENDOR-POOL",
+        "prior_classification": "VERIFIED proposal scheduled for Board action",
+        "new_classification": "SUPERSEDED — item withdrawn October 27, 2026",
+        "reason": "Newly posted summary minutes show Item 20 was withdrawn, so the proposed 50-vendor pool was not approved at that meeting.",
+        "source_urls": [
+          "https://alamedacounty.granicus.com/MinutesViewer.php?clip_id=10526&doc_id=db9c6c8c-e3a3-11f1-9c50-005056a84798&view_id=2"
+        ],
+        "last_verified": "2026-11-20"
+      }
+    ]
   },
   "review_log": [
     {
@@ -1680,6 +1832,77 @@
           "item": "Bay Area, California and federal development scan through November 19 morning",
           "label": "NO ADDITIONAL ACTIONABLE CHANGE",
           "decision": "No other newly located source established a consequential in-scope stage change with adequate primary evidence. Duplicate reporting, standing assistance pages, previously recorded materials and proposals without action were not republished.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-20",
+      "window": "2026-11-19T08:23:00-08:00/2026-11-20T08:22:00-08:00",
+      "ledger": "newsroom run 2026-11-20",
+      "dispositions": [
+        {
+          "item": "Alameda County Board of Supervisors October 27 housing and homelessness actions",
+          "label": "VERIFIED BOARD ACTION / SUPERSESSION",
+          "decision": "Update the durable October evidence set and publish a formal archive/feed item. The posted minutes confirm approval of five contracts totaling $12,027,671: two Measure W capital contracts totaling $7,575,000 and three service agreements totaling $4,452,671. The separate 50-vendor proposal was withdrawn. Preserve contract-execution, disbursement, expenditure, output and outcome boundaries.",
+          "responds_to": [
+            "DEV-ALAMEDA-2026-11-20-OCT27-HOUSING-CONTRACT-ACTIONS",
+            "DEV-ALAMEDA-2026-10-27-MEASURE-W-OAKLAND-CAPITAL-CONTRACTS",
+            "DEV-ALAMEDA-2026-10-27-HOUSING-HOMELESSNESS-SERVICES-VENDOR-POOL",
+            "FUND-ALAMEDA-2026-CONTRACT-30011",
+            "FUND-ALAMEDA-2026-CONTRACT-30015",
+            "FUND-ALAMEDA-2026-CONTRACT-30013",
+            "CLM-ALAMEDA-2026-10-27-HOUSING-CONTRACT-ACTIONS"
+          ],
+          "source_urls": [
+            "https://alamedacounty.granicus.com/MinutesViewer.php?clip_id=10526&doc_id=db9c6c8c-e3a3-11f1-9c50-005056a84798&view_id=2"
+          ]
+        },
+        {
+          "item": "San Francisco Brilliant Corners Flexible Housing Subsidy Pool amendment — file 261211",
+          "label": "PENDING COMMITTEE ACTION",
+          "decision": "Hold. The official Board file remains Pending Committee Action. Do not describe the proposed $28,831,105 not-to-exceed amendment as approved, executed, disbursed or spent.",
+          "source_urls": [
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=1F69B98C-FC8A-4010-9C8E-1660704D6174&ID=8311706&Options=&Search="
+          ]
+        },
+        {
+          "item": "San Francisco Homekey+ 835 Turk Street — file 261212",
+          "label": "PENDING COMMITTEE ACTION",
+          "decision": "Hold. The official Board file remains Pending Committee Action. The proposed $17,291,506 acceptance-and-expenditure authority is not treated as approved, executed, received or spent.",
+          "source_urls": [
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=D8008D10-1CA7-4D1C-8438-FD82B77FDBCF&ID=8311707"
+          ]
+        },
+        {
+          "item": "November 3 election — Alameda County housing-related measures",
+          "label": "CONTINUITY",
+          "decision": "Post Election Update #4 remains current. County totals remain preliminary and unofficial; the next scheduled Registrar update is November 25.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT",
+            "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX",
+            "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0181 — homelessness-emergency renewal",
+          "label": "CONTINUITY",
+          "decision": "No further stage change. The official file still verifies passage and November 10 final action but does not expose the conformed resolution number, vote detail, duration or implementation records.",
+          "responds_to": [
+            "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED"
+          ],
+          "source_urls": [
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=10A2DB29-9AC2-47BF-BDC2-A74B2C4156D6&ID=8300384"
+          ]
+        },
+        {
+          "item": "Bay Area, California and federal development scan through November 20 morning",
+          "label": "NO ADDITIONAL ACTIONABLE CHANGE",
+          "decision": "No other newly located source established a consequential in-scope stage change with adequate primary evidence. Duplicate reporting, standing assistance pages, pending proposals and previously recorded material were not republished.",
           "source_urls": []
         }
       ]
