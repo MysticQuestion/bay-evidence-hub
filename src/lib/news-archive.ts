@@ -3,6 +3,7 @@ export type NewsArticleType = "reporting" | "analysis" | "commentary" | "documen
 export type NewsArchiveItem = {
   id: string;
   publishedAt: string; // YYYY-MM-DD
+  updatedAt?: string; // YYYY-MM-DD; substantive editorial update
   title: string;
   publisher: string;
   geography: string;
@@ -283,6 +284,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-10-23-ALAMEDA-MEASURE-W-OAKLAND",
     publishedAt: "2026-10-23",
+    updatedAt: "2026-11-20",
     title: "Alameda County approves five housing contracts totaling $12,027,671; vendor-pool proposal withdrawn",
     publisher: "Alameda County Board of Supervisors · October 27 summary action minutes",
     geography: "Oakland · Alameda County",
