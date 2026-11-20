@@ -55,6 +55,20 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   },
   // ---------- NOVEMBER 2026 ----------
   {
+    id: "NA-2026-11-10-OAKLAND-HOMELESSNESS-EMERGENCY-RENEWAL",
+    publishedAt: "2026-11-10",
+    title: "Oakland records passage of homelessness-emergency renewal",
+    publisher: "City of Oakland · Legistar file 27-0181",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Homelessness emergency · Local government · Public accountability",
+    articleType: "documentary",
+    sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?GUID=10A2DB29-9AC2-47BF-BDC2-A74B2C4156D6&ID=8300384",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED passage status and final-action date · Tier 1 official legislative record · Reviewed November 19. Oakland's official Legistar record lists file 27-0181 as Passed with final action on November 10, 2026. The title identifies the measure as a renewal and continuation of the declaration of local emergency due to the homelessness crisis. The record now establishes passage, which supersedes Bay Evidence's prior UNVERIFIED outcome classification. It does not yet provide a conformed resolution number, adopted text, final vote detail, effective date or renewal duration. Passage alone does not establish specific emergency actions, appropriations, contract awards, expenditures, service outputs or housing and homelessness outcomes. Next evidence: the adopted resolution, action detail, duration and later administrative and fiscal records.",
+  },
+  {
     id: "NA-2026-11-13-SF-HOMERISE-SERVICE-TRANSITION",
     publishedAt: "2026-11-13",
     title: "San Francisco schedules supportive-service handoffs at four HomeRise properties",

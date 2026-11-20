@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-11-10-oakland-homelessness-emergency-renewal",
+    kind: "Legal development",
+    publishedAt: "2026-11-10",
+    title: "Oakland records passage of homelessness-emergency renewal",
+    publisher: "City of Oakland",
+    geography: "Oakland · Alameda County",
+    summary:
+      "The official legislative file now lists the renewal as passed with final action on November 10. The record does not yet establish the resolution number, vote detail, effective date, duration, emergency actions, spending or outcomes.",
+    url: "https://oakland.legistar.com/LegislationDetail.aspx?GUID=10A2DB29-9AC2-47BF-BDC2-A74B2C4156D6&ID=8300384",
+    fallbackImage: "civic",
+  },
+  {
     id: "home-2026-11-13-homerise-service-transition",
     kind: "News",
     publishedAt: "2026-11-13",

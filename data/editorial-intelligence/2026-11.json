@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-19T07:40:00-08:00",
+  "generated_through": "2026-11-19T08:15:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -32,6 +32,44 @@
   "publication_note": "November 2026 month-to-date evidence package. Incomplete and not current as a digest; it records reviews and holds until new records are verified. The October 2026 package is final in 2026-10.json. Rolling November 2026 evidence register and monthly synthesis intake. Inclusion in the review log is not publication or a causal finding.",
   "records": {
     "developments": [
+      {
+        "id": "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED",
+        "headline": "Oakland records passage of homelessness-emergency renewal",
+        "date": "2026-11-10",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "prior_state": "Oakland file 27-0181 appeared on the November 10 City Council agenda as a proposed renewal and continuation of the local emergency due to the homelessness crisis. The official meeting page did not expose final action, so Bay Evidence held the outcome as unverified.",
+        "what_changed": "The official Legistar file now lists the City resolution as Passed and gives November 10, 2026 as the final-action date.",
+        "authority": "Oakland City Council official Legistar record, file 27-0181.",
+        "operative_stage": "PASSED_RESOLUTION_NUMBER_DURATION_EFFECTIVE_STATUS_AND_IMPLEMENTATION_NOT_YET_VERIFIED",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: the record now establishes legislative passage rather than a pending proposal. It does not by itself establish the conformed resolution number, vote detail, operative duration, emergency measures taken, appropriations, contracts, expenditures, outputs or outcomes.",
+        "unresolved": [
+          "Conformed or adopted resolution text and resolution number",
+          "Final vote or consent-calendar action detail",
+          "Effective date and duration of this renewal",
+          "Specific emergency powers, appropriations, contracts or operational actions taken under the declaration",
+          "Expenditures, service outputs and housing or homelessness outcomes"
+        ],
+        "last_verified": "2026-11-19",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=10A2DB29-9AC2-47BF-BDC2-A74B2C4156D6&ID=8300384"
+        ],
+        "news_archive_id": "NA-2026-11-10-OAKLAND-HOMELESSNESS-EMERGENCY-RENEWAL",
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "POL-OAKLAND-2026-HOMELESSNESS-EMERGENCY-RENEWAL-27-0181"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-OAKLAND-27-0181-PASSED"
+          }
+        ]
+      },
       {
         "id": "DEV-SF-2026-11-13-HOMERISE-SERVICE-TRANSITION",
         "headline": "San Francisco schedules supportive-service handoffs at four HomeRise properties",
@@ -257,6 +295,42 @@
       }
     ],
     "laws_policies_initiatives": [
+      {
+        "id": "POL-OAKLAND-2026-HOMELESSNESS-EMERGENCY-RENEWAL-27-0181",
+        "name": "Oakland local homelessness-emergency renewal (file 27-0181)",
+        "authority": "Oakland City Council resolution",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "date_basis": "Official Legistar status: Passed; final action November 10, 2026.",
+        "prior_state": "Proposed renewal on the November 10 agenda; outcome unverified because the official meeting page did not expose action detail.",
+        "what_changed": "The official legislative file now lists the resolution as Passed with final action on November 10.",
+        "implementation_status": "PASSED_RESOLUTION_NUMBER_DURATION_EFFECTIVE_STATUS_AND_IMPLEMENTATION_NOT_YET_VERIFIED",
+        "funding_boundary": "No appropriation, allocation, contract award, expenditure, service output or outcome is established by the passage record.",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: the City has continued the legislative status of its homelessness emergency. The practical effect depends on the adopted text, duration and later administrative or fiscal actions.",
+        "unresolved": [
+          "Adopted text, resolution number, vote detail, effective date and renewal duration",
+          "Later emergency orders, procurements, contracts, expenditures and program actions",
+          "Measured effects on shelter access, housing placements, encampments and homelessness"
+        ],
+        "last_verified": "2026-11-19",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=10A2DB29-9AC2-47BF-BDC2-A74B2C4156D6&ID=8300384"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-OAKLAND-27-0181-PASSED"
+          }
+        ]
+      },
       {
         "id": "POL-OAKLAND-2026-AHTF-ELI-OPERATING-SUBSIDIES",
         "name": "Oakland Affordable Housing Trust Fund permitted-use amendment (file 27-0113)",
@@ -603,6 +677,27 @@
       }
     ],
     "claims_verification": [
+      {
+        "id": "CLM-OAKLAND-27-0181-PASSED",
+        "claim": "Oakland file 27-0181 passed on November 10, 2026, renewing and continuing the local emergency due to the homelessness crisis.",
+        "assessment": "VERIFIED as to passage status and final-action date through Oakland's official Legistar record. Not yet verified as to resolution number, adopted text, vote detail, effective date, duration, implementation, spending or outcomes.",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-11-19",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=10A2DB29-9AC2-47BF-BDC2-A74B2C4156D6&ID=8300384"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "POL-OAKLAND-2026-HOMELESSNESS-EMERGENCY-RENEWAL-27-0181"
+          },
+          {
+            "type": "corroborates",
+            "target": "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED"
+          }
+        ]
+      },
       {
         "id": "CLM-SF-2026-11-HOMERISE-SERVICE-TRANSITION-STAGE",
         "claim": "San Francisco has scheduled the first supportive-service handoffs at four HomeRise properties for January 1, 2027, while longer-term agreements remain subject to later commission review.",
@@ -1731,7 +1826,7 @@
     {
       "review_date": "2026-11-19",
       "window": "2026-11-18T07:45:00-08:00/2026-11-19T07:40:00-08:00",
-      "ledger": "newsroom run 2026-11-19",
+      "ledger": "newsroom run 2026-11-19 (editorial/review desk)",
       "dispositions": [
         {
           "item": "Alameda County Board of Supervisors October 27 items 16, 20, 33 and 34 — summary action minutes posted",
@@ -1800,6 +1895,70 @@
             "https://doi.org/10.1007/s10900-026-01646-y",
             "https://doi.org/10.1177/21676968261509668"
           ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-19",
+      "window": "2026-11-16T08:49:00-08:00/2026-11-19T08:15:00-08:00",
+      "ledger": "newsroom desk run 2026-11-19 (newsroom/* desk, PR #274)",
+      "dispositions": [
+        {
+          "item": "November 3 election — Alameda County Post Election Update #4",
+          "label": "PARTIALLY_VERIFIED (preliminary, unofficial)",
+          "decision": "Update Proposition 1, Proposition 43, Oakland Measure FF and Berkeley Measure X with the Registrar's November 16 figures. The direction of each tracked result is unchanged. Do not classify any result as certified. Preserve the boundaries between voter authorization and later bond sales, appropriations, implementation, revenue collection or expenditure. The next county update is scheduled for November 25.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT",
+            "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX",
+            "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0181 — November 10 homelessness-emergency renewal",
+          "label": "VERIFIED PASSAGE / IMPLEMENTATION UNRESOLVED",
+          "decision": "Update the prior hold and publish a formal archive/feed item. Oakland's official legislative file now lists the resolution as Passed with final action November 10. Do not infer the resolution number, vote detail, effective date, renewal duration, administrative actions, appropriations, contracts, spending or outcomes.",
+          "responds_to": [
+            "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED",
+            "POL-OAKLAND-2026-HOMELESSNESS-EMERGENCY-RENEWAL-27-0181",
+            "CLM-OAKLAND-27-0181-PASSED"
+          ],
+          "source_urls": [
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=10A2DB29-9AC2-47BF-BDC2-A74B2C4156D6&ID=8300384"
+          ]
+        },
+        {
+          "item": "San Francisco Homekey+ 835 Turk Street — file 261212",
+          "label": "PENDING COMMITTEE ACTION",
+          "decision": "No publication. The resolution would authorize a standard agreement and retroactive acceptance and expenditure of up to $17,291,506, divided into up to $13,729,907 for rehabilitation and relocation and up to $3,561,599 for operating costs. The official file remains Pending Committee Action; no approval, executed agreement, receipt, expenditure or outcome is established.",
+          "source_urls": [
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=D8008D10-1CA7-4D1C-8438-FD82B77FDBCF&ID=8311707"
+          ]
+        },
+        {
+          "item": "San Francisco Brilliant Corners Flexible Housing Subsidy Pool amendment — file 261211",
+          "label": "PENDING COMMITTEE ACTION",
+          "decision": "Hold. The official Board record remains Pending Committee Action. Do not describe the proposed $28,831,105 not-to-exceed amendment as approved, executed, disbursed or spent.",
+          "source_urls": [
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=1F69B98C-FC8A-4010-9C8E-1660704D6174&ID=8311706&Options=&Search="
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors October 27 housing and homelessness items",
+          "label": "UNVERIFIED OUTCOME",
+          "decision": "Hold. The official archive still lacks posted minutes establishing final Board action. Recommendations and recordings do not establish adoption, agreement execution or expenditure.",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "Bay Area, California and federal development scan through November 19 morning",
+          "label": "NO ADDITIONAL ACTIONABLE CHANGE",
+          "decision": "No other newly located source established a consequential in-scope stage change with adequate primary evidence. Duplicate reporting, standing assistance pages, previously recorded materials and proposals without action were not republished.",
+          "source_urls": []
         }
       ]
     }
