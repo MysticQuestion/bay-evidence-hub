@@ -299,28 +299,30 @@
       {
         "id": "DEV-ALAMEDA-2026-10-27-MEASURE-W-OAKLAND-CAPITAL-CONTRACTS",
         "status": "VERIFIED",
-        "last_verified": "2026-10-23",
+        "last_verified": "2026-11-20",
         "source_urls": [
+          "https://alamedacounty.granicus.com/MinutesViewer.php?clip_id=10526&doc_id=db9c6c8c-e3a3-11f1-9c50-005056a84798&view_id=2",
           "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8153",
           "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_10_27_26/GENERAL%20ADMINISTRATION/Regular%20Calendar/CDA_412851.pdf",
           "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_10_27_26/GENERAL%20ADMINISTRATION/Regular%20Calendar/CDA_412859.pdf",
           "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaRegHealth_10_26_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/Item_2_Measure%20W%20%20RFP.pdf"
         ],
         "evidence_tier": 1,
-        "headline": "Alameda County supervisors to consider $7.575M in Measure W capital contracts for two Oakland affordable-housing projects",
+        "headline": "Alameda County approves $7.575 million in Measure W capital contracts for two Oakland housing projects",
         "date": "2026-10-27",
         "geography": [
           "Oakland",
           "Alameda County"
         ],
-        "what_changed": "Items 33 and 34 on the October 27, 2026 Board of Supervisors agenda (CAO recommends approve) would approve the development-funding contracts for two projects that received Measure W Home Together Fund allocations on March 3, 2026. Contract 30695 with Lake Park Oakland, L.P. (EAH Inc.) is for $3,200,000 for 500 Lake Park Avenue: 53 units, including 21 at or below 30% AMI and 20 set aside for households experiencing or at risk of homelessness through Coordinated Entry (Resolution 2026-81 allocated $3,650,000 in total). Contract 30737 with Plaza Housing, L.P. (Satellite Affordable Housing Associates) is for $4,375,000 for 3135 San Pablo Avenue and 967 32nd Street: 73 units, including 16 at or below 20% AMI and 20 at or below 30% AMI, with 25 set aside through Coordinated Entry (Resolution 2026-84 allocated $5,625,000 in total). Both contracts run 10/27/26 to 10/27/31. The remaining operating-subsidy portions ($450,000 and $1,250,000) are to come back as separate contracts 'later this year', per the board letters dated October 6.",
-        "operative_stage": "SCHEDULED_FOR_BOARD_ACTION",
-        "why_it_matters": "These are the contract step after the March allocation, for the capital portion only. Board approval would authorize escrow funding for construction and permanent loan closings; it would not by itself establish that construction financing has closed or that any funds have been disbursed. The County's October 26 Health Committee memo lists both projects as 'Contract to BOS 10/27'.",
+        "what_changed": "Items 33 and 34 on the October 27, 2026 Board of Supervisors agenda (CAO recommends approve) would approve the development-funding contracts for two projects that received Measure W Home Together Fund allocations on March 3, 2026. Contract 30695 with Lake Park Oakland, L.P. (EAH Inc.) is for $3,200,000 for 500 Lake Park Avenue: 53 units, including 21 at or below 30% AMI and 20 set aside for households experiencing or at risk of homelessness through Coordinated Entry (Resolution 2026-81 allocated $3,650,000 in total). Contract 30737 with Plaza Housing, L.P. (Satellite Affordable Housing Associates) is for $4,375,000 for 3135 San Pablo Avenue and 967 32nd Street: 73 units, including 16 at or below 20% AMI and 20 at or below 30% AMI, with 25 set aside through Coordinated Entry (Resolution 2026-84 allocated $5,625,000 in total). Both contracts run 10/27/26 to 10/27/31. The remaining operating-subsidy portions ($450,000 and $1,250,000) are to come back as separate contracts 'later this year', per the board letters dated October 6. Update verified November 20: the posted October 27 summary minutes list both contracts as approved as recommended. Procurement Contract 30695 authorizes $3,200,000 for 500 Lake Park and Contract 30737 authorizes $4,375,000 for 3135 San Pablo, each for October 27, 2026 through October 27, 2031. The minutes also authorize escrow payments under adopted policies to support construction-finance and permanent-loan closings.",
+        "operative_stage": "BOARD_APPROVED_CONTRACTS_EXECUTION_CLOSING_DISBURSEMENT_AND_EXPENDITURE_NOT_VERIFIED",
+        "why_it_matters": "Analysis: the projects advanced from proposed contracts to Board-approved capital contracts. Approval establishes County authority but not contract execution, escrow funding, loan closing, construction expenditure, completed units or occupancy.",
         "unresolved": [
-          "Board action on October 27 (minutes)",
-          "Construction-finance closing and disbursement dates",
+          "Executed contracts and filing dates",
+          "Construction-finance and permanent-loan closing dates",
+          "Escrow transfers, disbursements and actual expenditures",
           "Operating Subsidy Agreements for $450,000 (500 Lake Park) and $1,250,000 (3135 San Pablo)",
-          "Total development cost and other funding sources (not stated in the board letters)"
+          "Construction progress, completed units, tenant selection and occupancy"
         ],
         "relationships": [
           {
@@ -335,7 +337,8 @@
             "type": "associated_with",
             "target": "DEV-ALAMEDA-2026-10-26-MEASURE-W-SECOND-CAPITAL-RFP-OAKLAND-COORDINATION"
           }
-        ]
+        ],
+        "prior_state": "The October 27 agenda proposed $3.2 million for 500 Lake Park and $4.375 million for 3135 San Pablo; final Board action was unavailable when Bay Evidence first reviewed the items."
       },
       {
         "id": "DEV-ALAMEDA-2026-10-26-MEASURE-W-SECOND-CAPITAL-RFP-OAKLAND-COORDINATION",
@@ -384,32 +387,34 @@
       },
       {
         "id": "DEV-ALAMEDA-2026-10-27-HOUSING-HOMELESSNESS-SERVICES-VENDOR-POOL",
-        "status": "VERIFIED",
-        "last_verified": "2026-10-23",
+        "status": "SUPERSEDED",
+        "last_verified": "2026-11-20",
         "source_urls": [
+          "https://alamedacounty.granicus.com/MinutesViewer.php?clip_id=10526&doc_id=db9c6c8c-e3a3-11f1-9c50-005056a84798&view_id=2",
           "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8153",
           "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_10_27_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_413164.pdf"
         ],
         "evidence_tier": 1,
-        "headline": "Alameda County Health asks supervisors for a new 50-vendor homelessness-services pool and non-standard procurement through June 2029",
+        "headline": "Alameda County withdraws proposed 50-vendor homelessness-services pool",
         "date": "2026-10-27",
         "geography": [
           "Alameda County"
         ],
-        "what_changed": "Item 20 on the October 27, 2026 Board agenda (CAO recommends approve) would adopt a resolution letting the AC Health Director add vendors to, and select among, a new Housing and Homelessness Services Vendor Pool through 6/30/29 using a non-standard procurement. It would also approve 50 vendors from RFQ ACH-900626 (released March 10, 2026) across four categories: Housing Community Supports; Health and Supportive Services; Interim and Permanent Housing Administration; and Homelessness Prevention. Agreements could run up to three years, with a two-year renewal option. The pool replaces the 2019 Housing Solutions for Health Vendor Pool, which sunsets 6/30/27. Per the board letter, standard procurement takes 9-12 months and the pool averages 5-6 months.",
-        "operative_stage": "SCHEDULED_FOR_BOARD_ACTION",
-        "why_it_matters": "It changes how the County buys homelessness services. Selection for specific projects becomes an administrative step inside the pool rather than a separate competitive solicitation each time. The item does not itself award any contract or dollar amount.",
+        "what_changed": "Item 20 on the October 27, 2026 Board agenda (CAO recommends approve) would adopt a resolution letting the AC Health Director add vendors to, and select among, a new Housing and Homelessness Services Vendor Pool through 6/30/29 using a non-standard procurement. It would also approve 50 vendors from RFQ ACH-900626 (released March 10, 2026) across four categories: Housing Community Supports; Health and Supportive Services; Interim and Permanent Housing Administration; and Homelessness Prevention. Agreements could run up to three years, with a two-year renewal option. The pool replaces the 2019 Housing Solutions for Health Vendor Pool, which sunsets 6/30/27. Per the board letter, standard procurement takes 9-12 months and the pool averages 5-6 months. Update verified November 20: the posted October 27 summary minutes mark Item 20 Withdrawn. The Board did not approve the proposed pool at that meeting.",
+        "operative_stage": "WITHDRAWN_NOT_ADOPTED",
+        "why_it_matters": "Analysis: the proposal did not advance to approval at the October 27 meeting. The record does not establish whether staff will revise, reintroduce or abandon it.",
         "unresolved": [
-          "Board action on October 27",
-          "Attachment A vendor list (not reviewed in detail)",
-          "Public reporting of awards made through the pool"
+          "Reason for withdrawal",
+          "Whether and when a revised procurement proposal will return",
+          "How the County will procure affected services after the existing 2019 pool sunsets June 30, 2027"
         ],
         "relationships": [
           {
             "type": "associated_with",
             "target": "DEV-ALAMEDA-2026-10-26-MEASURE-W-SECOND-CAPITAL-RFP-OAKLAND-COORDINATION"
           }
-        ]
+        ],
+        "prior_state": "Item 20 proposed a 50-vendor Housing and Homelessness Services Vendor Pool and non-standard procurement authority through June 30, 2029."
       },
       {
         "id": "DEV-OAK-2026-10-24-HOMELESSNESS-RFQ-DEADLINE-EXTENSION",
@@ -1018,8 +1023,9 @@
         "id": "FUND-ALAMEDA-2026-MEASURE-W-HTF-OAKLAND-CAPITAL-CONTRACTS",
         "name": "Measure W Home Together Fund capital contracts: 500 Lake Park ($3.2M) and 3135 San Pablo ($4.375M)",
         "status": "VERIFIED",
-        "last_verified": "2026-10-23",
+        "last_verified": "2026-11-20",
         "source_urls": [
+          "https://alamedacounty.granicus.com/MinutesViewer.php?clip_id=10526&doc_id=db9c6c8c-e3a3-11f1-9c50-005056a84798&view_id=2",
           "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_10_27_26/GENERAL%20ADMINISTRATION/Regular%20Calendar/CDA_412851.pdf",
           "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_10_27_26/GENERAL%20ADMINISTRATION/Regular%20Calendar/CDA_412859.pdf",
           "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8153"
@@ -1027,10 +1033,10 @@
         "evidence_tier": 1,
         "amount": 7575000,
         "currency": "USD",
-        "monetary_stage": "PROPOSED_CONTRACT_PENDING_BOARD_APPROVAL",
+        "monetary_stage": "BOARD_APPROVED_CONTRACTS_EXECUTION_CLOSING_DISBURSEMENT_AND_EXPENDITURE_NOT_VERIFIED",
         "period": "2026-10-27/2031-10-27",
         "expenditure": null,
-        "outcome_boundary": "The amount is the sum of two proposed contracts ($3,200,000 and $4,375,000). It is the capital portion of the March 3, 2026 allocations ($3,650,000 and $5,625,000 including operating subsidy). Funded from the Measure W HTF Housing Capital Program (Dept 260380, Program 40818) within the FY26-27 HTF capital allocation of up to $150M approved August 4, 2026. No disbursement or loan closing is established.",
+        "outcome_boundary": "The $7,575,000 amount is the sum of Board-approved capital contracts 30695 ($3,200,000) and 30737 ($4,375,000). Approval authorizes escrow payments under adopted policies for loan closings, but the minutes do not establish execution, an escrow transfer, disbursement, expenditure, construction completion or occupancy. The separate operating-subsidy portions remain unresolved.",
         "relationships": [
           {
             "type": "associated_with",

@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-11-20-alameda-housing-contract-actions",
+    kind: "Legal development",
+    publishedAt: "2026-11-20",
+    title: "Alameda County approves five housing contracts totaling $12,027,671",
+    publisher: "Alameda County Board of Supervisors",
+    geography: "Alameda County · Oakland",
+    summary:
+      "Posted minutes confirm two Measure W capital contracts and three housing-and-supportive-services agreements. A separate 50-vendor homelessness-services proposal was withdrawn. Approval does not establish contract execution, payment, completed housing or outcomes.",
+    url: "https://alamedacounty.granicus.com/MinutesViewer.php?clip_id=10526&doc_id=db9c6c8c-e3a3-11f1-9c50-005056a84798&view_id=2",
+    fallbackImage: "records",
+  },
+  {
     id: "home-2026-11-10-oakland-homelessness-emergency-renewal",
     kind: "Legal development",
     publishedAt: "2026-11-10",
