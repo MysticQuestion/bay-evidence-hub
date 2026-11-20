@@ -22,9 +22,9 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
-    id: "home-2026-10-27-alameda-housing-contract-actions",
+    id: "home-2026-11-20-alameda-housing-contract-actions",
     kind: "Legal development",
-    publishedAt: "2026-10-27",
+    publishedAt: "2026-11-20",
     title: "Alameda County approves five housing contracts totaling $12,027,671",
     publisher: "Alameda County Board of Supervisors",
     geography: "Alameda County · Oakland",
