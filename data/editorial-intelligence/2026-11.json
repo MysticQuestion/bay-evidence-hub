@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-20T08:22:00-08:00",
+  "generated_through": "2026-11-21T08:25:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -275,6 +275,52 @@
           "City of Hayward recorded affordability covenants or certificate of occupancy not yet reviewed"
         ],
         "relationships": []
+      },
+      {
+        "id": "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-21",
+        "source_urls": [
+          "https://sfgov.legistar.com/MeetingDetail.aspx?GUID=B22A9638-934E-464B-B58C-B52E935CE4DE&ID=1462300&Options=info%7C&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=D8008D10-1CA7-4D1C-8438-FD82B77FDBCF&ID=8311707&Options=&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=503569FD-0111-4457-9C45-2FB317C451C2&ID=8298237&Options=&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=BFFBD6BD-F09D-4CE9-A3AE-447812967E63&ID=8293594&Options=&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=BF09E170-CA03-4E03-896D-47F687658B66&ID=8298239&Options=&Search="
+        ],
+        "evidence_tier": 1,
+        "headline": "San Francisco Budget and Finance Committee recommends passage of four housing measures",
+        "date": "2026-11-18",
+        "geography": [
+          "San Francisco"
+        ],
+        "what_changed": "Prior state: the four resolutions were introduced or pending before the Budget and Finance Committee; Bay Evidence specifically held file 261212 because no committee action had been established. New state: the committee's final November 18 meeting record lists files 261212, 261153, 261131 and 261157 as RECOMMENDED Pass. The measures concern Homekey+ authority for 835 Turk Street, amendments for prevention fiscal-agent and housing-navigation services, and a proposed affordable-housing loan for 101 Gough Street.",
+        "operative_stage": "COMMITTEE_RECOMMENDATION_BOARD_APPROVAL_AND_LATER_STAGES_UNVERIFIED",
+        "why_it_matters": "The committee action advances four consequential housing measures toward the full Board. It does not authorize Bay Evidence to treat the resolutions as adopted or enacted, or to treat agreements as executed, money as received or spent, units as rehabilitated or occupied, services as delivered, or outcomes as measured.",
+        "unresolved": [
+          "Full Board action and vote details",
+          "Enactment dates and numbers",
+          "Executed standard agreement, amendments and loan documents",
+          "Grant receipt, disbursement and expenditure records",
+          "Service outputs, housing placements, occupancy and retention outcomes"
+        ],
+        "relationships": [
+          {
+            "type": "funds",
+            "target": "FUND-SF-2026-261212-HOMEKEY-835-TURK"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-SF-2026-261153-ABODE-PREVENTION"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-SF-2026-261131-ECS-HOUSING-NAVIGATION"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-SF-2026-261157-101-GOUGH-LOAN"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -570,6 +616,98 @@
             "target": "DEV-CA-2026-11-02-FLEX-POOLS-INVESTMENT-RFA"
           }
         ]
+      },
+      {
+        "id": "FUND-SF-2026-261212-HOMEKEY-835-TURK",
+        "name": "San Francisco file 261212 — Homekey+ standard agreement for 835 Turk Street",
+        "amount": 17291506,
+        "monetary_stage": "COMMITTEE_RECOMMENDED_ACCEPT_AND_EXPEND_AUTHORITY_BOARD_APPROVAL_PENDING",
+        "period": "Capital costs from 2024-03-05 through 2028-01-30; operating costs from 2024-03-05 through 2038-02-01",
+        "outcome_boundary": "The committee recommended passage of authority for up to $17,291,506: up to $13,729,907 for rehabilitation and associated relocation and up to $3,561,599 for operating costs. No Board approval, executed standard agreement, receipt, expenditure, completed rehabilitation, occupancy or outcome is established.",
+        "source_urls": [
+          "https://sfgov.legistar.com/MeetingDetail.aspx?GUID=B22A9638-934E-464B-B58C-B52E935CE4DE&ID=1462300&Options=info%7C&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=D8008D10-1CA7-4D1C-8438-FD82B77FDBCF&ID=8311707&Options=&Search="
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-11-21",
+        "currency": "USD",
+        "expenditure": null,
+        "evidence_tier": 1,
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES"
+          }
+        ]
+      },
+      {
+        "id": "FUND-SF-2026-261153-ABODE-PREVENTION",
+        "name": "San Francisco file 261153 — Abode Services prevention fiscal-agent amendment",
+        "amount": 29062174,
+        "monetary_stage": "COMMITTEE_RECOMMENDED_AMENDED_NOT_TO_EXCEED_TOTAL_BOARD_APPROVAL_PENDING",
+        "period": "Proposed extension through 2029-06-30",
+        "outcome_boundary": "The proposed second amendment would add $19,062,175 and set a new not-to-exceed total of $29,062,174. The committee recommendation does not establish Board approval, execution, payment, prevention services delivered or housing outcomes.",
+        "source_urls": [
+          "https://sfgov.legistar.com/MeetingDetail.aspx?GUID=B22A9638-934E-464B-B58C-B52E935CE4DE&ID=1462300&Options=info%7C&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=503569FD-0111-4457-9C45-2FB317C451C2&ID=8298237&Options=&Search="
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-11-21",
+        "currency": "USD",
+        "expenditure": null,
+        "evidence_tier": 1,
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES"
+          }
+        ]
+      },
+      {
+        "id": "FUND-SF-2026-261131-ECS-HOUSING-NAVIGATION",
+        "name": "San Francisco file 261131 — Episcopal Community Services housing-navigation amendment",
+        "amount": 22749253,
+        "monetary_stage": "COMMITTEE_RECOMMENDED_AMENDED_NOT_TO_EXCEED_TOTAL_BOARD_APPROVAL_PENDING",
+        "period": "Proposed extension through 2028-06-30",
+        "outcome_boundary": "The proposed fifth amendment would add $5,554,351 and set a new not-to-exceed total of $22,749,253. The committee recommendation does not establish Board approval, execution, payment, navigation services delivered, placements or retention outcomes.",
+        "source_urls": [
+          "https://sfgov.legistar.com/MeetingDetail.aspx?GUID=B22A9638-934E-464B-B58C-B52E935CE4DE&ID=1462300&Options=info%7C&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=BFFBD6BD-F09D-4CE9-A3AE-447812967E63&ID=8293594&Options=&Search="
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-11-21",
+        "currency": "USD",
+        "expenditure": null,
+        "evidence_tier": 1,
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES"
+          }
+        ]
+      },
+      {
+        "id": "FUND-SF-2026-261157-101-GOUGH-LOAN",
+        "name": "San Francisco file 261157 — proposed 101 Gough Street affordable-housing loan",
+        "amount": 15850000,
+        "monetary_stage": "COMMITTEE_RECOMMENDED_LOAN_AUTHORITY_BOARD_APPROVAL_PENDING",
+        "period": "Proposed acquisition and rehabilitation financing; resolution allows specified retroactive acquisition and predevelopment costs",
+        "outcome_boundary": "The proposed loan would finance acquisition and rehabilitation of 23 transitional affordable rental units. The committee recommendation does not establish Board approval, executed loan documents, disbursement, completed rehabilitation, occupancy, tenant eligibility determinations or housing outcomes.",
+        "source_urls": [
+          "https://sfgov.legistar.com/MeetingDetail.aspx?GUID=B22A9638-934E-464B-B58C-B52E935CE4DE&ID=1462300&Options=info%7C&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=BF09E170-CA03-4E03-896D-47F687658B66&ID=8298239&Options=&Search="
+        ],
+        "status": "VERIFIED",
+        "last_verified": "2026-11-21",
+        "currency": "USD",
+        "expenditure": null,
+        "evidence_tier": 1,
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES"
+          }
+        ]
       }
     ],
     "litigation_judicial": [],
@@ -841,6 +979,38 @@
           {
             "type": "corroborates",
             "target": "DATA-US-2026-11-06-HUD-PIT-NATIONAL-PRELIMINARY"
+          }
+        ]
+      },
+      {
+        "id": "CLM-SF-2026-11-18-COMMITTEE-HOUSING-MEASURES",
+        "claim": "San Francisco's Budget and Finance Committee recommended passage of files 261212, 261153, 261131 and 261157 on November 18, 2026.",
+        "claim_type": "official committee action",
+        "status": "VERIFIED",
+        "geography": [
+          "San Francisco"
+        ],
+        "claimed_by": "San Francisco Budget and Finance Committee",
+        "evidence_for": [
+          "The final meeting page lists each file and the action RECOMMENDED Pass.",
+          "Each individual legislative file records the November 18 committee recommendation."
+        ],
+        "evidence_against_or_limits": [
+          "The files remain resolutions without a recorded final Board action or enactment number on the reviewed pages.",
+          "Committee recommendation does not establish execution, receipt, disbursement, expenditure, service output, occupied housing or outcome."
+        ],
+        "last_verified": "2026-11-21",
+        "source_urls": [
+          "https://sfgov.legistar.com/MeetingDetail.aspx?GUID=B22A9638-934E-464B-B58C-B52E935CE4DE&ID=1462300&Options=info%7C&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=D8008D10-1CA7-4D1C-8438-FD82B77FDBCF&ID=8311707&Options=&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=503569FD-0111-4457-9C45-2FB317C451C2&ID=8298237&Options=&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=BFFBD6BD-F09D-4CE9-A3AE-447812967E63&ID=8293594&Options=&Search=",
+          "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=BF09E170-CA03-4E03-896D-47F687658B66&ID=8298239&Options=&Search="
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES"
           }
         ]
       }
@@ -1904,6 +2074,89 @@
           "item": "Bay Area, California and federal development scan through November 20 morning",
           "label": "NO ADDITIONAL ACTIONABLE CHANGE",
           "decision": "No other newly located source established a consequential in-scope stage change with adequate primary evidence. Duplicate reporting, standing assistance pages, pending proposals and previously recorded material were not republished.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-21",
+      "window": "2026-11-20T08:22:00-08:00/2026-11-21T08:25:00-08:00",
+      "ledger": "newsroom run 2026-11-21",
+      "dispositions": [
+        {
+          "item": "San Francisco Budget and Finance Committee — four housing measures",
+          "label": "VERIFIED COMMITTEE RECOMMENDATION / BOARD ACTION PENDING",
+          "decision": "Publish one consolidated documentary update and add four funding records. The final November 18 meeting record shows files 261212, 261153, 261131 and 261157 as RECOMMENDED Pass. Preserve Board approval, enactment, execution, receipt, disbursement, expenditure, service, occupancy and outcome boundaries.",
+          "responds_to": [
+            "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES",
+            "FUND-SF-2026-261212-HOMEKEY-835-TURK",
+            "FUND-SF-2026-261153-ABODE-PREVENTION",
+            "FUND-SF-2026-261131-ECS-HOUSING-NAVIGATION",
+            "FUND-SF-2026-261157-101-GOUGH-LOAN",
+            "CLM-SF-2026-11-18-COMMITTEE-HOUSING-MEASURES"
+          ],
+          "source_urls": [
+            "https://sfgov.legistar.com/MeetingDetail.aspx?GUID=B22A9638-934E-464B-B58C-B52E935CE4DE&ID=1462300&Options=info%7C&Search=",
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=D8008D10-1CA7-4D1C-8438-FD82B77FDBCF&ID=8311707&Options=&Search=",
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=503569FD-0111-4457-9C45-2FB317C451C2&ID=8298237&Options=&Search=",
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=BFFBD6BD-F09D-4CE9-A3AE-447812967E63&ID=8293594&Options=&Search=",
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=BF09E170-CA03-4E03-896D-47F687658B66&ID=8298239&Options=&Search="
+          ]
+        },
+        {
+          "item": "San Francisco Brilliant Corners Flexible Housing Subsidy Pool amendment — file 261211",
+          "label": "PENDING COMMITTEE ACTION",
+          "decision": "Hold. The reviewed file does not establish a new action. Do not describe the proposed not-to-exceed amendment as approved, executed, disbursed or spent.",
+          "source_urls": [
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=1F69B98C-FC8A-4010-9C8E-1660704D6174&ID=8311706&Options=&Search="
+          ]
+        },
+        {
+          "item": "San Francisco files 261261 and 261267",
+          "label": "PROPOSALS / INTAKE ONLY",
+          "decision": "Hold for later action. File 261261 proposes an interim-housing use at 610 Fillmore Street. File 261267 proposes increased Homekey+ accept-and-expend authority for 1035 Van Ness Avenue. Neither proposal was treated as approved, executed, received or spent.",
+          "source_urls": [
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=E29FD43A-5F8B-49EA-AB8A-E3F7BB2DF58E&ID=8326657&Options=&Search=",
+            "https://sfgov.legistar.com/LegislationDetail.aspx?GUID=10F13A9A-5CE8-419E-AAD7-3E271B9505E0&ID=8326663&Options=&Search="
+          ]
+        },
+        {
+          "item": "Two research candidates published November 20",
+          "label": "PENDING METHOD REVIEW",
+          "decision": "Keep both papers in the research candidate queue. The permanent-supportive-housing design feasibility paper has an accessible publisher page but was not added to the literature corpus without completed sample, method, limitation and conflict review. The municipal displacement paper was not published without accessible full-text methods.",
+          "source_urls": [
+            "https://doi.org/10.3390/buildings16224634",
+            "https://doi.org/10.1177/02750740261506495"
+          ]
+        },
+        {
+          "item": "November 3 election — Alameda County housing-related measures",
+          "label": "CONTINUITY",
+          "decision": "Post Election Update #4 remains current and preliminary. The next scheduled Registrar update is November 25.",
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0181 — homelessness-emergency renewal",
+          "label": "CONTINUITY",
+          "decision": "No further stage change. The official file still verifies passage and November 10 final action but does not establish the conformed resolution number, detailed vote, duration or implementation.",
+          "source_urls": [
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=10A2DB29-9AC2-47BF-BDC2-A74B2C4156D6&ID=8300384"
+          ]
+        },
+        {
+          "item": "Canonical Bay Evidence domain",
+          "label": "EDITOR REVIEW REQUIRED",
+          "decision": "No DNS change made. The canonical bayevidence.com domain remains pointed away from the current Vercel production deployment, so newly merged newsroom changes may not appear on the canonical public site until DNS is corrected by an authorized editor.",
+          "source_urls": [
+            "https://bayevidence.com"
+          ]
+        },
+        {
+          "item": "Bay Area, California and federal scan through November 21 morning",
+          "label": "NO ADDITIONAL ACTIONABLE CHANGE",
+          "decision": "No other reviewed source established a consequential in-scope stage change with adequate primary evidence. Duplicate reporting, unchanged records, proposals without action and research without complete method review were not published.",
           "source_urls": []
         }
       ]
