@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-11-18-sf-committee-housing-measures",
+    kind: "Legal development",
+    publishedAt: "2026-11-18",
+    title: "San Francisco committee recommends four housing measures",
+    publisher: "San Francisco Budget and Finance Committee",
+    geography: "San Francisco",
+    summary:
+      "The committee recommended passage of Homekey+ authority for 835 Turk Street, two service-agreement amendments, and a proposed 23-unit affordable-housing loan. Full Board approval, execution, receipt, expenditure and outcomes remain pending.",
+    url: "https://sfgov.legistar.com/MeetingDetail.aspx?GUID=B22A9638-934E-464B-B58C-B52E935CE4DE&ID=1462300&Options=info%7C&Search=",
+    fallbackImage: "records",
+  },
+  {
     id: "home-2026-11-20-alameda-housing-contract-actions",
     kind: "Legal development",
     publishedAt: "2026-11-20",
