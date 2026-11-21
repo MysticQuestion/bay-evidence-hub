@@ -28,6 +28,21 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- NOVEMBER 2026 ----------
   {
+    id: "NA-2026-11-18-SF-COMMITTEE-HOUSING-MEASURES",
+    publishedAt: "2026-11-18",
+    updatedAt: "2026-11-21",
+    title: "San Francisco committee recommends four housing measures",
+    publisher: "San Francisco Budget and Finance Committee",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Permanent supportive housing · Prevention · Housing navigation · Affordable housing finance",
+    articleType: "documentary",
+    sourceUrl: "https://sfgov.legistar.com/MeetingDetail.aspx?GUID=B22A9638-934E-464B-B58C-B52E935CE4DE&ID=1462300&Options=info%7C&Search=",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED committee recommendation · Tier 1 official meeting and legislative records · Reviewed November 21. The final November 18 Budget and Finance Committee record lists four housing measures as RECOMMENDED Pass: file 261212, up to $17,291,506 in Homekey+ authority for rehabilitation, relocation and operating costs at 835 Turk Street; file 261153, a proposed $19,062,175 increase to the Abode Services prevention fiscal-agent agreement, for a new not-to-exceed total of $29,062,174; file 261131, a proposed $5,554,351 increase to the Episcopal Community Services housing-navigation agreement, for a new not-to-exceed total of $22,749,253; and file 261157, a proposed loan of up to $15,850,000 for acquisition and rehabilitation of 23 transitional affordable units at 101 Gough Street. This advances the measures from introduction or pending committee review to committee recommendations. It does not establish full Board approval, enactment, executed agreements, grant receipt, loan disbursement, expenditure, completed rehabilitation, service delivery, occupancy, placements, retention or other outcomes.",
+  },
+  {
     id: "NA-2026-11-10-OAKLAND-HOMELESSNESS-EMERGENCY-RENEWAL",
     publishedAt: "2026-11-10",
     title: "Oakland records passage of homelessness-emergency renewal",
