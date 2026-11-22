@@ -18,6 +18,40 @@ export const Route = createFileRoute("/people")({
 
 const JOURNALISTS = [
   {
+    id: "JRN-MAGGIE-ANGST",
+    name: "Maggie Angst",
+    outlet: "The San Francisco Standard",
+    role: "Politics reporter covering homelessness and behavioral-health policy",
+    geographies: ["San Francisco", "California"],
+    topics: ["Homelessness", "Behavioral health policy", "Public spending"],
+    profile: "https://sfstandard.com/author/maggie-angst/",
+    lastVerified: "November 22, 2026",
+    articles: [
+      {
+        title: "San Francisco shelter closures and recovery-policy shift",
+        date: "2026-11-20",
+        url: "https://sfstandard.com/2026/11/20/shelter-lurie-sf-homelessness-plan-pivots-recovery/",
+      },
+    ],
+  },
+  {
+    id: "JRN-DAVID-SJOSTEDT",
+    name: "David Sjostedt",
+    outlet: "The San Francisco Standard",
+    role: "Staff writer covering homelessness and addiction",
+    geographies: ["San Francisco", "Bay Area"],
+    topics: ["Homelessness", "Addiction", "Shelter policy"],
+    profile: "https://sfstandard.com/author/david-sjostedt/",
+    lastVerified: "November 22, 2026",
+    articles: [
+      {
+        title: "San Francisco shelter closures and recovery-policy shift",
+        date: "2026-11-20",
+        url: "https://sfstandard.com/2026/11/20/shelter-lurie-sf-homelessness-plan-pivots-recovery/",
+      },
+    ],
+  },
+  {
     id: "JRN-NATALIE-ORENSTEIN",
     name: "Natalie Orenstein",
     outlet: "The Oaklandside",

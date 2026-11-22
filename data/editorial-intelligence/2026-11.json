@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-21T08:25:00-08:00",
+  "generated_through": "2026-11-22T08:21:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -319,6 +319,40 @@
           {
             "type": "funds",
             "target": "FUND-SF-2026-261157-101-GOUGH-LOAN"
+          }
+        ]
+      },
+      {
+        "id": "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES",
+        "status": "PARTIALLY VERIFIED",
+        "last_verified": "2026-11-22",
+        "source_urls": [
+          "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_Contract_Renewal.pdf",
+          "https://media.api.sf.gov/documents/HSH_Shelter_System_Capacity_and_Occupancy_Report_6.15.26.pdf",
+          "https://media.api.sf.gov/documents/February_2026_HSH_Embarcadero_Written_Report.pdf",
+          "https://sfstandard.com/2026/11/20/shelter-lurie-sf-homelessness-plan-pivots-recovery/"
+        ],
+        "evidence_tier": 1,
+        "headline": "San Francisco plans shelter closures with unresolved replacement capacity",
+        "date": "2026-11-20",
+        "geography": [
+          "San Francisco"
+        ],
+        "what_changed": "Prior state: Bay Evidence had not recorded a scheduled loss of these two general-shelter sites. New state: San Francisco HSH records show the 711 Post contract ending March 31, 2027 and an Embarcadero SAFE winddown tied to anticipated Seawall Lot 330 development by mid-2027. The June 15 shelter inventory listed 280 beds at 711 Post and 200 at Embarcadero SAFE. The San Francisco Standard reports that the administration had not disclosed replacement traditional-shelter sites as of November 20.",
+        "operative_stage": "PLANNED_CLOSURES_REPLACEMENT_AND_NET_CAPACITY_CHANGE_UNRESOLVED",
+        "why_it_matters": "The two facilities accounted for 480 beds in the June inventory. That figure establishes the capacity listed at one point in time, not the number that will be occupied at closure or the city's eventual net shelter capacity. Later contracts, replacement sites, extensions, altered development schedules or added recovery and treatment capacity could change the result.",
+        "unresolved": [
+          "Current capacity and occupancy at both facilities",
+          "Final 711 Post closure and transition schedule",
+          "Port notice and final Embarcadero winddown date",
+          "Replacement general-shelter sites and opening dates",
+          "Net shelter-capacity change after closures and additions",
+          "Guest transition, placement and housing outcomes"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "CLM-SF-2026-11-20-SHELTER-CAPACITY-RISK"
           }
         ]
       }
@@ -1013,10 +1047,126 @@
             "target": "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES"
           }
         ]
+      },
+      {
+        "id": "CLM-SF-2026-11-20-SHELTER-CAPACITY-RISK",
+        "claim": "Planned closure of 711 Post and Embarcadero SAFE affects facilities listed at 480 combined beds in San Francisco's June 15, 2026 shelter inventory, while replacement traditional-shelter capacity had not been publicly identified in reviewed records as of November 20.",
+        "claim_type": "shelter capacity and implementation status",
+        "status": "PARTIALLY VERIFIED",
+        "geography": [
+          "San Francisco"
+        ],
+        "claimed_by": "San Francisco HSH records and San Francisco Standard reporting",
+        "evidence_for": [
+          "HSH's June 15 inventory lists 280 beds at 711 Post and 200 at Embarcadero SAFE.",
+          "The HSH contract-renewal package lists the 711 Post term through March 31, 2027.",
+          "HSH's Embarcadero report anticipates Seawall Lot 330 development by mid-2027, at least 180 days' notice, and a six-month winddown.",
+          "The San Francisco Standard reports that the administration had not disclosed replacement traditional-shelter plans as of November 20."
+        ],
+        "evidence_against_or_limits": [
+          "The 480-bed total is a June inventory figure, not a verified closure-day occupancy or current capacity.",
+          "The 711 Post contract package describes 250 baseline beds plus 30 temporary beds through August 31, 2026, so capacity may change before closure.",
+          "No reviewed primary record establishes the final net systemwide bed change.",
+          "Replacement sites, contract extensions, development delays or other capacity additions could supersede the finding."
+        ],
+        "last_verified": "2026-11-22",
+        "source_urls": [
+          "https://media.api.sf.gov/documents/HSH_Shelter_System_Capacity_and_Occupancy_Report_6.15.26.pdf",
+          "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_Contract_Renewal.pdf",
+          "https://media.api.sf.gov/documents/February_2026_HSH_Embarcadero_Written_Report.pdf",
+          "https://sfstandard.com/2026/11/20/shelter-lurie-sf-homelessness-plan-pivots-recovery/"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES"
+          }
+        ]
       }
     ],
     "organizations_agencies": [],
-    "journalists_contributors": [],
+    "journalists_contributors": [
+      {
+        "id": "JRN-MAGGIE-ANGST",
+        "name": "Maggie Angst",
+        "outlet": "The San Francisco Standard",
+        "public_role": "Politics reporter",
+        "geography": [
+          "San Francisco",
+          "California"
+        ],
+        "topics": [
+          "Homelessness",
+          "Behavioral health policy",
+          "Public spending"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Lurie promised 1,500 new shelter beds. San Francisco could end up with fewer",
+            "publication_date": "2026-11-20",
+            "url": "https://sfstandard.com/2026/11/20/shelter-lurie-sf-homelessness-plan-pivots-recovery/",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES"
+              }
+            ]
+          }
+        ],
+        "public_profile_url": "https://sfstandard.com/author/maggie-angst/",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-22",
+        "source_urls": [
+          "https://sfstandard.com/author/maggie-angst/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES"
+          }
+        ]
+      },
+      {
+        "id": "JRN-DAVID-SJOSTEDT",
+        "name": "David Sjostedt",
+        "outlet": "The San Francisco Standard",
+        "public_role": "Staff writer",
+        "geography": [
+          "San Francisco",
+          "Bay Area"
+        ],
+        "topics": [
+          "Homelessness",
+          "Addiction",
+          "Shelter policy"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Lurie promised 1,500 new shelter beds. San Francisco could end up with fewer",
+            "publication_date": "2026-11-20",
+            "url": "https://sfstandard.com/2026/11/20/shelter-lurie-sf-homelessness-plan-pivots-recovery/",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES"
+              }
+            ]
+          }
+        ],
+        "public_profile_url": "https://sfstandard.com/author/david-sjostedt/",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-22",
+        "source_urls": [
+          "https://sfstandard.com/author/david-sjostedt/"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES"
+          }
+        ]
+      }
+    ],
     "photo_media_assets": [],
     "monthly_digests": [],
     "corrections_supersessions": [
@@ -2157,6 +2307,68 @@
           "item": "Bay Area, California and federal scan through November 21 morning",
           "label": "NO ADDITIONAL ACTIONABLE CHANGE",
           "decision": "No other reviewed source established a consequential in-scope stage change with adequate primary evidence. Duplicate reporting, unchanged records, proposals without action and research without complete method review were not published.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-22",
+      "window": "2026-11-21T08:25:00-08:00/2026-11-22T08:21:00-08:00",
+      "ledger": "newsroom run 2026-11-22",
+      "dispositions": [
+        {
+          "item": "San Francisco planned closures — 711 Post and Embarcadero SAFE",
+          "label": "PARTIALLY VERIFIED / PUBLISHED WITH CAPACITY BOUNDARY",
+          "decision": "Publish a formal update. Official records establish the 711 Post contract end, an anticipated Embarcadero winddown, and a June inventory total of 480 beds across the two sites. Reporting establishes that replacement traditional-shelter plans had not been disclosed. Do not present 480 as current occupancy, closure-day capacity or a final net system loss.",
+          "responds_to": [
+            "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES",
+            "CLM-SF-2026-11-20-SHELTER-CAPACITY-RISK",
+            "JRN-MAGGIE-ANGST",
+            "JRN-DAVID-SJOSTEDT"
+          ],
+          "source_urls": [
+            "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_Contract_Renewal.pdf",
+            "https://media.api.sf.gov/documents/HSH_Shelter_System_Capacity_and_Occupancy_Report_6.15.26.pdf",
+            "https://media.api.sf.gov/documents/February_2026_HSH_Embarcadero_Written_Report.pdf",
+            "https://sfstandard.com/2026/11/20/shelter-lurie-sf-homelessness-plan-pivots-recovery/"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0251 — declaration of local emergency on homelessness",
+          "label": "PROPOSAL / SCHEDULE LEAD ONLY",
+          "decision": "Hold from publication. A third-party legislative mirror indicates a newly introduced renewal matter and a December 1 agenda placement, but no reviewed official action establishes passage, duration, resolution number or implementation.",
+          "source_urls": [
+            "https://oakland.legistar.com/"
+          ]
+        },
+        {
+          "item": "San Francisco Budget and Finance Committee housing measures",
+          "label": "CONTINUITY",
+          "decision": "No full Board stage change was established for the four measures published November 21. Committee recommendation remains the operative status.",
+          "source_urls": [
+            "https://sfgov.legistar.com/"
+          ]
+        },
+        {
+          "item": "Alameda County election update",
+          "label": "CONTINUITY",
+          "decision": "Post Election Update #4 remains current and preliminary. The next scheduled Registrar update is November 25.",
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "Canonical Bay Evidence domain",
+          "label": "EDITOR REVIEW REQUIRED",
+          "decision": "No DNS change made. The canonical domain remains pointed away from the current Vercel production deployment. Repository changes may not appear there until an authorized editor corrects DNS.",
+          "source_urls": [
+            "https://bayevidence.com"
+          ]
+        },
+        {
+          "item": "Bay Area, California and federal scan through November 22 morning",
+          "label": "NO ADDITIONAL ACTIONABLE CHANGE",
+          "decision": "No other reviewed item established a consequential new stage with sufficient primary evidence. Unchanged records, proposals without action, duplicate reporting and research without completed method review were not published.",
           "source_urls": []
         }
       ]

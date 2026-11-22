@@ -22,6 +22,18 @@ export interface HomeFeedItem {
  */
 export const HOME_RESEARCH_AND_REPORTING: HomeFeedItem[] = [
   {
+    id: "home-2026-11-20-sf-planned-shelter-closures",
+    kind: "News",
+    publishedAt: "2026-11-20",
+    title: "San Francisco plans shelter closures with unresolved replacement capacity",
+    publisher: "San Francisco HSH · San Francisco Standard",
+    geography: "San Francisco",
+    summary:
+      "Official records identify a March 2027 contract end at 711 Post and an anticipated mid-2027 Embarcadero SAFE winddown. The sites held 480 combined beds in the June inventory; that is not a verified current total or final net system loss, and replacement capacity remains unresolved.",
+    url: "https://sfstandard.com/2026/11/20/shelter-lurie-sf-homelessness-plan-pivots-recovery/",
+    fallbackImage: "housing",
+  },
+  {
     id: "home-2026-11-18-sf-committee-housing-measures",
     kind: "Legal development",
     publishedAt: "2026-11-18",
