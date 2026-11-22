@@ -1,5 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { NEWS_ARCHIVE } from "@/lib/news-archive";
+import { BREAKING_DEVELOPMENTS } from "@/lib/breaking-developments";
+import { PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
+import { SPEND_ROWS } from "@/lib/data/spending";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -10,6 +13,16 @@ export const Route = createFileRoute("/")({
   }),
   component: HomePage,
 });
+
+const ACCOUNTABILITY_STAGES = [
+  { label: "Announced", description: "An institution says it will act." },
+  { label: "Authorized", description: "Law, policy, or administrative authority exists." },
+  { label: "Funded", description: "Money is appropriated, awarded, or budgeted." },
+  { label: "Contracted", description: "A provider or agency is formally responsible." },
+  { label: "Implemented", description: "The program, project, service, or enforcement action occurs." },
+  { label: "Measured", description: "Outputs and conditions are documented." },
+  { label: "Durable", description: "A result persists long enough to be assessed as an outcome." },
+] as const;
 
 function HomePage() {
   const recent = [...NEWS_ARCHIVE]
@@ -63,8 +76,57 @@ function HomePage() {
       </section>
       <header className="home-intro">
         <h1>Bay Area housing and homelessness</h1>
-        <p>Independent reporting, research, and public records.</p>
+        <p>Independent reporting on public decisions, spending, implementation, and outcomes.</p>
       </header>
+      <section className="home-accountability" aria-labelledby="accountability-heading">
+        <div className="home-section-heading">
+          <h2 id="accountability-heading">Public accountability desk</h2>
+          <Link to="/methodology">Research methods</Link>
+        </div>
+        <p className="home-accountability-intro">
+          Bay Evidence follows public commitments through official decisions, contracts,
+          service delivery, and documented results. The research library, newsroom,
+          developments desk, and spending ledger remain separately accessible.
+        </p>
+        <dl className="home-publish-counts" aria-label="Current publication inventory">
+          <div>
+            <dt>Public evidence records</dt>
+            <dd>{PUBLIC_CORPUS_RECORD_COUNT}</dd>
+          </div>
+          <div>
+            <dt>Newsroom records</dt>
+            <dd>{NEWS_ARCHIVE.length}</dd>
+          </div>
+          <div>
+            <dt>Tracked developments</dt>
+            <dd>{BREAKING_DEVELOPMENTS.length}</dd>
+          </div>
+          <div>
+            <dt>Spending ledger entries</dt>
+            <dd>{SPEND_ROWS.length}</dd>
+          </div>
+        </dl>
+        <p className="home-section-note">
+          These figures describe publication records. They do not measure people housed,
+          services delivered, or program effectiveness.
+        </p>
+        <details className="home-method-details">
+          <summary>How public actions are classified</summary>
+          <ol>
+            {ACCOUNTABILITY_STAGES.map((stage) => (
+              <li key={stage.label}>
+                <strong>{stage.label}</strong>
+                <span>{stage.description}</span>
+              </li>
+            ))}
+          </ol>
+          <p>
+            An appropriation is not an expenditure. An expenditure does not, by itself,
+            demonstrate service delivery or durable housing outcomes.
+            {" "}<Link to="/unknowns">Review unresolved questions.</Link>
+          </p>
+        </details>
+      </section>
       <section aria-labelledby="recent-heading">
         <div className="home-section-heading">
           <h2 id="recent-heading">Recent coverage</h2>
@@ -108,6 +170,8 @@ function HomePage() {
           <li><Link to="/data">Housing and homelessness data</Link><p>Counts, definitions, and comparisons.</p></li>
           <li><Link to="/follow-the-money">Public spending</Link><p>Funding records and a partial spending ledger.</p></li>
           <li><Link to="/counties">County coverage</Link><p>Alameda, San Francisco, and Contra Costa.</p></li>
+          <li><Link to="/developments">Development tracking</Link><p>Documented public actions, with dates and source limitations.</p></li>
+          <li><Link to="/unknowns">Unresolved questions</Link><p>What the available evidence does not yet establish.</p></li>
         </ul>
       </section>
     </div>
