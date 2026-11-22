@@ -512,3 +512,101 @@ html body #lovable-badge{display:none!important;visibility:hidden!important;poin
   .prime-footer > div { padding: 1.5rem 1rem; }
   .prime-footer > div > .grid { gap: .75rem; }
 }
+
+
+/* Oakland 2-1-1 service flyer: prominently published, direct PDF download. */
+.home-page section.home-resource-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 19rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  margin-block: 1.35rem .6rem;
+  padding: clamp(1.1rem, 3vw, 2rem);
+  border: 1px solid #31616b;
+  background: #101f29;
+  color: #f7fbfc;
+}
+.home-resource-feature__media > a {
+  display: block;
+  text-decoration: none;
+  background: #081216;
+  border: 1px solid rgba(176, 222, 226, .4);
+}
+.home-resource-feature__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 34rem;
+  object-fit: contain;
+}
+.home-resource-feature__download-label {
+  display: block;
+  padding: .7rem .8rem;
+  text-align: center;
+  font-family: var(--ui);
+  font-size: .79rem;
+  font-weight: 700;
+  letter-spacing: .035em;
+  color: #f5fbfc;
+  background: #133a42;
+}
+.home-resource-feature__eyebrow {
+  color: #9bdce2;
+  font: 700 .72rem/1.5 var(--mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.home-resource-feature__copy h2 {
+  max-width: 16ch;
+  margin-top: .7rem;
+  color: #fff;
+  font: 700 clamp(1.8rem, 3.25vw, 2.6rem)/1.08 var(--display);
+  letter-spacing: -.025em;
+}
+.home-resource-feature__copy > p:not(.home-resource-feature__eyebrow) {
+  margin-top: .85rem;
+  line-height: 1.65;
+  color: #dbe8eb;
+}
+.home-resource-feature__copy a:not(.home-resource-feature__download-button) {
+  color: #c5f7fc;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.home-resource-feature__download-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 1.3rem;
+  padding: .8rem 1rem;
+  color: #09252d;
+  background: #9bdce2;
+  font: 700 .86rem/1.3 var(--ui);
+  text-decoration: none;
+}
+.home-resource-feature__download-button:hover,
+.home-resource-feature__media a:hover .home-resource-feature__download-label {
+  background: #c1eef0;
+  color: #09252d;
+}
+.home-resource-feature__copy .home-resource-feature__note {
+  margin-top: 1rem;
+  font: 500 .75rem/1.6 var(--mono);
+  color: #a8c4ca;
+}
+.home-page .home-resource-feature a:focus-visible {
+  outline: 3px solid #f4d44e;
+  outline-offset: 4px;
+}
+@media (max-width: 720px) {
+  .home-page section.home-resource-feature {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.3rem;
+    padding: 1rem;
+  }
+  .home-resource-feature__media { max-width: 23rem; width: 100%; margin-inline: auto; }
+  .home-resource-feature__media img { max-height: none; }
+  .home-resource-feature__copy h2 { max-width: 22ch; }
+  .home-resource-feature__download-button { display: flex; width: 100%; }
+}

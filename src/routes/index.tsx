@@ -17,6 +17,50 @@ function HomePage() {
     .slice(0, 3);
   return (
     <div className="home-page">
+
+      <section className="home-resource-feature" aria-labelledby="oakland-211-heading">
+        <div className="home-resource-feature__media">
+          <a
+            href="/downloads/bay-evidence-oakland-211-shelter-resources.pdf"
+            download="Bay_Evidence_Oakland_211_Shelter_Resources_Flyer.pdf"
+            type="application/pdf"
+            aria-label="Download the Bay Evidence Oakland 2-1-1 shelter and services flyer as a PDF"
+          >
+            <img
+              src="/images/bay-evidence-oakland-211-shelter-resources.jpg"
+              alt="Bay Evidence 2-1-1 flyer for Oakland: shelter, housing referrals, food, rent and utility support, healthcare, transportation, legal aid, and severe-weather information."
+              width={1188}
+              height={1536}
+              loading="eager"
+              decoding="async"
+            />
+            <span className="home-resource-feature__download-label">Download this flyer · PDF</span>
+          </a>
+        </div>
+        <div className="home-resource-feature__copy">
+          <p className="home-resource-feature__eyebrow">Public service notice · Oakland / Alameda County</p>
+          <h2 id="oakland-211-heading">Need shelter or help in Oakland?</h2>
+          <p>
+            Call <a href="tel:211">2-1-1</a> for shelter referrals and local assistance.
+            The service is free, confidential, and available 24 hours a day.
+          </p>
+          <p>
+            Shelter availability and emergency arrangements can change. Call before traveling
+            to a listed site.
+          </p>
+          <a
+            className="home-resource-feature__download-button"
+            href="/downloads/bay-evidence-oakland-211-shelter-resources.pdf"
+            download="Bay_Evidence_Oakland_211_Shelter_Resources_Flyer.pdf"
+            type="application/pdf"
+          >
+            Download the flyer (PDF)
+          </a>
+          <p className="home-resource-feature__note">
+            Updated November 2026 · For immediate danger or medical emergencies, call 911.
+          </p>
+        </div>
+      </section>
       <header className="home-intro">
         <h1>Bay Area housing and homelessness</h1>
         <p>Independent reporting, research, and public records.</p>
