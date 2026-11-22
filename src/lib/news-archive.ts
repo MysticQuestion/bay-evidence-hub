@@ -28,6 +28,21 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- NOVEMBER 2026 ----------
   {
+    id: "NA-2026-11-20-SF-PLANNED-SHELTER-CLOSURES",
+    publishedAt: "2026-11-20",
+    updatedAt: "2026-11-22",
+    title: "San Francisco plans shelter closures with unresolved replacement capacity",
+    publisher: "San Francisco Department of Homelessness and Supportive Housing · San Francisco Standard",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Shelter capacity · Site closures · Treatment and recovery policy",
+    articleType: "reporting",
+    sourceUrl: "https://sfstandard.com/2026/11/20/shelter-lurie-sf-homelessness-plan-pivots-recovery/",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "PARTIALLY VERIFIED planned closures and capacity exposure · Tier 1 HSH records; Tier 3 reporting for the absence of disclosed replacement traditional-shelter sites · Reviewed November 22. HSH's June 15 shelter inventory lists 280 beds at 711 Post and 200 at Embarcadero SAFE. A contract-renewal package lists the 711 Post term through March 31, 2027, with 250 baseline beds and 30 additional beds only through August 31, 2026. HSH's February Embarcadero report anticipates Seawall Lot 330 development by mid-2027, at least 180 days' notice to HSH, a six-month winddown and customized exit plans for about 200 guests. The San Francisco Standard reports that the administration had not disclosed replacement traditional-shelter plans as of November 20. The 480-bed total is the June inventory capacity, not current occupancy, closure-day capacity or a verified net system loss. Replacement sites, extensions, development delays and later capacity additions remain unresolved.",
+  },
+  {
     id: "NA-2026-11-18-SF-COMMITTEE-HOUSING-MEASURES",
     publishedAt: "2026-11-18",
     updatedAt: "2026-11-21",
