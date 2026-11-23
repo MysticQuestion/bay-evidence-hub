@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-22T08:21:00-08:00",
+  "generated_through": "2026-11-23T08:52:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -355,6 +355,39 @@
             "target": "CLM-SF-2026-11-20-SHELTER-CAPACITY-RISK"
           }
         ]
+      },
+      {
+        "status": "DOCUMENTED CLAIM",
+        "last_verified": "2026-11-23",
+        "source_urls": [
+          "https://www.ecs-sf.org/interfaith-winter-shelter"
+        ],
+        "evidence_tier": 2,
+        "id": "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE",
+        "headline": "San Francisco provider schedules Interfaith Winter Shelter season",
+        "date": "2026-11-23",
+        "date_basis": "Scheduled opening date; provider page has no displayed publication date.",
+        "geography": [
+          "San Francisco"
+        ],
+        "prior_state": "No 2026–2027 Interfaith season schedule was indexed in the reviewed October/November ledger or news archive.",
+        "what_changed": "ECS lists a November 23, 2026–March 28, 2027 season and names Canon Kip Senior Center as one location.",
+        "operative_stage": "PROVIDER_SCHEDULE_ANNOUNCED_OPENING_NOT_CONFIRMED",
+        "why_it_matters": "Analysis: a seasonal shelter schedule can inform access reporting, but is not proof of available beds or replacement capacity for other sites.",
+        "unresolved": [
+          "Actual opening, capacity, admission arrangements and nightly locations",
+          "Provider's linked information sheet is dated 2023; do not use it for current access instructions"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "PROG-SF-2026-2027-INTERFAITH-WINTER-SHELTER"
+          },
+          {
+            "type": "corroborates",
+            "target": "CLM-SF-2026-11-23-INTERFAITH-SCHEDULE"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -555,6 +588,40 @@
           "https://www.sfgate.com/news/bayarea/article/berkeley-measure-x-would-cap-rent-increases-at-22498558.php"
         ],
         "relationships": []
+      },
+      {
+        "id": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS",
+        "name": "HUD Verification of Eligible Status final rule",
+        "status": "VERIFIED",
+        "verification_scope": "Publication and as-published effective date only; not a conclusion about later court orders or enforceability.",
+        "last_verified": "2026-11-23",
+        "evidence_tier": 1,
+        "source_urls": [
+          "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23003.pdf",
+          "https://www.hud.gov/hud-partners/verification-of-eligible-status"
+        ],
+        "authority": "HUD; Section 214; 24 CFR part 5; FR Doc. 2026-23003, 91 FR 72978",
+        "geography": [
+          "United States",
+          "California",
+          "Bay Area"
+        ],
+        "publication_date": "2026-11-12",
+        "scheduled_effective_date": "2026-12-14",
+        "prior_state": "Existing regulations allowed continuing prorated assistance for mixed-status households.",
+        "what_changed": "The published rule requires eligible-status verification for all household members in covered programs and makes proration temporary pending verification.",
+        "implementation_status": "FINAL_RULE_PUBLISHED_FUTURE_EFFECTIVE_DATE_LITIGATION_REVIEW_PENDING",
+        "why_it_matters": "Analysis: eligibility and verification changes may affect California tenants and housing agencies. Local exposure and outcomes require separate evidence.",
+        "unresolved": [
+          "Review reported legal challenges and subsequent orders",
+          "California agency implementation notices and affected-household estimates"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "CLM-US-HUD-2026-11-12-FINAL-RULE-PUBLICATION"
+          }
+        ]
       }
     ],
     "funding_contracts": [
@@ -833,6 +900,27 @@
             "target": "FUND-CA-DHCS-2026-FLEX-POOLS-INVESTMENT"
           }
         ]
+      },
+      {
+        "status": "DOCUMENTED CLAIM",
+        "last_verified": "2026-11-23",
+        "source_urls": [
+          "https://www.ecs-sf.org/interfaith-winter-shelter"
+        ],
+        "evidence_tier": 2,
+        "id": "PROG-SF-2026-2027-INTERFAITH-WINTER-SHELTER",
+        "name": "San Francisco Interfaith Winter Shelter — 2026–2027 season",
+        "geography": [
+          "San Francisco"
+        ],
+        "implementation_status": "Announced seasonal schedule; operations unconfirmed.",
+        "outcome_boundary": "No admissions, occupancy, housing placements or net system-capacity change established.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE"
+          }
+        ]
       }
     ],
     "claims_verification": [
@@ -1080,6 +1168,53 @@
           {
             "type": "corroborates",
             "target": "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES"
+          }
+        ]
+      },
+      {
+        "status": "DOCUMENTED CLAIM",
+        "last_verified": "2026-11-23",
+        "source_urls": [
+          "https://www.ecs-sf.org/interfaith-winter-shelter"
+        ],
+        "evidence_tier": 2,
+        "id": "CLM-SF-2026-11-23-INTERFAITH-SCHEDULE",
+        "claim": "ECS announces the seasonal schedule recorded in the linked development.",
+        "claimed_by": "Episcopal Community Services of San Francisco",
+        "claim_type": "Provider-announced service schedule",
+        "evidence_for": [
+          "Provider webpage, Interfaith Winter Shelter section."
+        ],
+        "evidence_against_or_limits": [
+          "Undated announcement; no independent opening confirmation."
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE"
+          }
+        ]
+      },
+      {
+        "id": "CLM-US-HUD-2026-11-12-FINAL-RULE-PUBLICATION",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-23",
+        "evidence_tier": 1,
+        "source_urls": [
+          "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23003.pdf"
+        ],
+        "claim": "The November 12 Federal Register publishes the final rule with a December 14, 2026 effective date.",
+        "claim_type": "Rule publication, not implementation or adjudication",
+        "evidence_for": [
+          "PDF page 1, printed page 72978, ACTION and DATES."
+        ],
+        "evidence_against_or_limits": [
+          "A filed challenge does not establish an injunction. No finding about later court orders is made."
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS"
           }
         ]
       }
@@ -2369,6 +2504,81 @@
           "item": "Bay Area, California and federal scan through November 22 morning",
           "label": "NO ADDITIONAL ACTIONABLE CHANGE",
           "decision": "No other reviewed item established a consequential new stage with sufficient primary evidence. Unchanged records, proposals without action, duplicate reporting and research without completed method review were not published.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-23",
+      "window": "2026-11-22T08:21:00-08:00/2026-11-23T08:52:00-08:00",
+      "ledger": "newsroom run 2026-11-23",
+      "dispositions": [
+        {
+          "item": "San Francisco Interfaith Winter Shelter",
+          "label": "DOCUMENTED CLAIM / SCHEDULE ONLY",
+          "decision": "Add one archive entry and three linked records. Preserve scheduled versus operational distinction; omit unverified beds and access instructions.",
+          "responds_to": [
+            "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE",
+            "PROG-SF-2026-2027-INTERFAITH-WINTER-SHELTER",
+            "CLM-SF-2026-11-23-INTERFAITH-SCHEDULE"
+          ],
+          "source_urls": [
+            "https://www.ecs-sf.org/interfaith-winter-shelter"
+          ]
+        },
+        {
+          "item": "HUD eligible-status final rule",
+          "label": "VERIFIED PUBLICATION / DIGEST INTAKE",
+          "decision": "Add policy and verification records; publication is November 12, not a new November 23 agency action. Defer explanatory article and effects estimates pending litigation and implementation review.",
+          "responds_to": [
+            "POL-US-HUD-2026-23003-ELIGIBLE-STATUS",
+            "CLM-US-HUD-2026-11-12-FINAL-RULE-PUBLICATION"
+          ],
+          "source_urls": [
+            "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23003.pdf",
+            "https://www.hud.gov/hud-partners/verification-of-eligible-status"
+          ]
+        },
+        {
+          "item": "Reported challenges to HUD eligible-status rule",
+          "label": "DOCUMENTED CLAIM / COURT REVIEW REQUIRED",
+          "decision": "Indexed New York Attorney General release reports California participation in a November 23 lawsuit. Complaint retrieval failed. Do not publish case holdings, an injunction, or predicted evictions as established outcomes. Separate November 19 tenant case also requires primary-record review.",
+          "source_urls": [
+            "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-stop-trump-administration-pushing-thousands-us",
+            "https://ag.ny.gov/sites/default/files/court-filings/california-et-al-v-united-states-department-of-housing-and-urban-development-and-scott-turner-complaint-2026.pdf",
+            "https://www.wgbh.org/news/local/2026-11-20/mass-groups-sue-over-new-rule-affecting-mixed-status-immigrant-families-in-subsidized-housing"
+          ]
+        },
+        {
+          "item": "Oakland shelter flyer",
+          "label": "CONTINUITY / CONDITIONAL EMERGENCY SITES",
+          "decision": "Homepage source still places flyer first and links its PDF. November 17 City notice confirms emergency-only activation of Ira Jinkins and Willie Keyes; do not describe these as currently open shelters. City shelter page confirms 211 and fallback phone. No image change or new weather forecast.",
+          "source_urls": [
+            "https://www.oaklandca.gov/News-Releases/Mayor-Babara-Lee/City-of-Oakland-Mobilizes-Across%C2%A0Departments-to-Prepare-for-Severe-Winter-Weather-and-King-Tides",
+            "https://www.oaklandca.gov/Community/The-Unhoused-Community/Find-a-Shelter"
+          ]
+        },
+        {
+          "item": "Alameda warming shelter information on ECS page",
+          "label": "HOLD / SEASON YEAR UNRESOLVED",
+          "decision": "Do not infer the year for an undated December–April schedule.",
+          "source_urls": [
+            "https://www.ecs-sf.org/interfaith-winter-shelter"
+          ]
+        },
+        {
+          "item": "Canonical domain and production",
+          "label": "EDITOR REVIEW REQUIRED / DNS UNCHANGED",
+          "decision": "Vercel reports bayevidence.com misconfigured with A record 185.158.133.1; current production deployment is READY. No DNS/auth/payment change authorized or attempted. New homepage and archive content may remain absent from the canonical domain.",
+          "source_urls": [
+            "https://bayevidence.com",
+            "https://bay-evidence-fz317hp9t-mysticquestions-projects.vercel.app"
+          ]
+        },
+        {
+          "item": "Monthly synthesis, directory, media and technical scope",
+          "label": "BOUNDED RUN",
+          "decision": "Extend November intake; no new digest export, research finding, journalist profile, visual asset, correction or layout change. October remains final in existing registry. Full mobile/contrast/rendered-brand audit not repeated; existing build-time integrity checks remain in force.",
           "source_urls": []
         }
       ]
