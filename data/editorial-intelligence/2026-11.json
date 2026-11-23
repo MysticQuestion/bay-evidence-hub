@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-23T08:52:00-08:00",
+  "generated_through": "2026-11-23T08:49:52-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -2510,7 +2510,7 @@
     },
     {
       "review_date": "2026-11-23",
-      "window": "2026-11-22T08:21:00-08:00/2026-11-23T08:52:00-08:00",
+      "window": "2026-11-22T08:21:00-08:00/2026-11-23T08:49:52-08:00",
       "ledger": "newsroom run 2026-11-23",
       "dispositions": [
         {
