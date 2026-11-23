@@ -2580,6 +2580,12 @@
           "label": "BOUNDED RUN",
           "decision": "Extend November intake; no new digest export, research finding, journalist profile, visual asset, correction or layout change. October remains final in existing registry. Full mobile/contrast/rendered-brand audit not repeated; existing build-time integrity checks remain in force.",
           "source_urls": []
+        },
+        {
+          "item": "Date label caught in prepublication preview",
+          "label": "TECHNICAL FIX / PREPUBLICATION",
+          "decision": "The homepage initially labeled the undated provider schedule as Source published. Add optional Scheduled start label to archive metadata and render it on homepage and news archive. Existing entries retain their date behavior. Found before main-branch publication; no substantive correction to prior reporting.",
+          "source_urls": []
         }
       ]
     }
