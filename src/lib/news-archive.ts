@@ -2,7 +2,8 @@ export type NewsArticleType = "reporting" | "analysis" | "commentary" | "documen
 
 export type NewsArchiveItem = {
   id: string;
-  publishedAt: string; // YYYY-MM-DD
+  publishedAt: string; // YYYY-MM-DD; source date unless dateLabel identifies an event date
+  dateLabel?: "Scheduled start";
   updatedAt?: string; // YYYY-MM-DD; substantive editorial update
   title: string;
   publisher: string;
@@ -29,6 +30,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- NOVEMBER 2026 ----------
   {
     id: "NA-2026-11-23-SF-INTERFAITH-WINTER-SCHEDULE",
+    dateLabel: "Scheduled start",
     publishedAt: "2026-11-23",
     title: "San Francisco provider schedules Interfaith Winter Shelter season",
     publisher: "Episcopal Community Services of San Francisco",
