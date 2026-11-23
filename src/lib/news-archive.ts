@@ -28,6 +28,19 @@ export type NewsArchiveItem = {
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   // ---------- NOVEMBER 2026 ----------
   {
+    "id": "NA-2026-11-23-SF-INTERFAITH-WINTER-SCHEDULE",
+    "publishedAt": "2026-11-23",
+    "title": "San Francisco provider schedules Interfaith Winter Shelter season",
+    "publisher": "Episcopal Community Services of San Francisco",
+    "geography": "San Francisco",
+    "county": "San Francisco",
+    "topic": "Seasonal shelter · Service access",
+    "articleType": "documentary",
+    "sourceUrl": "https://www.ecs-sf.org/interfaith-winter-shelter",
+    "intakeSource": "Manual editorial review",
+    "editorNote": "DOCUMENTED CLAIM · Tier 2 provider announcement · Reviewed November 23, 2026. ECS lists a November 23, 2026–March 28, 2027 season. This entry uses the scheduled start date, not a verified source publication date. Actual opening, capacity and admission arrangements remain unconfirmed. The provider's linked information sheet is dated 2023 and should not be used for current access instructions."
+  },
+  {
     id: "NA-2026-11-20-SF-PLANNED-SHELTER-CLOSURES",
     publishedAt: "2026-11-20",
     updatedAt: "2026-11-22",
