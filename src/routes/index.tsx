@@ -137,7 +137,7 @@ function HomePage() {
           {recent.map((item) => (
             <li key={item.id}>
               <p className="home-meta">
-                {item.geography} · {item.updatedAt ? "Updated" : "Source published"}{" "}
+                {item.geography} · {item.updatedAt ? "Updated" : (item.dateLabel ?? "Source published")}{" "}
                 <time dateTime={item.updatedAt ?? item.publishedAt}>{item.updatedAt ?? item.publishedAt}</time>
               </p>
               <h3><Link to="/news" hash={item.id}>{item.title}</Link></h3>
