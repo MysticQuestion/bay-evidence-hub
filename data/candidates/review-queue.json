@@ -1,7 +1,121 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-24T01:13:11.556Z",
+  "updatedAt": "2026-11-24T23:16:08.039Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-c3a25f0c23d16bf9",
+      "dedupeKey": "doi:10.3390/ijerph23121444",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Housing Instability During Pregnancy in Indianapolis, Indiana: A Study of Financial Strain, Habitability, and Toxic Living Environments",
+      "authors": [
+        "Paige Klemme",
+        "Shamika Morales",
+        "Esteli Bankole",
+        "Jack Turman"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/ijerph23121444",
+      "canonicalUrl": "https://doi.org/10.3390/ijerph23121444",
+      "publicationDate": "2026-11-24",
+      "retrievalDate": "2026-11-24T23:16:08.039Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b40262c61a010963",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMib0FVX3lxTFB2VWZWVnE5Y1FDWHdKOVFvNTAyUW5mdHRERmI2a2xBMy1peGY2bUlBNS1ZYUJfNzRLaFhzdm9wSGFRMWNpUWZBQUstZ0FUWkNUQU45XzhKaklOMTZGaVR0YjM3VmJydTNvOVRRTHpyOA?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Skagit County Secures 60 Million Dollars to Address Homelessness - Limapagi",
+      "authors": [],
+      "publisher": "Limapagi",
+      "publisherUrl": "https://www.limapagi.id",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2VWZWVnE5Y1FDWHdKOVFvNTAyUW5mdHRERmI2a2xBMy1peGY2bUlBNS1ZYUJfNzRLaFhzdm9wSGFRMWNpUWZBQUstZ0FUWkNUQU45XzhKaklOMTZGaVR0YjM3VmJydTNvOVRRTHpyOA?oc=5",
+      "publicationDate": "2026-11-22T05:40:02.000Z",
+      "retrievalDate": "2026-11-24T23:16:08.039Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-31f519aa450a532a",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMic0FVX3lxTE5QeUI0NHlybjdLSHN2WWhIMWZsQ0FxYm9ud3pST0s1SER2OFFzMlpMRzJEaUFhRXpBRHZ0dmVpYmJZX2xVbUJnSFZ3anh0aHR2TW9uZ1l5WVE3djBMUXRsalFZT2FnS1ZueU9GNUlOTmhzdUU?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Judge Blocks Trump Plan to Redirect Homelessness Funding - Limapagi",
+      "authors": [],
+      "publisher": "Limapagi",
+      "publisherUrl": "https://www.limapagi.id",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QeUI0NHlybjdLSHN2WWhIMWZsQ0FxYm9ud3pST0s1SER2OFFzMlpMRzJEaUFhRXpBRHZ0dmVpYmJZX2xVbUJnSFZ3anh0aHR2TW9uZ1l5WVE3djBMUXRsalFZT2FnS1ZueU9GNUlOTmhzdUU?oc=5",
+      "publicationDate": "2026-11-22T02:00:57.000Z",
+      "retrievalDate": "2026-11-24T23:16:08.039Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-b36e715347038349",
       "dedupeKey": "doi:10.1093/socpro/spag079",
