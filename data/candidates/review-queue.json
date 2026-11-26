@@ -1,7 +1,127 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-25T22:46:07.291Z",
+  "updatedAt": "2026-11-26T22:35:05.174Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-f9c79ed2cf94f4d7",
+      "dedupeKey": "doi:10.83842/landredres.a000079",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "RESTITUTION AFTER MASS DISPLACEMENT: LEGAL REMEDIES FOR HOUSING, LAND AND PROPERTY CLAIMS OF SOUTH SUDANESE RETURNEES",
+      "authors": [
+        "Bak Athian Bak Madut"
+      ],
+      "publisher": "Peer Reviewed Academic Research Journals Iinternational - SMC LIMITED",
+      "doi": "10.83842/landredres.a000079",
+      "canonicalUrl": "https://doi.org/10.83842/landredres.a000079",
+      "publicationDate": "2026-11-26",
+      "retrievalDate": "2026-11-26T22:35:05.174Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-8e62f26b7a01550b",
+      "dedupeKey": "doi:10.1177/09562478261473418",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Reconfiguring Land Dualism Through Community-Led Housing Responses to Infrastructure-Driven Displacement in Jakarta",
+      "authors": [
+        "Sri Suryani",
+        "Vera W. S. Soemarwi",
+        "Ismet B. Harun",
+        "Agustinus A. Abadi"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/09562478261473418",
+      "canonicalUrl": "https://doi.org/10.1177/09562478261473418",
+      "publicationDate": "2026-11-26",
+      "retrievalDate": "2026-11-26T22:35:05.174Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-9b94af24dfb3aed8",
+      "dedupeKey": "doi:10.1080/10530789.2026.2769544",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "“After the dance program, my entire mood changed”: a pilot study exploring dance and movement among youth experiencing homelessness",
+      "authors": [
+        "Jake Bradshaw",
+        "Kim Griarte",
+        "Stephanie Begun"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2769544",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2769544",
+      "publicationDate": "2026-11-25",
+      "retrievalDate": "2026-11-26T22:35:05.174Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-441adc5b756ed9c9",
       "dedupeKey": "doi:10.1080/02673037.2026.2767167",
