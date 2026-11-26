@@ -158,6 +158,7 @@ function NewsArchivePage() {
                 {items.map((item) => (
                   <li key={item.id} id={item.id} className="scroll-mt-28 py-4">
                     <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+                      {item.dateLabel && <span>{item.dateLabel}</span>}
                       <time dateTime={item.publishedAt} className="font-mono">{item.publishedAt}</time>
                       <span aria-hidden="true">·</span>
                       <span>{item.publisher}</span>

@@ -25,10 +25,14 @@ export const Route = createFileRoute("/news.xml")({
       GET: async () => {
         const items = NEWS_ARCHIVE
           .filter((item) => CORE_GEOGRAPHIES.has(item.county))
-          .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+          .sort((a, b) => (b.updatedAt ?? b.publishedAt).localeCompare(a.updatedAt ?? a.publishedAt))
           .slice(0, 100);
 
-        const latest = items[0]?.publishedAt ?? "2026-08-18";
+        const latest = items
+          .map((item) => item.updatedAt ?? (item.dateLabel ? null : item.publishedAt))
+          .filter((date): date is string => date !== null)
+          .sort()
+          .at(-1);
         const entries = items
           .map((item) => {
             const permalink = `${BASE_URL}/news#${encodeURIComponent(item.id)}`;
@@ -37,10 +41,10 @@ export const Route = createFileRoute("/news.xml")({
               `      <title>${xml(item.title)}</title>`,
               `      <link>${xml(item.sourceUrl)}</link>`,
               `      <guid isPermaLink="false">${xml(item.id)}</guid>`,
-              `      <pubDate>${rssDate(item.publishedAt)}</pubDate>`,
+              ...(item.dateLabel ? [] : [`      <pubDate>${rssDate(item.publishedAt)}</pubDate>`]),
               `      <category>${xml(item.county)}</category>`,
               `      <category>${xml(item.topic)}</category>`,
-              `      <description>${xml(`${item.publisher} · ${item.geography} · Editor-reviewed intake from public sources. Bay Evidence archive reference: ${permalink}`)}</description>`,
+              `      <description>${xml(`${item.publisher} · ${item.geography} · ${item.dateLabel ? `${item.dateLabel}: ${item.publishedAt}. ` : ""}${item.updatedAt ? `Bay Evidence updated: ${item.updatedAt}. ` : ""}${item.editorNote ?? "Editor-reviewed intake from public sources."} Bay Evidence archive reference: ${permalink}`)}</description>`,
               "    </item>",
             ].join("\n");
           })
@@ -54,7 +58,7 @@ export const Route = createFileRoute("/news.xml")({
           `    <link>${BASE_URL}/news</link>`,
           "    <description>Editor-reviewed public-source reporting relevant to Bay Evidence core coverage in Alameda, San Francisco, and Contra Costa, plus material California context.</description>",
           "    <language>en-us</language>",
-          `    <lastBuildDate>${rssDate(latest)}</lastBuildDate>`,
+          ...(latest ? [`    <lastBuildDate>${rssDate(latest)}</lastBuildDate>`] : []),
           "    <managingEditor>editor@bayevidence.com (Bay Evidence editorial desk)</managingEditor>",
           entries,
           "  </channel>",
