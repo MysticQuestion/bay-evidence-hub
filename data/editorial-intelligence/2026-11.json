@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-23T08:49:52-08:00",
+  "generated_through": "2026-11-26T08:55:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -388,6 +388,40 @@
             "target": "CLM-SF-2026-11-23-INTERFAITH-SCHEDULE"
           }
         ]
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-11-26",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/rovresults/260/"
+        ],
+        "id": "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES",
+        "title": "Alameda County certifies Oakland FF and Berkeley X results",
+        "date": "2026-11-25",
+        "geography": [
+          "Oakland",
+          "Berkeley",
+          "Alameda County"
+        ],
+        "prior_state": "November 16 preliminary county release.",
+        "what_changed": "County results are now labeled certified final; both measures pass.",
+        "implementation_status": "Effective dates and implementation not verified.",
+        "why_it_matters": "Analysis: certification resolves the electoral status, not the measures' legal commencement or effects.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX"
+          },
+          {
+            "type": "associated_with",
+            "target": "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS"
+          },
+          {
+            "type": "corroborates",
+            "target": "DATA-ALAMEDA-2026-11-25-FF-X-CERTIFIED"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -540,26 +574,31 @@
           "Oakland",
           "Alameda County"
         ],
-        "date_basis": "Election November 3, 2026; Alameda County Preliminary/Unofficial Post Election Update #4, November 16 at 6:53 p.m. PT.",
+        "date_basis": "Election November 3, 2026; certified final county release November 25, 2026, 6:34 p.m. PT.",
         "prior_state": "Not previously recorded by Bay Evidence.",
-        "what_changed": "Preliminary: 56,505 yes (79.30%), 14,753 no (20.70%). Per KQED's guide, banks under $10 billion in assets, homeowners and office-to-affordable-housing conversions stay exempt; the City estimates up to $13 million a year. Update November 10 morning: Alameda County Post Election Update #2 reports 110,701 yes (81.28%) and 25,492 no (18.72%). Results remain preliminary and uncertified. Update November 14 morning: Alameda County Post Election Update #3 reports 113,146 yes (81.20%) and 26,188 no (18.80%). The result remains preliminary and unofficial; the next county update is scheduled for November 16. Update November 19 morning: Alameda County Preliminary/Unofficial Post Election Update #4 reports 113,273 yes (81.21%) and 26,215 no (18.79%). The result remains preliminary and unofficial; the next county update is scheduled for November 25 at the end of day.",
-        "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
-        "funding_boundary": "Revenue estimate is the City's projection, as reported by KQED; general-fund revenue, not dedicated to housing; nothing collected yet.",
+        "what_changed": "Preliminary: 56,505 yes (79.30%), 14,753 no (20.70%). Per KQED's guide, banks under $10 billion in assets, homeowners and office-to-affordable-housing conversions stay exempt; the City estimates up to $13 million a year. Update November 10 morning: Alameda County Post Election Update #2 reports 110,701 yes (81.28%) and 25,492 no (18.72%). Results remain preliminary and uncertified. Update November 14 morning: Alameda County Post Election Update #3 reports 113,146 yes (81.20%) and 26,188 no (18.80%). The result remains preliminary and unofficial; the next county update is scheduled for November 16. Update November 19 morning: Alameda County Preliminary/Unofficial Post Election Update #4 reports 113,273 yes (81.21%) and 26,215 no (18.79%). The result remains preliminary and unofficial; the next county update is scheduled for November 25 at the end of day. Update November 26: certified final result 113,375 yes (81.21%), 26,232 no. Prior preliminary-result status is superseded.",
+        "implementation_status": "NOT_VERIFIED",
+        "funding_boundary": "The existing revenue estimate is attributed to the City through KQED. This review establishes neither collections nor expenditure.",
         "status": "PARTIALLY_VERIFIED",
         "evidence_tier": 1,
         "why_it_matters": "Applies Oakland's transfer tax to foreclosure transfers by large lenders and investors, a displacement-adjacent revenue change.",
         "unresolved": [
-          "Certified result",
           "Effective date and City implementation",
           "Primary-source measure text and City revenue analysis not yet reviewed by Bay Evidence"
         ],
-        "last_verified": "2026-11-19",
+        "last_verified": "2026-11-26",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.kqed.org/voterguide/alameda/measure-ff",
           "https://oaklandside.org/2026/09/24/measure-ff-oakland-foreclosure-real-estate-transfer-tax/"
         ],
-        "relationships": []
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES"
+          }
+        ],
+        "electoral_status": "CERTIFIED_PASSED"
       },
       {
         "id": "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS",
@@ -569,25 +608,30 @@
           "Berkeley",
           "Alameda County"
         ],
-        "date_basis": "Election November 3, 2026; Alameda County Preliminary/Unofficial Post Election Update #4, November 16 at 6:53 p.m. PT.",
+        "date_basis": "Election November 3, 2026; certified final county release November 25, 2026, 6:34 p.m. PT.",
         "prior_state": "Not previously recorded by Bay Evidence.",
-        "what_changed": "Preliminary: 17,270 yes (67.51%), 8,310 no (32.49%). Per the City's June 30 Council item and reporting, the measure caps rent increases at 10% in any 12-month period, including banked annual adjustments. Update November 10 morning: Alameda County Post Election Update #2 reports 31,722 yes (69.93%) and 13,643 no (30.07%). Results remain preliminary and uncertified. Update November 14 morning: Alameda County Post Election Update #3 reports 33,538 yes (70.57%) and 13,984 no (29.43%). The result remains preliminary and unofficial; the next county update is scheduled for November 16. Update November 19 morning: Alameda County Preliminary/Unofficial Post Election Update #4 reports 33,582 yes (70.57%) and 14,005 no (29.43%). The result remains preliminary and unofficial; the next county update is scheduled for November 25 at the end of day.",
-        "implementation_status": "PRELIMINARY_RESULT_UNCERTIFIED",
+        "what_changed": "Preliminary: 17,270 yes (67.51%), 8,310 no (32.49%). Per the City's June 30 Council item and reporting, the measure caps rent increases at 10% in any 12-month period, including banked annual adjustments. Update November 10 morning: Alameda County Post Election Update #2 reports 31,722 yes (69.93%) and 13,643 no (30.07%). Results remain preliminary and uncertified. Update November 14 morning: Alameda County Post Election Update #3 reports 33,538 yes (70.57%) and 13,984 no (29.43%). The result remains preliminary and unofficial; the next county update is scheduled for November 16. Update November 19 morning: Alameda County Preliminary/Unofficial Post Election Update #4 reports 33,582 yes (70.57%) and 14,005 no (29.43%). The result remains preliminary and unofficial; the next county update is scheduled for November 25 at the end of day. Update November 26: certified final result 33,621 yes (70.58%), 14,013 no. Prior preliminary-result status is superseded.",
+        "implementation_status": "NOT_VERIFIED",
         "funding_boundary": "No appropriation.",
         "status": "PARTIALLY_VERIFIED",
         "evidence_tier": 1,
         "why_it_matters": "Limits the size of single-year rent increases for covered Berkeley tenants, including when landlords bank prior annual adjustments.",
         "unresolved": [
-          "Certified result",
           "Effective date",
           "Full list of other ordinance amendments not yet reviewed by Bay Evidence"
         ],
-        "last_verified": "2026-11-19",
+        "last_verified": "2026-11-26",
         "source_urls": [
           "https://www.alamedacountyca.gov/rovresults/260/",
           "https://www.sfgate.com/news/bayarea/article/berkeley-measure-x-would-cap-rent-increases-at-22498558.php"
         ],
-        "relationships": []
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES"
+          }
+        ],
+        "electoral_status": "CERTIFIED_PASSED"
       },
       {
         "id": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS",
@@ -811,7 +855,38 @@
         ]
       }
     ],
-    "litigation_judicial": [],
+    "litigation_judicial": [
+      {
+        "id": "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS",
+        "title": "California et al. v. HUD and Secretary Turner",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-11-26",
+        "source_urls": [
+          "https://oag.ca.gov/system/files/attachments/press-docs/california-v-hud-d-mass-nov-23-2026-2.pdf"
+        ],
+        "court": "U.S. District Court, District of Massachusetts",
+        "case_number": "1:26-cv-15218",
+        "filed": "2026-11-23",
+        "source_locator": "Document 1, stamped filed November 23, 2026; pp. 1, 47–50.",
+        "prior_state": "Reported filing; complaint not retrieved during November 23 review.",
+        "what_changed": "Stamped complaint now inspected. Plaintiffs allege APA violations and seek declaratory relief, an injunction, and vacatur of HUD's eligible-status rule.",
+        "legal_status": "COMPLAINT_FILED",
+        "holding": null,
+        "implementation_status": "No court order reviewed; relief requested is not relief granted.",
+        "verification_scope": "Filing and requested relief only. Allegations remain litigants' claims.",
+        "unresolved": [
+          "Subsequent docket activity, orders and current enforceability"
+        ],
+        "why_it_matters": "Analysis: the case may affect housing assistance for mixed-status households in California; the complaint alone changes no eligibility rule.",
+        "relationships": [
+          {
+            "type": "litigates",
+            "target": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS"
+          }
+        ]
+      }
+    ],
     "research_literature": [],
     "data_releases_metrics": [
       {
@@ -873,6 +948,49 @@
           {
             "type": "corroborates",
             "target": "CLM-US-2026-HUD-PIT-CAUSAL-ATTRIBUTION"
+          }
+        ]
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-11-26",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/rovresults/260/"
+        ],
+        "id": "DATA-ALAMEDA-2026-11-25-FF-X-CERTIFIED",
+        "title": "Certified FF and X vote totals",
+        "date": "2026-11-25",
+        "period": "2026-11-03 election",
+        "revision_status": "CERTIFIED_FINAL",
+        "unit": "votes",
+        "denominator_definition": "Yes plus no votes in each contest; not turnout or registered voters.",
+        "source_locator": "Measure FF — City of Oakland; Measure X — City of Berkeley",
+        "metrics": [
+          {
+            "geography": "Oakland",
+            "measure": "FF",
+            "yes": 113375,
+            "no": 26232,
+            "denominator": 139607,
+            "yes_percent": 81.21
+          },
+          {
+            "geography": "Berkeley",
+            "measure": "X",
+            "yes": 33621,
+            "no": 14013,
+            "denominator": 47634,
+            "yes_percent": 70.58
+          }
+        ],
+        "limitations": [
+          "No statewide certification or measure implementation inferred."
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES"
           }
         ]
       }
@@ -1317,6 +1435,34 @@
         ],
         "last_verified": "2026-11-20",
         "status": "SUPERSEDED"
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-11-26",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/rovresults/260/"
+        ],
+        "id": "SUP-ALAMEDA-2026-11-26-CERTIFIED-RESULTS",
+        "title": "Certified county results supersede preliminary local measure results",
+        "date": "2026-11-26",
+        "prior_state": "Preliminary November 16 counts in existing election intake.",
+        "what_changed": "Replace the current electoral status; retain dated historical snapshots and add a visible update.",
+        "scope": "Oakland FF and Berkeley X only; statewide propositions not reverified.",
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX"
+          },
+          {
+            "type": "supersedes",
+            "target": "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS"
+          },
+          {
+            "type": "follows_from",
+            "target": "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES"
+          }
+        ]
       }
     ]
   },
@@ -2585,6 +2731,65 @@
           "item": "Date label caught in prepublication preview",
           "label": "TECHNICAL FIX / PREPUBLICATION",
           "decision": "The homepage initially labeled the undated provider schedule as Source published. Add optional Scheduled start label to archive metadata and render it on homepage and news archive. Existing entries retain their date behavior. Found before main-branch publication; no substantive correction to prior reporting.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-26",
+      "window": "2026-11-22T08:21:00-08:00/2026-11-26T08:55:00-08:00",
+      "ledger": "newsroom run 2026-11-26",
+      "dispositions": [
+        {
+          "item": "Local election certification",
+          "label": "VERIFIED / UPDATE",
+          "decision": "Update existing archive record and two policy records; add development, metrics and explicit supersession. Preserve earlier snapshots.",
+          "responds_to": [
+            "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES",
+            "DATA-ALAMEDA-2026-11-25-FF-X-CERTIFIED",
+            "SUP-ALAMEDA-2026-11-26-CERTIFIED-RESULTS"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "HUD rule litigation",
+          "label": "VERIFIED FILING / DIGEST INTAKE",
+          "decision": "Complaint now accessible. Record case number and requested relief; do not assert any injunction or current enforceability.",
+          "responds_to": [
+            "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS"
+          ],
+          "source_urls": [
+            "https://oag.ca.gov/system/files/attachments/press-docs/california-v-hud-d-mass-nov-23-2026-2.pdf"
+          ]
+        },
+        {
+          "item": "Interfaith Winter Shelter",
+          "label": "DOCUMENTED CLAIM / NO OPERATIONS CONFIRMED",
+          "decision": "Provider schedule unchanged; preserve scheduled-start label. Do not infer open beds or current intake from the elapsed scheduled date.",
+          "source_urls": [
+            "https://www.ecs-sf.org/interfaith-winter-shelter"
+          ]
+        },
+        {
+          "item": "RSS date semantics",
+          "label": "TECHNICAL FIX",
+          "decision": "Omit item pubDate when only a scheduled event date is known; include date basis, editorial update date and verification notes in the description. Address outstanding prepublication review on PR 278.",
+          "source_urls": []
+        },
+        {
+          "item": "Domain and publication boundary",
+          "label": "EDITOR REVIEW REQUIRED",
+          "decision": "Fresh Vercel configuration check still reports bayevidence.com misconfigured with A record 185.158.133.1. No DNS, authentication or payment changes. Repository deployment does not establish canonical-domain delivery.",
+          "source_urls": [
+            "https://bayevidence.com"
+          ]
+        },
+        {
+          "item": "Monthly digest, directory, media and coverage boundaries",
+          "label": "BOUNDED RUN",
+          "decision": "Extend November evidence intake only. No new digest export, journalist entry, image or chart. No new statewide certification, shelter activation, weather forecast, causal research result or housing-authority lawsuit conclusion published. Full mobile and contrast audit not repeated.",
           "source_urls": []
         }
       ]
