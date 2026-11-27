@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-26T08:55:00-08:00",
+  "generated_through": "2026-11-27T08:38:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -358,11 +358,12 @@
       },
       {
         "status": "DOCUMENTED CLAIM",
-        "last_verified": "2026-11-23",
+        "last_verified": "2026-11-27",
         "source_urls": [
-          "https://www.ecs-sf.org/interfaith-winter-shelter"
+          "https://www.ecs-sf.org/interfaith-winter-shelter",
+          "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf"
         ],
-        "evidence_tier": 2,
+        "evidence_tier": 1,
         "id": "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE",
         "headline": "San Francisco provider schedules Interfaith Winter Shelter season",
         "date": "2026-11-23",
@@ -371,12 +372,13 @@
           "San Francisco"
         ],
         "prior_state": "No 2026–2027 Interfaith season schedule was indexed in the reviewed October/November ledger or news archive.",
-        "what_changed": "ECS lists a November 23, 2026–March 28, 2027 season and names Canon Kip Senior Center as one location.",
+        "what_changed": "ECS lists a November 23, 2026–March 28, 2027 season and names Canon Kip Senior Center as one location. Evidence update November 27: HSH's November 5 report corroborates the schedule and supplies planned access details; this is an earlier document newly inspected, not a new agency action.",
         "operative_stage": "PROVIDER_SCHEDULE_ANNOUNCED_OPENING_NOT_CONFIRMED",
         "why_it_matters": "Analysis: a seasonal shelter schedule can inform access reporting, but is not proof of available beds or replacement capacity for other sites.",
         "unresolved": [
-          "Actual opening, capacity, admission arrangements and nightly locations",
-          "Provider's linked information sheet is dated 2023; do not use it for current access instructions"
+          "Actual opening, nightly availability and capacity",
+          "Whether the November 5 planned arrangements have changed",
+          "Provider's linked 2023 sheet remains unsuitable for current access instructions"
         ],
         "relationships": [
           {
@@ -387,7 +389,9 @@
             "type": "corroborates",
             "target": "CLM-SF-2026-11-23-INTERFAITH-SCHEDULE"
           }
-        ]
+        ],
+        "verification_scope": "Primary planning document verified; actual operations and current availability unconfirmed.",
+        "source_locator": "HSH Director's Report, Homelessness Oversight Commission, November 5, 2026, page 4."
       },
       {
         "status": "VERIFIED",
@@ -1021,11 +1025,12 @@
       },
       {
         "status": "DOCUMENTED CLAIM",
-        "last_verified": "2026-11-23",
+        "last_verified": "2026-11-27",
         "source_urls": [
-          "https://www.ecs-sf.org/interfaith-winter-shelter"
+          "https://www.ecs-sf.org/interfaith-winter-shelter",
+          "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf"
         ],
-        "evidence_tier": 2,
+        "evidence_tier": 1,
         "id": "PROG-SF-2026-2027-INTERFAITH-WINTER-SHELTER",
         "name": "San Francisco Interfaith Winter Shelter — 2026–2027 season",
         "geography": [
@@ -1038,7 +1043,20 @@
             "type": "associated_with",
             "target": "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE"
           }
-        ]
+        ],
+        "verification_scope": "Primary planning document verified; actual operations and current availability unconfirmed.",
+        "source_locator": "HSH Director's Report, Homelessness Oversight Commission, November 5, 2026, page 4.",
+        "planned_access": {
+          "eligibility": "Adults 18+ of all genders",
+          "referral": "Self-referrals accepted",
+          "opens": "18:00",
+          "dinner": "19:00",
+          "closes": "07:00",
+          "timezone": "America/Los_Angeles",
+          "initial_site": "Canon Kip Senior Center",
+          "initial_site_period": "2026-11-23/2026-12-13",
+          "basis": "November 5 plan, not a live bed-availability listing"
+        }
       }
     ],
     "claims_verification": [
@@ -1291,27 +1309,32 @@
       },
       {
         "status": "DOCUMENTED CLAIM",
-        "last_verified": "2026-11-23",
+        "last_verified": "2026-11-27",
         "source_urls": [
-          "https://www.ecs-sf.org/interfaith-winter-shelter"
+          "https://www.ecs-sf.org/interfaith-winter-shelter",
+          "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf"
         ],
-        "evidence_tier": 2,
+        "evidence_tier": 1,
         "id": "CLM-SF-2026-11-23-INTERFAITH-SCHEDULE",
         "claim": "ECS announces the seasonal schedule recorded in the linked development.",
         "claimed_by": "Episcopal Community Services of San Francisco",
         "claim_type": "Provider-announced service schedule",
         "evidence_for": [
-          "Provider webpage, Interfaith Winter Shelter section."
+          "Provider webpage, Interfaith Winter Shelter section.",
+          "HSH November 5 Director's Report, page 4, corroborates the announced schedule."
         ],
         "evidence_against_or_limits": [
-          "Undated announcement; no independent opening confirmation."
+          "Undated announcement; no independent opening confirmation.",
+          "Planned service access is documented; present-day operation is not independently established."
         ],
         "relationships": [
           {
             "type": "corroborates",
             "target": "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE"
           }
-        ]
+        ],
+        "verification_scope": "Primary planning document verified; actual operations and current availability unconfirmed.",
+        "source_locator": "HSH Director's Report, Homelessness Oversight Commission, November 5, 2026, page 4."
       },
       {
         "id": "CLM-US-HUD-2026-11-12-FINAL-RULE-PUBLICATION",
@@ -2790,6 +2813,62 @@
           "item": "Monthly digest, directory, media and coverage boundaries",
           "label": "BOUNDED RUN",
           "decision": "Extend November evidence intake only. No new digest export, journalist entry, image or chart. No new statewide certification, shelter activation, weather forecast, causal research result or housing-authority lawsuit conclusion published. Full mobile and contrast audit not repeated.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-27",
+      "window": "2026-11-26T08:55:00-08:00/2026-11-27T08:38:00-08:00",
+      "ledger": "newsroom run 2026-11-27",
+      "dispositions": [
+        {
+          "item": "Interfaith Winter Shelter provenance",
+          "label": "DOCUMENTED CLAIM / PRIMARY PLAN",
+          "decision": "Update three existing records and the existing archive entry with the November 5 HSH report, page 4. Retain scheduled-date basis; distinguish planned access from confirmed operation. No duplicate article.",
+          "source_urls": [
+            "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf"
+          ]
+        },
+        {
+          "item": "Reported winter-shelter opening",
+          "label": "HOLD / UNVERIFIED OPERATIONS",
+          "decision": "November 24 journalism appeared in search, but full article retrieval returned 403; city service page returned robot verification. Do not promote snippets or social posts to verified operations.",
+          "source_urls": [
+            "https://localnewsmatters.org/2026/11/24/san-francisco-winter-shelters-2026/",
+            "https://www.sf.gov/interfaith-winter-shelter"
+          ]
+        },
+        {
+          "item": "HUD eligible-status litigation",
+          "label": "NO NEW VERIFIED ORDER",
+          "decision": "Newly indexed coverage repeats the November 23 filing already recorded. No subsequent judicial order verified in this review. Separate housing-authority case remains a lead pending primary court review.",
+          "source_urls": [
+            "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-federal-efforts-strip-housing",
+            "https://immigration-analytics.com/2026/11/24/hud-mixed-status-rule-housing-authorities-lawsuit/"
+          ]
+        },
+        {
+          "item": "Oakland and Alameda service resources",
+          "label": "CONTINUITY / NO NEW EVENT",
+          "decision": "County shelter and provider listings remain service references, not evidence of a newly opened site or real-time vacancies. No change to the flyer or conditional emergency-site language.",
+          "source_urls": [
+            "https://socialservices.alamedacountyca.gov/our-services/Shelter-and-Housing/Other-Support/emergency-shelters",
+            "https://www.svdp-alameda.org/program-detail.html"
+          ]
+        },
+        {
+          "item": "Domain configuration",
+          "label": "EDITOR REVIEW REQUIRED",
+          "decision": "Vercel still reports bayevidence.com misconfigured, with A record 185.158.133.1. No DNS/auth/payment changes.",
+          "source_urls": [
+            "https://bayevidence.com"
+          ]
+        },
+        {
+          "item": "Monthly package and maintenance scope",
+          "label": "BOUNDED UPDATE",
+          "decision": "November intake gains primary-source continuity. No digest export, new chart, journalist entry, image, layout change or technical fix. Existing quality gates retained. Full mobile/contrast audit not repeated.",
           "source_urls": []
         }
       ]
