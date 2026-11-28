@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-27T08:36:00-08:00",
+  "generated_through": "2026-11-28T08:47:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -887,6 +887,49 @@
           {
             "type": "litigates",
             "target": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS"
+          }
+        ]
+      },
+      {
+        "id": "LIT-US-DMASS-2026-15223-HUD-LOCAL-GOVERNMENTS",
+        "title": "City and County of San Francisco et al. v. HUD",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-11-28",
+        "source_urls": [
+          "https://media.api.sf.gov/documents/Mixed_Status_Complaint_FILED.pdf"
+        ],
+        "source_locator": "Document 1, filed November 23, 2026; pp. 1, 83–84.",
+        "court": "U.S. District Court, District of Massachusetts",
+        "case_number": "1:26-cv-15223",
+        "filed": "2026-11-23",
+        "geography": [
+          "San Francisco",
+          "Santa Clara County",
+          "California",
+          "United States"
+        ],
+        "prior_state": "Separate local-government lawsuit remained an unverified lead in the November 27 review.",
+        "what_changed": "Stamped complaint inspected November 28. San Francisco, Santa Clara County and the San Francisco Housing Authority are named plaintiffs.",
+        "legal_status": "COMPLAINT_FILED",
+        "holding": null,
+        "requested_relief": "Declaratory relief, vacatur, postponement of the rule's effective date and injunctions against implementation and retaliation.",
+        "implementation_status": "No subsequent order reviewed. Requested relief is not granted relief.",
+        "verification_scope": "Filing, named parties and requested relief only; allegations are not judicial findings.",
+        "unresolved": [
+          "Subsequent docket activity and orders",
+          "Current enforceability",
+          "Observed local implementation and housing effects"
+        ],
+        "why_it_matters": "Analysis: local governments and housing agencies are litigating a rule already tracked by Bay Evidence; effects require separate evidence.",
+        "relationships": [
+          {
+            "type": "litigates",
+            "target": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS"
           }
         ]
       }
@@ -2869,6 +2912,72 @@
           "item": "Monthly package and maintenance scope",
           "label": "BOUNDED UPDATE",
           "decision": "November intake gains primary-source continuity. No digest export, new chart, journalist entry, image, layout change or technical fix. Existing quality gates retained. Full mobile/contrast audit not repeated.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-28",
+      "window": "2026-11-27T08:36:00-08:00/2026-11-28T08:47:00-08:00",
+      "ledger": "newsroom run 2026-11-28",
+      "dispositions": [
+        {
+          "item": "HUD local-government lawsuit",
+          "label": "VERIFIED FILING / DIGEST INTAKE",
+          "decision": "Resolve the previously held lead with the primary complaint; add one linked litigation record. This is an evidence improvement concerning a November 23 event, not a new November 28 filing or court ruling.",
+          "responds_to": [
+            "LIT-US-DMASS-2026-15223-HUD-LOCAL-GOVERNMENTS"
+          ],
+          "source_urls": [
+            "https://media.api.sf.gov/documents/Mixed_Status_Complaint_FILED.pdf"
+          ]
+        },
+        {
+          "item": "Oakland emergency shelter planning",
+          "label": "CONTINUITY / NO VERIFIED ACTIVATION",
+          "decision": "November 17 city release still describes conditional emergency use of Ira Jinkins and Willie Keyes. No newly verified activation or vacancies; retain conditional language.",
+          "source_urls": [
+            "https://www.oaklandca.gov/News-Releases/Mayor-Babara-Lee/City-of-Oakland-Mobilizes-Across%C2%A0Departments-to-Prepare-for-Severe-Winter-Weather-and-King-Tides"
+          ]
+        },
+        {
+          "item": "Alameda County services and PIT results",
+          "label": "NO NEW EVENT",
+          "decision": "Search surfaced existing county resource pages and October reporting, not a newly established service opening or data revision. Do not confuse index freshness with event date.",
+          "source_urls": [
+            "https://www.alamedacountyca.gov/government/news/",
+            "https://health.alamedacountyca.gov/housing-resource-center-directory/"
+          ]
+        },
+        {
+          "item": "Interfaith winter shelter",
+          "label": "NO VERIFIED STATUS CHANGE",
+          "decision": "Retain November 27 primary-plan update; journalism published before the planned opening does not independently establish present-day operations or vacancies.",
+          "source_urls": [
+            "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf",
+            "https://www.kalw.org/bay-area-news/2026-11-23/san-franciscos-winter-shelter-opens-as-more-rain-expected"
+          ]
+        },
+        {
+          "item": "Release gates",
+          "label": "EDITOR REVIEW REQUIRED",
+          "decision": "At run opening, all five workflows on PR 279 head af1381f6fcf338db7f399ecd9e39b478d92b82c3 remained failed. Quality job 140628081533 returned steps:null and logs_url:null. Cause unconfirmed; no bypass or workflow weakening.",
+          "source_urls": [
+            "https://github.com/MysticQuestion/bay-evidence-hub/pull/279"
+          ]
+        },
+        {
+          "item": "Canonical domain",
+          "label": "EDITOR REVIEW REQUIRED",
+          "decision": "Fresh Vercel configuration still reports bayevidence.com misconfigured with A record 185.158.133.1. Latest production deployment remains READY at commit 069092536c6b004cb5101bf0fa9a67ababa3a467. These are distinct findings; no DNS/auth/payment changes.",
+          "source_urls": [
+            "https://bayevidence.com"
+          ]
+        },
+        {
+          "item": "Monthly package and maintenance scope",
+          "label": "BOUNDED UPDATE",
+          "decision": "One litigation record added to pending November intake. No new article, digest export, chart, journalist entry, photograph, visual change or technical fix. Preserve earlier review logs. No claim of a comprehensive new research, mobile or accessibility audit.",
           "source_urls": []
         }
       ]
