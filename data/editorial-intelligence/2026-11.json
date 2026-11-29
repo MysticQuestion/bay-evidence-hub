@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-28T08:47:00-08:00",
+  "generated_through": "2026-11-29T08:24:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -2978,6 +2978,58 @@
           "item": "Monthly package and maintenance scope",
           "label": "BOUNDED UPDATE",
           "decision": "One litigation record added to pending November intake. No new article, digest export, chart, journalist entry, photograph, visual change or technical fix. Preserve earlier review logs. No claim of a comprehensive new research, mobile or accessibility audit.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-29",
+      "window": "2026-11-28T08:47:00-08:00/2026-11-29T08:24:00-08:00",
+      "ledger": "newsroom run 2026-11-29",
+      "dispositions": [
+        {
+          "item": "CalMatters homelessness profiles",
+          "label": "NOTABLE JOURNALISM / DIGEST INTAKE",
+          "decision": "Refresh existing Marisa Kendall directory entry with original November 23 article and newly verified professional profile. KQED's November 28 and Los Angeles Times' November 29 dates are republication dates, not newly observed housing outcomes. Interview-based journalism, not a representative sample or causal program evaluation. Do not repeat its statewide count as a current verified metric.",
+          "source_urls": [
+            "https://calmatters.org/housing/homelessness/2026/11/how-5-californians-left-homelessness/",
+            "https://calmatters.org/author/marisa-kendall/",
+            "https://www.kqed.org/news/12111740/what-it-took-for-5-californians-to-pull-themselves-out-of-homelessness"
+          ],
+          "original_publication_date": "2026-11-23",
+          "indexed_date": "2026-11-29",
+          "evidence_tier": 3,
+          "why_it_matters": "Analysis: Oakland and Contra Costa accounts offer reporting leads about continuity of support; individual accounts cannot establish comparative effectiveness."
+        },
+        {
+          "item": "County winter-resource freshness",
+          "label": "SOURCE CAUTION / NO SERVICE UPDATE",
+          "decision": "County winter-emergency page displays Updated 12/10/2025. Do not use that timestamp or a prior-season resource list to establish current 2026–2027 schedules, capacity or vacancies. A fresh crawl is not a new release; retain call-before-travel advice.",
+          "source_urls": [
+            "https://health.alamedacountyca.gov/winter-emergency-resources/"
+          ]
+        },
+        {
+          "item": "HUD litigation continuity",
+          "label": "NO NEW VERIFIED ORDER",
+          "decision": "Search again surfaced previously reviewed litigation coverage. No subsequent judicial order verified in this bounded review. Keep filing and requested relief distinct from enforceability.",
+          "source_urls": [
+            "https://immigration-analytics.com/2026/11/24/hud-mixed-status-rule-housing-authorities-lawsuit/"
+          ]
+        },
+        {
+          "item": "Release and domain",
+          "label": "EDITOR REVIEW REQUIRED",
+          "decision": "PR 279 remains open; all five checks on 66f9f81061254cd2665f19ee632afb9601aee53a remain failed. Vercel production is still READY at 069092536c6b004cb5101bf0fa9a67ababa3a467; canonical-domain config still misconfigured. No bypass, DNS, auth or payment changes.",
+          "source_urls": [
+            "https://github.com/MysticQuestion/bay-evidence-hub/pull/279",
+            "https://bayevidence.com"
+          ]
+        },
+        {
+          "item": "Month-end readiness and scope",
+          "label": "DRAFT INTAKE / NOT FINALIZED",
+          "decision": "November remains in progress. Preserve November 27–28 pending source updates and add notable-journalism intake today. No new article, chart, export, photo, substantive correction or archive deletion. Final digest still needs complete category review, bibliography reconciliation and release checks. No fresh full mobile, contrast or sitewide asset audit.",
           "source_urls": []
         }
       ]
