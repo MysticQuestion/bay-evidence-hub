@@ -27,7 +27,36 @@ export type NewsArchiveItem = {
  * signal, not an endorsement of the underlying reporting.
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
+  {
+    id: "NA-2026-11-17-OAKLAND-ANTI-DISPLACEMENT-REPORT",
+    publishedAt: "2026-11-17",
+    title: "Oakland's anti-displacement report: 884 households got prevention aid as eviction notices rose 11% in 2025-26",
+    publisher: "City of Oakland Housing & Community Development · Legistar file 27-0162",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Homelessness prevention · Eviction notices · Rent Adjustment Program · Anti-displacement",
+    articleType: "documentary",
+    sourceUrl: "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "DOCUMENTED CLAIM for program outputs and outcomes; arithmetic checked; committee action VERIFIED · Tier 1 City staff report and official meeting record · Reviewed November 18. On November 17, Oakland's Community & Economic Development Committee received the Housing & Community Development Department's informational report on anti-displacement programs for fiscal year 2025-26 (file 27-0162) and forwarded it to the full City Council for December 1, 2026. The meeting minutes are still in draft. The report says the City's targeted homelessness-prevention program, administered by Bay Area Community Services, gave financial assistance to 884 households across all funding sources, disbursing $3,774,923 (an average of $4,614.82 per household); 580 of those 884 households (65.6%) were Black. City funding alone served 496 households against a contractual goal of 347. The report's claim that 93% of clients stayed housed three months later rests on 65 of 70 survey responses, from 375 surveys sent (a 19% response rate), so the housed rate for the other households is unknown. The Rent Adjustment Program received 292 petitions, 36 fewer than the prior year; 164 tenant petitions cited decreased housing services. It reported about $13.63 million in revenue and $8.8 million in expenses. Landlords filed 5,599 eviction notices with the City in FY 2025-26, up from 5,042 the prior year (+11%); the report's reason table attributes 91.2% to failure to pay rent, and ZIP code 94612 had the most notices (1,377). A notice is not an eviction: HCD says it does not track how many notices become court filings. The report's own tables do not reconcile: they total 5,599 notices overall, 5,588 by ZIP code and 5,557 by stated reason. The report cites Oakland's 19.6% Point-in-Time decline from 2024 to 2026 (5,485 to 4,410 people) and says the County's PIT report lists expanded prevention among likely contributing factors. That is an attributed claim; neither document isolates prevention's effect on the count. This is an informational report: it does not appropriate, award or change any program.",
+  },
   // ---------- NOVEMBER 2026 ----------
+  {
+    id: "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING",
+    publishedAt: "2026-11-20",
+    updatedAt: "2026-11-27",
+    title: "Federal judge vacates HUD's $1.3B Continuum of Care set-aside and orders Tier 2 reopened to Dec. 1; HUD asks for a stay",
+    publisher: "U.S. District Court, District of Rhode Island · National Alliance to End Homelessness v. HUD, No. 1:26-cv-00436 (Memorandum and Order, ECF 50)",
+    geography: "California \u00b7 Bay Area (federal rule with local consequences)",
+    county: "California",
+    topic: "Federal homelessness funding \u00b7 Continuum of Care \u00b7 Litigation",
+    articleType: "documentary",
+    sourceUrl: "https://www.govinfo.gov/content/pkg/USCOURTS-rid-1_26-cv-00436/pdf/USCOURTS-rid-1_26-cv-00436-1.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED court order (Tier 1, ECF 50 read in full text) \u00b7 docket activity after November 23 is DOCUMENTED CLAIM from the CourtListener docket listing (filings not opened) \u00b7 Reviewed November 27. On November 20, Judge Mary S. McElroy held that the $1.3 billion set-aside in HUD's 2026 CoC notice of funding opportunity (roughly one-third of about $4 billion) for transitional housing, supportive-services-only and new projects exceeded HUD's statutory authority; vacated and severed it; ordered HUD to pick Tier 2 projects, new and renewal, in score order; and enjoined HUD from applying any priority rule that categorically favors those project types over existing or permanent housing in implementing the 2026 NOFO. The order also vacates other challenged scoring criteria and finds the Local Policies Criterion violates the First Amendment rights of four nonprofit plaintiffs. It does not delay Tier 1 awards, which HUD must make by December 1; it orders Tier 2 reopened for resubmission until 11:59 p.m. Eastern (8:59 p.m. Pacific) on December 1 and Tier 2 awards by December 31, with compliance reports. Docket status: the court vacated the November 20 judgment entry by text order on November 23; both sides filed letters on the deadlines on November 24 and 25; on November 25 HUD filed an emergency motion to stay the order (relief requested by noon November 30) and a compliance status report. The court has not ruled on the stay in the listing reviewed. What is not established: any Bay Area or California award amount, any specific Continuum's ranking or resubmission, whether HUD will meet December 1, or whether the order will be stayed. County of Santa Clara is a named plaintiff in the NAEH case; the order text we read does not mention Alameda or Oakland. Local Alameda County CoC grants approved by the Board are tracked separately.",
+  },
   {
     id: "NA-2026-11-23-SF-INTERFAITH-WINTER-SCHEDULE",
     dateLabel: "Scheduled start",
@@ -72,6 +101,20 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     intakeSource: "Manual editorial review",
     editorNote:
       "VERIFIED committee recommendation · Tier 1 official meeting and legislative records · Reviewed November 21. The final November 18 Budget and Finance Committee record lists four housing measures as RECOMMENDED Pass: file 261212, up to $17,291,506 in Homekey+ authority for rehabilitation, relocation and operating costs at 835 Turk Street; file 261153, a proposed $19,062,175 increase to the Abode Services prevention fiscal-agent agreement, for a new not-to-exceed total of $29,062,174; file 261131, a proposed $5,554,351 increase to the Episcopal Community Services housing-navigation agreement, for a new not-to-exceed total of $22,749,253; and file 261157, a proposed loan of up to $15,850,000 for acquisition and rehabilitation of 23 transitional affordable units at 101 Gough Street. This advances the measures from introduction or pending committee review to committee recommendations. It does not establish full Board approval, enactment, executed agreements, grant receipt, loan disbursement, expenditure, completed rehabilitation, service delivery, occupancy, placements, retention or other outcomes.",
+  },
+  {
+    id: "NA-2026-11-19-OAKLAND-EL-NINO-EMERGENCY-SHELTER-PLANS",
+    publishedAt: "2026-11-19",
+    title: "Oakland schedules Dec. 1 vote on an El Niño emergency proclamation that cites emergency-shelter plans; the document is unsigned and dated Nov. 24",
+    publisher: "City of Oakland · Legistar file 27-0271 · Rules and Legislation Committee, November 19, 2026",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Emergency shelter · Winter storm preparedness · Local government",
+    articleType: "documentary",
+    sourceUrl: "https://oakland.legistar1.com/oakland/attachments/fe709f53-d467-4754-9f1a-6e4edd1d2262.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "DOCUMENTED CLAIM (proposed, unsigned) · Tier 1 official legislative record; Tier 3 corroboration · Reviewed November 20. On November 19 the Rules and Legislation Committee scheduled file 27-0271, a City Administrator resolution to ratify a proclamation of local emergency for the developing 2026-27 El Niño event and winter storm season, for the December 1 City Council meeting. Legistar lists the matter as In Committee. The attached proclamation says the Interim City Administrator has determined that indoor locations are needed for residents to shelter from flooding, wind and cold, that the City is developing plans for some City facilities to serve as emergency shelters, and that some may need expedited approvals, repairs or upgrades. It names no facility, capacity, opening trigger, budget or provider, and it appropriates no money. Discrepancy: the proclamation and the November 19 cover memo both give November 24, 2026 as the date of issuance, which has not yet occurred, and the proclamation's signature and attestation lines are blank. Bay Evidence therefore treats it as a prepared, unsigned document, not as an emergency that is in effect; it has not verified that any proclamation has been issued. The document says a proclamation lapses after seven days unless Council ratifies it. Separately, local reporting (Local News Matters, November 17, citing a City news release) says the City would open temporary emergency shelters at the Ira Jinkins Recreation Center, 9175 Edes Ave., and the Willie Keyes Recreation Center, 3131 Union St., if homeless encampments require emergency evacuation; the recreation-center names do not appear in the Legistar file. NBC Bay Area (November 9, updated November 11) quoted Mayor Barbara Lee as saying the City would soon declare an emergency. Not established: any vote, Council ratification, shelter activation, capacity, funding or outcome for unhoused residents. Next evidence: the December 1 Council agenda and minutes, the signed proclamation, any facility or funding action. Update November 27: the Legistar proclamation and memo PDFs are byte-identical to the November 20 copies, so the proclamation is still unsigned and still dated November 24; file 27-0271 is item 6.30 on the December 1 Council agenda (status In Committee, no Council action). The Oaklandside (November 20) reports that city administration will decide if and when to evacuate camps and open the two recreation-center shelters; Oakland had announced no activation as of November 25 per the search results reviewed, which is not a primary record.",
   },
   {
     id: "NA-2026-11-10-OAKLAND-HOMELESSNESS-EMERGENCY-RENEWAL",

@@ -426,6 +426,69 @@
             "target": "DATA-ALAMEDA-2026-11-25-FF-X-CERTIFIED"
           }
         ]
+      },
+      {
+        "id": "DEV-OAKLAND-2026-11-17-ANTI-DISPLACEMENT-REPORT-RECEIVED",
+        "status": "VERIFIED",
+        "last_verified": "2026-11-18",
+        "source_urls": [
+          "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9614&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+          "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf"
+        ],
+        "evidence_tier": 1,
+        "headline": "Oakland CED Committee receives FY 2025-26 anti-displacement and Rent Adjustment Program report, forwards it to Council for December 1",
+        "date": "2026-11-17",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "what_changed": "Prior state: Oakland file 27-0162 had been scheduled by the Rules & Legislation Committee on October 15. New state: Oakland's Legistar record shows the Special Community & Economic Development Committee received the informational report on November 17 (motion by Carroll Fife, seconded by Zac Unger) and forwarded it to the December 1, 2026 concurrent City Council meeting. Meeting minutes remain in draft; the vote tally was not published in the API record reviewed.",
+        "operative_stage": "INFORMATIONAL_REPORT_RECEIVED_FORWARDED",
+        "why_it_matters": "It is the City's first annual performance report under the Anti-Displacement Strategic Action Plan accepted in March 2026, and the required annual Rent Adjustment Program report, with Oakland's FY 2025-26 eviction-notice, petition and homelessness-prevention figures.",
+        "unresolved": [
+          "Full Council action on December 1",
+          "Final minutes and vote tally",
+          "Reconciliation of eviction-notice totals across Tables 22-24"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DATA-OAKLAND-2026-11-17-FY2526-ANTI-DISPLACEMENT-METRICS"
+          }
+        ]
+      },
+      {
+        "id": "DEV-OAKLAND-2026-11-19-EL-NINO-EMERGENCY-PROCLAMATION-RATIFICATION-SCHEDULED",
+        "headline": "Oakland schedules Dec. 1 vote on ratifying an El Niño local-emergency proclamation that cites emergency-shelter plans",
+        "date": "2026-11-19",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "prior_state": "Not previously tracked. Mayor Barbara Lee was reported on November 9-11 (NBC Bay Area) as saying the City would soon declare an emergency; the City said temporary emergency shelters would open at two recreation centers if encampments require evacuation (Local News Matters, Nov. 17).",
+        "what_changed": "Legistar file 27-0271 (City Administrator resolution ratifying a proclamation of local emergency for the 2026-27 El Niño event) was introduced November 19 and scheduled by the Rules and Legislation Committee for the December 1 Council meeting. The attached proclamation recites that the City is developing plans for some City facilities to serve as emergency shelters.",
+        "authority": "Oakland City Administrator (Oakland Municipal Code 8.50.050.C.3 as cited in the proclamation); ratification requires City Council.",
+        "operative_stage": "PROPOSED_UNSIGNED_PROCLAMATION_COUNCIL_RATIFICATION_SCHEDULED_DEC_1",
+        "status": "DOCUMENTED_CLAIM",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: if issued and ratified, the declaration would be the legal basis for expedited procurement and for repurposing City facilities as emergency shelters this winter. The documents name no facility, capacity, trigger, budget or provider.",
+        "unresolved": [
+          "Date discrepancy: the proclamation and the Nov. 19 cover memo give Nov. 24, 2026 as the issuance date (a future date); signature and attestation lines are blank",
+          "Whether a proclamation has been issued, and Council ratification on Dec. 1",
+          "Which facilities, capacity, activation triggers, staffing, provider and funding apply; the recreation-center names appear only in press coverage, not in the Legistar file",
+          "Whether any shelter is activated and how many unhoused residents are served"
+        ],
+        "last_verified": "2026-11-20",
+        "source_urls": [
+          "https://oakland.legistar1.com/oakland/attachments/fe709f53-d467-4754-9f1a-6e4edd1d2262.pdf",
+          "https://oakland.legistar1.com/oakland/attachments/2f8060bf-ded1-4f3e-8c10-e35a8cfd7242.pdf",
+          "https://webapi.legistar.com/v1/oakland/matters/37775",
+          "https://webapi.legistar.com/v1/oakland/events/9617/eventitems",
+          "https://localnewsmatters.org/2026/11/17/all-hands-on-deck-oakland-ramps-up-preparations-for-potentially-stormy-winter/",
+          "https://www.nbcbayarea.com/news/local/oakland-el-nino-winter-preparations/4172959/"
+        ],
+        "news_archive_id": "NA-2026-11-19-OAKLAND-EL-NINO-EMERGENCY-SHELTER-PLANS",
+        "relationships": []
       }
     ],
     "laws_policies_initiatives": [
@@ -932,6 +995,35 @@
             "target": "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS"
           }
         ]
+      },
+      {
+        "id": "LIT-US-DRI-2026-00436-HUD-COC-NOFO",
+        "title": "National Alliance to End Homelessness et al. v. HUD (and Washington et al. v. HUD, No. 1:26-cv-439): FY2026 CoC NOFO",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-11-27",
+        "source_urls": [
+          "https://www.govinfo.gov/content/pkg/USCOURTS-rid-1_26-cv-00436/pdf/USCOURTS-rid-1_26-cv-00436-1.pdf",
+          "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
+        ],
+        "court": "U.S. District Court, District of Rhode Island",
+        "case_number": "1:26-cv-00436 (with 1:26-cv-00439)",
+        "filed": "2026-07-02",
+        "source_locator": "ECF 50, Memorandum and Order filed 2026-11-20 (59 pp.); docket entries 51-55 (Nov 24-26) from the CourtListener listing, not opened.",
+        "prior_state": "On Sept. 16 the First Circuit stayed the August 7 vacatur on a notice-and-comment ground; on Sept. 24 the judgment was vacated and remanded after plaintiffs waived that claim.",
+        "what_changed": "On Nov. 20 the district court granted in part and denied in part cross-motions for summary judgment: vacated and severed the $1.3 billion Tier 2 set-aside, enjoined categorical priority for transitional housing, supportive-services-only and new projects, vacated other scoring criteria (including services-participation and anti-harm-reduction provisions), held the Local Policies Criterion violates the First Amendment rights of four nonprofit plaintiffs, ordered Tier 1 awards by Dec. 1, Tier 2 reopened until 11:59 p.m. ET Dec. 1 and Tier 2 awards by Dec. 31, with compliance reports. Docket: judgment entry vacated by text order Nov. 23; letters on deadlines Nov. 24-25; HUD emergency motion to stay filed Nov. 25 (relief requested by noon Nov. 30).",
+        "legal_status": "DISTRICT_COURT_MERIT_ORDER_STAY_MOTION_PENDING_PER_DOCKET_LISTING",
+        "holding": "Set-aside exceeds HUD's statutory authority; Local Policies Criterion unconstitutional as to four nonprofit plaintiffs; challenge to disability priority statement dismissed without prejudice for lack of standing.",
+        "implementation_status": "Not established. No HUD award announcement, reopened application portal or ruling on the stay motion was verified.",
+        "verification_scope": "Order text read; later docket filings seen only as docket-entry descriptions.",
+        "unresolved": [
+          "Ruling on HUD's emergency stay motion and any First Circuit appeal",
+          "Whether HUD makes Tier 1 awards by Dec. 1 and reopens Tier 2 by Dec. 1",
+          "Effect on Alameda County/Oakland and other Bay Area Continuum of Care applications and awards",
+          "Effect of the Nov. 23 text order vacating the Nov. 20 judgment entry on enforceability timing"
+        ],
+        "why_it_matters": "Analysis: the order changes how roughly $4 billion in federal homelessness grants may be scored this cycle, which affects funding for existing permanent housing projects Bay Area Continuums rely on. It does not award or disburse any money.",
+        "relationships": []
       }
     ],
     "research_literature": [],
@@ -1038,6 +1130,42 @@
           {
             "type": "associated_with",
             "target": "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES"
+          }
+        ]
+      },
+      {
+        "id": "DATA-OAKLAND-2026-11-17-FY2526-ANTI-DISPLACEMENT-METRICS",
+        "status": "DOCUMENTED_CLAIM",
+        "last_verified": "2026-11-18",
+        "source_urls": [
+          "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf"
+        ],
+        "evidence_tier": 1,
+        "title": "Oakland HCD FY 2025-26 anti-displacement metrics: prevention assistance, RAP petitions and Just Cause eviction notices",
+        "date": "2026-10-29",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "prior_state": "Bay Evidence had not recorded Oakland's FY 2025-26 anti-displacement or Rent Adjustment Program annual figures. The report gives FY 2024-25 comparisons of 5,042 eviction notices and 328 RAP petitions.",
+        "what_changed": "The October 29 staff report (City Administrator approval November 9) states: targeted homelessness prevention, all funding sources, 884 households assisted with $3,774,923.02 disbursed ($4,614.82 average); 580 of 884 (65.6%) Black; City-funded 496 households against a contractual goal of 347; 65 of 70 survey respondents (of 375 three-month surveys sent, 19% response) still housed. RAP: 292 petitions (down 36), 164 tenant petitions citing decreased housing services, 317 petitions resolved (111 involuntary dismissals), about $13.63 million revenue and $8.8 million expenses, an estimated 36,234 covered units. Just Cause eviction notices: 5,599 in FY 2025-26 versus 5,042 in FY 2024-25 (+557, +11.0%) and 6,714 in FY 2018-19; 91.2% of notices by stated reason were for failure to pay rent; ZIP 94612 had the most notices (1,377).",
+        "methodology": "City-reported administrative program data and filings landlords must submit to RAP within ten days of serving a notice. Bay Evidence checked internal arithmetic: 580/884 = 65.6%; 5,599-5,042 = 557 (11.0%); 5,068/5,557 = 91.2%; $13.63M - $8.8M = $4.83M reported surplus; 5,485 to 4,410 PIT = -19.6%.",
+        "limitations": [
+          "Eviction notices are not evictions; HCD does not track how many become unlawful-detainer filings or removals.",
+          "The report's eviction-notice tables do not reconcile: 5,599 total (Table 22), 5,588 summed by ZIP code (Table 23), 5,557 summed by stated reason (Table 24).",
+          "The 93% stayed-housed figure covers only 70 survey respondents of 375 surveys sent; non-respondent outcomes are unknown.",
+          "The report's narrative says the program kept 'more than 880 families' housed, but Table 1 counts households that received financial assistance, not verified housing outcomes for all 884.",
+          "Program outputs are self-reported by the City and its contractors and were not independently audited."
+        ],
+        "why_it_matters": "Eviction notices rose for the second time in three years, to a level between FY 2018-19 (6,714) and FY 2019-20 (4,696), and were most concentrated in ZIP codes 94612 (1,377), 94606 (716) and 94607 (691), while City-funded prevention reached several hundred households. The figures set a baseline for the Trust Fund permitted-use change (27-0113) and future prevention funding decisions.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DEV-OAKLAND-2026-11-17-ANTI-DISPLACEMENT-REPORT-RECEIVED"
+          },
+          {
+            "type": "affects",
+            "target": "POL-OAKLAND-2026-AHTF-ELI-OPERATING-SUBSIDIES"
           }
         ]
       }
@@ -1399,6 +1527,36 @@
           {
             "type": "corroborates",
             "target": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS"
+          }
+        ]
+      },
+      {
+        "id": "CLM-OAKLAND-2026-PREVENTION-PIT-DECLINE-ATTRIBUTION",
+        "claim": "Oakland HCD's report links the City's 19.6% Point-in-Time decline (2024 to 2026) in part to targeted homelessness prevention, citing Alameda County's 2026 PIT report listing expanded prevention among likely contributing factors.",
+        "claim_type": "institutional causal attribution",
+        "status": "UNVERIFIED",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "claimed_by": "City of Oakland Housing & Community Development Department",
+        "evidence_for": [
+          "The PIT figures cited (5,485 to 4,410) are arithmetically consistent with the stated 19.6% decline.",
+          "The program served 884 households in FY 2025-26, prioritized by a risk-based tool."
+        ],
+        "evidence_against_or_limits": [
+          "The report presents no counterfactual or causal analysis connecting prevention volume to the PIT change.",
+          "PIT counts are one-night descriptive estimates; shelter capacity, placements, methodology and other concurrent changes are not isolated.",
+          "'Likely contributing factor' language in the County report is not an effect estimate."
+        ],
+        "last_verified": "2026-11-18",
+        "source_urls": [
+          "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DATA-OAKLAND-2026-11-17-FY2526-ANTI-DISPLACEMENT-METRICS"
           }
         ]
       }
@@ -2441,6 +2599,44 @@
       ]
     },
     {
+      "review_date": "2026-11-18",
+      "window": "2026-11-16T08:48:00-08:00/2026-11-18T07:45:00-08:00",
+      "ledger": "newsroom run 2026-11-18",
+      "dispositions": [
+        {
+          "item": "November 3 election — Alameda County Post Election Update #4",
+          "label": "PARTIALLY_VERIFIED (preliminary, unofficial)",
+          "decision": "Update Proposition 1, Proposition 43, Oakland Measure FF and Berkeley Measure X with the Registrar's November 16 figures, and refresh the Associated Press statewide figures for Propositions 1 and 43 (about 98% counted). The direction of each result is unchanged. Do not classify any result as certified, and preserve the distinction between voter authorization and later bond sales, appropriations, implementation, revenue collection or expenditure. The next county update is scheduled for November 25.",
+          "responds_to": [
+            "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+            "POL-CA-2026-PROP43-RESULT",
+            "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX",
+            "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/",
+            "https://www.kqed.org/elections/results/california/proposition-1/",
+            "https://www.kqed.org/elections/results/california/proposition-43/"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0162 — FY 2025-26 Anti-Displacement Programs and Rent Adjustment Program annual report",
+          "label": "VERIFIED committee action; DOCUMENTED_CLAIM program data",
+          "decision": "Publish a documentary archive entry and structured development, data and claim records. Report figures as City-reported; flag the eviction-notice table inconsistency, the 19% survey response behind the 93% housed figure, and that notices are not evictions; do not adopt the PIT causal attribution. Full Council hearing December 1.",
+          "source_urls": [
+            "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9614&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E",
+            "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf"
+          ]
+        },
+        {
+          "item": "Daily research candidate queue additions (November 17)",
+          "label": "NOT APPRAISED",
+          "decision": "No publication. The three added research items (youth housing-stability predictors, Taiwan social-housing access, Australian housing governance) are outside the Bay Area priority or have not had methods, sample, geography and limitations reviewed.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
       "review_date": "2026-11-19",
       "window": "2026-11-16T08:49:00-08:00/2026-11-19T08:15:00-08:00",
       "ledger": "newsroom run 2026-11-19",
@@ -2571,6 +2767,82 @@
           "item": "Bay Area, California and federal development scan through November 20 morning",
           "label": "NO ADDITIONAL ACTIONABLE CHANGE",
           "decision": "No other newly located source established a consequential in-scope stage change with adequate primary evidence. Duplicate reporting, standing assistance pages, pending proposals and previously recorded material were not republished.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-20",
+      "window": "2026-11-19T07:40:00-08:00/2026-11-20T07:50:00-08:00",
+      "ledger": "newsroom run 2026-11-20 (editorial/review desk)",
+      "dispositions": [
+        {
+          "item": "Oakland file 27-0271 — ratify El Niño local-emergency proclamation (emergency-shelter plans)",
+          "label": "DOCUMENTED_CLAIM (proposed, unsigned)",
+          "decision": "Publish as a documentary entry. Scheduled for Dec. 1 Council by Rules 11-19. Proclamation and memo date issuance Nov. 24 (future) and the signature lines are blank, so it is reported as a prepared, unsigned document, not an emergency in effect. No facility, capacity, funding or outcome is established.",
+          "responds_to": [
+            "DEV-OAKLAND-2026-11-19-EL-NINO-EMERGENCY-PROCLAMATION-RATIFICATION-SCHEDULED"
+          ],
+          "source_urls": [
+            "https://oakland.legistar1.com/oakland/attachments/fe709f53-d467-4754-9f1a-6e4edd1d2262.pdf",
+            "https://oakland.legistar1.com/oakland/attachments/2f8060bf-ded1-4f3e-8c10-e35a8cfd7242.pdf",
+            "https://webapi.legistar.com/v1/oakland/matters/37775",
+            "https://webapi.legistar.com/v1/oakland/events/9617/eventitems"
+          ]
+        },
+        {
+          "item": "Alameda County Board of Supervisors November 17 regular meeting (item 14 shelter master contract $45,001,009 to $53,781,282; item 39 1247 McKay Ave; items 9, 36)",
+          "label": "UNVERIFIED outcome",
+          "decision": "Hold. Granicus archive on Nov. 20 lists the Nov. 17 Regular Meeting with agenda, video and audio but no Minutes link; the Oct. 27 minutes took three weeks. A 4h18m recording is not read as an action record.",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "Oakland Rules & Legislation Committee Nov. 19 outcomes (27-0215 Rent Board appointment; scheduling of 27-0203, 27-0162 and others)",
+          "label": "VERIFIED committee action (Legistar)",
+          "decision": "Record only, in the 27-0271 entry's context. 27-0215 (Rent Board appointment of Monique Doryland) approved and forwarded to Dec. 1 Council; 27-0203 (285 12th St AHSC up to $35,873,066) and 27-0162 (anti-displacement report) scheduled for Dec. 1. Committee scheduling is not Council action. Meeting minutes still DRAFT.",
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/events/9617/eventitems"
+          ]
+        },
+        {
+          "item": "Alameda County ROV Post Election Update #4",
+          "label": "PARTIALLY_VERIFIED (preliminary, unofficial)",
+          "decision": "No change. Still Update #4 (Nov. 16, 6:53 PM); next update Nov. 25.",
+          "source_urls": [
+            "https://www.alamedacountyca.gov/rovresults/260/"
+          ]
+        },
+        {
+          "item": "City of Oakland lawsuit against landlord Elizabeth Williams (City Attorney release Nov. 19; filed Nov. 18)",
+          "label": "DOCUMENTED_CLAIM (allegations)",
+          "decision": "Hold for editor review. Allegations against a named individual in a filed complaint; the complaint itself has not been read.",
+          "source_urls": [
+            "https://www.oaklandcityattorney.org/city-of-oakland-sues-landlord-who-owns-dozens-of-properties-over-two-decades-of-unsafe-and-substandard-rental-housing/"
+          ]
+        },
+        {
+          "item": "UC Berkeley Letters & Science feature on encampment closures (Nov. 19)",
+          "label": "NOT APPRAISED",
+          "decision": "No publication. Methods, sample and period of the underlying study not reviewed; the quoted Oakland deep-clean counts (14 vs 300+) are unverified.",
+          "source_urls": [
+            "https://ls.berkeley.edu/news/cleared-streets-not-crisis"
+          ]
+        },
+        {
+          "item": "HUD FY2026 CoC awards (due Dec. 1) and LAHSA settlement (Nov. 16-17)",
+          "label": "NO NEW ACTION",
+          "decision": "No Bay Area award announced. The LAHSA-HUD settlement is Los Angeles-specific; no publication.",
+          "source_urls": [
+            "https://www.hud.gov/hud-partners/coc-program-competition",
+            "https://www.hud.gov/news/hud-no-26-093"
+          ]
+        },
+        {
+          "item": "Oakland 311 encampment lead",
+          "label": "UNVERIFIED",
+          "decision": "Hold; no new primary record located.",
           "source_urls": []
         }
       ]
@@ -2859,6 +3131,67 @@
           "source_urls": []
         }
       ]
+    },
+    {
+      "review_date": "2026-11-27",
+      "window": "2026-11-20T07:50:00-08:00/2026-11-27T08:30:00-08:00",
+      "ledger": "newsroom run 2026-11-27 (editorial/review desk)",
+      "dispositions": [
+        {
+          "item": "HUD FY2026 CoC litigation: D.R.I. Nov. 20 Memorandum and Order",
+          "label": "VERIFIED (order text); DOCUMENTED CLAIM (later docket entries)",
+          "decision": "Publish archive entry and litigation record. Do not report any award, reopening or stay ruling as having happened.",
+          "responds_to": [
+            "LIT-US-DRI-2026-00436-HUD-COC-NOFO"
+          ],
+          "source_urls": [
+            "https://www.govinfo.gov/content/pkg/USCOURTS-rid-1_26-cv-00436/pdf/USCOURTS-rid-1_26-cv-00436-1.pdf"
+          ]
+        },
+        {
+          "item": "Oakland file 27-0271 El Nino emergency proclamation",
+          "label": "DOCUMENTED CLAIM (proposed, unsigned)",
+          "decision": "Carried forward from the Nov. 20 branch; Nov. 27 update: Legistar proclamation PDF unchanged, still unsigned and dated Nov. 24; file on Dec. 1 Council agenda as item 6.30.",
+          "responds_to": [
+            "DEV-OAKLAND-2026-11-19-EL-NINO-EMERGENCY-PROCLAMATION-RATIFICATION-SCHEDULED"
+          ],
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/events/9622/eventitems"
+          ]
+        },
+        {
+          "item": "Oakland 27-0162 anti-displacement report (Rules 11-19; Council 12-1)",
+          "label": "DOCUMENTED CLAIM; committee action VERIFIED",
+          "decision": "Carried forward from Nov. 18 branch; Council receipt not yet occurred.",
+          "responds_to": [
+            "DEV-OAKLAND-2026-11-17-ANTI-DISPLACEMENT-REPORT-RECEIVED",
+            "DATA-OAKLAND-2026-11-17-FY2526-ANTI-DISPLACEMENT-METRICS"
+          ],
+          "source_urls": [
+            "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf"
+          ]
+        },
+        {
+          "item": "Alameda BOS Nov. 17 and Nov. 24 regular meetings",
+          "label": "UNVERIFIED outcomes",
+          "decision": "Hold. Granicus lists agenda and video but no Minutes link for either (Oct. 27 minutes took about three weeks). Nov. 24 agenda items 9-11 propose CoC housing services contracts (Abode $4,164,134; HACO $903,641; Covenant House $1,475,486; BACS amendment to $14,062,995; Bitfocus HMIS $5,983,787): proposals only until minutes post.",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2",
+            "https://alamedacountyca.gov/board/bos_calendar/documents/GranicusAgenda_11_24_26.pdf"
+          ]
+        },
+        {
+          "item": "City of Oakland v. Elizabeth Williams",
+          "label": "DOCUMENTED CLAIM (allegations)",
+          "decision": "Hold for editor review; not published."
+        },
+        {
+          "item": "Alameda ROV certification",
+          "label": "VERIFIED",
+          "decision": "Already published by the Nov. 26 desk (PR #278); no further action."
+        }
+      ],
+      "bounded": "Intake and dispositions only; no digest export, journalist, image or chart changes."
     },
     {
       "review_date": "2026-11-27",
