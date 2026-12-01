@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "coverage_period": "2026-12",
+  "generated_through": "2026-12-01T08:00:00-08:00",
+  "geography_order": [
+    "Bay Area",
+    "California",
+    "United States"
+  ],
+  "verification_vocabulary": [
+    "VERIFIED",
+    "DOCUMENTED_CLAIM",
+    "PARTIALLY_VERIFIED",
+    "DISPUTED",
+    "UNVERIFIED",
+    "OUTDATED",
+    "SUPERSEDED"
+  ],
+  "relationship_vocabulary": [
+    "responds_to",
+    "implements",
+    "funds",
+    "litigates",
+    "evaluates",
+    "supersedes",
+    "contradicts",
+    "corroborates",
+    "follows_from",
+    "associated_with",
+    "affects"
+  ],
+  "publication_note": "December 2026 month-to-date evidence package, started December 1, 2026. Incomplete and not current as a digest. The November 2026 package (2026-11.json) is also not yet final. Inclusion is not publication or a causal finding.",
+  "records": {
+    "developments": [
+      {
+        "id": "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING",
+        "headline": "City of Alameda Warming Shelter scheduled to open Dec. 1 for the 2026-27 season, up to 25 adults a night",
+        "date": "2026-12-01",
+        "geography": [
+          "Alameda",
+          "Alameda County"
+        ],
+        "prior_state": "Sept. 23 staff recommendation (File 2026-6283) for an up-to-$275,000 agreement with Christ Episcopal Church; council consideration Oct. 6.",
+        "what_changed": "Alameda County SSA's 2026-27 winter shelter list schedules the shelter nightly 6 p.m.-7 a.m. from Dec. 1, 2026 to Apr. 30, 2027 for up to 25 adults unhoused in the City of Alameda, first come, first served, rotating sites (Christ Episcopal Dec. 1-21, Jan. 5-Feb. 9, Mar. 3-Apr. 30; Trinity Lutheran Dec. 22-Jan. 4; Twin Towers United Methodist Feb. 10-24). The Alameda Pulse reports council approval 5-0 on consent Oct. 6.",
+        "authority": "City of Alameda (agreement); Alameda County SSA (resource list)",
+        "operative_stage": "SCHEDULED_OPENING_COUNCIL_APPROVAL_REPORTED_NOT_IN_OFFICIAL_MINUTES",
+        "status": "DOCUMENTED_CLAIM",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: one of the few low-barrier winter beds in the city of Alameda during a forecast wet El Niño winter. The list leaves Feb. 25-Mar. 2 without a site. Capacity is a nightly maximum, not people served or housed.",
+        "missing_evidence": "Approved Oct. 6 minutes or executed agreement; confirmation of opening and nightly utilization; site for Feb. 25-Mar. 2.",
+        "last_verified": "2026-12-01",
+        "source_urls": [
+          "https://socialservices.alamedacountyca.gov/acssa-assets/PDF/Alameda_County_Winter_Shelters_Resource_List_FY_2026-27.pdf",
+          "https://thealamedapulse.co/news/alameda-warming-shelter-christ-church-dec-1",
+          "https://webapi.legistar.com/v1/alameda/events/6395/eventitems"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-ALAMEDA-2026-27-WINTER-WARMING-SHELTER"
+          },
+          {
+            "type": "follows_from",
+            "target": "FUND-ALAMEDA-FY2026-27-WINTER-SHELTER-PROPOSED"
+          }
+        ]
+      }
+    ],
+    "laws_policies_initiatives": [],
+    "funding_contracts": [],
+    "litigation_judicial": [],
+    "research_literature": [],
+    "data_releases_metrics": [],
+    "programs_interventions": [],
+    "claims_verification": [],
+    "organizations_agencies": [],
+    "journalists_contributors": [],
+    "photo_media_assets": [],
+    "monthly_digests": [],
+    "corrections_supersessions": []
+  },
+  "review_log": [
+    {
+      "review_date": "2026-12-01",
+      "window": "2026-11-30T07:30:00-08:00/2026-12-01T08:00:00-08:00",
+      "ledger": "newsroom run 2026-12-01 (editorial/review desk)",
+      "note": "December package opened. Full dispositions for this review are in 2026-11.json review_log (same date) because the November package is not final.",
+      "dispositions": [
+        {
+          "item": "City of Alameda Warming Shelter 2026-27 season",
+          "label": "DOCUMENTED CLAIM",
+          "decision": "December development record; archive entry updated.",
+          "responds_to": [
+            "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING"
+          ]
+        }
+      ],
+      "bounded": "Month-to-date intake only; not a digest."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-30T08:30:00-08:00",
+  "generated_through": "2026-12-01T08:00:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -516,6 +516,34 @@
           {
             "type": "associated_with",
             "target": "FUND-OAKLAND-2026-27-0214-CHS-NTE-INCREASES"
+          }
+        ]
+      },
+      {
+        "id": "DEV-US-2026-11-30-HUD-COC-DEC1-DEADLINES-ADMIN-STAYED",
+        "headline": "Court pauses the Dec. 1 HUD Continuum of Care award and reapplication deadlines while it weighs HUD's stay request; HUD appeals",
+        "date": "2026-11-30",
+        "geography": [
+          "United States",
+          "California",
+          "Bay Area"
+        ],
+        "prior_state": "Nov. 20 order required Tier 1 awards by Dec. 1 and reopened Tier 2 resubmission until 11:59 p.m. ET Dec. 1; HUD moved for an emergency stay Nov. 25 (responses then due Dec. 9).",
+        "what_changed": "Nov. 30 text order: the Dec. 1 deadlines, including Tier 1 awards and the close of the Tier 2 resubmission period, are administratively stayed pending the court's ruling on HUD's stay motion; plaintiffs did not oppose an administrative stay of the Tier 1 deadline and intend to oppose the rest; nothing prevents HUD from making Tier 1 awards on or after Dec. 1; plaintiffs' response due Dec. 2, HUD reply Dec. 4. Docket also lists HUD's notice of appeal (First Circuit No. 26-2354).",
+        "authority": "U.S. District Court, District of Rhode Island (Judge McElroy)",
+        "operative_stage": "ADMINISTRATIVE_STAY_OF_DEADLINES_PENDING_STAY_RULING",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: Bay Area Continuums, including Alameda County's, were expecting Tier 1 award news by Dec. 1; that date no longer binds HUD, and the reopened Tier 2 window's end is in limbo. Existing grants begin expiring Jan. 1, 2027 per the Nov. 20 order. No award amount is established.",
+        "missing_evidence": "Stay ruling; HUD Tier 1 announcement; First Circuit filings; any Bay Area award amounts.",
+        "last_verified": "2026-12-01",
+        "source_urls": [
+          "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "LIT-US-DRI-2026-00436-HUD-COC-NOFO"
           }
         ]
       }
@@ -1105,7 +1133,7 @@
         "title": "National Alliance to End Homelessness et al. v. HUD (and Washington et al. v. HUD, No. 1:26-cv-439): FY2026 CoC NOFO",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-11-30",
+        "last_verified": "2026-12-01",
         "source_urls": [
           "https://www.govinfo.gov/content/pkg/USCOURTS-rid-1_26-cv-00436/pdf/USCOURTS-rid-1_26-cv-00436-1.pdf",
           "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
@@ -1113,22 +1141,22 @@
         "court": "U.S. District Court, District of Rhode Island",
         "case_number": "1:26-cv-00436 (with 1:26-cv-00439)",
         "filed": "2026-07-02",
-        "source_locator": "ECF 50, Memorandum and Order filed 2026-11-20 (59 pp.); docket entries 51-55 (Nov 24-26) from the CourtListener listing, not opened.",
+        "source_locator": "ECF 50, Memorandum and Order filed 2026-11-20 (59 pp.); Nov. 30 text order (full text on the docket); docket entries 51-58 (Nov 24-30) from the CourtListener listing, not opened.",
         "prior_state": "On Sept. 16 the First Circuit stayed the August 7 vacatur on a notice-and-comment ground; on Sept. 24 the judgment was vacated and remanded after plaintiffs waived that claim.",
-        "what_changed": "On Nov. 20 the district court granted in part and denied in part cross-motions for summary judgment: vacated and severed the $1.3 billion Tier 2 set-aside, enjoined categorical priority for transitional housing, supportive-services-only and new projects, vacated other scoring criteria (including services-participation and anti-harm-reduction provisions), held the Local Policies Criterion violates the First Amendment rights of four nonprofit plaintiffs, ordered Tier 1 awards by Dec. 1, Tier 2 reopened until 11:59 p.m. ET Dec. 1 and Tier 2 awards by Dec. 31, with compliance reports. Docket: judgment entry vacated by text order Nov. 23; letters on deadlines Nov. 24-25; HUD emergency motion to stay filed Nov. 25 (relief requested by noon Nov. 30).",
-        "legal_status": "DISTRICT_COURT_MERIT_ORDER_STAY_MOTION_PENDING_PER_DOCKET_LISTING",
+        "what_changed": "On Nov. 20 the district court granted in part and denied in part cross-motions for summary judgment: vacated and severed the $1.3 billion Tier 2 set-aside, enjoined categorical priority for transitional housing, supportive-services-only and new projects, vacated other scoring criteria (including services-participation and anti-harm-reduction provisions), held the Local Policies Criterion violates the First Amendment rights of four nonprofit plaintiffs, ordered Tier 1 awards by Dec. 1, Tier 2 reopened until 11:59 p.m. ET Dec. 1 and Tier 2 awards by Dec. 31, with compliance reports. Docket: judgment entry vacated by text order Nov. 23; letters on deadlines Nov. 24-25; HUD emergency motion to stay filed Nov. 25 (relief requested by noon Nov. 30). Nov. 30: text order administratively stayed the Dec. 1 deadlines (Tier 1 awards and close of Tier 2 resubmission) pending a ruling on HUD's stay motion, without barring HUD from making Tier 1 awards on or after Dec. 1; plaintiffs' response due Dec. 2, HUD reply Dec. 4. HUD notice of appeal to the First Circuit listed the same day (USCA No. 26-2354).",
+        "legal_status": "DISTRICT_COURT_MERIT_ORDER_DEC_1_DEADLINES_ADMINISTRATIVELY_STAYED_STAY_MOTION_PENDING_APPEAL_NOTICED",
         "holding": "Set-aside exceeds HUD's statutory authority; Local Policies Criterion unconstitutional as to four nonprofit plaintiffs; challenge to disability priority statement dismissed without prejudice for lack of standing.",
-        "implementation_status": "Not established. No HUD award announcement, reopened application portal or ruling on the stay motion was verified.",
-        "verification_scope": "Order text read; later docket filings seen only as docket-entry descriptions.",
+        "implementation_status": "Not established. The Dec. 1 deadlines are administratively stayed (Nov. 30 text order). No HUD Tier 1 award announcement was found as of about 7:30 a.m. PT Dec. 1; no reopened Tier 2 portal was verified.",
+        "verification_scope": "Nov. 20 order text read; Nov. 30 text order read in full as docket text; other later docket filings seen only as docket-entry descriptions.",
         "unresolved": [
-          "Ruling on HUD's emergency stay motion and any First Circuit appeal",
-          "Whether HUD makes Tier 1 awards by Dec. 1 and reopens Tier 2 by Dec. 1",
-          "Effect on Alameda County/Oakland and other Bay Area Continuum of Care applications and awards",
-          "Effect of the Nov. 23 text order vacating the Nov. 20 judgment entry on enforceability timing"
+          "Ruling on HUD's stay motion (briefing closes Dec. 4) and the First Circuit appeal (No. 26-2354)",
+          "When HUD makes Tier 1 awards and whether/when Tier 2 resubmission reopens or closes",
+          "Effect on Alameda County/Oakland and other Bay Area Continuum of Care applications and awards"
         ],
         "why_it_matters": "Analysis: the order changes how roughly $4 billion in federal homelessness grants may be scored this cycle, which affects funding for existing permanent housing projects Bay Area Continuums rely on. It does not award or disburse any money.",
         "relationships": [],
-        "docket_check_2026_11_30": "CourtListener listing (last updated Nov. 27, 7:11 a.m.; last known filing Nov. 26) shows HUD's emergency stay motion (ECF 53, relief requested by noon Nov. 30; responses due Dec. 9), HUD's compliance status report (ECF 54) and plaintiffs' Nov. 26 notice regarding the stay motion (ECF 55). No ruling on the stay is listed; govinfo has only the Nov. 20 opinion. Filings not opened."
+        "docket_check_2026_11_30": "CourtListener listing (last updated Nov. 27, 7:11 a.m.; last known filing Nov. 26) shows HUD's emergency stay motion (ECF 53, relief requested by noon Nov. 30; responses due Dec. 9), HUD's compliance status report (ECF 54) and plaintiffs' Nov. 26 notice regarding the stay motion (ECF 55). No ruling on the stay is listed; govinfo has only the Nov. 20 opinion. Filings not opened.",
+        "docket_check_2026_12_01": "CourtListener listing (last updated Nov. 30, 4:20 p.m.; last known filing Nov. 30) shows: Nov. 30 supplemental record on appeal re ECF 36; HUD notice of appeal of ECF 50 (ECF 58); clerk's certificate and appellate cover sheet; TEXT ORDER administratively staying the Dec. 1 deadlines pending ruling on the stay motion, response due Dec. 2, reply Dec. 4; USCA case number 26-2354. Only the text order is read in full (it is docket text); the notice of appeal was not opened."
       }
     ],
     "research_literature": [],
@@ -3554,6 +3582,66 @@
         }
       ],
       "bounded": "Intake and dispositions only; November digest NOT finalized (Council Dec. 1 outcomes, HUD Tier 1 awards and BOS Nov. 17/24 minutes pending). No journalist, image or chart changes."
+    },
+    {
+      "review_date": "2026-12-01",
+      "window": "2026-11-30T07:30:00-08:00/2026-12-01T08:00:00-08:00",
+      "ledger": "newsroom run 2026-12-01 (editorial/review desk)",
+      "dispositions": [
+        {
+          "item": "D.R.I. NAEH v. HUD: Nov. 30 text order and notice of appeal",
+          "label": "VERIFIED (text order); notice of appeal DOCUMENTED CLAIM (not opened)",
+          "decision": "Update archive entry and LIT record; add development record.",
+          "responds_to": [
+            "LIT-US-DRI-2026-00436-HUD-COC-NOFO",
+            "DEV-US-2026-11-30-HUD-COC-DEC1-DEADLINES-ADMIN-STAYED"
+          ],
+          "source_urls": [
+            "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
+          ]
+        },
+        {
+          "item": "HUD FY2026 CoC Tier 1 awards",
+          "label": "NO NEW ACTION",
+          "decision": "No announcement on HUD's CoC page, press page or in search as of ~7:30 a.m. PT Dec. 1; the Dec. 1 deadline is administratively stayed. Recheck Dec. 2."
+        },
+        {
+          "item": "Oakland Council Dec. 1 agenda (27-0271, 27-0162, 27-0203, consent 27-0249/0250/0251)",
+          "label": "VERIFIED scheduling; outcomes pending; 27-0271 DOCUMENTED CLAIM (unsigned)",
+          "decision": "Same 63 items, no actions recorded; meeting is 3:30 p.m. Dec. 1. 27-0271 proclamation PDF byte-identical (unsigned, dated Nov. 24). Recheck Dec. 2.",
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/events/9622/eventitems",
+            "https://oakland.legistar1.com/oakland/attachments/fe709f53-d467-4754-9f1a-6e4edd1d2262.pdf"
+          ]
+        },
+        {
+          "item": "Alameda BOS Nov. 17 and Nov. 24 outcomes",
+          "label": "UNVERIFIED outcomes",
+          "decision": "Hold. Granicus still lists Agenda/Video only, no Minutes. Next check Dec. 7-9.",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ]
+        },
+        {
+          "item": "City of Alameda Warming Shelter 2026-27 season (opens Dec. 1)",
+          "label": "DOCUMENTED CLAIM (County schedule; council vote reported by The Alameda Pulse, not in official minutes)",
+          "decision": "Update the Sept. 23 archive entry; December record added in 2026-12.json.",
+          "responds_to": [
+            "PROG-ALAMEDA-2026-27-WINTER-WARMING-SHELTER"
+          ],
+          "source_urls": [
+            "https://socialservices.alamedacountyca.gov/acssa-assets/PDF/Alameda_County_Winter_Shelters_Resource_List_FY_2026-27.pdf",
+            "https://thealamedapulse.co/news/alameda-warming-shelter-christ-church-dec-1",
+            "https://webapi.legistar.com/v1/alameda/events/6395/eventitems"
+          ]
+        },
+        {
+          "item": "City of Oakland v. Elizabeth Williams",
+          "label": "DOCUMENTED CLAIM (allegations)",
+          "decision": "Hold for editor review; not published."
+        }
+      ],
+      "bounded": "November digest NOT finalized: Council Dec. 1 outcomes, HUD Tier 1 awards (deadline now stayed) and BOS Nov. 17/24 minutes still pending, plus bibliography reconciliation. No journalist, image or chart changes."
     }
   ]
 }
