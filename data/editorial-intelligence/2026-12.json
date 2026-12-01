@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-01T08:25:00-08:00",
+  "generated_through": "2026-12-01T08:14:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -107,6 +107,15 @@
           "label": "PENDING REVIEW",
           "decision": "Move methodology and publication counts below news/resources into a disclosure; show five recent items instead of three; reduce flyer footprint and scope neutral charcoal palette to homepage. Keep flyer, existing links, logo and light-mode option. No image replacement, report deletion or new factual headline.",
           "source_urls": []
+        },
+        {
+          "item": "Release verification",
+          "label": "PREVIEW VERIFIED / DOMAIN BLOCKED",
+          "decision": "Desktop preview rendered at c9b1e3187a5fc9613b84bba35c55045881b46704; dark/light controls work; no visible Lovable text or missing img alt attributes; no desktop horizontal overflow. Full mobile viewport and contrast audit not completed. Canonical domain still serves older homepage; Vercel reports misconfigured. No DNS change. Lovable connector returned internal error.",
+          "source_urls": [
+            "https://bayevidence.com/",
+            "https://bay-evidence-qs63fxg7w-mysticquestions-projects.vercel.app/"
+          ]
         }
       ]
     }
