@@ -1,7 +1,332 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-26T22:35:05.174Z",
+  "updatedAt": "2026-12-01T04:12:52.253Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-fab4d852ea98d884",
+      "dedupeKey": "doi:10.1177/10780874261510668",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "The Consequences of Criminalizing Homelessness: A Comparative Study of Ordinance Enforcement and Housing Instability in Portland and San Francisco",
+      "authors": [
+        "Stephen Przybylinski"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/10780874261510668",
+      "canonicalUrl": "https://doi.org/10.1177/10780874261510668",
+      "publicationDate": "2026-11-30",
+      "retrievalDate": "2026-12-01T04:12:52.253Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-ffb05755d540ce41",
+      "dedupeKey": "doi:10.1016/j.jhe.2026.102177",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Race, rent, and homelessness: describing and explaining variation in racial disparities in US homelessness",
+      "authors": [
+        "Brendan O’Flaherty"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jhe.2026.102177",
+      "canonicalUrl": "https://doi.org/10.1016/j.jhe.2026.102177",
+      "publicationDate": "2026-12",
+      "retrievalDate": "2026-12-01T04:12:52.253Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-d26a339c3ec5639f",
+      "dedupeKey": "doi:10.3390/idr18060140",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Interventions to Improve HIV Care Outcomes Among People Experiencing Homelessness or Housing Instability—A Systematic Review with an Exploratory AI-Assisted Search Evaluation",
+      "authors": [
+        "Zsófia Gáspár",
+        "Boldizsár Rajkai",
+        "Andrea Gombos",
+        "Botond Lakatos"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/idr18060140",
+      "canonicalUrl": "https://doi.org/10.3390/idr18060140",
+      "publicationDate": "2026-11-28",
+      "retrievalDate": "2026-12-01T04:12:52.253Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-918370b21c75f9b7",
+      "dedupeKey": "doi:10.1080/02723638.2026.2749468",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "“Gentrification won”: living through housing eviction and resistance to displacement in Mexico City",
+      "authors": [
+        "Fernando Gutiérrez"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02723638.2026.2749468",
+      "canonicalUrl": "https://doi.org/10.1080/02723638.2026.2749468",
+      "publicationDate": "2026-11-30",
+      "retrievalDate": "2026-12-01T04:12:52.253Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "displacement",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-262d3fff7aafa1f4",
+      "dedupeKey": "doi:10.1177/00472441261501510",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Flooding San Giacomo di Fraele: Hydropower, displacement and uneven modernisation in the Italian Alps (1906–1968)",
+      "authors": [
+        "Stefano Morosini"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/00472441261501510",
+      "canonicalUrl": "https://doi.org/10.1177/00472441261501510",
+      "publicationDate": "2026-11-28",
+      "retrievalDate": "2026-12-01T04:12:52.253Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "displacement"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-0bf47f17cee75e7c",
+      "dedupeKey": "doi:10.1016/j.jcjo.2026.07.002",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Ophthalmic needs of Indigenous adults experiencing homelessness and marginal housing: a serial cross-sectional analysis",
+      "authors": [
+        "Shayaan Kaleem",
+        "Winnie Yu",
+        "Michael Balas",
+        "Shiva Acharya",
+        "Saige McMahon",
+        "Nicky Bomberry",
+        "Victoria Wylson-Sher",
+        "Myrna Lichter"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jcjo.2026.07.002",
+      "canonicalUrl": "https://doi.org/10.1016/j.jcjo.2026.07.002",
+      "publicationDate": "2026-12",
+      "retrievalDate": "2026-12-01T04:12:52.253Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-0c24ccc83a5e819b",
+      "dedupeKey": "doi:10.1016/j.drugpo.2026.105540",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "\"Stuck in this loop\": A qualitative study examining the impact of housing services bureaucracy interactions on people experiencing homelessness who use drugs",
+      "authors": [
+        "Jesse Lloyd Goldshear",
+        "Anthony DiMario",
+        "Ndindi Kitonga",
+        "Ben F. Henwood",
+        "Ricky N. Bluthenthal"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.drugpo.2026.105540",
+      "canonicalUrl": "https://doi.org/10.1016/j.drugpo.2026.105540",
+      "publicationDate": "2026-12",
+      "retrievalDate": "2026-12-01T04:12:52.253Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-fdd3a56319306b21",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUNFbExteTNqZUN0eEticzgzeVlhel9IWDhOM1EzYTdxR3hzTkMwR2JlNHZORmtqZFJmRE9yZWhpdHFXYWFvSGtOVC0xV2EzdzRuNmNOSWNMb0FvNUVpUWRjOUdSZ3BPcGh2aGtINkZ0VVJOM2dMRm9qNVN5bnBpSnkxckVjQ2Y1NnJITi1CajZOWEFuZFVlaXBUbGFERjNNVVpjeXhPa0VDQTFvS3E0b1ZkWkQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area shelter housing homelessness contract audit",
+      "title": "Gov. Gavin Newsom Took on Homelessness. As He Exits, California's Crisis Remains - KQED",
+      "authors": [],
+      "publisher": "KQED",
+      "publisherUrl": "https://ww2.kqed.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUNFbExteTNqZUN0eEticzgzeVlhel9IWDhOM1EzYTdxR3hzTkMwR2JlNHZORmtqZFJmRE9yZWhpdHFXYWFvSGtOVC0xV2EzdzRuNmNOSWNMb0FvNUVpUWRjOUdSZ3BPcGh2aGtINkZ0VVJOM2dMRm9qNVN5bnBpSnkxckVjQ2Y1NnJITi1CajZOWEFuZFVlaXBUbGFERjNNVVpjeXhPa0VDQTFvS3E0b1ZkWkQ?oc=5",
+      "publicationDate": "2026-11-29T23:30:00.000Z",
+      "retrievalDate": "2026-12-01T04:12:52.253Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-f9c79ed2cf94f4d7",
       "dedupeKey": "doi:10.83842/landredres.a000079",
