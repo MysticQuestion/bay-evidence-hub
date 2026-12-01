@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "coverage_period": "2026-12",
+  "generated_through": "2026-12-01T08:25:00-08:00",
+  "geography_order": [
+    "Bay Area",
+    "California",
+    "United States"
+  ],
+  "verification_vocabulary": [
+    "VERIFIED",
+    "DOCUMENTED_CLAIM",
+    "PARTIALLY_VERIFIED",
+    "DISPUTED",
+    "UNVERIFIED",
+    "OUTDATED",
+    "SUPERSEDED"
+  ],
+  "relationship_vocabulary": [
+    "responds_to",
+    "implements",
+    "funds",
+    "litigates",
+    "evaluates",
+    "supersedes",
+    "contradicts",
+    "corroborates",
+    "follows_from",
+    "associated_with",
+    "affects"
+  ],
+  "publication_note": "December intake. Earlier events retain original dates; verification is not enactment or implementation.",
+  "records": {
+    "developments": [],
+    "laws_policies_initiatives": [
+      {
+        "id": "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL",
+        "title": "Proposed renewal of Oakland's homelessness emergency declaration",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-01",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5AD79ED3-BFFD-4EBD-BDF4-13B52ACE123D&ID=8324793&Options=&Search="
+        ],
+        "source_locator": "Legislation Details, file 27-0251, version 1; status and History (0).",
+        "date": "2026-11-18",
+        "indexed_date": "2026-12-01",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "authority": "Oakland City Council",
+        "prior_state": "This proposal was not indexed in the reviewed November policy collection.",
+        "what_changed": "The newly inspected docket contains a proposed renewal, created November 18. The displayed status is To be Scheduled; no final action is listed.",
+        "legal_status": "PROPOSED_NOT_ADOPTED",
+        "implementation_status": "No implementation change established.",
+        "verification_scope": "Existence and displayed procedural stage of this docket item only. Not a determination of the status of earlier emergency declarations.",
+        "why_it_matters": "Analysis: tracking the proposal enables comparison with any later adoption and implementation record.",
+        "unresolved": [
+          "Scheduled hearing and any subsequent vote",
+          "Operative text, duration and relationship to prior resolutions"
+        ],
+        "relationships": []
+      }
+    ],
+    "funding_contracts": [],
+    "litigation_judicial": [],
+    "research_literature": [],
+    "data_releases_metrics": [],
+    "programs_interventions": [],
+    "claims_verification": [],
+    "organizations_agencies": [],
+    "journalists_contributors": [],
+    "photo_media_assets": [],
+    "monthly_digests": [],
+    "corrections_supersessions": []
+  },
+  "review_log": [
+    {
+      "review_date": "2026-12-01",
+      "ledger": "newsroom run 2026-12-01",
+      "dispositions": [
+        {
+          "item": "Oakland emergency declaration proposal",
+          "label": "VERIFIED DOCKET / INTAKE",
+          "decision": "Index proposal with November 18 file date; not a new December enactment.",
+          "source_urls": [
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5AD79ED3-BFFD-4EBD-BDF4-13B52ACE123D&ID=8324793&Options=&Search="
+          ]
+        },
+        {
+          "item": "Oakland winter services",
+          "label": "DOCUMENTED CLAIM / CONTINUITY",
+          "decision": "City page continues to describe conditional use of Ira Jinkins and Willie Keyes, not routine shelter operation. Relative-time road-closure language lacks a sufficiently established timestamp; do not republish as current traffic guidance.",
+          "source_urls": [
+            "https://www.oaklandca.gov/Public-Safety-Streets/Fire/EMSD/Ready-Oakland/Stay-Informed/Winter-Weather"
+          ]
+        },
+        {
+          "item": "November digest readiness",
+          "label": "HOLD / INCOMPLETE FINALIZATION",
+          "decision": "Pending November package has 48 structured records across 13 collections. Research collection and monthly-digest registry are empty; emptiness does not establish absence of relevant research. Full bibliography, month-end source reconciliation, approved watermarked export and release gates remain incomplete. Preserve October edition; do not label November final.",
+          "source_urls": []
+        },
+        {
+          "item": "Homepage maintenance",
+          "label": "PENDING REVIEW",
+          "decision": "Move methodology and publication counts below news/resources into a disclosure; show five recent items instead of three; reduce flyer footprint and scope neutral charcoal palette to homepage. Keep flyer, existing links, logo and light-mode option. No image replacement, report deletion or new factual headline.",
+          "source_urls": []
+        }
+      ]
+    }
+  ]
+}
