@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-02T08:12:00-08:00",
+  "generated_through": "2026-12-02T08:20:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -31,18 +31,53 @@
   ],
   "publication_note": "December intake. Earlier events retain original dates; verification is not enactment or implementation.",
   "records": {
-    "developments": [],
+    "developments": [
+      {
+        "id": "DEV-OAK-2026-12-01-GO-BOND-INTRODUCTION",
+        "title": "Oakland bond ordinance listed as introduced in Council",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-02",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869&ID=8280979",
+          "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
+        ],
+        "source_locator": "File 27-0135 status and agenda fields; December 1 meeting item 5.1.",
+        "date": "2026-12-01",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "prior_state": "October coverage documented committee referral to Council.",
+        "what_changed": "Docket now lists Introduced In Council and a December 15 agenda date; final-action field remains blank.",
+        "legal_status": "INTRODUCED_NOT_FINAL_ADOPTION",
+        "implementation_status": "No bond sale, award or expenditure established.",
+        "why_it_matters": "Analysis: an additional procedural stage is documented, but housing financing still depends on later actions.",
+        "unresolved": [
+          "Vote and final ordinance",
+          "December 15 action",
+          "Financing documents, sale and expenditures"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-OAK-2026-10-27-GO-BOND-REMAINING-AUTHORIZATION-ORDINANCE"
+          }
+        ]
+      }
+    ],
     "laws_policies_initiatives": [
       {
         "id": "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL",
         "title": "Proposed renewal of Oakland's homelessness emergency declaration",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-01",
+        "last_verified": "2026-12-02",
         "source_urls": [
-          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5AD79ED3-BFFD-4EBD-BDF4-13B52ACE123D&ID=8324793&Options=&Search="
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5AD79ED3-BFFD-4EBD-BDF4-13B52ACE123D&ID=8324793&Options=&Search=",
+          "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
         ],
-        "source_locator": "Legislation Details, file 27-0251, version 1; status and History (0).",
+        "source_locator": "File 27-0251: displayed status Passed and final action December 1; meeting item 6.4.",
         "date": "2026-11-18",
         "indexed_date": "2026-12-01",
         "geography": [
@@ -50,15 +85,52 @@
           "Alameda County"
         ],
         "authority": "Oakland City Council",
-        "prior_state": "This proposal was not indexed in the reviewed November policy collection.",
-        "what_changed": "The newly inspected docket contains a proposed renewal, created November 18. The displayed status is To be Scheduled; no final action is listed.",
-        "legal_status": "PROPOSED_NOT_ADOPTED",
+        "prior_state": "December 1 review recorded To be Scheduled with no final action.",
+        "what_changed": "Fresh December 2 retrieval lists Passed, final action December 1, and one history entry. The meeting page still labels minutes draft and omits action results.",
+        "legal_status": "PASSED_PER_DOCKET",
         "implementation_status": "No implementation change established.",
-        "verification_scope": "Existence and displayed procedural stage of this docket item only. Not a determination of the status of earlier emergency declarations.",
+        "verification_scope": "Displayed docket status verified. Resolution attachment could not be retrieved; vote, operative text and implementation remain unverified.",
         "why_it_matters": "Analysis: tracking the proposal enables comparison with any later adoption and implementation record.",
         "unresolved": [
-          "Scheduled hearing and any subsequent vote",
-          "Operative text, duration and relationship to prior resolutions"
+          "Signed resolution, duration and relationship to prior declarations",
+          "Vote and finalized minutes",
+          "Implementation"
+        ],
+        "relationships": [],
+        "update_history": [
+          {
+            "date": "2026-12-01",
+            "status": "PROPOSED_NOT_ADOPTED",
+            "note": "Status observed in the earlier docket review; superseded by the December 2 retrieval."
+          }
+        ]
+      },
+      {
+        "id": "POL-OAK-2026-27-0271-WINTER-EMERGENCY-RATIFICATION",
+        "title": "Oakland winter-storm emergency ratification listed as passed",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-02",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ACC8D9C1-6C2F-4412-8081-511489DB8296&ID=8325745&Options=&Search=",
+          "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
+        ],
+        "source_locator": "File 27-0271 status and final-action fields; December 1 meeting item 6.30.",
+        "date": "2026-12-01",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "prior_state": "Existing site guidance described conditional winter shelter use; this Council item had not been indexed.",
+        "what_changed": "Docket lists the ratification resolution as Passed with December 1 final action. Its title requests state resources and pursuit of a federal declaration.",
+        "legal_status": "PASSED_PER_DOCKET",
+        "implementation_status": "No shelter activation, state or federal grant, or expenditure established.",
+        "verification_scope": "Displayed status and subject only. Memo, proclamation and resolution attachments could not be retrieved.",
+        "why_it_matters": "Analysis: track local emergency authority separately from operational services and funding.",
+        "unresolved": [
+          "Signed texts and vote",
+          "Any subsequent state or federal action",
+          "Actual shelter activation and resource deployment"
         ],
         "relationships": []
       }
@@ -248,6 +320,17 @@
           "label": "NO ACTION",
           "decision": "No reporting removed or archived; no new photo, logo, journalist or downloadable artifact. No new storm activation established. Preserve existing digest until November reconciliation and export quality gates are complete.",
           "source_urls": []
+        },
+        {
+          "item": "Oakland December 1 Council continuity",
+          "label": "VERIFIED DOCKET STATUS / IMPLEMENTATION UNVERIFIED",
+          "decision": "Update emergency-renewal record; add bond introduction and winter-emergency ratification. Earlier emergency docket status changed on fresh retrieval. Meeting results remain unavailable and attachments could not be retrieved; do not infer votes, bond sales, grants or shelter activation.",
+          "source_urls": [
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869&ID=8280979",
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5AD79ED3-BFFD-4EBD-BDF4-13B52ACE123D&ID=8324793&Options=&Search=",
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ACC8D9C1-6C2F-4412-8081-511489DB8296&ID=8325745&Options=&Search=",
+            "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
+          ]
         }
       ]
     }
