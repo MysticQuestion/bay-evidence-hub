@@ -247,16 +247,17 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-10-28-OAK-GO-BOND-COMMITTEE-FORWARDS",
     publishedAt: "2026-10-28",
-    title: "Oakland bond ordinance for remaining Measure U, KK and DD authority clears committee 4-0; Council hearing Dec. 1",
+    updatedAt: "2026-12-02",
+    title: "Oakland bond ordinance listed as introduced; December 15 agenda date",
     publisher: "City of Oakland · Special Finance & Management Committee (Legistar file 27-0135)",
     geography: "Oakland · Alameda County",
     county: "Alameda",
     topic: "Affordable housing finance · Measure U bonds · Public debt",
-    articleType: "reporting",
+    articleType: "documentary",
     sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?ID=8280979&GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869",
     intakeSource: "Manual editorial review",
     editorNote:
-      "VERIFIED (committee action; not adopted) · Tier 1 · Reviewed October 28. Legistar records that on October 27 the Special Finance & Management Committee voted 4-0 (Ramachandran, Wang, Brown, Unger) to approve the staff recommendation on file 27-0135 and forward it to the full Council, to be heard December 1, 2026, matching the staff schedule for a first reading. The ordinance would authorize borrowing Oakland's remaining voter-approved general obligation bond authority: $463.8M under Measure U, $32.5M under Measure KK and $35.8M under Measure DD. The staff report plans a first series of up to $300M, including an estimated $50M of Measure U money for affordable housing, and targets closing the week of March 15, 2027. An ordinance needs two Council readings; staff targets the second on December 15. No bond sale, project award or expenditure is established. See the October 22 brief for how this relates to the $50M allocation adopted October 20 (27-0112).",
+      "Update December 2: VERIFIED docket status · Tier 1 · File 27-0135 now lists Introduced In Council and a December 15 agenda date, with no final action shown. The December 1 meeting page still marks minutes draft and provides no action results. No final adoption, vote count, bond sale or expenditure is established by this update. Original October review retained for chronology: VERIFIED (committee action; not adopted) · Tier 1 · Reviewed October 28. Legistar records that on October 27 the Special Finance & Management Committee voted 4-0 (Ramachandran, Wang, Brown, Unger) to approve the staff recommendation on file 27-0135 and forward it to the full Council, to be heard December 1, 2026, matching the staff schedule for a first reading. The ordinance would authorize borrowing Oakland's remaining voter-approved general obligation bond authority: $463.8M under Measure U, $32.5M under Measure KK and $35.8M under Measure DD. The staff report plans a first series of up to $300M, including an estimated $50M of Measure U money for affordable housing, and targets closing the week of March 15, 2027. An ordinance needs two Council readings; staff targets the second on December 15. No bond sale, project award or expenditure is established. See the October 22 brief for how this relates to the $50M allocation adopted October 20 (27-0112).",
   },
   {
     id: "NA-2026-10-28-CA-PRELIMINARY-PIT",
