@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-11-26T08:55:00-08:00",
+  "generated_through": "2026-11-29T08:24:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -358,11 +358,12 @@
       },
       {
         "status": "DOCUMENTED CLAIM",
-        "last_verified": "2026-11-23",
+        "last_verified": "2026-11-27",
         "source_urls": [
-          "https://www.ecs-sf.org/interfaith-winter-shelter"
+          "https://www.ecs-sf.org/interfaith-winter-shelter",
+          "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf"
         ],
-        "evidence_tier": 2,
+        "evidence_tier": 1,
         "id": "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE",
         "headline": "San Francisco provider schedules Interfaith Winter Shelter season",
         "date": "2026-11-23",
@@ -371,12 +372,13 @@
           "San Francisco"
         ],
         "prior_state": "No 2026–2027 Interfaith season schedule was indexed in the reviewed October/November ledger or news archive.",
-        "what_changed": "ECS lists a November 23, 2026–March 28, 2027 season and names Canon Kip Senior Center as one location.",
+        "what_changed": "ECS lists a November 23, 2026–March 28, 2027 season and names Canon Kip Senior Center as one location. Evidence update November 27: HSH's November 5 report corroborates the schedule and supplies planned access details; this is an earlier document newly inspected, not a new agency action.",
         "operative_stage": "PROVIDER_SCHEDULE_ANNOUNCED_OPENING_NOT_CONFIRMED",
         "why_it_matters": "Analysis: a seasonal shelter schedule can inform access reporting, but is not proof of available beds or replacement capacity for other sites.",
         "unresolved": [
-          "Actual opening, capacity, admission arrangements and nightly locations",
-          "Provider's linked information sheet is dated 2023; do not use it for current access instructions"
+          "Actual opening, nightly availability and capacity",
+          "Whether the November 5 planned arrangements have changed",
+          "Provider's linked 2023 sheet remains unsuitable for current access instructions"
         ],
         "relationships": [
           {
@@ -387,7 +389,9 @@
             "type": "corroborates",
             "target": "CLM-SF-2026-11-23-INTERFAITH-SCHEDULE"
           }
-        ]
+        ],
+        "verification_scope": "Primary planning document verified; actual operations and current availability unconfirmed.",
+        "source_locator": "HSH Director's Report, Homelessness Oversight Commission, November 5, 2026, page 4."
       },
       {
         "status": "VERIFIED",
@@ -885,6 +889,49 @@
             "target": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS"
           }
         ]
+      },
+      {
+        "id": "LIT-US-DMASS-2026-15223-HUD-LOCAL-GOVERNMENTS",
+        "title": "City and County of San Francisco et al. v. HUD",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-11-28",
+        "source_urls": [
+          "https://media.api.sf.gov/documents/Mixed_Status_Complaint_FILED.pdf"
+        ],
+        "source_locator": "Document 1, filed November 23, 2026; pp. 1, 83–84.",
+        "court": "U.S. District Court, District of Massachusetts",
+        "case_number": "1:26-cv-15223",
+        "filed": "2026-11-23",
+        "geography": [
+          "San Francisco",
+          "Santa Clara County",
+          "California",
+          "United States"
+        ],
+        "prior_state": "Separate local-government lawsuit remained an unverified lead in the November 27 review.",
+        "what_changed": "Stamped complaint inspected November 28. San Francisco, Santa Clara County and the San Francisco Housing Authority are named plaintiffs.",
+        "legal_status": "COMPLAINT_FILED",
+        "holding": null,
+        "requested_relief": "Declaratory relief, vacatur, postponement of the rule's effective date and injunctions against implementation and retaliation.",
+        "implementation_status": "No subsequent order reviewed. Requested relief is not granted relief.",
+        "verification_scope": "Filing, named parties and requested relief only; allegations are not judicial findings.",
+        "unresolved": [
+          "Subsequent docket activity and orders",
+          "Current enforceability",
+          "Observed local implementation and housing effects"
+        ],
+        "why_it_matters": "Analysis: local governments and housing agencies are litigating a rule already tracked by Bay Evidence; effects require separate evidence.",
+        "relationships": [
+          {
+            "type": "litigates",
+            "target": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS"
+          }
+        ]
       }
     ],
     "research_literature": [],
@@ -1021,11 +1068,12 @@
       },
       {
         "status": "DOCUMENTED CLAIM",
-        "last_verified": "2026-11-23",
+        "last_verified": "2026-11-27",
         "source_urls": [
-          "https://www.ecs-sf.org/interfaith-winter-shelter"
+          "https://www.ecs-sf.org/interfaith-winter-shelter",
+          "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf"
         ],
-        "evidence_tier": 2,
+        "evidence_tier": 1,
         "id": "PROG-SF-2026-2027-INTERFAITH-WINTER-SHELTER",
         "name": "San Francisco Interfaith Winter Shelter — 2026–2027 season",
         "geography": [
@@ -1038,7 +1086,20 @@
             "type": "associated_with",
             "target": "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE"
           }
-        ]
+        ],
+        "verification_scope": "Primary planning document verified; actual operations and current availability unconfirmed.",
+        "source_locator": "HSH Director's Report, Homelessness Oversight Commission, November 5, 2026, page 4.",
+        "planned_access": {
+          "eligibility": "Adults 18+ of all genders",
+          "referral": "Self-referrals accepted",
+          "opens": "18:00",
+          "dinner": "19:00",
+          "closes": "07:00",
+          "timezone": "America/Los_Angeles",
+          "initial_site": "Canon Kip Senior Center",
+          "initial_site_period": "2026-11-23/2026-12-13",
+          "basis": "November 5 plan, not a live bed-availability listing"
+        }
       }
     ],
     "claims_verification": [
@@ -1291,27 +1352,32 @@
       },
       {
         "status": "DOCUMENTED CLAIM",
-        "last_verified": "2026-11-23",
+        "last_verified": "2026-11-27",
         "source_urls": [
-          "https://www.ecs-sf.org/interfaith-winter-shelter"
+          "https://www.ecs-sf.org/interfaith-winter-shelter",
+          "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf"
         ],
-        "evidence_tier": 2,
+        "evidence_tier": 1,
         "id": "CLM-SF-2026-11-23-INTERFAITH-SCHEDULE",
         "claim": "ECS announces the seasonal schedule recorded in the linked development.",
         "claimed_by": "Episcopal Community Services of San Francisco",
         "claim_type": "Provider-announced service schedule",
         "evidence_for": [
-          "Provider webpage, Interfaith Winter Shelter section."
+          "Provider webpage, Interfaith Winter Shelter section.",
+          "HSH November 5 Director's Report, page 4, corroborates the announced schedule."
         ],
         "evidence_against_or_limits": [
-          "Undated announcement; no independent opening confirmation."
+          "Undated announcement; no independent opening confirmation.",
+          "Planned service access is documented; present-day operation is not independently established."
         ],
         "relationships": [
           {
             "type": "corroborates",
             "target": "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE"
           }
-        ]
+        ],
+        "verification_scope": "Primary planning document verified; actual operations and current availability unconfirmed.",
+        "source_locator": "HSH Director's Report, Homelessness Oversight Commission, November 5, 2026, page 4."
       },
       {
         "id": "CLM-US-HUD-2026-11-12-FINAL-RULE-PUBLICATION",
@@ -2790,6 +2856,180 @@
           "item": "Monthly digest, directory, media and coverage boundaries",
           "label": "BOUNDED RUN",
           "decision": "Extend November evidence intake only. No new digest export, journalist entry, image or chart. No new statewide certification, shelter activation, weather forecast, causal research result or housing-authority lawsuit conclusion published. Full mobile and contrast audit not repeated.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-27",
+      "window": "2026-11-26T08:55:00-08:00/2026-11-27T08:36:00-08:00",
+      "ledger": "newsroom run 2026-11-27",
+      "dispositions": [
+        {
+          "item": "Interfaith Winter Shelter provenance",
+          "label": "DOCUMENTED CLAIM / PRIMARY PLAN",
+          "decision": "Update three existing records and the existing archive entry with the November 5 HSH report, page 4. Retain scheduled-date basis; distinguish planned access from confirmed operation. No duplicate article.",
+          "source_urls": [
+            "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf"
+          ]
+        },
+        {
+          "item": "Reported winter-shelter opening",
+          "label": "HOLD / UNVERIFIED OPERATIONS",
+          "decision": "November 24 journalism appeared in search, but full article retrieval returned 403; city service page returned robot verification. Do not promote snippets or social posts to verified operations.",
+          "source_urls": [
+            "https://localnewsmatters.org/2026/11/24/san-francisco-winter-shelters-2026/",
+            "https://www.sf.gov/interfaith-winter-shelter"
+          ]
+        },
+        {
+          "item": "HUD eligible-status litigation",
+          "label": "NO NEW VERIFIED ORDER",
+          "decision": "Newly indexed coverage repeats the November 23 filing already recorded. No subsequent judicial order verified in this review. Separate housing-authority case remains a lead pending primary court review.",
+          "source_urls": [
+            "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-federal-efforts-strip-housing",
+            "https://immigration-analytics.com/2026/11/24/hud-mixed-status-rule-housing-authorities-lawsuit/"
+          ]
+        },
+        {
+          "item": "Oakland and Alameda service resources",
+          "label": "CONTINUITY / NO NEW EVENT",
+          "decision": "County shelter and provider listings remain service references, not evidence of a newly opened site or real-time vacancies. No change to the flyer or conditional emergency-site language.",
+          "source_urls": [
+            "https://socialservices.alamedacountyca.gov/our-services/Shelter-and-Housing/Other-Support/emergency-shelters",
+            "https://www.svdp-alameda.org/program-detail.html"
+          ]
+        },
+        {
+          "item": "Domain configuration",
+          "label": "EDITOR REVIEW REQUIRED",
+          "decision": "Vercel still reports bayevidence.com misconfigured, with A record 185.158.133.1. No DNS/auth/payment changes.",
+          "source_urls": [
+            "https://bayevidence.com"
+          ]
+        },
+        {
+          "item": "Monthly package and maintenance scope",
+          "label": "BOUNDED UPDATE",
+          "decision": "November intake gains primary-source continuity. No digest export, new chart, journalist entry, image, layout change or technical fix. Existing quality gates retained. Full mobile/contrast audit not repeated.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-28",
+      "window": "2026-11-27T08:36:00-08:00/2026-11-28T08:47:00-08:00",
+      "ledger": "newsroom run 2026-11-28",
+      "dispositions": [
+        {
+          "item": "HUD local-government lawsuit",
+          "label": "VERIFIED FILING / DIGEST INTAKE",
+          "decision": "Resolve the previously held lead with the primary complaint; add one linked litigation record. This is an evidence improvement concerning a November 23 event, not a new November 28 filing or court ruling.",
+          "responds_to": [
+            "LIT-US-DMASS-2026-15223-HUD-LOCAL-GOVERNMENTS"
+          ],
+          "source_urls": [
+            "https://media.api.sf.gov/documents/Mixed_Status_Complaint_FILED.pdf"
+          ]
+        },
+        {
+          "item": "Oakland emergency shelter planning",
+          "label": "CONTINUITY / NO VERIFIED ACTIVATION",
+          "decision": "November 17 city release still describes conditional emergency use of Ira Jinkins and Willie Keyes. No newly verified activation or vacancies; retain conditional language.",
+          "source_urls": [
+            "https://www.oaklandca.gov/News-Releases/Mayor-Babara-Lee/City-of-Oakland-Mobilizes-Across%C2%A0Departments-to-Prepare-for-Severe-Winter-Weather-and-King-Tides"
+          ]
+        },
+        {
+          "item": "Alameda County services and PIT results",
+          "label": "NO NEW EVENT",
+          "decision": "Search surfaced existing county resource pages and October reporting, not a newly established service opening or data revision. Do not confuse index freshness with event date.",
+          "source_urls": [
+            "https://www.alamedacountyca.gov/government/news/",
+            "https://health.alamedacountyca.gov/housing-resource-center-directory/"
+          ]
+        },
+        {
+          "item": "Interfaith winter shelter",
+          "label": "NO VERIFIED STATUS CHANGE",
+          "decision": "Retain November 27 primary-plan update; journalism published before the planned opening does not independently establish present-day operations or vacancies.",
+          "source_urls": [
+            "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf",
+            "https://www.kalw.org/bay-area-news/2026-11-23/san-franciscos-winter-shelter-opens-as-more-rain-expected"
+          ]
+        },
+        {
+          "item": "Release gates",
+          "label": "EDITOR REVIEW REQUIRED",
+          "decision": "At run opening, all five workflows on PR 279 head af1381f6fcf338db7f399ecd9e39b478d92b82c3 remained failed. Quality job 140628081533 returned steps:null and logs_url:null. Cause unconfirmed; no bypass or workflow weakening.",
+          "source_urls": [
+            "https://github.com/MysticQuestion/bay-evidence-hub/pull/279"
+          ]
+        },
+        {
+          "item": "Canonical domain",
+          "label": "EDITOR REVIEW REQUIRED",
+          "decision": "Fresh Vercel configuration still reports bayevidence.com misconfigured with A record 185.158.133.1. Latest production deployment remains READY at commit 069092536c6b004cb5101bf0fa9a67ababa3a467. These are distinct findings; no DNS/auth/payment changes.",
+          "source_urls": [
+            "https://bayevidence.com"
+          ]
+        },
+        {
+          "item": "Monthly package and maintenance scope",
+          "label": "BOUNDED UPDATE",
+          "decision": "One litigation record added to pending November intake. No new article, digest export, chart, journalist entry, photograph, visual change or technical fix. Preserve earlier review logs. No claim of a comprehensive new research, mobile or accessibility audit.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-11-29",
+      "window": "2026-11-28T08:47:00-08:00/2026-11-29T08:24:00-08:00",
+      "ledger": "newsroom run 2026-11-29",
+      "dispositions": [
+        {
+          "item": "CalMatters homelessness profiles",
+          "label": "NOTABLE JOURNALISM / DIGEST INTAKE",
+          "decision": "Refresh existing Marisa Kendall directory entry with original November 23 article and newly verified professional profile. KQED's November 28 and Los Angeles Times' November 29 dates are republication dates, not newly observed housing outcomes. Interview-based journalism, not a representative sample or causal program evaluation. Do not repeat its statewide count as a current verified metric.",
+          "source_urls": [
+            "https://calmatters.org/housing/homelessness/2026/11/how-5-californians-left-homelessness/",
+            "https://calmatters.org/author/marisa-kendall/",
+            "https://www.kqed.org/news/12111740/what-it-took-for-5-californians-to-pull-themselves-out-of-homelessness"
+          ],
+          "original_publication_date": "2026-11-23",
+          "indexed_date": "2026-11-29",
+          "evidence_tier": 3,
+          "why_it_matters": "Analysis: Oakland and Contra Costa accounts offer reporting leads about continuity of support; individual accounts cannot establish comparative effectiveness."
+        },
+        {
+          "item": "County winter-resource freshness",
+          "label": "SOURCE CAUTION / NO SERVICE UPDATE",
+          "decision": "County winter-emergency page displays Updated 12/10/2025. Do not use that timestamp or a prior-season resource list to establish current 2026–2027 schedules, capacity or vacancies. A fresh crawl is not a new release; retain call-before-travel advice.",
+          "source_urls": [
+            "https://health.alamedacountyca.gov/winter-emergency-resources/"
+          ]
+        },
+        {
+          "item": "HUD litigation continuity",
+          "label": "NO NEW VERIFIED ORDER",
+          "decision": "Search again surfaced previously reviewed litigation coverage. No subsequent judicial order verified in this bounded review. Keep filing and requested relief distinct from enforceability.",
+          "source_urls": [
+            "https://immigration-analytics.com/2026/11/24/hud-mixed-status-rule-housing-authorities-lawsuit/"
+          ]
+        },
+        {
+          "item": "Release and domain",
+          "label": "EDITOR REVIEW REQUIRED",
+          "decision": "PR 279 remains open; all five checks on 66f9f81061254cd2665f19ee632afb9601aee53a remain failed. Vercel production is still READY at 069092536c6b004cb5101bf0fa9a67ababa3a467; canonical-domain config still misconfigured. No bypass, DNS, auth or payment changes.",
+          "source_urls": [
+            "https://github.com/MysticQuestion/bay-evidence-hub/pull/279",
+            "https://bayevidence.com"
+          ]
+        },
+        {
+          "item": "Month-end readiness and scope",
+          "label": "DRAFT INTAKE / NOT FINALIZED",
+          "decision": "November remains in progress. Preserve November 27–28 pending source updates and add notable-journalism intake today. No new article, chart, export, photo, substantive correction or archive deletion. Final digest still needs complete category review, bibliography reconciliation and release checks. No fresh full mobile, contrast or sitewide asset audit.",
           "source_urls": []
         }
       ]

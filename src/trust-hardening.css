@@ -683,3 +683,57 @@ html body #lovable-badge{display:none!important;visibility:hidden!important;poin
   .home-publish-counts > div:nth-child(3) { padding-left: 0; }
   .home-method-details ol { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* December 1: compact resource notice and neutral homepage reading surface. */
+body:has(.home-page) {
+  background-image: none;
+}
+:root[data-theme="dark"]:has(.home-page) {
+  --bg: #17191b;
+  --panel: #202326;
+  --panel-2: #292d31;
+  --fg: #f5f6f7;
+  --fg-2: #d7dadd;
+  --fg-3: #b7bdc3;
+  --line: #444a50;
+  --line-2: #747d86;
+}
+.home-page section.home-resource-feature {
+  grid-template-columns: minmax(0, 8rem) minmax(0, 1fr);
+  gap: 1.25rem;
+  padding: 1rem;
+  background: var(--panel);
+  border-color: var(--line);
+  color: var(--fg);
+}
+.home-resource-feature__copy h2 {
+  max-width: none;
+  margin-top: .35rem;
+  color: var(--fg);
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  line-height: 1.25;
+}
+.home-resource-feature__copy > p:not(.home-resource-feature__eyebrow),
+.home-resource-feature__copy .home-resource-feature__note {
+  color: var(--fg-2);
+  margin-top: .5rem;
+}
+.home-resource-feature__eyebrow,
+.home-resource-feature__copy a:not(.home-resource-feature__download-button) {
+  color: var(--fg);
+}
+.home-resource-feature__copy { font-size: .95rem; }
+.home-resource-feature__download-button { margin-top: .75rem; }
+.home-page h3 a { font-family: var(--display); }
+.home-accountability { margin-top: 1.5rem; }
+.home-accountability > .home-section-heading { padding-top: 1rem; }
+@media (max-width: 720px) {
+  .home-page section.home-resource-feature {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .75rem;
+  }
+  .home-resource-feature__media { max-width: 6rem; margin-inline: 0; }
+  .home-resource-feature__download-label { font-size: .7rem; padding: .35rem; }
+  .home-intro h1 { font-size: 1.8rem; }
+  .home-headlines h3 { font-size: 1.25rem; }
+}

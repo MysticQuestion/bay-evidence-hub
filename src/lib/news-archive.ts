@@ -32,15 +32,16 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     id: "NA-2026-11-23-SF-INTERFAITH-WINTER-SCHEDULE",
     dateLabel: "Scheduled start",
     publishedAt: "2026-11-23",
-    title: "San Francisco provider schedules Interfaith Winter Shelter season",
-    publisher: "Episcopal Community Services of San Francisco",
+    updatedAt: "2026-11-27",
+    title: "San Francisco Interfaith Winter Shelter: documented seasonal plan",
+    publisher: "San Francisco HSH · Episcopal Community Services",
     geography: "San Francisco",
     county: "San Francisco",
     topic: "Seasonal shelter · Service access",
     articleType: "documentary",
-    sourceUrl: "https://www.ecs-sf.org/interfaith-winter-shelter",
+    sourceUrl: "https://media.api.sf.gov/documents/Agenda_Item_8_Directors_Report_KNM6xYX.pdf",
     intakeSource: "Manual editorial review",
-    editorNote: "DOCUMENTED CLAIM · Tier 2 provider announcement · Reviewed November 23, 2026. ECS lists a November 23, 2026–March 28, 2027 season. This entry uses the scheduled start date, not a verified source publication date. Actual opening, capacity and admission arrangements remain unconfirmed. The provider's linked information sheet is dated 2023 and should not be used for current access instructions."
+    editorNote: "Update November 27: HSH\'s November 5 Director\'s Report, page 4, corroborates the planned season and documents adult eligibility, self-referrals and scheduled access. This primary planning source strengthens the record; it does not confirm present-day operation or vacancies. Verify current arrangements before traveling. Earlier review retained below: DOCUMENTED CLAIM · Tier 2 provider announcement · Reviewed November 23, 2026. ECS lists a November 23, 2026–March 28, 2027 season. This entry uses the scheduled start date, not a verified source publication date. Actual opening, capacity and admission arrangements remain unconfirmed. The provider's linked information sheet is dated 2023 and should not be used for current access instructions."
   },
   {
     id: "NA-2026-11-20-SF-PLANNED-SHELTER-CLOSURES",

@@ -331,8 +331,13 @@ const JOURNALISTS = [
     geographies: ["California", "Bay Area"],
     topics: ["Homelessness policy", "Federal funding", "Point-in-Time counts"],
     profile: "https://calmatters.org/author/marisa-kendall/",
-    lastVerified: "September 13, 2026",
+    lastVerified: "November 29, 2026",
     articles: [
+      {
+        title: "CalMatters profiles Californians who left homelessness",
+        date: "2026-11-23",
+        url: "https://calmatters.org/housing/homelessness/2026/11/how-5-californians-left-homelessness/",
+      },
       {
         title: "California's homeless population is shifting. Here is what the latest counts show",
         date: "2026-08-21",
