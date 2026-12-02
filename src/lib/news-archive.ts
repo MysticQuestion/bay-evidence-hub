@@ -747,16 +747,17 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-09-18-062",
     publishedAt: "2026-09-18",
-    title: "FY 2026 Continuum of Care Competition and Youth Homelessness Demonstration Program Grants NOFO — reopened",
+    updatedAt: "2026-12-02",
+    title: "HUD appeals ruling on 2026 homelessness grants",
     publisher: "U.S. Department of Housing and Urban Development",
     geography: "United States · Bay Area Continuums of Care",
     county: "Regional",
     topic: "Continuum of Care · Federal funding · Application deadline · Litigation implementation",
-    articleType: "analysis",
-    sourceUrl: "https://simpler.grants.gov/opportunity/18c6dc79-e5dd-42e9-aca5-b35c5d26eded",
+    articleType: "documentary",
+    sourceUrl: "https://content.govdelivery.com/attachments/USHUDOPA/2026/12/01/file_attachments/3877057/NAEH%20v.%20HUD%20%26%20Wash.%20v.%20HUD%20%28CA1%29%20-%20HUD%20Emergency%20Stay%20Motion%20%28FILED%2026-2354%29.pdf",
     intakeSource: "Manual editorial review",
     editorNote:
-      "Primary federal grant listing, version 5, last updated September 18. Applications close September 30 at 8 p.m. Eastern. The listed $4.04 billion program total and 7,000 expected awards are competition parameters—not awards, obligations, expenditures, final litigation outcomes, or evidence of housing effects.",
+      "Update December 2: VERIFIED filing · Tier 1 · HUD filed a December 1 emergency stay motion in First Circuit appeals 26-2354 and 26-2355. Its motion reports a November 30 administrative stay of the December 1 Tier 1 deadline; that later district-court order has not been independently inspected. A request is not a granted stay. No Bay Area award or payment is established. Original September review retained for chronology, not current application guidance: Primary federal grant listing, version 5, last updated September 18. Applications close September 30 at 8 p.m. Eastern. The listed $4.04 billion program total and 7,000 expected awards are competition parameters—not awards, obligations, expenditures, final litigation outcomes, or evidence of housing effects.",
   },
   {
     id: "NA-2026-09-23-061",
