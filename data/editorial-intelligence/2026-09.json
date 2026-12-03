@@ -2873,10 +2873,11 @@
         "implementation_status": "Staff recommends an October 6 council authorization for seasonal operations from December 1, 2026 through April 30, 2027. No executed FY 2026–27 agreement or opening is established by the reviewed record.",
         "outcome_boundary": "The proposed capacity is a maximum nightly operating parameter, not 25 additional permanent beds, 25 unique people served, 25 housing placements or evidence of housing retention.",
         "status": "VERIFIED",
-        "last_verified": "2026-09-29",
+        "last_verified": "2026-12-01",
         "source_urls": [
           "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search=",
-          "https://www.christchurchalameda.org/warming-shelter"
+          "https://www.christchurchalameda.org/warming-shelter",
+          "https://socialservices.alamedacountyca.gov/acssa-assets/PDF/Alameda_County_Winter_Shelters_Resource_List_FY_2026-27.pdf"
         ],
         "relationships": [
           {
@@ -2899,7 +2900,8 @@
             "type": "associated_with",
             "target": "ORG-ECS"
           }
-        ]
+        ],
+        "dec_2026_check": "Alameda County SSA Winter Shelters Resource List FY 2026-27 (PDF created Nov. 19) lists the shelter nightly 6 p.m.-7 a.m., Dec. 1, 2026-Apr. 30, 2027, 25 individuals per night, rotating among Christ Episcopal, Trinity Lutheran and Twin Towers United Methodist; no site listed Feb. 25-Mar. 2. Council authorization reported 5-0 on Oct. 6 by The Alameda Pulse (DOCUMENTED CLAIM); Legistar shows the Oct. 6 minutes unapproved. Actual opening and utilization not verified. See DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING."
       },
       {
         "id": "PROG-CA-HCD-HOUSING-NAVIGATION-MAINTENANCE",
