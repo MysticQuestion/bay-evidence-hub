@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-01T08:14:00-08:00",
+  "generated_through": "2026-12-02T08:19:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -31,18 +31,53 @@
   ],
   "publication_note": "December intake. Earlier events retain original dates; verification is not enactment or implementation.",
   "records": {
-    "developments": [],
+    "developments": [
+      {
+        "id": "DEV-OAK-2026-12-01-GO-BOND-INTRODUCTION",
+        "title": "Oakland bond ordinance listed as introduced in Council",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-02",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869&ID=8280979",
+          "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
+        ],
+        "source_locator": "File 27-0135 status and agenda fields; December 1 meeting item 5.1.",
+        "date": "2026-12-01",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "prior_state": "October coverage documented committee referral to Council.",
+        "what_changed": "Docket now lists Introduced In Council and a December 15 agenda date; final-action field remains blank.",
+        "legal_status": "INTRODUCED_NOT_FINAL_ADOPTION",
+        "implementation_status": "No bond sale, award or expenditure established.",
+        "why_it_matters": "Analysis: an additional procedural stage is documented, but housing financing still depends on later actions.",
+        "unresolved": [
+          "Vote and final ordinance",
+          "December 15 action",
+          "Financing documents, sale and expenditures"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DEV-OAK-2026-10-27-GO-BOND-REMAINING-AUTHORIZATION-ORDINANCE"
+          }
+        ]
+      }
+    ],
     "laws_policies_initiatives": [
       {
         "id": "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL",
         "title": "Proposed renewal of Oakland's homelessness emergency declaration",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-01",
+        "last_verified": "2026-12-02",
         "source_urls": [
-          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5AD79ED3-BFFD-4EBD-BDF4-13B52ACE123D&ID=8324793&Options=&Search="
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5AD79ED3-BFFD-4EBD-BDF4-13B52ACE123D&ID=8324793&Options=&Search=",
+          "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
         ],
-        "source_locator": "Legislation Details, file 27-0251, version 1; status and History (0).",
+        "source_locator": "File 27-0251: displayed status Passed and final action December 1; meeting item 6.4.",
         "date": "2026-11-18",
         "indexed_date": "2026-12-01",
         "geography": [
@@ -50,22 +85,137 @@
           "Alameda County"
         ],
         "authority": "Oakland City Council",
-        "prior_state": "This proposal was not indexed in the reviewed November policy collection.",
-        "what_changed": "The newly inspected docket contains a proposed renewal, created November 18. The displayed status is To be Scheduled; no final action is listed.",
-        "legal_status": "PROPOSED_NOT_ADOPTED",
+        "prior_state": "December 1 review recorded To be Scheduled with no final action.",
+        "what_changed": "Fresh December 2 retrieval lists Passed, final action December 1, and one history entry. The meeting page still labels minutes draft and omits action results.",
+        "legal_status": "PASSED_PER_DOCKET",
         "implementation_status": "No implementation change established.",
-        "verification_scope": "Existence and displayed procedural stage of this docket item only. Not a determination of the status of earlier emergency declarations.",
+        "verification_scope": "Displayed docket status verified. Resolution attachment could not be retrieved; vote, operative text and implementation remain unverified.",
         "why_it_matters": "Analysis: tracking the proposal enables comparison with any later adoption and implementation record.",
         "unresolved": [
-          "Scheduled hearing and any subsequent vote",
-          "Operative text, duration and relationship to prior resolutions"
+          "Signed resolution, duration and relationship to prior declarations",
+          "Vote and finalized minutes",
+          "Implementation"
+        ],
+        "relationships": [],
+        "update_history": [
+          {
+            "date": "2026-12-01",
+            "status": "PROPOSED_NOT_ADOPTED",
+            "note": "Status observed in the earlier docket review; superseded by the December 2 retrieval."
+          }
+        ]
+      },
+      {
+        "id": "POL-OAK-2026-27-0271-WINTER-EMERGENCY-RATIFICATION",
+        "title": "Oakland winter-storm emergency ratification listed as passed",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-02",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ACC8D9C1-6C2F-4412-8081-511489DB8296&ID=8325745&Options=&Search=",
+          "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
+        ],
+        "source_locator": "File 27-0271 status and final-action fields; December 1 meeting item 6.30.",
+        "date": "2026-12-01",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "prior_state": "Existing site guidance described conditional winter shelter use; this Council item had not been indexed.",
+        "what_changed": "Docket lists the ratification resolution as Passed with December 1 final action. Its title requests state resources and pursuit of a federal declaration.",
+        "legal_status": "PASSED_PER_DOCKET",
+        "implementation_status": "No shelter activation, state or federal grant, or expenditure established.",
+        "verification_scope": "Displayed status and subject only. Memo, proclamation and resolution attachments could not be retrieved.",
+        "why_it_matters": "Analysis: track local emergency authority separately from operational services and funding.",
+        "unresolved": [
+          "Signed texts and vote",
+          "Any subsequent state or federal action",
+          "Actual shelter activation and resource deployment"
         ],
         "relationships": []
       }
     ],
     "funding_contracts": [],
-    "litigation_judicial": [],
-    "research_literature": [],
+    "litigation_judicial": [
+      {
+        "id": "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION",
+        "title": "HUD requests a stay in CoC funding appeals",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-02",
+        "source_urls": [
+          "https://content.govdelivery.com/attachments/USHUDOPA/2026/12/01/file_attachments/3877057/NAEH%20v.%20HUD%20%26%20Wash.%20v.%20HUD%20%28CA1%29%20-%20HUD%20Emergency%20Stay%20Motion%20%28FILED%2026-2354%29.pdf",
+          "https://www.hud.gov/news/hud-no-26-099"
+        ],
+        "source_locator": "Filed December 1; cover and printed pp. 6–8 (PDF pp. 10–12).",
+        "court": "U.S. Court of Appeals for the First Circuit",
+        "case_numbers": [
+          "26-2354",
+          "26-2355"
+        ],
+        "date": "2026-12-01",
+        "geography": [
+          "United States",
+          "California",
+          "Bay Area"
+        ],
+        "prior_state": "November 20 district-court order.",
+        "what_changed": "HUD filed an emergency stay motion on appeal.",
+        "legal_status": "STAY_REQUESTED_NOT_GRANTED_IN_REVIEWED_DOCUMENT",
+        "documented_claim": "HUD's motion says the district court administratively stayed the December 1 Tier 1 deadline on November 30.",
+        "verification_scope": "Filing verified; reported deadline stay attributed to HUD pending inspection of that order.",
+        "implementation_status": "No award or payment verified.",
+        "unresolved": [
+          "Later orders and current deadlines",
+          "Bay Area awards and disbursements"
+        ],
+        "why_it_matters": "Analysis: unresolved funding procedures warrant provider-level follow-up.",
+        "relationships": [
+          {
+            "type": "responds_to",
+            "target": "LIT-US-DRI-2026-00436-00439-COC"
+          }
+        ]
+      }
+    ],
+    "research_literature": [
+      {
+        "id": "RES-CASPEH-ALCOHOL-TREATMENT-ACCESS-INTAKE",
+        "title": "Alcohol use and treatment access among adults experiencing homelessness",
+        "status": "PARTIALLY VERIFIED",
+        "evidence_tier": 2,
+        "last_verified": "2026-12-02",
+        "source_urls": [
+          "https://homelessness.ucsf.edu/resources/our-research/alcohol-use-and-treatment-access-among-adults-experiencing-homelessness",
+          "https://www.sciencedirect.com/science/article/pii/S0306460326003163"
+        ],
+        "geography": [
+          "California"
+        ],
+        "study_design": "Cross-sectional analysis, as described by UCSF",
+        "source_locator": "UCSF BHHI institutional research summary; linked publisher article inaccessible in this review.",
+        "sample": null,
+        "study_period": null,
+        "publication_date": null,
+        "funding_conflicts": "Not yet verified",
+        "measures": [
+          "Alcohol consumption",
+          "AUDIT-C screening",
+          "Treatment receipt and unmet need"
+        ],
+        "findings": "Numerical results withheld pending full-paper and denominator verification.",
+        "limitations": [
+          "Institutional summary only",
+          "Cross-sectional associations do not establish causation",
+          "Authors, analytic sample, dates, weights, missingness, funding and conflicts require full-paper review"
+        ],
+        "prior_state": "No entry in reviewed November research collection.",
+        "what_changed": "Identified a relevant research lead; not a verified November publication.",
+        "why_it_matters": "Analysis: potentially relevant to California treatment-access reporting; insufficient basis for a finalized literature review.",
+        "publication_state": "held",
+        "relationships": []
+      }
+    ],
     "data_releases_metrics": [],
     "programs_interventions": [],
     "claims_verification": [],
@@ -115,6 +265,71 @@
           "source_urls": [
             "https://bayevidence.com/",
             "https://bay-evidence-qs63fxg7w-mysticquestions-projects.vercel.app/"
+          ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-02",
+      "ledger": "newsroom run 2026-12-02",
+      "dispositions": [
+        {
+          "item": "CoC funding continuity",
+          "label": "VERIFIED FILING / ATTRIBUTED PROCEDURAL CLAIM",
+          "decision": "Update existing September archive item, preserve original date and note. Add linked November order and December appellate-motion records. No assertion that a broader stay was granted or funds paid.",
+          "source_urls": [
+            "https://content.govdelivery.com/attachments/USHUDOPA/2026/12/01/file_attachments/3877057/NAEH%20v.%20HUD%20%26%20Wash.%20v.%20HUD%20%28CA1%29%20-%20HUD%20Emergency%20Stay%20Motion%20%28FILED%2026-2354%29.pdf",
+            "https://oag.ca.gov/system/files/attachments/press-docs/56-memorandum-and-order-re-plaintiffs-renewed-msj.pdf"
+          ]
+        },
+        {
+          "item": "Alameda November 24 agenda",
+          "label": "LEAD / ACTION NOT VERIFIED",
+          "decision": "Items 9–12 contain proposed housing-service and HMIS contracts. Agenda recommendations do not establish approval; hold pending minutes and executed agreements.",
+          "source_urls": [
+            "https://alamedacountyca.gov/board/bos_calendar/documents/GranicusAgenda_11_24_26.pdf"
+          ]
+        },
+        {
+          "item": "November research review",
+          "label": "PARTIAL / HOLD",
+          "decision": "Index CASPEH alcohol-treatment lead without numerical findings. Publisher access failed; date and complete methods remain unresolved. Search also returned older research and journalism; crawl recency is not publication recency. November digest not finalized.",
+          "source_urls": [
+            "https://homelessness.ucsf.edu/resources/our-research/alcohol-use-and-treatment-access-among-adults-experiencing-homelessness"
+          ]
+        },
+        {
+          "item": "Homepage release",
+          "label": "MERGED / VERCEL PRODUCTION VERIFIED",
+          "decision": "All five PR279 workflows passed; merged as 08d8738c2a05bd94c5a31447e5ea0e3399c978cd. Vercel production dpl_DajiUNbiEDLBVZGjB9cmvU3vBYSy READY. Browser verified neutral dark homepage, compact flyer first, five latest items, collapsed methodology, working light/dark toggle, no visible Lovable text, no missing image alt attributes and no desktop horizontal overflow. Full mobile viewport/contrast audit remains incomplete.",
+          "source_urls": [
+            "https://github.com/MysticQuestion/bay-evidence-hub/pull/279",
+            "https://bay-evidence-2qpix0o2u-mysticquestions-projects.vercel.app/"
+          ]
+        },
+        {
+          "item": "Canonical domain",
+          "label": "UNRESOLVED DELIVERY MISMATCH",
+          "decision": "Fresh browser inspection still shows old marketing homepage and October headlines at bayevidence.com. Vercel reports domain misconfigured with external A record. DNS, authentication and payments unchanged.",
+          "source_urls": [
+            "https://bayevidence.com/"
+          ]
+        },
+        {
+          "item": "Unchanged areas",
+          "label": "NO ACTION",
+          "decision": "No reporting removed or archived; no new photo, logo, journalist or downloadable artifact. No new storm activation established. Preserve existing digest until November reconciliation and export quality gates are complete.",
+          "source_urls": []
+        },
+        {
+          "item": "Oakland December 1 Council continuity",
+          "label": "VERIFIED DOCKET STATUS / IMPLEMENTATION UNVERIFIED",
+          "decision": "Update emergency-renewal record; add bond introduction and winter-emergency ratification. Earlier emergency docket status changed on fresh retrieval. Meeting results remain unavailable and attachments could not be retrieved; do not infer votes, bond sales, grants or shelter activation.",
+          "source_urls": [
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869&ID=8280979",
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5AD79ED3-BFFD-4EBD-BDF4-13B52ACE123D&ID=8324793&Options=&Search=",
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ACC8D9C1-6C2F-4412-8081-511489DB8296&ID=8325745&Options=&Search=",
+            "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
           ]
         }
       ]
