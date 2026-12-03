@@ -1,7 +1,158 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-02T11:58:44.555Z",
+  "updatedAt": "2026-12-03T16:04:20.419Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-f0fd0300f6a199f9",
+      "dedupeKey": "doi:10.1097/mop.0000000000001638",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Housing instability, insecurity, and homelessness: what is the current state of the art in clinical assessment?",
+      "authors": [
+        "Richard Sheward",
+        "Asa Karon"
+      ],
+      "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+      "doi": "10.1097/mop.0000000000001638",
+      "canonicalUrl": "https://doi.org/10.1097/mop.0000000000001638",
+      "publicationDate": "2026-11-30",
+      "retrievalDate": "2026-12-03T16:04:20.419Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c239ca5e072f4f05",
+      "dedupeKey": "doi:10.1001/jama.2026.23006",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Clinical Trials Among People Experiencing Incarceration and Housing Instability—Evidence, Equity, and Establishing What Works",
+      "authors": [
+        "Emily A. Wang",
+        "Alison J. Huang"
+      ],
+      "publisher": "American Medical Association (AMA)",
+      "doi": "10.1001/jama.2026.23006",
+      "canonicalUrl": "https://doi.org/10.1001/jama.2026.23006",
+      "publicationDate": "2026-12-02",
+      "retrievalDate": "2026-12-03T16:04:20.419Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-355e04e15ca592f6",
+      "dedupeKey": "doi:10.1080/10530789.2026.2773150",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Workforce stability in homeless services: assessing satisfaction and retention in Seattle",
+      "authors": [
+        "Hugo Aguas"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2773150",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2773150",
+      "publicationDate": "2026-12-02",
+      "retrievalDate": "2026-12-03T16:04:20.419Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-6db08db10b4943c2",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ20tVlJwYXd1SEExMlM5a0N4a0wxSDdnYk00NGNsZHNPMnVSQUdXMUxMaElDanN5RWczd24zcjN3bWhXbnROelJOZWFHNGY4VUJ0NXJFVExGbGRzdG1PTU9hUk40SUdNenNXZTVpbXNLV29RalpNM3l2LXF2M2VmbWFIWll0OHRaUmx4a0gwYmNtLUdvaDY5TVZ4T1lpbFJYOUxlVlBYMEhnTXh4Rm1tUkJBbW9IS29oQ2VCLTFCdWY?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Gavin Newsom Took On Homelessness. As He Exits, California’s Crisis Remains. - KFF Health News",
+      "authors": [],
+      "publisher": "KFF Health News",
+      "publisherUrl": "https://kffhealthnews.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ20tVlJwYXd1SEExMlM5a0N4a0wxSDdnYk00NGNsZHNPMnVSQUdXMUxMaElDanN5RWczd24zcjN3bWhXbnROelJOZWFHNGY4VUJ0NXJFVExGbGRzdG1PTU9hUk40SUdNenNXZTVpbXNLV29RalpNM3l2LXF2M2VmbWFIWll0OHRaUmx4a0gwYmNtLUdvaDY5TVZ4T1lpbFJYOUxlVlBYMEhnTXh4Rm1tUkJBbW9IS29oQ2VCLTFCdWY?oc=5",
+      "publicationDate": "2026-12-02T10:00:46.000Z",
+      "retrievalDate": "2026-12-03T16:04:20.419Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-26559b901ae06dfb",
       "dedupeKey": "doi:10.1016/j.lanhl.2026.100956",
