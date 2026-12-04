@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-02T08:19:00-08:00",
+  "generated_through": "2026-12-03T08:29:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -135,7 +135,46 @@
         "relationships": []
       }
     ],
-    "funding_contracts": [],
+    "funding_contracts": [
+      {
+        "id": "FUND-US-HUD-2026-12-01-FYI-ANNOUNCEMENT",
+        "title": "HUD announces Foster Youth to Independence awards",
+        "status": "DOCUMENTED CLAIM",
+        "evidence_tier": 2,
+        "last_verified": "2026-12-03",
+        "source_urls": [
+          "https://www.hud.gov/news/hud-no-26-100"
+        ],
+        "source_locator": "December 1 release, opening paragraph and recipient spreadsheet links.",
+        "date": "2026-12-01",
+        "indexed_date": "2026-12-03",
+        "geography": [
+          "United States"
+        ],
+        "authority": "U.S. Department of Housing and Urban Development",
+        "prior_state": "No matching FYI announcement in reviewed December intake or news archive.",
+        "what_changed": "HUD announced awards for young people leaving foster care who face homelessness risk.",
+        "reported_amount_usd": 19710965,
+        "monetary_stage": "AWARD_ANNOUNCED_BY_AGENCY",
+        "population_measure": {
+          "value": 1200,
+          "unit": "intended youth beneficiaries",
+          "geography": "27 states, per HUD",
+          "period": "December 1, 2026 announcement; service period not established",
+          "observed_outcome": false
+        },
+        "verification_scope": "Agency announcement only. Both linked recipient spreadsheets were inaccessible; award-level arithmetic and California or Bay Area recipients remain unverified.",
+        "implementation_status": "No disbursement, lease-up or people housed verified.",
+        "publication_state": "held",
+        "why_it_matters": "Analysis: potentially relevant to local foster-youth housing; recipient identification is needed before asserting a Bay Area funding change.",
+        "unresolved": [
+          "Recipient rows and award totals",
+          "California and Bay Area recipients",
+          "Grant periods, disbursement and utilization"
+        ],
+        "relationships": []
+      }
+    ],
     "litigation_judicial": [
       {
         "id": "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION",
@@ -331,6 +370,69 @@
             "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ACC8D9C1-6C2F-4412-8081-511489DB8296&ID=8325745&Options=&Search=",
             "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
           ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-03",
+      "ledger": "newsroom run 2026-12-03",
+      "dispositions": [
+        {
+          "item": "PR280 release",
+          "label": "MERGED / PRODUCTION VERIFIED",
+          "decision": "Five workflows passed for a6aca520262db53a1b11bb965ac889278a5eea33. Merge commit 37c2b64af733fd093ede07ea13cd770fcde30ed1; production dpl_5NZuuGv8GespMGZBn8RuqNMPAieq READY. Browser shows updated Oakland bond and HUD appeal headlines, flyer first, five news items and collapsed methodology.",
+          "source_urls": [
+            "https://github.com/MysticQuestion/bay-evidence-hub/pull/280",
+            "https://bay-evidence-m5o5wqv4o-mysticquestions-projects.vercel.app/"
+          ]
+        },
+        {
+          "item": "Site checks",
+          "label": "PARTIAL PASS / DELIVERY UNRESOLVED",
+          "decision": "Production desktop width 1363: no horizontal overflow, no missing img alt attributes, no visible Lovable text. Canonical domain still renders old October-focused homepage; Vercel reports external DNS misconfiguration. Lovable workspace lookup returned internal error. No DNS/auth/payment change. Mobile viewport, full contrast and runtime-log audit not completed.",
+          "source_urls": [
+            "https://bayevidence.com/"
+          ]
+        },
+        {
+          "item": "FYI awards",
+          "label": "DOCUMENTED CLAIM / HOLD",
+          "decision": "Add agency announcement to intake only; recipient spreadsheets inaccessible. Do not report intended beneficiaries as people housed or announced awards as money spent.",
+          "source_urls": [
+            "https://www.hud.gov/news/hud-no-26-100"
+          ]
+        },
+        {
+          "item": "HUD interagency housing MOU",
+          "label": "LEAD / HOLD",
+          "decision": "December 2 announcement listed on HUD news index; detail retrieval failed. No operative agreement or local implementation verified.",
+          "source_urls": [
+            "https://www.hud.gov/news",
+            "https://www.hud.gov/news/hud-no-26-101"
+          ]
+        },
+        {
+          "item": "CoC litigation",
+          "label": "CONTINUITY / NO DUPLICATE",
+          "decision": "December 2 NAHRO summary describes the previously indexed December 1 appeal. No new court order verified in this run; retain existing procedural caveats.",
+          "source_urls": [
+            "https://www.nahro.org/news/hud-appeals-final-court-ruling-related-to-fy26-coc-awards/"
+          ]
+        },
+        {
+          "item": "California storm displacement reporting",
+          "label": "JOURNALISM LEAD / HOLD",
+          "decision": "Identified December 1–3 Los Angeles Times reporting on storm exposure and displacement. No independent emergency-service or displacement totals verified; no emergency operating guidance republished.",
+          "source_urls": [
+            "https://www.latimes.com/california/story/2026-12-01/storms-bringing-danger-to-socals-homeless-population-im-just-battening-down-hatches",
+            "https://www.latimes.com/california/story/2026-12-02/the-hill-can-come-down-any-time-mudslides-debris-flows-roil-ventura-county-after-storm"
+          ]
+        },
+        {
+          "item": "Monthly publication and unchanged areas",
+          "label": "INCOMPLETE / NO ACTION",
+          "decision": "November digest not finalized: research review, bibliography reconciliation and approved watermarked export remain incomplete. No report deletion, photograph replacement, journalist-directory addition, new visual asset or downloadable document. Existing publication identity preserved.",
+          "source_urls": []
         }
       ]
     }
