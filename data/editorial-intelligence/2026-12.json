@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-03T08:29:00-08:00",
+  "generated_through": "2026-12-04T16:52:49Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -432,6 +432,69 @@
           "item": "Monthly publication and unchanged areas",
           "label": "INCOMPLETE / NO ACTION",
           "decision": "November digest not finalized: research review, bibliography reconciliation and approved watermarked export remain incomplete. No report deletion, photograph replacement, journalist-directory addition, new visual asset or downloadable document. Existing publication identity preserved.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-04",
+      "ledger": "newsroom run 2026-12-04",
+      "dispositions": [
+        {
+          "item": "PR281 release",
+          "label": "MERGED / VERCEL VERIFIED",
+          "decision": "Three applicable workflows passed for dab2023c56b459aa22d8edde20bac9f44736b64d. Merge commit db4e3ff9307f33a6a9ee24266a528a3930f53b3b deployed READY as dpl_8aCAaWc8hqSpQeRP2d8cwUrSyj9E. The FYI item remains held intake, not a new published article.",
+          "source_urls": [
+            "https://github.com/MysticQuestion/bay-evidence-hub/pull/281",
+            "https://bay-evidence-b113bgkkn-mysticquestions-projects.vercel.app/"
+          ]
+        },
+        {
+          "item": "Production and canonical-domain comparison",
+          "label": "PARTIAL PASS / DELIVERY UNRESOLVED",
+          "decision": "Fresh browser check: Vercel homepage shows charcoal presentation, top shelter flyer, five recent items and collapsed methods. At viewport width 1363 CSS pixels, document width 1348: no horizontal overflow; zero img elements missing alt; no Lovable text in visible body or meta content. Canonical bayevidence.com still shows the older October-focused homepage. Vercel reports domain misconfigured with external DNS. No DNS/auth/payment changes. Mobile viewport and comprehensive contrast not tested.",
+          "source_urls": [
+            "https://bay-evidence-b113bgkkn-mysticquestions-projects.vercel.app/",
+            "https://bayevidence.com/"
+          ]
+        },
+        {
+          "item": "November social-housing research and digest",
+          "label": "RESEARCH VERIFIED / DIGEST INCOMPLETE",
+          "decision": "Primary PDFs reviewed; added two qualitative research records and a held November digest registry with section-level assembly checklist. No causal outcome claim, final digest, public page or downloadable artifact.",
+          "source_urls": [
+            "https://www.hcd.ca.gov/sites/default/files/docs/policy-and-research/practitioner-engagement-insights.pdf",
+            "https://www.hcd.ca.gov/sites/default/files/docs/policy-and-research/resident-engagement-insights.pdf"
+          ]
+        },
+        {
+          "item": "One Alameda housing and human services plan",
+          "label": "STAFF RECOMMENDATION / ADOPTION UNVERIFIED",
+          "decision": "Official file 2026-6450 recommends adoption of a January 2027–December 2031 plan for December 1 consideration. Reviewed page does not establish Council adoption; no enacted-policy update published.",
+          "source_urls": [
+            "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&G=A0EEFE15-EEAF-45E1-AF17-DD3757E89FDA&GUID=83B7983E-893A-4321-A496-2FC40333F30D&ID=8326518&Options=&Search="
+          ]
+        },
+        {
+          "item": "Oakland outreach procurement",
+          "label": "SECONDARY LEAD / HOLD",
+          "decision": "Secondary notice points to outreach procurement; operative primary notice and deadline not verified. No deadline or contract award published.",
+          "source_urls": [
+            "https://www.noticeregistry.com/california/city/oakland?subcategory=bid-notice"
+          ]
+        },
+        {
+          "item": "UCSF alcohol-treatment research date",
+          "label": "RETRIEVAL CONFLICT / HOLD",
+          "decision": "Search result and opened resource-index page supplied inconsistent dated content. Do not infer publication date from crawl recency or promote the existing held record without full-paper review.",
+          "source_urls": [
+            "https://homelessness.ucsf.edu/resource-center?page=0"
+          ]
+        },
+        {
+          "item": "Tools and unchanged areas",
+          "label": "BLOCKED STEP / NO ACTION",
+          "decision": "Lovable workspace lookup again returned an internal error. Continued via GitHub/Vercel. No Canva design, document export, photo replacement, journalist-directory change, historical deletion, correction of an existing published claim or unrelated technical change. Existing branding regression check preserved.",
           "source_urls": []
         }
       ]

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-12-02T08:12:00-08:00",
+  "generated_through": "2026-12-04T16:52:49Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -970,7 +970,126 @@
         ]
       }
     ],
-    "research_literature": [],
+    "research_literature": [
+      {
+        "status": "VERIFIED",
+        "last_verified": "2026-12-04",
+        "publication_date": "2026-11-12",
+        "date_basis": "Terner release page dated November 12; reports dated November 2026.",
+        "verification_scope": "Report availability, publication date and reported methods verified; thematic findings remain authors' interpretations of participant accounts.",
+        "publication_state": "digest_intake",
+        "prior_state": "No research records in the November evidence package.",
+        "what_changed": "Added a November engagement report after primary-PDF review; not a December research release.",
+        "funding_conflicts": "HCD commissioned Terner's study; report-specific payment amounts and a comprehensive conflicts disclosure were not verified.",
+        "implementation_status": "Engagement findings released; no new housing program, appropriation, expenditure or outcome established.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DIGEST-2026-11"
+          }
+        ],
+        "id": "RES-CA-2026-11-SOCIAL-HOUSING-PRACTITIONERS",
+        "title": "Practitioner Perspectives on Social Housing",
+        "authors": [
+          "Shazia Manji",
+          "Helen Eldred",
+          "Sarah Karlinsky",
+          "Emma Lohmann Barker",
+          "Christina Economy",
+          "Smitha Buddhavarapu"
+        ],
+        "publisher": "UC Berkeley Terner Center",
+        "evidence_tier": 4,
+        "source_urls": [
+          "https://www.hcd.ca.gov/sites/default/files/docs/policy-and-research/practitioner-engagement-insights.pdf",
+          "https://ternercenter.berkeley.edu/research-and-policy/perspectives-on-social-housing-initial-insights-from-the-california-social-housing-study/",
+          "https://www.hcd.ca.gov/policy-and-research/active-research/sb555"
+        ],
+        "source_locator": "Report pp. 2–6: summary and methods; publication page: date.",
+        "geography": [
+          "California",
+          "Selected practitioners outside California"
+        ],
+        "study_design": "Qualitative, semi-structured interviews; deductive and inductive thematic coding.",
+        "sample": {
+          "individuals": 73,
+          "organizations": 61,
+          "unit": "Interview participants and represented organizations",
+          "denominator": "Study interview sample, not California's housing workforce",
+          "revision_status": "November 2026 report; no revision identified"
+        },
+        "study_period": "May–July 2025",
+        "measures": [
+          "Views on social-housing design, governance, financing and capacity"
+        ],
+        "findings": "Authors report disagreement about mixed-income eligibility and implementation, alongside calls for sustained funding and institutional capacity.",
+        "limitations": [
+          "Stakeholder perspectives, not a representative population estimate.",
+          "No comparison group, causal effect estimate or measured housing-retention outcome."
+        ],
+        "why_it_matters": "Analysis: identifies implementation questions for subsequent financing and governance reporting, not proof of program effectiveness."
+      },
+      {
+        "status": "VERIFIED",
+        "last_verified": "2026-12-04",
+        "publication_date": "2026-11-12",
+        "date_basis": "Terner release page dated November 12; reports dated November 2026.",
+        "verification_scope": "Report availability, publication date and reported methods verified; thematic findings remain authors' interpretations of participant accounts.",
+        "publication_state": "digest_intake",
+        "prior_state": "No research records in the November evidence package.",
+        "what_changed": "Added a November engagement report after primary-PDF review; not a December research release.",
+        "funding_conflicts": "HCD commissioned Terner's study; report-specific payment amounts and a comprehensive conflicts disclosure were not verified.",
+        "implementation_status": "Engagement findings released; no new housing program, appropriation, expenditure or outcome established.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DIGEST-2026-11"
+          }
+        ],
+        "id": "RES-CA-2026-11-SOCIAL-HOUSING-RESIDENTS",
+        "title": "Imagining Social Housing: Resident Engagement — Round 1 Findings & Implications",
+        "authors": [
+          "Lauren Williams",
+          "Daniella Florindez",
+          "Vivian Vázquez"
+        ],
+        "publisher": "Liberation in a Generation, prepared for Terner Center and HCD",
+        "evidence_tier": 5,
+        "perspective": "Movement-support organization; report discloses an advocacy-oriented approach.",
+        "source_urls": [
+          "https://www.hcd.ca.gov/sites/default/files/docs/policy-and-research/resident-engagement-insights.pdf",
+          "https://ternercenter.berkeley.edu/research-and-policy/perspectives-on-social-housing-initial-insights-from-the-california-social-housing-study/",
+          "https://www.hcd.ca.gov/policy-and-research/active-research/sb555"
+        ],
+        "source_locator": "Printed pp. 2, 7–10: role, methods, recruitment, analysis and response denominators.",
+        "geography": [
+          "California",
+          "Oakland",
+          "San Francisco",
+          "Larkspur"
+        ],
+        "study_design": "Qualitative, scenario-based workshops with thematic coding; no causal design.",
+        "sample": {
+          "participants": 318,
+          "workshops": 16,
+          "unit": "Residents participating in workshops",
+          "denominator": "Workshop attendees, not California residents generally",
+          "revision_status": "November 2026 report; no revision identified"
+        },
+        "study_period": "2025-05-03/2025-06-14",
+        "measures": [
+          "Reactions to hypothetical housing eligibility, protections and resident governance"
+        ],
+        "findings": "Authors describe interest in stability and meaningful decision-making, alongside concerns about scarcity and government trust.",
+        "limitations": [
+          "Community-organizer recruitment; not a probability sample.",
+          "Hypothetical future scenarios may shape responses.",
+          "Demographic responses are incomplete; no income or prevalence estimate republished.",
+          "No observed program-effectiveness or housing-retention result."
+        ],
+        "why_it_matters": "Analysis: supplies resident-informed questions for future program design; cannot establish statewide preferences or outcomes."
+      }
+    ],
     "data_releases_metrics": [
       {
         "id": "DATA-SF-2026-11-08-PIT-FULL-REPORT",
@@ -1523,7 +1642,317 @@
       }
     ],
     "photo_media_assets": [],
-    "monthly_digests": [],
+    "monthly_digests": [
+      {
+        "id": "DIGEST-2026-11",
+        "period": "2026-11",
+        "title": "Bay Evidence Monthly Evidence Digest — November 2026",
+        "status": "DRAFT_INCOMPLETE",
+        "publication_state": "held",
+        "publication_date": null,
+        "version": "0.1",
+        "public_url": null,
+        "download_urls": [],
+        "last_verified": "2026-12-04",
+        "evidence_tier": 1,
+        "source_urls": [],
+        "prior_state": "November intake existed without a digest registry record or research entries.",
+        "what_changed": "Added linked section-level assembly checklist and two November research records; no finalized digest or download published.",
+        "why_it_matters": "Analysis: makes remaining editorial work auditable without presenting a partial package as a completed monthly issue.",
+        "completeness_note": "NOT PUBLISHED. Record links are an assembly inventory, not exhaustive November coverage. Existing October issue is unchanged.",
+        "quality_gate": {
+          "source_reconciliation": "PENDING",
+          "month_boundary_and_supersession_review": "PENDING",
+          "research_review": "PARTIAL",
+          "chart_table_triple_check": "NOT_COMPLETED",
+          "approved_logo_watermarked_export": "NOT_GENERATED",
+          "durable_page_and_archive": "NOT_PUBLISHED",
+          "canonical_delivery": "UNRESOLVED"
+        },
+        "sections": {
+          "executive_summary": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "DEV-ALAMEDA-2026-11-20-OCT27-HOUSING-CONTRACT-ACTIONS",
+              "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED",
+              "DEV-SF-2026-11-13-HOMERISE-SERVICE-TRANSITION",
+              "DEV-CA-2026-11-02-FLEX-POOLS-INVESTMENT-RFA",
+              "DEV-OAKLAND-2026-11-10-AHTF-ORDINANCE-PASSED",
+              "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING",
+              "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES",
+              "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES",
+              "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE",
+              "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "bay_area_developments": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "DEV-ALAMEDA-2026-11-20-OCT27-HOUSING-CONTRACT-ACTIONS",
+              "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED",
+              "DEV-SF-2026-11-13-HOMERISE-SERVICE-TRANSITION",
+              "DEV-CA-2026-11-02-FLEX-POOLS-INVESTMENT-RFA",
+              "DEV-OAKLAND-2026-11-10-AHTF-ORDINANCE-PASSED",
+              "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING",
+              "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES",
+              "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES",
+              "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE",
+              "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "california_developments": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "POL-OAKLAND-2026-HOMELESSNESS-EMERGENCY-RENEWAL-27-0181",
+              "POL-OAKLAND-2026-AHTF-ELI-OPERATING-SUBSIDIES",
+              "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+              "POL-CA-2026-PROP43-RESULT",
+              "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX",
+              "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS",
+              "POL-US-HUD-2026-23003-ELIGIBLE-STATUS",
+              "PROG-CA-DHCS-FLEX-POOLS",
+              "PROG-SF-2026-2027-INTERFAITH-WINTER-SHELTER"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "federal_national_developments": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS",
+              "LIT-US-DMASS-2026-15223-HUD-LOCAL-GOVERNMENTS",
+              "LIT-US-DRI-2026-00436-00439-COC",
+              "DATA-SF-2026-11-08-PIT-FULL-REPORT",
+              "DATA-US-2026-11-06-HUD-PIT-NATIONAL-PRELIMINARY",
+              "DATA-ALAMEDA-2026-11-25-FF-X-CERTIFIED"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "laws_policies_table": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "POL-OAKLAND-2026-HOMELESSNESS-EMERGENCY-RENEWAL-27-0181",
+              "POL-OAKLAND-2026-AHTF-ELI-OPERATING-SUBSIDIES",
+              "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+              "POL-CA-2026-PROP43-RESULT",
+              "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX",
+              "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS",
+              "POL-US-HUD-2026-23003-ELIGIBLE-STATUS"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "funding_contracts_table": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "FUND-ALAMEDA-2026-CONTRACT-30013",
+              "FUND-ALAMEDA-2026-CONTRACT-30015",
+              "FUND-ALAMEDA-2026-CONTRACT-30011",
+              "FUND-CA-DHCS-2026-FLEX-POOLS-INVESTMENT",
+              "FUND-SF-2026-261212-HOMEKEY-835-TURK",
+              "FUND-SF-2026-261153-ABODE-PREVENTION",
+              "FUND-SF-2026-261131-ECS-HOUSING-NAVIGATION",
+              "FUND-SF-2026-261157-101-GOUGH-LOAN"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "judicial_legal_developments": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS",
+              "LIT-US-DMASS-2026-15223-HUD-LOCAL-GOVERNMENTS",
+              "LIT-US-DRI-2026-00436-00439-COC"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "research_literature_review": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "RES-CA-2026-11-SOCIAL-HOUSING-PRACTITIONERS",
+              "RES-CA-2026-11-SOCIAL-HOUSING-RESIDENTS"
+            ],
+            "note": "Two primary engagement reports reviewed; broader month-specific literature coverage remains incomplete."
+          },
+          "data_releases_revised_metrics": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "DATA-SF-2026-11-08-PIT-FULL-REPORT",
+              "DATA-US-2026-11-06-HUD-PIT-NATIONAL-PRELIMINARY",
+              "DATA-ALAMEDA-2026-11-25-FF-X-CERTIFIED"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "notable_journalism": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "JRN-MAGGIE-ANGST",
+              "JRN-DAVID-SJOSTEDT"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "contradictions_uncertainties": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "CLM-ALAMEDA-2026-10-27-HOUSING-CONTRACT-ACTIONS",
+              "CLM-OAKLAND-27-0181-PASSED",
+              "CLM-SF-2026-11-HOMERISE-SERVICE-TRANSITION-STAGE",
+              "CLM-OAKLAND-27-0113-PASSED",
+              "CLM-OAKLAND-LIBERATION-PARK-DEVELOPER-LENDER-STATEMENT",
+              "CLM-HAYWARD-LA-VISTA-GRAND-OPENING-ALERT",
+              "CLM-SF-2026-PIT-FULL-REPORT-METHOD",
+              "CLM-US-2026-HUD-PIT-CAUSAL-ATTRIBUTION",
+              "CLM-SF-2026-11-18-COMMITTEE-HOUSING-MEASURES",
+              "CLM-SF-2026-11-20-SHELTER-CAPACITY-RISK",
+              "CLM-SF-2026-11-23-INTERFAITH-SCHEDULE",
+              "CLM-US-HUD-2026-11-12-FINAL-RULE-PUBLICATION"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "what_changed": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "DEV-ALAMEDA-2026-11-20-OCT27-HOUSING-CONTRACT-ACTIONS",
+              "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED",
+              "DEV-SF-2026-11-13-HOMERISE-SERVICE-TRANSITION",
+              "DEV-CA-2026-11-02-FLEX-POOLS-INVESTMENT-RFA",
+              "DEV-OAKLAND-2026-11-10-AHTF-ORDINANCE-PASSED",
+              "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING",
+              "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES",
+              "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES",
+              "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE",
+              "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES",
+              "SUP-ALAMEDA-2026-11-20-VENDOR-POOL-WITHDRAWN",
+              "SUP-ALAMEDA-2026-11-26-CERTIFIED-RESULTS"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "what_to_watch": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "DEV-ALAMEDA-2026-11-20-OCT27-HOUSING-CONTRACT-ACTIONS",
+              "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED",
+              "DEV-SF-2026-11-13-HOMERISE-SERVICE-TRANSITION",
+              "DEV-CA-2026-11-02-FLEX-POOLS-INVESTMENT-RFA",
+              "DEV-OAKLAND-2026-11-10-AHTF-ORDINANCE-PASSED",
+              "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING",
+              "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES",
+              "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES",
+              "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE",
+              "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES",
+              "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS",
+              "LIT-US-DMASS-2026-15223-HUD-LOCAL-GOVERNMENTS",
+              "LIT-US-DRI-2026-00436-00439-COC"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "bibliography": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "RES-CA-2026-11-SOCIAL-HOUSING-PRACTITIONERS",
+              "RES-CA-2026-11-SOCIAL-HOUSING-RESIDENTS"
+            ],
+            "note": "Full bibliography reconciliation remains outstanding; source URLs are preserved on each linked record."
+          },
+          "source_ledger": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "DEV-ALAMEDA-2026-11-20-OCT27-HOUSING-CONTRACT-ACTIONS",
+              "DEV-OAKLAND-2026-11-10-HOMELESSNESS-EMERGENCY-RENEWAL-PASSED",
+              "DEV-SF-2026-11-13-HOMERISE-SERVICE-TRANSITION",
+              "DEV-CA-2026-11-02-FLEX-POOLS-INVESTMENT-RFA",
+              "DEV-OAKLAND-2026-11-10-AHTF-ORDINANCE-PASSED",
+              "DEV-HAYWARD-2026-11-06-LA-VISTA-GRAND-OPENING",
+              "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES",
+              "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES",
+              "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE",
+              "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES",
+              "POL-OAKLAND-2026-HOMELESSNESS-EMERGENCY-RENEWAL-27-0181",
+              "POL-OAKLAND-2026-AHTF-ELI-OPERATING-SUBSIDIES",
+              "POL-CA-2026-PROP1-HOUSING-BOND-RESULT",
+              "POL-CA-2026-PROP43-RESULT",
+              "POL-OAK-2026-MEASURE-FF-FORECLOSURE-TRANSFER-TAX",
+              "POL-BERK-2026-MEASURE-X-RSO-AMENDMENTS",
+              "POL-US-HUD-2026-23003-ELIGIBLE-STATUS",
+              "FUND-ALAMEDA-2026-CONTRACT-30013",
+              "FUND-ALAMEDA-2026-CONTRACT-30015",
+              "FUND-ALAMEDA-2026-CONTRACT-30011",
+              "FUND-CA-DHCS-2026-FLEX-POOLS-INVESTMENT",
+              "FUND-SF-2026-261212-HOMEKEY-835-TURK",
+              "FUND-SF-2026-261153-ABODE-PREVENTION",
+              "FUND-SF-2026-261131-ECS-HOUSING-NAVIGATION",
+              "FUND-SF-2026-261157-101-GOUGH-LOAN",
+              "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS",
+              "LIT-US-DMASS-2026-15223-HUD-LOCAL-GOVERNMENTS",
+              "LIT-US-DRI-2026-00436-00439-COC",
+              "RES-CA-2026-11-SOCIAL-HOUSING-PRACTITIONERS",
+              "RES-CA-2026-11-SOCIAL-HOUSING-RESIDENTS",
+              "DATA-SF-2026-11-08-PIT-FULL-REPORT",
+              "DATA-US-2026-11-06-HUD-PIT-NATIONAL-PRELIMINARY",
+              "DATA-ALAMEDA-2026-11-25-FF-X-CERTIFIED",
+              "PROG-CA-DHCS-FLEX-POOLS",
+              "PROG-SF-2026-2027-INTERFAITH-WINTER-SHELTER",
+              "CLM-ALAMEDA-2026-10-27-HOUSING-CONTRACT-ACTIONS",
+              "CLM-OAKLAND-27-0181-PASSED",
+              "CLM-SF-2026-11-HOMERISE-SERVICE-TRANSITION-STAGE",
+              "CLM-OAKLAND-27-0113-PASSED",
+              "CLM-OAKLAND-LIBERATION-PARK-DEVELOPER-LENDER-STATEMENT",
+              "CLM-HAYWARD-LA-VISTA-GRAND-OPENING-ALERT",
+              "CLM-SF-2026-PIT-FULL-REPORT-METHOD",
+              "CLM-US-2026-HUD-PIT-CAUSAL-ATTRIBUTION",
+              "CLM-SF-2026-11-18-COMMITTEE-HOUSING-MEASURES",
+              "CLM-SF-2026-11-20-SHELTER-CAPACITY-RISK",
+              "CLM-SF-2026-11-23-INTERFAITH-SCHEDULE",
+              "CLM-US-HUD-2026-11-12-FINAL-RULE-PUBLICATION",
+              "JRN-MAGGIE-ANGST",
+              "JRN-DAVID-SJOSTEDT",
+              "SUP-ALAMEDA-2026-11-20-VENDOR-POOL-WITHDRAWN",
+              "SUP-ALAMEDA-2026-11-26-CERTIFIED-RESULTS"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "methodology": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [],
+            "note": "Maintain claimed versus verified facts; distinguish historical event dates from discovery dates and later supersessions."
+          },
+          "corrections_supersessions": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "SUP-ALAMEDA-2026-11-20-VENDOR-POOL-WITHDRAWN",
+              "SUP-ALAMEDA-2026-11-26-CERTIFIED-RESULTS"
+            ],
+            "note": "Intake links do not imply complete coverage or cleared publication."
+          },
+          "charts_tables": {
+            "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
+            "record_ids": [
+              "DATA-SF-2026-11-08-PIT-FULL-REPORT",
+              "DATA-US-2026-11-06-HUD-PIT-NATIONAL-PRELIMINARY",
+              "DATA-ALAMEDA-2026-11-25-FF-X-CERTIFIED",
+              "FUND-ALAMEDA-2026-CONTRACT-30013",
+              "FUND-ALAMEDA-2026-CONTRACT-30015",
+              "FUND-ALAMEDA-2026-CONTRACT-30011",
+              "FUND-CA-DHCS-2026-FLEX-POOLS-INVESTMENT",
+              "FUND-SF-2026-261212-HOMEKEY-835-TURK",
+              "FUND-SF-2026-261153-ABODE-PREVENTION",
+              "FUND-SF-2026-261131-ECS-HOUSING-NAVIGATION",
+              "FUND-SF-2026-261157-101-GOUGH-LOAN"
+            ],
+            "note": "No publication-ready chart generated; units, periods, arithmetic, denominators and comparability must be checked."
+          }
+        },
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "RES-CA-2026-11-SOCIAL-HOUSING-PRACTITIONERS"
+          },
+          {
+            "type": "associated_with",
+            "target": "RES-CA-2026-11-SOCIAL-HOUSING-RESIDENTS"
+          }
+        ]
+      }
+    ],
     "corrections_supersessions": [
       {
         "id": "SUP-ALAMEDA-2026-11-20-VENDOR-POOL-WITHDRAWN",
@@ -3081,6 +3510,29 @@
           "source_urls": [
             "https://oag.ca.gov/system/files/attachments/press-docs/56-memorandum-and-order-re-plaintiffs-renewed-msj.pdf"
           ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-04",
+      "ledger": "November research and digest assembly",
+      "dispositions": [
+        {
+          "item": "Social-housing engagement reports",
+          "label": "VERIFIED PUBLICATIONS / QUALITATIVE FINDINGS",
+          "decision": "Added two November 12 releases after reviewing primary PDFs and methods. Findings are attributed interpretations, not causal evidence or implemented programs. HCD's stated completion/publication schedule is prospective.",
+          "source_urls": [
+            "https://ternercenter.berkeley.edu/research-and-policy/perspectives-on-social-housing-initial-insights-from-the-california-social-housing-study/",
+            "https://www.hcd.ca.gov/sites/default/files/docs/policy-and-research/practitioner-engagement-insights.pdf",
+            "https://www.hcd.ca.gov/sites/default/files/docs/policy-and-research/resident-engagement-insights.pdf",
+            "https://www.hcd.ca.gov/policy-and-research/active-research/sb555"
+          ]
+        },
+        {
+          "item": "November digest registry",
+          "label": "DRAFT / NOT PUBLISHED",
+          "decision": "Created section-level assembly checklist. No completed digest, public page, archive entry or watermarked download claimed.",
+          "source_urls": []
         }
       ]
     }
