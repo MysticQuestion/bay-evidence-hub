@@ -1,7 +1,130 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-03T16:04:20.419Z",
+  "updatedAt": "2026-12-04T21:38:45.041Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-84a1ab3d50e2c90a",
+      "dedupeKey": "doi:10.21203/rs.3.rs-11837282/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Gun Violence, Housing Instability &amp;amp; Residential Turnover: A Micro-Place Approach",
+      "authors": [
+        "Karen Parker",
+        "Xuan Long Nguyen"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-11837282/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-11837282/v1",
+      "publicationDate": "2026-12-04",
+      "retrievalDate": "2026-12-04T21:38:45.041Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4608272268859052",
+      "dedupeKey": "doi:10.1080/10530789.2026.2773148",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Childhood and street adversity among youth experiencing homelessness: coping and mental health outcomes",
+      "authors": [
+        "Kimberly A. Tyler",
+        "Kristen M. Olson",
+        "Jessica Phelps"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2773148",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2773148",
+      "publicationDate": "2026-12-03",
+      "retrievalDate": "2026-12-04T21:38:45.041Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-b0c5938afdace099",
+      "dedupeKey": "doi:10.1016/j.drugalcdep.2026.113434",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Corrigendum to “Substance use disorder service use and experiences among Veterans in permanent supportive housing” [Drug Alcohol Depend. 286 (2026) 113275]",
+      "authors": [
+        "Camilla Cummings",
+        "Caroline Diehl",
+        "Kimberly Clair",
+        "Shay Cannedy",
+        "Megan Olsen",
+        "Melissa Farmer",
+        "Sonya Gabrielian"
+      ],
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.drugalcdep.2026.113434",
+      "canonicalUrl": "https://doi.org/10.1016/j.drugalcdep.2026.113434",
+      "publicationDate": "2026-12",
+      "retrievalDate": "2026-12-04T21:38:45.041Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-f0fd0300f6a199f9",
       "dedupeKey": "doi:10.1097/mop.0000000000001638",
