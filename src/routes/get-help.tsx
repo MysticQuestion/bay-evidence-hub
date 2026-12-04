@@ -93,11 +93,15 @@ const CORE_COUNTIES: Array<{
 function toTelHref(display: string): string {
   const trimmed = display.trim();
   if (/^\d{3,4}$/.test(trimmed)) return `tel:${trimmed}`;
-  const digits = trimmed.replace(/\D/g, "");
+  // Keep an extension ("ext. 297", "x297") out of the dialed number; a comma pauses before dialing it.
+  const [main, extension] = trimmed.split(/\s*(?:\bext\.?|\bextension|\bx(?=\s*\d))\s*/i);
+  const digits = main.replace(/\D/g, "");
+  const ext = extension ? extension.replace(/\D/g, "") : "";
+  const suffix = ext ? `,${ext}` : "";
   if (!digits) return "";
-  if (digits.length === 10) return `tel:+1${digits}`;
-  if (digits.length === 11 && digits.startsWith("1")) return `tel:+${digits}`;
-  return `tel:${digits}`;
+  if (digits.length === 10) return `tel:+1${digits}${suffix}`;
+  if (digits.length === 11 && digits.startsWith("1")) return `tel:+${digits}${suffix}`;
+  return `tel:${digits}${suffix}`;
 }
 
 function resourceMatchesText(resource: HelpResource, query: string): boolean {
