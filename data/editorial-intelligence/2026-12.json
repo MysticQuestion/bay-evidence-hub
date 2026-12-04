@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-02T08:19:00-08:00",
+  "generated_through": "2026-12-04T08:00:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -143,10 +143,12 @@
         "title": "Oakland winter-storm emergency ratification listed as passed",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-02",
+        "last_verified": "2026-12-04",
         "source_urls": [
           "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ACC8D9C1-6C2F-4412-8081-511489DB8296&ID=8325745&Options=&Search=",
-          "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
+          "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search=",
+          "https://oakinfo.org/docs/legistar/2026-12-01-9622-minutes.pdf",
+          "https://oakland.legistar1.com/oakland/attachments/fe709f53-d467-4754-9f1a-6e4edd1d2262.pdf"
         ],
         "source_locator": "File 27-0271 status and final-action fields; December 1 meeting item 6.30.",
         "date": "2026-12-01",
@@ -155,13 +157,14 @@
           "Alameda County"
         ],
         "prior_state": "Existing site guidance described conditional winter shelter use; this Council item had not been indexed.",
-        "what_changed": "Docket lists the ratification resolution as Passed with December 1 final action. Its title requests state resources and pursuit of a federal declaration.",
+        "what_changed": "Docket lists the ratification resolution as Passed with December 1 final action. Its title requests state resources and pursuit of a federal declaration. December 4: draft December 1 minutes (printed December 2, unapproved) show item 6.30 adopted on the consent calendar, motion Fife/Gallo, 8 ayes, 0 no votes.",
         "legal_status": "PASSED_PER_DOCKET",
         "implementation_status": "No shelter activation, state or federal grant, or expenditure established.",
-        "verification_scope": "Displayed status and subject only. Memo, proclamation and resolution attachments could not be retrieved.",
+        "verification_scope": "Legistar status and final-action fields; draft minutes vote; posted proclamation PDF (unchanged since November 20: unsigned, dated November 24). No conformed resolution or signed proclamation seen.",
         "why_it_matters": "Analysis: track local emergency authority separately from operational services and funding.",
         "unresolved": [
-          "Signed texts and vote",
+          "Signed proclamation and conformed resolution number",
+          "Approved (non-draft) minutes",
           "Any subsequent state or federal action",
           "Actual shelter activation and resource deployment"
         ],
@@ -380,6 +383,43 @@
           "responds_to": [
             "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING"
           ]
+        }
+      ],
+      "bounded": "Month-to-date intake only; not a digest."
+    },
+    {
+      "review_date": "2026-12-04",
+      "window": "2026-12-01T07:35:00-08:00/2026-12-04T08:00:00-08:00",
+      "ledger": "newsroom run 2026-12-04 (editorial/review desk); no editorial/review ledger for 12-02 or 12-03 (12-03 run did not complete)",
+      "note": "Full dispositions in 2026-11.json review_log (same date) because the November package is not final.",
+      "dispositions": [
+        {
+          "item": "Oakland 27-0271 El Nino emergency ratification (Council 12-1, item 6.30)",
+          "label": "VERIFIED (ratification); DOCUMENTED CLAIM (proclamation content)",
+          "decision": "Archive entry updated; POL record updated with draft-minutes vote.",
+          "responds_to": [
+            "POL-OAK-2026-27-0271-WINTER-EMERGENCY-RATIFICATION"
+          ]
+        },
+        {
+          "item": "Oakland 27-0162 anti-displacement informational report (Council 12-1, item 6.15)",
+          "label": "VERIFIED (received and filed)",
+          "decision": "Archive entry updated."
+        },
+        {
+          "item": "Oakland 27-0203 AHSC Round 9 resolution amendment, 285 12th Street ($35,873,066)",
+          "label": "VERIFIED (adopted 12-1)",
+          "decision": "No publication: amendment only changes the loan payee name from 285 12th Street, L.P. to 285 Development LP; award amounts unchanged."
+        },
+        {
+          "item": "NAEH v. HUD (D.R.I.) filings 12-2 to 12-4",
+          "label": "VERIFIED (docket text)",
+          "decision": "Archive ruling entry updated; no stay ruling as of ~07:20 PT 12-4."
+        },
+        {
+          "item": "HUD CoC Tier 1 awards",
+          "label": "UNVERIFIED",
+          "decision": "No HUD announcement found; Solano CoC page says HUD expects December awards (not confirmed with HUD)."
         }
       ],
       "bounded": "Month-to-date intake only; not a digest."

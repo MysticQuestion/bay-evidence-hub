@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-12-02T08:12:00-08:00",
+  "generated_through": "2026-12-04T08:00:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1169,7 +1169,7 @@
         "title": "National Alliance to End Homelessness et al. v. HUD (and Washington et al. v. HUD, No. 1:26-cv-439): FY2026 CoC NOFO",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-01",
+        "last_verified": "2026-12-04",
         "source_urls": [
           "https://www.govinfo.gov/content/pkg/USCOURTS-rid-1_26-cv-00436/pdf/USCOURTS-rid-1_26-cv-00436-1.pdf",
           "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
@@ -1192,7 +1192,8 @@
         "why_it_matters": "Analysis: the order changes how roughly $4 billion in federal homelessness grants may be scored this cycle, which affects funding for existing permanent housing projects Bay Area Continuums rely on. It does not award or disburse any money.",
         "relationships": [],
         "docket_check_2026_11_30": "CourtListener listing (last updated Nov. 27, 7:11 a.m.; last known filing Nov. 26) shows HUD's emergency stay motion (ECF 53, relief requested by noon Nov. 30; responses due Dec. 9), HUD's compliance status report (ECF 54) and plaintiffs' Nov. 26 notice regarding the stay motion (ECF 55). No ruling on the stay is listed; govinfo has only the Nov. 20 opinion. Filings not opened.",
-        "docket_check_2026_12_01": "CourtListener listing (last updated Nov. 30, 4:20 p.m.; last known filing Nov. 30) shows: Nov. 30 supplemental record on appeal re ECF 36; HUD notice of appeal of ECF 50 (ECF 58); clerk's certificate and appellate cover sheet; TEXT ORDER administratively staying the Dec. 1 deadlines pending ruling on the stay motion, response due Dec. 2, reply Dec. 4; USCA case number 26-2354. Only the text order is read in full (it is docket text); the notice of appeal was not opened."
+        "docket_check_2026_12_01": "CourtListener listing (last updated Nov. 30, 4:20 p.m.; last known filing Nov. 30) shows: Nov. 30 supplemental record on appeal re ECF 36; HUD notice of appeal of ECF 50 (ECF 58); clerk's certificate and appellate cover sheet; TEXT ORDER administratively staying the Dec. 1 deadlines pending ruling on the stay motion, response due Dec. 2, reply Dec. 4; USCA case number 26-2354. Only the text order is read in full (it is docket text); the notice of appeal was not opened.",
+        "docket_check_2026_12_04": "Docket text (CourtListener, updated 12-4 9:50 ET): 12-2 plaintiffs' opposition to stay motion (with Oliva declaration) and emergency motion to enforce compliance-report requirement; 12-3 HUD notice waiving opportunity to reply; 12-3 text order: HUD response to motion to enforce and any stay reply due noon ET 12-4; 12-4 pro hac vice. No stay ruling; Dec 1 deadlines remain administratively stayed."
       }
     ],
     "research_literature": [],
@@ -3692,6 +3693,52 @@
         }
       ],
       "bounded": "November digest NOT finalized: Council Dec. 1 outcomes, HUD Tier 1 awards (deadline now stayed) and BOS Nov. 17/24 minutes still pending, plus bibliography reconciliation. No journalist, image or chart changes."
+    },
+    {
+      "review_date": "2026-12-04",
+      "window": "2026-12-01T07:35:00-08:00/2026-12-04T08:00:00-08:00",
+      "ledger": "newsroom run 2026-12-04 (editorial/review desk)",
+      "dispositions": [
+        {
+          "item": "Oakland 27-0271 El Nino emergency ratification (Council 12-1, item 6.30)",
+          "label": "VERIFIED (ratification); DOCUMENTED CLAIM (proclamation content)",
+          "decision": "Archive entry updated; POL record updated with draft-minutes vote.",
+          "responds_to": [
+            "POL-OAK-2026-27-0271-WINTER-EMERGENCY-RATIFICATION"
+          ]
+        },
+        {
+          "item": "Oakland 27-0162 anti-displacement informational report (Council 12-1, item 6.15)",
+          "label": "VERIFIED (received and filed)",
+          "decision": "Archive entry updated."
+        },
+        {
+          "item": "Oakland 27-0203 AHSC Round 9 resolution amendment, 285 12th Street ($35,873,066)",
+          "label": "VERIFIED (adopted 12-1)",
+          "decision": "No publication: amendment only changes the loan payee name from 285 12th Street, L.P. to 285 Development LP; award amounts unchanged."
+        },
+        {
+          "item": "NAEH v. HUD (D.R.I.) filings 12-2 to 12-4",
+          "label": "VERIFIED (docket text)",
+          "decision": "Archive ruling entry updated; no stay ruling as of ~07:20 PT 12-4."
+        },
+        {
+          "item": "HUD CoC Tier 1 awards",
+          "label": "UNVERIFIED",
+          "decision": "No HUD announcement found; Solano CoC page says HUD expects December awards (not confirmed with HUD)."
+        },
+        {
+          "item": "Alameda BOS 11-17 / 11-24 minutes",
+          "label": "UNVERIFIED",
+          "decision": "Hold; Granicus listing not parsed for minutes this run; next check 12-07..09."
+        },
+        {
+          "item": "City of Oakland v. Elizabeth Williams",
+          "label": "DOCUMENTED CLAIM",
+          "decision": "HOLD for editor review."
+        }
+      ],
+      "bounded": "November package remains incomplete and not final."
     }
   ]
 }
