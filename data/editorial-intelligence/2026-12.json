@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-04T16:52:49Z",
+  "generated_through": "2026-12-05T16:12:23Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -69,10 +69,10 @@
     "laws_policies_initiatives": [
       {
         "id": "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL",
-        "title": "Proposed renewal of Oakland's homelessness emergency declaration",
+        "title": "Oakland homelessness-emergency renewal listed as passed",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-02",
+        "last_verified": "2026-12-05",
         "source_urls": [
           "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5AD79ED3-BFFD-4EBD-BDF4-13B52ACE123D&ID=8324793&Options=&Search=",
           "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
@@ -90,7 +90,7 @@
         "legal_status": "PASSED_PER_DOCKET",
         "implementation_status": "No implementation change established.",
         "verification_scope": "Displayed docket status verified. Resolution attachment could not be retrieved; vote, operative text and implementation remain unverified.",
-        "why_it_matters": "Analysis: tracking the proposal enables comparison with any later adoption and implementation record.",
+        "why_it_matters": "Analysis: the docket documents passage, but operative text, duration and practical implementation still require verification.",
         "unresolved": [
           "Signed resolution, duration and relationship to prior declarations",
           "Vote and finalized minutes",
@@ -102,6 +102,11 @@
             "date": "2026-12-01",
             "status": "PROPOSED_NOT_ADOPTED",
             "note": "Status observed in the earlier docket review; superseded by the December 2 retrieval."
+          },
+          {
+            "date": "2026-12-05",
+            "note": "Corrected stale proposed wording in title and analytical field to match the already-recorded Passed docket status; no new Council action asserted.",
+            "previous_title": "Proposed renewal of Oakland's homelessness emergency declaration"
           }
         ]
       },
@@ -262,7 +267,27 @@
     "journalists_contributors": [],
     "photo_media_assets": [],
     "monthly_digests": [],
-    "corrections_supersessions": []
+    "corrections_supersessions": [
+      {
+        "id": "COR-2026-12-05-OAK-EMERGENCY-INTAKE-TITLE",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-05",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5AD79ED3-BFFD-4EBD-BDF4-13B52ACE123D&ID=8324793&Options=&Search=",
+          "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
+        ],
+        "prior_state": "Intake title still said Proposed despite its recorded Passed status.",
+        "what_changed": "Aligned title and analysis with recorded docket status; retained original title in update history.",
+        "scope": "Structured intake wording; not a new legal action or implementation finding.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL"
+          }
+        ]
+      }
+    ]
   },
   "review_log": [
     {
@@ -496,6 +521,46 @@
           "label": "BLOCKED STEP / NO ACTION",
           "decision": "Lovable workspace lookup again returned an internal error. Continued via GitHub/Vercel. No Canva design, document export, photo replacement, journalist-directory change, historical deletion, correction of an existing published claim or unrelated technical change. Existing branding regression check preserved.",
           "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-05",
+      "ledger": "newsroom run 2026-12-05",
+      "dispositions": [
+        {
+          "item": "San Mateo winter plan",
+          "label": "DOCUMENTED CLAIM / ARCHIVE ADDITION",
+          "decision": "Added November source to November package and news archive with original publication date; not current shelter activation.",
+          "source_urls": [
+            "https://www.smcgov.org/hsa/news/overnight-shelter-offered-during-severe-weather"
+          ]
+        },
+        {
+          "item": "Homekey Palo Alto outcome reporting",
+          "label": "JOURNALISM LEAD / METRICS HELD",
+          "decision": "Reviewed December 3 article updated December 4, credited to Riley Cooke/Palo Alto Weekly. Linked official staff-report viewer returned interface text without document contents. Do not repeat outcome totals, calculate permanent-housing rates or label the program effective/ineffective without underlying definitions and denominators.",
+          "source_urls": [
+            "https://sanjosespotlight.com/early-homekey-palo-alto-data-shows-few-transitioning-into-permanent-housing/",
+            "https://cityofpaloalto.primegov.com/viewer/preview?id=0&type=8&uid=18e19a80-db39-4725-919d-051abbcaf69e"
+          ]
+        },
+        {
+          "item": "Oakland and Alameda continuity",
+          "label": "CORRECTION / NO NEW VERIFIED ACTION",
+          "decision": "Fresh Oakland docket still reports Passed on December 1. Correct stale proposal title in existing intake, preserving history. Alameda plan page did not establish adoption; hold. No new CoC appellate order verified in this bounded scan.",
+          "source_urls": [
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5AD79ED3-BFFD-4EBD-BDF4-13B52ACE123D&ID=8324793&Options=&Search=",
+            "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&G=A0EEFE15-EEAF-45E1-AF17-DD3757E89FDA&GUID=83B7983E-893A-4321-A496-2FC40333F30D&ID=8326518&Options=&Search="
+          ]
+        },
+        {
+          "item": "Delivery and scope",
+          "label": "PARTIAL VERIFICATION",
+          "decision": "At opening, Vercel production READY at 60c9b243e59a5fea9e278011392b6893bd814ce2. Lovable workspace lookup returned internal error; continued via GitHub/Vercel. No DNS/auth/payment change, new image, Canva asset or document export; no reporting removed. November digest still incomplete. Existing branding/photo integrity validator preserved; mobile and full contrast audit not completed.",
+          "source_urls": [
+            "https://bay-evidence-kxcedclwg-mysticquestions-projects.vercel.app/"
+          ]
         }
       ]
     }
