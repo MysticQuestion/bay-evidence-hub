@@ -1,7 +1,83 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-04T21:38:45.041Z",
+  "updatedAt": "2026-12-05T21:30:10.461Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-550df6e5f56a7577",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVRyMjJCLVVzZkNaOW9ndnd1ZFhoZmdhakZ5YzJIWjdocG1xSzhtb2tPcThNVG8tTElPdnktbFRGZndRUm5QUjd6bUs4RmFIUXJKdTB3Wm1lQTcyZ1dXTmNDYmRfSEFIT3gtSVFyTlJhaVJta3Y2SXJfRXJjYmhtTG91LS1xeUZXTjdBS1F2ekpmOXNvZjdJ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Gavin Newsom took on homelessness. As he exits, California’s crisis remains - Stocktonia News",
+      "authors": [],
+      "publisher": "Stocktonia News",
+      "publisherUrl": "https://stocktonia.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVRyMjJCLVVzZkNaOW9ndnd1ZFhoZmdhakZ5YzJIWjdocG1xSzhtb2tPcThNVG8tTElPdnktbFRGZndRUm5QUjd6bUs4RmFIUXJKdTB3Wm1lQTcyZ1dXTmNDYmRfSEFIT3gtSVFyTlJhaVJta3Y2SXJfRXJjYmhtTG91LS1xeUZXTjdBS1F2ekpmOXNvZjdJ?oc=5",
+      "publicationDate": "2026-12-03T14:00:00.000Z",
+      "retrievalDate": "2026-12-05T21:30:10.461Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-0c8edb114bc6ec8e",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMilwFBVV95cUxPT3Z1OS1rTW90WF83djE0QXdZOGtSYjJ3elFEWlBRU0lRRHFTUXBqWEo3dW14VFprYVBteU5xSGJ6UGR3U3lCV1BwNW1SbkY5NlVOWERBM0liWXhKRXhiS0Y2alo2azlKY2c4MFBKZ1k1ZjkzUXR4UVpXbjdnZU9VTWhpZkgxWHN2aVlJWThTbFhDb1E5RHZv?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "San Jose approves tax exemptions for fully-affordable housing projects - East Bay Times",
+      "authors": [],
+      "publisher": "East Bay Times",
+      "publisherUrl": "https://www.eastbaytimes.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT3Z1OS1rTW90WF83djE0QXdZOGtSYjJ3elFEWlBRU0lRRHFTUXBqWEo3dW14VFprYVBteU5xSGJ6UGR3U3lCV1BwNW1SbkY5NlVOWERBM0liWXhKRXhiS0Y2alo2azlKY2c4MFBKZ1k1ZjkzUXR4UVpXbjdnZU9VTWhpZkgxWHN2aVlJWThTbFhDb1E5RHZv?oc=5",
+      "publicationDate": "2026-12-03T22:32:08.000Z",
+      "retrievalDate": "2026-12-05T21:30:10.461Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-84a1ab3d50e2c90a",
       "dedupeKey": "doi:10.21203/rs.3.rs-11837282/v1",
