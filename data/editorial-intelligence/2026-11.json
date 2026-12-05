@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-12-04T16:52:49Z",
+  "generated_through": "2026-12-05T16:12:23Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1255,6 +1255,41 @@
           "initial_site_period": "2026-11-23/2026-12-13",
           "basis": "November 5 plan, not a live bed-availability listing"
         }
+      },
+      {
+        "id": "PROG-SAN-MATEO-2026-2027-INCLEMENT-WEATHER",
+        "title": "San Mateo County Inclement Weather Program: seasonal plan",
+        "status": "DOCUMENTED CLAIM",
+        "evidence_tier": 2,
+        "last_verified": "2026-12-05",
+        "source_urls": [
+          "https://www.smcgov.org/hsa/news/overnight-shelter-offered-during-severe-weather"
+        ],
+        "source_locator": "County release, November 12, 2026; opening and activation/referral paragraphs.",
+        "date": "2026-11-12",
+        "indexed_date": "2026-12-05",
+        "geography": [
+          "San Mateo County"
+        ],
+        "authority": "San Mateo County Human Services Agency",
+        "season": "2026-11-15/2027-04-15",
+        "prior_state": "No matching seasonal-plan entry in the reviewed November intake or news archive.",
+        "what_changed": "Indexed the County's November announcement; this is retrospective coverage, not a new December activation.",
+        "implementation_status": "CONDITIONAL_ACTIVATION_PLAN_NOT_CURRENT_OPENING_VERIFICATION",
+        "documented_claim": "The County identifies the Event Center as the primary location when activated, with referrals through Coordinated Entry.",
+        "verification_scope": "Announcement and stated season verified; current activation, vacancies, attendance and outcomes not established.",
+        "why_it_matters": "Analysis: distinguishes a seasonal service framework from real-time access, reducing the risk of directing readers to an inactive site.",
+        "unresolved": [
+          "Current activation and access arrangements",
+          "Actual service delivery and outcomes"
+        ],
+        "news_archive_id": "NA-2026-11-12-SAN-MATEO-WINTER-PLAN",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DIGEST-2026-11"
+          }
+        ]
       }
     ],
     "claims_verification": [
@@ -1653,7 +1688,7 @@
         "version": "0.1",
         "public_url": null,
         "download_urls": [],
-        "last_verified": "2026-12-04",
+        "last_verified": "2026-12-05",
         "evidence_tier": 1,
         "source_urls": [],
         "prior_state": "November intake existed without a digest registry record or research entries.",
@@ -1698,7 +1733,8 @@
               "DEV-SF-2026-11-18-BUDGET-COMMITTEE-HOUSING-MEASURES",
               "DEV-SF-2026-11-20-PLANNED-SHELTER-CLOSURES",
               "DEV-SF-2026-11-23-INTERFAITH-WINTER-SCHEDULE",
-              "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES"
+              "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES",
+              "PROG-SAN-MATEO-2026-2027-INCLEMENT-WEATHER"
             ],
             "note": "Intake links do not imply complete coverage or cleared publication."
           },
@@ -1841,7 +1877,8 @@
               "DEV-ALAMEDA-2026-11-25-CERTIFIED-LOCAL-MEASURES",
               "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS",
               "LIT-US-DMASS-2026-15223-HUD-LOCAL-GOVERNMENTS",
-              "LIT-US-DRI-2026-00436-00439-COC"
+              "LIT-US-DRI-2026-00436-00439-COC",
+              "PROG-SAN-MATEO-2026-2027-INCLEMENT-WEATHER"
             ],
             "note": "Intake links do not imply complete coverage or cleared publication."
           },
@@ -1906,7 +1943,8 @@
               "JRN-MAGGIE-ANGST",
               "JRN-DAVID-SJOSTEDT",
               "SUP-ALAMEDA-2026-11-20-VENDOR-POOL-WITHDRAWN",
-              "SUP-ALAMEDA-2026-11-26-CERTIFIED-RESULTS"
+              "SUP-ALAMEDA-2026-11-26-CERTIFIED-RESULTS",
+              "PROG-SAN-MATEO-2026-2027-INCLEMENT-WEATHER"
             ],
             "note": "Intake links do not imply complete coverage or cleared publication."
           },
@@ -1949,6 +1987,10 @@
           {
             "type": "associated_with",
             "target": "RES-CA-2026-11-SOCIAL-HOUSING-RESIDENTS"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-SAN-MATEO-2026-2027-INCLEMENT-WEATHER"
           }
         ]
       }
@@ -3533,6 +3575,20 @@
           "label": "DRAFT / NOT PUBLISHED",
           "decision": "Created section-level assembly checklist. No completed digest, public page, archive entry or watermarked download claimed.",
           "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-05",
+      "ledger": "November seasonal-service reconciliation",
+      "dispositions": [
+        {
+          "item": "San Mateo winter plan",
+          "label": "DOCUMENTED CLAIM / RETROSPECTIVE ADDITION",
+          "decision": "Index November announcement and add source-linked archive item. Do not assert current opening or vacancies. Digest remains incomplete.",
+          "source_urls": [
+            "https://www.smcgov.org/hsa/news/overnight-shelter-offered-during-severe-weather"
+          ]
         }
       ]
     }
