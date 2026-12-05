@@ -27,6 +27,19 @@ export type NewsArchiveItem = {
  * signal, not an endorsement of the underlying reporting.
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
+{
+  "id": "NA-2026-11-12-SAN-MATEO-WINTER-PLAN",
+  "publishedAt": "2026-11-12",
+  "title": "San Mateo County documents conditional winter shelter plan",
+  "publisher": "San Mateo County Human Services Agency",
+  "geography": "San Mateo County",
+  "county": "San Mateo",
+  "topic": "Seasonal shelter · Service access",
+  "articleType": "documentary",
+  "sourceUrl": "https://www.smcgov.org/hsa/news/overnight-shelter-offered-during-severe-weather",
+  "intakeSource": "Manual editorial review",
+  "editorNote": "DOCUMENTED CLAIM · Tier 2 county announcement · Reviewed December 5, 2026. Retrospective November intake, not a new activation. The stated season is November 15, 2026–April 15, 2027. Current opening and vacancies are not verified; consult the County's current referral arrangements before traveling."
+},
   // ---------- NOVEMBER 2026 ----------
   {
     id: "NA-2026-11-23-SF-INTERFAITH-WINTER-SCHEDULE",
