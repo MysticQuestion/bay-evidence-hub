@@ -28,6 +28,19 @@ export type NewsArchiveItem = {
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
 {
+  "id": "NA-2026-12-01-GILROY-CAMP-HOPE-TRO",
+  "publishedAt": "2026-12-01",
+  "title": "December 1 order temporarily restrains Gilroy's Camp Hope clearance",
+  "publisher": "U.S. District Court, Northern District of California · via Justia",
+  "geography": "Gilroy",
+  "county": "Santa Clara",
+  "topic": "Encampments · Disability rights · Temporary judicial relief",
+  "articleType": "documentary",
+  "sourceUrl": "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/10",
+  "intakeSource": "Manual editorial review",
+  "editorNote": "VERIFIED order · Tier 1 court document · Reviewed December 6, 2026. Docket 10, pages 2–3 and 6: temporary restraints cover clearance, resident removal, property seizure and specified presence-based enforcement. The court found serious questions on the ADA claim, not a final violation. The order sets a December 14 hearing, with responses December 7 and 10; duration is limited unless extended. Later orders and actual compliance are not verified."
+},
+{
   "id": "NA-2026-11-12-SAN-MATEO-WINTER-PLAN",
   "publishedAt": "2026-11-12",
   "title": "San Mateo County documents conditional winter shelter plan",
