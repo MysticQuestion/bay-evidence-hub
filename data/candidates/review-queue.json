@@ -1,7 +1,120 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-05T21:30:10.461Z",
+  "updatedAt": "2026-12-06T21:29:20.137Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-6e63690f4fab3c55",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQl9HQzM1OTdwY1Z6WktxVXJET21wYkpyUGVTMTRUX0tZYXZzZnowYmphVk1DOGxIN1M5UGo2ZXd3UTRYQkpIZjhtZnhyNXFDVzRfU3BHVzNGRGpMRzh1MzhkX2RBa1V0c0ZZaVJ4eVZlME9wX2w4aC1CTE5jOGRJd2JNRVRROUxDQWVMRlRWbDVXel9SV1Q1SFJiay1mdElvLXozbDBmNW1tRnPSAbABQVVfeXFMTVhfd245LUV0MG9kTm5mdUhtVFdxR1VQWDlzRkpnN1YyT2NudFdMREVFdmZtQ0k5MFdsdGZRam5xVWpyajZGb2FSZlFzT1A4QlNzZnpIZ1JBZnZoV0NzdnR3SHRwM1ZuN3RqUEY4Y2NmbGMxUHk2aFpSZE9wRHA5dFZaYmstY0dGMEFmbEZQR2FneGtjQ3Rpai1SbWtZWTVWSnJGME9CLXczOHp0OVo0eEg?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "San Francisco opens 124-unit affordable housing community for veterans - KRON4",
+      "authors": [],
+      "publisher": "KRON4",
+      "publisherUrl": "https://www.kron4.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQl9HQzM1OTdwY1Z6WktxVXJET21wYkpyUGVTMTRUX0tZYXZzZnowYmphVk1DOGxIN1M5UGo2ZXd3UTRYQkpIZjhtZnhyNXFDVzRfU3BHVzNGRGpMRzh1MzhkX2RBa1V0c0ZZaVJ4eVZlME9wX2w4aC1CTE5jOGRJd2JNRVRROUxDQWVMRlRWbDVXel9SV1Q1SFJiay1mdElvLXozbDBmNW1tRnPSAbABQVVfeXFMTVhfd245LUV0MG9kTm5mdUhtVFdxR1VQWDlzRkpnN1YyT2NudFdMREVFdmZtQ0k5MFdsdGZRam5xVWpyajZGb2FSZlFzT1A4QlNzZnpIZ1JBZnZoV0NzdnR3SHRwM1ZuN3RqUEY4Y2NmbGMxUHk2aFpSZE9wRHA5dFZaYmstY0dGMEFmbEZQR2FneGtjQ3Rpai1SbWtZWTVWSnJGME9CLXczOHp0OVo0eEg?oc=5",
+      "publicationDate": "2026-12-06T19:57:20.000Z",
+      "retrievalDate": "2026-12-06T21:29:20.137Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-af4b4e04bd419f34",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMijAFBVV95cUxNMGNRc2RkT2tzUUVVUjFka2ltYmFtZDNMcEJzQjhaekNzV25ZZ0VpZEwxd2R2ckgzd0tfU1VVR1hrbzdQekxjekZaVkVmRTNMcU1XUDNkdmZzVWN0NHg0eFlvRTFYMkIzTkxwdmNSejNLTWJoZGowZ1lwbjhPeVVPdms1UmxyTk1PbE9vQQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Exclusive: Daniel Lurie wants to make a big change in how S.F. spends homeless funds. Advocates are worried - San Francisco Chronicle",
+      "authors": [],
+      "publisher": "San Francisco Chronicle",
+      "publisherUrl": "https://www.sfchronicle.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMGNRc2RkT2tzUUVVUjFka2ltYmFtZDNMcEJzQjhaekNzV25ZZ0VpZEwxd2R2ckgzd0tfU1VVR1hrbzdQekxjekZaVkVmRTNMcU1XUDNkdmZzVWN0NHg0eFlvRTFYMkIzTkxwdmNSejNLTWJoZGowZ1lwbjhPeVVPdms1UmxyTk1PbE9vQQ?oc=5",
+      "publicationDate": "2026-12-06T12:10:50.000Z",
+      "retrievalDate": "2026-12-06T21:29:20.137Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-699b1723a0b61402",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcXV6cDFSTnJmV3hSQjFiQTRkR0lOZlkzdnFTQXZBX05qak5ON1lkR3hxZ0xaTkVZMWlxRWcxbnRjdFBJRERFaGl5ckNuRjJKMWYtbjZvckNyRW9OdnNMUWdFdjAzTmRQUUw2ZzlpYVU2ZUlsOUZaQkVieWlIR1BpeE5XQXFCcU9fU3JFRHV4UUlFQkpfaFhXUzVuUUJTb2RyR2NFeEk2d0E0M0VtQm1HWUYxTDdaRUdMZmduM0VNdk1vWkxjTk03a1NUNmhNVFVYcnJlWU5OOA?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Gavin Newsom took on homelessness. As he exits, California’s crisis remains. - Daily Kos",
+      "authors": [],
+      "publisher": "Daily Kos",
+      "publisherUrl": "https://www.dailykos.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcXV6cDFSTnJmV3hSQjFiQTRkR0lOZlkzdnFTQXZBX05qak5ON1lkR3hxZ0xaTkVZMWlxRWcxbnRjdFBJRERFaGl5ckNuRjJKMWYtbjZvckNyRW9OdnNMUWdFdjAzTmRQUUw2ZzlpYVU2ZUlsOUZaQkVieWlIR1BpeE5XQXFCcU9fU3JFRHV4UUlFQkpfaFhXUzVuUUJTb2RyR2NFeEk2d0E0M0VtQm1HWUYxTDdaRUdMZmduM0VNdk1vWkxjTk03a1NUNmhNVFVYcnJlWU5OOA?oc=5",
+      "publicationDate": "2026-12-05T22:00:00.000Z",
+      "retrievalDate": "2026-12-06T21:29:20.137Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-550df6e5f56a7577",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVRyMjJCLVVzZkNaOW9ndnd1ZFhoZmdhakZ5YzJIWjdocG1xSzhtb2tPcThNVG8tTElPdnktbFRGZndRUm5QUjd6bUs4RmFIUXJKdTB3Wm1lQTcyZ1dXTmNDYmRfSEFIT3gtSVFyTlJhaVJta3Y2SXJfRXJjYmhtTG91LS1xeUZXTjdBS1F2ekpmOXNvZjdJ?oc=5",
