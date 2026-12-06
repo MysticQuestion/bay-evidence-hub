@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-05T16:12:23Z",
+  "generated_through": "2026-12-06T16:56:53Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -220,6 +220,44 @@
             "target": "LIT-US-DRI-2026-00436-00439-COC"
           }
         ]
+      },
+      {
+        "id": "LIT-US-CAND-2026-15056-GILROY-TRO",
+        "title": "Williams v. City of Gilroy: December 1 temporary restraining order",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-06",
+        "source_urls": [
+          "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/10"
+        ],
+        "source_locator": "Docket 10, order dated December 1, 2026; printed pages 2–3 (merits standard), 6 (operative relief and deadlines). Court document reproduced by Justia; PDF reviewed.",
+        "date": "2026-12-01",
+        "indexed_date": "2026-12-06",
+        "court": "U.S. District Court, Northern District of California",
+        "case_number": "26-cv-15056-VKD",
+        "geography": [
+          "Gilroy",
+          "Santa Clara County"
+        ],
+        "prior_state": "The order describes a planned Camp Hope closure; no matching entry in the reviewed November/December intake or news archive.",
+        "what_changed": "Court issued temporary restraints on clearance, resident removal, property seizure and specified presence-based enforcement pending a preliminary-injunction hearing.",
+        "legal_status": "TRO_ISSUED_NOT_FINAL_MERITS_JUDGMENT",
+        "verification_scope": "December 1 order verified, not a complete current docket. Court found serious questions on the ADA claim and expressly did not decide an actual ADA violation.",
+        "implementation_status": "Compliance, current occupancy and housing outcomes not independently verified.",
+        "deadlines_as_ordered": {
+          "city_response": "2026-12-07",
+          "plaintiff_reply": "2026-12-10",
+          "hearing": "2026-12-14T10:00:00-08:00",
+          "duration": "Effective immediately until hearing, no longer than fourteen days from issuance unless extended for good cause or party consent."
+        },
+        "unresolved": [
+          "Subsequent orders or schedule changes",
+          "City response and plaintiff reply",
+          "Compliance and resident outcomes"
+        ],
+        "why_it_matters": "Analysis: temporary judicial protection is distinct from a final disability-rights ruling or a permanent housing solution.",
+        "news_archive_id": "NA-2026-12-01-GILROY-CAMP-HOPE-TRO",
+        "relationships": []
       }
     ],
     "research_literature": [
@@ -560,6 +598,36 @@
           "decision": "At opening, Vercel production READY at 60c9b243e59a5fea9e278011392b6893bd814ce2. Lovable workspace lookup returned internal error; continued via GitHub/Vercel. No DNS/auth/payment change, new image, Canva asset or document export; no reporting removed. November digest still incomplete. Existing branding/photo integrity validator preserved; mobile and full contrast audit not completed.",
           "source_urls": [
             "https://bay-evidence-kxcedclwg-mysticquestions-projects.vercel.app/"
+          ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-06",
+      "ledger": "newsroom run 2026-12-06",
+      "dispositions": [
+        {
+          "item": "Gilroy Camp Hope",
+          "label": "VERIFIED ORDER / NEW INTAKE",
+          "decision": "Index December 1 order with original event date. Use serious-questions standard from the order rather than stronger secondary characterization. No new December 6 ruling asserted.",
+          "source_urls": [
+            "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/10"
+          ]
+        },
+        {
+          "item": "Federal CoC coverage",
+          "label": "CONTINUITY / NO DUPLICATE",
+          "decision": "December 4 Multifamily Dive article concerns the already-indexed November 20 ruling. No later appellate disposition established in this scan.",
+          "source_urls": [
+            "https://www.multifamilydive.com/news/hud-homelessness-program-funding-criteria-struck-down-by-court/876176/"
+          ]
+        },
+        {
+          "item": "Scope and release",
+          "label": "PARTIAL REVIEW",
+          "decision": "Opening production READY at 7e5f28f05329fcc1ffc62a3a61e8a0e5ae798d4e. Lovable returned internal error; continue through GitHub/Vercel. November digest remains held; no new PDF/Canva asset, photo, journalist entry, historical deletion, DNS/auth/payment or layout change. No comprehensive mobile or contrast audit completed.",
+          "source_urls": [
+            "https://bay-evidence-2rg08vzip-mysticquestions-projects.vercel.app/"
           ]
         }
       ]
