@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-06T16:56:53Z",
+  "generated_through": "2026-12-07T08:30:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -212,6 +212,78 @@
           "Recipient rows and award totals",
           "California and Bay Area recipients",
           "Grant periods, disbursement and utilization"
+        ],
+        "relationships": []
+      },
+      {
+        "id": "FUND-ALAMEDA-2026-12-08-SHELTER-BED-NIGHT-MASTER-CONTRACT-PROPOSED",
+        "title": "Proposed Alameda County emergency-shelter master contract No. 902826, $49,952,956 pooled, Jan. 1, 2027-June 30, 2028 (Board Dec. 8, item 19)",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-07",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_SSA_415261.pdf",
+          "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8198"
+        ],
+        "source_locator": "Board letter dated Dec. 2, 2026 (pp. 1-3), financial recommendation forms, Attachment A.",
+        "date": "2026-12-02",
+        "indexed_date": "2026-12-07",
+        "geography": [
+          "Alameda County"
+        ],
+        "authority": "Alameda County Health; Social Services Agency; Board of Supervisors (pending)",
+        "prior_state": "Shelter bed-night contracts administered by SSA under annual renewals (latest AIP approval Apr. 26, 2022); Board directed transition to AC Health H&H on Oct. 28, 2025.",
+        "what_changed": "Proposal: master contract 902826 and 14 services-as-needed bed-night-rate agreements, competitive procurement waived; funding Measure W $30,857,792, County GF $16,211,179, HHAP 6 $2,776,970, HHAP 4 $107,015; $4,000,000 in FY26-27 budget, +$12,650,985 appropriation requested, $33,301,971 to be requested FY27-28. County says 813 beds, 14 providers, 3,325 households served FY25-26.",
+        "reported_amount_usd": 49952956,
+        "monetary_stage": "PROPOSED_AUTHORITY_NOT_APPROVED",
+        "verification_scope": "Board letter read in full; totals add up. HHAP Round 4/6 amounts are reversed between two sentences of the financing paragraph. Bed and household counts are County claims.",
+        "implementation_status": "Not approved; Board vote Dec. 8.",
+        "publication_state": "published",
+        "why_it_matters": "Analysis: sets the County's shelter payment model for 18 months during the move from SSA to County Health.",
+        "unresolved": [
+          "Board action Dec. 8",
+          "Bed-night rate amount (not stated in the letter)",
+          "Executed agreements"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS"
+          }
+        ]
+      },
+      {
+        "id": "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS",
+        "title": "Alameda County Board approvals, Nov. 17 and 24, 2026: shelter master contract +$8,780,273; CoC services, youth, HMIS and NOFO-consulting contracts",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-07",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/GENERAL%20ADMINISTRATION/Consent%20Calendar/CBS_415278.pdf",
+          "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8198",
+          "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+        ],
+        "source_locator": "Draft summary action minutes attached to Dec. 8 agenda item 61: Nov. 17 items 9, 14, 36, 39; Nov. 24 items 9-12.",
+        "date": "2026-11-24",
+        "indexed_date": "2026-12-07",
+        "geography": [
+          "Alameda County",
+          "Oakland",
+          "City of Alameda"
+        ],
+        "authority": "Alameda County Board of Supervisors",
+        "prior_state": "Held since Nov. 20 as UNVERIFIED outcomes: Granicus listed agenda and video but no minutes for Nov. 17 or Nov. 24.",
+        "what_changed": "Draft minutes record as 'Approved as recommended' (margin vote notation lists all five supervisors): Nov. 17 item 14 Housing Solutions for Health MC 902012 pool $45,001,009 -> $53,781,282 (Cardea N. County/Oakland +$4,552,870 to $12,962,488; Cardea S./E. +$502,400 to $6,731,135; HCEB Mid +$1,254,783 to $4,195,282; three navigation contracts +$2,470,220); item 9 SAMHSA block grant $3,037,636 accepted; item 36 Centro Legal cash-advance provision, no increase ($5,202,000); item 39 1247 McKay Ave $12,426,828 (A1 $6,926,828; Measure W $5,500,000). Nov. 24 item 9 Abode $4,164,134 and Oakland Housing Authority $903,641; item 10 Covenant House $1,475,486 and BACS +$493,236 to $14,062,995 (HHAP 4 appropriation $598,717); item 11 Bitfocus HMIS $5,983,787 (10/1/26-9/30/29); item 12 Kate Bristol Consulting +$207,500 to $474,158.",
+        "reported_amount_usd": 13227784,
+        "monetary_stage": "BOARD_APPROVED_CONTRACT_EXECUTION_DISBURSEMENT_AND_EXPENDITURE_NOT_VERIFIED",
+        "verification_scope": "Draft minutes only (approval of minutes scheduled Dec. 8). reported_amount_usd is the Nov. 24 items 9-12 total; Nov. 17 increases are listed in what_changed. Arithmetic checked.",
+        "implementation_status": "No executed contract, disbursement, bed count or placement verified.",
+        "publication_state": "published",
+        "why_it_matters": "Analysis: these are the County's main Oakland-area shelter, interim-housing and CoC service contracts for 2026-27; the approvals end a three-week gap in the public record.",
+        "unresolved": [
+          "Approved (non-draft) minutes",
+          "Executed contracts and disbursements",
+          "Beds, placements and outcomes"
         ],
         "relationships": []
       }
@@ -721,6 +793,75 @@
           ]
         }
       ]
+    },
+    {
+      "review_date": "2026-12-07",
+      "window": "2026-12-04T07:45:00-08:00/2026-12-07T08:30:00-08:00",
+      "ledger": "newsroom run 2026-12-07 (editorial/review desk)",
+      "dispositions": [
+        {
+          "item": "NAEH v. HUD (D.R.I.) Dec. 4 order ECF 65",
+          "label": "VERIFIED (order read in full)",
+          "decision": "Archive ruling entry updated: stay denied; Tier 1 awards by Dec. 11; compliance report Dec. 8; Tier 2 terms by Jan. 5, 2027 with 60-day window; motion to enforce granted in part.",
+          "responds_to": [
+            "LIT-US-DRI-2026-00436-HUD-COC-NOFO"
+          ],
+          "source_urls": [
+            "https://www.courtlistener.com/docket/73568402/65/national-alliance-to-end-homelessness-v-united-states-department-of/"
+          ]
+        },
+        {
+          "item": "HUD FY2026 CoC Tier 1 awards",
+          "label": "UNVERIFIED",
+          "decision": "No HUD announcement as of ~07:30 PT Dec. 7; court deadline Dec. 11. Recheck Dec. 8-11."
+        },
+        {
+          "item": "Alameda BOS Nov. 17 / Nov. 24 outcomes",
+          "label": "VERIFIED (draft minutes)",
+          "decision": "Alternative path: draft minutes attached to Dec. 8 agenda item 61 (Granicus archive still lists no minutes). Published brief and FUND record.",
+          "responds_to": [
+            "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/GENERAL%20ADMINISTRATION/Consent%20Calendar/CBS_415278.pdf"
+          ]
+        },
+        {
+          "item": "Alameda BOS Dec. 8 item 19 shelter bed-night master contract ($49,952,956)",
+          "label": "VERIFIED document; PROPOSAL",
+          "decision": "Published proposal brief and FUND record; items 9 and 13 noted in brief.",
+          "responds_to": [
+            "FUND-ALAMEDA-2026-12-08-SHELTER-BED-NIGHT-MASTER-CONTRACT-PROPOSED"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_SSA_415261.pdf"
+          ]
+        },
+        {
+          "item": "Oakland Life Enrichment Committee Dec. 8 (27-0214 CHS funding updates)",
+          "label": "VERIFIED scheduling",
+          "decision": "No change: final agenda (printed Nov. 25) lists 27-0214 as item 3, matching the published Nov. 30 brief. Legistar web API returned HTTP 500 on Dec. 7; agenda read from the oakinfo.org mirror.",
+          "source_urls": [
+            "https://oakinfo.org/docs/legistar/2026-12-08-9629-agenda.pdf"
+          ]
+        },
+        {
+          "item": "City of Alameda Warming Shelter opening",
+          "label": "DOCUMENTED CLAIM (schedule)",
+          "decision": "No change: provider, library and ECS pages restate the Dec. 1-Apr. 30 schedule; no post-opening confirmation or utilization found."
+        },
+        {
+          "item": "Other desk Dec. 4-6 publications (social-housing research, San Mateo winter plan, Gilroy Camp Hope TRO)",
+          "label": "Other desk",
+          "decision": "Not duplicated."
+        },
+        {
+          "item": "City of Oakland v. Elizabeth Williams",
+          "label": "DOCUMENTED CLAIM (allegations)",
+          "decision": "HOLD for editor review."
+        }
+      ],
+      "bounded": "Month-to-date intake only; not a digest."
     }
   ]
 }
