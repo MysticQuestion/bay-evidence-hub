@@ -960,12 +960,22 @@
         "legal_status": "HISTORICAL_ORDER_SUBJECT_TO_LATER_PROCEEDINGS",
         "holding": "The court vacated the $1.3 billion set-aside and prohibited categorical priority for transitional housing, supportive-services-only or new projects over existing or permanent housing projects.",
         "implementation_status": "No local award, disbursement or housing outcome verified.",
-        "verification_scope": "Historical order only. Do not use its original deadlines as current instructions; see linked December appeal.",
+        "verification_scope": "Historical November 20 order only. Its original deadlines were modified by the December 4 order; see the linked December record. Separate appellate proceedings and implementation remain unresolved.",
         "why_it_matters": "Analysis: funding-selection rules affect Bay Area providers; court action is not proof of grant receipt.",
         "relationships": [
           {
             "type": "associated_with",
             "target": "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL"
+          }
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-07",
+            "note": "Added December 4 deadline-modification cross-reference; historical event and prior holding preserved."
           }
         ]
       }
@@ -1878,9 +1888,10 @@
               "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS",
               "LIT-US-DMASS-2026-15223-HUD-LOCAL-GOVERNMENTS",
               "LIT-US-DRI-2026-00436-00439-COC",
-              "PROG-SAN-MATEO-2026-2027-INCLEMENT-WEATHER"
+              "PROG-SAN-MATEO-2026-2027-INCLEMENT-WEATHER",
+              "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL"
             ],
-            "note": "Intake links do not imply complete coverage or cleared publication."
+            "note": "Intake links do not imply complete coverage. December 4 CoC order is a post-period follow-up, not a November event."
           },
           "bibliography": {
             "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
@@ -1957,9 +1968,10 @@
             "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
             "record_ids": [
               "SUP-ALAMEDA-2026-11-20-VENDOR-POOL-WITHDRAWN",
-              "SUP-ALAMEDA-2026-11-26-CERTIFIED-RESULTS"
+              "SUP-ALAMEDA-2026-11-26-CERTIFIED-RESULTS",
+              "SUP-2026-12-04-COC-DISTRICT-DEADLINES"
             ],
-            "note": "Intake links do not imply complete coverage or cleared publication."
+            "note": "Includes a clearly dated post-period modification of November CoC deadlines; November historical coverage remains intact."
           },
           "charts_tables": {
             "status": "ASSEMBLY_AND_EDITOR_REVIEW_REQUIRED",
