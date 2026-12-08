@@ -1,7 +1,169 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-06T21:29:20.137Z",
+  "updatedAt": "2026-12-08T03:10:42.223Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-29e49e81dfd6d9b8",
+      "dedupeKey": "doi:10.1080/10530789.2026.2770143",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Considerations for vehicle residents experiencing homelessness: A review of western states point-in-Time counts",
+      "authors": [
+        "By Sam Lutzker",
+        "Ruth Tretter",
+        "Linda Barringer",
+        "Graham Pruss"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2770143",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2770143",
+      "publicationDate": "2026-12-07",
+      "retrievalDate": "2026-12-08T03:10:42.223Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-e8aa81f5fc043e14",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMimwFBVV95cUxPd181RXFzX0t2cVNuV2VDZ1NwX0UxUkZIcFpLWVM0TFZyTTQwTkRUS0psYWJPLUI2Q2NmVFoxODFCUm16ZzZ5d214VWVsMWtvWnhSNnZtdTdyZEdPSzQ1Z0dqTGtxdjFGaFhHM19pSnU4Uy1DaWJFYnpSMTRVX3FjT3hfR3FuU29nbFBZYWVxaXlzZ0FNbFNhZG5Kaw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Affordable housing project opens in San Francisco - KALW",
+      "authors": [],
+      "publisher": "KALW",
+      "publisherUrl": "https://www.kalw.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd181RXFzX0t2cVNuV2VDZ1NwX0UxUkZIcFpLWVM0TFZyTTQwTkRUS0psYWJPLUI2Q2NmVFoxODFCUm16ZzZ5d214VWVsMWtvWnhSNnZtdTdyZEdPSzQ1Z0dqTGtxdjFGaFhHM19pSnU4Uy1DaWJFYnpSMTRVX3FjT3hfR3FuU29nbFBZYWVxaXlzZ0FNbFNhZG5Kaw?oc=5",
+      "publicationDate": "2026-12-07T19:16:00.000Z",
+      "retrievalDate": "2026-12-08T03:10:42.223Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4d7e3de27544fd43",
+      "dedupeKey": "doi:10.1186/s12954-026-01568-x",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area permanent supportive housing shelter systems",
+      "title": "Low-barrier harm reduction and sexual health resource needs among Veterans in permanent supportive housing: a cross-sectional needs assessment",
+      "authors": [
+        "Tessa Rife-Pennington",
+        "Michael P. Douglas",
+        "Nikki Kalani Apana",
+        "Sree Sinha",
+        "David L. Pennington"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12954-026-01568-x",
+      "canonicalUrl": "https://doi.org/10.1186/s12954-026-01568-x",
+      "publicationDate": "2026-12-07",
+      "retrievalDate": "2026-12-08T03:10:42.223Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3b30efd538aaab32",
+      "dedupeKey": "doi:10.3390/healthcare14234221",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Volunteers’ Perspectives on Mental Health and Care Coordination for People Experiencing Homelessness: A Qualitative Focus Group Study",
+      "authors": [
+        "Bárbara Santamarta-Fernández",
+        "Elena Andina-Díaz",
+        "Estefanía Vázquez-García",
+        "Elena Fernández-Martínez"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/healthcare14234221",
+      "canonicalUrl": "https://doi.org/10.3390/healthcare14234221",
+      "publicationDate": "2026-12-05",
+      "retrievalDate": "2026-12-08T03:10:42.223Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-6e63690f4fab3c55",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQl9HQzM1OTdwY1Z6WktxVXJET21wYkpyUGVTMTRUX0tZYXZzZnowYmphVk1DOGxIN1M5UGo2ZXd3UTRYQkpIZjhtZnhyNXFDVzRfU3BHVzNGRGpMRzh1MzhkX2RBa1V0c0ZZaVJ4eVZlME9wX2w4aC1CTE5jOGRJd2JNRVRROUxDQWVMRlRWbDVXel9SV1Q1SFJiay1mdElvLXozbDBmNW1tRnPSAbABQVVfeXFMTVhfd245LUV0MG9kTm5mdUhtVFdxR1VQWDlzRkpnN1YyT2NudFdMREVFdmZtQ0k5MFdsdGZRam5xVWpyajZGb2FSZlFzT1A4QlNzZnpIZ1JBZnZoV0NzdnR3SHRwM1ZuN3RqUEY4Y2NmbGMxUHk2aFpSZE9wRHA5dFZaYmstY0dGMEFmbEZQR2FneGtjQ3Rpai1SbWtZWTVWSnJGME9CLXczOHp0OVo0eEg?oc=5",
