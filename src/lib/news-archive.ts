@@ -862,17 +862,17 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-09-18-062",
     publishedAt: "2026-09-18",
-    updatedAt: "2026-12-02",
-    title: "HUD appeals ruling on 2026 homelessness grants",
-    publisher: "U.S. Department of Housing and Urban Development",
+    updatedAt: "2026-12-07",
+    title: "December 4 court order revises HUD homelessness-grant deadlines",
+    publisher: "U.S. District Court, District of Rhode Island",
     geography: "United States · Bay Area Continuums of Care",
     county: "Regional",
     topic: "Continuum of Care · Federal funding · Application deadline · Litigation implementation",
     articleType: "documentary",
-    sourceUrl: "https://content.govdelivery.com/attachments/USHUDOPA/2026/12/01/file_attachments/3877057/NAEH%20v.%20HUD%20%26%20Wash.%20v.%20HUD%20%28CA1%29%20-%20HUD%20Emergency%20Stay%20Motion%20%28FILED%2026-2354%29.pdf",
+    sourceUrl: "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.65.0.pdf",
     intakeSource: "Manual editorial review",
     editorNote:
-      "Update December 2: VERIFIED filing · Tier 1 · HUD filed a December 1 emergency stay motion in First Circuit appeals 26-2354 and 26-2355. Its motion reports a November 30 administrative stay of the December 1 Tier 1 deadline; that later district-court order has not been independently inspected. A request is not a granted stay. No Bay Area award or payment is established. Original September review retained for chronology, not current application guidance: Primary federal grant listing, version 5, last updated September 18. Applications close September 30 at 8 p.m. Eastern. The listed $4.04 billion program total and 7,000 expected awards are competition parameters—not awards, obligations, expenditures, final litigation outcomes, or evidence of housing effects.",
+      "Update December 7: VERIFIED order · Evidence tier 1 · The December 4 district-court order denies HUD’s stay request in that court. It changes the original December 1/December 31 timetable: Tier 1 awards by December 11, 2026; new Tier 2 competition terms by January 5, 2027, then 60 days to apply. A compliance report is due December 8. These are deadlines as ordered, not proof of awards or payments. No later First Circuit disposition is established by this review. Primary order pp. 2–5; this is distinct from the appellate stay request. Historical update December 2: VERIFIED filing · Tier 1 · HUD filed a December 1 emergency stay motion in First Circuit appeals 26-2354 and 26-2355. Its motion reports a November 30 administrative stay of the December 1 Tier 1 deadline; that later district-court order has not been independently inspected. A request is not a granted stay. No Bay Area award or payment is established. Original September review retained for chronology, not current application guidance: Primary federal grant listing, version 5, last updated September 18. Applications close September 30 at 8 p.m. Eastern. The listed $4.04 billion program total and 7,000 expected awards are competition parameters—not awards, obligations, expenditures, final litigation outcomes, or evidence of housing effects.",
   },
   {
     id: "NA-2026-09-23-061",

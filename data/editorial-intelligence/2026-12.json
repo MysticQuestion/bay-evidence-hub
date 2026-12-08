@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-07T07:30:00-08:00",
+  "generated_through": "2026-12-07T16:48:04.932Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -366,6 +366,60 @@
         "why_it_matters": "Analysis: temporary judicial protection is distinct from a final disability-rights ruling or a permanent housing solution.",
         "news_archive_id": "NA-2026-12-01-GILROY-CAMP-HOPE-TRO",
         "relationships": []
+      },
+      {
+        "id": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL",
+        "title": "December 4 CoC order denies district-court stay and revises deadlines",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-07",
+        "source_urls": [
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.65.0.pdf",
+          "https://docs.justia.com/cases/federal/district-courts/rhode-island/ridce/1:2026cv00439/62592/70"
+        ],
+        "source_locator": "Document 65 in 26-cv-436, filed December 4, 2026; pp. 2–3 (stay), pp. 3–5 (deadlines and reporting). Court order accessed through CourtListener; parallel docket 70 in 26-cv-439.",
+        "date": "2026-12-04",
+        "indexed_date": "2026-12-07",
+        "court": "U.S. District Court, District of Rhode Island",
+        "case_numbers": [
+          "1:26-cv-00436-MSM-AEM",
+          "1:26-cv-00439-MSM-AEM"
+        ],
+        "geography": [
+          "United States",
+          "California",
+          "Bay Area"
+        ],
+        "prior_state": "November 20 order set December 1 and December 31 deadlines. Bay Evidence's December 2 update documented HUD's December 1 appellate stay request and attributed an earlier administrative deadline stay to HUD.",
+        "what_changed": "The district court denied a stay pending appeal and modified the award timetable: Tier 1 awards by December 11, 2026; publication of new Tier 2 competition terms by January 5, 2027, followed by 60 days for applications.",
+        "legal_status": "DISTRICT_COURT_STAY_DENIED_DEADLINES_MODIFIED",
+        "verification_scope": "December 4 order verified. This is not a determination of the separate First Circuit stay request; no later appellate disposition established in this review. The mirrored appellate docket states it was last retrieved December 1.",
+        "implementation_status": "Court-ordered procedures, not verified awards, disbursements, provider receipts or housing outcomes.",
+        "deadlines_as_ordered": {
+          "tier_1_compliance_report": "2026-12-08",
+          "tier_1_awards": "2026-12-11",
+          "tier_2_terms_publication": "2027-01-05",
+          "tier_2_application_window": "60 days from publication; calendar closing date not established.",
+          "tier_2_reporting": "Compliance report with publication; status reports every 30 days thereafter until awards; final report within 30 days after awards."
+        },
+        "operative_limits": "Tier 1 awards may go only to projects ranked in Tier 1 by CoCs, without vacated provisions. Remaining funds go through the new Tier 2 competition. Motion to enforce granted in part; request for internal directives within 24 hours denied.",
+        "why_it_matters": "Analysis: Bay Area providers have a revised court-ordered timetable to monitor, but local funding continuity still requires award and payment evidence.",
+        "unresolved": [
+          "Later appellate or district-court orders",
+          "December 8 compliance filing",
+          "Award notices and provider-level disbursements"
+        ],
+        "news_archive_id": "NA-2026-09-18-062",
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "LIT-US-DRI-2026-00436-00439-COC"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION"
+          }
+        ]
       }
     ],
     "research_literature": [
@@ -430,6 +484,31 @@
           {
             "type": "associated_with",
             "target": "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL"
+          }
+        ]
+      },
+      {
+        "id": "SUP-2026-12-04-COC-DISTRICT-DEADLINES",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-07",
+        "source_urls": [
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.65.0.pdf"
+        ],
+        "date": "2026-12-04",
+        "recorded_date": "2026-12-07",
+        "prior_state": "November 20 order's original December 1 and December 31 deadlines.",
+        "what_changed": "December 4 order replaces those dates with December 11 Tier 1 awards and January 5 publication of Tier 2 terms, followed by an application window.",
+        "supersession_scope": "Deadline provisions only; not a wholesale reversal of the November 20 holding and not an appellate ruling.",
+        "public_update_note": "December 7 archive update retains September publication date and December 2 note as historical context.",
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "LIT-US-DRI-2026-00436-00439-COC"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL"
           }
         ]
       }
@@ -862,6 +941,52 @@
         }
       ],
       "bounded": "Month-to-date intake only; not a digest."
+    },
+    {
+      "review_date": "2026-12-07",
+      "ledger": "newsroom run 2026-12-07",
+      "dispositions": [
+        {
+          "item": "CoC litigation continuity",
+          "label": "VERIFIED ORDER / EXISTING COVERAGE UPDATE",
+          "decision": "Review December 4 primary order. Add litigation and limited supersession records; update existing archive entry instead of creating a duplicate. District-court denial is not an appellate disposition. No award or payment verified.",
+          "source_urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.65.0.pdf"
+          ]
+        },
+        {
+          "item": "Gilroy response deadline",
+          "label": "FOLLOW-UP / NO NEW FILING VERIFIED",
+          "decision": "Rechecked December 1 order and attempted docket follow-up. December 7 is the as-ordered response deadline, not evidence of filing, missed deadline or compliance. No later action established; retain existing event date and caveats.",
+          "source_urls": [
+            "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/10",
+            "https://dockets.justia.com/docket/california/candce/5:2026cv15056/485377"
+          ]
+        },
+        {
+          "item": "Oakland outreach procurement",
+          "label": "SECONDARY LEAD / DEADLINE HELD",
+          "decision": "Secondary listings now show an apparent December 4 to December 18 deadline extension for RFP 436561. Operative primary addendum not verified; do not publish a current submission deadline or contract award.",
+          "source_urls": [
+            "https://govtribe.com/file/government-file/addendum-01-rfp-for-homeless-mobile-outreach-services-dot-pdf"
+          ]
+        },
+        {
+          "item": "Production versus canonical delivery",
+          "label": "PARTIAL PASS / MISMATCH CONFIRMED",
+          "decision": "Opening Vercel production READY at ca1c54e7cf2658b2f385a6ac3e011bc1e4b7cadb. Fresh browser shows newer charcoal homepage, top shelter flyer and Gilroy archive headline on Vercel; bayevidence.com still shows October-focused older homepage. Vercel desktop viewport 1363 CSS pixels/document width 1348; no horizontal overflow, missing img alt, broken loaded images or Lovable body/meta text. Captured error log contained a browser-extension metadata error, not an identified site error. Full mobile, contrast and server-runtime audits not completed. No DNS/auth/payment changes.",
+          "source_urls": [
+            "https://bayevidence.com/",
+            "https://bay-evidence-iajr3ekbd-mysticquestions-projects.vercel.app/"
+          ]
+        },
+        {
+          "item": "Monthly package and unchanged areas",
+          "label": "INCOMPLETE / NO ACTION",
+          "decision": "Cross-link December CoC follow-up in November digest watch/supersession sections without reclassifying it as a November event. November digest still held for assembly, reconciliation, chart/table checks and approved watermarked export. Lovable workspace lookup returned internal error; continued via GitHub/Vercel. No reporting removed, new media, logo, journalist record, visual change or downloadable artifact.",
+          "source_urls": []
+        }
+      ]
     }
   ]
 }
