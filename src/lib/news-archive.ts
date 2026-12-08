@@ -14,6 +14,12 @@ export type NewsArchiveItem = {
   sourceUrl: string;
   intakeSource: "IFTTT · Google News RSS" | "Manual editorial review";
   editorNote?: string;
+  /**
+   * Set when this item was folded into another archive item (duplicate coverage).
+   * Folded items are kept as records but not listed on /news, the homepage or news.xml;
+   * their id stays a working anchor on /news that resolves to the surviving item.
+   */
+  mergedInto?: string;
 };
 
 /**
@@ -27,6 +33,48 @@ export type NewsArchiveItem = {
  * signal, not an endorsement of the underlying reporting.
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
+  {
+    id: "NA-2026-12-08-OAKLAND-ICAC-SAFE-PARKING-GRANT-UNPAID",
+    publishedAt: "2026-12-08",
+    title: "Oakland approved up to $450,000 for church safe-parking sites in 2023, but no contract was ever signed and no money paid, city tells Oakland North",
+    publisher: "Oakland North (Quezia Arruda Cunha) · City of Oakland Resolution, File 23-0975",
+    geography: "Oakland",
+    county: "Alameda",
+    topic: "Safe parking · Vehicle dwellers · Homeless services contracts · Measure Q · Public spending",
+    articleType: "reporting",
+    sourceUrl: "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "PARTIALLY VERIFIED · 2023 Council action from City of Oakland legislative records (Tier 1, read through the Legistar file summary and a public mirror of the resolution text; the Legistar page itself could not be fetched directly) · non-payment is an attributed City statement reported by Oakland North (Tier 3) · Reviewed December 8. On December 19, 2023, the Oakland City Council adopted a resolution (File 23-0975, recorded as adopted; the file lists Resolution 90030 C.M.S.) awarding the Interfaith Council of Alameda County a grant of up to $450,000 for one or more safe overnight parking programs for people living in vehicles, for calendar year 2024, paid from the Measure Q fund balance. A December 28, 2023 City news release from then-Councilmember Rebecca Kaplan, a sponsor, quoted the Interfaith Council’s leader describing a “commitment of funding of $450,000” to expand to three church sites. Oakland North reported December 8, 2026 that the group never received the money; a City spokesperson told the outlet that “no contract was executed and no payments have been authorized, nor is funding available in the current City budget.” The outlet reports that the City Administrator had not answered whether the money was available when the Council acted, and that the Interfaith Council’s leader, the Rev. Ken Chambers, says the donation-funded lot at West Side Missionary Baptist Church still operates and serves about 1,000 people a month (his estimate, not independently verified). What is established: the Council authorized a grant ceiling. What is not: any executed agreement, disbursement or spending, or why the grant was never carried out. A Council authorization is not money appropriated to or paid to a provider.",
+  },
+  {
+    id: "NA-2026-12-04-ALAMEDA-BOS-NOV-HOMELESS-CONTRACT-APPROVALS",
+    publishedAt: "2026-12-04",
+    title: "Alameda County supervisors approved $8.8M more for shelter and interim housing and $12.5M in new homeless-services and data contracts in November, draft minutes show",
+    publisher: "Alameda County Board of Supervisors · Draft summary action minutes, November 17 and 24, 2026 (Dec. 8 agenda item 61)",
+    geography: "Alameda County · Oakland",
+    county: "Alameda",
+    topic: "Shelter and interim housing contracts · Continuum of Care · Homeless data system · Affordable housing · Public spending",
+    articleType: "documentary",
+    sourceUrl: "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/GENERAL%20ADMINISTRATION/Consent%20Calendar/CBS_415278.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Board approvals VERIFIED as recorded in DRAFT minutes (Tier 1; the Board is scheduled to approve the minutes December 8) · Reviewed December 7. Alameda County's November 17 and 24 Board of Supervisors minutes, which the County had not posted on its meeting archive, are attached in draft to the Board's December 8 agenda (item 61). They record each item below as \u201cApproved as recommended,\u201d with the margin vote notation listing all five supervisors. November 17 (item 14): the Board raised the pooled ceiling of the Housing Solutions for Health master contract for shelter operations and support services from $45,001,009 to $53,781,282 (+$8,780,273), term unchanged through June 30, 2027. Within it, Cardea Health's housing-assistance and interim-housing contract for North County and Oakland rose by $4,552,870 to $12,962,488 and was extended to June 30, 2027; Cardea's South and East County contract rose $502,400 to $6,731,135; Housing Consortium of the East Bay's Mid-County contract rose $1,254,783 to $4,195,282; and three housing-navigation contracts (Bay Area Community Services, Building Opportunities for Self-Sufficiency and Cardea) rose a combined $2,470,220. The Board also accepted a $3,037,636 federal mental-health block grant for services to seriously mentally ill homeless residents (item 9); let Centro Legal de la Raza advance emergency cash under its existing $5,202,000 homelessness-prevention and anti-displacement contract (item 36); and approved $12,426,828 for Mercy Housing's 1247 McKay Avenue affordable housing project in the City of Alameda ($6,926,828 in Measure A1 bond funds and $5,500,000 in Measure W homelessness new-construction funds; item 39). November 24: new one-year Continuum of Care housing and supportive-services contracts with Abode Services ($4,164,134) and the Oakland Housing Authority ($903,641) (item 9); a $1,475,486 Covenant House California contract for homeless transition-age youth and a $493,236 increase, to $14,062,995, in Bay Area Community Services' housing-placement contract, with $598,717 in state HHAP Round 4 money budgeted (item 10); a three-year, $5,983,787 contract with Bitfocus for the County's Homeless Management Information System (item 11); and a $207,500 increase, to $474,158, for consulting on the County's annual HUD Continuum of Care application (item 12). Those four November 24 items add up to $13,227,784 in new or added authority; the headline's $12.5M covers the new services and data contracts (Abode, Oakland Housing Authority, Covenant House, Bitfocus). These are approvals of contract ceilings: they do not show money paid, beds added or people housed, and several contracts are retroactive to October 1. Next: the approved minutes on December 8.",
+  },
+  {
+    id: "NA-2026-12-02-ALAMEDA-SHELTER-BED-NIGHT-MASTER-CONTRACT",
+    publishedAt: "2026-12-02",
+    title: "Alameda County asks supervisors Tuesday to approve a $50M, 18-month contract pool for its 813 emergency shelter beds as the system moves to County Health",
+    publisher: "Alameda County Health and Social Services Agency · Board letter dated December 2, 2026 (Board of Supervisors, December 8, item 19)",
+    geography: "Alameda County",
+    county: "Alameda",
+    topic: "Emergency shelter · Shelter funding · Measure W · HHAP · Public spending",
+    articleType: "documentary",
+    sourceUrl: "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_SSA_415261.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "PROPOSAL · VERIFIED board letter and agenda listing (Tier 1, read in full) · program figures are DOCUMENTED CLAIMS from the County · Reviewed December 7. Alameda County Health and the Social Services Agency ask the Board of Supervisors on December 8 to approve a new emergency-shelter master contract (No. 902826) for January 1, 2027 to June 30, 2028, with a pooled ceiling of $49,952,956, and 14 \u201cservices-as-needed\u201d agreements under it that pay providers a bed-night rate for occupied beds rather than fixed amounts. The letter says the Social Services Agency now oversees 813 shelter beds across 14 providers, which served 3,325 households in fiscal 2025-26, and that the bed-night rate is not meant to cover a shelter's full cost. The contracts carry out the Board's October 2025 direction to move the shelter system from the Social Services Agency to County Health's Housing and Homelessness Services with a new rate structure and systemwide standards. The 14 providers are Abode Services, BOSS, Building Futures, Covenant House California, East Oakland Community Project, South Hayward Parish, Insight Housing, Love Never Fails, Open Heart Kitchen, Ruby's Place, SAVE, The Salvation Army, La Familia and Tri-Valley Haven. Staff ask the Board to waive competitive bidding, saying the County buys all available beds from qualified providers at a standard rate. Funding: Measure W Home Together Fund $30,857,792, County General Funds $16,211,179, state HHAP Round 6 $2,776,970 and HHAP Round 4 $107,015 (the totals add up); $4,000,000 is already in this year's budget, a $12,650,985 appropriation increase is requested, and $33,301,971 would be requested in the 2027-28 budget. One inconsistency: the financing paragraph assigns $107,015 to HHAP Round 4 and $2,776,970 to Round 6, but the next sentence reverses them. On the same agenda, item 9 would add $743,466 to the separate shelter master contract the Board raised on November 17 (to $54,524,748), and item 13 would extend the County's $17.4 million HHAP Round 3 grant to June 2030, accept up to $13,748,550 in remaining HHAP Round 5 funds, and authorize an HHAP Round 7 application. Nothing here is approved until the Board votes; a contract ceiling is not money spent or beds added.",
+  },
 {
   "id": "NA-2026-12-01-GILROY-CAMP-HOPE-TRO",
   "publishedAt": "2026-12-01",
@@ -53,7 +101,51 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   "intakeSource": "Manual editorial review",
   "editorNote": "DOCUMENTED CLAIM · Tier 2 county announcement · Reviewed December 5, 2026. Retrospective November intake, not a new activation. The stated season is November 15, 2026–April 15, 2027. Current opening and vacancies are not verified; consult the County's current referral arrangements before traveling."
 },
+  {
+    id: "NA-2026-11-17-OAKLAND-ANTI-DISPLACEMENT-REPORT",
+    publishedAt: "2026-11-17",
+    updatedAt: "2026-12-04",
+    title: "Oakland's anti-displacement report: 884 households got prevention aid as eviction notices rose 11% in 2025-26",
+    publisher: "City of Oakland Housing & Community Development · Legistar file 27-0162",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Homelessness prevention · Eviction notices · Rent Adjustment Program · Anti-displacement",
+    articleType: "documentary",
+    sourceUrl: "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "DOCUMENTED CLAIM for program outputs and outcomes; arithmetic checked except the report's stated per-household average (see note); committee action VERIFIED · Tier 1 City staff report and official meeting record · Reviewed November 18. On November 17, Oakland's Community & Economic Development Committee received the Housing & Community Development Department's informational report on anti-displacement programs for fiscal year 2025-26 (file 27-0162) and forwarded it to the full City Council for December 1, 2026. The meeting minutes are still in draft. The report says the City's targeted homelessness-prevention program, administered by Bay Area Community Services, gave financial assistance to 884 households across all funding sources, disbursing $3,774,923.02. The report's table also lists an average of $4,614.82 per household; that stated average does not match $3,774,923.02 divided by 884 households (about $4,270), and the report does not explain the difference; 580 of those 884 households (65.6%) were Black. City funding alone served 496 households against a contractual goal of 347. The report's claim that 93% of clients stayed housed three months later rests on 65 of 70 survey responses, from 375 surveys sent (a 19% response rate), so the housed rate for the other households is unknown. The Rent Adjustment Program received 292 petitions, 36 fewer than the prior year; 164 tenant petitions cited decreased housing services. It reported about $13.63 million in revenue and $8.8 million in expenses. Landlords filed 5,599 eviction notices with the City in FY 2025-26, up from 5,042 the prior year (+11%); the report's reason table attributes 91.2% to failure to pay rent, and ZIP code 94612 had the most notices (1,377). A notice is not an eviction: HCD says it does not track how many notices become court filings. The report's own tables do not reconcile: they total 5,599 notices overall, 5,588 by ZIP code and 5,557 by stated reason. The report cites Oakland's 19.6% Point-in-Time decline from 2024 to 2026 (5,485 to 4,410 people) and says the County's PIT report lists expanded prevention among likely contributing factors. That is an attributed claim; neither document isolates prevention's effect on the count. This is an informational report: it does not appropriate, award or change any program. Update December 4: the full City Council received and filed the report on December 1 (item 6.15; Legistar status Filed, December 1; draft minutes printed December 2). Receiving an informational report approves no money or program change, and the table mismatches noted above were not corrected in the posted file.",
+  },
   // ---------- NOVEMBER 2026 ----------
+  {
+    id: "NA-2026-11-23-OAKLAND-CHS-FUNDING-UPDATES",
+    publishedAt: "2026-11-23",
+    title: "Oakland staff seek $577,039 more for six homeless-service contracts and float a $15.9M plan for the next state HHAP round",
+    publisher: "City of Oakland Human Services Department \u00b7 Legistar file 27-0214 \u00b7 Life Enrichment Committee, December 8, 2026",
+    geography: "Oakland \u00b7 Alameda County",
+    county: "Alameda",
+    topic: "Homeless services contracts \u00b7 Shelter \u00b7 HHAP funding \u00b7 Public spending",
+    articleType: "documentary",
+    sourceUrl: "https://oakland.legistar1.com/oakland/attachments/9088f9a2-1a44-4bf8-bb81-9aa3b9dc8c2e.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "VERIFIED staff report and draft resolution (Tier 1, read in full) \u00b7 performance figures are DOCUMENTED CLAIMS from the City \u00b7 Reviewed November 30. Oakland's Human Services Department asks the City Council to raise the spending caps on six existing homeless-service contracts by a combined $577,039, paid from state HHAP Rounds 4-6 ($524,747) and Measure Q ($52,292). Youth Spirit Artworks' Tiny Homes transitional housing for young adults would get the largest increase, $413,265 (to $2,013,265), because staff say the current grant will run out before the term ends. Smaller increases go to East Oakland Community Project's Crossroads shelter (+$52,292), St. Vincent de Paul's emergency shelter (+$55,048), Lifelong Medical Care's mental health services at the California and Harrison hotels (+$23,937), and the Oakland Homeless Youth Housing Collaborative run by Covenant House (+$20,000) and EOCP (+$12,497). It would also waive the City's local and small business contracting rule for four Oakland-area providers. Staff write that without the increases, providers risk reduced capacity, layoffs or closures. For information only, the report lists a proposed $15,930,539 framework for HHAP Round 7, which the State has informally put at $24,276,838.97 for Oakland; that money is not yet appropriated. We checked the totals and they add up. One inconsistency: the report gives Youth Spirit Artworks' original term as ending September 30, 2027 but the contract table says June 30, 2027. This is a proposal. The Life Enrichment Committee hears it December 8, and nothing is approved, awarded or paid until Council acts and contracts are amended.",
+  },
+  {
+    id: "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING",
+    publishedAt: "2026-11-20",
+    updatedAt: "2026-12-08",
+    title: "Appeals court pauses HUD's Dec. 11 Tier 1 homelessness-grant deadline until Dec. 23; the rest of the Continuum of Care ruling stays in force",
+    publisher: "U.S. District Court, District of Rhode Island · National Alliance to End Homelessness v. HUD, No. 1:26-cv-00436 (Memorandum and Order, ECF 50)",
+    geography: "California \u00b7 Bay Area (federal rule with local consequences)",
+    county: "California",
+    topic: "Federal homelessness funding \u00b7 Continuum of Care \u00b7 Litigation",
+    articleType: "documentary",
+    sourceUrl: "https://www.govinfo.gov/content/pkg/USCOURTS-rid-1_26-cv-00436/pdf/USCOURTS-rid-1_26-cv-00436-1.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Update December 8: VERIFIED order · Tier 1 · on December 7 the U.S. Court of Appeals for the First Circuit administratively stayed the district court's December 11 deadline for HUD's Tier 1 awards until December 23, 2026 (clerk's order in appeals 26-2354 and 26-2355, filed on the district docket as ECF 67; we read the two-page order in full). The appeals court said it had received HUD's emergency motion for a stay pending appeal filed that day, consolidated the two appeals for motions and briefing, and stated that the administrative stay “does not apply to any other aspect of the injunction.” The plaintiffs must respond by December 11 at 5 p.m. and HUD may reply by December 15 at 5 p.m.; the court said it “intends to rule promptly.” An administrative stay is a temporary pause to allow briefing, not a ruling on the merits or on the stay motion itself. Under the order's terms, the other parts of the December 4 order, including the December 8 compliance report and the January 5 Tier 2 publication deadline, remain in force; as of about 7:20 a.m. Pacific December 8 no compliance report appeared on the CourtListener docket, which can lag PACER. We found no HUD announcement of Tier 1 awards, and no Bay Area award amount is established. Earlier reviews follow. VERIFIED court order (Tier 1, ECF 50 read in full text) · November 30 text order VERIFIED from its full docket text; other docket activity after November 23 is DOCUMENTED CLAIM from the CourtListener docket listing (filings not opened) · Reviewed December 1. On November 20, Judge Mary S. McElroy held that the $1.3 billion set-aside in HUD's 2026 CoC notice of funding opportunity (roughly one-third of about $4 billion) for transitional housing, supportive-services-only and new projects exceeded HUD's statutory authority; vacated and severed it; ordered HUD to pick Tier 2 projects, new and renewal, in score order; and enjoined HUD from applying any priority rule that categorically favors those project types over existing or permanent housing in implementing the 2026 NOFO. The order also vacates other challenged scoring criteria and finds the Local Policies Criterion violates the First Amendment rights of four nonprofit plaintiffs. It does not delay Tier 1 awards, which HUD must make by December 1; it orders Tier 2 reopened for resubmission until 11:59 p.m. Eastern (8:59 p.m. Pacific) on December 1 and Tier 2 awards by December 31, with compliance reports. Docket status: the court vacated the November 20 judgment entry by text order on November 23; both sides filed letters on the deadlines on November 24 and 25; on November 25 HUD filed an emergency motion to stay the order (relief requested by noon November 30) and a compliance status report. The court has not ruled on the stay in the listing reviewed. What is not established: any Bay Area or California award amount, any specific Continuum's ranking or resubmission, whether HUD will meet December 1, or whether the order will be stayed. County of Santa Clara is a named plaintiff in the NAEH case; the order text we read does not mention Alameda or Oakland. Local Alameda County CoC grants approved by the Board are tracked separately. Update November 30: the docket listing (last updated November 27) shows responses to HUD’s stay motion are due December 9 and the plaintiffs filed a notice about the motion on November 26. It lists no ruling on the stay, and no new opinion has been published. Update December 1: on November 30 the court issued a text order (read in full on the docket listing) that administratively stays the order’s December 1 deadlines, including the deadline for Tier 1 awards and the close of the Tier 2 resubmission period, until it rules on HUD’s stay motion. The plaintiffs did not oppose pausing the Tier 1 deadline but say they will oppose the rest of the motion. The order says nothing prevents HUD from making Tier 1 awards on or after December 1. The plaintiffs’ response is now due December 2 and HUD’s reply December 4, replacing the December 9 response date. The same day, the docket lists a HUD notice of appeal of the November 20 order to the First Circuit (No. 26-2354); we have not opened the notice. As of about 7:30 a.m. Pacific on December 1 we found no HUD announcement of Tier 1 awards. The December 1 deadlines are paused, not cancelled, and the November 20 ruling on the set-aside still stands unless the court or the First Circuit stays it. Update December 4 (docket text read on CourtListener, last updated December 4, 9:50 a.m. Eastern): on December 2 the plaintiffs filed their opposition to HUD's stay motion, with a declaration, and an emergency motion to enforce the order's requirement that HUD file a compliance report. On December 3 HUD filed a notice waiving its opportunity to reply, and the court then ordered HUD to file its response to the motion to enforce, and any reply supporting its stay motion, by noon Eastern (9 a.m. Pacific) on December 4. As of about 7:20 a.m. Pacific December 4 the docket shows no ruling on the stay, so the December 1 deadlines remain administratively stayed. HUD separately asked the First Circuit for a stay on December 1; that filing is described in the December 2 note below, retained from the folded September 18 entry. A web search on the morning of December 4 found no HUD announcement of Tier 1 awards; a Solano County CoC page reports that HUD expects to announce awards in December, which we have not confirmed with HUD. No Bay Area award amount is established. Update December 7: on December 4 Judge McElroy denied HUD's motion to stay her November 20 order (ECF 65, a five-page order we read in full). She found HUD had not made a strong showing that it is likely to win, noting that Congress itself set the December 1 award deadline, and that HUD suffers no irreparable harm from being barred from applying provisions the court has held unlawful. Because both sides agreed the original dates could no longer be met, she reset them: HUD must make Tier 1 awards by December 11, 2026, without applying any vacated provision and only to projects that Continuums themselves ranked in Tier 1, with any remaining money going into the new Tier 2 competition. HUD must file a compliance report by December 8 describing how it is keeping vacated provisions out of Tier 1 awards, with any written staff guidance attached. HUD must publish the terms of the new Tier 2 competition by January 5, 2027; Continuums then have 60 days to apply, and HUD must file status reports every 30 days, each with a projected Tier 2 award date, until those awards are made. The court granted the plaintiffs' motion to enforce in part but declined to order HUD to hand over its internal directives within 24 hours. The order says HUD had already announced it would issue award notices on December 11. As of about 7:30 a.m. Pacific December 7 we found no HUD announcement of Tier 1 awards and no First Circuit ruling on HUD's separate December 1 stay request (we could not open the appeals docket directly). No Bay Area award amount is established; a December 11 deadline is a court order, not an award. Folded December 8 (editor decision): the separate archive entry NA-2026-09-18-062, which covered the same December 4 district-court order and the same December 7 First Circuit administrative stay, is no longer shown as a separate item; its link /news#NA-2026-09-18-062 now lands on this entry. Its earlier text is retained below for chronology. Historical update December 2 (from NA-2026-09-18-062): VERIFIED filing · Tier 1 · HUD filed a December 1 emergency stay motion in First Circuit appeals 26-2354 and 26-2355. Its motion reports a November 30 administrative stay of the December 1 Tier 1 deadline; that later district-court order has not been independently inspected. A request is not a granted stay. No Bay Area award or payment is established. (Later note, December 8: the November 30 district-court text order was subsequently read in full on the docket listing; see the December 1 update above.) Original September review (from NA-2026-09-18-062), retained for chronology, not current application guidance: Primary federal grant listing, version 5, last updated September 18. Applications close September 30 at 8 p.m. Eastern. The listed $4.04 billion program total and 7,000 expected awards are competition parameters—not awards, obligations, expenditures, final litigation outcomes, or evidence of housing effects. The folded entry also cited the December 4 order at pp. 2–5 and noted that order is distinct from the appellate stay request.",
+  },
   {
     id: "NA-2026-11-23-SF-INTERFAITH-WINTER-SCHEDULE",
     dateLabel: "Scheduled start",
@@ -98,6 +190,21 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     intakeSource: "Manual editorial review",
     editorNote:
       "VERIFIED committee recommendation · Tier 1 official meeting and legislative records · Reviewed November 21. The final November 18 Budget and Finance Committee record lists four housing measures as RECOMMENDED Pass: file 261212, up to $17,291,506 in Homekey+ authority for rehabilitation, relocation and operating costs at 835 Turk Street; file 261153, a proposed $19,062,175 increase to the Abode Services prevention fiscal-agent agreement, for a new not-to-exceed total of $29,062,174; file 261131, a proposed $5,554,351 increase to the Episcopal Community Services housing-navigation agreement, for a new not-to-exceed total of $22,749,253; and file 261157, a proposed loan of up to $15,850,000 for acquisition and rehabilitation of 23 transitional affordable units at 101 Gough Street. This advances the measures from introduction or pending committee review to committee recommendations. It does not establish full Board approval, enactment, executed agreements, grant receipt, loan disbursement, expenditure, completed rehabilitation, service delivery, occupancy, placements, retention or other outcomes.",
+  },
+  {
+    id: "NA-2026-11-19-OAKLAND-EL-NINO-EMERGENCY-SHELTER-PLANS",
+    publishedAt: "2026-11-19",
+    updatedAt: "2026-12-04",
+    title: "Oakland Council ratifies El Niño emergency proclamation that cites emergency-shelter plans; posted copy is still unsigned and no shelter opening is confirmed",
+    publisher: "City of Oakland · Legistar file 27-0271 · Rules and Legislation Committee, November 19, 2026",
+    geography: "Oakland · Alameda County",
+    county: "Alameda",
+    topic: "Emergency shelter · Winter storm preparedness · Local government",
+    articleType: "documentary",
+    sourceUrl: "https://oakland.legistar1.com/oakland/attachments/fe709f53-d467-4754-9f1a-6e4edd1d2262.pdf",
+    intakeSource: "Manual editorial review",
+    editorNote:
+      "Council ratification VERIFIED (Legistar status Passed, final action December 1; draft minutes) · proclamation content DOCUMENTED CLAIM (posted copy unsigned) · Tier 1 official legislative record; Tier 3 corroboration · Reviewed December 4. Original review November 20: On November 19 the Rules and Legislation Committee scheduled file 27-0271, a City Administrator resolution to ratify a proclamation of local emergency for the developing 2026-27 El Niño event and winter storm season, for the December 1 City Council meeting. Legistar lists the matter as In Committee. The attached proclamation says the Interim City Administrator has determined that indoor locations are needed for residents to shelter from flooding, wind and cold, that the City is developing plans for some City facilities to serve as emergency shelters, and that some may need expedited approvals, repairs or upgrades. It names no facility, capacity, opening trigger, budget or provider, and it appropriates no money. Discrepancy: the proclamation and the November 19 cover memo both give November 24, 2026 as the date of issuance, which has not yet occurred, and the proclamation's signature and attestation lines are blank. Bay Evidence therefore treats it as a prepared, unsigned document, not as an emergency that is in effect; it has not verified that any proclamation has been issued. The document says a proclamation lapses after seven days unless Council ratifies it. Separately, local reporting (Local News Matters, November 17, citing a City news release) says the City would open temporary emergency shelters at the Ira Jinkins Recreation Center, 9175 Edes Ave., and the Willie Keyes Recreation Center, 3131 Union St., if homeless encampments require emergency evacuation; the recreation-center names do not appear in the Legistar file. NBC Bay Area (November 9, updated November 11) quoted Mayor Barbara Lee as saying the City would soon declare an emergency. Not established: any vote, Council ratification, shelter activation, capacity, funding or outcome for unhoused residents. Next evidence: the December 1 Council agenda and minutes, the signed proclamation, any facility or funding action. Update November 27: the Legistar proclamation and memo PDFs are byte-identical to the November 20 copies, so the proclamation is still unsigned and still dated November 24; file 27-0271 is item 6.30 on the December 1 Council agenda (status In Committee, no Council action). The Oaklandside (November 20) reports that city administration will decide if and when to evacuate camps and open the two recreation-center shelters; Oakland had announced no activation as of November 25 per the search results reviewed, which is not a primary record. Update November 30: the proclamation PDF is still byte-identical (unsigned, dated November 24) the day before the December 1 Council meeting. Update December 4: Oakland's Legistar record now lists file 27-0271 as Passed with final action on December 1, 2026. The draft December 1 minutes (printed December 2, not yet approved) show it as consent item 6.30, \u201cThis City Resolution was Adopted,\u201d on a consent-calendar motion by Fife, seconded by Gallo, that carried 8-0 (Brown, Fife, Gallo, Houston, Ramachandran, Unger, Wang, Jenkins). The resolution asks the Governor to make state resources available and to seek a presidential declaration of a federal emergency. The proclamation PDF posted with the file is unchanged since November 20 (same size and last-modified date), so the public copy is still unsigned and still dated November 24; Bay Evidence has not seen a signed or conformed version or a resolution number. Ratification is not activation: we found no City record that either recreation-center shelter has opened, no named capacity or budget, and no state or federal response. Next evidence: the conformed resolution, any activation notice, and any Cal OES or FEMA action.",
   },
   {
     id: "NA-2026-11-10-OAKLAND-HOMELESSNESS-EMERGENCY-RENEWAL",
@@ -706,7 +813,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-09-23-067",
     publishedAt: "2026-09-23",
-    title: "Proposed FY 2026–27 Alameda Winter Warming Shelter agreement",
+    updatedAt: "2026-12-01",
+    title: "Alameda's winter warming shelter is set to open Dec. 1 with up to 25 beds a night; the council vote is not yet in official minutes",
     publisher: "City of Alameda",
     geography: "Alameda · Alameda County",
     county: "Alameda",
@@ -715,7 +823,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     sourceUrl: "https://alameda.legistar.com/LegislationDetail.aspx?FullText=1&GUID=0EBA370D-9B37-4F7A-B552-8AC718DFB997&ID=8238215&Options=&Search=",
     intakeSource: "Manual editorial review",
     editorNote:
-      "Primary staff recommendation scheduled for October 6 council consideration. The proposed $275,000 not-to-exceed agreement and up-to-25 nightly capacity are not authorization, contract execution, expenditure, 25 permanent beds, 25 unique people served or housing outcomes.",
+      "Primary staff recommendation scheduled for October 6 council consideration. The proposed $275,000 not-to-exceed agreement and up-to-25 nightly capacity are not authorization, contract execution, expenditure, 25 permanent beds, 25 unique people served or housing outcomes. Update December 1: Alameda County Social Services\u2019 Winter Shelters Resource List for 2026-27 (PDF created November 19) lists the City of Alameda Warming Shelter as open nightly, 6 p.m. to 7 a.m., from December 1, 2026 to April 30, 2027, for up to 25 adults a night who are unhoused in the City of Alameda, first come, first served, with walk-in intake from 6 p.m. and one screened pet per guest. The list rotates the site: Christ Episcopal Church, 1700 Santa Clara Avenue (Dec. 1-21, Jan. 5-Feb. 9, Mar. 3-Apr. 30); Trinity Lutheran Church, 1323 Central Avenue (Dec. 22-Jan. 4); and Twin Towers United Methodist, 1411 Oak Street (Feb. 10-24). The list gives no site for February 25 through March 2; we have not confirmed whether the shelter is open those nights. Showers are at the Christ Church site only. For evenings or weekends the list says to call 211. The Alameda Pulse reported (November 9) that the City Council approved the up-to-$275,000 agreement 5-0 on consent on October 6; the City\u2019s Legistar record still shows the item as agenda-ready, with the October 6 minutes unapproved, so the vote is a DOCUMENTED CLAIM from that report, not confirmed in an official record. The scheduled opening is from the County list; we have not confirmed that the shelter opened or how many people it served.",
   },
   {
     id: "NA-2026-09-27-066",
@@ -773,9 +881,10 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   },
   {
     id: "NA-2026-09-18-062",
+    mergedInto: "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING",
     publishedAt: "2026-09-18",
-    updatedAt: "2026-12-07",
-    title: "December 4 court order revises HUD homelessness-grant deadlines",
+    updatedAt: "2026-12-08",
+    title: "December 4 court order revised HUD homelessness-grant deadlines; its Dec. 11 Tier 1 date is now paused on appeal until Dec. 23",
     publisher: "U.S. District Court, District of Rhode Island",
     geography: "United States · Bay Area Continuums of Care",
     county: "Regional",
@@ -784,7 +893,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     sourceUrl: "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.65.0.pdf",
     intakeSource: "Manual editorial review",
     editorNote:
-      "Update December 7: VERIFIED order · Evidence tier 1 · The December 4 district-court order denies HUD’s stay request in that court. It changes the original December 1/December 31 timetable: Tier 1 awards by December 11, 2026; new Tier 2 competition terms by January 5, 2027, then 60 days to apply. A compliance report is due December 8. These are deadlines as ordered, not proof of awards or payments. No later First Circuit disposition is established by this review. Primary order pp. 2–5; this is distinct from the appellate stay request. Historical update December 2: VERIFIED filing · Tier 1 · HUD filed a December 1 emergency stay motion in First Circuit appeals 26-2354 and 26-2355. Its motion reports a November 30 administrative stay of the December 1 Tier 1 deadline; that later district-court order has not been independently inspected. A request is not a granted stay. No Bay Area award or payment is established. Original September review retained for chronology, not current application guidance: Primary federal grant listing, version 5, last updated September 18. Applications close September 30 at 8 p.m. Eastern. The listed $4.04 billion program total and 7,000 expected awards are competition parameters—not awards, obligations, expenditures, final litigation outcomes, or evidence of housing effects.",
+      "Update December 8: VERIFIED order · Tier 1 · On December 7 the First Circuit administratively stayed only the December 11 Tier 1 award deadline, until December 23, while it considers HUD's emergency stay motion; it said the pause does not apply to any other aspect of the injunction (ECF 67, read in full). Plaintiffs respond by December 11, HUD replies by December 15. This is a temporary pause, not a ruling on the merits; it is not proof of awards or payments. Full detail is in the companion ruling entry. Earlier text retained below. Update December 7: VERIFIED order · Evidence tier 1 · The December 4 district-court order denies HUD’s stay request in that court. It changes the original December 1/December 31 timetable: Tier 1 awards by December 11, 2026; new Tier 2 competition terms by January 5, 2027, then 60 days to apply. A compliance report is due December 8. These are deadlines as ordered, not proof of awards or payments. No later First Circuit disposition is established by this review. Primary order pp. 2–5; this is distinct from the appellate stay request. Historical update December 2: VERIFIED filing · Tier 1 · HUD filed a December 1 emergency stay motion in First Circuit appeals 26-2354 and 26-2355. Its motion reports a November 30 administrative stay of the December 1 Tier 1 deadline; that later district-court order has not been independently inspected. A request is not a granted stay. No Bay Area award or payment is established. Original September review retained for chronology, not current application guidance: Primary federal grant listing, version 5, last updated September 18. Applications close September 30 at 8 p.m. Eastern. The listed $4.04 billion program total and 7,000 expected awards are competition parameters—not awards, obligations, expenditures, final litigation outcomes, or evidence of housing effects.",
   },
   {
     id: "NA-2026-09-23-061",
@@ -1480,8 +1589,25 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
 ];
 
 
+/** Archive items shown to readers (folded duplicates excluded). */
+export const NEWS_ARCHIVE_LISTED: NewsArchiveItem[] = NEWS_ARCHIVE.filter(
+  (item) => !item.mergedInto,
+);
+
+/** Old ids of folded items, mapped to the surviving item id. */
+export const NEWS_ARCHIVE_MERGED_ANCHORS: Readonly<Record<string, string>> = Object.fromEntries(
+  NEWS_ARCHIVE.filter((item) => item.mergedInto).map((item) => [item.id, item.mergedInto as string]),
+);
+
+/** Old ids folded into the given surviving item. */
+export function newsArchiveFoldedIds(survivorId: string): string[] {
+  return Object.entries(NEWS_ARCHIVE_MERGED_ANCHORS)
+    .filter(([, target]) => target === survivorId)
+    .map(([id]) => id);
+}
+
 export const NEWS_ARCHIVE_COUNTIES = Array.from(
-  new Set(NEWS_ARCHIVE.map((item) => item.county)),
+  new Set(NEWS_ARCHIVE_LISTED.map((item) => item.county)),
 ).sort();
 
 export const NEWS_ARCHIVE_ARTICLE_TYPES: NewsArticleType[] = [

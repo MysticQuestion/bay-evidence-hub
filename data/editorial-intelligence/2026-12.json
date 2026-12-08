@@ -64,6 +64,39 @@
             "target": "DEV-OAK-2026-10-27-GO-BOND-REMAINING-AUTHORIZATION-ORDINANCE"
           }
         ]
+      },
+      {
+        "id": "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING",
+        "headline": "City of Alameda Warming Shelter scheduled to open Dec. 1 for the 2026-27 season, up to 25 adults a night",
+        "date": "2026-12-01",
+        "geography": [
+          "Alameda",
+          "Alameda County"
+        ],
+        "prior_state": "Sept. 23 staff recommendation (File 2026-6283) for an up-to-$275,000 agreement with Christ Episcopal Church; council consideration Oct. 6.",
+        "what_changed": "Alameda County SSA's 2026-27 winter shelter list schedules the shelter nightly 6 p.m.-7 a.m. from Dec. 1, 2026 to Apr. 30, 2027 for up to 25 adults unhoused in the City of Alameda, first come, first served, rotating sites (Christ Episcopal Dec. 1-21, Jan. 5-Feb. 9, Mar. 3-Apr. 30; Trinity Lutheran Dec. 22-Jan. 4; Twin Towers United Methodist Feb. 10-24). The Alameda Pulse reports council approval 5-0 on consent Oct. 6.",
+        "authority": "City of Alameda (agreement); Alameda County SSA (resource list)",
+        "operative_stage": "SCHEDULED_OPENING_COUNCIL_APPROVAL_REPORTED_NOT_IN_OFFICIAL_MINUTES",
+        "status": "DOCUMENTED_CLAIM",
+        "evidence_tier": 1,
+        "why_it_matters": "Analysis: one of the few low-barrier winter beds in the city of Alameda during a forecast wet El Niño winter. The list leaves Feb. 25-Mar. 2 without a site. Capacity is a nightly maximum, not people served or housed.",
+        "missing_evidence": "Approved Oct. 6 minutes or executed agreement; confirmation of opening and nightly utilization; site for Feb. 25-Mar. 2.",
+        "last_verified": "2026-12-01",
+        "source_urls": [
+          "https://socialservices.alamedacountyca.gov/acssa-assets/PDF/Alameda_County_Winter_Shelters_Resource_List_FY_2026-27.pdf",
+          "https://thealamedapulse.co/news/alameda-warming-shelter-christ-church-dec-1",
+          "https://webapi.legistar.com/v1/alameda/events/6395/eventitems"
+        ],
+        "relationships": [
+          {
+            "type": "implements",
+            "target": "PROG-ALAMEDA-2026-27-WINTER-WARMING-SHELTER"
+          },
+          {
+            "type": "follows_from",
+            "target": "FUND-ALAMEDA-FY2026-27-WINTER-SHELTER-PROPOSED"
+          }
+        ]
       }
     ],
     "laws_policies_initiatives": [
@@ -115,10 +148,12 @@
         "title": "Oakland winter-storm emergency ratification listed as passed",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-02",
+        "last_verified": "2026-12-04",
         "source_urls": [
           "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ACC8D9C1-6C2F-4412-8081-511489DB8296&ID=8325745&Options=&Search=",
-          "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search="
+          "https://oakland.legistar.com/MeetingDetail.aspx?GUID=A9967A3E-E1A0-45E6-AF77-6123DD1EB369&ID=1466546&Options=&Search=",
+          "https://oakinfo.org/docs/legistar/2026-12-01-9622-minutes.pdf",
+          "https://oakland.legistar1.com/oakland/attachments/fe709f53-d467-4754-9f1a-6e4edd1d2262.pdf"
         ],
         "source_locator": "File 27-0271 status and final-action fields; December 1 meeting item 6.30.",
         "date": "2026-12-01",
@@ -127,13 +162,14 @@
           "Alameda County"
         ],
         "prior_state": "Existing site guidance described conditional winter shelter use; this Council item had not been indexed.",
-        "what_changed": "Docket lists the ratification resolution as Passed with December 1 final action. Its title requests state resources and pursuit of a federal declaration.",
+        "what_changed": "Docket lists the ratification resolution as Passed with December 1 final action. Its title requests state resources and pursuit of a federal declaration. December 4: draft December 1 minutes (printed December 2, unapproved) show item 6.30 adopted on the consent calendar, motion Fife/Gallo, 8 ayes, 0 no votes.",
         "legal_status": "PASSED_PER_DOCKET",
         "implementation_status": "No shelter activation, state or federal grant, or expenditure established.",
-        "verification_scope": "Displayed status and subject only. Memo, proclamation and resolution attachments could not be retrieved.",
+        "verification_scope": "Legistar status and final-action fields; draft minutes vote; posted proclamation PDF (unchanged since November 20: unsigned, dated November 24). No conformed resolution or signed proclamation seen.",
         "why_it_matters": "Analysis: track local emergency authority separately from operational services and funding.",
         "unresolved": [
-          "Signed texts and vote",
+          "Signed proclamation and conformed resolution number",
+          "Approved (non-draft) minutes",
           "Any subsequent state or federal action",
           "Actual shelter activation and resource deployment"
         ],
@@ -178,6 +214,119 @@
           "Grant periods, disbursement and utilization"
         ],
         "relationships": []
+      },
+      {
+        "id": "FUND-ALAMEDA-2026-12-08-SHELTER-BED-NIGHT-MASTER-CONTRACT-PROPOSED",
+        "title": "Proposed Alameda County emergency-shelter master contract No. 902826, $49,952,956 pooled, Jan. 1, 2027-June 30, 2028 (Board Dec. 8, item 19)",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-07",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_SSA_415261.pdf",
+          "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8198"
+        ],
+        "source_locator": "Board letter dated Dec. 2, 2026 (pp. 1-3), financial recommendation forms, Attachment A.",
+        "date": "2026-12-02",
+        "indexed_date": "2026-12-07",
+        "geography": [
+          "Alameda County"
+        ],
+        "authority": "Alameda County Health; Social Services Agency; Board of Supervisors (pending)",
+        "prior_state": "Shelter bed-night contracts administered by SSA under annual renewals (latest AIP approval Apr. 26, 2022); Board directed transition to AC Health H&H on Oct. 28, 2025.",
+        "what_changed": "Proposal: master contract 902826 and 14 services-as-needed bed-night-rate agreements, competitive procurement waived; funding Measure W $30,857,792, County GF $16,211,179, HHAP 6 $2,776,970, HHAP 4 $107,015; $4,000,000 in FY26-27 budget, +$12,650,985 appropriation requested, $33,301,971 to be requested FY27-28. County says 813 beds, 14 providers, 3,325 households served FY25-26.",
+        "reported_amount_usd": 49952956,
+        "monetary_stage": "PROPOSED_AUTHORITY_NOT_APPROVED",
+        "verification_scope": "Board letter read in full; totals add up. HHAP Round 4/6 amounts are reversed between two sentences of the financing paragraph. Bed and household counts are County claims.",
+        "implementation_status": "Not approved; Board vote Dec. 8.",
+        "publication_state": "published",
+        "why_it_matters": "Analysis: sets the County's shelter payment model for 18 months during the move from SSA to County Health.",
+        "unresolved": [
+          "Board action Dec. 8",
+          "Bed-night rate amount (not stated in the letter)",
+          "Executed agreements"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS"
+          }
+        ]
+      },
+      {
+        "id": "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS",
+        "title": "Alameda County Board approvals, Nov. 17 and 24, 2026: shelter master contract +$8,780,273; CoC services, youth, HMIS and NOFO-consulting contracts",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-07",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/GENERAL%20ADMINISTRATION/Consent%20Calendar/CBS_415278.pdf",
+          "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8198",
+          "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+        ],
+        "source_locator": "Draft summary action minutes attached to Dec. 8 agenda item 61: Nov. 17 items 9, 14, 36, 39; Nov. 24 items 9-12.",
+        "date": "2026-11-24",
+        "indexed_date": "2026-12-07",
+        "geography": [
+          "Alameda County",
+          "Oakland",
+          "City of Alameda"
+        ],
+        "authority": "Alameda County Board of Supervisors",
+        "prior_state": "Held since Nov. 20 as UNVERIFIED outcomes: Granicus listed agenda and video but no minutes for Nov. 17 or Nov. 24.",
+        "what_changed": "Draft minutes record as 'Approved as recommended' (margin vote notation lists all five supervisors): Nov. 17 item 14 Housing Solutions for Health MC 902012 pool $45,001,009 -> $53,781,282 (Cardea N. County/Oakland +$4,552,870 to $12,962,488; Cardea S./E. +$502,400 to $6,731,135; HCEB Mid +$1,254,783 to $4,195,282; three navigation contracts +$2,470,220); item 9 SAMHSA block grant $3,037,636 accepted; item 36 Centro Legal cash-advance provision, no increase ($5,202,000); item 39 1247 McKay Ave $12,426,828 (A1 $6,926,828; Measure W $5,500,000). Nov. 24 item 9 Abode $4,164,134 and Oakland Housing Authority $903,641; item 10 Covenant House $1,475,486 and BACS +$493,236 to $14,062,995 (HHAP 4 appropriation $598,717); item 11 Bitfocus HMIS $5,983,787 (10/1/26-9/30/29); item 12 Kate Bristol Consulting +$207,500 to $474,158.",
+        "reported_amount_usd": 13227784,
+        "monetary_stage": "BOARD_APPROVED_CONTRACT_EXECUTION_DISBURSEMENT_AND_EXPENDITURE_NOT_VERIFIED",
+        "verification_scope": "Draft minutes only (approval of minutes scheduled Dec. 8). reported_amount_usd is the Nov. 24 items 9-12 total; Nov. 17 increases are listed in what_changed. Arithmetic checked.",
+        "implementation_status": "No executed contract, disbursement, bed count or placement verified.",
+        "publication_state": "published",
+        "why_it_matters": "Analysis: these are the County's main Oakland-area shelter, interim-housing and CoC service contracts for 2026-27; the approvals end a three-week gap in the public record.",
+        "unresolved": [
+          "Approved (non-draft) minutes",
+          "Executed contracts and disbursements",
+          "Beds, placements and outcomes"
+        ],
+        "relationships": []
+      },
+      {
+        "id": "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED",
+        "title": "Oakland's 2023 grant authorization of up to $450,000 to the Interfaith Council of Alameda County for safe parking (File 23-0975) was never executed, City says",
+        "status": "PARTIALLY_VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/",
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5B6D94EC-9224-4344-9F03-4F49B68ADABF&ID=6444099",
+          "https://oaklanddata.org/record/35740",
+          "https://www.oaklandca.gov/news/supporting-community-led-safe-parking-programs-utilizing-measure-q-funds"
+        ],
+        "source_locator": "Legistar File 23-0975 (adopted 12/19/2023; attachment listed as 90030 C.M.S.), via search-index copy and oaklanddata.org mirror of the resolution text (Legistar returned HTTP 403 to direct fetch); City news release Dec. 28, 2023; Oakland North Dec. 8, 2026 (City spokesperson statement).",
+        "date": "2023-12-19",
+        "indexed_date": "2026-12-08",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "authority": "Oakland City Council; City Administrator",
+        "prior_state": "Not previously covered by Bay Evidence.",
+        "what_changed": "Oakland North reports (Dec. 8, 2026) a City spokesperson statement that 'no contract was executed and no payments have been authorized, nor is funding available in the current City budget' for the Council-authorized grant (NTE $450,000, Measure Q fund balance, term Jan. 1-Dec. 31, 2024).",
+        "reported_amount_usd": 450000,
+        "monetary_stage": "AUTHORIZED_NOT_CONTRACTED_NOT_DISBURSED_PER_CITY_STATEMENT",
+        "verification_scope": "Council adoption and amount VERIFIED from legislative-record copies; non-execution is an attributed City statement (Tier 2 via Tier 3 reporting); reason for non-execution unknown. Program reach (about 1,000 people a month) is the provider's estimate.",
+        "implementation_status": "No executed grant agreement or payment, per City.",
+        "publication_state": "published",
+        "news_archive_id": "NA-2026-12-08-OAKLAND-ICAC-SAFE-PARKING-GRANT-UNPAID",
+        "why_it_matters": "Analysis: shows the gap between a Council funding authorization and money reaching a provider; vehicle dwellers are a growing share of Oakland's unsheltered population.",
+        "unresolved": [
+          "Why no agreement was executed",
+          "Whether Measure Q funds were set aside and where they went",
+          "Any City response to the City Administrator question"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "JRN-QUEZIA-ARRUDA-CUNHA"
+          }
+        ]
       },
       {
         "id": "FUND-OAK-2026-27-0214-CHS-AMENDMENTS",
@@ -308,7 +457,7 @@
         "title": "December 4 CoC order denies district-court stay and revises deadlines",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-07",
+        "last_verified": "2026-12-08",
         "source_urls": [
           "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.65.0.pdf",
           "https://docs.justia.com/cases/federal/district-courts/rhode-island/ridce/1:2026cv00439/62592/70"
@@ -345,7 +494,7 @@
           "December 8 compliance filing",
           "Award notices and provider-level disbursements"
         ],
-        "news_archive_id": "NA-2026-09-18-062",
+        "news_archive_id": "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING",
         "relationships": [
           {
             "type": "follows_from",
@@ -354,6 +503,75 @@
           {
             "type": "associated_with",
             "target": "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION"
+          }
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-08",
+            "note": "Dec. 11 Tier 1 deadline administratively stayed by the First Circuit until Dec. 23 (ECF 67); see LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY and SUP-2026-12-07-COC-TIER1-DEADLINE-ADMIN-STAYED. Other deadlines as ordered unchanged; original record preserved."
+          },
+          {
+            "date": "2026-12-08",
+            "note": "Archive cross-reference updated from NA-2026-09-18-062 to NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING: the duplicate HUD CoC archive entries were folded into one reader-facing entry (editor decision, Dec. 8). NA-2026-09-18-062 is retained as a folded record; its /news# anchor resolves to the surviving entry. This record itself is unchanged."
+          }
+        ]
+      },
+      {
+        "id": "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY",
+        "title": "First Circuit administratively stays the Dec. 11 Tier 1 CoC award deadline until Dec. 23, 2026",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf",
+          "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
+        ],
+        "source_locator": "Order of Court entered Dec. 7, 2026 under 1st Cir. R. 27.0(d), Nos. 26-2354 and 26-2355; filed on the D.R.I. docket 1:26-cv-00436 as Document 67 (2 pp., read in full).",
+        "date": "2026-12-07",
+        "indexed_date": "2026-12-08",
+        "court": "U.S. Court of Appeals for the First Circuit",
+        "case_numbers": [
+          "26-2354",
+          "26-2355",
+          "1:26-cv-00436-MSM-AEM"
+        ],
+        "geography": [
+          "United States",
+          "California",
+          "Bay Area"
+        ],
+        "prior_state": "Dec. 4 district-court order (ECF 65) denied a stay and set Tier 1 awards by Dec. 11, a compliance report by Dec. 8 and Tier 2 terms by Jan. 5, 2027.",
+        "what_changed": "Appeals court received HUD's Dec. 7 emergency motion for stay pending appeal, consolidated the appeals for motions practice and briefing, and administratively stayed only the Dec. 11 Tier 1 award deadline until Dec. 23, 2026; the stay 'does not apply to any other aspect of the injunction.' Plaintiffs' response due Dec. 11, 5 p.m.; HUD reply due Dec. 15, 5 p.m.; the court 'intends to rule promptly.'",
+        "legal_status": "ADMINISTRATIVE_STAY_OF_ONE_DEADLINE_PENDING_STAY_MOTION",
+        "verification_scope": "Order read in full. An administrative stay is not a merits ruling or a decision on the stay motion. Dec. 8 compliance report not on the CourtListener docket as of ~07:20 PT Dec. 8 (docket may lag PACER).",
+        "implementation_status": "No HUD Tier 1 award announcement, award notice, obligation or disbursement verified.",
+        "why_it_matters": "Analysis: Bay Area CoC providers whose renewals depend on Tier 1 awards face at least a 12-day shift in the court-ordered award date; funding continuity still requires award and payment evidence.",
+        "unresolved": [
+          "First Circuit ruling on the stay motion (briefing closes Dec. 15)",
+          "Dec. 8 compliance report",
+          "Tier 1 award announcement and Bay Area amounts"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DRI-2026-00436-HUD-COC-NOFO"
+          }
+        ],
+        "news_archive_ids": [
+          "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING"
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-08",
+            "note": "Archive cross-reference: NA-2026-09-18-062 removed from news_archive_ids because it was folded into NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING (editor decision, Dec. 8); /news#NA-2026-09-18-062 resolves to the surviving entry. This record itself is unchanged."
           }
         ]
       }
@@ -400,9 +618,155 @@
     "programs_interventions": [],
     "claims_verification": [],
     "organizations_agencies": [],
-    "journalists_contributors": [],
+    "journalists_contributors": [
+      {
+        "id": "JRN-QUEZIA-ARRUDA-CUNHA",
+        "name": "Quezia Arruda Cunha",
+        "outlet": "Oakland North (UC Berkeley Graduate School of Journalism)",
+        "public_role": "Reporter (byline)",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "topics": [
+          "Homelessness",
+          "Safe parking",
+          "Public spending"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Oakland City Council promised but never delivered grant for safe parking program in church lot",
+            "publication_date": "2026-12-08",
+            "url": "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
+              }
+            ]
+          }
+        ],
+        "public_profile_url": "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/",
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/"
+        ],
+        "verification_scope": "Byline and outlet verified from the article page; author profile page not fetched (HTTP 403 to curl).",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
+          }
+        ]
+      }
+    ],
     "photo_media_assets": [],
-    "monthly_digests": [],
+    "monthly_digests": [
+      {
+        "id": "DIGEST-2026-12",
+        "period": "2026-12",
+        "title": "Bay Evidence December 2026 evidence package (month-to-date, incomplete)",
+        "status": "DRAFT_INCOMPLETE",
+        "publication_state": "held",
+        "publication_date": null,
+        "version": "0.1-mtd-2026-12-08",
+        "public_url": null,
+        "download_urls": [],
+        "last_verified": "2026-12-08",
+        "evidence_tier": 1,
+        "source_urls": [],
+        "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet.",
+        "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 8). Do not describe as current, complete or final. No downloadable artifact exists.",
+        "quality_gate": {
+          "narrative": "NOT_STARTED",
+          "bibliography": "NOT_STARTED",
+          "source_ledger": "NOT_STARTED",
+          "charts_tables": "NOT_STARTED",
+          "watermarked_export": "NOT_STARTED",
+          "editor_review": "NOT_STARTED"
+        },
+        "sections": {
+          "bay_area_developments": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "DEV-OAK-2026-12-01-GO-BOND-INTRODUCTION",
+              "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING"
+            ],
+            "note": "Intake links do not imply complete coverage."
+          },
+          "laws_policies_table": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL",
+              "POL-OAK-2026-27-0271-WINTER-EMERGENCY-RATIFICATION"
+            ],
+            "note": "Intake only."
+          },
+          "funding_contracts_table": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "FUND-US-HUD-2026-12-01-FYI-ANNOUNCEMENT",
+              "FUND-ALAMEDA-2026-12-08-SHELTER-BED-NIGHT-MASTER-CONTRACT-PROPOSED",
+              "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS",
+              "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
+            ],
+            "note": "Authorized/proposed amounts are not disbursements."
+          },
+          "judicial_legal_developments": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION",
+              "LIT-US-CAND-2026-15056-GILROY-TRO",
+              "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL",
+              "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
+            ],
+            "note": "CoC deadline chronology: Dec. 4 order, Dec. 7 First Circuit administrative stay."
+          },
+          "research_literature_review": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "RES-CASPEH-ALCOHOL-TREATMENT-ACCESS-INTAKE"
+            ],
+            "note": "Intake only."
+          },
+          "notable_journalism": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "JRN-QUEZIA-ARRUDA-CUNHA"
+            ],
+            "note": "Attributed reporting kept separate from independently established facts."
+          },
+          "corrections_supersessions": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "COR-2026-12-05-OAK-EMERGENCY-INTAKE-TITLE",
+              "SUP-2026-12-04-COC-DISTRICT-DEADLINES",
+              "SUP-2026-12-07-COC-TIER1-DEADLINE-ADMIN-STAYED"
+            ],
+            "note": "Intake only."
+          },
+          "what_to_watch": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [],
+            "note": "First Circuit stay ruling (briefing closes Dec. 15); HUD Tier 1 awards (court date Dec. 23 under administrative stay); Tier 2 terms Jan. 5, 2027; Alameda BOS Dec. 8 outcomes (items 9, 13, 19, 61); Oakland Life Enrichment Dec. 8 (27-0214)."
+          },
+          "bibliography": {
+            "status": "NOT_STARTED",
+            "record_ids": [],
+            "note": ""
+          },
+          "methodology": {
+            "status": "NOT_STARTED",
+            "record_ids": [],
+            "note": ""
+          }
+        },
+        "relationships": []
+      }
+    ],
     "corrections_supersessions": [
       {
         "id": "COR-2026-12-05-OAK-EMERGENCY-INTAKE-TITLE",
@@ -445,6 +809,30 @@
           {
             "type": "associated_with",
             "target": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL"
+          }
+        ]
+      },
+      {
+        "id": "SUP-2026-12-07-COC-TIER1-DEADLINE-ADMIN-STAYED",
+        "date": "2026-12-07",
+        "record_id": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL",
+        "prior_classification": "Tier 1 awards due Dec. 11, 2026 (as ordered Dec. 4)",
+        "new_classification": "SUPERSEDED IN PART — Dec. 11 Tier 1 deadline administratively stayed until Dec. 23, 2026; other deadlines unchanged",
+        "reason": "First Circuit Order of Court entered Dec. 7 (D.R.I. ECF 67).",
+        "source_urls": [
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf"
+        ],
+        "last_verified": "2026-12-08",
+        "status": "SUPERSEDED",
+        "evidence_tier": 1,
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL"
+          },
+          {
+            "type": "follows_from",
+            "target": "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
           }
         ]
       }
@@ -558,6 +946,23 @@
           ]
         }
       ]
+    },
+    {
+      "review_date": "2026-12-01",
+      "window": "2026-11-30T07:30:00-08:00/2026-12-01T08:00:00-08:00",
+      "ledger": "newsroom run 2026-12-01 (editorial/review desk)",
+      "note": "December package opened. Full dispositions for this review are in 2026-11.json review_log (same date) because the November package is not final.",
+      "dispositions": [
+        {
+          "item": "City of Alameda Warming Shelter 2026-27 season",
+          "label": "DOCUMENTED CLAIM",
+          "decision": "December development record; archive entry updated.",
+          "responds_to": [
+            "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING"
+          ]
+        }
+      ],
+      "bounded": "Month-to-date intake only; not a digest."
     },
     {
       "review_date": "2026-12-03",
@@ -686,6 +1091,43 @@
       ]
     },
     {
+      "review_date": "2026-12-04",
+      "window": "2026-12-01T07:35:00-08:00/2026-12-04T08:00:00-08:00",
+      "ledger": "newsroom run 2026-12-04 (editorial/review desk); no editorial/review ledger for 12-02 or 12-03 (12-03 run did not complete)",
+      "note": "Full dispositions in 2026-11.json review_log (same date) because the November package is not final.",
+      "dispositions": [
+        {
+          "item": "Oakland 27-0271 El Nino emergency ratification (Council 12-1, item 6.30)",
+          "label": "VERIFIED (ratification); DOCUMENTED CLAIM (proclamation content)",
+          "decision": "Archive entry updated; POL record updated with draft-minutes vote.",
+          "responds_to": [
+            "POL-OAK-2026-27-0271-WINTER-EMERGENCY-RATIFICATION"
+          ]
+        },
+        {
+          "item": "Oakland 27-0162 anti-displacement informational report (Council 12-1, item 6.15)",
+          "label": "VERIFIED (received and filed)",
+          "decision": "Archive entry updated."
+        },
+        {
+          "item": "Oakland 27-0203 AHSC Round 9 resolution amendment, 285 12th Street ($35,873,066)",
+          "label": "VERIFIED (adopted 12-1)",
+          "decision": "No publication: amendment only changes the loan payee name from 285 12th Street, L.P. to 285 Development LP; award amounts unchanged."
+        },
+        {
+          "item": "NAEH v. HUD (D.R.I.) filings 12-2 to 12-4",
+          "label": "VERIFIED (docket text)",
+          "decision": "Archive ruling entry updated; no stay ruling as of ~07:20 PT 12-4."
+        },
+        {
+          "item": "HUD CoC Tier 1 awards",
+          "label": "UNVERIFIED",
+          "decision": "No HUD announcement found; Solano CoC page says HUD expects December awards (not confirmed with HUD)."
+        }
+      ],
+      "bounded": "Month-to-date intake only; not a digest."
+    },
+    {
       "review_date": "2026-12-05",
       "ledger": "newsroom run 2026-12-05",
       "dispositions": [
@@ -757,6 +1199,75 @@
     },
     {
       "review_date": "2026-12-07",
+      "window": "2026-12-04T07:45:00-08:00/2026-12-07T07:30:00-08:00",
+      "ledger": "newsroom run 2026-12-07 (editorial/review desk)",
+      "dispositions": [
+        {
+          "item": "NAEH v. HUD (D.R.I.) Dec. 4 order ECF 65",
+          "label": "VERIFIED (order read in full)",
+          "decision": "Archive ruling entry updated: stay denied; Tier 1 awards by Dec. 11; compliance report Dec. 8; Tier 2 terms by Jan. 5, 2027 with 60-day window; motion to enforce granted in part.",
+          "responds_to": [
+            "LIT-US-DRI-2026-00436-HUD-COC-NOFO"
+          ],
+          "source_urls": [
+            "https://www.courtlistener.com/docket/73568402/65/national-alliance-to-end-homelessness-v-united-states-department-of/"
+          ]
+        },
+        {
+          "item": "HUD FY2026 CoC Tier 1 awards",
+          "label": "UNVERIFIED",
+          "decision": "No HUD announcement as of ~07:30 PT Dec. 7; court deadline Dec. 11. Recheck Dec. 8-11."
+        },
+        {
+          "item": "Alameda BOS Nov. 17 / Nov. 24 outcomes",
+          "label": "VERIFIED (draft minutes)",
+          "decision": "Alternative path: draft minutes attached to Dec. 8 agenda item 61 (Granicus archive still lists no minutes). Published brief and FUND record.",
+          "responds_to": [
+            "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/GENERAL%20ADMINISTRATION/Consent%20Calendar/CBS_415278.pdf"
+          ]
+        },
+        {
+          "item": "Alameda BOS Dec. 8 item 19 shelter bed-night master contract ($49,952,956)",
+          "label": "VERIFIED document; PROPOSAL",
+          "decision": "Published proposal brief and FUND record; items 9 and 13 noted in brief.",
+          "responds_to": [
+            "FUND-ALAMEDA-2026-12-08-SHELTER-BED-NIGHT-MASTER-CONTRACT-PROPOSED"
+          ],
+          "source_urls": [
+            "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_SSA_415261.pdf"
+          ]
+        },
+        {
+          "item": "Oakland Life Enrichment Committee Dec. 8 (27-0214 CHS funding updates)",
+          "label": "VERIFIED scheduling",
+          "decision": "No change: final agenda (printed Nov. 25) lists 27-0214 as item 3, matching the published Nov. 30 brief. Legistar web API returned HTTP 500 on Dec. 7; agenda read from the oakinfo.org mirror.",
+          "source_urls": [
+            "https://oakinfo.org/docs/legistar/2026-12-08-9629-agenda.pdf"
+          ]
+        },
+        {
+          "item": "City of Alameda Warming Shelter opening",
+          "label": "DOCUMENTED CLAIM (schedule)",
+          "decision": "No change: provider, library and ECS pages restate the Dec. 1-Apr. 30 schedule; no post-opening confirmation or utilization found."
+        },
+        {
+          "item": "Other desk Dec. 4-6 publications (social-housing research, San Mateo winter plan, Gilroy Camp Hope TRO)",
+          "label": "Other desk",
+          "decision": "Not duplicated."
+        },
+        {
+          "item": "City of Oakland v. Elizabeth Williams",
+          "label": "DOCUMENTED CLAIM (allegations)",
+          "decision": "HOLD for editor review."
+        }
+      ],
+      "bounded": "Month-to-date intake only; not a digest."
+    },
+    {
+      "review_date": "2026-12-07",
       "ledger": "newsroom run 2026-12-07",
       "dispositions": [
         {
@@ -800,6 +1311,90 @@
           "source_urls": []
         }
       ]
+    },
+    {
+      "review_date": "2026-12-08",
+      "window": "2026-12-07T07:30:00-08:00/2026-12-08T07:20:00-08:00",
+      "ledger": "newsroom run 2026-12-08 (editorial/review desk)",
+      "dispositions": [
+        {
+          "item": "NAEH v. HUD: First Circuit Dec. 7 order (D.R.I. ECF 67)",
+          "label": "VERIFIED (order read in full)",
+          "decision": "Published: both HUD CoC archive entries updated; LIT and SUP records added. Dec. 11 Tier 1 deadline administratively stayed to Dec. 23; rest of injunction unaffected; response Dec. 11, reply Dec. 15.",
+          "responds_to": [
+            "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
+          ],
+          "source_urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf"
+          ]
+        },
+        {
+          "item": "HUD Dec. 8 Tier 1 compliance report",
+          "label": "UNVERIFIED",
+          "decision": "Not on CourtListener docket as of ~07:20 PT Dec. 8 (last known filing Dec. 7). Recheck Dec. 9.",
+          "source_urls": [
+            "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
+          ]
+        },
+        {
+          "item": "HUD FY2026 CoC Tier 1 awards",
+          "label": "UNVERIFIED",
+          "decision": "No announcement found; court deadline now Dec. 23 (administratively stayed)."
+        },
+        {
+          "item": "Alameda BOS Dec. 8 items 9, 13, 19, 61",
+          "label": "VERIFIED agenda; OUTCOME PENDING",
+          "decision": "Agenda-plus-addenda unchanged byte-for-byte from Dec. 7; meeting 9:30 a.m. Dec. 8 had not occurred at review time. No outcome published.",
+          "source_urls": [
+            "https://alamedacountyca.gov/board/bos_calendar/documents/GranicusAgendaplusAddenda_12_08_26.pdf"
+          ]
+        },
+        {
+          "item": "Oakland Life Enrichment Committee Dec. 8 (27-0214)",
+          "label": "VERIFIED scheduling; OUTCOME PENDING",
+          "decision": "Agenda mirror unchanged; no outcome yet.",
+          "source_urls": [
+            "https://oakinfo.org/docs/legistar/2026-12-08-9629-agenda.pdf"
+          ]
+        },
+        {
+          "item": "Oakland ICAC safe-parking grant never executed (Oakland North, Dec. 8)",
+          "label": "PARTIALLY VERIFIED",
+          "decision": "Published attributed reporting entry with FUND and JRN records; 2023 authorization verified from legislative-record copies; non-payment attributed to City spokesperson.",
+          "responds_to": [
+            "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
+          ],
+          "source_urls": [
+            "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/",
+            "https://oaklanddata.org/record/35740",
+            "https://www.oaklandca.gov/news/supporting-community-led-safe-parking-programs-utilizing-measure-q-funds"
+          ]
+        },
+        {
+          "item": "Bay Area Current: Laney College RV encampment ('The Lot') organizing (Dec. 7)",
+          "label": "DOCUMENTED CLAIM",
+          "decision": "Not published: perspective-led feature; PCCD agreement status and EAP characterizations not independently verified. Lead retained.",
+          "source_urls": [
+            "https://bayareacurrent.com/facing-sweeps-oaklands-encampments-organize/"
+          ]
+        },
+        {
+          "item": "City of Alameda Warming Shelter",
+          "label": "DOCUMENTED CLAIM (schedule)",
+          "decision": "No change: City/library/church pages restate Dec. 1-Apr. 30 schedule; no post-opening confirmation."
+        },
+        {
+          "item": "SF Nancy Pelosi Veterans Community opening; Mountain View/Palo Alto RV rules",
+          "label": "DOCUMENTED CLAIM (Tier 3)",
+          "decision": "Outside Oakland/Alameda priority; left to the regional desk, not duplicated."
+        },
+        {
+          "item": "City of Oakland v. Elizabeth Williams",
+          "label": "DOCUMENTED CLAIM (allegations)",
+          "decision": "HOLD for editor review."
+        }
+      ],
+      "bounded": "Month-to-date intake only; December package incomplete; not a digest."
     },
     {
       "review_date": "2026-12-08",
