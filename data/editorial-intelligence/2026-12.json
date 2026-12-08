@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-07T16:48:04.932Z",
+  "generated_through": "2026-12-08T08:30:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -286,6 +286,47 @@
           "Beds, placements and outcomes"
         ],
         "relationships": []
+      },
+      {
+        "id": "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED",
+        "title": "Oakland's 2023 grant authorization of up to $450,000 to the Interfaith Council of Alameda County for safe parking (File 23-0975) was never executed, City says",
+        "status": "PARTIALLY_VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/",
+          "https://oakland.legistar.com/LegislationDetail.aspx?GUID=5B6D94EC-9224-4344-9F03-4F49B68ADABF&ID=6444099",
+          "https://oaklanddata.org/record/35740",
+          "https://www.oaklandca.gov/news/supporting-community-led-safe-parking-programs-utilizing-measure-q-funds"
+        ],
+        "source_locator": "Legistar File 23-0975 (adopted 12/19/2023; attachment listed as 90030 C.M.S.), via search-index copy and oaklanddata.org mirror of the resolution text (Legistar returned HTTP 403 to direct fetch); City news release Dec. 28, 2023; Oakland North Dec. 8, 2026 (City spokesperson statement).",
+        "date": "2023-12-19",
+        "indexed_date": "2026-12-08",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "authority": "Oakland City Council; City Administrator",
+        "prior_state": "Not previously covered by Bay Evidence.",
+        "what_changed": "Oakland North reports (Dec. 8, 2026) a City spokesperson statement that 'no contract was executed and no payments have been authorized, nor is funding available in the current City budget' for the Council-authorized grant (NTE $450,000, Measure Q fund balance, term Jan. 1-Dec. 31, 2024).",
+        "reported_amount_usd": 450000,
+        "monetary_stage": "AUTHORIZED_NOT_CONTRACTED_NOT_DISBURSED_PER_CITY_STATEMENT",
+        "verification_scope": "Council adoption and amount VERIFIED from legislative-record copies; non-execution is an attributed City statement (Tier 2 via Tier 3 reporting); reason for non-execution unknown. Program reach (about 1,000 people a month) is the provider's estimate.",
+        "implementation_status": "No executed grant agreement or payment, per City.",
+        "publication_state": "published",
+        "news_archive_id": "NA-2026-12-08-OAKLAND-ICAC-SAFE-PARKING-GRANT-UNPAID",
+        "why_it_matters": "Analysis: shows the gap between a Council funding authorization and money reaching a provider; vehicle dwellers are a growing share of Oakland's unsheltered population.",
+        "unresolved": [
+          "Why no agreement was executed",
+          "Whether Measure Q funds were set aside and where they went",
+          "Any City response to the City Administrator question"
+        ],
+        "relationships": [
+          {
+            "type": "corroborates",
+            "target": "JRN-QUEZIA-ARRUDA-CUNHA"
+          }
+        ]
       }
     ],
     "litigation_judicial": [
@@ -372,7 +413,7 @@
         "title": "December 4 CoC order denies district-court stay and revises deadlines",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-07",
+        "last_verified": "2026-12-08",
         "source_urls": [
           "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.65.0.pdf",
           "https://docs.justia.com/cases/federal/district-courts/rhode-island/ridce/1:2026cv00439/62592/70"
@@ -419,6 +460,66 @@
             "type": "associated_with",
             "target": "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION"
           }
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-08",
+            "note": "Dec. 11 Tier 1 deadline administratively stayed by the First Circuit until Dec. 23 (ECF 67); see LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY and SUP-2026-12-07-COC-TIER1-DEADLINE-ADMIN-STAYED. Other deadlines as ordered unchanged; original record preserved."
+          }
+        ]
+      },
+      {
+        "id": "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY",
+        "title": "First Circuit administratively stays the Dec. 11 Tier 1 CoC award deadline until Dec. 23, 2026",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf",
+          "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
+        ],
+        "source_locator": "Order of Court entered Dec. 7, 2026 under 1st Cir. R. 27.0(d), Nos. 26-2354 and 26-2355; filed on the D.R.I. docket 1:26-cv-00436 as Document 67 (2 pp., read in full).",
+        "date": "2026-12-07",
+        "indexed_date": "2026-12-08",
+        "court": "U.S. Court of Appeals for the First Circuit",
+        "case_numbers": [
+          "26-2354",
+          "26-2355",
+          "1:26-cv-00436-MSM-AEM"
+        ],
+        "geography": [
+          "United States",
+          "California",
+          "Bay Area"
+        ],
+        "prior_state": "Dec. 4 district-court order (ECF 65) denied a stay and set Tier 1 awards by Dec. 11, a compliance report by Dec. 8 and Tier 2 terms by Jan. 5, 2027.",
+        "what_changed": "Appeals court received HUD's Dec. 7 emergency motion for stay pending appeal, consolidated the appeals for motions practice and briefing, and administratively stayed only the Dec. 11 Tier 1 award deadline until Dec. 23, 2026; the stay 'does not apply to any other aspect of the injunction.' Plaintiffs' response due Dec. 11, 5 p.m.; HUD reply due Dec. 15, 5 p.m.; the court 'intends to rule promptly.'",
+        "legal_status": "ADMINISTRATIVE_STAY_OF_ONE_DEADLINE_PENDING_STAY_MOTION",
+        "verification_scope": "Order read in full. An administrative stay is not a merits ruling or a decision on the stay motion. Dec. 8 compliance report not on the CourtListener docket as of ~07:20 PT Dec. 8 (docket may lag PACER).",
+        "implementation_status": "No HUD Tier 1 award announcement, award notice, obligation or disbursement verified.",
+        "why_it_matters": "Analysis: Bay Area CoC providers whose renewals depend on Tier 1 awards face at least a 12-day shift in the court-ordered award date; funding continuity still requires award and payment evidence.",
+        "unresolved": [
+          "First Circuit ruling on the stay motion (briefing closes Dec. 15)",
+          "Dec. 8 compliance report",
+          "Tier 1 award announcement and Bay Area amounts"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DRI-2026-00436-HUD-COC-NOFO"
+          }
+        ],
+        "news_archive_ids": [
+          "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING",
+          "NA-2026-09-18-062"
         ]
       }
     ],
@@ -464,9 +565,155 @@
     "programs_interventions": [],
     "claims_verification": [],
     "organizations_agencies": [],
-    "journalists_contributors": [],
+    "journalists_contributors": [
+      {
+        "id": "JRN-QUEZIA-ARRUDA-CUNHA",
+        "name": "Quezia Arruda Cunha",
+        "outlet": "Oakland North (UC Berkeley Graduate School of Journalism)",
+        "public_role": "Reporter (byline)",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "topics": [
+          "Homelessness",
+          "Safe parking",
+          "Public spending"
+        ],
+        "indexed_articles": [
+          {
+            "title": "Oakland City Council promised but never delivered grant for safe parking program in church lot",
+            "publication_date": "2026-12-08",
+            "url": "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/",
+            "relationships": [
+              {
+                "type": "corroborates",
+                "target": "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
+              }
+            ]
+          }
+        ],
+        "public_profile_url": "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/",
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/"
+        ],
+        "verification_scope": "Byline and outlet verified from the article page; author profile page not fetched (HTTP 403 to curl).",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
+          }
+        ]
+      }
+    ],
     "photo_media_assets": [],
-    "monthly_digests": [],
+    "monthly_digests": [
+      {
+        "id": "DIGEST-2026-12",
+        "period": "2026-12",
+        "title": "Bay Evidence December 2026 evidence package (month-to-date, incomplete)",
+        "status": "DRAFT_INCOMPLETE",
+        "publication_state": "held",
+        "publication_date": null,
+        "version": "0.1-mtd-2026-12-08",
+        "public_url": null,
+        "download_urls": [],
+        "last_verified": "2026-12-08",
+        "evidence_tier": 1,
+        "source_urls": [],
+        "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet.",
+        "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 8). Do not describe as current, complete or final. No downloadable artifact exists.",
+        "quality_gate": {
+          "narrative": "NOT_STARTED",
+          "bibliography": "NOT_STARTED",
+          "source_ledger": "NOT_STARTED",
+          "charts_tables": "NOT_STARTED",
+          "watermarked_export": "NOT_STARTED",
+          "editor_review": "NOT_STARTED"
+        },
+        "sections": {
+          "bay_area_developments": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "DEV-OAK-2026-12-01-GO-BOND-INTRODUCTION",
+              "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING"
+            ],
+            "note": "Intake links do not imply complete coverage."
+          },
+          "laws_policies_table": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL",
+              "POL-OAK-2026-27-0271-WINTER-EMERGENCY-RATIFICATION"
+            ],
+            "note": "Intake only."
+          },
+          "funding_contracts_table": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "FUND-US-HUD-2026-12-01-FYI-ANNOUNCEMENT",
+              "FUND-ALAMEDA-2026-12-08-SHELTER-BED-NIGHT-MASTER-CONTRACT-PROPOSED",
+              "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS",
+              "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
+            ],
+            "note": "Authorized/proposed amounts are not disbursements."
+          },
+          "judicial_legal_developments": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION",
+              "LIT-US-CAND-2026-15056-GILROY-TRO",
+              "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL",
+              "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
+            ],
+            "note": "CoC deadline chronology: Dec. 4 order, Dec. 7 First Circuit administrative stay."
+          },
+          "research_literature_review": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "RES-CASPEH-ALCOHOL-TREATMENT-ACCESS-INTAKE"
+            ],
+            "note": "Intake only."
+          },
+          "notable_journalism": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "JRN-QUEZIA-ARRUDA-CUNHA"
+            ],
+            "note": "Attributed reporting kept separate from independently established facts."
+          },
+          "corrections_supersessions": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "COR-2026-12-05-OAK-EMERGENCY-INTAKE-TITLE",
+              "SUP-2026-12-04-COC-DISTRICT-DEADLINES",
+              "SUP-2026-12-07-COC-TIER1-DEADLINE-ADMIN-STAYED"
+            ],
+            "note": "Intake only."
+          },
+          "what_to_watch": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [],
+            "note": "First Circuit stay ruling (briefing closes Dec. 15); HUD Tier 1 awards (court date Dec. 23 under administrative stay); Tier 2 terms Jan. 5, 2027; Alameda BOS Dec. 8 outcomes (items 9, 13, 19, 61); Oakland Life Enrichment Dec. 8 (27-0214)."
+          },
+          "bibliography": {
+            "status": "NOT_STARTED",
+            "record_ids": [],
+            "note": ""
+          },
+          "methodology": {
+            "status": "NOT_STARTED",
+            "record_ids": [],
+            "note": ""
+          }
+        },
+        "relationships": []
+      }
+    ],
     "corrections_supersessions": [
       {
         "id": "COR-2026-12-05-OAK-EMERGENCY-INTAKE-TITLE",
@@ -509,6 +756,30 @@
           {
             "type": "associated_with",
             "target": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL"
+          }
+        ]
+      },
+      {
+        "id": "SUP-2026-12-07-COC-TIER1-DEADLINE-ADMIN-STAYED",
+        "date": "2026-12-07",
+        "record_id": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL",
+        "prior_classification": "Tier 1 awards due Dec. 11, 2026 (as ordered Dec. 4)",
+        "new_classification": "SUPERSEDED IN PART — Dec. 11 Tier 1 deadline administratively stayed until Dec. 23, 2026; other deadlines unchanged",
+        "reason": "First Circuit Order of Court entered Dec. 7 (D.R.I. ECF 67).",
+        "source_urls": [
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf"
+        ],
+        "last_verified": "2026-12-08",
+        "status": "SUPERSEDED",
+        "evidence_tier": 1,
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL"
+          },
+          {
+            "type": "follows_from",
+            "target": "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
           }
         ]
       }
@@ -987,6 +1258,90 @@
           "source_urls": []
         }
       ]
+    },
+    {
+      "review_date": "2026-12-08",
+      "window": "2026-12-07T07:30:00-08:00/2026-12-08T08:30:00-08:00",
+      "ledger": "newsroom run 2026-12-08 (editorial/review desk)",
+      "dispositions": [
+        {
+          "item": "NAEH v. HUD: First Circuit Dec. 7 order (D.R.I. ECF 67)",
+          "label": "VERIFIED (order read in full)",
+          "decision": "Published: both HUD CoC archive entries updated; LIT and SUP records added. Dec. 11 Tier 1 deadline administratively stayed to Dec. 23; rest of injunction unaffected; response Dec. 11, reply Dec. 15.",
+          "responds_to": [
+            "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
+          ],
+          "source_urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf"
+          ]
+        },
+        {
+          "item": "HUD Dec. 8 Tier 1 compliance report",
+          "label": "UNVERIFIED",
+          "decision": "Not on CourtListener docket as of ~07:20 PT Dec. 8 (last known filing Dec. 7). Recheck Dec. 9.",
+          "source_urls": [
+            "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
+          ]
+        },
+        {
+          "item": "HUD FY2026 CoC Tier 1 awards",
+          "label": "UNVERIFIED",
+          "decision": "No announcement found; court deadline now Dec. 23 (administratively stayed)."
+        },
+        {
+          "item": "Alameda BOS Dec. 8 items 9, 13, 19, 61",
+          "label": "VERIFIED agenda; OUTCOME PENDING",
+          "decision": "Agenda-plus-addenda unchanged byte-for-byte from Dec. 7; meeting 9:30 a.m. Dec. 8 had not occurred at review time. No outcome published.",
+          "source_urls": [
+            "https://alamedacountyca.gov/board/bos_calendar/documents/GranicusAgendaplusAddenda_12_08_26.pdf"
+          ]
+        },
+        {
+          "item": "Oakland Life Enrichment Committee Dec. 8 (27-0214)",
+          "label": "VERIFIED scheduling; OUTCOME PENDING",
+          "decision": "Agenda mirror unchanged; no outcome yet.",
+          "source_urls": [
+            "https://oakinfo.org/docs/legistar/2026-12-08-9629-agenda.pdf"
+          ]
+        },
+        {
+          "item": "Oakland ICAC safe-parking grant never executed (Oakland North, Dec. 8)",
+          "label": "PARTIALLY VERIFIED",
+          "decision": "Published attributed reporting entry with FUND and JRN records; 2023 authorization verified from legislative-record copies; non-payment attributed to City spokesperson.",
+          "responds_to": [
+            "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
+          ],
+          "source_urls": [
+            "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/",
+            "https://oaklanddata.org/record/35740",
+            "https://www.oaklandca.gov/news/supporting-community-led-safe-parking-programs-utilizing-measure-q-funds"
+          ]
+        },
+        {
+          "item": "Bay Area Current: Laney College RV encampment ('The Lot') organizing (Dec. 7)",
+          "label": "DOCUMENTED CLAIM",
+          "decision": "Not published: perspective-led feature; PCCD agreement status and EAP characterizations not independently verified. Lead retained.",
+          "source_urls": [
+            "https://bayareacurrent.com/facing-sweeps-oaklands-encampments-organize/"
+          ]
+        },
+        {
+          "item": "City of Alameda Warming Shelter",
+          "label": "DOCUMENTED CLAIM (schedule)",
+          "decision": "No change: City/library/church pages restate Dec. 1-Apr. 30 schedule; no post-opening confirmation."
+        },
+        {
+          "item": "SF Nancy Pelosi Veterans Community opening; Mountain View/Palo Alto RV rules",
+          "label": "DOCUMENTED CLAIM (Tier 3)",
+          "decision": "Outside Oakland/Alameda priority; left to the regional desk, not duplicated."
+        },
+        {
+          "item": "City of Oakland v. Elizabeth Williams",
+          "label": "DOCUMENTED CLAIM (allegations)",
+          "decision": "HOLD for editor review."
+        }
+      ],
+      "bounded": "Month-to-date intake only; December package incomplete; not a digest."
     }
   ]
 }
