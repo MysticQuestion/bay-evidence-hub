@@ -1,0 +1,294 @@
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { getDecemberReport } from "@/lib/reports/december-2026-reports";
+import type { ClaimLabel, SourceClass } from "@/lib/reports/types";
+
+const SITE = "https://bayevidence.com";
+
+export const Route = createFileRoute("/reports/$slug")({
+  loader: ({ params }) => {
+    const report = getDecemberReport(params.slug);
+    if (!report) throw notFound();
+    return { report };
+  },
+  head: ({ loaderData }) => {
+    const report = loaderData?.report;
+    if (!report) return { meta: [{ title: "Report · Bay Evidence" }] };
+    const url = `${SITE}/reports/${report.slug}`;
+    return {
+      meta: [
+        { title: `${report.title} · Bay Evidence` },
+        { name: "description", content: report.summary },
+        { name: "citation_title", content: report.title },
+        { name: "citation_author", content: "Bay Evidence" },
+        { name: "citation_publication_date", content: report.publishedDate.replaceAll("-", "/") },
+        { property: "og:title", content: report.title },
+        { property: "og:description", content: report.subtitle },
+        { property: "og:type", content: "article" },
+        { property: "og:url", content: url },
+        { property: "og:image", content: `${SITE}${report.chart.src}` },
+      ],
+    };
+  },
+  component: EvidenceReportPage,
+});
+
+const LABEL_STYLES: Record<ClaimLabel, string> = {
+  VERIFIED: "border-emerald-700 text-emerald-800 dark:border-emerald-400 dark:text-emerald-300",
+  "DOCUMENTED CLAIM": "border-sky-700 text-sky-800 dark:border-sky-400 dark:text-sky-300",
+  "PARTIALLY VERIFIED": "border-amber-700 text-amber-800 dark:border-amber-400 dark:text-amber-300",
+  DISPUTED: "border-orange-700 text-orange-800 dark:border-orange-400 dark:text-orange-300",
+  UNVERIFIED: "border-stone-500 text-stone-700 dark:border-stone-400 dark:text-stone-300",
+  OUTDATED: "border-stone-500 text-stone-700 dark:border-stone-400 dark:text-stone-300",
+  SUPERSEDED: "border-stone-500 text-stone-700 dark:border-stone-400 dark:text-stone-300",
+};
+
+const SOURCE_CLASS_ORDER: SourceClass[] = ["OFFICIAL EVIDENCE", "LEGAL", "ACADEMIC RESEARCH", "JOURNALISM"];
+
+function EvidenceReportPage() {
+  const { report } = Route.useLoaderData();
+  const sourceGroups = SOURCE_CLASS_ORDER.map((sourceClass) => ({
+    sourceClass,
+    sources: report.sources.filter((source) => source.sourceClass === sourceClass),
+  })).filter((group) => group.sources.length > 0);
+
+  return (
+    <main>
+      <div className="mx-auto max-w-7xl px-6 pt-6">
+        <Link
+          to="/reports"
+          className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-wider text-[var(--stone-olive-dark)] hover:underline"
+        >
+          ← Back to all reports
+        </Link>
+      </div>
+
+      <section className="border-b border-border bg-[var(--stone-paper-light)]">
+        <div className="mx-auto max-w-7xl px-6 py-10 md:py-14">
+          <div className="flex flex-wrap items-center gap-2 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+            <Link to="/reports" className="hover:text-foreground hover:underline">
+              Research Reports
+            </Link>
+            <span>·</span>
+            <span>
+              {report.series} No. {Number(report.number)}
+            </span>
+            <span>·</span>
+            <span>{report.displayDate}</span>
+            <span>·</span>
+            <span>{report.geography}</span>
+          </div>
+          <div className="mt-6 grid gap-10 lg:grid-cols-[1fr_19rem] lg:items-end">
+            <div>
+              <div className="stone-section-kicker">Bay Evidence {report.series.toLowerCase()}</div>
+              <h1 className="mt-5 max-w-5xl font-serif text-4xl leading-[1.02] tracking-[-0.03em] md:text-6xl">
+                {report.title}
+              </h1>
+              <p className="mt-6 max-w-4xl font-serif text-xl italic leading-relaxed text-muted-foreground md:text-2xl">
+                {report.subtitle}
+              </p>
+              <p className="mt-5 max-w-3xl border-l-2 border-brick pl-4 text-sm leading-relaxed text-foreground/85">
+                <strong>Evidence status · reviewed {report.reviewedDate}:</strong> {report.status}
+              </p>
+            </div>
+            <aside className="border-t-2 border-[var(--stone-ink)] pt-4">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Publication</div>
+              <p className="mt-2 font-serif text-lg leading-relaxed">Bay Evidence reporting desk</p>
+              <p className="mt-1 text-sm text-muted-foreground">Online edition · {report.displayDate}</p>
+              <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
+                Every figure links to a primary record in the source list. Bay Evidence calculations are marked as
+                analysis. No PDF edition yet.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-10 md:py-12">
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          {report.keyFigures.map((figure) => (
+            <article key={figure.label} className="border-t-2 border-[var(--stone-ink)] bg-background p-5">
+              <div className="font-serif text-4xl text-[var(--stone-olive-dark)]">{figure.value}</div>
+              <h2 className="mt-3 font-serif text-lg leading-tight">{figure.label}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{figure.note}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 pb-10">
+        <figure className="mx-auto max-w-5xl border border-border bg-white p-3 md:p-5">
+          <img
+            src={report.chart.src}
+            alt={report.chart.alt}
+            width={report.chart.width}
+            height={report.chart.height}
+            className="h-auto w-full"
+            loading="eager"
+            decoding="async"
+          />
+          <figcaption className="mt-3 flex flex-col gap-1 text-stone-700 md:flex-row md:items-baseline md:justify-between md:gap-6">
+            <span className="text-sm leading-relaxed">{report.chart.caption}</span>
+            <span className="font-mono text-[9px] uppercase tracking-[.14em] text-stone-500">{report.chart.credit}</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 pb-12">
+        <div className="grid gap-10 lg:grid-cols-[16rem_1fr]">
+          <aside>
+            <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Findings</div>
+          </aside>
+          <div className="max-w-3xl space-y-10">
+            {report.sections.map((section) => (
+              <article key={section.heading}>
+                <h2 className="font-serif text-3xl leading-tight">{section.heading}</h2>
+                {section.paragraphs.map((paragraph) => (
+                  <p key={paragraph.slice(0, 48)} className="mt-4 text-base leading-relaxed text-foreground/85">
+                    {paragraph}
+                  </p>
+                ))}
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {report.table ? (
+        <section className="border-y border-border bg-[var(--stone-paper-light)]">
+          <div className="mx-auto max-w-7xl px-6 py-10 md:py-12">
+            <div className="stone-section-kicker">Data table</div>
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full min-w-[32rem] border-collapse text-sm">
+                <caption className="mb-3 text-left font-serif text-2xl">{report.table.caption}</caption>
+                <thead>
+                  <tr>
+                    {report.table.columns.map((column) => (
+                      <th
+                        key={column}
+                        scope="col"
+                        className="border-b-2 border-[var(--stone-ink)] px-3 py-2 text-left font-mono text-[10px] uppercase tracking-wider"
+                      >
+                        {column}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {report.table.rows.map((row) => (
+                    <tr key={row.join("|")} className="border-b border-border">
+                      {row.map((cell, index) => (
+                        <td key={`${index}-${cell}`} className={`px-3 py-2 ${index === 0 ? "font-semibold" : "tabular-nums"}`}>
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            {report.table.note ? (
+              <p className="mt-3 max-w-4xl text-xs leading-relaxed text-muted-foreground">{report.table.note}</p>
+            ) : null}
+          </div>
+        </section>
+      ) : null}
+
+      <section className="mx-auto max-w-7xl px-6 py-12">
+        <div className="stone-section-kicker">Claim ledger</div>
+        <h2 className="mt-3 font-serif text-3xl md:text-4xl">What is established, and what is not</h2>
+        <div className="mt-6 divide-y divide-border border-y border-border">
+          {report.claims.map((claim) => (
+            <article key={claim.claim} className="grid gap-3 py-5 md:grid-cols-[12rem_1fr]">
+              <div>
+                <span
+                  className={`inline-block border px-2 py-1 font-mono text-[10px] uppercase tracking-wider ${LABEL_STYLES[claim.label]}`}
+                >
+                  {claim.label}
+                </span>
+              </div>
+              <div>
+                <p className="font-serif text-lg leading-snug">{claim.claim}</p>
+                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{claim.basis}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="border-y border-border bg-[var(--stone-paper-light)]">
+        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-12 md:grid-cols-2">
+          <div>
+            <div className="stone-section-kicker">Limits of the evidence</div>
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-foreground/85">
+              {report.limits.map((limit) => (
+                <li key={limit}>{limit}</li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <div className="stone-section-kicker">Open questions</div>
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-foreground/85">
+              {report.openQuestions.map((question) => (
+                <li key={question}>{question}</li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-12">
+        <div className="stone-section-kicker">Classified bibliography</div>
+        <h2 className="mt-3 font-serif text-3xl md:text-4xl">Source record</h2>
+        {sourceGroups.map((group) => (
+          <div key={group.sourceClass} className="mt-6">
+            <h3 className="font-mono text-[11px] uppercase tracking-wider text-[var(--stone-olive-dark)]">
+              {group.sourceClass}
+            </h3>
+            <div className="mt-2 divide-y divide-border border-y border-border">
+              {group.sources.map((source) => (
+                <a
+                  key={source.url}
+                  href={source.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="grid gap-1 py-4 hover:text-[var(--stone-olive-dark)] md:grid-cols-[1fr_auto] md:gap-4"
+                >
+                  <span>
+                    <span className="font-semibold">{source.title}</span>
+                    <span className="block text-sm text-muted-foreground">
+                      {source.publisher} · {source.date}
+                      {source.note ? ` · ${source.note}` : ""}
+                    </span>
+                  </span>
+                  <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Open source ↗</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        ))}
+        <div className="mt-10 grid gap-6 border-t-2 border-[var(--stone-ink)] pt-6 md:grid-cols-2">
+          <div>
+            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Related on Bay Evidence</div>
+            <ul className="mt-2 space-y-1 text-sm">
+              {report.related.map((item) => (
+                <li key={item.label}>
+                  <a href={item.href} className="underline decoration-[var(--stone-olive-dark)] underline-offset-2 hover:text-[var(--stone-olive-dark)]">
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Registry records</div>
+            <ul className="mt-2 space-y-1 font-mono text-[11px] text-muted-foreground">
+              {report.registryIds.map((id) => (
+                <li key={id}>{id}</li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}

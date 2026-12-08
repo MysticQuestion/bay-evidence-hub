@@ -79,6 +79,7 @@ import { Route as DataComparisonsRouteImport } from './routes/data_.comparisons'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
 import { Route as QuestionsSlugRouteImport } from './routes/questions.$slug'
+import { Route as ReportsSlugRouteImport } from './routes/reports.$slug'
 import { Route as Reports2026PitDemographicDivergenceRouteImport } from './routes/reports.2026-pit-demographic-divergence'
 import { Route as ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRouteImport } from './routes/reports.california-at-edge-of-the-american-housing-crisis'
 import { Route as CitizensTransparencyProjectsProjectRouteImport } from './routes/citizens-transparency.projects.$project'
@@ -437,6 +438,11 @@ const QuestionsSlugRoute = QuestionsSlugRouteImport.update({
   path: '/$slug',
   getParentRoute: () => QuestionsRoute,
 } as any)
+const ReportsSlugRoute = ReportsSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => ReportsRoute,
+} as any)
 const Reports2026PitDemographicDivergenceRoute =
   Reports2026PitDemographicDivergenceRouteImport.update({
     id: '/2026-pit-demographic-divergence',
@@ -526,6 +532,7 @@ export interface FileRoutesByFullPath {
   '/data/comparisons': typeof DataComparisonsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/questions/$slug': typeof QuestionsSlugRoute
+  '/reports/$slug': typeof ReportsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs/': typeof ProgramsIndexRoute
@@ -601,6 +608,7 @@ export interface FileRoutesByTo {
   '/data/comparisons': typeof DataComparisonsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/questions/$slug': typeof QuestionsSlugRoute
+  '/reports/$slug': typeof ReportsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs': typeof ProgramsIndexRoute
@@ -677,6 +685,7 @@ export interface FileRoutesById {
   '/data_/comparisons': typeof DataComparisonsRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/questions/$slug': typeof QuestionsSlugRoute
+  '/reports/$slug': typeof ReportsSlugRoute
   '/reports/2026-pit-demographic-divergence': typeof Reports2026PitDemographicDivergenceRoute
   '/reports/california-at-edge-of-the-american-housing-crisis': typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
   '/programs/': typeof ProgramsIndexRoute
@@ -754,6 +763,7 @@ export interface FileRouteTypes {
     | '/data/comparisons'
     | '/programs/$slug'
     | '/questions/$slug'
+    | '/reports/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs/'
@@ -829,6 +839,7 @@ export interface FileRouteTypes {
     | '/data/comparisons'
     | '/programs/$slug'
     | '/questions/$slug'
+    | '/reports/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs'
@@ -904,6 +915,7 @@ export interface FileRouteTypes {
     | '/data_/comparisons'
     | '/programs/$slug'
     | '/questions/$slug'
+    | '/reports/$slug'
     | '/reports/2026-pit-demographic-divergence'
     | '/reports/california-at-edge-of-the-american-housing-crisis'
     | '/programs/'
@@ -1465,6 +1477,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof QuestionsSlugRouteImport
       parentRoute: typeof QuestionsRoute
     }
+    '/reports/$slug': {
+      id: '/reports/$slug'
+      path: '/$slug'
+      fullPath: '/reports/$slug'
+      preLoaderRoute: typeof ReportsSlugRouteImport
+      parentRoute: typeof ReportsRoute
+    }
     '/reports/2026-pit-demographic-divergence': {
       id: '/reports/2026-pit-demographic-divergence'
       path: '/2026-pit-demographic-divergence'
@@ -1560,11 +1579,13 @@ const QuestionsRouteWithChildren = QuestionsRoute._addFileChildren(
 )
 
 interface ReportsRouteChildren {
+  ReportsSlugRoute: typeof ReportsSlugRoute
   Reports2026PitDemographicDivergenceRoute: typeof Reports2026PitDemographicDivergenceRoute
   ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute: typeof ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute
 }
 
 const ReportsRouteChildren: ReportsRouteChildren = {
+  ReportsSlugRoute: ReportsSlugRoute,
   Reports2026PitDemographicDivergenceRoute:
     Reports2026PitDemographicDivergenceRoute,
   ReportsCaliforniaAtEdgeOfTheAmericanHousingCrisisRoute:

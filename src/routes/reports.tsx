@@ -1,5 +1,6 @@
 import { createFileRoute, Link, Outlet, useRouterState } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
+import { DECEMBER_2026_REPORTS } from "@/lib/reports/december-2026-reports";
 
 export const Route = createFileRoute("/reports")({
   head: () => ({
@@ -22,7 +23,7 @@ function ReportsRoute() {
   return <ReportsArchivePage />;
 }
 
-const REPORTS = [
+const ORIGINAL_REPORTS = [
   {
     number: "01",
     series: "Literature Review",
@@ -51,13 +52,41 @@ const REPORTS = [
   },
 ] as const;
 
+interface ArchiveEntry {
+  number: string;
+  series: string;
+  date: string;
+  status: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  route: string;
+  pdf: string | null;
+}
+
+// Newest first. December 2026 reports are online editions rendered by /reports/$slug.
+const REPORTS: ArchiveEntry[] = [
+  ...[...DECEMBER_2026_REPORTS].reverse().map((report) => ({
+    number: report.number,
+    series: report.series,
+    date: report.displayDate,
+    status: report.status,
+    title: report.title,
+    subtitle: report.subtitle,
+    description: report.summary,
+    route: `/reports/${report.slug}`,
+    pdf: null,
+  })),
+  ...[...ORIGINAL_REPORTS].reverse(),
+];
+
 function ReportsArchivePage() {
   return (
     <>
       <PageHeader
         eyebrow="Bay Evidence"
         title="Research Reports"
-        lede="Published research on housing insecurity and homelessness, with sources, methods, and downloadable editions."
+        lede="Published research on housing insecurity and homelessness, with sources, methods, and online or downloadable editions."
       />
 
       <main className="mx-auto max-w-6xl px-6 py-10 md:py-14">
