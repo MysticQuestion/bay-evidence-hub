@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-08T07:20:00-08:00",
+  "generated_through": "2026-12-08T16:33:21.762Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -327,6 +327,50 @@
             "target": "JRN-QUEZIA-ARRUDA-CUNHA"
           }
         ]
+      },
+      {
+        "id": "FUND-OAK-2026-27-0214-CHS-AMENDMENTS",
+        "title": "Oakland CHS contract amendments: committee-stage proposal",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://oakland.legistar.com/LegislationDetail.aspx?G=15529D0E-EFE8-4C09-817E-C&GUID=69FF6CF9-1F56-4CB3-9E16-0498B4873E0A&ID=8308094&Options=&Search="
+        ],
+        "source_locator": "File 27-0214, version 1: status, agenda date and recommendation text.",
+        "date": "2026-11-03",
+        "indexed_date": "2026-12-08",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "authority": "Oakland City Council / Life Enrichment Committee",
+        "prior_state": "Not present in reviewed November/December editorial intake.",
+        "what_changed": "Added proposal tracking: docket lists In Committee and December 8 agenda date, with no final action.",
+        "legal_status": "PROPOSED_NOT_ADOPTED_IN_REVIEWED_RECORD",
+        "funding_stage": "PROPOSED_CONTRACT_CEILING_AMENDMENT",
+        "implementation_status": "No executed amendment, award, payment or service output established.",
+        "proposed_amounts": [
+          {
+            "recipient": "Youth Spirit Artworks",
+            "increase": 413265,
+            "proposed_total_ceiling": 2013265,
+            "currency": "USD",
+            "period": "FY 2024–2027 contract",
+            "stage": "PROPOSED_NOT_TO_EXCEED",
+            "source_locator": "Recommendation item 1.C, Resolution 90358",
+            "verification_date": "2026-12-08"
+          }
+        ],
+        "verification_scope": "Docket text only. Staff report and draft legislation downloads failed; provider tables and funding sources not reconciled. Do not treat proposed ceilings as appropriations or expenditures.",
+        "unresolved": [
+          "Committee and Council actions",
+          "Tables 1 and 2",
+          "Funding sources and executed amendments",
+          "Payments and service outcomes"
+        ],
+        "why_it_matters": "Analysis: tracking proposed contract changes provides a baseline for testing later approval and delivery claims.",
+        "relationships": []
       }
     ],
     "litigation_judicial": [
@@ -1342,6 +1386,53 @@
         }
       ],
       "bounded": "Month-to-date intake only; December package incomplete; not a digest."
+    },
+    {
+      "review_date": "2026-12-08",
+      "ledger": "newsroom run 2026-12-08",
+      "dispositions": [
+        {
+          "item": "Oakland CHS funding updates",
+          "label": "VERIFIED DOCKET / PROPOSAL INTAKE",
+          "decision": "Added file 27-0214 as committee-stage proposal, preserving November 3 creation date. No adopted amendment or spending claim; attachments inaccessible.",
+          "source_urls": [
+            "https://oakland.legistar.com/LegislationDetail.aspx?G=15529D0E-EFE8-4C09-817E-C&GUID=69FF6CF9-1F56-4CB3-9E16-0498B4873E0A&ID=8308094&Options=&Search="
+          ]
+        },
+        {
+          "item": "CoC and Gilroy litigation",
+          "label": "FOLLOW-UP / NO NEW ACTION VERIFIED",
+          "decision": "CoC December 8 compliance-report deadline remains an as-ordered deadline, not proof of filing. Gilroy mirrored docket explicitly last retrieved December 1; cannot establish filing or noncompliance with December 7 response deadline. No later appellate action verified.",
+          "source_urls": [
+            "https://docs.justia.com/cases/federal/district-courts/rhode-island/ridce/1:2026cv00439/62592/70",
+            "https://dockets.justia.com/docket/california/candce/5:2026cv15056/485377"
+          ]
+        },
+        {
+          "item": "CRS noncitizen eligibility report lead",
+          "label": "SECONDARY LEAD / HOLD",
+          "decision": "Secondary index identifies R49531 dated December 7. Official Congress.gov retrieval failed; do not publish legal conclusions or treat report as a new rule or judgment.",
+          "source_urls": [
+            "https://politically.com/congress/crs-reports/R49531/",
+            "https://www.congress.gov/crs-product/R49531"
+          ]
+        },
+        {
+          "item": "Site delivery and maintenance",
+          "label": "VERCEL READY / CANONICAL MISMATCH",
+          "decision": "Production f04a6088fbd3a4c1417b32a24ed65157d93f19b6 READY. Browser shows December 7 CoC headline and shelter flyer on Vercel; bayevidence.com still shows older October-focused page. At desktop width 1363, no horizontal overflow, missing img alt, Lovable body or meta text. Mobile, comprehensive contrast and server logs not audited. No DNS/auth/payment changes. Lovable workspace lookup returned internal error.",
+          "source_urls": [
+            "https://bayevidence.com/",
+            "https://bay-evidence-eglqn4vt7-mysticquestions-projects.vercel.app/"
+          ]
+        },
+        {
+          "item": "Publication and unchanged areas",
+          "label": "NO NEW ARTICLE / DIGEST HELD",
+          "decision": "No sufficiently verified new enacted action established in this bounded scan. Preserve public archive without duplicate headlines. December intake expanded; November digest remains incomplete, with no new page or watermarked export. No journalist, image, logo, visual, PDF/Canva asset, historical deletion or correction change.",
+          "source_urls": []
+        }
+      ]
     }
   ]
 }
