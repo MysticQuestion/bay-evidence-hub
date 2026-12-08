@@ -1,8 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { PageHeader, MethodCallout } from "@/components/editorial";
 import {
-  NEWS_ARCHIVE,
+  NEWS_ARCHIVE_LISTED as NEWS_ARCHIVE,
+  NEWS_ARCHIVE_MERGED_ANCHORS,
+  newsArchiveFoldedIds,
   NEWS_ARCHIVE_ARTICLE_TYPES,
   NEWS_ARCHIVE_COUNTIES,
   formatNewsArchiveMonth,
@@ -44,6 +46,25 @@ const ARTICLE_TYPE_LABELS: Record<NewsArticleType, string> = {
 };
 
 function NewsArchivePage() {
+  // If the URL points at a folded duplicate (#old-id), move to the surviving entry.
+  useEffect(() => {
+    const resolveFoldedAnchor = () => {
+      let hash = window.location.hash.slice(1);
+      try {
+        hash = decodeURIComponent(hash);
+      } catch {
+        // keep raw hash
+      }
+      const target = NEWS_ARCHIVE_MERGED_ANCHORS[hash];
+      if (!target) return;
+      window.history.replaceState(window.history.state, "", `${window.location.pathname}${window.location.search}#${encodeURIComponent(target)}`);
+      document.getElementById(target)?.scrollIntoView();
+    };
+    resolveFoldedAnchor();
+    window.addEventListener("hashchange", resolveFoldedAnchor);
+    return () => window.removeEventListener("hashchange", resolveFoldedAnchor);
+  }, []);
+
   const [month, setMonth] = useState<string>("all");
   const [county, setCounty] = useState<string>("all");
   const [articleType, setArticleType] = useState<string>("all");
@@ -157,6 +178,10 @@ function NewsArchivePage() {
               <ul className="divide-y divide-border">
                 {items.map((item) => (
                   <li key={item.id} id={item.id} className="scroll-mt-28 py-4">
+                    {newsArchiveFoldedIds(item.id).map((foldedId) => (
+                      // Anchor alias for a folded duplicate entry, so old /news#<id> links still land here.
+                      <span key={foldedId} id={foldedId} aria-hidden="true" className="block scroll-mt-28" />
+                    ))}
                     <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
                       {item.dateLabel && <span>{item.dateLabel}</span>}
                       <time dateTime={item.publishedAt} className="font-mono">{item.publishedAt}</time>

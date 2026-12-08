@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { NEWS_ARCHIVE } from "@/lib/news-archive";
+import { NEWS_ARCHIVE_LISTED as NEWS_ARCHIVE } from "@/lib/news-archive";
 import { BREAKING_DEVELOPMENTS } from "@/lib/breaking-developments";
 import { PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
 import { SPEND_ROWS } from "@/lib/data/spending";

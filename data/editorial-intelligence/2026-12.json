@@ -494,7 +494,7 @@
           "December 8 compliance filing",
           "Award notices and provider-level disbursements"
         ],
-        "news_archive_id": "NA-2026-09-18-062",
+        "news_archive_id": "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING",
         "relationships": [
           {
             "type": "follows_from",
@@ -509,6 +509,10 @@
           {
             "date": "2026-12-08",
             "note": "Dec. 11 Tier 1 deadline administratively stayed by the First Circuit until Dec. 23 (ECF 67); see LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY and SUP-2026-12-07-COC-TIER1-DEADLINE-ADMIN-STAYED. Other deadlines as ordered unchanged; original record preserved."
+          },
+          {
+            "date": "2026-12-08",
+            "note": "Archive cross-reference updated from NA-2026-09-18-062 to NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING: the duplicate HUD CoC archive entries were folded into one reader-facing entry (editor decision, Dec. 8). NA-2026-09-18-062 is retained as a folded record; its /news# anchor resolves to the surviving entry. This record itself is unchanged."
           }
         ]
       },
@@ -562,8 +566,13 @@
           }
         ],
         "news_archive_ids": [
-          "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING",
-          "NA-2026-09-18-062"
+          "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING"
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-08",
+            "note": "Archive cross-reference: NA-2026-09-18-062 removed from news_archive_ids because it was folded into NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING (editor decision, Dec. 8); /news#NA-2026-09-18-062 resolves to the surviving entry. This record itself is unchanged."
+          }
         ]
       }
     ],

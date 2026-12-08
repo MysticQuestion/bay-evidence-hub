@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 
-import { NEWS_ARCHIVE } from "@/lib/news-archive";
+import { NEWS_ARCHIVE_LISTED as NEWS_ARCHIVE } from "@/lib/news-archive";
 
 const BASE_URL = "https://bayevidence.com";
 const CORE_GEOGRAPHIES = new Set(["Alameda", "San Francisco", "Contra Costa", "California", "Regional"]);
