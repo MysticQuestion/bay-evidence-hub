@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-08T16:33:21.762Z",
+  "generated_through": "2026-12-08T10:30:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -174,6 +174,149 @@
           "Actual shelter activation and resource deployment"
         ],
         "relationships": []
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "indexed_date": "2026-12-08",
+        "publication_state": "published",
+        "relationships": [],
+        "id": "POL-ALAMEDA-2026-HR1-CALFRESH-IMPLEMENTATION",
+        "title": "H.R. 1 CalFresh implementation in Alameda County: ABAWD time limit (23,000 non-exempt) and noncitizen eligibility (~5,400)",
+        "source_urls": [
+          "https://cdss.ca.gov/portals/9/Additional-Resources/Letters-and-Notices/ACLs/2025/25-93.pdf",
+          "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaReg_6_8_26/Item_2.pdf",
+          "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaReg_2_9_26/Item1CalFresh.pdf",
+          "https://socialservices.alamedacountyca.gov/our-services/Health-and-Food/CalFresh/CalFresh-ABAWD-Work-Requirement",
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/PUBLIC%20ASSISTANCE/Regular%20Calendar/SSA_414313.pdf"
+        ],
+        "source_locator": "CDSS ACL 25-93; SSA presentations Feb. 9 (slides 15-27) and June 8, 2026 (slides 2-8).",
+        "date": "2026-06-08",
+        "geography": [
+          "Alameda County",
+          "California"
+        ],
+        "authority": "CDSS; Alameda County Social Services Agency",
+        "prior_state": "Not previously recorded.",
+        "what_changed": "ABAWD age range 18-64 from June 1, 2026; homeless exemption removed; noncitizen restrictions from April 1, 2026. County estimates 23,000 non-exempt ABAWDs (5,800 unhoused) and ~5,400 noncitizens losing eligibility.",
+        "legal_status": "IN_EFFECT",
+        "implementation_status": "Applied at recertification through 2027.",
+        "verification_scope": "Rules verified in ACL; caseload figures are County estimates. Noncitizen district table sums to 5,282.",
+        "why_it_matters": "Analysis: food-benefit losses fall on low-income adults, including unhoused recipients.",
+        "unresolved": [
+          "Actual discontinuances",
+          "Unverified third-party '12,000' figure"
+        ],
+        "report_route": "/reports/alameda-calfresh-hr1-work-rules-noncitizens"
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "indexed_date": "2026-12-08",
+        "publication_state": "published",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "RES-OAKLAND-2026-KAUR-ENCAMPMENT-CLOSURES-GRANTS-PASS"
+          }
+        ],
+        "id": "POL-OAKLAND-2026-04-14-ENCAMPMENT-ABATEMENT-POLICY",
+        "title": "Oakland Resolution 91102 C.M.S.: 2026 Encampment Abatement Policy (adopted Apr. 14, 2026, 5-1)",
+        "source_urls": [
+          "https://oaklanddata.org/record/40945",
+          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Homelessness-and-Encampment-Response",
+          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=2520&dbid=0&repo=ACH-DocumentLibrary"
+        ],
+        "source_locator": "oaklanddata.org record 40945 (text and vote mirrored from Legistar); scanned original on legistar1.",
+        "date": "2026-04-14",
+        "geography": [
+          "Oakland"
+        ],
+        "authority": "Oakland City Council",
+        "prior_state": "2020 Encampment Management Policy (Res. 88341).",
+        "what_changed": "Repeals 2020 EMP; excludes vehicles from 'encampment' and authorizes citation/towing of inhabited vehicles after EMAT notice; keeps 7-day notice for non-urgent closures.",
+        "legal_status": "ADOPTED",
+        "implementation_status": "Effective at the sooner of 90 days or the City Administrator's report; enforcement data not published.",
+        "verification_scope": "Text read via mirror; scanned PDF has no text layer.",
+        "why_it_matters": "Analysis: 47% of the county's unsheltered people lived in vehicles in January 2026.",
+        "unresolved": [
+          "Vehicle citations and tows since adoption"
+        ],
+        "report_route": "/reports/oakland-fremont-encampment-rules-2025-2026"
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "indexed_date": "2026-12-08",
+        "publication_state": "published",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "ORG-CITY-OF-FREMONT"
+          }
+        ],
+        "id": "POL-FREMONT-2025-CAMPING-ORDINANCE-AMENDED",
+        "title": "Fremont Chapter 8.90 camping ban (Ord. 05-2025, Feb. 11, 2025, 6-1) and March 18, 2025 amendment removing aiding-and-abetting clause",
+        "source_urls": [
+          "https://fremontcityca.iqm2.com/Citizens/FileOpen.aspx?ID=10834&Type=4",
+          "https://www.fremont.gov/home/showpublisheddocument/18087/638822170994500000",
+          "https://www.ktvu.com/news/fremont-city-council-amends-homeless-bill"
+        ],
+        "source_locator": "Codified Chapter 8.90 (8.90.030(c)(1), 8.90.060); introduced ordinance text; KTVU Mar. 19, 2025.",
+        "date": "2025-03-18",
+        "geography": [
+          "Fremont"
+        ],
+        "authority": "Fremont City Council",
+        "prior_state": "As adopted Feb. 11, 2025, aiding or abetting a violation was a misdemeanor.",
+        "what_changed": "Ord. 06-2025 removed the aiding-and-abetting clause and added that the chapter does not prohibit donating food, water or other goods.",
+        "legal_status": "IN_EFFECT",
+        "implementation_status": "Enforcement data not published.",
+        "verification_scope": "Current code compared with introduced text; amendment corroborated by journalism.",
+        "why_it_matters": "Analysis: Fremont's unsheltered count rose 614 to 661; no causal link established.",
+        "unresolved": [
+          "Enforcement counts"
+        ],
+        "report_route": "/reports/oakland-fremont-encampment-rules-2025-2026"
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "indexed_date": "2026-12-08",
+        "publication_state": "published",
+        "relationships": [],
+        "id": "POL-OAKLAND-2026-HOMELESSNESS-STRATEGIC-ACTION-PLAN",
+        "title": "Oakland 2026 Homelessness Strategic Action Plan: 50% unsheltered reduction goal; $406M annual cost, $284.3M gap",
+        "source_urls": [
+          "https://oaklanddata.org/record/42537",
+          "https://oaklanddata.org/record/42540",
+          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Oaklands-Homelessness-Strategy",
+          "https://www.docketcity.com/ca/oakland/legislation/26-0476",
+          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=2520&dbid=0&repo=ACH-DocumentLibrary",
+          "https://oakland.legistar1.com/oakland/attachments/9088f9a2-1a44-4bf8-bb81-9aa3b9dc8c2e.pdf"
+        ],
+        "source_locator": "Agenda report Feb. 20, 2026 (file 26-0476) pp. 1-5 and Tables 2-3; supplemental report Apr. 22, 2026.",
+        "date": "2026-05-05",
+        "geography": [
+          "Oakland"
+        ],
+        "authority": "Oakland Office of Homelessness Solutions; City Council",
+        "prior_state": "City without a homelessness strategic plan since FY2023-24, per the report.",
+        "what_changed": "Plan received and filed by Council May 5, 2026 (per docket mirror). Annual need $406.2M vs $70.2M City and $51.7M County (est.) funding.",
+        "legal_status": "INFORMATIONAL_REPORT_RECEIVED",
+        "implementation_status": "No spending authorized; implementation work plan promised.",
+        "verification_scope": "Report figures read via oaklanddata.org mirror; Council action via docketcity mirror.",
+        "why_it_matters": "Analysis: sets Oakland's stated target and its price.",
+        "unresolved": [
+          "Baseline count for the goal",
+          "Implementation work plan",
+          "Goal wording (unsheltered vs total)"
+        ],
+        "report_route": "/reports/oakland-homelessness-strategic-action-plan-funding-gap"
       }
     ],
     "funding_contracts": [
@@ -371,6 +514,178 @@
         ],
         "why_it_matters": "Analysis: tracking proposed contract changes provides a baseline for testing later approval and delivery claims.",
         "relationships": []
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "indexed_date": "2026-12-08",
+        "publication_state": "published",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-ALAMEDA-2026-12-08-SHELTER-BED-NIGHT-MASTER-CONTRACT-PROPOSED"
+          },
+          {
+            "type": "follows_from",
+            "target": "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS"
+          }
+        ],
+        "id": "FUND-ALAMEDA-2026-12-08-SHELTER-VENDOR-POOL-CEILING-HISTORY",
+        "title": "Alameda County homelessness vendor-pool ceilings: MC 901811 $30M to $93.5M; MC 902012 $1.2M to $54.5M (proposed)",
+        "source_urls": [
+          "https://alamedacountyca.gov/board/bos_calendar/documents/GranicusAgendaplusAddenda_12_08_26.pdf",
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_SSA_415261.pdf",
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_414463.pdf"
+        ],
+        "source_locator": "Item 9 letter (Nov. 15, 2026) pp. 1-3; item 19 letter (Dec. 2, 2026) pp. 1-3.",
+        "date": "2026-11-15",
+        "geography": [
+          "Alameda County"
+        ],
+        "authority": "Alameda County Health; Board of Supervisors",
+        "prior_state": "Site recorded the item 19 proposal and the Nov. 17 902012 increase separately.",
+        "what_changed": "Procurement history compiled: 901811 approved May 2019 at $30M, $50M in Aug. 2020, $93,532,272 after 14 more amendments (Oct. 2023); 902012 approved June 2021 at $1.2M, $53,781,282 after Nov. 17, 2026, $54,524,748 proposed; competitive procurement waived through June 30, 2027 (Nov. 12, 2024).",
+        "reported_amount_usd": 54524748,
+        "monetary_stage": "CEILING_HISTORY_NOT_EXPENDITURE",
+        "verification_scope": "Board letters read in full. Expenditure to date not reported in either letter.",
+        "implementation_status": "Item 9 pending Board action Dec. 8.",
+        "why_it_matters": "Analysis: shelter contracting has run through amended pools with competition waived.",
+        "unresolved": [
+          "Amounts paid under each pool",
+          "Timing of replacement vendor-pool procurement",
+          "Dec. 8 Board action"
+        ],
+        "report_route": "/reports/alameda-county-shelter-contract-pools"
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "indexed_date": "2026-12-08",
+        "publication_state": "published",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-ALAMEDA-2026-MEASURE-W-HTF-OAKLAND-CAPITAL-CONTRACTS"
+          },
+          {
+            "type": "funds",
+            "target": "FUND-ALAMEDA-2026-12-08-SHELTER-BED-NIGHT-MASTER-CONTRACT-PROPOSED"
+          }
+        ],
+        "id": "FUND-ALAMEDA-MEASURE-W-HTF-PLAN-2025-2026",
+        "title": "Measure W Home Together Fund: $1.40B lifetime plan, FY2025-26 allocations $116M, FY2026-27 budget $288M",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/PUBLIC%20ASSISTANCE/Regular%20Calendar/SSA_414313.pdf",
+          "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaReg_07_30_25%20Spmtg/GENERAL%20ADMINISTRATION/Regular%20Calendar/BL_7_30_25_Adopt%20the%20Measure%20W%20Framework.pdf",
+          "https://alamedacountyca.gov/board/bos_calendar/documents/MeasureWEssentialServicesFund.pdf",
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_06_02_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_405289.pdf"
+        ],
+        "source_locator": "July 30, 2025 framework letter Table 1; May 19, 2026 CAO presentation slides 9-13; June 2, 2026 letter.",
+        "date": "2026-05-19",
+        "geography": [
+          "Alameda County"
+        ],
+        "authority": "Alameda County Board of Supervisors; County Administrator",
+        "prior_state": "Site recorded individual Measure W capital contracts (October) but not the overall plan.",
+        "what_changed": "Lifetime HTF plan shifted from July 2025 (housing $384M, shelter $348M, prevention $276M) to May 2026 (housing $604M, shelter $243M, prevention $169M, admin $73M). $116M allocated FY25-26; $288M budget FY26-27; $158M FY27-28.",
+        "reported_amount_usd": 1401800000,
+        "monetary_stage": "PLANNED_AND_BUDGETED_NOT_EXPENDITURE",
+        "verification_scope": "County documents read; category definitions differ slightly between the two tables.",
+        "implementation_status": "Allocations approved; expenditure not publicly reported.",
+        "why_it_matters": "Analysis: largest local homelessness revenue source through 2031.",
+        "unresolved": [
+          "Expenditure to date",
+          "Oversight committee review"
+        ],
+        "report_route": "/reports/measure-w-home-together-fund-plan-vs-approvals"
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "indexed_date": "2026-12-08",
+        "publication_state": "published",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-OAKLAND-2026-27-0214-CHS-NTE-INCREASES"
+          },
+          {
+            "type": "follows_from",
+            "target": "FUND-CA-FY2026-27-HHAP7"
+          }
+        ],
+        "id": "FUND-ALAMEDA-OAKLAND-HHAP-ROUNDS-1-7",
+        "title": "HHAP Rounds 1-7 amounts: City of Oakland $130.6M (R1-6); County and CoC ~$113.7M accepted (R1-6); R7 preliminary",
+        "source_urls": [
+          "https://www.hcd.ca.gov/funding/hhap",
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_414154.pdf",
+          "https://oakland.legistar1.com/oakland/attachments/9088f9a2-1a44-4bf8-bb81-9aa3b9dc8c2e.pdf"
+        ],
+        "source_locator": "Item 13 letter (Nov. 3, 2026); Oakland report 27-0214 Tables 1 and 5.",
+        "date": "2026-11-03",
+        "geography": [
+          "Alameda County",
+          "Oakland"
+        ],
+        "authority": "California HCD; Alameda County Health; City of Oakland",
+        "prior_state": "Oakland's R1-6 total noted only in the 27-0214 arithmetic check (November ledger).",
+        "what_changed": "Round-by-round comparison compiled; Oakland's proposed R7 uses ($15,930,539) cover 66% of its $24,276,838.97 preliminary allocation.",
+        "reported_amount_usd": 130596575.78,
+        "monetary_stage": "ALLOCATED_OR_ACCEPTED_NOT_EXPENDITURE",
+        "verification_scope": "Amounts read from both documents; County R1-6 sum is Bay Evidence arithmetic including only the initial R6 disbursement.",
+        "implementation_status": "Item 13 pending Board action Dec. 8.",
+        "why_it_matters": "Analysis: R7 conditions (Housing Element, Prohousing) and performance tests affect future state funds.",
+        "unresolved": [
+          "Expenditure by round",
+          "Use of ~$8.35M of Oakland R7 not in proposed uses"
+        ],
+        "report_route": "/reports/hhap-state-homelessness-grants-alameda-oakland"
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "indexed_date": "2026-12-08",
+        "publication_state": "published",
+        "relationships": [
+          {
+            "type": "affects",
+            "target": "LIT-US-DRI-2026-00436-HUD-COC-NOFO"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
+          }
+        ],
+        "id": "FUND-ALAMEDA-CA502-COC-ANNUAL-RENEWAL-DEMAND-2026",
+        "title": "CA-502 HUD CoC annual renewal demand $64,567,974 (47 grants); ~$38M Tier 1 capacity per County",
+        "source_urls": [
+          "https://files.hudexchange.info/reports/published/CoC_AwardComp_CoC_CA-502-2024_CA_2024.pdf",
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf",
+          "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/",
+          "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaRegHealth_7_13_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/Continuum%20of%20Care%20NOFOupdate.pdf"
+        ],
+        "source_locator": "July 13, 2026 Health Committee presentation; HUD FY2024 CA-502 award summary.",
+        "date": "2026-07-13",
+        "geography": [
+          "Alameda County"
+        ],
+        "authority": "Alameda County Health (CoC collaborative applicant); HUD",
+        "prior_state": "Site tracked national CoC litigation but not the local renewal amount.",
+        "what_changed": "Local stakes recorded: PSH $41.5M (25 grants); $26M above County's Tier 1 estimate; FY2024 award $56,172,213 (45 projects).",
+        "reported_amount_usd": 64567974,
+        "monetary_stage": "RENEWAL_DEMAND_NOT_AWARD",
+        "verification_scope": "Component amounts sum to total. Tier 1 estimate predates Nov. 20 order.",
+        "implementation_status": "FY2026 awards pending; Tier 1 deadline administratively stayed to Dec. 23.",
+        "why_it_matters": "Analysis: most CoC money in the county funds permanent supportive housing.",
+        "unresolved": [
+          "Local Tier 1/Tier 2 ranking",
+          "HUD award announcement"
+        ],
+        "report_route": "/reports/ca502-hud-coc-renewals-at-stake"
       }
     ],
     "litigation_judicial": [
@@ -614,7 +929,120 @@
         "relationships": []
       }
     ],
-    "data_releases_metrics": [],
+    "data_releases_metrics": [
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "indexed_date": "2026-12-08",
+        "publication_state": "published",
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "DATA-ALAMEDA-2026-PIT-FULL-REPORT"
+          }
+        ],
+        "id": "DATA-ALAMEDA-2026-12-08-PIT-PER-CAPITA-BY-JURISDICTION",
+        "title": "Bay Evidence analysis: Alameda County 2026 PIT counts per 1,000 residents, by jurisdiction",
+        "source_urls": [
+          "https://fremontcityca.iqm2.com/Citizens/FileOpen.aspx?ID=10834&Type=4",
+          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=484&dbid=0&repo=ACH-DocumentLibrary",
+          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=2520&dbid=0&repo=ACH-DocumentLibrary",
+          "https://dof.ca.gov/media/docs/forecasting/Demographics/estimates-e1/E-1_2026_InternetVersion.xlsx"
+        ],
+        "source_locator": "County 2026 PIT full report Figure 5 and Table 4; DOF E-1 (Jan. 1, 2026) Table 1.",
+        "date": "2026-12-08",
+        "geography": [
+          "Alameda County"
+        ],
+        "authority": "Bay Evidence (analysis of County and State data)",
+        "prior_state": "County published counts by jurisdiction, not rates; Bay Evidence's October entry covered the topline.",
+        "what_changed": "Per-capita rates calculated for 15 jurisdictions: Oakland 10.3, Berkeley 6.9, county 4.9 per 1,000; city counts reconcile to 2,999 sheltered and 5,202 unsheltered.",
+        "verification_scope": "Counts read from rendered report pages; column sums match County totals. Rates are Bay Evidence arithmetic.",
+        "why_it_matters": "Analysis: rates allow comparison across jurisdictions of different sizes.",
+        "unresolved": [
+          "County has not published 2024 city counts in the 2026 report",
+          "Bed availability by population type"
+        ],
+        "report_route": "/reports/alameda-2026-pit-per-capita-by-city"
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "indexed_date": "2026-12-08",
+        "publication_state": "published",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DATA-OAKLAND-2026-11-17-FY2526-ANTI-DISPLACEMENT-METRICS"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-CA-JUDICIAL-COUNCIL-EVICTION-DATA"
+          }
+        ],
+        "id": "DATA-ALAMEDA-OAKLAND-EVICTION-FILINGS-NOTICES-2014-2026",
+        "title": "Alameda County unlawful-detainer filings FY2013-14 to FY2024-25 and Oakland eviction notices FY2018-19 to FY2025-26",
+        "source_urls": [
+          "https://courts.ca.gov/system/files/file/filings-and-dispositions.csv",
+          "https://courts.ca.gov/system/files/file/2025-court-statistics-report.pdf",
+          "https://courts.ca.gov/system/files/file/csr_2026.pdf",
+          "https://oakland.legistar1.com/oakland/attachments/3afdf0a9-a77c-47ff-acde-eb27edb800b9.pdf",
+          "https://www.oaklandca.gov/resources/guide-to-oakland-rental-housing-laws"
+        ],
+        "source_locator": "Judicial Council filings-and-dispositions CSV (Alameda, unlawful detainer); CSR 2025/2026 Table 4a; Oakland report 27-0162 Tables 22-24 (pp. 33-34).",
+        "date": "2026-12-08",
+        "geography": [
+          "Alameda County",
+          "Oakland"
+        ],
+        "authority": "Judicial Council of California; City of Oakland HCD",
+        "prior_state": "Site carried Oakland's FY2025-26 notice total (+11%) in the November 17 news entry; no county court series.",
+        "what_changed": "County filings series compiled: 373 (FY20-21) to 6,340 (FY23-24, series high) and 6,019 (FY24-25). Oakland notices 5,599 in FY25-26; 91.2% nonpayment.",
+        "verification_scope": "Court series read from CSV and cross-checked with Court Statistics Reports. Oakland tables disagree on totals (5,599 / 5,588 / 5,557); each reported as published.",
+        "why_it_matters": "Analysis: eviction cases are a leading indicator of housing loss; no causal link to homelessness established.",
+        "unresolved": [
+          "Residential vs commercial split",
+          "Case outcomes"
+        ],
+        "report_route": "/reports/alameda-oakland-evictions-return-pre-pandemic"
+      },
+      {
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-08",
+        "indexed_date": "2026-12-08",
+        "publication_state": "published",
+        "relationships": [
+          {
+            "type": "evaluates",
+            "target": "PROG-CA-HHAP7"
+          }
+        ],
+        "id": "DATA-CA502-HDIS-SYSTEM-PERFORMANCE-2022-2025",
+        "title": "CA-502 California system performance measures, calendar years 2022-2025 (HCD workbook, HDIS July 2026 release)",
+        "source_urls": [
+          "https://data.ca.gov/dataset/ca-system-performance-measures-statewide-and-by-coc",
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_414154.pdf",
+          "https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/calich/hhap-ca-spm-coc.xlsx"
+        ],
+        "source_locator": "hhap-ca-spm-coc.xlsx, sheets HHAP 4, HHAP 5, HHAP 6, row CA-502.",
+        "date": "2026-07-01",
+        "geography": [
+          "Alameda County"
+        ],
+        "authority": "California HCD / Interagency Council on Homelessness",
+        "prior_state": "Not previously recorded for CA-502.",
+        "what_changed": "Exits to permanent housing 2,382 (2022) to 3,052 (2025); average days homeless 141 to 162; 6-month returns 11.4% (2025). HHAP 6 threshold marked not met (2 measures with progress).",
+        "verification_scope": "Values read from the state workbook. Release month from the workbook's source note.",
+        "why_it_matters": "Analysis: HHAP funding conditions depend on these measures.",
+        "unresolved": [
+          "2025 unsheltered measure uses the 2024 count (6,343)"
+        ],
+        "report_route": "/reports/ca502-system-performance-2022-2025"
+      }
+    ],
     "programs_interventions": [],
     "claims_verification": [],
     "organizations_agencies": [],
@@ -661,7 +1089,298 @@
         ]
       }
     ],
-    "photo_media_assets": [],
+    "photo_media_assets": [
+      {
+        "id": "MEDIA-CHART-2026-12-08-ALAMEDA-PIT-PER-CAPITA",
+        "asset_id": "MEDIA-CHART-2026-12-08-ALAMEDA-PIT-PER-CAPITA",
+        "media_type": "data_chart",
+        "asset_key": "media-chart-2026-12-08-alameda-pit-per-capita",
+        "path": "/images/reports/alameda-2026-pit-per-capita.svg",
+        "dimensions": "720x518",
+        "credit": "Bay Evidence chart · Data: Alameda County 2026 PIT report (Figure 5); California DOF E-1",
+        "license": "Bay Evidence original chart",
+        "rights_basis": "Original Bay Evidence work from public records",
+        "photographer": "Not applicable (data chart)",
+        "subject": "Data chart",
+        "current_use": "src/routes/reports.$slug.tsx",
+        "current_route": "/reports/alameda-2026-pit-per-capita-by-city",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://fremontcityca.iqm2.com/Citizens/FileOpen.aspx?ID=10834&Type=4",
+          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=484&dbid=0&repo=ACH-DocumentLibrary",
+          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=2520&dbid=0&repo=ACH-DocumentLibrary"
+        ],
+        "relationships": [],
+        "publication_state": "published",
+        "generator": "scripts/report-charts/generate.py",
+        "alt": "Horizontal bar chart of people counted in Alameda County's January 2026 homelessness count per 1,000 residents, by jurisdiction, split into unsheltered and sheltered. Oakland is highest at 10.3, followed by Berkeley 6.9, Livermore 4.0, Fremont 3.6 and San Leandro 3.4. Dublin (0.5) and Piedmont (0.6) are lowest. A dashed line marks the county rate of 4.9.",
+        "caption": "People counted per 1,000 residents. Sheltered people are counted where the shelter is, so cities that host shelters carry those beds in their totals.",
+        "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
+      },
+      {
+        "id": "MEDIA-CHART-2026-12-08-ALAMEDA-SHELTER-CONTRACT-CEILINGS",
+        "asset_id": "MEDIA-CHART-2026-12-08-ALAMEDA-SHELTER-CONTRACT-CEILINGS",
+        "media_type": "data_chart",
+        "asset_key": "media-chart-2026-12-08-alameda-shelter-contract-ceilings",
+        "path": "/images/reports/alameda-shelter-contract-ceilings.svg",
+        "dimensions": "720x374",
+        "credit": "Bay Evidence chart · Data: Alameda County Board of Supervisors, Dec. 8, 2026 agenda items 9 and 19",
+        "license": "Bay Evidence original chart",
+        "rights_basis": "Original Bay Evidence work from public records",
+        "photographer": "Not applicable (data chart)",
+        "subject": "Data chart",
+        "current_use": "src/routes/reports.$slug.tsx",
+        "current_route": "/reports/alameda-county-shelter-contract-pools",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://alamedacountyca.gov/board/bos_calendar/documents/GranicusAgendaplusAddenda_12_08_26.pdf",
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_SSA_415261.pdf",
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_414463.pdf"
+        ],
+        "relationships": [],
+        "publication_state": "published",
+        "generator": "scripts/report-charts/generate.py",
+        "alt": "Horizontal bar chart of Alameda County homelessness contract ceilings. Master contract 901811 went from $30.0 million in 2019 to $50.0 million in 2020 and $93.5 million in 2023. Master contract 902012 went from $1.2 million in 2021 to $53.8 million in November 2026, with $54.5 million proposed December 8. The proposed bed-night pool 902826 is $50.0 million.",
+        "caption": "Not-to-exceed ceilings approved or proposed by the Board. A ceiling is the most that can be paid, not money spent.",
+        "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
+      },
+      {
+        "id": "MEDIA-CHART-2026-12-08-MEASURE-W-HTF-PLAN",
+        "asset_id": "MEDIA-CHART-2026-12-08-MEASURE-W-HTF-PLAN",
+        "media_type": "data_chart",
+        "asset_key": "media-chart-2026-12-08-measure-w-htf-plan",
+        "path": "/images/reports/measure-w-home-together-fund-plan.svg",
+        "dimensions": "720x403",
+        "credit": "Bay Evidence chart · Data: Alameda County Administrator, Measure W presentation, May 19, 2026",
+        "license": "Bay Evidence original chart",
+        "rights_basis": "Original Bay Evidence work from public records",
+        "photographer": "Not applicable (data chart)",
+        "subject": "Data chart",
+        "current_use": "src/routes/reports.$slug.tsx",
+        "current_route": "/reports/measure-w-home-together-fund-plan-vs-approvals",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/PUBLIC%20ASSISTANCE/Regular%20Calendar/SSA_414313.pdf",
+          "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaReg_07_30_25%20Spmtg/GENERAL%20ADMINISTRATION/Regular%20Calendar/BL_7_30_25_Adopt%20the%20Measure%20W%20Framework.pdf",
+          "https://alamedacountyca.gov/board/bos_calendar/documents/MeasureWEssentialServicesFund.pdf"
+        ],
+        "relationships": [],
+        "publication_state": "published",
+        "generator": "scripts/report-charts/generate.py",
+        "alt": "Grouped bar chart comparing Measure W Home Together Fund amounts by program area. Lifetime plan: housing $604 million, shelter $243 million, prevention $169 million, capital $152 million, access $116 million, admin $73 million, coordinate $47 million. FY2026-27 budget: housing $97 million, capital $93 million, shelter $35 million. FY2025-26 approved allocations: capital $68 million, shelter $18 million, coordinate $14 million, housing $10 million.",
+        "caption": "Lifetime plan vs. the 2026-27 budget vs. allocations the Board had approved for 2025-26, by program area.",
+        "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
+      },
+      {
+        "id": "MEDIA-CHART-2026-12-08-HHAP-ROUNDS",
+        "asset_id": "MEDIA-CHART-2026-12-08-HHAP-ROUNDS",
+        "media_type": "data_chart",
+        "asset_key": "media-chart-2026-12-08-hhap-rounds",
+        "path": "/images/reports/hhap-rounds-alameda-oakland.svg",
+        "dimensions": "720x374",
+        "credit": "Bay Evidence chart · Data: Alameda County Board item 13 (Dec. 8, 2026); Oakland report 27-0214",
+        "license": "Bay Evidence original chart",
+        "rights_basis": "Original Bay Evidence work from public records",
+        "photographer": "Not applicable (data chart)",
+        "subject": "Data chart",
+        "current_use": "src/routes/reports.$slug.tsx",
+        "current_route": "/reports/hhap-state-homelessness-grants-alameda-oakland",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://www.hcd.ca.gov/funding/hhap",
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_414154.pdf",
+          "https://oakland.legistar1.com/oakland/attachments/9088f9a2-1a44-4bf8-bb81-9aa3b9dc8c2e.pdf"
+        ],
+        "relationships": [],
+        "publication_state": "published",
+        "generator": "scripts/report-charts/generate.py",
+        "alt": "Grouped bar chart of HHAP grant amounts for Rounds 1 to 6. Alameda County and its CoC: $18.2 million, $8.5 million, $23.2 million, $25.1 million, $27.5 million and $11.2 million (initial). City of Oakland: $19.7 million, $9.3 million, $24.1 million, $26.0 million, $28.4 million and $23.0 million.",
+        "caption": "HHAP amounts by round. The County figures combine County and CoC allocations that AC Health administers; Round 6 is the initial disbursement only.",
+        "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
+      },
+      {
+        "id": "MEDIA-CHART-2026-12-08-ALAMEDA-CALFRESH-ABAWD",
+        "asset_id": "MEDIA-CHART-2026-12-08-ALAMEDA-CALFRESH-ABAWD",
+        "media_type": "data_chart",
+        "asset_key": "media-chart-2026-12-08-alameda-calfresh-abawd",
+        "path": "/images/reports/alameda-calfresh-abawd-exposure.svg",
+        "dimensions": "720x346",
+        "credit": "Bay Evidence chart · Data: Alameda County Social Services Agency, June 8, 2026",
+        "license": "Bay Evidence original chart",
+        "rights_basis": "Original Bay Evidence work from public records",
+        "photographer": "Not applicable (data chart)",
+        "subject": "Data chart",
+        "current_use": "src/routes/reports.$slug.tsx",
+        "current_route": "/reports/alameda-calfresh-hr1-work-rules-noncitizens",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://cdss.ca.gov/portals/9/Additional-Resources/Letters-and-Notices/ACLs/2025/25-93.pdf",
+          "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaReg_6_8_26/Item_2.pdf",
+          "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaReg_2_9_26/Item1CalFresh.pdf"
+        ],
+        "relationships": [],
+        "publication_state": "published",
+        "generator": "scripts/report-charts/generate.py",
+        "alt": "Bar chart narrowing from 169,000 Alameda County CalFresh recipients to 83,000 aged 18 to 64, 37,000 potential ABAWDs who are not exempt from work registration, and 23,000 non-exempt ABAWDs subject to the time limit, as of May 21, 2026.",
+        "caption": "County estimates of how many recipients the H.R. 1 work rules can reach.",
+        "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
+      },
+      {
+        "id": "MEDIA-CHART-2026-12-08-CA502-COC-RENEWALS",
+        "asset_id": "MEDIA-CHART-2026-12-08-CA502-COC-RENEWALS",
+        "media_type": "data_chart",
+        "asset_key": "media-chart-2026-12-08-ca502-coc-renewals",
+        "path": "/images/reports/ca502-coc-renewals-by-component.svg",
+        "dimensions": "720x374",
+        "credit": "Bay Evidence chart · Data: Alameda County Health, July 13, 2026",
+        "license": "Bay Evidence original chart",
+        "rights_basis": "Original Bay Evidence work from public records",
+        "photographer": "Not applicable (data chart)",
+        "subject": "Data chart",
+        "current_use": "src/routes/reports.$slug.tsx",
+        "current_route": "/reports/ca502-hud-coc-renewals-at-stake",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://files.hudexchange.info/reports/published/CoC_AwardComp_CoC_CA-502-2024_CA_2024.pdf",
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf",
+          "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
+        ],
+        "relationships": [],
+        "publication_state": "published",
+        "generator": "scripts/report-charts/generate.py",
+        "alt": "Horizontal bar chart of Alameda County's annual HUD Continuum of Care renewal amounts by component: permanent supportive housing $41.5 million (25 grants), rapid rehousing $8.1 million (7), joint transitional and rapid rehousing $5.7 million (3), coordinated entry $4.1 million (5), outreach $2.1 million (3), HMIS $1.9 million (2), transitional housing $1.2 million (2).",
+        "caption": "Annual renewal amounts by component, 47 grants totaling $64,567,974.",
+        "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
+      },
+      {
+        "id": "MEDIA-CHART-2026-12-08-ALAMEDA-SLEEPING-LOCATIONS",
+        "asset_id": "MEDIA-CHART-2026-12-08-ALAMEDA-SLEEPING-LOCATIONS",
+        "media_type": "data_chart",
+        "asset_key": "media-chart-2026-12-08-alameda-sleeping-locations",
+        "path": "/images/reports/alameda-unsheltered-sleeping-locations.svg",
+        "dimensions": "720x346",
+        "credit": "Bay Evidence chart · Data: Alameda County 2026 Point-in-Time Count report",
+        "license": "Bay Evidence original chart",
+        "rights_basis": "Original Bay Evidence work from public records",
+        "photographer": "Not applicable (data chart)",
+        "subject": "Data chart",
+        "current_use": "src/routes/reports.$slug.tsx",
+        "current_route": "/reports/oakland-fremont-encampment-rules-2025-2026",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://oaklanddata.org/record/40945",
+          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Homelessness-and-Encampment-Response",
+          "https://www.codepublishing.com/CA/Fremont/html/Fremont08/Fremont0890.html"
+        ],
+        "relationships": [],
+        "publication_state": "published",
+        "generator": "scripts/report-charts/generate.py",
+        "alt": "Bar chart of where unsheltered people in Alameda County slept. Vehicle or RV: 54% in 2024 and 47% in 2026. Tent or makeshift structure: 21% in 2024 and 28% in 2026. Street or outdoors: 18% in 2026. Other: 7% in 2026. The 2026 report does not restate 2024 shares for the last two categories.",
+        "caption": "Sleeping locations of unsheltered people, 2024 and 2026.",
+        "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
+      },
+      {
+        "id": "MEDIA-CHART-2026-12-08-EVICTIONS-TREND",
+        "asset_id": "MEDIA-CHART-2026-12-08-EVICTIONS-TREND",
+        "media_type": "data_chart",
+        "asset_key": "media-chart-2026-12-08-evictions-trend",
+        "path": "/images/reports/alameda-oakland-evictions-trend.svg",
+        "dimensions": "792x353",
+        "credit": "Bay Evidence chart · Data: Judicial Council of California; City of Oakland report 27-0162",
+        "license": "Bay Evidence original chart",
+        "rights_basis": "Original Bay Evidence work from public records",
+        "photographer": "Not applicable (data chart)",
+        "subject": "Data chart",
+        "current_use": "src/routes/reports.$slug.tsx",
+        "current_route": "/reports/alameda-oakland-evictions-return-pre-pandemic",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://courts.ca.gov/system/files/file/filings-and-dispositions.csv",
+          "https://courts.ca.gov/system/files/file/2025-court-statistics-report.pdf",
+          "https://courts.ca.gov/system/files/file/csr_2026.pdf"
+        ],
+        "relationships": [],
+        "publication_state": "published",
+        "generator": "scripts/report-charts/generate.py",
+        "alt": "Two bar charts. Left: Alameda County unlawful-detainer filings by fiscal year, from 6,000 in 2013-14 down to 373 in 2020-21, then up to 6,340 in 2023-24 and 6,019 in 2024-25. Right: Oakland eviction notices filed with the Rent Adjustment Program, 6,714 in 2018-19, under 900 a year from 2020-21 to 2022-23, then 5,515, 5,042 and 5,599 in 2023-24 through 2025-26.",
+        "caption": "County court filings (left) and Oakland eviction notices (right), by fiscal year.",
+        "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
+      },
+      {
+        "id": "MEDIA-CHART-2026-12-08-CA502-SPM",
+        "asset_id": "MEDIA-CHART-2026-12-08-CA502-SPM",
+        "media_type": "data_chart",
+        "asset_key": "media-chart-2026-12-08-ca502-spm",
+        "path": "/images/reports/ca502-system-performance-measures.svg",
+        "dimensions": "792x461",
+        "credit": "Bay Evidence chart · Data: California HCD, HHAP system performance measures (HDIS), July 2026",
+        "license": "Bay Evidence original chart",
+        "rights_basis": "Original Bay Evidence work from public records",
+        "photographer": "Not applicable (data chart)",
+        "subject": "Data chart",
+        "current_use": "src/routes/reports.$slug.tsx",
+        "current_route": "/reports/ca502-system-performance-2022-2025",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://data.ca.gov/dataset/ca-system-performance-measures-statewide-and-by-coc",
+          "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_414154.pdf",
+          "https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/calich/hhap-ca-spm-coc.xlsx"
+        ],
+        "relationships": [],
+        "publication_state": "published",
+        "generator": "scripts/report-charts/generate.py",
+        "alt": "Six small bar charts of CA-502 system performance measures for 2022 to 2025. People served: 14,110, 16,329, 17,604, 17,512. First-time homeless: 6,699, 6,806, 7,404, 6,826. Exits to permanent housing: 2,382, 3,055, 2,940, 3,052. Average days homeless: 141, 139, 147, 162. Returns within six months: 13.3%, 12.8%, 15.0%, 11.4%. Outreach to housing placements: 273, 406, 394, 283.",
+        "caption": "Calendar-year system performance measures for the Oakland, Berkeley/Alameda County CoC.",
+        "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
+      },
+      {
+        "id": "MEDIA-CHART-2026-12-08-OAKLAND-HSAP-GAP",
+        "asset_id": "MEDIA-CHART-2026-12-08-OAKLAND-HSAP-GAP",
+        "media_type": "data_chart",
+        "asset_key": "media-chart-2026-12-08-oakland-hsap-gap",
+        "path": "/images/reports/oakland-hsap-funding-gap.svg",
+        "dimensions": "720x389",
+        "credit": "Bay Evidence chart · Data: City of Oakland 2026 Homelessness Strategic Action Plan report, Table 3",
+        "license": "Bay Evidence original chart",
+        "rights_basis": "Original Bay Evidence work from public records",
+        "photographer": "Not applicable (data chart)",
+        "subject": "Data chart",
+        "current_use": "src/routes/reports.$slug.tsx",
+        "current_route": "/reports/oakland-homelessness-strategic-action-plan-funding-gap",
+        "duplicate_use_flag": false,
+        "status": "VERIFIED",
+        "last_verified": "2026-12-08",
+        "source_urls": [
+          "https://oaklanddata.org/record/42537",
+          "https://oaklanddata.org/record/42540",
+          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Oaklands-Homelessness-Strategy"
+        ],
+        "relationships": [],
+        "publication_state": "published",
+        "generator": "scripts/report-charts/generate.py",
+        "alt": "Stacked horizontal bar chart of Oakland's annual homelessness plan needs. Permanent housing needs $217.4 million, with $20.3 million City and $28.4 million County funding and a $168.7 million gap. Interim housing needs $129.3 million with a $83.3 million gap. Targeted prevention needs $24.8 million, encampment work $18.7 million and access and coordination $16.0 million.",
+        "caption": "Annual funding needed, available and missing, by strategy.",
+        "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
+      }
+    ],
     "monthly_digests": [
       {
         "id": "DIGEST-2026-12",
@@ -1440,6 +2159,46 @@
           "label": "NO NEW ARTICLE / DIGEST HELD",
           "decision": "No sufficiently verified new enacted action established in this bounded scan. Preserve public archive without duplicate headlines. December intake expanded; November digest remains incomplete, with no new page or watermarked export. No journalist, image, logo, visual, PDF/Canva asset, historical deletion or correction change.",
           "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-08",
+      "window": "2026-12-08T08:00:00-08:00/2026-12-08T10:30:00-08:00",
+      "ledger": "newsroom run 2026-12-08 (reports desk)",
+      "dispositions": [
+        {
+          "item": "Reports 03-12 (online editions)",
+          "label": "Published on branch editorial/reports-20261208 (PR, not merged)",
+          "decision": "Ten evidence and follow-the-money briefs built from primary records read in full; each claim labeled; one chart per report registered as data_chart media.",
+          "responds_to": [
+            "DATA-ALAMEDA-2026-12-08-PIT-PER-CAPITA-BY-JURISDICTION",
+            "DATA-ALAMEDA-OAKLAND-EVICTION-FILINGS-NOTICES-2014-2026",
+            "DATA-CA502-HDIS-SYSTEM-PERFORMANCE-2022-2025",
+            "FUND-ALAMEDA-2026-12-08-SHELTER-VENDOR-POOL-CEILING-HISTORY",
+            "FUND-ALAMEDA-MEASURE-W-HTF-PLAN-2025-2026",
+            "FUND-ALAMEDA-OAKLAND-HHAP-ROUNDS-1-7",
+            "FUND-ALAMEDA-CA502-COC-ANNUAL-RENEWAL-DEMAND-2026",
+            "POL-ALAMEDA-2026-HR1-CALFRESH-IMPLEMENTATION",
+            "POL-OAKLAND-2026-04-14-ENCAMPMENT-ABATEMENT-POLICY",
+            "POL-FREMONT-2025-CAMPING-ORDINANCE-AMENDED",
+            "POL-OAKLAND-2026-HOMELESSNESS-STRATEGIC-ACTION-PLAN"
+          ]
+        },
+        {
+          "item": "Winter shelter list 2026-27 as a capacity report",
+          "label": "NOT PUBLISHED",
+          "decision": "Capacities are in mixed, non-additive units (mats, clients, household slots); not a sound basis for a totals report."
+        },
+        {
+          "item": "Third-party claim that 12,000 could lose CalFresh (attributed to an October County meeting)",
+          "label": "UNVERIFIED",
+          "decision": "No primary record found; excluded."
+        },
+        {
+          "item": "Alameda BOS Dec. 8 items 9, 13, 19",
+          "label": "OUTCOME PENDING",
+          "decision": "No action summary posted at ~09:52 PT; reports state the vote as pending."
         }
       ]
     }

@@ -96,7 +96,51 @@ for (const file of routeFiles) {
   }
 }
 
-const registeredPhotos = records.filter((record) => record.collection === "photo_media_assets");
+// Data charts (media_type "data_chart") are original Bay Evidence visualizations rendered by
+// the report pages. They are checked here instead of through EDITORIAL_IMAGES: the file must
+// exist in public/, carry alt text, caption, credit and dimensions, and be referenced by the
+// report content that declares its asset id. Any chart path used in report content must be
+// registered. Added 2026-12-08 with reports 03-12.
+const registeredCharts = records.filter(
+  (record) => record.collection === "photo_media_assets" && record.media_type === "data_chart",
+);
+const reportContentDirectory = path.join(root, "src/lib/reports");
+const reportContent = (
+  await Promise.all(
+    (await filesUnder(reportContentDirectory))
+      .filter((file) => /\.tsx?$/.test(file))
+      .map((file) => readFile(file, "utf8")),
+  )
+).join("\n");
+const chartPathsInContent = new Set(
+  [...reportContent.matchAll(/src:\s*"(\/images\/reports\/[^"]+)"/g)].map((match) => match[1]),
+);
+for (const chart of registeredCharts) {
+  for (const field of ["asset_id", "path", "alt", "caption", "credit", "dimensions", "current_use", "current_route"]) {
+    if (!chart[field]) fail(`Chart ${chart.id} is missing ${field}`);
+  }
+  if (chart.path) {
+    try {
+      await readFile(path.join(root, "public", chart.path));
+    } catch {
+      fail(`Chart ${chart.id} file not found in public/: ${chart.path}`);
+    }
+    if (!chartPathsInContent.has(chart.path)) fail(`Chart ${chart.id} (${chart.path}) is not used by any report`);
+  }
+  if (!reportContent.includes(`assetId: "${chart.id}"`)) {
+    fail(`Chart ${chart.id} is not declared by report content`);
+  }
+  if (chart.duplicate_use_flag !== false) fail(`Chart ${chart.id} has a duplicate-use flag`);
+}
+for (const chartPath of chartPathsInContent) {
+  if (!registeredCharts.some((chart) => chart.path === chartPath)) {
+    fail(`Report chart ${chartPath} is not registered in photo_media_assets`);
+  }
+}
+
+const registeredPhotos = records.filter(
+  (record) => record.collection === "photo_media_assets" && record.media_type !== "data_chart",
+);
 for (const photo of registeredPhotos) {
   const uses = photoUses.get(photo.asset_key) ?? [];
   if (photo.publication_state === "held") {
