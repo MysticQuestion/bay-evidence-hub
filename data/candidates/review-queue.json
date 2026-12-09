@@ -1,7 +1,79 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-08T03:10:42.223Z",
+  "updatedAt": "2026-12-09T00:19:18.345Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-22eecd6e7d832b20",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE56RnRaNkt5UlFwVzZSd2JOLUJIUFF5eDhqbXl0NzlJRFRzZjByOWtMd29wbWowQ3hIVDNUam1ZdW1wdlJialF3OHgwdUxjaHlBY0hPWGt0U0ZodmZmWDJxNHB1NW5ZWV9XXzFacDEwdw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Core pillar of California’s homelessness response potentially at risk, study says - The Mercury News",
+      "authors": [],
+      "publisher": "The Mercury News",
+      "publisherUrl": "https://www.mercurynews.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56RnRaNkt5UlFwVzZSd2JOLUJIUFF5eDhqbXl0NzlJRFRzZjByOWtMd29wbWowQ3hIVDNUam1ZdW1wdlJialF3OHgwdUxjaHlBY0hPWGt0U0ZodmZmWDJxNHB1NW5ZWV9XXzFacDEwdw?oc=5",
+      "publicationDate": "2026-12-08T12:00:35.000Z",
+      "retrievalDate": "2026-12-09T00:19:18.345Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-133991ecc05ea46d",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMEhUSDFCNm54ZWlnalJqNlBEU0ptNnFvZUdhNmUxU0tYbXVGYzI5eFFmMnVJM0R5VTBpdHdWcUpJQ0VnRWJ6MVlnMTlHdmRjU2VUYlc4d2phdXFkTXJ0Yl9LRVJxMTBPYTF1THJkb0xDRml0SzdJVU5uUHE2NUlYVG5lNVJWTlBjaTdwcWt5dVFzbUhTeVlNX3NzUW1hb2xtQjlhcGt5bkxlZzdtMkJkWlJoNFdxZ25tTU9YQ0txWUJtNmlCdUE0VGFtbXVud0ZPR1ZiMlNoTHFWa28?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Gavin Newsom Took On Homelessness. As He Exits, California’s Crisis Remains. - Black Voice News",
+      "authors": [],
+      "publisher": "Black Voice News",
+      "publisherUrl": "https://www.blackvoicenews.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMEhUSDFCNm54ZWlnalJqNlBEU0ptNnFvZUdhNmUxU0tYbXVGYzI5eFFmMnVJM0R5VTBpdHdWcUpJQ0VnRWJ6MVlnMTlHdmRjU2VUYlc4d2phdXFkTXJ0Yl9LRVJxMTBPYTF1THJkb0xDRml0SzdJVU5uUHE2NUlYVG5lNVJWTlBjaTdwcWt5dVFzbUhTeVlNX3NzUW1hb2xtQjlhcGt5bkxlZzdtMkJkWlJoNFdxZ25tTU9YQ0txWUJtNmlCdUE0VGFtbXVud0ZPR1ZiMlNoTHFWa28?oc=5",
+      "publicationDate": "2026-12-08T19:12:06.000Z",
+      "retrievalDate": "2026-12-09T00:19:18.345Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-29e49e81dfd6d9b8",
       "dedupeKey": "doi:10.1080/10530789.2026.2770143",
