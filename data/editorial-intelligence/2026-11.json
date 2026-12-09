@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-12-08T07:20:00-08:00",
+  "generated_through": "2026-12-09T07:55:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1179,12 +1179,14 @@
         "title": "National Alliance to End Homelessness et al. v. HUD (and Washington et al. v. HUD, No. 1:26-cv-439): FY2026 CoC NOFO",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-08",
+        "last_verified": "2026-12-09",
         "source_urls": [
           "https://www.govinfo.gov/content/pkg/USCOURTS-rid-1_26-cv-00436/pdf/USCOURTS-rid-1_26-cv-00436-1.pdf",
           "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/",
           "https://www.courtlistener.com/docket/73568402/65/national-alliance-to-end-homelessness-v-united-states-department-of/",
-          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf"
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf",
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.68.0.pdf",
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.68.1.pdf"
         ],
         "court": "U.S. District Court, District of Rhode Island",
         "case_number": "1:26-cv-00436 (with 1:26-cv-00439)",
@@ -1206,13 +1208,18 @@
           {
             "type": "associated_with",
             "target": "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DRI-2026-12-08-HUD-COC-COMPLIANCE-REPORT"
           }
         ],
         "docket_check_2026_11_30": "CourtListener listing (last updated Nov. 27, 7:11 a.m.; last known filing Nov. 26) shows HUD's emergency stay motion (ECF 53, relief requested by noon Nov. 30; responses due Dec. 9), HUD's compliance status report (ECF 54) and plaintiffs' Nov. 26 notice regarding the stay motion (ECF 55). No ruling on the stay is listed; govinfo has only the Nov. 20 opinion. Filings not opened.",
         "docket_check_2026_12_01": "CourtListener listing (last updated Nov. 30, 4:20 p.m.; last known filing Nov. 30) shows: Nov. 30 supplemental record on appeal re ECF 36; HUD notice of appeal of ECF 50 (ECF 58); clerk's certificate and appellate cover sheet; TEXT ORDER administratively staying the Dec. 1 deadlines pending ruling on the stay motion, response due Dec. 2, reply Dec. 4; USCA case number 26-2354. Only the text order is read in full (it is docket text); the notice of appeal was not opened.",
         "docket_check_2026_12_04": "Docket text (CourtListener, updated 12-4 9:50 ET): 12-2 plaintiffs' opposition to stay motion (with Oliva declaration) and emergency motion to enforce compliance-report requirement; 12-3 HUD notice waiving opportunity to reply; 12-3 text order: HUD response to motion to enforce and any stay reply due noon ET 12-4; 12-4 pro hac vice. No stay ruling; Dec 1 deadlines remain administratively stayed.",
         "docket_check_2026_12_07": "ECF 65 (Dec. 4, read in full): stay pending appeal DENIED; deadlines modified under Rule 62(d): Tier 1 awards by Dec. 11, 2026 without vacated provisions, only to CoC-ranked Tier 1 projects, remainder to new Tier 2; compliance report due Dec. 8; Tier 2 terms by Jan. 5, 2027, 60-day application window, 30-day status reports; final report 30 days after Tier 2 awards. Motion to enforce granted in part (24-hour directive production denied). ECF 64 HUD opposition to motion to enforce (Dec. 4); ECF 66 supplemental record to First Circuit. CourtListener last updated Dec. 4 5:19 p.m. (ET). No First Circuit ruling verified.",
-        "docket_check_2026_12_08": "ECF 67 (Dec. 7, First Circuit Order of Court, read in full): appeals 26-2354/26-2355 consolidated for motions and briefing; Dec. 11 Tier 1 award deadline administratively stayed until Dec. 23, 2026; stay does not apply to any other aspect of the injunction; plaintiffs' response Dec. 11 5 p.m.; HUD reply Dec. 15 5 p.m. No Dec. 8 compliance report on CourtListener as of ~07:20 PT Dec. 8. No HUD award announcement found."
+        "docket_check_2026_12_08": "ECF 67 (Dec. 7, First Circuit Order of Court, read in full): appeals 26-2354/26-2355 consolidated for motions and briefing; Dec. 11 Tier 1 award deadline administratively stayed until Dec. 23, 2026; stay does not apply to any other aspect of the injunction; plaintiffs' response Dec. 11 5 p.m.; HUD reply Dec. 15 5 p.m. No Dec. 8 compliance report on CourtListener as of ~07:20 PT Dec. 8. No HUD award announcement found.",
+        "docket_check_2026_12_09": "ECF 68 (Dec. 8 HUD Status Report Regarding Compliance) and ECF 68-1 (declaration, Exhibits A-B) read in full from RECAP: no Tier 1 award reported; HUD describes parallel award tracks, NOFO redline under review, draft process document, re-review team for rejected projects. No ECF 69+ in RECAP storage as of ~07:30 PT Dec. 9. CourtListener docket HTML returned HTTP 202 (bot check) to curl."
       }
     ],
     "research_literature": [
@@ -4369,6 +4376,80 @@
         }
       ],
       "bounded": "November package remains incomplete and not final: HUD Tier 1 awards now court-due Dec. 23 (administratively stayed); approved Nov. 17/24 minutes pending Board action Dec. 8; bibliography reconciliation and watermarked export not done."
+    },
+    {
+      "review_date": "2026-12-09",
+      "window": "2026-12-08T10:30:00-08:00/2026-12-09T07:55:00-08:00",
+      "ledger": "newsroom run 2026-12-09 (editorial/review desk)",
+      "dispositions": [
+        {
+          "intake_id": "INT-2026-12-09-01",
+          "item": "Alameda BOS Dec. 8 outcomes, items 9, 13, 19, 61",
+          "jurisdiction": "Alameda County",
+          "topic": "Shelter contracts · HHAP · minutes",
+          "event_date": "2026-12-08",
+          "publication_date": null,
+          "source_urls": [
+            "https://alamedacountyca.gov/board/bos_calendar/documents/GranicusAgendaplusAddenda_12_08_26.pdf",
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED agenda; OUTCOME PENDING",
+          "verification_status": "OUTCOME PENDING",
+          "last_checked": "2026-12-09",
+          "related_coverage": [
+            "NA-2026-12-02-ALAMEDA-SHELTER-BED-NIGHT-MASTER-CONTRACT",
+            "reports 04 and 06"
+          ],
+          "what_changed": "Nothing: Granicus archive lists no Dec. 8 meeting yet (latest Dec. 2); agenda-plus-addenda byte-identical to Dec. 7/8 copies; minutes/action-summary URLs 404; no news report of outcomes found.",
+          "decision": "No publication; reports 04 and 06 unchanged (still say PENDING).",
+          "missing_evidence_next_action": "Recheck Granicus video/minutes Dec. 10; alternative path: Dec. 15 or later agenda minutes item, or Clerk summary action."
+        },
+        {
+          "intake_id": "INT-2026-12-09-03",
+          "item": "HUD Dec. 8 compliance report, NAEH v. HUD (ECF 68, 68-1)",
+          "jurisdiction": "Federal / Bay Area CoCs",
+          "topic": "CoC litigation",
+          "event_date": "2026-12-08",
+          "publication_date": "2026-12-08",
+          "source_urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.68.0.pdf",
+            "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.68.1.pdf"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED filing; DOCUMENTED CLAIM (HUD steps)",
+          "last_checked": "2026-12-09",
+          "related_coverage": [
+            "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING"
+          ],
+          "what_changed": "Report filed; no Tier 1 awards reported; re-review team formed.",
+          "decision": "Published: HUD entry updated; LIT record added.",
+          "missing_evidence_next_action": "First Circuit stay ruling after Dec. 15; plaintiffs' Dec. 11 response (RECAP ECF 69+ not yet available); Tier 1 awards."
+        },
+        {
+          "intake_id": "INT-2026-12-09-04",
+          "item": "HUD FY2026 CoC Tier 1 awards",
+          "jurisdiction": "Federal",
+          "topic": "CoC funding",
+          "event_date": null,
+          "publication_date": null,
+          "source_urls": [
+            "https://www.hud.gov/hud-partners/community-coc"
+          ],
+          "evidence_tier": 1,
+          "label": "UNVERIFIED",
+          "verification_status": "UNVERIFIED",
+          "last_checked": "2026-12-09",
+          "related_coverage": [
+            "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING"
+          ],
+          "what_changed": "None announced; HUD's sworn report describes no awards.",
+          "decision": "No publication.",
+          "missing_evidence_next_action": "Recheck daily; court deadline Dec. 23 (stayed)."
+        }
+      ],
+      "bounded": "November package remains incomplete and not final: HUD Tier 1 awards (court date Dec. 23, stayed); approved Nov. 17/24 minutes depend on Dec. 8 Board item 61 outcome (not yet posted); bibliography reconciliation and watermarked export not done."
     }
   ]
 }

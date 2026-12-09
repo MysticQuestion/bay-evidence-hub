@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-08T10:30:00-08:00",
+  "generated_through": "2026-12-09T07:55:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -476,9 +476,11 @@
         "title": "Oakland CHS contract amendments: committee-stage proposal",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-08",
+        "last_verified": "2026-12-09",
         "source_urls": [
-          "https://oakland.legistar.com/LegislationDetail.aspx?G=15529D0E-EFE8-4C09-817E-C&GUID=69FF6CF9-1F56-4CB3-9E16-0498B4873E0A&ID=8308094&Options=&Search="
+          "https://oakland.legistar.com/LegislationDetail.aspx?G=15529D0E-EFE8-4C09-817E-C&GUID=69FF6CF9-1F56-4CB3-9E16-0498B4873E0A&ID=8308094&Options=&Search=",
+          "https://webapi.legistar.com/v1/oakland/events/9629/eventitems",
+          "https://oakland.legistar1.com/oakland/meetings/2026/12/9629_A__Life_Enrichment_Committee_26-12-08__Agenda.pdf"
         ],
         "source_locator": "File 27-0214, version 1: status, agenda date and recommendation text.",
         "date": "2026-11-03",
@@ -490,9 +492,9 @@
         "authority": "Oakland City Council / Life Enrichment Committee",
         "prior_state": "Not present in reviewed November/December editorial intake.",
         "what_changed": "Added proposal tracking: docket lists In Committee and December 8 agenda date, with no final action.",
-        "legal_status": "PROPOSED_NOT_ADOPTED_IN_REVIEWED_RECORD",
+        "legal_status": "COMMITTEE_RECOMMENDED_PENDING_COUNCIL_2026-12-15",
         "funding_stage": "PROPOSED_CONTRACT_CEILING_AMENDMENT",
-        "implementation_status": "No executed amendment, award, payment or service output established.",
+        "implementation_status": "Committee recommendation only; no Council adoption, executed amendment or payment established.",
         "proposed_amounts": [
           {
             "recipient": "Youth Spirit Artworks",
@@ -507,13 +509,24 @@
         ],
         "verification_scope": "Docket text only. Staff report and draft legislation downloads failed; provider tables and funding sources not reconciled. Do not treat proposed ceilings as appropriations or expenditures.",
         "unresolved": [
-          "Committee and Council actions",
-          "Tables 1 and 2",
-          "Funding sources and executed amendments",
+          "Council action Dec. 15",
+          "Executed amendments",
           "Payments and service outcomes"
         ],
         "why_it_matters": "Analysis: tracking proposed contract changes provides a baseline for testing later approval and delivery claims.",
-        "relationships": []
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-OAKLAND-2026-27-0214-CHS-NTE-INCREASES"
+          }
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-09",
+            "note": "Dec. 8 Life Enrichment Committee approved the staff recommendation and forwarded the item to the Dec. 15, 2026 City Council consent calendar (motion Houston, second Fife; ayes Houston, Wang, Fife; Gallo excused; 9 speakers). Source: Legistar event 9629 event item 240820 and votes; committee minutes draft. Prior proposal-stage state preserved."
+          }
+        ],
+        "news_archive_id": "NA-2026-11-23-OAKLAND-CHS-FUNDING-UPDATES"
       },
       {
         "status": "VERIFIED",
@@ -836,7 +849,7 @@
         "title": "First Circuit administratively stays the Dec. 11 Tier 1 CoC award deadline until Dec. 23, 2026",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-08",
+        "last_verified": "2026-12-09",
         "source_urls": [
           "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf",
           "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
@@ -887,7 +900,65 @@
           {
             "date": "2026-12-08",
             "note": "Archive cross-reference: NA-2026-09-18-062 removed from news_archive_ids because it was folded into NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING (editor decision, Dec. 8); /news#NA-2026-09-18-062 resolves to the surviving entry. This record itself is unchanged."
+          },
+          {
+            "date": "2026-12-09",
+            "note": "No later First Circuit order found in public sources reviewed; Dec. 8 compliance report filed (see LIT-US-DRI-2026-12-08-HUD-COC-COMPLIANCE-REPORT). First Circuit docket itself not checked (PACER access unavailable)."
           }
+        ]
+      },
+      {
+        "id": "LIT-US-DRI-2026-12-08-HUD-COC-COMPLIANCE-REPORT",
+        "title": "HUD files Dec. 8 compliance status report in NAEH v. HUD; declaration describes re-review of rejected CoC projects and reports no Tier 1 awards",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-09",
+        "source_urls": [
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.68.0.pdf",
+          "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.68.1.pdf",
+          "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/"
+        ],
+        "source_locator": "D.R.I. 1:26-cv-00436, ECF 68 (Status Report Regarding Compliance, 3 pp.) and ECF 68-1 (Declaration of HUD DAS for Special Needs with Exhibits A-B, 8 pp.), filed Dec. 8, 2026; read in full.",
+        "date": "2026-12-08",
+        "indexed_date": "2026-12-09",
+        "court": "U.S. District Court, District of Rhode Island",
+        "case_numbers": [
+          "1:26-cv-00436-MSM-AEM",
+          "1:26-cv-00439-MSM-AEM"
+        ],
+        "geography": [
+          "United States",
+          "California",
+          "Bay Area"
+        ],
+        "prior_state": "Dec. 4 order required a compliance report by Dec. 8; Dec. 7 First Circuit order administratively stayed only the Tier 1 award deadline until Dec. 23. Report not on CourtListener at the Dec. 8 review.",
+        "what_changed": "HUD filed the report. Its sworn declaration (DOCUMENTED CLAIM as to the steps described) says HUD began parallel award tracks Nov. 24 (court order and original NOFO); finished redline edits removing vacated provisions including the set-aside on Dec. 3 (NOFO 'remains under review'); drafted a Tier 1/Tier 2 process document Dec. 4 not yet circulated; formed a team Dec. 7 to re-review rejected projects (first meeting Dec. 8); and began moving rejected projects out of 'Rejected' status in e-snaps. No Tier 1 award is reported.",
+        "legal_status": "COMPLIANCE_REPORT_FILED",
+        "verification_scope": "Filing existence and content VERIFIED from the RECAP copies; HUD's described internal steps are its own sworn account, not independently verified. Staff names and contact details in the exhibits are not republished.",
+        "implementation_status": "No Tier 1 award announcement, award notice, obligation or disbursement verified.",
+        "why_it_matters": "Analysis: the first sworn account of HUD's implementation shows Tier 1 award processing still at the planning and re-review stage two weeks before the stayed Dec. 23 deadline, relevant to CA-502 renewals.",
+        "unresolved": [
+          "First Circuit ruling on HUD's stay motion (response Dec. 11, reply Dec. 15)",
+          "Tier 1 award announcement and Bay Area amounts",
+          "Revised Tier 2 NOFO (due Jan. 5, 2027)",
+          "30-day status reports"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DRI-2026-00436-HUD-COC-NOFO"
+          }
+        ],
+        "news_archive_ids": [
+          "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING"
         ]
       }
     ],
@@ -926,6 +997,53 @@
         "what_changed": "Identified a relevant research lead; not a verified November publication.",
         "why_it_matters": "Analysis: potentially relevant to California treatment-access reporting; insufficient basis for a finalized literature review.",
         "publication_state": "held",
+        "relationships": []
+      },
+      {
+        "id": "RES-CA-TERNER-2026-12-PSH-AT-RISK",
+        "title": "Permanent Supportive Housing at a Crossroads: Strengthening Resident Outcomes Amid Growing System Challenges (Terner Center, December 2026)",
+        "status": "DOCUMENTED CLAIM",
+        "evidence_tier": 4,
+        "last_verified": "2026-12-09",
+        "source_urls": [
+          "https://ternercenter.berkeley.edu/wp-content/uploads/2026/12/TernerCenterPermanentSupportiveHousingCrossroads2026.pdf",
+          "https://ternercenter.berkeley.edu/blog/permanent-supportive-housing-at-a-crossroads-strengthening-resident-outcomes-amid-growing-system-challenges/"
+        ],
+        "geography": [
+          "California"
+        ],
+        "study_design": "Mixed-methods policy report: LIHTC application data 2018-2025, illustrative developer survey, national LIHTC data (Yardi Matrix, Novogradac, CohnReznick), HUD HIC cross-referenced with HCD/TCAC awards, 63 interviews and six focus groups",
+        "source_locator": "Executive summary p. 3; Homekey section and Fig. 5; endnotes 12, 56, 74; acknowledgments p. 45. PDF 45 pp., created Dec. 3, published Dec. 8, 2026.",
+        "sample": "63 interviews + 6 focus groups/listening sessions (July 2025-Sept. 2026); developer survey not representative",
+        "study_period": "2018-2026",
+        "publication_date": "2026-12-08",
+        "authors": [
+          "Carolina Reid (Terner Center)",
+          "Marc Tousignant (Enterprise Community Partners, research contributor)"
+        ],
+        "funding_conflicts": "Project supported by Tipping Point Community; Terner homelessness work supported by Crankstart, Heising-Simons, Hilton, Marin Community Foundation, Packard, Sobrato and Yardi Systems. Report states funders do not determine findings. Not peer-reviewed; external reviewers listed.",
+        "measures": [
+          "PSH units at risk",
+          "Operating-cost growth",
+          "Per-unit insurance cost",
+          "COSR depletion",
+          "Homekey replacement operating need"
+        ],
+        "findings": "At least 10,500 PSH units (~13% of inventory) could be at risk in the next few years without more investment and reform (5,570 Homekey + 4,900 older urban units = 10,470; denominator 82,720 HIC PSH beds 2024, beds treated as units, includes tenant-based beds). Homekey stabilization ~$40M-$65M/yr. Per-unit insurance ~$560 to ~$1,270 (2018-2025, application estimates). Operating expense growth 5-8%/yr since the pandemic.",
+        "arithmetic_check": "5,570 + 4,900 = 10,470 (report rounds to 'at least 10,500'); 10,470 / 82,720 = 12.7%.",
+        "limitations": [
+          "Authors state comprehensive PSH financial data do not exist",
+          "LIHTC cost data are application-stage projections, not actual expenses",
+          "Survey illustrative, not representative",
+          "Denominator mixes tenant- and site-based beds",
+          "No Alameda County or Oakland breakout",
+          "'At risk' is a projection, not observed losses"
+        ],
+        "prior_state": "Not previously covered; related Terner interim-housing study in the archive.",
+        "what_changed": "New statewide estimate of PSH units at financial risk, published Dec. 8, 2026.",
+        "why_it_matters": "Analysis: Oakland and Alameda County rely heavily on Homekey and CoC-funded PSH; the report gives a statewide frame but no local count.",
+        "publication_state": "published",
+        "news_archive_id": "NA-2026-12-08-TERNER-PSH-AT-RISK",
         "relationships": []
       }
     ],
@@ -1389,16 +1507,16 @@
         "status": "DRAFT_INCOMPLETE",
         "publication_state": "held",
         "publication_date": null,
-        "version": "0.1-mtd-2026-12-08",
+        "version": "0.2-mtd-2026-12-09",
         "public_url": null,
         "download_urls": [],
-        "last_verified": "2026-12-08",
+        "last_verified": "2026-12-09",
         "evidence_tier": 1,
         "source_urls": [],
         "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
-        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet.",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. Dec. 9: added LIT-US-DRI-2026-12-08-HUD-COC-COMPLIANCE-REPORT and RES-CA-TERNER-2026-12-PSH-AT-RISK; FUND-OAK-2026-27-0214-CHS-AMENDMENTS advanced to committee-recommended.",
         "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
-        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 8). Do not describe as current, complete or final. No downloadable artifact exists.",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 9). Do not describe as current, complete or final. No downloadable artifact exists.",
         "quality_gate": {
           "narrative": "NOT_STARTED",
           "bibliography": "NOT_STARTED",
@@ -1430,7 +1548,8 @@
               "FUND-US-HUD-2026-12-01-FYI-ANNOUNCEMENT",
               "FUND-ALAMEDA-2026-12-08-SHELTER-BED-NIGHT-MASTER-CONTRACT-PROPOSED",
               "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS",
-              "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
+              "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED",
+              "FUND-OAK-2026-27-0214-CHS-AMENDMENTS"
             ],
             "note": "Authorized/proposed amounts are not disbursements."
           },
@@ -1440,14 +1559,16 @@
               "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION",
               "LIT-US-CAND-2026-15056-GILROY-TRO",
               "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL",
-              "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
+              "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY",
+              "LIT-US-DRI-2026-12-08-HUD-COC-COMPLIANCE-REPORT"
             ],
-            "note": "CoC deadline chronology: Dec. 4 order, Dec. 7 First Circuit administrative stay."
+            "note": "CoC deadline chronology: Dec. 4 order, Dec. 7 First Circuit administrative stay, Dec. 8 HUD compliance report."
           },
           "research_literature_review": {
             "status": "INTAKE_ONLY",
             "record_ids": [
-              "RES-CASPEH-ALCOHOL-TREATMENT-ACCESS-INTAKE"
+              "RES-CASPEH-ALCOHOL-TREATMENT-ACCESS-INTAKE",
+              "RES-CA-TERNER-2026-12-PSH-AT-RISK"
             ],
             "note": "Intake only."
           },
@@ -2201,6 +2322,201 @@
           "decision": "No action summary posted at ~09:52 PT; reports state the vote as pending."
         }
       ]
+    },
+    {
+      "review_date": "2026-12-09",
+      "window": "2026-12-08T10:30:00-08:00/2026-12-09T07:55:00-08:00",
+      "ledger": "newsroom run 2026-12-09 (editorial/review desk)",
+      "dispositions": [
+        {
+          "intake_id": "INT-2026-12-09-01",
+          "item": "Alameda BOS Dec. 8 outcomes, items 9, 13, 19, 61",
+          "jurisdiction": "Alameda County",
+          "topic": "Shelter contracts · HHAP · minutes",
+          "event_date": "2026-12-08",
+          "publication_date": null,
+          "source_urls": [
+            "https://alamedacountyca.gov/board/bos_calendar/documents/GranicusAgendaplusAddenda_12_08_26.pdf",
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED agenda; OUTCOME PENDING",
+          "verification_status": "OUTCOME PENDING",
+          "last_checked": "2026-12-09",
+          "related_coverage": [
+            "NA-2026-12-02-ALAMEDA-SHELTER-BED-NIGHT-MASTER-CONTRACT",
+            "reports 04 and 06"
+          ],
+          "what_changed": "Nothing: Granicus archive lists no Dec. 8 meeting yet (latest Dec. 2); agenda-plus-addenda byte-identical to Dec. 7/8 copies; minutes/action-summary URLs 404; no news report of outcomes found.",
+          "decision": "No publication; reports 04 and 06 unchanged (still say PENDING).",
+          "missing_evidence_next_action": "Recheck Granicus video/minutes Dec. 10; alternative path: Dec. 15 or later agenda minutes item, or Clerk summary action."
+        },
+        {
+          "intake_id": "INT-2026-12-09-02",
+          "item": "Oakland Life Enrichment Dec. 8, file 27-0214 CHS funding updates",
+          "jurisdiction": "Oakland",
+          "topic": "Homeless services contracts",
+          "event_date": "2026-12-08",
+          "publication_date": "2026-12-09",
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/events/9629/eventitems",
+            "https://oakland.legistar1.com/oakland/meetings/2026/12/9629_A__Life_Enrichment_Committee_26-12-08__Agenda.pdf"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "last_checked": "2026-12-09",
+          "related_coverage": [
+            "NA-2026-11-23-OAKLAND-CHS-FUNDING-UPDATES",
+            "FUND-OAK-2026-27-0214-CHS-AMENDMENTS"
+          ],
+          "what_changed": "Committee approved staff recommendation 3-0 (Gallo excused) and forwarded to Dec. 15 Council consent.",
+          "decision": "Published: archive entry updated; FUND record updated.",
+          "missing_evidence_next_action": "Dec. 15 Council outcome; final minutes."
+        },
+        {
+          "intake_id": "INT-2026-12-09-03",
+          "item": "HUD Dec. 8 compliance report, NAEH v. HUD (ECF 68, 68-1)",
+          "jurisdiction": "Federal / Bay Area CoCs",
+          "topic": "CoC litigation",
+          "event_date": "2026-12-08",
+          "publication_date": "2026-12-08",
+          "source_urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.68.0.pdf",
+            "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.68.1.pdf"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED filing; DOCUMENTED CLAIM (HUD steps)",
+          "last_checked": "2026-12-09",
+          "related_coverage": [
+            "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING"
+          ],
+          "what_changed": "Report filed; no Tier 1 awards reported; re-review team formed.",
+          "decision": "Published: HUD entry updated; LIT record added.",
+          "missing_evidence_next_action": "First Circuit stay ruling after Dec. 15; plaintiffs' Dec. 11 response (RECAP ECF 69+ not yet available); Tier 1 awards."
+        },
+        {
+          "intake_id": "INT-2026-12-09-04",
+          "item": "HUD FY2026 CoC Tier 1 awards",
+          "jurisdiction": "Federal",
+          "topic": "CoC funding",
+          "event_date": null,
+          "publication_date": null,
+          "source_urls": [
+            "https://www.hud.gov/hud-partners/community-coc"
+          ],
+          "evidence_tier": 1,
+          "label": "UNVERIFIED",
+          "verification_status": "UNVERIFIED",
+          "last_checked": "2026-12-09",
+          "related_coverage": [
+            "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING"
+          ],
+          "what_changed": "None announced; HUD's sworn report describes no awards.",
+          "decision": "No publication.",
+          "missing_evidence_next_action": "Recheck daily; court deadline Dec. 23 (stayed)."
+        },
+        {
+          "intake_id": "INT-2026-12-09-05",
+          "item": "Terner Center PSH at a Crossroads report",
+          "jurisdiction": "California",
+          "topic": "Permanent supportive housing research",
+          "event_date": "2026-12-08",
+          "publication_date": "2026-12-08",
+          "source_urls": [
+            "https://ternercenter.berkeley.edu/wp-content/uploads/2026/12/TernerCenterPermanentSupportiveHousingCrossroads2026.pdf",
+            "https://ternercenter.berkeley.edu/blog/permanent-supportive-housing-at-a-crossroads-strengthening-resident-outcomes-amid-growing-system-challenges/"
+          ],
+          "evidence_tier": 4,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM (estimates); arithmetic VERIFIED",
+          "last_checked": "2026-12-09",
+          "related_coverage": [],
+          "what_changed": "New statewide estimate: at least 10,500 PSH units (~13%) at risk.",
+          "decision": "Published research entry and RES record after reading methods, sample, limits and funding.",
+          "missing_evidence_next_action": "Local (Alameda/Oakland) PSH risk data; Mercury News/LAist coverage not separately indexed."
+        },
+        {
+          "intake_id": "INT-2026-12-09-06",
+          "item": "Brothers and Sisters Barber Cosmo Academy eviction, 7200 International Blvd (Local News Matters / SFGate, Dec. 8)",
+          "jurisdiction": "Oakland",
+          "topic": "Commercial eviction; housing for homeless students",
+          "event_date": "2026-12-08",
+          "publication_date": "2026-12-08",
+          "source_urls": [
+            "https://localnewsmatters.org/2026/12/08/oakland-barber-school-fights-eviction-as-dream-of-housing-homeless-students-fades/",
+            "https://www.sfgate.com/news/bayarea/article/oakland-trade-school-for-homeless-people-poised-22570996.php"
+          ],
+          "evidence_tier": 3,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM",
+          "last_checked": "2026-12-09",
+          "related_coverage": [],
+          "what_changed": "Reported scheduled sheriff eviction of a trade school that planned student housing; civil suit allegations about undisclosed soil contamination.",
+          "decision": "HOLD for editor review: rests on contested allegations in a civil suit against a named private owner; no student housing was operating; court filings not read.",
+          "missing_evidence_next_action": "Read the Alameda County Superior Court complaint and any ruling; confirm eviction outcome."
+        },
+        {
+          "intake_id": "INT-2026-12-09-07",
+          "item": "City of Alameda warming shelter",
+          "jurisdiction": "City of Alameda",
+          "topic": "Winter shelter",
+          "event_date": null,
+          "publication_date": null,
+          "source_urls": [
+            "https://www.alamedaca.gov/CITYWIDE-PROJECTS/Programs-and-Services-Addressing-Homelessness/Warming-Shelter",
+            "https://www.christchurchalameda.org/serve-our-neighbors"
+          ],
+          "evidence_tier": 2,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM (schedule)",
+          "last_checked": "2026-12-09",
+          "related_coverage": [
+            "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING"
+          ],
+          "what_changed": "No change: City and host-church pages restate the season (Dec. 1-May 1; Trinity Lutheran Dec. 22-Jan. 4; New Bridges Feb. 10-24); still no post-opening confirmation.",
+          "decision": "No publication.",
+          "missing_evidence_next_action": "Alternative path: a City Council or County Social Services update, or an Episcopal Community Services report; next check Dec. 14."
+        },
+        {
+          "intake_id": "INT-2026-12-09-08",
+          "item": "Berkeley Homeless Services Panel (Dec. 9) and Berkeley Council Dec. 15 agenda",
+          "jurisdiction": "Berkeley",
+          "topic": "Homeless services",
+          "event_date": "2026-12-15",
+          "publication_date": null,
+          "source_urls": [
+            "https://berkeleyca.gov/sites/default/files/2026-12-15%20Agenda%20-%20Council.pdf"
+          ],
+          "evidence_tier": 1,
+          "label": "UNVERIFIED",
+          "verification_status": "UNVERIFIED (agenda only)",
+          "last_checked": "2026-12-09",
+          "related_coverage": [],
+          "what_changed": "Future agendas; no action yet.",
+          "decision": "No publication; lead.",
+          "missing_evidence_next_action": "Review after meetings."
+        },
+        {
+          "intake_id": "INT-2026-12-09-09",
+          "item": "City of Oakland v. Elizabeth Williams",
+          "jurisdiction": "Oakland",
+          "topic": "Litigation",
+          "event_date": null,
+          "publication_date": null,
+          "source_urls": [],
+          "evidence_tier": null,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM (allegations)",
+          "last_checked": "2026-12-09",
+          "related_coverage": [],
+          "what_changed": "No change.",
+          "decision": "HOLD for editor review.",
+          "missing_evidence_next_action": "Editor decision."
+        }
+      ],
+      "bounded": "Month-to-date intake only; December package incomplete (DRAFT_INCOMPLETE); not a digest. Searches: Alameda BOS/Granicus, Oakland Legistar API, CourtListener RECAP storage, HUD CoC, web news for Oakland/Alameda/Berkeley/Hayward/San Leandro homelessness and housing Dec. 8-9, daily candidate queue (6fb1f1c)."
     }
   ]
 }
