@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-10T07:45:00-08:00",
+  "generated_through": "2026-12-10T07:30:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -400,7 +400,7 @@
         "update_history": [
           {
             "date": "2026-12-10",
-            "note": "Item 19 approved in the Dec. 8 mass motion (items 2-60 except 22; item 59 corrected on the record). Meeting recording (Granicus clip 10597; reviewed via the archive.org mirror, same 2h32m length, because Granicus media returned HTTP 403), machine transcript checked at the roll call (~2:13:49-2:14:03): Márquez aye, Tam aye, Miley aye, Haubert yes; Fortunato Bas inaudible; no no/abstain audible; chair: mass motion concluded. Clerk minutes not posted as of Dec. 10 ~07:45 PT. Four ayes meet the 4/5 vote required for the budget adjustment. Approval authorizes; no executed agreement or payment established."
+            "note": "Item 19 approved in the Dec. 8 mass motion (items 2-60 except 22; item 59 corrected on the record). Meeting recording (Granicus clip 10597; reviewed via the archive.org mirror, same 2h32m length, because Granicus media returned HTTP 403), machine transcript checked at the roll call (~2:13:49-2:14:03): Márquez aye, Tam aye, Miley aye, Haubert yes; Fortunato Bas inaudible; no no/abstain audible; chair: mass motion concluded. Clerk minutes not posted as of Dec. 10 ~07:20 PT. Four ayes meet the 4/5 vote required for the budget adjustment. Approval authorizes; no executed agreement or payment established."
           }
         ],
         "legal_status": "BOARD_APPROVED_2026-12-08_PER_RECORDING_MINUTES_PENDING",
@@ -598,7 +598,7 @@
         "update_history": [
           {
             "date": "2026-12-10",
-            "note": "Item 9 (+$743,466 to MC 902012, to $54,524,748) approved in the Dec. 8 mass motion (items 2-60 except 22; item 59 corrected on the record). Meeting recording (Granicus clip 10597; reviewed via the archive.org mirror, same 2h32m length, because Granicus media returned HTTP 403), machine transcript checked at the roll call (~2:13:49-2:14:03): Márquez aye, Tam aye, Miley aye, Haubert yes; Fortunato Bas inaudible; no no/abstain audible; chair: mass motion concluded. Clerk minutes not posted as of Dec. 10 ~07:45 PT."
+            "note": "Item 9 (+$743,466 to MC 902012, to $54,524,748) approved in the Dec. 8 mass motion (items 2-60 except 22; item 59 corrected on the record). Meeting recording (Granicus clip 10597; reviewed via the archive.org mirror, same 2h32m length, because Granicus media returned HTTP 403), machine transcript checked at the roll call (~2:13:49-2:14:03): Márquez aye, Tam aye, Miley aye, Haubert yes; Fortunato Bas inaudible; no no/abstain audible; chair: mass motion concluded. Clerk minutes not posted as of Dec. 10 ~07:20 PT."
           }
         ]
       },
@@ -690,7 +690,7 @@
         "update_history": [
           {
             "date": "2026-12-10",
-            "note": "County item 13 (HHAP 3 extension, remaining HHAP 5 acceptance, HHAP 7 application) approved in the Dec. 8 mass motion (items 2-60 except 22; item 59 corrected on the record). Meeting recording (Granicus clip 10597; reviewed via the archive.org mirror, same 2h32m length, because Granicus media returned HTTP 403), machine transcript checked at the roll call (~2:13:49-2:14:03): Márquez aye, Tam aye, Miley aye, Haubert yes; Fortunato Bas inaudible; no no/abstain audible; chair: mass motion concluded. Clerk minutes not posted as of Dec. 10 ~07:45 PT."
+            "note": "County item 13 (HHAP 3 extension, remaining HHAP 5 acceptance, HHAP 7 application) approved in the Dec. 8 mass motion (items 2-60 except 22; item 59 corrected on the record). Meeting recording (Granicus clip 10597; reviewed via the archive.org mirror, same 2h32m length, because Granicus media returned HTTP 403), machine transcript checked at the roll call (~2:13:49-2:14:03): Márquez aye, Tam aye, Miley aye, Haubert yes; Fortunato Bas inaudible; no no/abstain audible; chair: mass motion concluded. Clerk minutes not posted as of Dec. 10 ~07:20 PT."
           }
         ]
       },
@@ -2565,7 +2565,7 @@
     },
     {
       "review_date": "2026-12-10",
-      "window": "2026-12-09T07:30:00-08:00/2026-12-10T07:45:00-08:00",
+      "window": "2026-12-09T07:30:00-08:00/2026-12-10T07:30:00-08:00",
       "ledger": "newsroom run 2026-12-10 (editorial/review desk)",
       "search_documentation": "Granicus BOS archive and media index; CourtListener RECAP feeds (CA1 26-2354, D.R.I. 1:26-cv-00436) and storage ECF 69-73; Oakland Legistar API (events 9631/9632, matter 37717); Berkeley Council 12-15 and HSPE 12-9 agendas; web searches (HUD CoC awards, Oakland homelessness, Alameda BOS outcomes, Bay Area eviction/homelessness news, Alameda warming shelter, Berkeley); daily candidate queue refresh 0158948.",
       "dispositions": [
