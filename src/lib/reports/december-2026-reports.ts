@@ -216,8 +216,8 @@ export const DECEMBER_2026_REPORTS: EvidenceReport[] = [
     series: "Follow the Money Brief",
     publishedDate: "2026-12-08",
     displayDate: "December 2026",
-    reviewedDate: "December 8, 2026",
-    status: "VERIFIED Board records · Dec. 8 votes PENDING at publication",
+    reviewedDate: "December 10, 2026",
+    status: "VERIFIED Board records · Dec. 8 approval PARTIALLY VERIFIED from meeting recording; minutes pending",
     title: "How Alameda County buys shelter: contract pools that grow by amendment",
     subtitle:
       "A shelter pool approved at $1.2 million in 2021 is now a $54.5 million ceiling. A new $50 million bed-night pool would also skip competitive bidding.",
@@ -274,12 +274,12 @@ export const DECEMBER_2026_REPORTS: EvidenceReport[] = [
       { claim: "Master contract 901811 grew from $30 million (2019) to $93,532,272 (October 2023).", label: "VERIFIED", basis: "Item 9 letter, page 2." },
       { claim: "The Board waived competitive procurement for the vendor pool through June 30, 2027.", label: "VERIFIED", basis: "Item 9 letter citing File 31344, Item 15 (Nov. 12, 2024)." },
       { claim: "The County oversees 813 beds that served 3,325 households in FY 2025-26.", label: "DOCUMENTED CLAIM", basis: "Item 19 letter; not independently audited." },
-      { claim: "The Board approved items 9 and 19 on December 8.", label: "UNVERIFIED", basis: "No minutes or action summary posted at publication. Outcome pending." },
+      { claim: "The Board approved items 9 and 19 on December 8.", label: "PARTIALLY VERIFIED", basis: "Updated Dec. 10: both were in the Dec. 8 mass motion (items 2-60 except 22). On the meeting recording four supervisors answer aye and none votes no; the fifth answer is inaudible. The Clerk's minutes are not yet posted." },
     ],
     limits: [
       "Ceilings are maximums. The letters do not report how much of 901811 or 902012 has actually been paid out.",
       "The per-bed-night rate is not in the item 19 letter, so cost per bed cannot be calculated from it.",
-      "The Board vote on December 8 had not been posted when this brief was published.",
+      "When this brief was published on Dec. 8 the vote had not been posted. The Dec. 10 update relies on the meeting recording; the Clerk's minutes are still pending. Approval is not execution or spending.",
     ],
     openQuestions: [
       "How much has been spent under 901811 and 902012 to date?",
@@ -388,7 +388,7 @@ export const DECEMBER_2026_REPORTS: EvidenceReport[] = [
     series: "Follow the Money Brief",
     publishedDate: "2026-12-08",
     displayDate: "December 2026",
-    reviewedDate: "December 8, 2026",
+    reviewedDate: "December 10, 2026",
     status: "VERIFIED award amounts · program results are DOCUMENTED CLAIMS",
     title: "Seven rounds of state homelessness money: what Alameda County and Oakland received",
     subtitle:
@@ -453,7 +453,7 @@ export const DECEMBER_2026_REPORTS: EvidenceReport[] = [
       { claim: "The County and CoC accepted about $113.7 million across Rounds 1-6.", label: "PARTIALLY VERIFIED", basis: "Bay Evidence sum of item 13 amounts; Round 6 includes only the initial disbursement." },
       { claim: "Oakland's proposed Round 7 uses ($15,930,539) leave about $8.35 million of its allocation unexplained.", label: "VERIFIED", basis: "Arithmetic from report 27-0214, Table 5, and the preliminary allocation." },
       { claim: "HHAP-funded Oakland sites reported 59% to 70% exits to permanent housing.", label: "DOCUMENTED CLAIM", basis: "Provider results reported by the City; no independent evaluation." },
-      { claim: "The Board accepted the item 13 actions on December 8.", label: "UNVERIFIED", basis: "Vote not posted at publication." },
+      { claim: "The Board accepted the item 13 actions on December 8.", label: "PARTIALLY VERIFIED", basis: "Updated Dec. 10: item 13 was in the Dec. 8 mass motion. On the meeting recording four supervisors answer aye and none votes no; the fifth answer is inaudible. The Clerk's minutes are not yet posted." },
     ],
     limits: [
       "Allocated or accepted is not spent. Neither document gives cumulative expenditure by round.",
