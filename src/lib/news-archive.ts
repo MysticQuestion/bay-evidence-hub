@@ -968,8 +968,9 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-09-15-057",
     publishedAt: "2026-09-15",
-    title: "$1M Grant for Workforce Development and Interim Housing Pilot Project",
-    publisher: "City of Oakland",
+    updatedAt: "2026-12-10",
+    title: "Oakland workforce-and-housing pilot: launch planned for early 2027, officials tell Oakland North",
+    publisher: "City of Oakland · follow-up reporting by Oakland North",
     geography: "Oakland · Alameda County",
     county: "Alameda",
     topic: "Workforce development · Interim housing · Philanthropic grant · Program design",
@@ -977,7 +978,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search=",
     intakeSource: "Manual editorial review",
     editorNote:
-      "Primary adopted resolution and staff report. Resolution 91319 C.M.S. accepts and appropriates up to $1 million for an approximately 20-person pilot and authorizes acceptance of up to $2 million more. The additional authority is not an award. The estimated $2.50 million budget is not fully financed, and final design, partner awards, enrollment, expenditure, employment, and housing outcomes remain pending.",
+      "Primary adopted resolution and staff report. Resolution 91319 C.M.S. accepts and appropriates up to $1 million for an approximately 20-person pilot and authorizes acceptance of up to $2 million more. The additional authority is not an award. The estimated $2.50 million budget is not fully financed, and final design, partner awards, enrollment, expenditure, employment, and housing outcomes remain pending. Update December 10, 2026: Oakland North’s December 9 report attributes an early-2027 launch plan and referrals to existing interim housing to city officials. This is a planning update, not verified operation or new housing supply. Reporting is linked under Quezia Arruda Cunha in the Journalist Directory; the primary Council record remains linked here.",
   },
   {
     id: "NA-2026-09-15-055",

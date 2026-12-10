@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-08T10:30:00-08:00",
+  "generated_through": "2026-12-10T16:49:05.927Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1043,7 +1043,46 @@
         "report_route": "/reports/ca502-system-performance-2022-2025"
       }
     ],
-    "programs_interventions": [],
+    "programs_interventions": [
+      {
+        "id": "PROG-OAK-2026-12-09-WORKFORCE-PILOT-FOLLOWUP",
+        "title": "Oakland workforce and interim-housing pilot: planning follow-up",
+        "status": "DOCUMENTED_CLAIM",
+        "evidence_tier": 3,
+        "last_verified": "2026-12-10",
+        "date": "2026-12-09",
+        "indexed_date": "2026-12-10",
+        "source_urls": [
+          "https://oaklandnorth.net/2026/12/09/oakland-readies-program-to-put-20-unhoused-residents-on-path-to-jobs-and-homes-but-many-questions-remain/",
+          "https://oakland.legistar.com/LegislationDetail.aspx?G=OAKL&GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search="
+        ],
+        "source_locator": "Oakland North December 9 reporting; City file 27-0021 status and September 15 action history.",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "prior_state": "Existing archive NA-2026-09-15-057 documented September grant acceptance and appropriation.",
+        "what_changed": "New reporting describes an early-2027 launch plan and referrals to existing interim housing, with design work still pending.",
+        "legal_status": "EXISTING_RESOLUTION_NO_NEW_ENACTMENT_VERIFIED",
+        "implementation_status": "PLANNED_NOT_CONFIRMED_OPERATIONAL",
+        "verification_scope": "Planning statements attributed to city officials through journalism. Primary docket confirms earlier adoption; attachments could not be retrieved this run.",
+        "why_it_matters": "Analysis: a funded proposal still requires evidence of delivery.",
+        "unresolved": [
+          "Executed provider agreements",
+          "Enrollment and payment records",
+          "Employment and housing outcomes"
+        ],
+        "news_archive_ids": [
+          "NA-2026-09-15-057"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "JRN-QUEZIA-ARRUDA-CUNHA"
+          }
+        ]
+      }
+    ],
     "claims_verification": [],
     "organizations_agencies": [],
     "journalists_contributors": [
@@ -1059,7 +1098,9 @@
         "topics": [
           "Homelessness",
           "Safe parking",
-          "Public spending"
+          "Public spending",
+          "Workforce development",
+          "Interim housing"
         ],
         "indexed_articles": [
           {
@@ -1072,21 +1113,39 @@
                 "target": "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
               }
             ]
+          },
+          {
+            "title": "Oakland readies program to put 20 unhoused residents on path to jobs and homes, but many questions remain",
+            "publication_date": "2026-12-09",
+            "url": "https://oaklandnorth.net/2026/12/09/oakland-readies-program-to-put-20-unhoused-residents-on-path-to-jobs-and-homes-but-many-questions-remain/",
+            "relationships": [
+              {
+                "type": "associated_with",
+                "target": "PROG-OAK-2026-12-09-WORKFORCE-PILOT-FOLLOWUP"
+              }
+            ]
           }
         ],
-        "public_profile_url": "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/",
+        "public_profile_url": "https://oaklandnorth.net/author/qarrudacunha/",
         "status": "VERIFIED",
-        "last_verified": "2026-12-08",
+        "last_verified": "2026-12-10",
         "source_urls": [
-          "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/"
+          "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/",
+          "https://oaklandnorth.net/2026/12/09/oakland-readies-program-to-put-20-unhoused-residents-on-path-to-jobs-and-homes-but-many-questions-remain/",
+          "https://oaklandnorth.net/author/qarrudacunha/"
         ],
-        "verification_scope": "Byline and outlet verified from the article page; author profile page not fetched (HTTP 403 to curl).",
+        "verification_scope": "Article bylines, dates, outlet and public author index verified; no private contact information collected.",
         "relationships": [
           {
             "type": "associated_with",
             "target": "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
+          },
+          {
+            "type": "associated_with",
+            "target": "PROG-OAK-2026-12-09-WORKFORCE-PILOT-FOLLOWUP"
           }
-        ]
+        ],
+        "evidence_tier": 3
       }
     ],
     "photo_media_assets": [
@@ -1389,16 +1448,16 @@
         "status": "DRAFT_INCOMPLETE",
         "publication_state": "held",
         "publication_date": null,
-        "version": "0.1-mtd-2026-12-08",
+        "version": "0.1-mtd-2026-12-10",
         "public_url": null,
         "download_urls": [],
-        "last_verified": "2026-12-08",
+        "last_verified": "2026-12-10",
         "evidence_tier": 1,
         "source_urls": [],
         "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
-        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet.",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added.",
         "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
-        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 8). Do not describe as current, complete or final. No downloadable artifact exists.",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 10). Incomplete coverage; no final digest or downloadable artifact exists.",
         "quality_gate": {
           "narrative": "NOT_STARTED",
           "bibliography": "NOT_STARTED",
@@ -1412,7 +1471,8 @@
             "status": "INTAKE_ONLY",
             "record_ids": [
               "DEV-OAK-2026-12-01-GO-BOND-INTRODUCTION",
-              "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING"
+              "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING",
+              "PROG-OAK-2026-12-09-WORKFORCE-PILOT-FOLLOWUP"
             ],
             "note": "Intake links do not imply complete coverage."
           },
@@ -2199,6 +2259,64 @@
           "item": "Alameda BOS Dec. 8 items 9, 13, 19",
           "label": "OUTCOME PENDING",
           "decision": "No action summary posted at ~09:52 PT; reports state the vote as pending."
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-10",
+      "ledger": "newsroom run 2026-12-10",
+      "dispositions": [
+        {
+          "item": "Workforce pilot",
+          "label": "ATTRIBUTED FOLLOW-UP",
+          "decision": "Append to NA-2026-09-15-057, preserving original publication date and primary source. New program intake linked to journalist and December package. No new award, launch or outcome asserted.",
+          "source_urls": [
+            "https://oaklandnorth.net/2026/12/09/oakland-readies-program-to-put-20-unhoused-residents-on-path-to-jobs-and-homes-but-many-questions-remain/",
+            "https://oakland.legistar.com/LegislationDetail.aspx?G=OAKL&GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search="
+          ]
+        },
+        {
+          "item": "Oakland CHS amendments and Alameda December 8 outcomes",
+          "label": "NO NEW ACTION VERIFIED",
+          "decision": "Retrieved Oakland file 27-0214 still displays In Committee and blank final action; retrieval may lag. Alameda meeting archive retrieval failed. Neither establishes approval or rejection.",
+          "source_urls": [
+            "https://oakland.legistar.com/LegislationDetail.aspx?G=15529D0E-EFE8-4C09-817E-C&GUID=69FF6CF9-1F56-4CB3-9E16-0498B4873E0A&ID=8308094&Options=&Search=",
+            "https://www.alamedacountyca.gov/board/bos_calendar/index.htm"
+          ]
+        },
+        {
+          "item": "Litigation continuity",
+          "label": "NO NEW RULING VERIFIED",
+          "decision": "Preserved existing December 7 First Circuit record; primary mirror could not be re-retrieved. Gilroy docket explicitly last retrieved December 1: today's reply deadline does not establish filing, noncompliance or changed relief.",
+          "source_urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf",
+            "https://dockets.justia.com/docket/california/candce/5:2026cv15056/485377"
+          ]
+        },
+        {
+          "item": "Oaklandside freelance status watch",
+          "label": "NO ALERT",
+          "decision": "Retrieved official page retains pitch-pause notice. No clear reopening; no contact or pitch submitted.",
+          "source_urls": [
+            "https://oaklandside.org/2020/08/21/want-to-write-or-report-for-the-oaklandside-as-a-freelancer/"
+          ]
+        },
+        {
+          "item": "Site maintenance",
+          "label": "DIRECTORY FIX / DOMAIN MISMATCH",
+          "decision": "Added existing ledger journalist to public directory; geography and year options derive from indexed records. Pre-change Vercel production 0158948400a29641ca1280d99fee4df8df59cf1b READY; canonical domain still older October homepage. Vercel desktop width 1363 showed no horizontal overflow, missing img alt or Lovable body/meta text. Mobile, full contrast and runtime logs not audited. Lovable workspace lookup returned internal error. No DNS/auth/payment changes.",
+          "source_urls": [
+            "https://bayevidence.com/",
+            "https://bay-evidence-jtenwz3yt-mysticquestions-projects.vercel.app/"
+          ]
+        },
+        {
+          "item": "Other leads and publication boundaries",
+          "label": "HOLD / NO ACTION",
+          "decision": "Cal Poly Humboldt fair-housing investigation surfaced in secondary reporting; no primary letter reviewed and no violation established, so no publication. No November digest finalization, new photo/logo/chart/export, historical deletion or legal supersession. Bounded scan, not exhaustive coverage.",
+          "source_urls": [
+            "https://krcrtv.com/north-coast-news/eureka-local-news/hud-opens-fair-housing-investigation-into-cal-poly-humboldt-student-housing-program"
+          ]
         }
       ]
     }
