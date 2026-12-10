@@ -1,7 +1,169 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-09T00:19:18.345Z",
+  "updatedAt": "2026-12-10T04:36:18.776Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-5430418a64c3937f",
+      "dedupeKey": "doi:10.21203/rs.3.rs-11934266/v1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "The geography of homelessness complaint reporting and encampment enforcement in San Francisco, California",
+      "authors": [
+        "Esther O. Chung",
+        "Megan Lindstrom",
+        "Cariné E. Megerian",
+        "Jamie L. Humphrey",
+        "Barrot H. Lambdin",
+        "Bradley R. Ray",
+        "Alex H. Kral"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.21203/rs.3.rs-11934266/v1",
+      "canonicalUrl": "https://doi.org/10.21203/rs.3.rs-11934266/v1",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-10T04:36:18.776Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "homelessness policy",
+        "encampment policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-3ee6e9a65369c917",
+      "dedupeKey": "doi:10.1007/s10900-026-01652-0",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Health Perspectives From People Experiencing Homelessness in Salt Lake County, Utah: Findings From a 2025 Survey",
+      "authors": [
+        "Tyler Riedesel",
+        "Rebekah Clark",
+        "Kayla Robinson",
+        "Brooke Grow",
+        "Leisha D. Nolen"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10900-026-01652-0",
+      "canonicalUrl": "https://doi.org/10.1007/s10900-026-01652-0",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-10T04:36:18.776Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-23e3cbafd12d8440",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeHg3XzIzNjdnak91SkRqZTY1Y1o0bm9zU1IxQnVhWThGMVdPMVNCQlVaTmVfY2VSX2xjemNyVjh3ZUZVdUt0dGVtbFBtdEEyQmtjRTlMMDEwT1ZtZjRoY2ExOElGU2ZFdFhvTVQ0bUt3TnpOb0FReVhMV0hiNjRMbVU1aHRxZjNQVkx2SEZXWVpvUDAzRWd2TjlSakxWaXRKRW14Yk1vRDdISzA2ajFDNWZjd1FlMXZWMXN4Zmt0dTRUNkg3Rzc1TUlHQmlObVBjWU9SYl9ZaHN0dw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Gavin Newsom Took On Homelessness. As He Exits, California’s Crisis Remains. - Black Voice News",
+      "authors": [],
+      "publisher": "Black Voice News",
+      "publisherUrl": "https://www.blackvoicenews.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeHg3XzIzNjdnak91SkRqZTY1Y1o0bm9zU1IxQnVhWThGMVdPMVNCQlVaTmVfY2VSX2xjemNyVjh3ZUZVdUt0dGVtbFBtdEEyQmtjRTlMMDEwT1ZtZjRoY2ExOElGU2ZFdFhvTVQ0bUt3TnpOb0FReVhMV0hiNjRMbVU1aHRxZjNQVkx2SEZXWVpvUDAzRWd2TjlSakxWaXRKRW14Yk1vRDdISzA2ajFDNWZjd1FlMXZWMXN4Zmt0dTRUNkg3Rzc1TUlHQmlObVBjWU9SYl9ZaHN0dw?oc=5",
+      "publicationDate": "2026-12-08T19:12:06.000Z",
+      "retrievalDate": "2026-12-10T04:36:18.776Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-a67c496515e2e975",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVZkQldnQldRbkJLcllNVlRFRkhwclFqZktPZmFXS2dZa1JzeDZ1QVNpczc3c0lHekJ1aEFEYjdoeE5GTEItaFV5ZlBEaEpjbWtlVmdkUXBZVndKdjhQWUpPWWxPXzYwTUhPcEZ2MEFRNWpUZFBhaUhaVk5QSlZjNWRaTXRWMlNPekpIbHNHbjdDM2VoTGpQcTlR?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Hundreds died in S.F. housing for formerly homeless people. The city knew it was failing - San Francisco Chronicle",
+      "authors": [],
+      "publisher": "San Francisco Chronicle",
+      "publisherUrl": "https://www.sfchronicle.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVZkQldnQldRbkJLcllNVlRFRkhwclFqZktPZmFXS2dZa1JzeDZ1QVNpczc3c0lHekJ1aEFEYjdoeE5GTEItaFV5ZlBEaEpjbWtlVmdkUXBZVndKdjhQWUpPWWxPXzYwTUhPcEZ2MEFRNWpUZFBhaUhaVk5QSlZjNWRaTXRWMlNPekpIbHNHbjdDM2VoTGpQcTlR?oc=5",
+      "publicationDate": "2026-12-09T12:05:48.000Z",
+      "retrievalDate": "2026-12-10T04:36:18.776Z",
+      "referencePeriod": null,
+      "geographies": [
+        "San Francisco"
+      ],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-22eecd6e7d832b20",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMib0FVX3lxTE56RnRaNkt5UlFwVzZSd2JOLUJIUFF5eDhqbXl0NzlJRFRzZjByOWtMd29wbWowQ3hIVDNUam1ZdW1wdlJialF3OHgwdUxjaHlBY0hPWGt0U0ZodmZmWDJxNHB1NW5ZWV9XXzFacDEwdw?oc=5",
