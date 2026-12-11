@@ -34,6 +34,19 @@ export type NewsArchiveItem = {
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
+    id: "NA-2026-12-10-SF-CATALYST-OPENAI",
+    publishedAt: "2026-12-10",
+    title: "OpenAI announces up to $100 million in loans for San Francisco housing fund",
+    publisher: "OpenAI · institutional statement",
+    geography: "San Francisco",
+    county: "San Francisco",
+    topic: "Housing finance · Affordable housing · Private lending",
+    articleType: "documentary",
+    sourceUrl: "https://openai.com/index/investing-in-san-francisco-housing/",
+    intakeSource: "Manual editorial review",
+    editorNote: "DOCUMENTED CLAIM · Tier 2 institutional statement · Verified December 11, 2026. OpenAI announced a loan commitment supporting the Housing Accelerator Fund-led SF Housing Catalyst Fund. Its statement describes $30 million in planned financing from the broader fund for Mercy Housing California's Treasure Island senior housing. This is a new financing announcement, not proof of an executed loan, disbursement, construction or occupancy. Why it matters (analysis): follow the money from commitment to delivery; no affordability effect is established."
+  },
+  {
     id: "NA-2026-12-08-OAKLAND-ICAC-SAFE-PARKING-GRANT-UNPAID",
     publishedAt: "2026-12-08",
     title: "Oakland approved up to $450,000 for church safe-parking sites in 2023, but no contract was ever signed and no money paid, city tells Oakland North",

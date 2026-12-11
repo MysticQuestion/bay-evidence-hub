@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-10T16:49:05.927Z",
+  "generated_through": "2026-12-11T17:00:51Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -686,6 +686,50 @@
           "HUD award announcement"
         ],
         "report_route": "/reports/ca502-hud-coc-renewals-at-stake"
+      },
+      {
+        "id": "FUND-SF-2026-12-10-CATALYST-OPENAI-COMMITMENT",
+        "title": "SF Housing Catalyst Fund: OpenAI loan commitment",
+        "status": "DOCUMENTED_CLAIM",
+        "evidence_tier": 2,
+        "last_verified": "2026-12-11",
+        "indexed_date": "2026-12-11",
+        "date": "2026-12-10",
+        "geography": [
+          "San Francisco"
+        ],
+        "authority": "Private funders; Housing Accelerator Fund",
+        "source_urls": [
+          "https://openai.com/index/investing-in-san-francisco-housing/",
+          "https://www.sfhaf.org/openai-anthropic-join-forces-to-jumpstart-housing-construction-and-make-san-francisco-more-affordable-for-families/"
+        ],
+        "source_locator": "OpenAI statement dated Dec. 10; HAF release retrieved in search index, direct open failed.",
+        "prior_state": "No Catalyst entry in reviewed December intake or news archive.",
+        "what_changed": "OpenAI announced up to $100 million in loans; its statement identifies $30 million in planned Mercy Housing financing from the broader fund.",
+        "reported_amount_usd": 100000000,
+        "amount_qualifier": "UP_TO",
+        "currency": "USD",
+        "monetary_stage": "ANNOUNCED_LOAN_COMMITMENT",
+        "appropriated_usd": null,
+        "awarded_usd": null,
+        "disbursed_usd": null,
+        "spent_usd": null,
+        "verification_scope": "Announcement verified; transfer and executed loan terms not established.",
+        "implementation_status": "PLANNED_FINANCING_NOT_COMPLETED_HOUSING",
+        "why_it_matters": "Analysis: track financing separately from construction and occupancy.",
+        "unresolved": [
+          "Executed agreements",
+          "Disbursements",
+          "Construction and occupancy"
+        ],
+        "publication_state": "published",
+        "archive_id": "NA-2026-12-10-SF-CATALYST-OPENAI",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DIGEST-2026-12"
+          }
+        ]
       }
     ],
     "litigation_judicial": [
@@ -927,6 +971,52 @@
         "why_it_matters": "Analysis: potentially relevant to California treatment-access reporting; insufficient basis for a finalized literature review.",
         "publication_state": "held",
         "relationships": []
+      },
+      {
+        "id": "RES-CA-2026-12-PSH-CROSSROADS",
+        "title": "Permanent Supportive Housing at a Crossroads",
+        "status": "PARTIALLY_VERIFIED",
+        "evidence_tier": 4,
+        "last_verified": "2026-12-11",
+        "source_urls": [
+          "https://ternercenter.berkeley.edu/wp-content/uploads/2026/12/TernerCenterPermanentSupportiveHousingCrossroads2026.pdf"
+        ],
+        "source_locator": "Printed pp. 33 (endnote 12), 38 (endnote 74), 45.",
+        "geography": [
+          "California"
+        ],
+        "publication_date": null,
+        "publication_period": "2026-12",
+        "authors": [
+          "Carolina Reid"
+        ],
+        "research_contributors": [
+          "Marc Tousignant"
+        ],
+        "study_design": "Descriptive mixed-methods; not causal.",
+        "sample": "63 interviews, six focus groups; illustrative property survey, not statewide-representative.",
+        "study_period": "Methods: July 2025–September 2026 interviews; LIHTC applications 2018–2025.",
+        "measures": [
+          "Operating-cost assumptions",
+          "Financial stress"
+        ],
+        "funding_conflicts": "Tipping Point supported this project; other homelessness-research supporters listed on p. 45. Authors state funders do not determine findings.",
+        "findings": "Risk estimate held from news publication pending denominator and scope appraisal.",
+        "limitations": [
+          "Application budgets are not actual expenses.",
+          "Endnote 74 treats 82,720 HIC beds as units; component counts 5,570 + 4,900 = 10,470.",
+          "Endnote 57 lists a November 2026 interview, beyond the methods period; unresolved."
+        ],
+        "prior_state": "No entry in reviewed December research intake.",
+        "what_changed": "Primary report retrieved; methodological qualifications recorded.",
+        "why_it_matters": "Analysis: preservation risk is not observed housing loss.",
+        "publication_state": "held",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DIGEST-2026-12"
+          }
+        ]
       }
     ],
     "data_releases_metrics": [
@@ -1448,16 +1538,16 @@
         "status": "DRAFT_INCOMPLETE",
         "publication_state": "held",
         "publication_date": null,
-        "version": "0.1-mtd-2026-12-10",
+        "version": "0.1-mtd-2026-12-11",
         "public_url": null,
         "download_urls": [],
-        "last_verified": "2026-12-10",
+        "last_verified": "2026-12-11",
         "evidence_tier": 1,
         "source_urls": [],
         "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
-        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added.",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added.",
         "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
-        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 10). Incomplete coverage; no final digest or downloadable artifact exists.",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 11). Incomplete coverage; no final digest or downloadable artifact exists.",
         "quality_gate": {
           "narrative": "NOT_STARTED",
           "bibliography": "NOT_STARTED",
@@ -1490,7 +1580,8 @@
               "FUND-US-HUD-2026-12-01-FYI-ANNOUNCEMENT",
               "FUND-ALAMEDA-2026-12-08-SHELTER-BED-NIGHT-MASTER-CONTRACT-PROPOSED",
               "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS",
-              "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED"
+              "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED",
+              "FUND-SF-2026-12-10-CATALYST-OPENAI-COMMITMENT"
             ],
             "note": "Authorized/proposed amounts are not disbursements."
           },
@@ -1507,7 +1598,8 @@
           "research_literature_review": {
             "status": "INTAKE_ONLY",
             "record_ids": [
-              "RES-CASPEH-ALCOHOL-TREATMENT-ACCESS-INTAKE"
+              "RES-CASPEH-ALCOHOL-TREATMENT-ACCESS-INTAKE",
+              "RES-CA-2026-12-PSH-CROSSROADS"
             ],
             "note": "Intake only."
           },
@@ -1530,7 +1622,7 @@
           "what_to_watch": {
             "status": "INTAKE_ONLY",
             "record_ids": [],
-            "note": "First Circuit stay ruling (briefing closes Dec. 15); HUD Tier 1 awards (court date Dec. 23 under administrative stay); Tier 2 terms Jan. 5, 2027; Alameda BOS Dec. 8 outcomes (items 9, 13, 19, 61); Oakland Life Enrichment Dec. 8 (27-0214)."
+            "note": "First Circuit stay ruling (briefing closes Dec. 15); HUD Tier 1 awards (court date Dec. 23 under administrative stay); Tier 2 terms Jan. 5, 2027; Alameda BOS Dec. 8 outcomes (items 9, 13, 19, 61); Oakland Life Enrichment Dec. 8 (27-0214). Catalyst loan execution/disbursement; PSH report denominator and study-period appraisal."
           },
           "bibliography": {
             "status": "NOT_STARTED",
@@ -2317,6 +2409,58 @@
           "source_urls": [
             "https://krcrtv.com/north-coast-news/eureka-local-news/hud-opens-fair-housing-investigation-into-cal-poly-humboldt-student-housing-program"
           ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-11",
+      "ledger": "newsroom run 2026-12-11",
+      "dispositions": [
+        {
+          "item": "SF housing finance",
+          "label": "DOCUMENTED CLAIM / NEW BRIEF",
+          "decision": "Publish the funder's announcement with loan and planned-financing qualifiers; no cash-received, expenditure or completed-housing claim.",
+          "source_urls": [
+            "https://openai.com/index/investing-in-san-francisco-housing/",
+            "https://www.sfhaf.org/openai-anthropic-join-forces-to-jumpstart-housing-construction-and-make-san-francisco-more-affordable-for-families/"
+          ]
+        },
+        {
+          "item": "PSH research",
+          "label": "PRIMARY REPORT / HOLD",
+          "decision": "Record methods and denominator cautions; withhold numerical risk headline pending further appraisal.",
+          "source_urls": [
+            "https://ternercenter.berkeley.edu/wp-content/uploads/2026/12/TernerCenterPermanentSupportiveHousingCrossroads2026.pdf"
+          ]
+        },
+        {
+          "item": "Existing coverage and other leads",
+          "label": "NO DUPLICATE / NO NEW ACTION VERIFIED",
+          "decision": "Oakland workforce follow-up already covered Dec. 10. No new CoC ruling verified in bounded search. Do not infer court filing or noncompliance from deadlines. Shelter-list leads not promoted without current service verification.",
+          "source_urls": []
+        },
+        {
+          "item": "Oaklandside status watch",
+          "label": "NO ALERT",
+          "decision": "Official page retrieval unavailable; no clear reopening established. No contact or pitch.",
+          "source_urls": [
+            "https://oaklandside.org/2020/08/21/want-to-write-or-report-for-the-oaklandside-as-a-freelancer/"
+          ]
+        },
+        {
+          "item": "Site delivery",
+          "label": "CANONICAL MISMATCH / PARTIAL CHECK",
+          "decision": "Opening Vercel production 461d0ea18236111eb0e55477b42e69501704c0ac READY. Browser: Vercel has Dec. 10 news and flyer; bayevidence.com retains October-focused homepage. Desktop viewport 1363/document width 1348; no missing img alt or Lovable body/meta text. No comprehensive mobile/contrast test. Lovable lookup internal error. No DNS/auth/payment changes.",
+          "source_urls": [
+            "https://bayevidence.com/",
+            "https://bay-evidence-2l7a367sc-mysticquestions-projects.vercel.app/"
+          ]
+        },
+        {
+          "item": "Unchanged areas",
+          "label": "NO ACTION",
+          "decision": "November digest remains incomplete. No new journalist/media/logo/chart/export, historical deletion or correction. December package is intake, not a complete digest.",
+          "source_urls": []
         }
       ]
     }
