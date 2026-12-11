@@ -1,7 +1,127 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-10T04:36:18.776Z",
+  "updatedAt": "2026-12-11T06:48:11.628Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-5d0c9e1887e7c25d",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMi4wFBVV95cUxNekduTl9RMkRCRjZzdlFDMnZMQUdpMFdnTDZyd2ZuckgxSGM2R2I2ZnhzQ1NTMVB6SHFtb19SVUJqNE4ybXJKdXlBUDJ5bnIydzdmSHYxT0IzMkpEcTR2QzNCeFRqSmVSV2FqNlZyYk5IQ0JIR3VhRzZqdk1Oc3djczdTQWRmTmU3TnZjTTEyMzM0M3hYLVlSaFhEUFZKZnhqaUxPNGc1ZmZQZmJqVEp4SDdUd2twU1hoMlQyT3JvX3FkNUQ5WVU1Y1JSbUw4WEZLQXdyYTR4RGN3bVBvME1ScUJmQQ?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "California’s homeless housing is running out of money - CalMatters",
+      "authors": [],
+      "publisher": "CalMatters",
+      "publisherUrl": "https://calmatters.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNekduTl9RMkRCRjZzdlFDMnZMQUdpMFdnTDZyd2ZuckgxSGM2R2I2ZnhzQ1NTMVB6SHFtb19SVUJqNE4ybXJKdXlBUDJ5bnIydzdmSHYxT0IzMkpEcTR2QzNCeFRqSmVSV2FqNlZyYk5IQ0JIR3VhRzZqdk1Oc3djczdTQWRmTmU3TnZjTTEyMzM0M3hYLVlSaFhEUFZKZnhqaUxPNGc1ZmZQZmJqVEp4SDdUd2twU1hoMlQyT3JvX3FkNUQ5WVU1Y1JSbUw4WEZLQXdyYTR4RGN3bVBvME1ScUJmQQ?oc=5",
+      "publicationDate": "2026-12-10T13:00:00.000Z",
+      "retrievalDate": "2026-12-11T06:48:11.628Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-871f4bee291cbe7b",
+      "dedupeKey": "doi:10.1186/s12913-026-16069-7",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "“An antidote to despair”: positing a roadmap for implementing an integrated care model for people experiencing homelessness with chronic medical conditions, serious mental illness, and substance use disorders",
+      "authors": [
+        "Patrick James",
+        "Tuyet Elan",
+        "Timothy Mercer",
+        "Justin Benzer"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12913-026-16069-7",
+      "canonicalUrl": "https://doi.org/10.1186/s12913-026-16069-7",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-11T06:48:11.628Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-42940141603456ec",
+      "dedupeKey": "doi:10.1080/02650533.2026.2771211",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Harm reduction intervention for hoarding: an affordable housing case study",
+      "authors": [
+        "Christiana Bratiotis",
+        "Nancy X.Y. Lin",
+        "Kate Kysow",
+        "Sheila Woody"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/02650533.2026.2771211",
+      "canonicalUrl": "https://doi.org/10.1080/02650533.2026.2771211",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-11T06:48:11.628Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-5430418a64c3937f",
       "dedupeKey": "doi:10.21203/rs.3.rs-11934266/v1",
