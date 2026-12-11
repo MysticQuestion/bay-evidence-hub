@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-10T07:30:00-08:00",
+  "generated_through": "2026-12-11T08:30:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -81,11 +81,13 @@
         "evidence_tier": 1,
         "why_it_matters": "Analysis: one of the few low-barrier winter beds in the city of Alameda during a forecast wet El Niño winter. The list leaves Feb. 25-Mar. 2 without a site. Capacity is a nightly maximum, not people served or housed.",
         "missing_evidence": "Approved Oct. 6 minutes or executed agreement; confirmation of opening and nightly utilization; site for Feb. 25-Mar. 2.",
-        "last_verified": "2026-12-01",
+        "last_verified": "2026-12-11",
         "source_urls": [
           "https://socialservices.alamedacountyca.gov/acssa-assets/PDF/Alameda_County_Winter_Shelters_Resource_List_FY_2026-27.pdf",
           "https://thealamedapulse.co/news/alameda-warming-shelter-christ-church-dec-1",
-          "https://webapi.legistar.com/v1/alameda/events/6395/eventitems"
+          "https://webapi.legistar.com/v1/alameda/events/6395/eventitems",
+          "https://www.ecs-sf.org/interfaith-winter-shelter",
+          "https://www.christchurchalameda.org/warming-shelter"
         ],
         "relationships": [
           {
@@ -96,7 +98,48 @@
             "type": "follows_from",
             "target": "FUND-ALAMEDA-FY2026-27-WINTER-SHELTER-PROPOSED"
           }
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-11",
+            "note": "Operator page (Episcopal Community Services) states the Alameda Warming Shelter is 'open nightly from 6:00 pm-7:00 am from December 1 through April 30'; Christ Church page describes the season. Operator/host statements (Tier 2/5); no City confirmation of operation or nightly counts. Remains DOCUMENTED CLAIM."
+          }
         ]
+      },
+      {
+        "id": "DEV-BERKELEY-2026-12-15-PEOPLES-PARK-HOMEKEY-PLUS-RESOLUTION",
+        "title": "Berkeley proposes amending its People's Park Homekey+ resolution at HCD's request (Dec. 15 consent item 8)",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-11",
+        "indexed_date": "2026-12-11",
+        "publication_state": "published",
+        "source_urls": [
+          "https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-12-15%20Agenda%20Packet%20-%20Council%20-%20WEB.pdf",
+          "https://berkeleyca.gov/city-council-regular-meeting-eagenda-december-15-2026",
+          "https://berkeleyca.gov/sites/default/files/2026-05/2026-05-19%20Item%2006%20Joint%20Homekey%2B%20Application.pdf"
+        ],
+        "source_locator": "Dec. 15 packet: consent item 8 staff report (packet pp. 142-148); Nov. 17 draft minutes item 10 (Res. 72,512-N.S.).",
+        "date": "2026-12-15",
+        "geography": [
+          "Berkeley",
+          "Alameda County"
+        ],
+        "authority": "City of Berkeley (City Manager; Council); California HCD (Homekey+)",
+        "prior_state": "Dec. 10 review logged the agenda listing only (staff report not read). May 19, 2026: Council authorized joint Homekey+ application (Res. 72,273-N.S. and 72,274-N.S.).",
+        "what_changed": "Staff report read: HCD requested a resolution change after submission and, per staff, says it intends to recommend funding if the change is made. Up to $35M (capital + operating) for 110 units at 2556 Haste St., 10-50% AMI; no new City funds; existing HTF reservation $14,359,593; Measure W $8M; NPLH $20M; PBVs under negotiation; 55-year affordability; possible City liability share.",
+        "legal_status": "PROPOSED_CONSENT_ITEM_NOT_ADOPTED",
+        "implementation_status": "No Homekey+ award, Standard Agreement, construction start or occupancy established.",
+        "verification_scope": "Staff report and recommendation verified from the official packet; HCD's intent to recommend is a DOCUMENTED CLAIM reported by City staff.",
+        "why_it_matters": "Analysis: State Homekey+ money could close the financing gap for long-promised supportive housing at People's Park; award, liability terms and timeline remain open.",
+        "unresolved": [
+          "Council vote Dec. 15",
+          "HCD award decision and amount",
+          "Side agreement with SAHA on liability",
+          "Construction start and occupancy"
+        ],
+        "news_archive_id": "NA-2026-12-03-BERKELEY-PEOPLES-PARK-HOMEKEY-PLUS",
+        "relationships": []
       }
     ],
     "laws_policies_initiatives": [
@@ -317,6 +360,41 @@
           "Goal wording (unsheltered vs total)"
         ],
         "report_route": "/reports/oakland-homelessness-strategic-action-plan-funding-gap"
+      },
+      {
+        "id": "POL-OAK-2026-27-0292-EMERGENCY-RENEWAL-PROPOSED",
+        "title": "Oakland homelessness-emergency renewal 27-0292 on Dec. 15 Council consent calendar (item 6.4)",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-11",
+        "indexed_date": "2026-12-11",
+        "source_urls": [
+          "https://webapi.legistar.com/v1/oakland/events/9632/eventitems",
+          "https://oakland.legistar1.com/oakland/meetings/2026/12/9632_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_and_the_City_Council_26-12-15__Agenda.pdf"
+        ],
+        "source_locator": "Event 9632 item 6.4, matter 37797 (file 27-0292).",
+        "date": "2026-12-15",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "authority": "Oakland City Council (Office of the Council President)",
+        "prior_state": "27-0251 renewal listed as passed Dec. 1 (POL-OAK-2026-27-0251-EMERGENCY-RENEWAL).",
+        "what_changed": "Next periodic renewal of the local homelessness emergency declaration agendized for Dec. 15.",
+        "legal_status": "AGENDIZED_NOT_ADOPTED",
+        "implementation_status": "No change established.",
+        "verification_scope": "Agenda listing verified; resolution text not read.",
+        "why_it_matters": "Analysis: routine continuation of the emergency declaration that underpins expedited homelessness actions.",
+        "unresolved": [
+          "Dec. 15 action",
+          "Resolution text and duration"
+        ],
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL"
+          }
+        ]
       }
     ],
     "funding_contracts": [
@@ -363,7 +441,7 @@
         "title": "Proposed Alameda County emergency-shelter master contract No. 902826, $49,952,956 pooled, Jan. 1, 2027-June 30, 2028 (Board Dec. 8, item 19)",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-10",
+        "last_verified": "2026-12-11",
         "source_urls": [
           "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_SSA_415261.pdf",
           "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8198",
@@ -401,6 +479,10 @@
           {
             "date": "2026-12-10",
             "note": "Item 19 approved in the Dec. 8 mass motion (items 2-60 except 22; item 59 corrected on the record). Meeting recording (Granicus clip 10597; reviewed via the archive.org mirror, same 2h32m length, because Granicus media returned HTTP 403), machine transcript checked at the roll call (~2:13:49-2:14:03): Márquez aye, Tam aye, Miley aye, Haubert yes; Fortunato Bas inaudible; no no/abstain audible; chair: mass motion concluded. Clerk minutes not posted as of Dec. 10 ~07:20 PT. Four ayes meet the 4/5 vote required for the budget adjustment. Approval authorizes; no executed agreement or payment established."
+          },
+          {
+            "date": "2026-12-11",
+            "note": "Clerk's minutes still not posted: Granicus archive lists Dec. 8 (clip 10597) with agenda and video only; MinutesViewer redirects to NoMinutes (checked ~07:30 PT Dec. 11). Status stays PARTIALLY VERIFIED."
           }
         ],
         "legal_status": "BOARD_APPROVED_2026-12-08_PER_RECORDING_MINUTES_PENDING",
@@ -494,14 +576,15 @@
         "title": "Oakland CHS contract amendments: committee-stage proposal",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-10",
+        "last_verified": "2026-12-11",
         "source_urls": [
           "https://oakland.legistar.com/LegislationDetail.aspx?G=15529D0E-EFE8-4C09-817E-C&GUID=69FF6CF9-1F56-4CB3-9E16-0498B4873E0A&ID=8308094&Options=&Search=",
           "https://webapi.legistar.com/v1/oakland/events/9629/eventitems",
           "https://oakland.legistar1.com/oakland/meetings/2026/12/9629_A__Life_Enrichment_Committee_26-12-08__Agenda.pdf",
           "https://webapi.legistar.com/v1/oakland/matters/37717/histories",
           "https://webapi.legistar.com/v1/oakland/events/9631/eventitems",
-          "https://webapi.legistar.com/v1/oakland/events/9632/eventitems"
+          "https://webapi.legistar.com/v1/oakland/events/9632/eventitems",
+          "https://oakland.legistar1.com/oakland/meetings/2026/12/9632_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_and_the_City_Council_26-12-15__Agenda.pdf"
         ],
         "source_locator": "File 27-0214, version 1: status, agenda date and recommendation text.",
         "date": "2026-11-03",
@@ -513,7 +596,7 @@
         "authority": "Oakland City Council / Life Enrichment Committee",
         "prior_state": "Not present in reviewed November/December editorial intake.",
         "what_changed": "Added proposal tracking: docket lists In Committee and December 8 agenda date, with no final action.",
-        "legal_status": "COMMITTEE_RECOMMENDED_PENDING_COUNCIL_2026-12-15",
+        "legal_status": "COMMITTEE_RECOMMENDED_ON_COUNCIL_CONSENT_2026-12-15",
         "funding_stage": "PROPOSED_CONTRACT_CEILING_AMENDMENT",
         "implementation_status": "Committee recommendation only; no Council adoption, executed amendment or payment established.",
         "proposed_amounts": [
@@ -549,6 +632,10 @@
           {
             "date": "2026-12-10",
             "note": "Legistar: 27-0214 is listed as item 3.18 under 'New Scheduling Items' on the Dec. 10 Rules & Legislation agenda (event 9631). It is not among the items of the published Dec. 15 Council agenda (event 9632, last modified Dec. 4) as of Dec. 10 ~07:30 PT. The committee's Dec. 8 action forwards it to Dec. 15 on consent; placement depends on Rules scheduling or a supplemental agenda."
+          },
+          {
+            "date": "2026-12-11",
+            "note": "Rules Committee scheduled the item Dec. 10 (matter history); now on the Dec. 15 Council supplemental agenda as consent item S6.30 (event 9632, agenda last published 2026-12-11T00:33Z = Dec. 10 4:33 p.m. PT). Not adopted."
           }
         ],
         "news_archive_id": "NA-2026-11-23-OAKLAND-CHS-FUNDING-UPDATES"
@@ -648,7 +735,7 @@
       {
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-10",
+        "last_verified": "2026-12-11",
         "indexed_date": "2026-12-08",
         "publication_state": "published",
         "relationships": [
@@ -659,6 +746,10 @@
           {
             "type": "follows_from",
             "target": "FUND-CA-FY2026-27-HHAP7"
+          },
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-2026-12-07-HHAP7-NOFA-AMENDMENT"
           }
         ],
         "id": "FUND-ALAMEDA-OAKLAND-HHAP-ROUNDS-1-7",
@@ -691,6 +782,10 @@
           {
             "date": "2026-12-10",
             "note": "County item 13 (HHAP 3 extension, remaining HHAP 5 acceptance, HHAP 7 application) approved in the Dec. 8 mass motion (items 2-60 except 22; item 59 corrected on the record). Meeting recording (Granicus clip 10597; reviewed via the archive.org mirror, same 2h32m length, because Granicus media returned HTTP 403), machine transcript checked at the roll call (~2:13:49-2:14:03): Márquez aye, Tam aye, Miley aye, Haubert yes; Fortunato Bas inaudible; no no/abstain audible; chair: mass motion concluded. Clerk minutes not posted as of Dec. 10 ~07:20 PT."
+          },
+          {
+            "date": "2026-12-11",
+            "note": "HCD's Dec. 7 NOFA amendment cut the statewide HHAP 7 regional pool to $820.135M from $829.35M (~1.1%); preliminary local R7 figures here predate it. Revised local allocations not published. See FUND-CA-2026-12-07-HHAP7-NOFA-AMENDMENT."
           }
         ]
       },
@@ -736,6 +831,80 @@
           "HUD award announcement"
         ],
         "report_route": "/reports/ca502-hud-coc-renewals-at-stake"
+      },
+      {
+        "id": "FUND-CA-2026-12-07-HHAP7-NOFA-AMENDMENT",
+        "title": "HCD amends HHAP 6/7 NOFA: Round 7 regional pool $820.135M (was $829.35M)",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-11",
+        "indexed_date": "2026-12-11",
+        "publication_state": "published",
+        "source_urls": [
+          "https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/calich/hhap-6-amended-nofa_.pdf"
+        ],
+        "source_locator": "Amended NOFA (Dec. 7, 2026 amendment), pp. 1-3 program summary and funding tables; Appendix C allocation methodology.",
+        "date": "2026-12-07",
+        "geography": [
+          "California",
+          "Oakland",
+          "Alameda County"
+        ],
+        "authority": "California Department of Housing and Community Development",
+        "prior_state": "Prior NOFA version (amended Aug. 7, 2026) listed $829.35M for HHAP 7 regional allocations; Bay Evidence report 06 cited preliminary local R7 allocations.",
+        "what_changed": "HHAP 7 appropriation adjusted from $900M to $890M by AB 113 (2026 Budget Act); regional pool $820.135M after $44.5M admin and $25.365M Tribal HHAP 5. Split 30% CoC / 42% large cities / 28% counties unchanged.",
+        "reported_amount_usd": 820135000,
+        "monetary_stage": "STATE_ALLOCATION_POOL_NOT_AWARD",
+        "verification_scope": "Statewide figures read from the redlined NOFA; internal arithmetic checks (890-44.5-25.365=820.135). Local allocations not listed in the NOFA.",
+        "implementation_status": "No revised local allocation, award or disbursement established.",
+        "why_it_matters": "Analysis: Oakland's and the County/CoC's preliminary R7 figures (about $24.3M and $24.5M) predate the amendment; proportional scaling would reduce each by ~1.1% (Bay Evidence arithmetic).",
+        "unresolved": [
+          "Revised local R7 allocations",
+          "Award letters and disbursement",
+          "State condition compliance (Housing Element, Prohousing)"
+        ],
+        "news_archive_id": "NA-2026-12-07-CA-HHAP7-NOFA-AMENDMENT",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-ALAMEDA-OAKLAND-HHAP-ROUNDS-1-7"
+          }
+        ]
+      },
+      {
+        "id": "FUND-SF-2026-12-10-HOUSING-CATALYST-FUND",
+        "title": "San Francisco Housing Catalyst Fund: $240M in pledged financing (HAF; Anthropic, OpenAI anchors)",
+        "status": "DOCUMENTED CLAIM",
+        "evidence_tier": 2,
+        "last_verified": "2026-12-11",
+        "indexed_date": "2026-12-11",
+        "publication_state": "published",
+        "source_urls": [
+          "https://www.sfhaf.org/openai-anthropic-join-forces-to-jumpstart-housing-construction-and-make-san-francisco-more-affordable-for-families/",
+          "https://openai.com/index/investing-in-san-francisco-housing",
+          "https://www.cbsnews.com/sanfrancisco/news/san-francisco-housing-fund-openai-anthropic/",
+          "https://sfstandard.com/2026/12/10/anthropic-openai-san-francisco-housing-fund/"
+        ],
+        "source_locator": "HAF release Dec. 10 (amounts, 20% affordable floor, Alma Cove $30M); OpenAI statement Dec. 10 ('up to $100 million in loans').",
+        "date": "2026-12-10",
+        "geography": [
+          "San Francisco"
+        ],
+        "authority": "Housing Accelerator Fund (nonprofit); funders' statements",
+        "prior_state": "Not previously tracked.",
+        "what_changed": "Fund announced: Anthropic $100M, OpenAI up to $100M (loans), Crankstart $20M grant, Rippleworks $10M, Liew/Lan $10M; first investment $30M financing to Mercy Housing California for Alma Cove (100 senior homes, 33 for formerly homeless seniors).",
+        "reported_amount_usd": 240000000,
+        "monetary_stage": "PLEDGED_NOT_DISBURSED",
+        "verification_scope": "Attributed statements only; no loan documents or closings reviewed.",
+        "implementation_status": "No closed financing, construction start or completed home established.",
+        "why_it_matters": "Analysis: private capital aimed at stalled approved projects; at least 20% for affordable housing, the rest flexible. Not an East Bay fund.",
+        "unresolved": [
+          "Loan terms and closings",
+          "Alma Cove construction start",
+          "Share actually deployed to affordable/supportive homes"
+        ],
+        "news_archive_id": "NA-2026-12-10-SF-HOUSING-CATALYST-FUND",
+        "relationships": []
       }
     ],
     "litigation_judicial": [
@@ -886,7 +1055,7 @@
         "title": "First Circuit administratively stays the Dec. 11 Tier 1 CoC award deadline until Dec. 23, 2026",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-10",
+        "last_verified": "2026-12-11",
         "source_urls": [
           "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf",
           "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/",
@@ -947,6 +1116,10 @@
           {
             "date": "2026-12-10",
             "note": "Alternative path to PACER: CourtListener RECAP docket feed for No. 26-2354 (last entry Dec. 7 order; feed updated Dec. 7) and D.R.I. feed (last entry ECF 68). No new order. RECAP storage has no ECF 69-73. Plaintiffs' response due Dec. 11, 5 p.m."
+          },
+          {
+            "date": "2026-12-11",
+            "note": "RECAP feeds re-fetched ~07:25 PT Dec. 11: byte-identical to Dec. 10 (CA1 last entry Dec. 7 order; D.R.I. last ECF 68). Plaintiffs' response due Dec. 11 at 5:00 p.m. (order does not state a time zone; First Circuit sits in Boston) had not passed at check time; no ruling. Justia docket mirrors returned HTTP 403."
           }
         ]
       },
@@ -1609,16 +1782,16 @@
         "status": "DRAFT_INCOMPLETE",
         "publication_state": "held",
         "publication_date": null,
-        "version": "0.3-mtd-2026-12-10",
+        "version": "0.4-mtd-2026-12-11",
         "public_url": null,
         "download_urls": [],
-        "last_verified": "2026-12-10",
+        "last_verified": "2026-12-11",
         "evidence_tier": 1,
         "source_urls": [],
         "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
-        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. Dec. 9: added LIT-US-DRI-2026-12-08-HUD-COC-COMPLIANCE-REPORT and RES-CA-TERNER-2026-12-PSH-AT-RISK; FUND-OAK-2026-27-0214-CHS-AMENDMENTS advanced to committee-recommended. Dec. 10: Alameda Dec. 8 Board approvals (items 9, 13, 19; item 61 minutes) recorded as PARTIALLY VERIFIED from the meeting recording; 27-0214 Council placement note; First Circuit docket checked via RECAP feed. Dec. 10 (PR #289, merged to main): workforce-pilot follow-up and additional indexed journalism added.",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. Dec. 9: added LIT-US-DRI-2026-12-08-HUD-COC-COMPLIANCE-REPORT and RES-CA-TERNER-2026-12-PSH-AT-RISK; FUND-OAK-2026-27-0214-CHS-AMENDMENTS advanced to committee-recommended. Dec. 10: Alameda Dec. 8 Board approvals (items 9, 13, 19; item 61 minutes) recorded as PARTIALLY VERIFIED from the meeting recording; 27-0214 Council placement note; First Circuit docket checked via RECAP feed. Dec. 10 (PR #289, merged to main): workforce-pilot follow-up and additional indexed journalism added. Dec. 11: Berkeley People's Park Homekey+ resolution (DEV), HHAP 7 NOFA amendment (FUND), SF Housing Catalyst Fund (FUND, regional), Oakland 27-0292 renewal agendized (POL); 27-0214 placed on Dec. 15 consent; Alameda Dec. 8 minutes still not posted.",
         "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
-        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 10). Do not describe as current, complete or final. No downloadable artifact exists.",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 11). Do not describe as current, complete or final. No downloadable artifact exists.",
         "quality_gate": {
           "narrative": "NOT_STARTED",
           "bibliography": "NOT_STARTED",
@@ -1633,7 +1806,8 @@
             "record_ids": [
               "DEV-OAK-2026-12-01-GO-BOND-INTRODUCTION",
               "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING",
-              "PROG-OAK-2026-12-09-WORKFORCE-PILOT-FOLLOWUP"
+              "PROG-OAK-2026-12-09-WORKFORCE-PILOT-FOLLOWUP",
+              "DEV-BERKELEY-2026-12-15-PEOPLES-PARK-HOMEKEY-PLUS-RESOLUTION"
             ],
             "note": "Intake links do not imply complete coverage."
           },
@@ -1641,7 +1815,8 @@
             "status": "INTAKE_ONLY",
             "record_ids": [
               "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL",
-              "POL-OAK-2026-27-0271-WINTER-EMERGENCY-RATIFICATION"
+              "POL-OAK-2026-27-0271-WINTER-EMERGENCY-RATIFICATION",
+              "POL-OAK-2026-27-0292-EMERGENCY-RENEWAL-PROPOSED"
             ],
             "note": "Intake only."
           },
@@ -1654,7 +1829,9 @@
               "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED",
               "FUND-OAK-2026-27-0214-CHS-AMENDMENTS",
               "FUND-ALAMEDA-OAKLAND-HHAP-ROUNDS-1-7",
-              "FUND-ALAMEDA-2026-12-08-SHELTER-VENDOR-POOL-CEILING-HISTORY"
+              "FUND-ALAMEDA-2026-12-08-SHELTER-VENDOR-POOL-CEILING-HISTORY",
+              "FUND-CA-2026-12-07-HHAP7-NOFA-AMENDMENT",
+              "FUND-SF-2026-12-10-HOUSING-CATALYST-FUND"
             ],
             "note": "Authorized/proposed amounts are not disbursements."
           },
@@ -1696,7 +1873,7 @@
           "what_to_watch": {
             "status": "INTAKE_ONLY",
             "record_ids": [],
-            "note": "First Circuit stay ruling (briefing closes Dec. 15); HUD Tier 1 awards (court date Dec. 23 under administrative stay); Tier 2 terms Jan. 5, 2027; Alameda BOS Dec. 8 outcomes (items 9, 13, 19, 61); Oakland Life Enrichment Dec. 8 (27-0214)."
+            "note": "First Circuit stay ruling (plaintiffs' response due Dec. 11 5 p.m.; reply Dec. 15); HUD Tier 1 awards (administrative stay to Dec. 23); Tier 2 terms Jan. 5, 2027; Alameda Clerk's minutes for Dec. 8 (items 9, 13, 19, 61); Oakland Dec. 15 Council (27-0214 consent S6.30; 27-0292 item 6.4); Berkeley Dec. 15 item 8 (People's Park Homekey+); revised HHAP 7 local allocations."
           },
           "bibliography": {
             "status": "NOT_STARTED",
@@ -2961,6 +3138,313 @@
           "source_urls": [
             "https://krcrtv.com/north-coast-news/eureka-local-news/hud-opens-fair-housing-investigation-into-cal-poly-humboldt-student-housing-program"
           ]
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-11",
+      "window": "2026-12-10T07:30:00-08:00/2026-12-11T08:30:00-08:00",
+      "ledger": "newsroom run 2026-12-11 (editorial/review desk)",
+      "search_documentation": "Granicus BOS archive + MinutesViewer clip 10597 + minutes RSS; acgov ag_min (404); CourtListener RECAP feeds CA1 26-2354 and D.R.I. 1:26-cv-00436 (Justia mirrors 403); Oakland Legistar API (matter 37717 histories; events 9631-9633; event 9632 items); Berkeley Council agendas page and Dec. 15 packet (1,196 pp., item 8 staff report read); HCD amended HHAP 6/7 NOFA; HAF and OpenAI statements; web searches (Oakland homelessness, Alameda County shelter, HUD CoC Tier 1, Bay Area housing news Dec. 11, Alameda PIT, People's Park Homekey+, Oaklandside, HomeRise, HHAP); main 461d0ea candidate queue.",
+      "dispositions": [
+        {
+          "intake_id": "INT-2026-12-11-01",
+          "item": "Alameda BOS Dec. 8 minutes (items 9, 13, 19, 61)",
+          "jurisdiction": "Alameda County",
+          "topic": "Shelter contracts · HHAP · minutes",
+          "event_date": "2026-12-08",
+          "publication_date": null,
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2",
+            "https://alamedacounty.granicus.com/MinutesViewer.php?view_id=2&clip_id=10597"
+          ],
+          "evidence_tier": 1,
+          "label": "PARTIALLY VERIFIED",
+          "verification_status": "PARTIALLY VERIFIED",
+          "last_checked": "2026-12-11",
+          "related_coverage": [
+            "NA-2026-12-02-ALAMEDA-SHELTER-BED-NIGHT-MASTER-CONTRACT",
+            "report 04",
+            "report 06"
+          ],
+          "what_changed": "No change: Granicus lists agenda and video only; MinutesViewer for clip 10597 redirects to NoMinutes. acgov ag_min page returned 404.",
+          "decision": "No upgrade; record note only.",
+          "missing_evidence_next_action": "Clerk's minutes (likely on a later Board agenda); confirm Fortunato Bas vote."
+        },
+        {
+          "intake_id": "INT-2026-12-11-02",
+          "item": "NAEH v. HUD: First Circuit 26-2354/2355 and D.R.I. 1:26-cv-00436",
+          "jurisdiction": "Federal / Bay Area CoCs",
+          "topic": "CoC litigation",
+          "event_date": null,
+          "publication_date": null,
+          "source_urls": [
+            "https://www.courtlistener.com/docket/75244401/feed/",
+            "https://www.courtlistener.com/docket/73568402/feed/"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "last_checked": "2026-12-11",
+          "related_coverage": [
+            "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
+          ],
+          "what_changed": "No new RECAP entries since Dec. 10 (feeds byte-identical). Plaintiffs' response due Dec. 11 5 p.m., not yet passed at check; reply due Dec. 15.",
+          "decision": "No publication (no new filing).",
+          "missing_evidence_next_action": "Re-check feeds Dec. 14; PACER/CourtListener API needs credentials (401)."
+        },
+        {
+          "intake_id": "INT-2026-12-11-03",
+          "item": "HUD CoC Tier 1 awards",
+          "jurisdiction": "Federal / CA-502",
+          "topic": "CoC funding",
+          "event_date": null,
+          "publication_date": null,
+          "source_urls": [
+            "https://www.hud.gov/",
+            "https://housingaccountabilityproject.org/hud-coc-funding-court-tracker.html"
+          ],
+          "evidence_tier": 2,
+          "label": "UNVERIFIED",
+          "verification_status": "UNVERIFIED",
+          "last_checked": "2026-12-11",
+          "related_coverage": [
+            "FUND-US-HUD-2026-12-01-FYI-ANNOUNCEMENT"
+          ],
+          "what_changed": "No award announcement found; First Circuit administrative stay of the Tier 1 deadline runs to Dec. 23.",
+          "decision": "No publication.",
+          "missing_evidence_next_action": "Check HUD news and CA-502 after the First Circuit rules."
+        },
+        {
+          "intake_id": "INT-2026-12-11-04",
+          "item": "Oakland 27-0214 CHS funding amendments",
+          "jurisdiction": "Oakland",
+          "topic": "Homeless services contracts",
+          "event_date": "2026-12-15",
+          "publication_date": "2026-12-10",
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/matters/37717/histories",
+            "https://webapi.legistar.com/v1/oakland/events/9632/eventitems",
+            "https://oakland.legistar1.com/oakland/meetings/2026/12/9632_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_and_the_City_Council_26-12-15__Agenda.pdf"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "last_checked": "2026-12-11",
+          "related_coverage": [
+            "NA-2026-11-23-OAKLAND-CHS-FUNDING-UPDATES",
+            "FUND-OAK-2026-27-0214-CHS-AMENDMENTS"
+          ],
+          "what_changed": "Rules (Dec. 10) scheduled it; now on the Dec. 15 Council supplemental agenda as consent S6.30.",
+          "decision": "Published: scheduling update on the existing entry; record updated.",
+          "missing_evidence_next_action": "Dec. 15 Council action and resolution number."
+        },
+        {
+          "intake_id": "INT-2026-12-11-05",
+          "item": "Oakland emergency renewal 27-0292",
+          "jurisdiction": "Oakland",
+          "topic": "Homelessness emergency declaration",
+          "event_date": "2026-12-15",
+          "publication_date": "2026-12-10",
+          "source_urls": [
+            "https://webapi.legistar.com/v1/oakland/events/9632/eventitems",
+            "https://oakland.legistar1.com/oakland/meetings/2026/12/9632_A___Concurrent_Meeting_of_the_Oakland_Redevelopment_Successor_Agency_and_the_City_Council_26-12-15__Agenda.pdf"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "last_checked": "2026-12-11",
+          "related_coverage": [
+            "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL"
+          ],
+          "what_changed": "Agendized as Dec. 15 consent item 6.4.",
+          "decision": "Record added (POL); no reader entry (routine renewal).",
+          "missing_evidence_next_action": "Dec. 15 outcome; resolution text."
+        },
+        {
+          "intake_id": "INT-2026-12-11-06",
+          "item": "Berkeley Dec. 15 item 8: People's Park Homekey+ resolution amendment",
+          "jurisdiction": "Berkeley",
+          "topic": "Permanent supportive housing · Homekey+",
+          "event_date": "2026-12-15",
+          "publication_date": "2026-12-03",
+          "source_urls": [
+            "https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-12-15%20Agenda%20Packet%20-%20Council%20-%20WEB.pdf",
+            "https://berkeleyca.gov/city-council-regular-meeting-eagenda-december-15-2026"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "last_checked": "2026-12-11",
+          "related_coverage": [
+            "NA-2026-08-06-040"
+          ],
+          "what_changed": "Staff report read: HCD-requested amendment; up to $35M for 110 units; HCD intends to recommend funding if amended (DOCUMENTED CLAIM via staff); no new City funds.",
+          "decision": "Published: new documentary brief NA-2026-12-03-BERKELEY-PEOPLES-PARK-HOMEKEY-PLUS; DEV record.",
+          "missing_evidence_next_action": "Dec. 15 vote; HCD award."
+        },
+        {
+          "intake_id": "INT-2026-12-11-07",
+          "item": "HCD HHAP 6/7 NOFA amendment (Dec. 7)",
+          "jurisdiction": "California / Oakland / Alameda County",
+          "topic": "State homelessness grants",
+          "event_date": "2026-12-07",
+          "publication_date": "2026-12-07",
+          "source_urls": [
+            "https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/calich/hhap-6-amended-nofa_.pdf"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "last_checked": "2026-12-11",
+          "related_coverage": [
+            "report 06",
+            "FUND-ALAMEDA-OAKLAND-HHAP-ROUNDS-1-7"
+          ],
+          "what_changed": "Round 7 regional pool cut to $820.135M from $829.35M (AB 113 budget adjustment). Local allocations not republished.",
+          "decision": "Published: new documentary brief; report 06 limits updated; FUND record added.",
+          "missing_evidence_next_action": "Revised local R7 allocation tables."
+        },
+        {
+          "intake_id": "INT-2026-12-11-08",
+          "item": "SF Housing Catalyst Fund ($240M; Anthropic, OpenAI)",
+          "jurisdiction": "San Francisco",
+          "topic": "Affordable housing finance",
+          "event_date": "2026-12-10",
+          "publication_date": "2026-12-10",
+          "source_urls": [
+            "https://www.sfhaf.org/openai-anthropic-join-forces-to-jumpstart-housing-construction-and-make-san-francisco-more-affordable-for-families/",
+            "https://openai.com/index/investing-in-san-francisco-housing",
+            "https://www.cbsnews.com/sanfrancisco/news/san-francisco-housing-fund-openai-anthropic/",
+            "https://sfstandard.com/2026/12/10/anthropic-openai-san-francisco-housing-fund/"
+          ],
+          "evidence_tier": 2,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM",
+          "last_checked": "2026-12-11",
+          "related_coverage": [],
+          "what_changed": "New fund announced; pledges, not disbursements; first $30M to Alma Cove (33 homes for formerly homeless seniors).",
+          "decision": "Published: attributed regional entry; FUND record.",
+          "missing_evidence_next_action": "Loan closings; Alma Cove construction start."
+        },
+        {
+          "intake_id": "INT-2026-12-11-09",
+          "item": "City of Alameda Warming Shelter",
+          "jurisdiction": "Alameda",
+          "topic": "Winter shelter",
+          "event_date": "2026-12-01",
+          "publication_date": null,
+          "source_urls": [
+            "https://socialservices.alamedacountyca.gov/acssa-assets/PDF/Alameda_County_Winter_Shelters_Resource_List_FY_2026-27.pdf",
+            "https://www.ecs-sf.org/interfaith-winter-shelter"
+          ],
+          "evidence_tier": 2,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM",
+          "last_checked": "2026-12-11",
+          "related_coverage": [
+            "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING"
+          ],
+          "what_changed": "Operator (ECS) page states it is open nightly Dec. 1-Apr. 30; no City confirmation or nightly counts.",
+          "decision": "No publication; record note.",
+          "missing_evidence_next_action": "City confirmation or utilization data; Feb. 25-Mar. 2 site gap."
+        },
+        {
+          "intake_id": "INT-2026-12-11-10",
+          "item": "Alameda County 2026 PIT full report",
+          "jurisdiction": "Alameda County",
+          "topic": "Homelessness data",
+          "event_date": "2026-10-28",
+          "publication_date": "2026-10-28",
+          "source_urls": [
+            "https://alamedacountyca.gov/news/pressreleases/10.28.26_PIT-Count-Full-Report-Press-Release_FINAL.pdf"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "last_checked": "2026-12-11",
+          "related_coverage": [
+            "DATA-ALAMEDA-2026-12-08-PIT-PER-CAPITA-BY-JURISDICTION"
+          ],
+          "what_changed": "No change: full report released Oct. 28 and already covered (8,201 total).",
+          "decision": "No action (already covered).",
+          "missing_evidence_next_action": "None."
+        },
+        {
+          "intake_id": "INT-2026-12-11-11",
+          "item": "HomeRise 'Left for Dead' (SF Chronicle/UC Berkeley IRP)",
+          "jurisdiction": "San Francisco",
+          "topic": "Supportive housing oversight",
+          "event_date": "2026-12-09",
+          "publication_date": "2026-12-09",
+          "source_urls": [
+            "https://www.sfchronicle.com/bayarea/article/homerise-housing-die-san-francisco-22561518.php"
+          ],
+          "evidence_tier": 3,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM",
+          "last_checked": "2026-12-11",
+          "related_coverage": [],
+          "what_changed": "No new primary response found; serious allegations against a named nonprofit.",
+          "decision": "HOLD for editor review (unchanged).",
+          "missing_evidence_next_action": "Editor decision; full read; City/HomeRise responses."
+        },
+        {
+          "intake_id": "INT-2026-12-11-12",
+          "item": "Daly City Franciscan Park gas outage (501 homes; local emergency Dec. 8)",
+          "jurisdiction": "San Mateo County",
+          "topic": "Housing conditions",
+          "event_date": "2026-12-01",
+          "publication_date": "2026-12-10",
+          "source_urls": [
+            "https://www.nbcbayarea.com/news/local/daly-city-homes-without-gas-9-days/4189946/"
+          ],
+          "evidence_tier": 3,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM",
+          "last_checked": "2026-12-11",
+          "related_coverage": [],
+          "what_changed": "Single outlet; Daly City proclamation not read.",
+          "decision": "Regional desk lead; no publication.",
+          "missing_evidence_next_action": "Daly City proclamation text."
+        },
+        {
+          "intake_id": "INT-2026-12-11-13",
+          "item": "Bay Area Current: Laney College RV encampment; Oakland ERF application",
+          "jurisdiction": "Oakland",
+          "topic": "Encampments",
+          "event_date": "2026-12-07",
+          "publication_date": "2026-12-07",
+          "source_urls": [
+            "https://bayareacurrent.com/facing-sweeps-oaklands-encampments-organize/"
+          ],
+          "evidence_tier": 3,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM",
+          "last_checked": "2026-12-11",
+          "related_coverage": [],
+          "what_changed": "Unchanged since Dec. 9 intake; City says no ERF award made.",
+          "decision": "No publication.",
+          "missing_evidence_next_action": "State ERF award list."
+        },
+        {
+          "intake_id": "INT-2026-12-11-14",
+          "item": "Barber Cosmo Academy eviction (7200 International); City of Oakland v. Elizabeth Williams",
+          "jurisdiction": "Oakland",
+          "topic": "Eviction · litigation",
+          "event_date": "2026-12-08",
+          "publication_date": "2026-12-08",
+          "source_urls": [
+            "https://localnewsmatters.org/2026/12/08/oakland-barber-school-fights-eviction-as-dream-of-housing-homeless-students-fades/"
+          ],
+          "evidence_tier": 3,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM",
+          "last_checked": "2026-12-11",
+          "related_coverage": [],
+          "what_changed": "No material change found.",
+          "decision": "HOLD (unchanged).",
+          "missing_evidence_next_action": "Editor decision; complaint."
         }
       ]
     }
