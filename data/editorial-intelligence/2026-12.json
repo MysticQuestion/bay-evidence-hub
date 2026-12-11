@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-11T08:30:00-08:00",
+  "generated_through": "2026-12-11T07:30:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -482,7 +482,7 @@
           },
           {
             "date": "2026-12-11",
-            "note": "Clerk's minutes still not posted: Granicus archive lists Dec. 8 (clip 10597) with agenda and video only; MinutesViewer redirects to NoMinutes (checked ~07:30 PT Dec. 11). Status stays PARTIALLY VERIFIED."
+            "note": "Clerk's minutes still not posted: Granicus archive lists Dec. 8 (clip 10597) with agenda and video only; MinutesViewer redirects to NoMinutes (checked ~07:17 PT Dec. 11). Status stays PARTIALLY VERIFIED."
           }
         ],
         "legal_status": "BOARD_APPROVED_2026-12-08_PER_RECORDING_MINUTES_PENDING",
@@ -1119,7 +1119,7 @@
           },
           {
             "date": "2026-12-11",
-            "note": "RECAP feeds re-fetched ~07:25 PT Dec. 11: byte-identical to Dec. 10 (CA1 last entry Dec. 7 order; D.R.I. last ECF 68). Plaintiffs' response due Dec. 11 at 5:00 p.m. (order does not state a time zone; First Circuit sits in Boston) had not passed at check time; no ruling. Justia docket mirrors returned HTTP 403."
+            "note": "RECAP feeds re-fetched ~07:17 PT Dec. 11: byte-identical to Dec. 10 (CA1 last entry Dec. 7 order; D.R.I. last ECF 68). Plaintiffs' response due Dec. 11 at 5:00 p.m. (order does not state a time zone; First Circuit sits in Boston) had not passed at check time; no ruling. Justia docket mirrors returned HTTP 403."
           }
         ]
       },
@@ -3143,7 +3143,7 @@
     },
     {
       "review_date": "2026-12-11",
-      "window": "2026-12-10T07:30:00-08:00/2026-12-11T08:30:00-08:00",
+      "window": "2026-12-10T07:30:00-08:00/2026-12-11T07:30:00-08:00",
       "ledger": "newsroom run 2026-12-11 (editorial/review desk)",
       "search_documentation": "Granicus BOS archive + MinutesViewer clip 10597 + minutes RSS; acgov ag_min (404); CourtListener RECAP feeds CA1 26-2354 and D.R.I. 1:26-cv-00436 (Justia mirrors 403); Oakland Legistar API (matter 37717 histories; events 9631-9633; event 9632 items); Berkeley Council agendas page and Dec. 15 packet (1,196 pp., item 8 staff report read); HCD amended HHAP 6/7 NOFA; HAF and OpenAI statements; web searches (Oakland homelessness, Alameda County shelter, HUD CoC Tier 1, Bay Area housing news Dec. 11, Alameda PIT, People's Park Homekey+, Oaklandside, HomeRise, HHAP); main 461d0ea candidate queue.",
       "dispositions": [
