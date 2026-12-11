@@ -1,7 +1,132 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-11T06:48:11.628Z",
+  "updatedAt": "2026-12-11T13:47:48.246Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-65c47ca5da90395d",
+      "dedupeKey": "doi:10.3389/fgwh.2026.2071047",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Editorial: Middle age and older women experiencing homelessness or precarious housing: challenges and opportunities in addressing their physical and mental health",
+      "authors": [
+        "Judith G. Gonyea",
+        "Kelly Melekis",
+        "Maree Petersen",
+        "Joanne Bretherton"
+      ],
+      "publisher": "Frontiers Media SA",
+      "doi": "10.3389/fgwh.2026.2071047",
+      "canonicalUrl": "https://doi.org/10.3389/fgwh.2026.2071047",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-11T13:47:48.246Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-7a5945d3ec87c0c6",
+      "dedupeKey": "doi:10.1038/s41598-026-81709-1",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Housing eviction is associated with adverse health and well-being outcomes one year later among adolescents in the ABCD study",
+      "authors": [
+        "Nigel W. Harriman",
+        "Sakurako S. Okuzono",
+        "Koichiro Shiba",
+        "Natsuka Hayshida",
+        "Karestan C. Koenen",
+        "Andrea L. Roberts",
+        "Natalie Slopen"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1038/s41598-026-81709-1",
+      "canonicalUrl": "https://doi.org/10.1038/s41598-026-81709-1",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-11T13:47:48.246Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1a9ee504fa5a7ae8",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnk3V09wQ1NVcHA5REpzdkhRSnF5YW96QVNFODdIWnYwa2czTTdaaU1FQnpHY3VxZy10azlEdWRmaURzVTRJRHVIcDRJY3RtWUtYT2s2ZXpHcTFUZ18yYXc4R2taSkF5RzRBWXg1djRWV3ZKTEN5WDdFcEtGY3lqZXpvWHEzZVp6dkhzQ3QwWXp4N1E3SUZTbFBhYng5QkFOb0ltdzFJX0NMNGczRGlVTGxiSFdzelJ5MkE?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "Core pillar of California’s homelessness response potentially at risk, study says - Lake County Record-Bee",
+      "authors": [],
+      "publisher": "Lake County Record-Bee",
+      "publisherUrl": "https://www.record-bee.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnk3V09wQ1NVcHA5REpzdkhRSnF5YW96QVNFODdIWnYwa2czTTdaaU1FQnpHY3VxZy10azlEdWRmaURzVTRJRHVIcDRJY3RtWUtYT2s2ZXpHcTFUZ18yYXc4R2taSkF5RzRBWXg1djRWV3ZKTEN5WDdFcEtGY3lqZXpvWHEzZVp6dkhzQ3QwWXp4N1E3SUZTbFBhYng5QkFOb0ltdzFJX0NMNGczRGlVTGxiSFdzelJ5MkE?oc=5",
+      "publicationDate": "2026-12-09T14:57:23.000Z",
+      "retrievalDate": "2026-12-11T13:47:48.246Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-5d0c9e1887e7c25d",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMi4wFBVV95cUxNekduTl9RMkRCRjZzdlFDMnZMQUdpMFdnTDZyd2ZuckgxSGM2R2I2ZnhzQ1NTMVB6SHFtb19SVUJqNE4ybXJKdXlBUDJ5bnIydzdmSHYxT0IzMkpEcTR2QzNCeFRqSmVSV2FqNlZyYk5IQ0JIR3VhRzZqdk1Oc3djczdTQWRmTmU3TnZjTTEyMzM0M3hYLVlSaFhEUFZKZnhqaUxPNGc1ZmZQZmJqVEp4SDdUd2twU1hoMlQyT3JvX3FkNUQ5WVU1Y1JSbUw4WEZLQXdyYTR4RGN3bVBvME1ScUJmQQ?oc=5",
