@@ -17,6 +17,37 @@ export const Route = createFileRoute("/people")({
 });
 
 const JOURNALISTS = [
+{
+  "id": "JRN-QUEZIA-ARRUDA-CUNHA",
+  "name": "Quezia Arruda Cunha",
+  "outlet": "Oakland North",
+  "role": "Reporter (verified byline)",
+  "geographies": [
+    "Oakland",
+    "Alameda County"
+  ],
+  "topics": [
+    "Homelessness",
+    "Safe parking",
+    "Public spending",
+    "Workforce development",
+    "Interim housing"
+  ],
+  "profile": "https://oaklandnorth.net/author/qarrudacunha/",
+  "lastVerified": "December 10, 2026",
+  "articles": [
+    {
+      "title": "Oakland City Council promised but never delivered grant for safe parking program in church lot",
+      "date": "2026-12-08",
+      "url": "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/"
+    },
+    {
+      "title": "Oakland readies program to put 20 unhoused residents on path to jobs and homes, but many questions remain",
+      "date": "2026-12-09",
+      "url": "https://oaklandnorth.net/2026/12/09/oakland-readies-program-to-put-20-unhoused-residents-on-path-to-jobs-and-homes-but-many-questions-remain/"
+    }
+  ]
+},
   {
     id: "JRN-MAGGIE-ANGST",
     name: "Maggie Angst",
@@ -387,10 +418,10 @@ const JOURNALISTS = [
 ] as const;
 
 const FILTERS = {
-  geography: ["All", "Bay Area", "California", "San Francisco", "United States West Coast"],
+  geography: ["All", ...Array.from(new Set(JOURNALISTS.flatMap((journalist) => journalist.geographies))).sort()],
   outlet: ["All", ...Array.from(new Set(JOURNALISTS.map((journalist) => journalist.outlet)))],
   topic: ["All", ...Array.from(new Set(JOURNALISTS.flatMap((journalist) => journalist.topics)))],
-  year: ["All", "2026"],
+  year: ["All", ...Array.from(new Set(JOURNALISTS.flatMap((journalist) => journalist.articles.map((article) => article.date.slice(0, 4))))).sort().reverse()],
 } as const;
 
 function JournalistDirectoryPage() {

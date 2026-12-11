@@ -985,8 +985,8 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     id: "NA-2026-09-15-057",
     publishedAt: "2026-09-15",
     updatedAt: "2026-12-10",
-    title: "$1M Grant for Workforce Development and Interim Housing Pilot Project",
-    publisher: "City of Oakland",
+    title: "Oakland workforce-and-housing pilot: launch planned for early 2027, officials tell Oakland North",
+    publisher: "City of Oakland · follow-up reporting by Oakland North",
     geography: "Oakland · Alameda County",
     county: "Alameda",
     topic: "Workforce development · Interim housing · Philanthropic grant · Program design",
@@ -994,7 +994,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
     sourceUrl: "https://oakland.legistar.com/LegislationDetail.aspx?GUID=060F8EFA-D0D5-448E-AD65-9243D1072678&ID=8197219&Options=&Search=",
     intakeSource: "Manual editorial review",
     editorNote:
-      "Update December 10: DOCUMENTED CLAIM (Tier 3, Oakland North, December 9; read) · Oakland North reports that City officials now expect the pilot to start in early 2027, first serving 20 people over about 18 months with job training, certifications, case management and referrals to interim housing. That matches the size and length in the September staff report. Deputy City Administrator Sofia Navarro told the outlet that participants would start with paid citywide trash cleanup and that the City would reach people through groups already working with unhoused residents, such as Operation Dignity, then hold information sessions. The article puts the initial pay at 'approximately $20 per week.' That does not match the September staff report, which describes part-time paid work of about 20 hours per week, so we treat the pay figure as unconfirmed. Several unhoused residents quoted in the article said they distrust City programs after encampment sweeps. As of this review we found no Council action on the final program design, no partner contracts and no enrollment, so the pilot has not started. Earlier review follows. Primary adopted resolution and staff report. Resolution 91319 C.M.S. accepts and appropriates up to $1 million for an approximately 20-person pilot and authorizes acceptance of up to $2 million more. The additional authority is not an award. The estimated $2.50 million budget is not fully financed, and final design, partner awards, enrollment, expenditure, employment, and housing outcomes remain pending.",
+      "Primary adopted resolution and staff report. Resolution 91319 C.M.S. accepts and appropriates up to $1 million for an approximately 20-person pilot and authorizes acceptance of up to $2 million more. The additional authority is not an award. The estimated $2.50 million budget is not fully financed, and final design, partner awards, enrollment, expenditure, employment, and housing outcomes remain pending. Update December 10, 2026: Oakland North’s December 9 report attributes an early-2027 launch plan and referrals to existing interim housing to city officials. This is a planning update, not verified operation or new housing supply. Reporting is linked under Quezia Arruda Cunha in the Journalist Directory; the primary Council record remains linked here. Bay Evidence review note, December 10: the article gives initial pay as 'approximately $20 per week,' which does not match the September staff report's description of part-time paid work of about 20 hours per week, so we treat the pay figure as unconfirmed. As of that review we found no Council action on final program design, no partner contracts and no enrollment.",
   },
   {
     id: "NA-2026-09-15-055",
