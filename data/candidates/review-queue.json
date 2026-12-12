@@ -1,7 +1,47 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-11T13:47:48.246Z",
+  "updatedAt": "2026-12-12T13:47:32.837Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-6bd323db5526a1d7",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMikgFBVV95cUxQLURkd2hrRTBUOUhiTDRTbGQ1TTFGZFhaOWxXSERkSWh1cF95SmhVRWNFYkNicjh2Qmc5ZFhuWW9qVThIb0xfTHBrQ1pXZFJ4cl9oeU12eGU2Y2VrRDRzY3ZibU9kN3lGWnUxU0xqMUR5REpRbUJVdkY0aTFLVkYza0FveDZGUXJzdHByT2JEQUtndw?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "California’s homeless housing is running out of money - CalMatters",
+      "authors": [],
+      "publisher": "CalMatters",
+      "publisherUrl": "https://calmatters.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLURkd2hrRTBUOUhiTDRTbGQ1TTFGZFhaOWxXSERkSWh1cF95SmhVRWNFYkNicjh2Qmc5ZFhuWW9qVThIb0xfTHBrQ1pXZFJ4cl9oeU12eGU2Y2VrRDRzY3ZibU9kN3lGWnUxU0xqMUR5REpRbUJVdkY0aTFLVkYza0FveDZGUXJzdHByT2JEQUtndw?oc=5",
+      "publicationDate": "2026-12-10T13:00:00.000Z",
+      "retrievalDate": "2026-12-12T13:47:32.837Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-65c47ca5da90395d",
       "dedupeKey": "doi:10.3389/fgwh.2026.2071047",
