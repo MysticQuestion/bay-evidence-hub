@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-11T17:00:51Z",
+  "generated_through": "2026-12-12T16:24:14Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1131,6 +1131,48 @@
           "2025 unsheltered measure uses the 2024 count (6,343)"
         ],
         "report_route": "/reports/ca502-system-performance-2022-2025"
+      },
+      {
+        "id": "DATA-CA-HCD-2026-12-11-COMPLIANCE-CATALOG-REFRESH",
+        "title": "HCD housing-element compliance catalog refresh: jurisdiction changes not yet verified",
+        "status": "PARTIALLY_VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-12",
+        "indexed_date": "2026-12-12",
+        "publication_state": "held",
+        "date": "2026-12-11",
+        "geography": [
+          "California",
+          "Bay Area"
+        ],
+        "authority": "California Department of Housing and Community Development",
+        "source_urls": [
+          "https://data.ca.gov/@california-department-of-housing-and-community-development/housing-element-compliance-report",
+          "https://publish.data.ca.gov/dataset/55537b9f-0c54-456d-b76a-90c157718975/resource/2dcd1cd4-1348-4fc5-9c9c-219f82daac00/download/housing_element.csv"
+        ],
+        "source_locator": "Catalog About this dataset / Last Updated and CSV resource metadata.",
+        "prior_state": "No earlier CSV snapshot was compared in this run; prior jurisdiction-level statuses have not been established for a before/after analysis.",
+        "what_changed": "Catalog now displays a December 11, 2026, 20:47 UTC update timestamp. This establishes displayed refresh metadata, not a substantive jurisdiction-level compliance change.",
+        "verification_scope": "Official catalog metadata retrieved. CSV download retrieval failed; no row-level comparison or revised compliance count verified.",
+        "measures": {
+          "unit": "Jurisdiction-level housing-element compliance status (not analyzed)",
+          "period": "Catalog refresh dated 2026-12-11; underlying record dates not checked",
+          "denominator": null,
+          "revision_status": "Refresh metadata only; substantive revisions unverified"
+        },
+        "why_it_matters": "Analysis: a candidate for tracking planning-compliance changes. A refreshed dataset timestamp cannot establish new housing production, funding awards or outcomes.",
+        "unresolved": [
+          "Retrieve CSV and dictionary",
+          "Compare an authenticated earlier snapshot",
+          "Verify any changed jurisdiction against its dated HCD determination",
+          "Separate administrative status from construction and service outcomes"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DIGEST-2026-12"
+          }
+        ]
       }
     ],
     "programs_interventions": [
@@ -1538,16 +1580,16 @@
         "status": "DRAFT_INCOMPLETE",
         "publication_state": "held",
         "publication_date": null,
-        "version": "0.1-mtd-2026-12-11",
+        "version": "0.1-mtd-2026-12-12",
         "public_url": null,
         "download_urls": [],
-        "last_verified": "2026-12-11",
+        "last_verified": "2026-12-12",
         "evidence_tier": 1,
         "source_urls": [],
         "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
-        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added.",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added. December 12: held HCD catalog-refresh intake added; no jurisdiction-level change established.",
         "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
-        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 11). Incomplete coverage; no final digest or downloadable artifact exists.",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 12). Incomplete coverage; no final digest or downloadable artifact exists.",
         "quality_gate": {
           "narrative": "NOT_STARTED",
           "bibliography": "NOT_STARTED",
@@ -1633,6 +1675,13 @@
             "status": "NOT_STARTED",
             "record_ids": [],
             "note": ""
+          },
+          "data_releases_metrics": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "DATA-CA-HCD-2026-12-11-COMPLIANCE-CATALOG-REFRESH"
+            ],
+            "note": "Catalog refresh is not a verified change in any jurisdiction's compliance status. CSV comparison remains pending."
           }
         },
         "relationships": []
@@ -2460,6 +2509,67 @@
           "item": "Unchanged areas",
           "label": "NO ACTION",
           "decision": "November digest remains incomplete. No new journalist/media/logo/chart/export, historical deletion or correction. December package is intake, not a complete digest.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-12",
+      "ledger": "newsroom run 2026-12-12",
+      "dispositions": [
+        {
+          "item": "HCD compliance dataset",
+          "label": "METADATA VERIFIED / SUBSTANTIVE DELTA HELD",
+          "decision": "Record official catalog refresh as held intake, not a new policy action or changed compliance count. CSV retrieval failed; earlier snapshot not compared.",
+          "source_urls": [
+            "https://data.ca.gov/@california-department-of-housing-and-community-development/housing-element-compliance-report",
+            "https://publish.data.ca.gov/dataset/55537b9f-0c54-456d-b76a-90c157718975/resource/2dcd1cd4-1348-4fc5-9c9c-219f82daac00/download/housing_element.csv"
+          ]
+        },
+        {
+          "item": "Berkeley Homeless Union appeals",
+          "label": "OLD SCHEDULING ORDER / NO DUPLICATE",
+          "decision": "Search surfaced an October 7 order vacating a December 11 argument; docket states it was last retrieved November 17. No new December ruling or current docket completeness established. Retain existing coverage; do not infer a merits outcome.",
+          "source_urls": [
+            "https://dockets.justia.com/docket/circuit-courts/ca9/26-6177"
+          ]
+        },
+        {
+          "item": "Oakland CHS and federal CoC continuity",
+          "label": "NO NEW ACTION VERIFIED",
+          "decision": "Oakland CHS primary docket retrieval failed; secondary committee coverage does not prove adoption. No post-December 7 appellate disposition verified. The December 4 district deadline is not treated as current without the later administrative stay. No filing, award, payment or noncompliance inferred from deadlines.",
+          "source_urls": [
+            "https://oakland.legistar.com/LegislationDetail.aspx?GUID=69FF6CF9-1F56-4CB3-9E16-0498B4873E0A&ID=8308094&Options=&Search=",
+            "https://ecf.rid.uscourts.gov/cgi-bin/show_public_doc?2026cv0439-70="
+          ]
+        },
+        {
+          "item": "Already indexed reporting and research",
+          "label": "NO DUPLICATE",
+          "decision": "Oakland workforce follow-up and Terner PSH report are already indexed. Fresh search timestamps do not establish new events or a new study.",
+          "source_urls": []
+        },
+        {
+          "item": "Oaklandside status watch",
+          "label": "NO ALERT",
+          "decision": "Official page retrieval unavailable; no clear reopening established. No contact or pitch.",
+          "source_urls": [
+            "https://oaklandside.org/2020/08/21/want-to-write-or-report-for-the-oaklandside-as-a-freelancer/"
+          ]
+        },
+        {
+          "item": "Site delivery",
+          "label": "VERCEL READY / CANONICAL MISMATCH",
+          "decision": "Opening Vercel production READY at 046227f3ad647f50edf6c44c8331ef7797076918. Browser shows December reporting and shelter flyer on Vercel, while bayevidence.com still shows the October-focused homepage. Both expose dark-mode controls. No Lovable text observed in inspected accessibility trees; this is not a full source, metadata, mobile or contrast audit. Lovable workspace lookup returned internal error. No DNS/auth/payment changes.",
+          "source_urls": [
+            "https://bayevidence.com/",
+            "https://bay-evidence-9fg6guh3g-mysticquestions-projects.vercel.app/"
+          ]
+        },
+        {
+          "item": "Publication boundaries",
+          "label": "INTAKE ONLY / NO NEW ARTICLE",
+          "decision": "Bounded review, not exhaustive coverage. November digest remains held and December incomplete. No new journalist, media, logo, visual, chart, PDF/Canva export, historical deletion or substantive correction.",
           "source_urls": []
         }
       ]
