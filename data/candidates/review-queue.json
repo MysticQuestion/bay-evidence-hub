@@ -1,7 +1,142 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-12T13:47:32.837Z",
+  "updatedAt": "2026-12-13T13:47:21.835Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-6e31de0d08a859af",
+      "dedupeKey": "doi:10.1080/10530789.2026.2763170",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Volunteer experiences in a remote phone buddy program for people experiencing homelessness",
+      "authors": [
+        "Benjamin F. Henwood",
+        "Julia Ip",
+        "Kevin F. Adler",
+        "Sheena N. McKinlay"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2763170",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2763170",
+      "publicationDate": "2026-12-12",
+      "retrievalDate": "2026-12-13T13:47:21.835Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-1a65913638dfbef1",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMikAFBVV95cUxPNkM0RFBJQWFYeUZrUnBwT0hHUUt4TE1ZamNTOTFsTGR3Skx3SllwRUQtTkV3d2VuUjZpeGg5WkZkc2duWjkzU0lacWM1N2xueldKTTVqWVpoLTFvX2hrZVhHM1ZfR0Y1cTV1RUtWTjhXOGhDS2w0R1F1blFhMHZHdWFibldLci1aa2dTSllHbzg?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "California’s homeless housing is running out of money - Piedmont Exedra",
+      "authors": [],
+      "publisher": "Piedmont Exedra",
+      "publisherUrl": "https://piedmontexedra.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNkM0RFBJQWFYeUZrUnBwT0hHUUt4TE1ZamNTOTFsTGR3Skx3SllwRUQtTkV3d2VuUjZpeGg5WkZkc2duWjkzU0lacWM1N2xueldKTTVqWVpoLTFvX2hrZVhHM1ZfR0Y1cTV1RUtWTjhXOGhDS2w0R1F1blFhMHZHdWFibldLci1aa2dTSllHbzg?oc=5",
+      "publicationDate": "2026-12-11T20:06:30.000Z",
+      "retrievalDate": "2026-12-13T13:47:21.835Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-09ac2dbf40ed8623",
+      "dedupeKey": "doi:10.1177/21676968261516499",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "An Analysis of Secondary Outcomes of Rapid Re-Housing and Supportive Services for Youth Experiencing Homelessness: Psychosocial Outcomes and Moderators of Intervention Response",
+      "authors": [
+        "Natasha Slesnick",
+        "Xin Feng",
+        "Laura J. Chavez",
+        "Caleb L. Cuthbertson",
+        "Jodi Ford",
+        "Andrew Ghastine",
+        "Yihui Gong",
+        "Eugene Holowacz",
+        "Rohita Ikkurthi",
+        "Soren Jaderlund",
+        "Langston Myers",
+        "Athen Lau",
+        "Allen B. Mallory",
+        "Alexis Pizzulo",
+        "Tansel Yilmazer",
+        "Jing Zhang",
+        "Kelly Kelleher"
+      ],
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/21676968261516499",
+      "canonicalUrl": "https://doi.org/10.1177/21676968261516499",
+      "publicationDate": "2026-12-12",
+      "retrievalDate": "2026-12-13T13:47:21.835Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-6bd323db5526a1d7",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMikgFBVV95cUxQLURkd2hrRTBUOUhiTDRTbGQ1TTFGZFhaOWxXSERkSWh1cF95SmhVRWNFYkNicjh2Qmc5ZFhuWW9qVThIb0xfTHBrQ1pXZFJ4cl9oeU12eGU2Y2VrRDRzY3ZibU9kN3lGWnUxU0xqMUR5REpRbUJVdkY0aTFLVkYza0FveDZGUXJzdHByT2JEQUtndw?oc=5",
