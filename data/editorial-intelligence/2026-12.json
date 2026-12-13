@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-12T16:24:14Z",
+  "generated_through": "2026-12-13T16:27:22Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1213,6 +1213,40 @@
             "target": "JRN-QUEZIA-ARRUDA-CUNHA"
           }
         ]
+      },
+      {
+        "id": "PROG-OAK-SEN-LAKE-2026-12-13-LISTING-REVIEW",
+        "title": "Sen Lake application listing: selection-method ambiguity held for clarification",
+        "status": "DOCUMENTED_CLAIM",
+        "evidence_tier": 2,
+        "last_verified": "2026-12-13",
+        "indexed_date": "2026-12-13",
+        "publication_state": "held",
+        "geography": [
+          "Oakland",
+          "Alameda County"
+        ],
+        "source_urls": [
+          "https://ebaldc.org/property/sen-lake-e12/",
+          "https://housingbayarea.mtc.ca.gov/listing/d63ec539-cfb4-455c-be60-818d19fc5368/sen_lake_121_east_12_th_street_oakland_ca"
+        ],
+        "source_locator": "EBALDC Availability / How to Apply; Doorway Availability / What to expect / Listing updated.",
+        "prior_state": "No Sen Lake record found in December intake or news archive; no earlier listing snapshot compared.",
+        "what_changed": "Newly indexed source review, not a newly opened application period. Doorway displays an October 19, 2026 listing update date.",
+        "implementation_status": "Application information displayed; live vacancies, selection practice and placements not independently confirmed.",
+        "verification_scope": "Both sources display a December 31, 2026, 5 p.m. application deadline. First-come language conflicts with lottery-order instructions; operator also distinguishes waitlist applications from vacant-unit applications. No numerical vacancy headline or public service alert published.",
+        "why_it_matters": "Analysis: applicants need a reliable selection process and current availability; source inconsistencies should be resolved before promoting this as a new housing opportunity.",
+        "unresolved": [
+          "Clarify first-come versus lottery procedure",
+          "Confirm vacancies and deadline currency",
+          "Keep general applications separate from coordinated-entry supportive-housing referrals"
+        ],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "DIGEST-2026-12"
+          }
+        ]
       }
     ],
     "claims_verification": [],
@@ -1580,16 +1614,16 @@
         "status": "DRAFT_INCOMPLETE",
         "publication_state": "held",
         "publication_date": null,
-        "version": "0.1-mtd-2026-12-12",
+        "version": "0.1-mtd-2026-12-13",
         "public_url": null,
         "download_urls": [],
-        "last_verified": "2026-12-12",
+        "last_verified": "2026-12-13",
         "evidence_tier": 1,
         "source_urls": [],
         "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
-        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added. December 12: held HCD catalog-refresh intake added; no jurisdiction-level change established.",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added. December 12: held HCD catalog-refresh intake added; no jurisdiction-level change established. December 13: held Sen Lake listing review added; no new opening asserted.",
         "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
-        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 12). Incomplete coverage; no final digest or downloadable artifact exists.",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 13). Coverage incomplete; no final digest or downloadable artifact exists.",
         "quality_gate": {
           "narrative": "NOT_STARTED",
           "bibliography": "NOT_STARTED",
@@ -1604,7 +1638,8 @@
             "record_ids": [
               "DEV-OAK-2026-12-01-GO-BOND-INTRODUCTION",
               "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING",
-              "PROG-OAK-2026-12-09-WORKFORCE-PILOT-FOLLOWUP"
+              "PROG-OAK-2026-12-09-WORKFORCE-PILOT-FOLLOWUP",
+              "PROG-OAK-SEN-LAKE-2026-12-13-LISTING-REVIEW"
             ],
             "note": "Intake links do not imply complete coverage."
           },
@@ -2570,6 +2605,61 @@
           "item": "Publication boundaries",
           "label": "INTAKE ONLY / NO NEW ARTICLE",
           "decision": "Bounded review, not exhaustive coverage. November digest remains held and December incomplete. No new journalist, media, logo, visual, chart, PDF/Canva export, historical deletion or substantive correction.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-13",
+      "ledger": "newsroom run 2026-12-13",
+      "dispositions": [
+        {
+          "item": "Sen Lake",
+          "label": "DOCUMENTED CLAIM / HOLD",
+          "decision": "Retain selection-method ambiguity and October listing date. Not a newly announced housing opportunity; no vacancy count promoted.",
+          "source_urls": [
+            "https://ebaldc.org/property/sen-lake-e12/",
+            "https://housingbayarea.mtc.ca.gov/listing/d63ec539-cfb4-455c-be60-818d19fc5368/sen_lake_121_east_12_th_street_oakland_ca"
+          ]
+        },
+        {
+          "item": "Alameda Housing Authority December 16 packet",
+          "label": "SEARCH LEAD / HOLD",
+          "decision": "Search excerpt suggests a Shelter Plus Care local-fund advance pending county reimbursement. Full PDF retrieval failed; do not publish the amount, spending conclusion or repayment expectation as verified.",
+          "source_urls": [
+            "https://www.alamedahsg.org/wp-content/uploads/2026/12/12.-Board-of-Commissioners-December-16-2026-Agenda-Packet.pdf"
+          ]
+        },
+        {
+          "item": "Federal CoC and other reporting",
+          "label": "NO NEW ACTION VERIFIED",
+          "decision": "Fresh search returned older HUD pages and already-indexed Oakland workforce reporting. No later CoC appellate disposition verified; no duplicate headline. Mixed-status-family housing-rule litigation is a follow-up lead only; no new ruling established.",
+          "source_urls": [
+            "https://www.hud.gov/hud-partners/coc-program-competition",
+            "https://www.reuters.com/legal/government/us-judge-weighs-blocking-trump-rule-ending-housing-assistance-mixed-immigration-2026-12-07/"
+          ]
+        },
+        {
+          "item": "Oaklandside status watch",
+          "label": "NO ALERT",
+          "decision": "Retrieved official page retains pitch-pause notice; no clear reopening. No contact or pitch.",
+          "source_urls": [
+            "https://oaklandside.org/2020/08/21/want-to-write-or-report-for-the-oaklandside-as-a-freelancer/"
+          ]
+        },
+        {
+          "item": "Site maintenance",
+          "label": "PARTIAL CHECK / NO CODE CHANGE",
+          "decision": "Opening Vercel production fceb2b5032d3c7995d9892939427605bef3a4e7e READY. Live homepage shows December reporting, shelter flyer, dark-mode control and directory footer links; no Lovable text in inspected accessibility tree. Canonical web retrieval still returns older homepage. Full mobile, contrast, metadata and runtime audit not completed. Lovable workspace lookup internal error. No DNS/auth/payment changes.",
+          "source_urls": [
+            "https://bayevidence.com/",
+            "https://bay-evidence-3vchjho4d-mysticquestions-projects.vercel.app/"
+          ]
+        },
+        {
+          "item": "Unchanged areas",
+          "label": "NO ACTION",
+          "decision": "November digest held; December intake incomplete. No new public article, correction, journalist, photo, logo, visual, chart or export. Canva/document production not warranted for held evidence; no substantive reporting removed.",
           "source_urls": []
         }
       ]
