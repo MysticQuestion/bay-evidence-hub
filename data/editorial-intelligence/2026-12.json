@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-13T16:27:22Z",
+  "generated_through": "2026-12-14T16:29:40Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -933,6 +933,54 @@
             "note": "Archive cross-reference: NA-2026-09-18-062 removed from news_archive_ids because it was folded into NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING (editor decision, Dec. 8); /news#NA-2026-09-18-062 resolves to the surviving entry. This record itself is unchanged."
           }
         ]
+      },
+      {
+        "id": "LIT-US-DMASS-2026-12-11-ELIGIBLE-STATUS-POSTPONED",
+        "title": "Court postpones HUD eligible-status rule pending summary judgment",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-14",
+        "source_urls": [
+          "https://storage.courtlistener.com/recap/gov.uscourts.mad.309447/gov.uscourts.mad.309447.80.0.pdf",
+          "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23003.pdf"
+        ],
+        "source_locator": "D. Mass. 1:26-cv-15176-BEM, Document 80, filed Dec. 11, 2026: pp. 1–2 (posture), p. 8 (5 U.S.C. 705), p. 27 (operative conclusion). Court-issued PDF accessed through CourtListener/RECAP. Federal Register p. 72978.",
+        "date": "2026-12-11",
+        "indexed_date": "2026-12-14",
+        "court": "U.S. District Court, District of Massachusetts",
+        "case_number": "1:26-cv-15176-BEM",
+        "geography": [
+          "United States",
+          "California",
+          "Bay Area"
+        ],
+        "prior_state": "November 12 final rule scheduled implementation for December 14, 2026.",
+        "what_changed": "December 11 order postpones the effective date pending the district court's summary judgment decision.",
+        "legal_status": "PRELIMINARY_POSTPONEMENT_PENDING_SUMMARY_JUDGMENT",
+        "legal_mechanism": "5 U.S.C. 705",
+        "implementation_status": "Scheduled start postponed; not repeal or final merits adjudication.",
+        "verification_scope": "Order and original rule inspected. Later docket could not be retrieved; targeted search did not establish a subsequent disposition. Do not infer that no appeal exists.",
+        "why_it_matters": "Analysis: Bay Area households and housing agencies need the court-ordered status, not an unrevised implementation date.",
+        "unresolved": [
+          "Subsequent court orders or appellate relief",
+          "HUD implementation notice reconciliation",
+          "Local agency actions and household outcomes"
+        ],
+        "news_archive_id": "NA-2026-12-11-HUD-ELIGIBLE-STATUS-POSTPONED",
+        "relationships": [
+          {
+            "type": "litigates",
+            "target": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DMASS-2026-15223-HUD-LOCAL-GOVERNMENTS"
+          }
+        ]
       }
     ],
     "research_literature": [
@@ -1249,7 +1297,33 @@
         ]
       }
     ],
-    "claims_verification": [],
+    "claims_verification": [
+      {
+        "id": "CLM-US-HUD-2026-12-14-IMPLEMENTATION-PAGE-OUTDATED",
+        "status": "OUTDATED",
+        "evidence_tier": 2,
+        "last_verified": "2026-12-14",
+        "source_urls": [
+          "https://www.hud.gov/hud-partners/verification-of-eligible-status",
+          "https://storage.courtlistener.com/recap/gov.uscourts.mad.309447/gov.uscourts.mad.309447.80.0.pdf"
+        ],
+        "claim": "HUD's retrieved implementation page still lists December 14 as the effective date without the postponement.",
+        "claim_type": "Agency webpage versus subsequent court order",
+        "evidence_for": [
+          "HUD page retrieved December 14; court order pp. 2 and 27."
+        ],
+        "evidence_against_or_limits": [
+          "The page is not sufficient evidence of current enforceability. This finding concerns the retrieved version, not agency intent."
+        ],
+        "why_it_matters": "Analysis: readers should not mistake an unrevised webpage for the current legal timetable.",
+        "relationships": [
+          {
+            "type": "contradicts",
+            "target": "LIT-US-DMASS-2026-12-11-ELIGIBLE-STATUS-POSTPONED"
+          }
+        ]
+      }
+    ],
     "organizations_agencies": [],
     "journalists_contributors": [
       {
@@ -1614,16 +1688,16 @@
         "status": "DRAFT_INCOMPLETE",
         "publication_state": "held",
         "publication_date": null,
-        "version": "0.1-mtd-2026-12-13",
+        "version": "0.1-mtd-2026-12-14",
         "public_url": null,
         "download_urls": [],
-        "last_verified": "2026-12-13",
+        "last_verified": "2026-12-14",
         "evidence_tier": 1,
         "source_urls": [],
         "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
-        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added. December 12: held HCD catalog-refresh intake added; no jurisdiction-level change established. December 13: held Sen Lake listing review added; no new opening asserted.",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added. December 12: held HCD catalog-refresh intake added; no jurisdiction-level change established. December 13: held Sen Lake listing review added; no new opening asserted. December 14: December 11 HUD eligible-status order, webpage discrepancy and supersession added.",
         "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
-        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 13). Coverage incomplete; no final digest or downloadable artifact exists.",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 14). Coverage incomplete; no final digest or downloadable artifact exists.",
         "quality_gate": {
           "narrative": "NOT_STARTED",
           "bibliography": "NOT_STARTED",
@@ -1668,7 +1742,8 @@
               "LIT-US-CA1-2026-2354-2355-COC-STAY-MOTION",
               "LIT-US-CAND-2026-15056-GILROY-TRO",
               "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL",
-              "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
+              "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY",
+              "LIT-US-DMASS-2026-12-11-ELIGIBLE-STATUS-POSTPONED"
             ],
             "note": "CoC deadline chronology: Dec. 4 order, Dec. 7 First Circuit administrative stay."
           },
@@ -1692,14 +1767,15 @@
             "record_ids": [
               "COR-2026-12-05-OAK-EMERGENCY-INTAKE-TITLE",
               "SUP-2026-12-04-COC-DISTRICT-DEADLINES",
-              "SUP-2026-12-07-COC-TIER1-DEADLINE-ADMIN-STAYED"
+              "SUP-2026-12-07-COC-TIER1-DEADLINE-ADMIN-STAYED",
+              "SUP-US-HUD-2026-12-11-ELIGIBLE-STATUS-EFFECTIVE-DATE"
             ],
             "note": "Intake only."
           },
           "what_to_watch": {
             "status": "INTAKE_ONLY",
             "record_ids": [],
-            "note": "First Circuit stay ruling (briefing closes Dec. 15); HUD Tier 1 awards (court date Dec. 23 under administrative stay); Tier 2 terms Jan. 5, 2027; Alameda BOS Dec. 8 outcomes (items 9, 13, 19, 61); Oakland Life Enrichment Dec. 8 (27-0214). Catalyst loan execution/disbursement; PSH report denominator and study-period appraisal."
+            "note": "First Circuit stay ruling (briefing closes Dec. 15); HUD Tier 1 awards (court date Dec. 23 under administrative stay); Tier 2 terms Jan. 5, 2027; Alameda BOS Dec. 8 outcomes (items 9, 13, 19, 61); Oakland Life Enrichment Dec. 8 (27-0214). Catalyst loan execution/disbursement; PSH report denominator and study-period appraisal. HUD eligible-status case: summary judgment and any intervening stay or appellate order."
           },
           "bibliography": {
             "status": "NOT_STARTED",
@@ -1717,6 +1793,13 @@
               "DATA-CA-HCD-2026-12-11-COMPLIANCE-CATALOG-REFRESH"
             ],
             "note": "Catalog refresh is not a verified change in any jurisdiction's compliance status. CSV comparison remains pending."
+          },
+          "contradictions_uncertainties": {
+            "status": "INTAKE_ONLY",
+            "record_ids": [
+              "CLM-US-HUD-2026-12-14-IMPLEMENTATION-PAGE-OUTDATED"
+            ],
+            "note": "Retrieved HUD webpage not reconciled with the court order."
           }
         },
         "relationships": []
@@ -1788,6 +1871,32 @@
           {
             "type": "follows_from",
             "target": "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY"
+          }
+        ]
+      },
+      {
+        "id": "SUP-US-HUD-2026-12-11-ELIGIBLE-STATUS-EFFECTIVE-DATE",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-14",
+        "source_urls": [
+          "https://storage.courtlistener.com/recap/gov.uscourts.mad.309447/gov.uscourts.mad.309447.80.0.pdf",
+          "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23003.pdf"
+        ],
+        "date": "2026-12-11",
+        "indexed_date": "2026-12-14",
+        "type": "SUPERSESSION",
+        "prior_state": "As-published December 14 effective date.",
+        "what_changed": "See linked court-order record. Original publication date and historical effective-date field preserved; implementation status updated.",
+        "why_it_matters": "Analysis: preserves the difference between rule publication and enforceability.",
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS"
+          },
+          {
+            "type": "follows_from",
+            "target": "LIT-US-DMASS-2026-12-11-ELIGIBLE-STATUS-POSTPONED"
           }
         ]
       }
@@ -2660,6 +2769,57 @@
           "item": "Unchanged areas",
           "label": "NO ACTION",
           "decision": "November digest held; December intake incomplete. No new public article, correction, journalist, photo, logo, visual, chart or export. Canva/document production not warranted for held evidence; no substantive reporting removed.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-14",
+      "ledger": "newsroom run 2026-12-14",
+      "dispositions": [
+        {
+          "item": "HUD eligible-status rule",
+          "label": "VERIFIED ORDER / PUBLICATION",
+          "decision": "Promote yesterday's lead after primary-order inspection. Event Dec. 11, indexed Dec. 14. Keep preliminary relief separate from final merits and from the states/local-government cases.",
+          "source_urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.mad.309447/gov.uscourts.mad.309447.80.0.pdf",
+            "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23003.pdf",
+            "https://www.hud.gov/hud-partners/verification-of-eligible-status"
+          ]
+        },
+        {
+          "item": "Regional intake",
+          "label": "NO NEW ACTION VERIFIED",
+          "decision": "Oakland workforce reporting and Alameda PIT release already indexed. Alameda funding lead lacks a newly verified decision; no duplicate or unsupported funding update.",
+          "source_urls": []
+        },
+        {
+          "item": "Federal CoC follow-up",
+          "label": "PENDING",
+          "decision": "No later appellate disposition verified during this run. Existing Dec. 7 administrative-stay record retained without advancing its verification date.",
+          "source_urls": []
+        },
+        {
+          "item": "Oaklandside status watch",
+          "label": "NO ALERT",
+          "decision": "Official page retrieval unavailable; no explicit reopening established. No pitch or contact.",
+          "source_urls": [
+            "https://oaklandside.org/2020/08/21/want-to-write-or-report-for-the-oaklandside-as-a-freelancer/"
+          ]
+        },
+        {
+          "item": "Site maintenance",
+          "label": "PARTIAL CHECK / DELIVERY MISMATCH",
+          "decision": "Canonical homepage browser still shows October updates. Theme control toggled both ways; no visible Lovable text or matching meta content, missing image alt attributes, or horizontal overflow at 1363px. This is not a mobile/contrast audit. Opening Vercel production ea0237fb89b642f8cc500078dbed42430935b84d READY. Lovable lookup internal error; continuing GitHub/Vercel. No DNS/auth/payment changes.",
+          "source_urls": [
+            "https://bayevidence.com/",
+            "https://bay-evidence-966uy1ufi-mysticquestions-projects.vercel.app/"
+          ]
+        },
+        {
+          "item": "Other areas",
+          "label": "NO ACTION",
+          "decision": "November digest remains held; December incomplete. No journalist, photograph, logo, chart, PDF or layout change. No reporting removed. Deployment results recorded in this run's pull request and output.",
           "source_urls": []
         }
       ]
