@@ -34,6 +34,20 @@ export type NewsArchiveItem = {
  */
 export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
+    "id": "NA-2026-12-11-HUD-ELIGIBLE-STATUS-POSTPONED",
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-14",
+    "title": "Court postpones HUD mixed-status household rule before its scheduled December 14 start",
+    "publisher": "U.S. District Court, District of Massachusetts",
+    "geography": "United States · California",
+    "county": "Regional",
+    "topic": "Housing assistance · Immigration status · Federal litigation",
+    "articleType": "documentary",
+    "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.mad.309447/gov.uscourts.mad.309447.80.0.pdf",
+    "intakeSource": "Manual editorial review",
+    "editorNote": "VERIFIED · Tier 1 court order · Indexed December 14, 2026. In case 1:26-cv-15176-BEM, Document 80, Judge Brian E. Murphy postponed the rule's effective date pending summary judgment. This is preliminary relief, not repeal or a final merits ruling. The November 12 rule had scheduled a December 14 start. No later disposition was established in this review; subsequent orders may change the status. Why it matters (analysis): Bay Area tenants and housing agencies should distinguish the court-ordered pause from the original timetable. No local household count or housing outcome is established."
+  },
+  {
     id: "NA-2026-12-10-SF-CATALYST-OPENAI",
     publishedAt: "2026-12-10",
     title: "OpenAI announces up to $100 million in loans for San Francisco housing fund",
