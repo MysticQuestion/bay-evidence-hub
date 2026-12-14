@@ -1,7 +1,135 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-13T13:47:21.835Z",
+  "updatedAt": "2026-12-14T13:47:36.478Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-904046b19d0e91d7",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0ZxUUZvdkNDem1mZFRQSlBxeG1RdFBrYTFlUFJ2czZ0WVRYTEtVRHFtanFOQ0hsODduNDB6RTBsYWpveWNNcmlqU2RtY2hOYWdpOW9UR1lDMml5ZWlSRXpDUzh1bi0xWDdoUHgwTHFpY2xFdHlyUlpTcnlOaWR2NFBrcXRtaUhOOVI3RXdrSXZuTVpmLXozN1hydlpxVG0zZWFN?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "California’s homeless housing is running out of money - Sacramento News & Review",
+      "authors": [],
+      "publisher": "Sacramento News & Review",
+      "publisherUrl": "https://sacramento.newsreview.com",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0ZxUUZvdkNDem1mZFRQSlBxeG1RdFBrYTFlUFJ2czZ0WVRYTEtVRHFtanFOQ0hsODduNDB6RTBsYWpveWNNcmlqU2RtY2hOYWdpOW9UR1lDMml5ZWlSRXpDUzh1bi0xWDdoUHgwTHFpY2xFdHlyUlpTcnlOaWR2NFBrcXRtaUhOOVI3RXdrSXZuTVpmLXozN1hydlpxVG0zZWFN?oc=5",
+      "publicationDate": "2026-12-13T14:33:22.000Z",
+      "retrievalDate": "2026-12-14T13:47:36.478Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-689bfcc28eaded14",
+      "dedupeKey": "doi:10.1093/aje/kwag320",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "California homelessness coordinated entry housing voucher outcomes",
+      "title": "Lessons learned from implementing respondent driven sampling to recruit people experiencing homelessness in California: The California Statewide Study of People Experiencing Homelessness",
+      "authors": [
+        "Paul Wesson",
+        "Ryan D Assaf",
+        "Angelica DeGaetano",
+        "Meghan D Morris",
+        "Eve Perry",
+        "Kara Young Ponder",
+        "Margot Kushel"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "doi": "10.1093/aje/kwag320",
+      "canonicalUrl": "https://doi.org/10.1093/aje/kwag320",
+      "publicationDate": "2026-12-14",
+      "retrievalDate": "2026-12-14T13:47:36.478Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-73a0afc9b82e7bc4",
+      "dedupeKey": "doi:10.3390/su182412769",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area affordable housing displacement eviction",
+      "title": "Financial and Developmental Innovations in Sustainable Affordable Housing: A Narrative Literature Review of Green Building and Housing Equity",
+      "authors": [
+        "Darrell Norman Burrell",
+        "Desiree N. Green",
+        "Dereje Befekadu Tessema",
+        "Kimberly D. Wright",
+        "Theresia Wansi",
+        "Daphnee Labidou-West",
+        "Natasha Harris",
+        "Matthew Weaver",
+        "Emad Rahim"
+      ],
+      "publisher": "MDPI AG",
+      "doi": "10.3390/su182412769",
+      "canonicalUrl": "https://doi.org/10.3390/su182412769",
+      "publicationDate": "2026-12-14",
+      "retrievalDate": "2026-12-14T13:47:36.478Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-6e31de0d08a859af",
       "dedupeKey": "doi:10.1080/10530789.2026.2763170",
