@@ -388,7 +388,7 @@ export const DECEMBER_2026_REPORTS: EvidenceReport[] = [
     series: "Follow the Money Brief",
     publishedDate: "2026-12-08",
     displayDate: "December 2026",
-    reviewedDate: "December 11, 2026",
+    reviewedDate: "December 14, 2026",
     status: "VERIFIED award amounts · program results are DOCUMENTED CLAIMS",
     title: "Seven rounds of state homelessness money: what Alameda County and Oakland received",
     subtitle:
@@ -458,7 +458,7 @@ export const DECEMBER_2026_REPORTS: EvidenceReport[] = [
     limits: [
       "Allocated or accepted is not spent. Neither document gives cumulative expenditure by round.",
       "Exit rates use each program's own denominators and periods.",
-      "Round 7 amounts are preliminary and depend on state conditions. Updated Dec. 11: HCD's December 7 funding-notice amendment cut the statewide Round 7 pool by about 1.1% ($829.35 million to $820.135 million) after the 2026 Budget Act trimmed the appropriation to $890 million. Revised local allocations have not been published; the Round 7 figures above predate the amendment.",
+      "Round 7 amounts are preliminary and depend on state conditions. Updated Dec. 11: HCD's December 7 funding-notice amendment cut the statewide Round 7 pool by about 1.1% ($829.35 million to $820.135 million) after the 2026 Budget Act trimmed the appropriation to $890 million. Revised local allocations have not been published; the Round 7 figures above predate the amendment. Updated Dec. 14: HCD's HHAP page now links a 'Final HHAP 7 Allocations' table whose amounts add up to the amended $820.135 million. It lists Oakland at $24,009,957.55, Alameda County at $11,631,500.47 and the Oakland, Berkeley/Alameda County Continuum of Care at $12,555,086.24, each about 1.1% to 1.2% below the preliminary figures above. These are allocations, not awards.",
     ],
     openQuestions: [
       "How much of each round has Oakland and the County spent?",
