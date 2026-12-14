@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-11",
-  "generated_through": "2026-12-08T07:20:00-08:00",
+  "generated_through": "2026-12-14T16:29:40Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -761,12 +761,13 @@
         "id": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS",
         "name": "HUD Verification of Eligible Status final rule",
         "status": "VERIFIED",
-        "verification_scope": "Publication and as-published effective date only; not a conclusion about later court orders or enforceability.",
-        "last_verified": "2026-11-23",
+        "verification_scope": "Original publication verified; subsequent legal status is documented in the linked December 11 court-order record. scheduled_effective_date is historical, not an operative deadline.",
+        "last_verified": "2026-12-14",
         "evidence_tier": 1,
         "source_urls": [
           "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23003.pdf",
-          "https://www.hud.gov/hud-partners/verification-of-eligible-status"
+          "https://www.hud.gov/hud-partners/verification-of-eligible-status",
+          "https://storage.courtlistener.com/recap/gov.uscourts.mad.309447/gov.uscourts.mad.309447.80.0.pdf"
         ],
         "authority": "HUD; Section 214; 24 CFR part 5; FR Doc. 2026-23003, 91 FR 72978",
         "geography": [
@@ -778,7 +779,7 @@
         "scheduled_effective_date": "2026-12-14",
         "prior_state": "Existing regulations allowed continuing prorated assistance for mixed-status households.",
         "what_changed": "The published rule requires eligible-status verification for all household members in covered programs and makes proration temporary pending verification.",
-        "implementation_status": "FINAL_RULE_PUBLISHED_FUTURE_EFFECTIVE_DATE_LITIGATION_REVIEW_PENDING",
+        "implementation_status": "EFFECTIVE_DATE_POSTPONED_PENDING_SUMMARY_JUDGMENT",
         "why_it_matters": "Analysis: eligibility and verification changes may affect California tenants and housing agencies. Local exposure and outcomes require separate evidence.",
         "unresolved": [
           "Review reported legal challenges and subsequent orders",
@@ -788,6 +789,17 @@
           {
             "type": "corroborates",
             "target": "CLM-US-HUD-2026-11-12-FINAL-RULE-PUBLICATION"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DMASS-2026-12-11-ELIGIBLE-STATUS-POSTPONED"
+          }
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-14",
+            "event_date": "2026-12-11",
+            "note": "Post-publication status update; see LIT-US-DMASS-2026-12-11-ELIGIBLE-STATUS-POSTPONED. No final merits decision asserted."
           }
         ]
       }
@@ -1082,6 +1094,16 @@
           {
             "type": "litigates",
             "target": "POL-US-HUD-2026-23003-ELIGIBLE-STATUS"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DMASS-2026-12-11-ELIGIBLE-STATUS-POSTPONED"
+          }
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-14",
+            "note": "Related order in the distinct tenant/organization case 1:26-cv-15176-BEM indexed as LIT-US-DMASS-2026-12-11-ELIGIBLE-STATUS-POSTPONED. This does not establish a new disposition in this record's own docket."
           }
         ]
       },
@@ -1125,6 +1147,16 @@
           {
             "type": "associated_with",
             "target": "LIT-US-DMASS-2026-15218-HUD-ELIGIBLE-STATUS"
+          },
+          {
+            "type": "associated_with",
+            "target": "LIT-US-DMASS-2026-12-11-ELIGIBLE-STATUS-POSTPONED"
+          }
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-14",
+            "note": "Related order in the distinct tenant/organization case 1:26-cv-15176-BEM indexed as LIT-US-DMASS-2026-12-11-ELIGIBLE-STATUS-POSTPONED. This does not establish a new disposition in this record's own docket."
           }
         ]
       },
