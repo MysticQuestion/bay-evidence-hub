@@ -1,7 +1,87 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-14T13:47:36.478Z",
+  "updatedAt": "2026-12-15T13:47:27.669Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-0f90abcb7a04b16f",
+      "dedupeKey": "url:https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnhyMjRwUzhKMXlRUnMxUC02SEJDYm14Y2tYeVFkcHJGY0tTZXZvQXI3WldaVng3cDlwc3hYdXdsdzY4cjU5UW5Cbjh6ZE1Hd2syMlloQkVySm1MM2hLbVA2UEFFTFM1dmJPNXJVVHRzZVI1N2dhWjlMWWtrZ2sweUtkc1hJWVZCNktmd2Vpa2c?oc=5",
+      "sourceClass": "JOURNALISM_DISCOVERY",
+      "evidenceTier": "C",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "NEWS_SEARCH_FEED",
+      "discoveryQuery": "Bay Area permanent supportive housing voucher behavioral health",
+      "title": "California’s Homeless Housing Is Running Out of Money - KQED",
+      "authors": [],
+      "publisher": "KQED",
+      "publisherUrl": "https://www.kqed.org",
+      "canonicalUrl": null,
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnhyMjRwUzhKMXlRUnMxUC02SEJDYm14Y2tYeVFkcHJGY0tTZXZvQXI3WldaVng3cDlwc3hYdXdsdzY4cjU5UW5Cbjh6ZE1Hd2syMlloQkVySm1MM2hLbVA2UEFFTFM1dmJPNXJVVHRzZVI1N2dhWjlMWWtrZ2sweUtkc1hJWVZCNktmd2Vpa2c?oc=5",
+      "publicationDate": "2026-12-13T15:00:00.000Z",
+      "retrievalDate": "2026-12-15T13:47:27.669Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Search-feed discovery record. Resolve the publisher canonical URL and review the original article before publication.",
+        "Journalism may establish facts through reporting but should be distinguished from administrative datasets and scholarly evaluation."
+      ],
+      "corroborationRequirements": [
+        "Read original publisher page.",
+        "Identify primary documents or data cited by the reporting when available."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-4300725ac2e2e325",
+      "dedupeKey": "doi:10.1080/10530789.2026.2771594",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Effectiveness of reminder message wording on COVID-19 vaccination uptake in people experiencing homelessness: a randomized controlled trial",
+      "authors": [
+        "Laura K. McCosker",
+        "Holly Seale",
+        "Brett Dyer",
+        "Dona Hooshmand",
+        "Martin J. Downes",
+        "Robert S. Ware"
+      ],
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10530789.2026.2771594",
+      "canonicalUrl": "https://doi.org/10.1080/10530789.2026.2771594",
+      "publicationDate": "2026-12-14",
+      "retrievalDate": "2026-12-15T13:47:27.669Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-904046b19d0e91d7",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0ZxUUZvdkNDem1mZFRQSlBxeG1RdFBrYTFlUFJ2czZ0WVRYTEtVRHFtanFOQ0hsODduNDB6RTBsYWpveWNNcmlqU2RtY2hOYWdpOW9UR1lDMml5ZWlSRXpDUzh1bi0xWDdoUHgwTHFpY2xFdHlyUlpTcnlOaWR2NFBrcXRtaUhOOVI3RXdrSXZuTVpmLXozN1hydlpxVG0zZWFN?oc=5",
