@@ -104,6 +104,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   },
 {
   "id": "NA-2026-12-01-GILROY-CAMP-HOPE-TRO",
+  "updatedAt": "2026-12-15",
   "publishedAt": "2026-12-01",
   "title": "December 1 order temporarily restrains Gilroy's Camp Hope clearance",
   "publisher": "U.S. District Court, Northern District of California · via Justia",
@@ -113,7 +114,7 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   "articleType": "documentary",
   "sourceUrl": "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/10",
   "intakeSource": "Manual editorial review",
-  "editorNote": "VERIFIED order · Tier 1 court document · Reviewed December 6, 2026. Docket 10, pages 2–3 and 6: temporary restraints cover clearance, resident removal, property seizure and specified presence-based enforcement. The court found serious questions on the ADA claim, not a final violation. The order sets a December 14 hearing, with responses December 7 and 10; duration is limited unless extended. Later orders and actual compliance are not verified."
+  "editorNote": "Update December 15, 2026: the scheduled December 14 hearing date has passed. Current judicial protection is UNVERIFIED; no later order or hearing disposition was verified in this review. Do not infer that the TRO was extended or expired. Historical December 1 order VERIFIED · Tier 1 court document · Rechecked December 15, 2026. Docket 10, pages 2–3 and 6: temporary restraints cover clearance, resident removal, property seizure and specified presence-based enforcement. The court found serious questions on the ADA claim, not a final violation. The order sets a December 14 hearing, with responses December 7 and 10; duration is limited unless extended. Later orders and actual compliance are not verified."
 },
 {
   "id": "NA-2026-11-12-SAN-MATEO-WINTER-PLAN",
