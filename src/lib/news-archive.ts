@@ -104,17 +104,17 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   },
 {
   "id": "NA-2026-12-01-GILROY-CAMP-HOPE-TRO",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "publishedAt": "2026-12-01",
-  "title": "December 1 order temporarily restrains Gilroy's Camp Hope clearance",
+  "title": "Court extends Gilroy Camp Hope TRO until January 12; preliminary injunction denied without prejudice",
   "publisher": "U.S. District Court, Northern District of California · via Justia",
   "geography": "Gilroy",
   "county": "Santa Clara",
   "topic": "Encampments · Disability rights · Temporary judicial relief",
   "articleType": "documentary",
-  "sourceUrl": "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/10",
+  "sourceUrl": "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/27",
   "intakeSource": "Manual editorial review",
-  "editorNote": "Update December 15, 2026: the scheduled December 14 hearing date has passed. Current judicial protection is UNVERIFIED; no later order or hearing disposition was verified in this review. Do not infer that the TRO was extended or expired. Historical December 1 order VERIFIED · Tier 1 court document · Rechecked December 15, 2026. Docket 10, pages 2–3 and 6: temporary restraints cover clearance, resident removal, property seizure and specified presence-based enforcement. The court found serious questions on the ADA claim, not a final violation. The order sets a December 14 hearing, with responses December 7 and 10; duration is limited unless extended. Later orders and actual compliance are not verified."
+  "editorNote": "Update December 16, 2026 · VERIFIED operative order · Tier 1. Docket 27 (December 14), pp. 2 and 9–10, extends the TRO with City consent until January 12, 2027; denies a preliminary injunction without prejudice; and requires a joint status report by December 28. Source limitation: court text retrieved through the Justia search-index reproduction; direct open failed and the PDF was not downloaded. City and local reporting corroborate the dates. Actual compliance, relocation and services remain unverified. This is not a final merits ruling. Historical review below describes what was known then, not current protection: Update December 15, 2026: the scheduled December 14 hearing date has passed. Current judicial protection is UNVERIFIED; no later order or hearing disposition was verified in this review. Do not infer that the TRO was extended or expired. Historical December 1 order VERIFIED · Tier 1 court document · Rechecked December 15, 2026. Docket 10, pages 2–3 and 6: temporary restraints cover clearance, resident removal, property seizure and specified presence-based enforcement. The court found serious questions on the ADA claim, not a final violation. The order sets a December 14 hearing, with responses December 7 and 10; duration is limited unless extended. Later orders and actual compliance are not verified."
 },
 {
   "id": "NA-2026-11-12-SAN-MATEO-WINTER-PLAN",
