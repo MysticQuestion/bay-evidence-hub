@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-15T07:45:00-08:00",
+  "generated_through": "2026-12-16T07:55:00-08:00",
   "geography_order": [
     "Bay Area",
     "California",
@@ -111,7 +111,7 @@
         "title": "Berkeley proposes amending its People's Park Homekey+ resolution at HCD's request (Dec. 15 consent item 8)",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-15",
+        "last_verified": "2026-12-16",
         "indexed_date": "2026-12-11",
         "publication_state": "published",
         "source_urls": [
@@ -148,6 +148,10 @@
           {
             "date": "2026-12-15",
             "note": "Dec. 15: packet still byte-identical to Dec. 11 copy; agenda page lists no supplemental packet. No vote at review."
+          },
+          {
+            "date": "2026-12-16",
+            "note": "Dec. 16: Packet byte-identical; agenda list shows no annotated agenda or recording for Dec. 15 regular/special meetings. Outcome unknown."
           }
         ]
       },
@@ -156,7 +160,7 @@
         "title": "Alameda County Health proposes initial 80 vendors for the Housing and Homelessness Services Vendor Pool (Dec. 15 item 16)",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-15",
+        "last_verified": "2026-12-16",
         "indexed_date": "2026-12-14",
         "publication_state": "published",
         "source_urls": [
@@ -191,6 +195,10 @@
           {
             "date": "2026-12-15",
             "note": "Dec. 15 morning: agenda unchanged; no outcome yet."
+          },
+          {
+            "date": "2026-12-16",
+            "note": "Dec. 16: No Dec. 15 recording/minutes/action summary posted. Outcome unknown."
           }
         ]
       },
@@ -199,7 +207,7 @@
         "title": "BOS special work session on the Measure W framework (Dec. 10): direction toward an 80/20 split, no formal vote; follow-up session Dec. 30",
         "status": "PARTIALLY VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-14",
+        "last_verified": "2026-12-16",
         "indexed_date": "2026-12-14",
         "publication_state": "published",
         "source_urls": [
@@ -231,6 +239,12 @@
           {
             "type": "associated_with",
             "target": "FUND-ALAMEDA-MEASURE-W-HTF-PLAN-2025-2026"
+          }
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-16",
+            "note": "Dec. 16: No Dec. 30 work-session agenda on Granicus upcoming list (only Dec. 17 PPC cancellation notice and Dec. 21 Castro Valley MAC)."
           }
         ]
       }
@@ -459,7 +473,7 @@
         "title": "Oakland homelessness-emergency renewal 27-0292 on Dec. 15 Council consent calendar (item 6.4)",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-11",
+        "last_verified": "2026-12-16",
         "indexed_date": "2026-12-11",
         "source_urls": [
           "https://webapi.legistar.com/v1/oakland/events/9632/eventitems",
@@ -487,6 +501,12 @@
             "type": "follows_from",
             "target": "POL-OAK-2026-27-0251-EMERGENCY-RENEWAL"
           }
+        ],
+        "update_history": [
+          {
+            "date": "2026-12-16",
+            "note": "Dec. 16: Event 9632 item 6.4 shows no recorded action; minutes DRAFT; file status 'To be Scheduled'. Outcome not recorded."
+          }
         ]
       },
       {
@@ -494,7 +514,7 @@
         "title": "Alameda County Health asks the Board to adopt the Home Together 2030 Plan (Dec. 15 item 81, 3 p.m.)",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-15",
+        "last_verified": "2026-12-16",
         "indexed_date": "2026-12-14",
         "publication_state": "published",
         "source_urls": [
@@ -530,6 +550,10 @@
           {
             "date": "2026-12-15",
             "note": "Dec. 15 ~07:10 PT: agenda (incl. addendum) byte-identical to Dec. 14 copy; meeting listed as upcoming on Granicus; item 81 still 3 p.m. set matter. No outcome yet; not adopted."
+          },
+          {
+            "date": "2026-12-16",
+            "note": "Dec. 16: No Dec. 15 recording, minutes or action summary on Granicus; agenda byte-identical; acgov.org agenda/minutes app HTTP 403. Outcome unknown; still proposed."
           }
         ]
       },
@@ -585,7 +609,7 @@
         "title": "SF Mayor Lurie and Supervisor-elect McCoy propose 2027 ballot measure amending 2018 Prop. C (Our City, Our Home Fund) spending rules",
         "status": "DOCUMENTED CLAIM",
         "evidence_tier": 2,
-        "last_verified": "2026-12-15",
+        "last_verified": "2026-12-16",
         "indexed_date": "2026-12-15",
         "publication_state": "published",
         "source_urls": [
@@ -614,7 +638,13 @@
           "Controller/legislative analyst fiscal analysis"
         ],
         "news_archive_id": "NA-2026-12-14-SF-PROP-C-REFORM-PROPOSAL",
-        "relationships": []
+        "relationships": [],
+        "update_history": [
+          {
+            "date": "2026-12-16",
+            "note": "Dec. 16: Introduced text/file number not located (sfbos legislation-introduced list ends April 2026; SF Legistar webapi returned no matters introduced after Dec. 10; search found only announcement coverage). Introduction not confirmed. Related lead: Mission Local Dec. 15 reports Supervisor Fielder announced legislation to direct $12.8M one-time Prop. I revenue to housing for homeless families (lead only)."
+          }
+        ]
       }
     ],
     "funding_contracts": [
@@ -661,7 +691,7 @@
         "title": "Proposed Alameda County emergency-shelter master contract No. 902826, $49,952,956 pooled, Jan. 1, 2027-June 30, 2028 (Board Dec. 8, item 19)",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-15",
+        "last_verified": "2026-12-16",
         "source_urls": [
           "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_SSA_415261.pdf",
           "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8198",
@@ -711,6 +741,10 @@
           {
             "date": "2026-12-15",
             "note": "Dec. 15: MinutesViewer clip 10597 still 'The minutes for this meeting has not been published.' Status stays PARTIALLY VERIFIED."
+          },
+          {
+            "date": "2026-12-16",
+            "note": "Dec. 16: MinutesViewer clip 10597 still says minutes not published. Outcome remains PARTIALLY VERIFIED from recording."
           }
         ],
         "legal_status": "BOARD_APPROVED_2026-12-08_PER_RECORDING_MINUTES_PENDING",
@@ -804,7 +838,7 @@
         "title": "Oakland CHS contract amendments: committee-stage proposal",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-15",
+        "last_verified": "2026-12-16",
         "source_urls": [
           "https://oakland.legistar.com/LegislationDetail.aspx?G=15529D0E-EFE8-4C09-817E-C&GUID=69FF6CF9-1F56-4CB3-9E16-0498B4873E0A&ID=8308094&Options=&Search=",
           "https://webapi.legistar.com/v1/oakland/events/9629/eventitems",
@@ -873,6 +907,10 @@
           {
             "date": "2026-12-15",
             "note": "Legistar webapi returned HTTP 403 (Akamai 'Access Denied') on Dec. 15 after initial attempts; alternative path used: oakland.legistar.com MeetingDetail for the Dec. 15 3:30 p.m. meeting still lists 27-0214 as S6.30 and 27-0292 as 6.4; 12:30 p.m. special meeting lists six items (27-0305, 27-0302, 27-0315, 27-0314, 27-0317, 27-0199), none on homelessness contracts. Not adopted at review."
+          },
+          {
+            "date": "2026-12-16",
+            "note": "Dec. 16: Legistar webapi reachable today (unlike Dec. 15). Event 9632 minutes status DRAFT; no action recorded for 27-0214 (S6.30) or 27-0292 (6.4); most consent items likewise lack actions while three non-consent items show actions. 27-0214 history shows no Council action; status In Committee. Outcome not recorded; no inference."
           }
         ],
         "news_archive_id": "NA-2026-11-23-OAKLAND-CHS-FUNDING-UPDATES"
@@ -1182,7 +1220,7 @@
         "title": "BOS Dec. 15 items 10, 14, 15: Abode Homekey Site #1 +$624,575; HUD ECV grant extended to 12/31/27; Health Care for the Homeless MOU with no exchange of funds",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-14",
+        "last_verified": "2026-12-16",
         "indexed_date": "2026-12-14",
         "publication_state": "published",
         "source_urls": [
@@ -1209,7 +1247,13 @@
           "Dec. 15 votes"
         ],
         "news_archive_id": "NA-2026-12-15-ALAMEDA-BOS-HOME-TOGETHER-2030-VENDOR-POOL",
-        "relationships": []
+        "relationships": [],
+        "update_history": [
+          {
+            "date": "2026-12-16",
+            "note": "Dec. 16: No Dec. 15 recording/minutes/action summary posted. Outcome unknown."
+          }
+        ]
       }
     ],
     "litigation_judicial": [
@@ -1258,9 +1302,12 @@
         "title": "Williams v. City of Gilroy: December 1 temporary restraining order",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-15",
+        "last_verified": "2026-12-16",
         "source_urls": [
-          "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/10"
+          "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/10",
+          "https://storage.courtlistener.com/recap/gov.uscourts.cand.485377/gov.uscourts.cand.485377.27.0.pdf",
+          "https://www.courtlistener.com/docket/75277869/feed/",
+          "https://www.cityofgilroy.org/CivicAlerts.aspx?AID=1371"
         ],
         "source_locator": "Docket 10, order dated December 1, 2026; printed pages 2–3 (merits standard), 6 (operative relief and deadlines). Court document reproduced by Justia; PDF reviewed.",
         "date": "2026-12-01",
@@ -1273,30 +1320,39 @@
         ],
         "prior_state": "The order describes a planned Camp Hope closure; no matching entry in the reviewed November/December intake or news archive.",
         "what_changed": "Court issued temporary restraints on clearance, resident removal, property seizure and specified presence-based enforcement pending a preliminary-injunction hearing.",
-        "legal_status": "TRO_ISSUED_NOT_FINAL_MERITS_JUDGMENT",
+        "legal_status": "TRO_EXTENDED_TO_2027-01-12_WITH_CITY_CONSENT; PRELIMINARY_INJUNCTION_DENIED_WITHOUT_PREJUDICE",
         "verification_scope": "December 1 order rechecked December 15; VERIFIED applies to that historical order, not the current docket or protection. No later order or December 14 hearing disposition was verified in this run. The court's serious-questions finding was not a final ADA violation.",
         "implementation_status": "Compliance, current occupancy and housing outcomes not independently verified.",
         "deadlines_as_ordered": {
           "city_response": "2026-12-07",
           "plaintiff_reply": "2026-12-10",
           "hearing": "2026-12-14T10:00:00-08:00",
-          "duration": "Effective immediately until hearing, no longer than fourteen days from issuance unless extended for good cause or party consent."
+          "duration": "Effective immediately until hearing, no longer than fourteen days from issuance unless extended for good cause or party consent.",
+          "tro_extended_through": "2027-01-12",
+          "joint_status_report": "2026-12-28"
         },
         "unresolved": [
-          "Subsequent orders or schedule changes",
-          "City response and plaintiff reply",
-          "Compliance and resident outcomes"
+          "Joint status report (Dec. 28)",
+          "Whether plaintiff renews preliminary-injunction request",
+          "Compliance and resident outcomes",
+          "City 10-day notice timing (City says not before Jan. 4, 2027)"
         ],
         "why_it_matters": "Analysis: temporary judicial protection is distinct from a final disability-rights ruling or a permanent housing solution.",
         "news_archive_id": "NA-2026-12-01-GILROY-CAMP-HOPE-TRO",
         "relationships": [],
-        "current_protection_status": "UNVERIFIED",
+        "current_protection_status": "VERIFIED_EXTENDED_THROUGH_2027-01-12",
         "followup_review": {
-          "date": "2026-12-15",
-          "prior_state": "December 6 archive note identified a future December 14 hearing and limited-duration relief.",
-          "what_changed": "The scheduled hearing date has passed. Added an explicit current-status warning; no new court action is established.",
-          "scope": "Do not infer extension, expiration, hearing occurrence, clearance or compliance from the passage of the scheduled date. Obtain the subsequent docket/order."
-        }
+          "date": "2026-12-16",
+          "prior_state": "Dec. 15 (main, PR #294): current protection UNVERIFIED after the scheduled Dec. 14 hearing date passed.",
+          "what_changed": "Docket 27 located and read; extension through Jan. 12, 2027 verified.",
+          "scope": "Court order is Tier 1; City Dec. 15 notice used as corroboration only."
+        },
+        "update_history": [
+          {
+            "date": "2026-12-16",
+            "note": "Dec. 16: Docket 27 (filed Dec. 14) obtained via CourtListener RECAP and read in full. After the Dec. 14 preliminary-injunction hearing, the court extended the TRO to Jan. 12, 2027, with the City's consent; denied the preliminary injunction without prejudice; joint status report due Dec. 28, 2026. Order recites the City's statement that closure will not occur until Jan. 14, 2027 and its agreement to a new 10-day notice. Current protection through Jan. 12, 2027 is VERIFIED. Supersedes the Dec. 15 current_protection_status UNVERIFIED."
+          }
+        ]
       },
       {
         "id": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL",
@@ -1367,14 +1423,15 @@
         "title": "First Circuit administratively stays the Dec. 11 Tier 1 CoC award deadline until Dec. 23, 2026",
         "status": "VERIFIED",
         "evidence_tier": 1,
-        "last_verified": "2026-12-15",
+        "last_verified": "2026-12-16",
         "source_urls": [
           "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.67.0.pdf",
           "https://www.courtlistener.com/docket/73568402/national-alliance-to-end-homelessness-v-united-states-department-of/",
           "https://www.courtlistener.com/docket/75244401/national-alliance-to-end-homelessness-v-us-department-of-housing-and/",
           "https://www.courtlistener.com/docket/75244401/feed/",
           "https://storage.courtlistener.com/recap/gov.uscourts.ca1.55134/gov.uscourts.ca1.55134.00108550657.0.pdf",
-          "https://storage.courtlistener.com/recap/gov.uscourts.ca1.55134/gov.uscourts.ca1.55134.00108551055.0.pdf"
+          "https://storage.courtlistener.com/recap/gov.uscourts.ca1.55134/gov.uscourts.ca1.55134.00108551055.0.pdf",
+          "https://storage.courtlistener.com/recap/gov.uscourts.ca1.55134/gov.uscourts.ca1.55134.00108551911.0.pdf"
         ],
         "source_locator": "Order of Court entered Dec. 7, 2026 under 1st Cir. R. 27.0(d), Nos. 26-2354 and 26-2355; filed on the D.R.I. docket 1:26-cv-00436 as Document 67 (2 pp., read in full).",
         "date": "2026-12-07",
@@ -1442,6 +1499,10 @@
           {
             "date": "2026-12-15",
             "note": "CA1 RECAP feed re-fetched Dec. 15 ~07:10 PT (updated Dec. 14): plaintiffs' opposition to stay motion filed Dec. 11 (entry 108550657, 145 pp. incl. addendum; introduction and conclusion read; asks denial; plaintiffs' claim of 'nearly 100,000 people' at risk is DOCUMENTED CLAIM); Dec. 11 motion for leave to file amicus brief supporting HUD's stay motion by Cicero Institute, Discovery Institute, Karma Box Project, LA Alliance for Human Rights, We Heart Seattle (disclosure statement read); Dec. 14 notice of appearance for those movants. HUD reply due Dec. 15 5 p.m. ET, not visible at review. No ruling. D.R.I. feed byte-identical to Dec. 14 (last ECF 68); RECAP ECF 69-72 return 404. Related: H.R. 1520 sec. 175 (POL-US-2026-12-12-HR1520-CR-COC-RENEWALS)."
+          },
+          {
+            "date": "2026-12-16",
+            "note": "Dec. 16: New on docket: plaintiffs' Rule 28(j) citation of supplemental authorities (served Dec. 14, 8:30 p.m.; document not in RECAP); Dec. 15 panel order (Doc. 00118551911, entered 10:18 a.m.) requiring all parties to file supplemental briefs (max 15 pages) on the Dec. 12 appropriations act by 5:00 p.m. Dec. 16, addressing mootness, remand, effect on the stay analysis, and funds remaining if the renewal language is triggered Jan. 1. HUD reply due Dec. 15 not visible in RECAP; no ruling. D.R.I. feed unchanged (last ECF 68)."
           }
         ]
       },
@@ -2253,16 +2314,16 @@
         "status": "DRAFT_INCOMPLETE",
         "publication_state": "held",
         "publication_date": null,
-        "version": "0.6-mtd-2026-12-15",
+        "version": "0.7-mtd-2026-12-16",
         "public_url": null,
         "download_urls": [],
-        "last_verified": "2026-12-15",
+        "last_verified": "2026-12-16",
         "evidence_tier": 1,
         "source_urls": [],
         "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
-        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added. December 12: held HCD catalog-refresh intake added; no jurisdiction-level change established. December 13: held Sen Lake listing review added; no new opening asserted. December 14: December 11 HUD eligible-status order, webpage discrepancy and supersession added. Dec. 14 (editorial/review desk, branch editorial/review-20261214): Alameda Dec. 15 agenda (Home Together 2030 adoption proposal, initial 80-vendor pool, Abode/ECV amendments), Measure W Dec. 10 work-session direction, and HCD final HHAP 7 local allocations added. Dec. 15 (editorial/review desk, branch editorial/review-20261215): H.R. 1520 stopgap law and its conditional CoC renewal provision; SF Prop. C reform proposal (proposal only); First Circuit filings (plaintiffs' opposition, amicus motion) noted; branch merges main e30f3da (PR #293 HUD eligible-status postponement).",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added. December 12: held HCD catalog-refresh intake added; no jurisdiction-level change established. December 13: held Sen Lake listing review added; no new opening asserted. December 14: December 11 HUD eligible-status order, webpage discrepancy and supersession added. Dec. 14 (editorial/review desk, branch editorial/review-20261214): Alameda Dec. 15 agenda (Home Together 2030 adoption proposal, initial 80-vendor pool, Abode/ECV amendments), Measure W Dec. 10 work-session direction, and HCD final HHAP 7 local allocations added. Dec. 15 (editorial/review desk, branch editorial/review-20261215): H.R. 1520 stopgap law and its conditional CoC renewal provision; SF Prop. C reform proposal (proposal only); First Circuit filings (plaintiffs' opposition, amicus motion) noted; branch merges main e30f3da (PR #293 HUD eligible-status postponement). Dec. 16 (editorial/review desk, branch editorial/review-20261216): Gilroy TRO extension through Jan. 12, 2027 verified from Docket 27 (supersedes Dec. 15 unverified-status note); First Circuit Dec. 15 order requiring supplemental briefs on the appropriations act by Dec. 16; dated notes that Dec. 15 outcomes for Alameda BOS, Oakland Council and Berkeley Council are not yet recorded; Oakland Mandela Parkway injury held for editor review.",
         "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
-        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 15 morning). Do not describe as current, complete or final. No downloadable artifact exists. Dec. 9-15 editorial/review desk work is on unmerged branch editorial/review-20261215.",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 16 morning). Do not describe as current, complete or final. No downloadable artifact exists. Dec. 9-16 editorial/review desk work is on unmerged branches (latest editorial/review-20261216).",
         "quality_gate": {
           "narrative": "NOT_STARTED",
           "bibliography": "NOT_STARTED",
@@ -2347,14 +2408,15 @@
               "SUP-2026-12-04-COC-DISTRICT-DEADLINES",
               "SUP-2026-12-07-COC-TIER1-DEADLINE-ADMIN-STAYED",
               "SUP-US-HUD-2026-12-11-ELIGIBLE-STATUS-EFFECTIVE-DATE",
-              "UPD-2026-12-15-GILROY-CURRENT-STATUS-LIMITATION"
+              "UPD-2026-12-15-GILROY-CURRENT-STATUS-LIMITATION",
+              "SUP-2026-12-16-GILROY-TRO-EXTENSION-VERIFIED"
             ],
             "note": "Intake only."
           },
           "what_to_watch": {
             "status": "INTAKE_ONLY",
             "record_ids": [],
-            "note": "First Circuit stay ruling (plaintiffs' opposition filed Dec. 11; amicus motion for HUD Dec. 11; HUD reply due Dec. 15 5 p.m. ET); HUD Tier 1 awards (administrative stay to Dec. 23); H.R. 1520 sec. 175 trigger if no final FY2026 CoC awards by Jan. 1, 2027; Tier 2 terms Jan. 5, 2027; Alameda Clerk's minutes for Dec. 8, still not posted Dec. 15; Alameda BOS Dec. 15 outcomes (item 81 Home Together 2030; item 16 vendor pool; items 10, 14, 15); Oakland Dec. 15 Council (27-0214 S6.30; 27-0292 6.4); Berkeley Dec. 15 item 8; SF Prop. C reform introduced text and Board action; Measure W Dec. 30 work session (agenda not yet posted); HHAP 7 standard agreements."
+            "note": "First Circuit supplemental briefs on H.R. 1520 due Dec. 16 5 p.m. and stay ruling (HUD reply not visible); HUD Tier 1 awards (administrative stay to Dec. 23); H.R. 1520 sec. 175 trigger if no final FY2026 CoC awards by Jan. 1, 2027; Alameda BOS Dec. 15 outcomes (item 81 Home Together 2030; item 16; items 10, 14, 15) and Dec. 8 minutes; Oakland Dec. 15 Council actions on 27-0214 and 27-0292 (minutes draft); Berkeley Dec. 15 item 8 annotated agenda; SF Prop. C introduced text/file number; Measure W Dec. 30 agenda; Gilroy joint status report Dec. 28 and TRO end Jan. 12, 2027; Oakland Mandela Parkway injury investigations (editor hold)."
           },
           "bibliography": {
             "status": "NOT_STARTED",
@@ -2493,6 +2555,32 @@
         "what_changed": "Archive now explicitly warns that the scheduled hearing date has passed and current judicial protection is not established. Historical December 1 order retained. No later ruling, extension or expiration asserted.",
         "why_it_matters": "Analysis: prevents readers from treating a historical temporary order as assurance of current protection.",
         "relationships": [
+          {
+            "type": "associated_with",
+            "target": "LIT-US-CAND-2026-15056-GILROY-TRO"
+          }
+        ]
+      },
+      {
+        "id": "SUP-2026-12-16-GILROY-TRO-EXTENSION-VERIFIED",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-16",
+        "source_urls": [
+          "https://storage.courtlistener.com/recap/gov.uscourts.cand.485377/gov.uscourts.cand.485377.27.0.pdf",
+          "https://www.courtlistener.com/docket/75277869/feed/",
+          "https://www.cityofgilroy.org/CivicAlerts.aspx?AID=1371"
+        ],
+        "date": "2026-12-16",
+        "type": "SUPERSESSION",
+        "prior_state": "UPD-2026-12-15-GILROY-CURRENT-STATUS-LIMITATION and the Dec. 15 archive note: current judicial protection UNVERIFIED; no later order verified.",
+        "what_changed": "Dec. 14 order (Docket 27) extending the TRO through Jan. 12, 2027 verified; archive entry updated and retitled. The Dec. 15 limitation is retained in history.",
+        "why_it_matters": "Readers now have the court's actual post-hearing disposition instead of an open question.",
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "UPD-2026-12-15-GILROY-CURRENT-STATUS-LIMITATION"
+          },
           {
             "type": "associated_with",
             "target": "LIT-US-CAND-2026-15056-GILROY-TRO"
@@ -4848,6 +4936,316 @@
           "label": "NO ACTION",
           "decision": "November digest remains held; December intake incomplete. No journalist, photo, logo, chart, PDF or layout changes. No reporting removed. No new visual/downloadable publication warranted. CI and deployment outcome recorded in run output.",
           "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-16",
+      "window": "2026-12-15T07:25:00-08:00/2026-12-16T07:55:00-08:00",
+      "ledger": "newsroom run 2026-12-16 (editorial/review desk)",
+      "search_documentation": "Granicus BOS ViewPublisher (upcoming and archived lists), Dec. 15 agenda (event 8210) re-download and byte compare, MinutesViewer clip 10597, clip 10602 agenda (misdated July 22, 2025 Measure W session), acgov.org agenda/minutes app (HTTP 403), Granicus minutes RSS; CourtListener RECAP feeds and docket pages for CA1 75244401 and D.R.I. 73568402, CA1 Dec. 15 order PDF, D.R.I. RECAP ECF 69-73 probes (404); HUD CoC competition page and HUD news list; Oakland Legistar Calendar, MeetingDetail 1469621/1475206, webapi events 9632/9636 items (reachable today), LegislationDetail for 27-0214/27-0292; Berkeley agenda list, Dec. 15 pages, packet byte compare, eAgenda; SF sfbos.org legislation-introduced-2026, SF Legistar calendar and webapi; Gilroy docket feed 75277869, ECF 27 PDF, City of Gilroy Dec. 15 notice; outlet feeds (Oaklandside, Berkeleyside, Mission Local) and web searches: Alameda Home Together 2030 Dec. 15, Oakland homelessness Dec. 15, Berkeley People's Park Homekey+ Dec. 15, SF Prop. C introduced, First Circuit HUD, Gilroy Camp Hope Dec. 14, Bay Area evictions/displacement, California homelessness Dec. 15; bot review-queue candidates retrieved Dec. 14-16.",
+      "dispositions": [
+        {
+          "intake_id": "INT-2026-12-16-01",
+          "item": "Alameda BOS Dec. 15 outcomes: item 81 Home Together 2030; item 16 80-vendor pool; items 10, 14, 15",
+          "jurisdiction": "Alameda County",
+          "topic": "Homelessness plan · vendor pool · contracts",
+          "event_date": "2026-12-15",
+          "publication_date": "2026-12-10",
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2",
+            "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8210"
+          ],
+          "evidence_tier": 1,
+          "label": "UNVERIFIED",
+          "verification_status": "UNVERIFIED",
+          "last_checked": "2026-12-16",
+          "related_coverage": [
+            "NA-2026-12-15-ALAMEDA-BOS-HOME-TOGETHER-2030-VENDOR-POOL",
+            "POL-ALAMEDA-2026-12-15-HOME-TOGETHER-2030-ADOPTION-PROPOSED",
+            "DEV-ALAMEDA-2026-12-15-HOUSING-HOMELESSNESS-VENDOR-POOL-INITIAL-80",
+            "FUND-ALAMEDA-2026-12-15-ABODE-HOMEKEY1-ECV-EXTENSIONS-PROPOSED"
+          ],
+          "what_changed": "Dec. 15 meeting no longer in upcoming list, but no recording, minutes or action summary archived; agenda byte-identical; acgov.org app 403; no press coverage found.",
+          "decision": "Dated note; no adoption claimed.",
+          "missing_evidence_next_action": "Re-check Granicus archive/minutes; if still unavailable, review meeting recording/transcript when posted."
+        },
+        {
+          "intake_id": "INT-2026-12-16-02",
+          "item": "Alameda BOS Dec. 8 minutes",
+          "jurisdiction": "Alameda County",
+          "topic": "Shelter contracts · minutes",
+          "event_date": "2026-12-08",
+          "publication_date": null,
+          "source_urls": [
+            "https://alamedacounty.granicus.com/MinutesViewer.php?view_id=2&clip_id=10597"
+          ],
+          "evidence_tier": 1,
+          "label": "PARTIALLY VERIFIED",
+          "verification_status": "PARTIALLY VERIFIED",
+          "last_checked": "2026-12-16",
+          "related_coverage": [
+            "NA-2026-12-02-ALAMEDA-SHELTER-BED-NIGHT-MASTER-CONTRACT"
+          ],
+          "what_changed": "Still not published.",
+          "decision": "Dated note; no upgrade.",
+          "missing_evidence_next_action": "Clerk's minutes."
+        },
+        {
+          "intake_id": "INT-2026-12-16-03",
+          "item": "First Circuit 26-2354/2355: plaintiffs' 28(j) letter (Dec. 14); Dec. 15 order for supplemental briefs on H.R. 1520 due Dec. 16 5 p.m.",
+          "jurisdiction": "Federal / Bay Area CoCs (Santa Clara County is a plaintiff)",
+          "topic": "CoC litigation",
+          "event_date": "2026-12-15",
+          "publication_date": "2026-12-15",
+          "source_urls": [
+            "https://www.courtlistener.com/docket/75244401/feed/",
+            "https://www.courtlistener.com/docket/75244401/national-alliance-to-end-homelessness-v-us-department-of-housing-and/",
+            "https://storage.courtlistener.com/recap/gov.uscourts.ca1.55134/gov.uscourts.ca1.55134.00108551911.0.pdf"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "last_checked": "2026-12-16",
+          "related_coverage": [
+            "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY",
+            "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING",
+            "POL-US-2026-12-12-HR1520-CR-COC-RENEWALS"
+          ],
+          "what_changed": "Court says the appropriations act 'may affect' the stay analysis; asks about mootness, remand and funds remaining if renewal language triggers Jan. 1. HUD reply due Dec. 15 not visible.",
+          "decision": "Dated update on HUD CoC entry.",
+          "missing_evidence_next_action": "Supplemental briefs (Dec. 16); HUD reply; ruling."
+        },
+        {
+          "intake_id": "INT-2026-12-16-04",
+          "item": "D.R.I. 1:26-cv-00436",
+          "jurisdiction": "Federal",
+          "topic": "CoC litigation",
+          "event_date": null,
+          "publication_date": null,
+          "source_urls": [
+            "https://www.courtlistener.com/docket/73568402/feed/"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "last_checked": "2026-12-16",
+          "related_coverage": [
+            "LIT-US-DRI-2026-12-08-HUD-COC-COMPLIANCE-REPORT"
+          ],
+          "what_changed": "Feed still ends at ECF 68 (Dec. 8).",
+          "decision": "No publication.",
+          "missing_evidence_next_action": "Recheck feed."
+        },
+        {
+          "intake_id": "INT-2026-12-16-05",
+          "item": "HUD CoC Tier 1 awards",
+          "jurisdiction": "Federal / CA-502",
+          "topic": "CoC funding",
+          "event_date": null,
+          "publication_date": null,
+          "source_urls": [
+            "https://www.hud.gov/hud-partners/coc-program-competition",
+            "https://www.hud.gov/news"
+          ],
+          "evidence_tier": 2,
+          "label": "UNVERIFIED",
+          "verification_status": "UNVERIFIED",
+          "last_checked": "2026-12-16",
+          "related_coverage": [],
+          "what_changed": "No FY2026 CoC award announcement; HUD news list tops out at HUD No. 26-106 with no CoC award release; stay to Dec. 23.",
+          "decision": "No publication.",
+          "missing_evidence_next_action": "Re-check after ruling/Dec. 23."
+        },
+        {
+          "intake_id": "INT-2026-12-16-06",
+          "item": "Oakland Council Dec. 15: 27-0214 (S6.30), 27-0292 (6.4)",
+          "jurisdiction": "Oakland",
+          "topic": "Homeless services contracts · emergency declaration",
+          "event_date": "2026-12-15",
+          "publication_date": null,
+          "source_urls": [
+            "https://oakland.legistar.com/MeetingDetail.aspx?ID=1469621&GUID=7F3D9E97-8F50-4FBF-BE7C-A93FE778FE35",
+            "https://webapi.legistar.com/v1/oakland/events/9632/eventitems",
+            "https://oakland.legistar.com/LegislationDetail.aspx?ID=8308094&GUID=69FF6CF9-1F56-4CB3-9E16-0498B4873E0A"
+          ],
+          "evidence_tier": 1,
+          "label": "UNVERIFIED",
+          "verification_status": "UNVERIFIED",
+          "last_checked": "2026-12-16",
+          "related_coverage": [
+            "NA-2026-11-23-OAKLAND-CHS-FUNDING-UPDATES",
+            "FUND-OAK-2026-27-0214-CHS-AMENDMENTS",
+            "POL-OAK-2026-27-0292-EMERGENCY-RENEWAL-PROPOSED"
+          ],
+          "what_changed": "Minutes DRAFT; no actions recorded for these items or most consent items.",
+          "decision": "Dated note; no outcome claimed.",
+          "missing_evidence_next_action": "Draft minutes actions; video."
+        },
+        {
+          "intake_id": "INT-2026-12-16-07",
+          "item": "Berkeley Dec. 15 item 8 People's Park Homekey+",
+          "jurisdiction": "Berkeley",
+          "topic": "Permanent supportive housing · Homekey+",
+          "event_date": "2026-12-15",
+          "publication_date": null,
+          "source_urls": [
+            "https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-12-15%20Agenda%20Packet%20-%20Council%20-%20WEB.pdf",
+            "https://berkeleyca.gov/your-government/city-council/city-council-agendas"
+          ],
+          "evidence_tier": 1,
+          "label": "UNVERIFIED",
+          "verification_status": "UNVERIFIED",
+          "last_checked": "2026-12-16",
+          "related_coverage": [
+            "NA-2026-12-03-BERKELEY-PEOPLES-PARK-HOMEKEY-PLUS",
+            "DEV-BERKELEY-2026-12-15-PEOPLES-PARK-HOMEKEY-PLUS-RESOLUTION"
+          ],
+          "what_changed": "No annotated agenda or recording posted; packet unchanged.",
+          "decision": "Dated note.",
+          "missing_evidence_next_action": "Annotated agenda."
+        },
+        {
+          "intake_id": "INT-2026-12-16-08",
+          "item": "SF Prop. C reform: introduced text and file number",
+          "jurisdiction": "San Francisco",
+          "topic": "Homelessness funding · ballot measure",
+          "event_date": "2026-12-15",
+          "publication_date": null,
+          "source_urls": [
+            "https://sfbos.org/legislation-introduced-2026",
+            "https://webapi.legistar.com/v1/sfgov/matters"
+          ],
+          "evidence_tier": 1,
+          "label": "UNVERIFIED",
+          "verification_status": "UNVERIFIED",
+          "last_checked": "2026-12-16",
+          "related_coverage": [
+            "NA-2026-12-14-SF-PROP-C-REFORM-PROPOSAL",
+            "POL-SF-2026-12-14-PROP-C-REFORM-PROPOSED"
+          ],
+          "what_changed": "Not located in available legislative listings; introduction not confirmed.",
+          "decision": "Dated note; stays DOCUMENTED CLAIM / proposal.",
+          "missing_evidence_next_action": "Board file and introduced text; check Dec. 15 Board agenda."
+        },
+        {
+          "intake_id": "INT-2026-12-16-09",
+          "item": "Measure W Dec. 30 work session agenda",
+          "jurisdiction": "Alameda County",
+          "topic": "Measure W",
+          "event_date": "2026-12-30",
+          "publication_date": null,
+          "source_urls": [
+            "https://alamedacounty.granicus.com/ViewPublisher.php?view_id=2"
+          ],
+          "evidence_tier": 1,
+          "label": "UNVERIFIED",
+          "verification_status": "UNVERIFIED",
+          "last_checked": "2026-12-16",
+          "related_coverage": [
+            "DEV-ALAMEDA-2026-12-10-MEASURE-W-FRAMEWORK-WORK-SESSION"
+          ],
+          "what_changed": "No agenda posted.",
+          "decision": "No publication.",
+          "missing_evidence_next_action": "Re-check ~Dec. 23."
+        },
+        {
+          "intake_id": "INT-2026-12-16-10",
+          "item": "Gilroy Camp Hope: Dec. 14 order extending TRO through Jan. 12, 2027",
+          "jurisdiction": "Gilroy / Santa Clara County (Bay Area)",
+          "topic": "Encampments · disability rights",
+          "event_date": "2026-12-14",
+          "publication_date": "2026-12-15",
+          "source_urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.cand.485377/gov.uscourts.cand.485377.27.0.pdf",
+            "https://www.courtlistener.com/docket/75277869/feed/",
+            "https://www.cityofgilroy.org/CivicAlerts.aspx?AID=1371"
+          ],
+          "evidence_tier": 1,
+          "label": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "last_checked": "2026-12-16",
+          "related_coverage": [
+            "NA-2026-12-01-GILROY-CAMP-HOPE-TRO",
+            "LIT-US-CAND-2026-15056-GILROY-TRO",
+            "UPD-2026-12-15-GILROY-CURRENT-STATUS-LIMITATION"
+          ],
+          "what_changed": "Main's Dec. 15 note (PR #294) said current protection UNVERIFIED; Docket 27 now read: TRO extended with City consent; PI denied without prejudice; status report Dec. 28.",
+          "decision": "Updated existing archive entry (retitled) and LIT record; supersession record.",
+          "missing_evidence_next_action": "Joint status report Dec. 28."
+        },
+        {
+          "intake_id": "INT-2026-12-16-11",
+          "item": "Oakland Public Works cleanup vehicle injured unhoused man at Mandela Pkwy & 24th St (Dec. 13); city confirms injury, employee on leave, OPD and OPW investigations",
+          "jurisdiction": "Oakland",
+          "topic": "Encampments · city operations · injury",
+          "event_date": "2026-12-13",
+          "publication_date": "2026-12-15",
+          "source_urls": [
+            "https://oaklandside.org/2026/12/15/homeless-injury-mandela-oakland-public-works/",
+            "https://thestreetspirit.org/2026/12/15/unhoused-man-run-over-by-oakland-public-works-truck/"
+          ],
+          "evidence_tier": 3,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM",
+          "last_checked": "2026-12-16",
+          "related_coverage": [],
+          "what_changed": "The Oaklandside (Natalie Orenstein) and Street Spirit report the man's account; city spokesperson confirmed an injury during a cleanup, that the employee is on administrative leave, and that investigations are ongoing.",
+          "decision": "HOLD for editor review: involves injury and allegations about workers' conduct; no primary investigation record.",
+          "missing_evidence_next_action": "OPD/OPW investigation outcome; city statement."
+        },
+        {
+          "intake_id": "INT-2026-12-16-12",
+          "item": "SF Supervisor Fielder legislation to direct $12.8M Prop. I revenue to housing homeless families",
+          "jurisdiction": "San Francisco",
+          "topic": "Homeless families · funding",
+          "event_date": "2026-12-15",
+          "publication_date": "2026-12-15",
+          "source_urls": [
+            "https://missionlocal.org/2026/12/sf-supervisor-jackie-fielder-homeless-families/"
+          ],
+          "evidence_tier": 3,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM",
+          "last_checked": "2026-12-16",
+          "related_coverage": [],
+          "what_changed": "Mission Local report of announced legislation; text and file number not reviewed.",
+          "decision": "Lead only.",
+          "missing_evidence_next_action": "Legislation text; committee action."
+        },
+        {
+          "intake_id": "INT-2026-12-16-13",
+          "item": "Santa Clara County suit over federal housing voucher changes (San José Spotlight; queue candidate)",
+          "jurisdiction": "Santa Clara County",
+          "topic": "Housing vouchers · litigation",
+          "event_date": null,
+          "publication_date": null,
+          "source_urls": [],
+          "evidence_tier": 3,
+          "label": "UNVERIFIED",
+          "verification_status": "UNVERIFIED",
+          "last_checked": "2026-12-16",
+          "related_coverage": [],
+          "what_changed": "Seen only as a queue title; not read or dated.",
+          "decision": "Lead only.",
+          "missing_evidence_next_action": "Read article; find complaint."
+        },
+        {
+          "intake_id": "INT-2026-12-16-14",
+          "item": "Carried holds: Terner PSH headline; Measure W machine-transcript sourcing; HomeRise; Barber Cosmo; Oakland v. E. Williams",
+          "jurisdiction": "Various",
+          "topic": "Various",
+          "event_date": null,
+          "publication_date": null,
+          "source_urls": [],
+          "evidence_tier": 3,
+          "label": "DOCUMENTED CLAIM",
+          "verification_status": "DOCUMENTED CLAIM",
+          "last_checked": "2026-12-16",
+          "related_coverage": [],
+          "what_changed": "No change.",
+          "decision": "Holds retained (editor).",
+          "missing_evidence_next_action": "Editor decisions."
         }
       ]
     }
