@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-16T07:55:00-08:00",
+  "generated_through": "2026-12-16T16:56:33Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1339,7 +1339,12 @@
         ],
         "why_it_matters": "Analysis: temporary judicial protection is distinct from a final disability-rights ruling or a permanent housing solution.",
         "news_archive_id": "NA-2026-12-01-GILROY-CAMP-HOPE-TRO",
-        "relationships": [],
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "LIT-US-CAND-2026-12-14-GILROY-TRO-EXTENSION"
+          }
+        ],
         "current_protection_status": "VERIFIED_EXTENDED_THROUGH_2027-01-12",
         "followup_review": {
           "date": "2026-12-16",
@@ -1351,8 +1356,13 @@
           {
             "date": "2026-12-16",
             "note": "Dec. 16: Docket 27 (filed Dec. 14) obtained via CourtListener RECAP and read in full. After the Dec. 14 preliminary-injunction hearing, the court extended the TRO to Jan. 12, 2027, with the City's consent; denied the preliminary injunction without prejudice; joint status report due Dec. 28, 2026. Order recites the City's statement that closure will not occur until Jan. 14, 2027 and its agreement to a new 10-day notice. Current protection through Jan. 12, 2027 is VERIFIED. Supersedes the Dec. 15 current_protection_status UNVERIFIED."
+          },
+          {
+            "date": "2026-12-16",
+            "note": "Merge of main 2472fe2 (PR #295, other newsroom process) into editorial/review-20261216: main's Dec. 16 Gilroy records kept under main's IDs (LIT-US-CAND-2026-12-14-GILROY-TRO-EXTENSION; SUP-2026-12-16-GILROY-VERIFICATION-GAP). Main's link fields (relationships, subsequent_order_id) retained. Main set current_protection_status to SEE_SUBSEQUENT_ORDER; this record keeps VERIFIED_EXTENDED_THROUGH_2027-01-12, verified from the CourtListener RECAP copy of Docket 27 read in full. Main's archive title was \"Court extends Gilroy Camp Hope TRO until January 12; preliminary injunction denied without prejudice\"; the branch's fuller verified title is kept."
           }
-        ]
+        ],
+        "subsequent_order_id": "LIT-US-CAND-2026-12-14-GILROY-TRO-EXTENSION"
       },
       {
         "id": "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL",
@@ -1607,6 +1617,42 @@
         "news_archive_ids": [
           "NA-2026-11-20-HUD-COC-NOFO-SET-ASIDE-RULING"
         ]
+      },
+      {
+        "id": "LIT-US-CAND-2026-12-14-GILROY-TRO-EXTENSION",
+        "title": "Williams v. City of Gilroy: December 14 TRO extension",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-16",
+        "source_urls": [
+          "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/27"
+        ],
+        "source_locator": "Docket 27, dated December 14, 2026, pp. 2 and 9–10. Operative text retrieved in search-index reproduction of Justia; direct open failed, PDF not downloaded.",
+        "date": "2026-12-14",
+        "indexed_date": "2026-12-16",
+        "court": "U.S. District Court, Northern District of California",
+        "case_number": "26-cv-15056-VKD",
+        "geography": [
+          "Gilroy",
+          "Santa Clara County"
+        ],
+        "prior_state": "December 1 limited TRO; Bay Evidence's December 15 review had not verified a subsequent disposition.",
+        "what_changed": "December 14 order extends TRO with City consent until January 12, 2027, denies preliminary injunction without prejudice, and requires a joint status report by December 28.",
+        "legal_status": "TRO_EXTENDED_PRELIMINARY_INJUNCTION_DENIED_WITHOUT_PREJUDICE",
+        "implementation_status": "Compliance, relocation and service delivery not independently verified; no final merits judgment or housing outcome established.",
+        "verification_scope": "Operative disposition checked against reproduced court text, corroborated by December 15 City statement and December 16 San Jose Spotlight reporting. Not a complete current docket.",
+        "deadlines_as_ordered": {
+          "tro_until": "2027-01-12",
+          "joint_status_report": "2026-12-28"
+        },
+        "why_it_matters": "Analysis: extends temporary protection but does not establish a permanent right to remain or an available housing placement.",
+        "relationships": [
+          {
+            "type": "follows_from",
+            "target": "LIT-US-CAND-2026-15056-GILROY-TRO"
+          }
+        ],
+        "news_archive_id": "NA-2026-12-01-GILROY-CAMP-HOPE-TRO"
       }
     ],
     "research_literature": [
@@ -2321,9 +2367,9 @@
         "evidence_tier": 1,
         "source_urls": [],
         "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
-        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added. December 12: held HCD catalog-refresh intake added; no jurisdiction-level change established. December 13: held Sen Lake listing review added; no new opening asserted. December 14: December 11 HUD eligible-status order, webpage discrepancy and supersession added. Dec. 14 (editorial/review desk, branch editorial/review-20261214): Alameda Dec. 15 agenda (Home Together 2030 adoption proposal, initial 80-vendor pool, Abode/ECV amendments), Measure W Dec. 10 work-session direction, and HCD final HHAP 7 local allocations added. Dec. 15 (editorial/review desk, branch editorial/review-20261215): H.R. 1520 stopgap law and its conditional CoC renewal provision; SF Prop. C reform proposal (proposal only); First Circuit filings (plaintiffs' opposition, amicus motion) noted; branch merges main e30f3da (PR #293 HUD eligible-status postponement). Dec. 16 (editorial/review desk, branch editorial/review-20261216): Gilroy TRO extension through Jan. 12, 2027 verified from Docket 27 (supersedes Dec. 15 unverified-status note); First Circuit Dec. 15 order requiring supplemental briefs on the appropriations act by Dec. 16; dated notes that Dec. 15 outcomes for Alameda BOS, Oakland Council and Berkeley Council are not yet recorded; Oakland Mandela Parkway injury held for editor review.",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added. December 12: held HCD catalog-refresh intake added; no jurisdiction-level change established. December 13: held Sen Lake listing review added; no new opening asserted. December 14: December 11 HUD eligible-status order, webpage discrepancy and supersession added. Dec. 14 (editorial/review desk, branch editorial/review-20261214): Alameda Dec. 15 agenda (Home Together 2030 adoption proposal, initial 80-vendor pool, Abode/ECV amendments), Measure W Dec. 10 work-session direction, and HCD final HHAP 7 local allocations added. Dec. 15 (editorial/review desk, branch editorial/review-20261215): H.R. 1520 stopgap law and its conditional CoC renewal provision; SF Prop. C reform proposal (proposal only); First Circuit filings (plaintiffs' opposition, amicus motion) noted; branch merges main e30f3da (PR #293 HUD eligible-status postponement). Dec. 16 (editorial/review desk, branch editorial/review-20261216): Gilroy TRO extension through Jan. 12, 2027 verified from Docket 27 (supersedes Dec. 15 unverified-status note); First Circuit Dec. 15 order requiring supplemental briefs on the appropriations act by Dec. 16; dated notes that Dec. 15 outcomes for Alameda BOS, Oakland Council and Berkeley Council are not yet recorded; Oakland Mandela Parkway injury held for editor review; Dec. 16 evening: DROPPED by the editor (Eric-Michael), not published. Dec. 16 (main, PR #295, other newsroom process): Gilroy December 14 extension indexed as LIT-US-CAND-2026-12-14-GILROY-TRO-EXTENSION and SUP-2026-12-16-GILROY-VERIFICATION-GAP; both kept when main was merged into editorial/review-20261216.",
         "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
-        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 16 morning). Do not describe as current, complete or final. No downloadable artifact exists. Dec. 9-16 editorial/review desk work is on unmerged branches (latest editorial/review-20261216).",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 16). Do not describe as current, complete or final. No downloadable artifact exists.",
         "quality_gate": {
           "narrative": "NOT_STARTED",
           "bibliography": "NOT_STARTED",
@@ -2382,7 +2428,8 @@
               "LIT-US-DRI-2026-12-04-COC-STAY-DENIAL",
               "LIT-US-CA1-2026-12-07-COC-TIER1-ADMINISTRATIVE-STAY",
               "LIT-US-DMASS-2026-12-11-ELIGIBLE-STATUS-POSTPONED",
-              "LIT-US-DRI-2026-12-08-HUD-COC-COMPLIANCE-REPORT"
+              "LIT-US-DRI-2026-12-08-HUD-COC-COMPLIANCE-REPORT",
+              "LIT-US-CAND-2026-12-14-GILROY-TRO-EXTENSION"
             ],
             "note": "CoC deadline chronology: Dec. 4 order, Dec. 7 First Circuit administrative stay, Dec. 8 HUD compliance report."
           },
@@ -2409,14 +2456,15 @@
               "SUP-2026-12-07-COC-TIER1-DEADLINE-ADMIN-STAYED",
               "SUP-US-HUD-2026-12-11-ELIGIBLE-STATUS-EFFECTIVE-DATE",
               "UPD-2026-12-15-GILROY-CURRENT-STATUS-LIMITATION",
-              "SUP-2026-12-16-GILROY-TRO-EXTENSION-VERIFIED"
+              "SUP-2026-12-16-GILROY-TRO-EXTENSION-VERIFIED",
+              "SUP-2026-12-16-GILROY-VERIFICATION-GAP"
             ],
             "note": "Intake only."
           },
           "what_to_watch": {
             "status": "INTAKE_ONLY",
             "record_ids": [],
-            "note": "First Circuit supplemental briefs on H.R. 1520 due Dec. 16 5 p.m. and stay ruling (HUD reply not visible); HUD Tier 1 awards (administrative stay to Dec. 23); H.R. 1520 sec. 175 trigger if no final FY2026 CoC awards by Jan. 1, 2027; Alameda BOS Dec. 15 outcomes (item 81 Home Together 2030; item 16; items 10, 14, 15) and Dec. 8 minutes; Oakland Dec. 15 Council actions on 27-0214 and 27-0292 (minutes draft); Berkeley Dec. 15 item 8 annotated agenda; SF Prop. C introduced text/file number; Measure W Dec. 30 agenda; Gilroy joint status report Dec. 28 and TRO end Jan. 12, 2027; Oakland Mandela Parkway injury investigations (editor hold)."
+            "note": "First Circuit supplemental briefs on H.R. 1520 due Dec. 16 5 p.m. and stay ruling (HUD reply not visible); HUD Tier 1 awards (administrative stay to Dec. 23); H.R. 1520 sec. 175 trigger if no final FY2026 CoC awards by Jan. 1, 2027; Alameda BOS Dec. 15 outcomes (item 81 Home Together 2030; item 16; items 10, 14, 15) and Dec. 8 minutes; Oakland Dec. 15 Council actions on 27-0214 and 27-0292 (minutes draft); Berkeley Dec. 15 item 8 annotated agenda; SF Prop. C introduced text/file number; Measure W Dec. 30 agenda; Gilroy joint status report Dec. 28 and TRO end Jan. 12, 2027;"
           },
           "bibliography": {
             "status": "NOT_STARTED",
@@ -2584,6 +2632,30 @@
           {
             "type": "associated_with",
             "target": "LIT-US-CAND-2026-15056-GILROY-TRO"
+          }
+        ]
+      },
+      {
+        "id": "SUP-2026-12-16-GILROY-VERIFICATION-GAP",
+        "status": "VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-16",
+        "source_urls": [
+          "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/27"
+        ],
+        "date": "2026-12-16",
+        "type": "VERIFICATION_UPDATE",
+        "prior_state": "December 15 note: subsequent order unverified.",
+        "what_changed": "December 14 order located December 16; prior uncertainty note preserved as historical verification history, not current status.",
+        "why_it_matters": "Analysis: separates order date from the date Bay Evidence obtained supporting evidence.",
+        "relationships": [
+          {
+            "type": "supersedes",
+            "target": "UPD-2026-12-15-GILROY-CURRENT-STATUS-LIMITATION"
+          },
+          {
+            "type": "follows_from",
+            "target": "LIT-US-CAND-2026-12-14-GILROY-TRO-EXTENSION"
           }
         ]
       }
@@ -5191,8 +5263,8 @@
           "last_checked": "2026-12-16",
           "related_coverage": [],
           "what_changed": "The Oaklandside (Natalie Orenstein) and Street Spirit report the man's account; city spokesperson confirmed an injury during a cleanup, that the employee is on administrative leave, and that investigations are ongoing.",
-          "decision": "HOLD for editor review: involves injury and allegations about workers' conduct; no primary investigation record.",
-          "missing_evidence_next_action": "OPD/OPW investigation outcome; city statement."
+          "decision": "DROPPED by the editor (Eric-Michael, Dec. 16, 2026, 6:32 PM PT). Not published. Previously: HOLD for editor review: involves injury and allegations about workers' conduct; no primary investigation record.",
+          "missing_evidence_next_action": "None; dropped by the editor."
         },
         {
           "intake_id": "INT-2026-12-16-12",
@@ -5246,6 +5318,51 @@
           "what_changed": "No change.",
           "decision": "Holds retained (editor).",
           "missing_evidence_next_action": "Editor decisions."
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-16",
+      "ledger": "newsroom run 2026-12-16",
+      "dispositions": [
+        {
+          "item": "Gilroy",
+          "label": "VERIFIED OPERATIVE ORDER / LIMITED RETRIEVAL",
+          "decision": "Update existing coverage using indexed court text; direct Justia and City detail open failed. Preserve December 15 uncertainty note. No final ADA finding, resident count, expenditure or housing outcome published.",
+          "source_urls": [
+            "https://docs.justia.com/cases/federal/district-courts/california/candce/5:2026cv15056/485377/27",
+            "https://www.cityofgilroy.org/m/NewsFlash/Home/Detail/1371",
+            "https://sanjosespotlight.com/court-ruling-gives-gilroy-homeless-residents-reprieve-for-now/"
+          ]
+        },
+        {
+          "item": "Regional and federal intake",
+          "label": "NO ADDITIONAL NEW DISPOSITION VERIFIED",
+          "decision": "Fresh regional and CoC searches returned largely historical results; no duplicate or new federal ruling published.",
+          "source_urls": []
+        },
+        {
+          "item": "Oaklandside watch",
+          "label": "NO ALERT",
+          "decision": "Official page unavailable; no explicit reopening verified. No pitch/contact.",
+          "source_urls": [
+            "https://oaklandside.org/2020/08/21/want-to-write-or-report-for-the-oaklandside-as-a-freelancer/"
+          ]
+        },
+        {
+          "item": "Site",
+          "label": "DELIVERY MISMATCH PERSISTS",
+          "decision": "Canonical /news still 91 results through October. At 1363px no visible Lovable, missing img alt or horizontal overflow; no mobile/contrast audit. Opening Vercel main deployment 82fa793 READY. Lovable internal error; GitHub/Vercel path retained. DNS/auth/payment untouched.",
+          "source_urls": [
+            "https://bayevidence.com/news",
+            "https://bay-evidence-mr2un9jl3-mysticquestions-projects.vercel.app"
+          ]
+        },
+        {
+          "item": "Other areas",
+          "label": "NO ACTION",
+          "decision": "No photo, journalist, logo or layout changes; no reporting removed. December digest incomplete and November held. No new branded export warranted; Canva/documents not used.",
+          "source_urls": []
         }
       ]
     }
