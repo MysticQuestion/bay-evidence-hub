@@ -356,16 +356,17 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-11-09-CA-FLEX-POOLS-RFA",
     publishedAt: "2026-11-09",
-    title: "California opens up to $60 million in flexible housing subsidy grants for county behavioral-health agencies",
+    updatedAt: "2026-12-17",
+    title: "California Flex Pools grant documents differ on funding total; applications listed due December 17",
     publisher: "California Department of Health Care Services",
     geography: "California · Bay Area eligibility",
     county: "California",
     topic: "Housing subsidies · Behavioral health · Homelessness prevention · Grant funding",
     articleType: "documentary",
-    sourceUrl: "https://www.dhcs.ca.gov/news/stakeholder-news-november-9-2026/",
+    sourceUrl: "https://www.dhcs.ca.gov/wp-content/uploads/2026/11/Flexible-Housing-Subsidy-Pools-RFA-Investment-Grants.pdf",
     intakeSource: "Manual editorial review",
     editorNote:
-      "VERIFIED application stage · Tier 1 state source · Reviewed November 12. DHCS says it released the Flexible Housing Subsidy Pools Investment Grant Request for Applications on November 2, making up to $60 million available to help communities launch or expand Flex Pools serving people with behavioral-health needs who are experiencing or at risk of homelessness. County behavioral-health agencies may apply, and Tribes may participate as Tribal funding partners. DHCS lists an all-applicant webinar on November 12, a Tribal-partner webinar on November 17, office hours on December 3, and an application deadline of December 17, 2026 at 5:00 p.m. PT. The $60 million is a competitive maximum available through the RFA, not a Bay Area allocation, award, executed agreement, disbursement, expenditure, household count or outcome. The linked RFA file returned an access error during review, so detailed scoring, award-range and allowable-cost provisions remain unresolved. Next evidence: accessible RFA text, applications, award notices, agreements, payments, placements and housing-retention measures.",
+      "Update December 17, 2026 (before the listed 5 p.m. PST deadline): PARTIALLY VERIFIED funding scope. The RFA, released November 2 and updated November 23, specifies approximately $57 million in Investment Grants in its summary (printed page 1). Earlier DHCS announcements said up to $60 million. The difference is unresolved; it is not evidence of a funding cut. The RFA retains December 17 as the application date; the November 16 newsletter specifies 5 p.m. PST. Initial PDF text retrieval succeeded, but subsequent page retrieval failed. No extension, award, expenditure or housing outcome verified. Historical review below is retained and is not a current assurance of availability. VERIFIED application stage · Tier 1 state source · Reviewed November 12. DHCS says it released the Flexible Housing Subsidy Pools Investment Grant Request for Applications on November 2, making up to $60 million available to help communities launch or expand Flex Pools serving people with behavioral-health needs who are experiencing or at risk of homelessness. County behavioral-health agencies may apply, and Tribes may participate as Tribal funding partners. DHCS lists an all-applicant webinar on November 12, a Tribal-partner webinar on November 17, office hours on December 3, and an application deadline of December 17, 2026 at 5:00 p.m. PT. The $60 million is a competitive maximum available through the RFA, not a Bay Area allocation, award, executed agreement, disbursement, expenditure, household count or outcome. The linked RFA file returned an access error during review, so detailed scoring, award-range and allowable-cost provisions remain unresolved. Next evidence: accessible RFA text, applications, award notices, agreements, payments, placements and housing-retention measures.",
   },
   {
     id: "NA-2026-11-10-OAKLAND-AHTF-ORDINANCE",
