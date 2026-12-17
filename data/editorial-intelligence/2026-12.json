@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "coverage_period": "2026-12",
-  "generated_through": "2026-12-16T16:56:33Z",
+  "generated_through": "2026-12-17T17:36:40Z",
   "geography_order": [
     "Bay Area",
     "California",
@@ -1254,6 +1254,57 @@
             "note": "Dec. 16: No Dec. 15 recording/minutes/action summary posted. Outcome unknown."
           }
         ]
+      },
+      {
+        "id": "FUND-CA-2026-11-23-FLEX-POOLS-RFA-REVIEW",
+        "title": "Revised Flex Pools RFA specifies approximately $57 million; earlier announcement says up to $60 million",
+        "status": "PARTIALLY VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-17",
+        "date": "2026-11-23",
+        "indexed_date": "2026-12-17",
+        "source_urls": [
+          "https://www.dhcs.ca.gov/wp-content/uploads/2026/11/Flexible-Housing-Subsidy-Pools-RFA-Investment-Grants.pdf",
+          "https://www.dhcs.ca.gov/news/stakeholder-news-november-9-2026/",
+          "https://www.dhcs.ca.gov/news/stakeholder-news-november-16-2026/"
+        ],
+        "source_locator": "RFA cover (released Nov. 2, updated Nov. 23) and Summary, printed page 1 / PDF page 2; DHCS November 16 newsletter, Flex Pools section.",
+        "geography": [
+          "California",
+          "Bay Area eligibility"
+        ],
+        "authority": "California Department of Health Care Services",
+        "prior_state": "Archive item NA-2026-11-09-CA-FLEX-POOLS-RFA cited up to $60 million from the announcement; RFA retrieval failed during November 12 review.",
+        "what_changed": "December 17 retrieval exposed the revised RFA summary specifying approximately $57 million in Investment Grants. Earlier DHCS announcements said up to $60 million. The reason for the difference is not established; no funding cut inferred.",
+        "monetary_stage": "APPLICATION_SOLICITATION_NOT_AWARD",
+        "amounts": [
+          {
+            "value": 57000000,
+            "currency": "USD",
+            "qualifier": "approximately",
+            "scope": "Investment Grants in revised RFA",
+            "source_url": "https://www.dhcs.ca.gov/wp-content/uploads/2026/11/Flexible-Housing-Subsidy-Pools-RFA-Investment-Grants.pdf"
+          },
+          {
+            "value": 60000000,
+            "currency": "USD",
+            "qualifier": "up to",
+            "scope": "availability described in earlier announcement",
+            "source_url": "https://www.dhcs.ca.gov/news/stakeholder-news-november-9-2026/"
+          }
+        ],
+        "application_deadline": "2026-12-17T17:00:00-08:00",
+        "deadline_verification": "RFA summary confirms date; DHCS newsletter supplies 5 p.m. PST. Reviewed before deadline. No extension verified; receipt system and actual closure not tested.",
+        "implementation_status": "No recipient award, agreement, expenditure, placement or housing outcome verified.",
+        "verification_scope": "VERIFIED document wording and dates; reconciliation of funding totals unresolved. Initial PDF text retrieval succeeded, subsequent page retrieval failed. No complete RFA comparison or scoring/cost review.",
+        "why_it_matters": "Analysis: applicants and readers need the revised grant-document figure without mistaking a solicitation for money awarded to Bay Area agencies.",
+        "unresolved": [
+          "Reconcile approximately $57 million with up to $60 million",
+          "Full RFA amendments and eligibility/scoring review",
+          "Application closure or extension",
+          "Awards, agreements, payments and outcomes"
+        ],
+        "relationships": []
       }
     ],
     "litigation_judicial": [
@@ -2360,16 +2411,16 @@
         "status": "DRAFT_INCOMPLETE",
         "publication_state": "held",
         "publication_date": null,
-        "version": "0.7-mtd-2026-12-16",
+        "version": "0.8-mtd-2026-12-17",
         "public_url": null,
         "download_urls": [],
-        "last_verified": "2026-12-16",
+        "last_verified": "2026-12-17",
         "evidence_tier": 1,
         "source_urls": [],
         "prior_state": "December intake tracked only in review_log and records through Dec. 7.",
-        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added. December 12: held HCD catalog-refresh intake added; no jurisdiction-level change established. December 13: held Sen Lake listing review added; no new opening asserted. December 14: December 11 HUD eligible-status order, webpage discrepancy and supersession added. Dec. 14 (editorial/review desk, branch editorial/review-20261214): Alameda Dec. 15 agenda (Home Together 2030 adoption proposal, initial 80-vendor pool, Abode/ECV amendments), Measure W Dec. 10 work-session direction, and HCD final HHAP 7 local allocations added. Dec. 15 (editorial/review desk, branch editorial/review-20261215): H.R. 1520 stopgap law and its conditional CoC renewal provision; SF Prop. C reform proposal (proposal only); First Circuit filings (plaintiffs' opposition, amicus motion) noted; branch merges main e30f3da (PR #293 HUD eligible-status postponement). Dec. 16 (editorial/review desk, branch editorial/review-20261216): Gilroy TRO extension through Jan. 12, 2027 verified from Docket 27 (supersedes Dec. 15 unverified-status note); First Circuit Dec. 15 order requiring supplemental briefs on the appropriations act by Dec. 16; dated notes that Dec. 15 outcomes for Alameda BOS, Oakland Council and Berkeley Council are not yet recorded; Oakland Mandela Parkway injury held for editor review; Dec. 16 evening: DROPPED by the editor (Eric-Michael), not published. Dec. 16 (main, PR #295, other newsroom process): Gilroy December 14 extension indexed as LIT-US-CAND-2026-12-14-GILROY-TRO-EXTENSION and SUP-2026-12-16-GILROY-VERIFICATION-GAP; both kept when main was merged into editorial/review-20261216.",
+        "what_changed": "Month-to-date index created Dec. 8 linking all December records by section. No narrative, bibliography, export or watermark yet. December 10: workforce-pilot follow-up and additional indexed journalism added. December 11: private-loan commitment and held PSH research appraisal added. December 12: held HCD catalog-refresh intake added; no jurisdiction-level change established. December 13: held Sen Lake listing review added; no new opening asserted. December 14: December 11 HUD eligible-status order, webpage discrepancy and supersession added. Dec. 14 (editorial/review desk, branch editorial/review-20261214): Alameda Dec. 15 agenda (Home Together 2030 adoption proposal, initial 80-vendor pool, Abode/ECV amendments), Measure W Dec. 10 work-session direction, and HCD final HHAP 7 local allocations added. Dec. 15 (editorial/review desk, branch editorial/review-20261215): H.R. 1520 stopgap law and its conditional CoC renewal provision; SF Prop. C reform proposal (proposal only); First Circuit filings (plaintiffs' opposition, amicus motion) noted; branch merges main e30f3da (PR #293 HUD eligible-status postponement). Dec. 16 (editorial/review desk, branch editorial/review-20261216): Gilroy TRO extension through Jan. 12, 2027 verified from Docket 27 (supersedes Dec. 15 unverified-status note); First Circuit Dec. 15 order requiring supplemental briefs on the appropriations act by Dec. 16; dated notes that Dec. 15 outcomes for Alameda BOS, Oakland Council and Berkeley Council are not yet recorded; Oakland Mandela Parkway injury held for editor review; Dec. 16 evening: DROPPED by the editor (Eric-Michael), not published. Dec. 16 (main, PR #295, other newsroom process): Gilroy December 14 extension indexed as LIT-US-CAND-2026-12-14-GILROY-TRO-EXTENSION and SUP-2026-12-16-GILROY-VERIFICATION-GAP; both kept when main was merged into editorial/review-20261216. December 17: revised Flex Pools RFA funding scope added; approximately $57 million in RFA versus up to $60 million in prior announcements remains unreconciled.",
         "why_it_matters": "Keeps the December package auditable as it accumulates; it is not a current or complete digest.",
-        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 16). Do not describe as current, complete or final. No downloadable artifact exists.",
+        "completeness_note": "MONTH-TO-DATE ONLY (through Dec. 17). Do not describe as current, complete or final. No downloadable artifact exists.",
         "quality_gate": {
           "narrative": "NOT_STARTED",
           "bibliography": "NOT_STARTED",
@@ -2416,7 +2467,8 @@
               "FUND-ALAMEDA-OAKLAND-HHAP-ROUNDS-1-7",
               "FUND-ALAMEDA-2026-12-08-SHELTER-VENDOR-POOL-CEILING-HISTORY",
               "FUND-CA-2026-12-07-HHAP7-NOFA-AMENDMENT",
-              "FUND-ALAMEDA-2026-12-15-ABODE-HOMEKEY1-ECV-EXTENSIONS-PROPOSED"
+              "FUND-ALAMEDA-2026-12-15-ABODE-HOMEKEY1-ECV-EXTENSIONS-PROPOSED",
+              "FUND-CA-2026-11-23-FLEX-POOLS-RFA-REVIEW"
             ],
             "note": "Authorized/proposed amounts are not disbursements."
           },
@@ -2457,14 +2509,15 @@
               "SUP-US-HUD-2026-12-11-ELIGIBLE-STATUS-EFFECTIVE-DATE",
               "UPD-2026-12-15-GILROY-CURRENT-STATUS-LIMITATION",
               "SUP-2026-12-16-GILROY-TRO-EXTENSION-VERIFIED",
-              "SUP-2026-12-16-GILROY-VERIFICATION-GAP"
+              "SUP-2026-12-16-GILROY-VERIFICATION-GAP",
+              "UPD-2026-12-17-FLEX-POOLS-FUNDING-SCOPE"
             ],
             "note": "Intake only."
           },
           "what_to_watch": {
             "status": "INTAKE_ONLY",
             "record_ids": [],
-            "note": "First Circuit supplemental briefs on H.R. 1520 due Dec. 16 5 p.m. and stay ruling (HUD reply not visible); HUD Tier 1 awards (administrative stay to Dec. 23); H.R. 1520 sec. 175 trigger if no final FY2026 CoC awards by Jan. 1, 2027; Alameda BOS Dec. 15 outcomes (item 81 Home Together 2030; item 16; items 10, 14, 15) and Dec. 8 minutes; Oakland Dec. 15 Council actions on 27-0214 and 27-0292 (minutes draft); Berkeley Dec. 15 item 8 annotated agenda; SF Prop. C introduced text/file number; Measure W Dec. 30 agenda; Gilroy joint status report Dec. 28 and TRO end Jan. 12, 2027;"
+            "note": "First Circuit supplemental briefs on H.R. 1520 due Dec. 16 5 p.m. and stay ruling (HUD reply not visible); HUD Tier 1 awards (administrative stay to Dec. 23); H.R. 1520 sec. 175 trigger if no final FY2026 CoC awards by Jan. 1, 2027; Alameda BOS Dec. 15 outcomes (item 81 Home Together 2030; item 16; items 10, 14, 15) and Dec. 8 minutes; Oakland Dec. 15 Council actions on 27-0214 and 27-0292 (minutes draft); Berkeley Dec. 15 item 8 annotated agenda; SF Prop. C introduced text/file number; Measure W Dec. 30 agenda; Gilroy joint status report Dec. 28 and TRO end Jan. 12, 2027; Flex Pools applications listed due Dec. 17 at 5 p.m. PST; check closure/extension and reconcile funding figures."
           },
           "bibliography": {
             "status": "NOT_STARTED",
@@ -2486,7 +2539,8 @@
           "contradictions_uncertainties": {
             "status": "INTAKE_ONLY",
             "record_ids": [
-              "CLM-US-HUD-2026-12-14-IMPLEMENTATION-PAGE-OUTDATED"
+              "CLM-US-HUD-2026-12-14-IMPLEMENTATION-PAGE-OUTDATED",
+              "FUND-CA-2026-11-23-FLEX-POOLS-RFA-REVIEW"
             ],
             "note": "Retrieved HUD webpage not reconciled with the court order."
           }
@@ -2656,6 +2710,26 @@
           {
             "type": "follows_from",
             "target": "LIT-US-CAND-2026-12-14-GILROY-TRO-EXTENSION"
+          }
+        ]
+      },
+      {
+        "id": "UPD-2026-12-17-FLEX-POOLS-FUNDING-SCOPE",
+        "status": "PARTIALLY VERIFIED",
+        "evidence_tier": 1,
+        "last_verified": "2026-12-17",
+        "source_urls": [
+          "https://www.dhcs.ca.gov/wp-content/uploads/2026/11/Flexible-Housing-Subsidy-Pools-RFA-Investment-Grants.pdf",
+          "https://www.dhcs.ca.gov/news/stakeholder-news-november-9-2026/",
+          "https://www.dhcs.ca.gov/news/stakeholder-news-november-16-2026/"
+        ],
+        "prior_state": "Existing headline presented the announcement's up-to-$60-million figure without the later RFA summary.",
+        "what_changed": "Headline made amount-neutral; dated public update gives both figures, discloses unresolved reconciliation and preserves the November 12 review.",
+        "scope": "Verification update to NA-2026-11-09-CA-FLEX-POOLS-RFA; not a verified funding reduction or award.",
+        "relationships": [
+          {
+            "type": "associated_with",
+            "target": "FUND-CA-2026-11-23-FLEX-POOLS-RFA-REVIEW"
           }
         ]
       }
@@ -5362,6 +5436,54 @@
           "item": "Other areas",
           "label": "NO ACTION",
           "decision": "No photo, journalist, logo or layout changes; no reporting removed. December digest incomplete and November held. No new branded export warranted; Canva/documents not used.",
+          "source_urls": []
+        }
+      ]
+    },
+    {
+      "review_date": "2026-12-17",
+      "ledger": "newsroom run 2026-12-17",
+      "dispositions": [
+        {
+          "item": "Flex Pools RFA",
+          "label": "PARTIALLY VERIFIED / EXISTING COVERAGE UPDATED",
+          "decision": "Initial official PDF retrieval supplied revised summary; subsequent page retrieval failed. Preserve both funding scopes and historical review; deadline not described as passed before 5 p.m. PST.",
+          "source_urls": [
+            "https://www.dhcs.ca.gov/wp-content/uploads/2026/11/Flexible-Housing-Subsidy-Pools-RFA-Investment-Grants.pdf",
+            "https://www.dhcs.ca.gov/news/stakeholder-news-november-9-2026/",
+            "https://www.dhcs.ca.gov/news/stakeholder-news-november-16-2026/"
+          ]
+        },
+        {
+          "item": "Regional and federal intake",
+          "label": "NO ADDITIONAL NEW DISPOSITION VERIFIED",
+          "decision": "Regional searches returned largely older reporting. First Circuit Justia docket explicitly last retrieved December 1; CourtListener unavailable. No absence of later orders inferred; no new ruling or award published.",
+          "source_urls": [
+            "https://dockets.justia.com/docket/circuit-courts/ca1/26-2354",
+            "https://www.courtlistener.com/docket/75244401/national-alliance-to-end-homelessness-v-us-department-of-housing-and/"
+          ]
+        },
+        {
+          "item": "Oaklandside watch",
+          "label": "NO ALERT",
+          "decision": "Official page unavailable; no explicit reopening verified. No pitch/contact.",
+          "source_urls": [
+            "https://oaklandside.org/2020/08/21/want-to-write-or-report-for-the-oaklandside-as-a-freelancer/"
+          ]
+        },
+        {
+          "item": "Site delivery",
+          "label": "MISMATCH PERSISTS",
+          "decision": "Canonical /news rendered 91 items with October newest; opening Vercel production ef2c2d0 READY rendered 117 including December. Canonical at 1363px had no horizontal overflow, visible Lovable text, matching metadata or img missing alt. Dark mode observed; mobile, contrast and light toggle not tested this run. Browser became unavailable before release verification. DNS/auth/payment untouched.",
+          "source_urls": [
+            "https://bayevidence.com/news",
+            "https://bay-evidence-eabsa2b0p-mysticquestions-projects.vercel.app/news"
+          ]
+        },
+        {
+          "item": "Other areas",
+          "label": "NO ACTION",
+          "decision": "No layout, logo, photography, journalist or branded export changes warranted by this focused verification update. No reporting removed. Monthly package remains incomplete. Local execution environment went offline; use repository CI. Lovable discovery result interrupted by runtime replacement; no Lovable edit claimed.",
           "source_urls": []
         }
       ]
