@@ -1,7 +1,92 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-16T13:47:02.248Z",
+  "updatedAt": "2026-12-17T13:47:00.248Z",
   "candidates": [
+    {
+      "provisionalId": "BE-CAND-8f94b632a29daa3f",
+      "dedupeKey": "doi:10.1007/s11606-026-11038-6",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "San Francisco Bay Area housing instability displacement homelessness",
+      "title": "Excess Hospital Days and Incremental Costs Associated with Housing Dependence and Homelessness in General Medicine: A Cohort Study",
+      "authors": [
+        "Jong-Wook Ban",
+        "David Meltzer"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s11606-026-11038-6",
+      "canonicalUrl": "https://doi.org/10.1007/s11606-026-11038-6",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-17T13:47:00.248Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "housing instability",
+        "homelessness policy",
+        "permanent supportive housing",
+        "housing vouchers",
+        "behavioral health housing",
+        "public spending housing",
+        "homelessness contracts",
+        "housing production affordable housing"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
+    {
+      "provisionalId": "BE-CAND-c9dc3904d5535e24",
+      "dedupeKey": "doi:10.1186/s12939-026-03160-y",
+      "sourceClass": "SCHOLARLY_RESEARCH",
+      "evidenceTier": "B",
+      "editorialState": "PENDING_REVIEW",
+      "evidenceQualityState": "PENDING_REVIEW",
+      "freshnessState": "CURRENT",
+      "discoveryMethod": "CROSSREF_API",
+      "discoveryQuery": "Bay Area behavioral health housing homelessness",
+      "title": "Heat-related morbidity, mortality, and healthcare utilisation among people experiencing homelessness and socially disadvantaged populations: a scoping review",
+      "authors": [
+        "Temesgen Yihunie Akalu",
+        "Matthew Anthony Borg",
+        "Olga Anikeeva",
+        "Jember Azanew",
+        "Yohannes Tefera Damtew",
+        "Blesson Mathew Varghese",
+        "Firehiwot Fentahun Alamirew",
+        "Peng Bi"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1186/s12939-026-03160-y",
+      "canonicalUrl": "https://doi.org/10.1186/s12939-026-03160-y",
+      "publicationDate": "2026-12-17",
+      "retrievalDate": "2026-12-17T13:47:00.248Z",
+      "referencePeriod": null,
+      "geographies": [],
+      "topics": [
+        "homelessness policy",
+        "behavioral health housing",
+        "homelessness contracts"
+      ],
+      "summary": null,
+      "methodologyNotes": null,
+      "limitations": [
+        "Bibliographic metadata discovery only; full study must be read before claims are synthesized."
+      ],
+      "corroborationRequirements": [
+        "Review methods, sample, geography, outcome definitions, and limitations before publication."
+      ],
+      "relatedRecordIds": []
+    },
     {
       "provisionalId": "BE-CAND-0f90abcb7a04b16f",
       "dedupeKey": "url:https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnhyMjRwUzhKMXlRUnMxUC02SEJDYm14Y2tYeVFkcHJGY0tTZXZvQXI3WldaVng3cDlwc3hYdXdsdzY4cjU5UW5Cbjh6ZE1Hd2syMlloQkVySm1MM2hLbVA2UEFFTFM1dmJPNXJVVHRzZVI1N2dhWjlMWWtrZ2sweUtkc1hJWVZCNktmd2Vpa2c?oc=5",
