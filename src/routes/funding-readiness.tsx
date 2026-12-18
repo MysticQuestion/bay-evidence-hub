@@ -146,6 +146,14 @@ function FundingReadinessPage() {
               >
                 Download Policy Packet (PDF) ↓
               </a>
+              <a
+                href="https://github.com/MysticQuestion/bay-evidence-hub/tree/main/docs/funding"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border border-border px-4 py-2.5 text-sm font-semibold hover:border-primary"
+              >
+                Public Git Provenance ↗
+              </a>
             </div>
           </div>
 

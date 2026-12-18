@@ -252,6 +252,13 @@ export function SiteFooter() {
               <a href="/documents/bay-evidence-governance-and-funding-packet-2026.pdf" download>
                 Download policy packet (PDF) ↓
               </a>
+              <a
+                href="https://github.com/MysticQuestion/bay-evidence-hub/tree/main/docs/funding"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Public policy repo (GitHub) ↗
+              </a>
               <a href={SUPPORT_URL}>Funder &amp; fiscal-sponsor inquiries ↗</a>
             </nav>
           </div>
