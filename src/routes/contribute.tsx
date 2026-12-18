@@ -259,7 +259,7 @@ function ContributePage() {
                   <FormField
                     id="relatedSourceId"
                     label="Related Bay Evidence source ID"
-                    hint="Optional: if this submission relates to an existing Bay Evidence record, enter its ID (e.g. BAHEC-001)."
+                    hint="Optional: if this submission relates to an existing Bay Evidence record, enter its ID (e.g. BE-SRC-001)."
                     error={fieldError("relatedSourceId")}
                   >
                     <input

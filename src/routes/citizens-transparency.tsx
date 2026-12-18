@@ -265,7 +265,7 @@ function CitizensTransparencyHome() {
               </Link>
             </div>
             <div className="border border-[var(--stone-paper)]/25 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[.14em] text-[var(--stone-paper)]/75 sm:px-3 sm:text-[10px] sm:tracking-[.16em]">
-              Public beta · Reviewed 22 Sep 2026
+              Public beta · Updated Dec 2026
             </div>
           </div>
 
@@ -283,12 +283,12 @@ function CitizensTransparencyHome() {
                 A public-interest civic intelligence center for people who need evidence, procedural leverage, and a reliable starting point.
               </p>
               <div className="mt-6 flex flex-wrap gap-3 sm:mt-7">
-                <a href="#field-guide" className="inline-flex min-h-11 items-center gap-2 border border-[var(--stone-paper)] bg-[var(--stone-paper)] px-4 py-2 text-sm font-semibold text-[var(--stone-ink)] hover:bg-transparent hover:text-[var(--stone-paper)]">
-                  Get the field guide <Download size={16} aria-hidden="true" />
+                <a href="#records-workbench" className="inline-flex min-h-11 items-center gap-2 border border-[var(--stone-paper)] bg-[var(--stone-paper)] px-4 py-2 text-sm font-semibold text-[var(--stone-ink)] hover:bg-transparent hover:text-[var(--stone-paper)]">
+                  Open CPRA / FOIA builder <ArrowRight size={16} aria-hidden="true" />
                 </a>
-                <a href="/citizens-transparency/projects" className="inline-flex min-h-11 items-center gap-2 border border-[var(--stone-paper)]/55 px-4 py-2 text-sm font-semibold hover:border-[var(--stone-paper)] hover:bg-[var(--stone-paper)] hover:text-[var(--stone-ink)]">
-                  Choose a path <ArrowRight size={16} aria-hidden="true" />
-                </a>
+                <Link to="/kits" className="inline-flex min-h-11 items-center gap-2 border border-[var(--stone-paper)]/55 px-4 py-2 text-sm font-semibold hover:border-[var(--stone-paper)] hover:bg-[var(--stone-paper)] hover:text-[var(--stone-ink)]">
+                  Civic &amp; outreach kits <Download size={16} aria-hidden="true" />
+                </Link>
               </div>
             </div>
           </div>
@@ -312,24 +312,25 @@ function CitizensTransparencyHome() {
           aria-labelledby="cti-guide-integrity-review"
           className="border-b border-border bg-card"
         >
-          <div className="mx-auto grid max-w-7xl gap-6 px-6 py-10 md:grid-cols-[.55fr_1.45fr]">
-            <div className="small-caps text-xs text-brick">Field guide status</div>
+          <div className="mx-auto grid max-w-7xl gap-6 px-6 py-8 md:grid-cols-[.55fr_1.45fr]">
+            <div className="small-caps text-xs text-brick">Tools &amp; release status</div>
             <div>
-              <h2 id="cti-guide-integrity-review" className="font-serif text-3xl sm:text-4xl">
-                Download temporarily unavailable
+              <h2 id="cti-guide-integrity-review" className="font-serif text-2xl sm:text-3xl">
+                Interactive records workbench &amp; downloadable kits active
               </h2>
-              <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
-                Bay Evidence paused new signups and downloads on September 23 after a document-integrity
-                review found the current file incomplete. A corrected, source-checked edition will return
-                only after the PDF and data-protection checks pass.
+              <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+                The browser-local California CPRA and federal FOIA request generator, CSV evidence
+                log template, and 60+ verified government-record entry points below are active with
+                zero server-side data retention. Printable community field guides are available in{" "}
+                <Link to="/flyers" className="font-semibold text-brick hover:underline">
+                  Flyers &amp; Field Guides
+                </Link>
+                , while the earlier standalone September CTI PDF remains retired as logged in{" "}
+                <Link to="/corrections" className="font-semibold text-brick hover:underline">
+                  Public Corrections
+                </Link>
+                .
               </p>
-              <Link
-                to="/corrections"
-                className="mt-5 inline-flex min-h-11 items-center gap-2 border border-primary px-4 py-2 text-sm font-semibold text-primary hover:bg-primary hover:text-primary-foreground"
-              >
-                Review the public correction
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
             </div>
           </div>
         </section>

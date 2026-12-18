@@ -82,20 +82,34 @@ function AboutContactPage() {
         </section>
 
         <section className="border-y border-border py-8">
-          <div className="small-caps text-xs text-brick">Publisher</div>
+          <div className="small-caps text-xs text-brick">Masthead & publisher</div>
           <div className="mt-5 grid gap-7 md:grid-cols-[1fr_2fr]">
             <div>
-              <h2 className="font-serif text-3xl">Pure Street™</h2>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Publisher of Bay Evidence.
+              <h2 className="font-serif text-3xl">Eric-Michael Wilson, II</h2>
+              <p className="mt-2 font-mono text-xs uppercase tracking-wider text-brick">
+                Founder & Editor-in-Chief
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                West Oakland, California · UC Berkeley graduate · Published by Pure Street™
               </p>
             </div>
             <div className="space-y-3 text-sm leading-relaxed text-foreground/85">
               <p>
-                Editorial decisions currently include source selection, verification thresholds,
+                Based in West Oakland, California, and a graduate of the University of California,
+                Berkeley, Eric-Michael Wilson, II founded Bay Evidence under Pure Street™ to build a
+                primary-record, public-interest reporting and research archive on housing
+                insecurity, homelessness, displacement, and public-system accountability across the
+                San Francisco Bay Area.
+              </p>
+              <p>
+                Editorial decisions—including source selection, verification thresholds,
                 corrections, publication timing, framing, and whether sensitive material is
-                necessary to a public-interest finding. As the project develops, governance and
-                editorial roles will be disclosed here rather than implied.
+                necessary to a public-interest finding—rest with the Editor-in-Chief. Governance
+                policies, budget planning, and grant-readiness materials are published openly on{" "}
+                <Link to="/funding-readiness" className="font-semibold text-brick hover:underline">
+                  Grant Readiness & Governance
+                </Link>
+                .
               </p>
             </div>
           </div>

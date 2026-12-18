@@ -1,34 +1,17 @@
 # Bay Evidence Work Samples and Original Reporting
 
-**Prepared:** August 22, 2026
+**Updated:** December 18, 2026  
+**Founder & Editor-in-Chief:** Eric-Michael Wilson, II (West Oakland, CA · UC Berkeley graduate)
 
-Bay Evidence is developing an independent, source-centered publication focused on housing insecurity, homelessness, displacement, public spending, and institutional accountability in the Bay Area.
+Bay Evidence publishes primary-record accountability reporting, quantitative evidence briefs, monthly syntheses, and print-ready frontline survival guides on housing insecurity, homelessness, displacement, and public spending in the San Francisco Bay Area.
 
-## Work sample 1
+## Selected Original Work Samples
 
-**Beyond Visibility: Reconciling San Francisco’s 2026 Point-in-Time Reductions with Longitudinal Housing Retention**
-
-- **Format:** Long-form evidence report
-- **Question:** What can a point-in-time reduction establish, and what remains unknown about housing retention and returns to homelessness?
-- **Method:** Comparative reading of count data, methodology materials, research literature, and limitations.
-- **Route:** `/reports/2026-pit-demographic-divergence`
-
-## Work sample 2
-
-**California at the Edge of the American Housing Crisis**
-
-- **Format:** Literature review and evidence synthesis
-- **Question:** How do housing costs, poverty, displacement, public systems, and homelessness research fit together?
-- **Method:** Scholarly and institutional literature review with source and methodology notes.
-- **Route:** `/reports/california-at-edge-of-the-american-housing-crisis`
-
-## Work sample 3
-
-**Bay Area Housing, Homelessness, and Public-Systems Evidence Desk**
-
-- **Format:** Ongoing source ledger and public news archive
-- **Question:** What changes in law, funding, programs, counts, contracts, and public reporting materially affect the Bay Area?
-- **Method:** Public-source intake, editorial review, regional filtering, duplicate control, source-link tracking, and methodology notes.
-- **Routes:** `/news`, `/library`, `/changes`, `/timeline`
-
-Before submitting this index to a funder, confirm that each route is public and that each description matches the current page. Unpublished work must not be presented as completed reporting.
+1. **Oakland Homelessness Strategic Action Plan: Planned Scale vs. Documented Funding** *(Follow the Money Brief No. 12 · December 2026)* — `/reports/oakland-homelessness-strategic-action-plan-funding-gap`
+2. **Alameda County (CA-502) HUD System Performance Measures, FY 2022–2025** *(Evidence Brief No. 11 · December 2026)* — `/reports/ca502-system-performance-2022-2025`
+3. **Alameda County and Oakland Eviction Filings After Local Moratoria** *(Evidence Brief No. 10 · December 2026)* — `/reports/alameda-oakland-evictions-return-pre-pandemic`
+4. **Alameda County Measure W Home Together Fund: Five-Year Plan vs. Board Approvals** *(Follow the Money Brief No. 05 · December 2026)* — `/reports/measure-w-home-together-fund-plan-vs-approvals`
+5. **Beyond Visibility: Reconciling San Francisco’s 2026 Point-in-Time Reductions with Longitudinal Housing Retention** *(Flagship Evidence Report No. 02 · July 2026)* — `/reports/2026-pit-demographic-divergence`
+6. **California at the Edge of the American Housing Crisis** *(Flagship Literature Synthesis No. 01 · July 2026)* — `/reports/california-at-edge-of-the-american-housing-crisis`
+7. **The Bay Area Homelessness & Shelter Survival Guide (76-Page Field Manual) & Emergency Route Cards** *(Public Resource Library · November 2026)* — `/flyers`
+8. **Bay Area Housing, Homelessness & Public-Systems Live Newsroom Desk** *(117+ reviewed intake records & Monthly Evidence Digests)* — `/newsroom`, `/news`, `/newsletters`

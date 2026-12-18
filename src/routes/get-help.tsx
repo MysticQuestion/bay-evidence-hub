@@ -171,6 +171,41 @@ function GetHelpPage() {
             <strong>Important:</strong> Bay Evidence is an independent research publication, not an emergency, shelter-placement, or case-management provider. Capacity, eligibility, hours, and intake rules change. <strong>Call before traveling and verify directly with the program.</strong>
           </div>
 
+          <section aria-labelledby="printable-field-guides" className="mt-6 border border-border bg-card p-5">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <div className="small-caps text-xs text-brick">Printable flyers & survival manual</div>
+              <Link to="/flyers" className="text-xs font-semibold text-brick hover:underline">
+                Open full flyers & guides library →
+              </Link>
+            </div>
+            <div className="mt-4 grid gap-3 md:grid-cols-3">
+              <a
+                href="/downloads/bay-evidence-oakland-211-shelter-resources.pdf"
+                download="Bay_Evidence_Oakland_211_Shelter_Resources_Flyer.pdf"
+                className="border border-border bg-background p-3.5 text-sm transition hover:border-brick"
+              >
+                <span className="block font-mono text-[10px] uppercase text-brick">1-Page Flyer · Oakland</span>
+                <strong className="mt-1 block font-serif text-lg">Oakland 2-1-1 Shelter Resources PDF ↓</strong>
+              </a>
+              <a
+                href="/downloads/bay-evidence-shelter-emergency-quick-start-card-2026.pdf"
+                download="Bay_Evidence_Shelter_Emergency_Quick_Start_Card_2026.pdf"
+                className="border border-border bg-background p-3.5 text-sm transition hover:border-brick"
+              >
+                <span className="block font-mono text-[10px] uppercase text-brick">1-Page Card · 3 Counties</span>
+                <strong className="mt-1 block font-serif text-lg">Emergency Shelter Route Card PDF ↓</strong>
+              </a>
+              <a
+                href="/downloads/bay-evidence-homelessness-and-shelter-survival-guide-2026.pdf"
+                download="Bay_Evidence_Homelessness_and_Shelter_Survival_Guide_2026.pdf"
+                className="border border-border bg-background p-3.5 text-sm transition hover:border-brick"
+              >
+                <span className="block font-mono text-[10px] uppercase text-brick">76-Page Field Manual</span>
+                <strong className="mt-1 block font-serif text-lg">Bay Area Shelter Survival Guide PDF ↓</strong>
+              </a>
+            </div>
+          </section>
+
           <section aria-labelledby="county-start" className="mt-8">
             <div className="small-caps text-xs text-brick">County-first entry</div>
             <h2 id="county-start" className="mt-2 font-serif text-3xl">Choose the county where you need services</h2>

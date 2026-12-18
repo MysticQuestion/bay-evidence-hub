@@ -92,12 +92,21 @@ function EvidenceReportPage() {
             </div>
             <aside className="border-t-2 border-[var(--stone-ink)] pt-4">
               <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Publication</div>
-              <p className="mt-2 font-serif text-lg leading-relaxed">Bay Evidence reporting desk</p>
-              <p className="mt-1 text-sm text-muted-foreground">Online edition · {report.displayDate}</p>
-              <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
-                Every figure links to a primary record in the source list. Bay Evidence calculations are marked as
-                analysis. No PDF edition yet.
+              <p className="mt-2 font-serif text-lg leading-relaxed">Eric-Michael Wilson, II</p>
+              <p className="mt-0.5 text-xs text-muted-foreground">
+                Bay Evidence reporting desk · {report.displayDate}
               </p>
+              <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
+                Every figure links to a primary record in the source list. Bay Evidence calculations
+                are marked as analysis. Formatted for web and letter-size print/PDF export.
+              </p>
+              <button
+                type="button"
+                onClick={() => window.print()}
+                className="mt-4 w-full border border-primary px-3 py-2 text-xs font-semibold text-primary hover:bg-primary hover:text-primary-foreground"
+              >
+                Print / Save as PDF
+              </button>
             </aside>
           </div>
         </div>

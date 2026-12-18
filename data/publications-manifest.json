@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-18",
+  "note": "Automated and editor-approved registry of Bay Evidence public-service flyers, field guides, monthly digest newsletters, and institutional kits. Public files must exist under public/ and pass scripts/check-public-assets.mjs.",
+  "flyers_and_guides": [
+    {
+      "id": "FLYER-OAK-211-2026-11",
+      "title": "Oakland 2-1-1 Shelter & Local Assistance Flyer",
+      "category": "Public-service flyer",
+      "geography": "Oakland · Alameda County",
+      "edition": "Updated November 2026",
+      "pages": "1 page (print-ready)",
+      "pdf_url": "/downloads/bay-evidence-oakland-211-shelter-resources.pdf",
+      "preview_image": "/images/bay-evidence-oakland-211-shelter-resources.jpg",
+      "status": "PUBLISHED",
+      "last_verified": "2026-11-15"
+    },
+    {
+      "id": "FLYER-BAY-QUICK-CARD-2026-11",
+      "title": "One-Page Emergency Shelter Route Card (Field Appendix A)",
+      "category": "Outreach route card",
+      "geography": "Alameda · Contra Costa · San Francisco",
+      "edition": "November 2026",
+      "pages": "1 page (with local outreach agency stamp block)",
+      "pdf_url": "/downloads/bay-evidence-shelter-emergency-quick-start-card-2026.pdf",
+      "status": "PUBLISHED",
+      "last_verified": "2026-11-07"
+    },
+    {
+      "id": "GUIDE-BAY-SURVIVAL-MANUAL-2026-11",
+      "title": "The Bay Area Homelessness & Shelter Survival Guide",
+      "category": "Three-county field manual",
+      "geography": "Alameda · Contra Costa · San Francisco",
+      "edition": "First Researched Edition · November 2026",
+      "pages": "76 pages · 95 resource records · 72 primary sources",
+      "pdf_url": "/downloads/bay-evidence-homelessness-and-shelter-survival-guide-2026.pdf",
+      "status": "PUBLISHED",
+      "last_verified": "2026-11-07"
+    }
+  ],
+  "newsletters_and_digests": [
+    {
+      "id": "DIGEST-2026-10",
+      "period": "2026-10",
+      "title": "October 2026 Monthly Evidence Digest",
+      "version": "1.0",
+      "status": "FINAL_PUBLISHED",
+      "published_at": "2026-11-01",
+      "web_url": "/week-in-evidence",
+      "pdf_url": "/documents/Bay_Evidence_Monthly_Digest_October_2026.pdf"
+    },
+    {
+      "id": "DIGEST-2026-09",
+      "period": "2026-09",
+      "title": "September 2026 Monthly Evidence Digest",
+      "version": "1.0",
+      "status": "FINAL_PUBLISHED",
+      "published_at": "2026-10-05",
+      "pdf_url": "/documents/Bay_Evidence_Monthly_Digest_September_2026.pdf"
+    }
+  ]
+}

@@ -148,7 +148,7 @@ function ReportsArchivePage() {
                     </a>
                   ) : (
                     <span className="border border-border px-4 py-2 text-center text-xs text-muted-foreground">
-                      Online edition only
+                      Web &amp; print edition
                     </span>
                   )}
                 </div>

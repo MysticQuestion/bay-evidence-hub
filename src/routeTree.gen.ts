@@ -29,18 +29,22 @@ import { Route as DataQualityRouteImport } from './routes/data-quality'
 import { Route as DevelopmentsRouteImport } from './routes/developments'
 import { Route as DocumentsRouteImport } from './routes/documents'
 import { Route as EvidenceBriefRouteImport } from './routes/evidence-brief'
+import { Route as FlyersRouteImport } from './routes/flyers'
 import { Route as FollowTheMoneyRouteImport } from './routes/follow-the-money'
 import { Route as FundingReadinessRouteImport } from './routes/funding-readiness'
 import { Route as GetHelpRouteImport } from './routes/get-help'
 import { Route as GraphRouteImport } from './routes/graph'
 import { Route as HousingGapRouteImport } from './routes/housing-gap'
 import { Route as JournalismRouteImport } from './routes/journalism'
+import { Route as KitsRouteImport } from './routes/kits'
 import { Route as LatestIntakeRouteImport } from './routes/latest-intake'
 import { Route as LibraryRouteImport } from './routes/library'
 import { Route as MethodologyRouteImport } from './routes/methodology'
 import { Route as ModerationPolicyRouteImport } from './routes/moderation-policy'
 import { Route as NewsRouteImport } from './routes/news'
 import { Route as NewsDotxmlRouteImport } from './routes/news[.]xml'
+import { Route as NewslettersRouteImport } from './routes/newsletters'
+import { Route as NewsroomRouteImport } from './routes/newsroom'
 import { Route as Oak311RouteImport } from './routes/oak-311'
 import { Route as OaklandHousingVideoLibraryRouteImport } from './routes/oakland-housing-video-library'
 import { Route as OrganizationsRouteImport } from './routes/organizations'
@@ -184,6 +188,11 @@ const EvidenceBriefRoute = EvidenceBriefRouteImport.update({
   path: '/evidence-brief',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FlyersRoute = FlyersRouteImport.update({
+  id: '/flyers',
+  path: '/flyers',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FollowTheMoneyRoute = FollowTheMoneyRouteImport.update({
   id: '/follow-the-money',
   path: '/follow-the-money',
@@ -214,6 +223,11 @@ const JournalismRoute = JournalismRouteImport.update({
   path: '/journalism',
   getParentRoute: () => rootRouteImport,
 } as any)
+const KitsRoute = KitsRouteImport.update({
+  id: '/kits',
+  path: '/kits',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LatestIntakeRoute = LatestIntakeRouteImport.update({
   id: '/latest-intake',
   path: '/latest-intake',
@@ -242,6 +256,16 @@ const NewsRoute = NewsRouteImport.update({
 const NewsDotxmlRoute = NewsDotxmlRouteImport.update({
   id: '/news.xml',
   path: '/news.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NewslettersRoute = NewslettersRouteImport.update({
+  id: '/newsletters',
+  path: '/newsletters',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NewsroomRoute = NewsroomRouteImport.update({
+  id: '/newsroom',
+  path: '/newsroom',
   getParentRoute: () => rootRouteImport,
 } as any)
 const Oak311Route = Oak311RouteImport.update({
@@ -483,18 +507,22 @@ export interface FileRoutesByFullPath {
   '/developments': typeof DevelopmentsRoute
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
+  '/flyers': typeof FlyersRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
   '/funding-readiness': typeof FundingReadinessRoute
   '/get-help': typeof GetHelpRoute
   '/graph': typeof GraphRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
+  '/kits': typeof KitsRoute
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
   '/moderation-policy': typeof ModerationPolicyRoute
   '/news': typeof NewsRoute
   '/news.xml': typeof NewsDotxmlRoute
+  '/newsletters': typeof NewslettersRoute
+  '/newsroom': typeof NewsroomRoute
   '/oak-311': typeof Oak311Route
   '/oakland-housing-video-library': typeof OaklandHousingVideoLibraryRoute
   '/organizations': typeof OrganizationsRoute
@@ -559,18 +587,22 @@ export interface FileRoutesByTo {
   '/developments': typeof DevelopmentsRoute
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
+  '/flyers': typeof FlyersRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
   '/funding-readiness': typeof FundingReadinessRoute
   '/get-help': typeof GetHelpRoute
   '/graph': typeof GraphRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
+  '/kits': typeof KitsRoute
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
   '/moderation-policy': typeof ModerationPolicyRoute
   '/news': typeof NewsRoute
   '/news.xml': typeof NewsDotxmlRoute
+  '/newsletters': typeof NewslettersRoute
+  '/newsroom': typeof NewsroomRoute
   '/oak-311': typeof Oak311Route
   '/oakland-housing-video-library': typeof OaklandHousingVideoLibraryRoute
   '/organizations': typeof OrganizationsRoute
@@ -636,18 +668,22 @@ export interface FileRoutesById {
   '/developments': typeof DevelopmentsRoute
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
+  '/flyers': typeof FlyersRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
   '/funding-readiness': typeof FundingReadinessRoute
   '/get-help': typeof GetHelpRoute
   '/graph': typeof GraphRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
+  '/kits': typeof KitsRoute
   '/latest-intake': typeof LatestIntakeRoute
   '/library': typeof LibraryRoute
   '/methodology': typeof MethodologyRoute
   '/moderation-policy': typeof ModerationPolicyRoute
   '/news': typeof NewsRoute
   '/news.xml': typeof NewsDotxmlRoute
+  '/newsletters': typeof NewslettersRoute
+  '/newsroom': typeof NewsroomRoute
   '/oak-311': typeof Oak311Route
   '/oakland-housing-video-library': typeof OaklandHousingVideoLibraryRoute
   '/organizations': typeof OrganizationsRoute
@@ -714,18 +750,22 @@ export interface FileRouteTypes {
     | '/developments'
     | '/documents'
     | '/evidence-brief'
+    | '/flyers'
     | '/follow-the-money'
     | '/funding-readiness'
     | '/get-help'
     | '/graph'
     | '/housing-gap'
     | '/journalism'
+    | '/kits'
     | '/latest-intake'
     | '/library'
     | '/methodology'
     | '/moderation-policy'
     | '/news'
     | '/news.xml'
+    | '/newsletters'
+    | '/newsroom'
     | '/oak-311'
     | '/oakland-housing-video-library'
     | '/organizations'
@@ -790,18 +830,22 @@ export interface FileRouteTypes {
     | '/developments'
     | '/documents'
     | '/evidence-brief'
+    | '/flyers'
     | '/follow-the-money'
     | '/funding-readiness'
     | '/get-help'
     | '/graph'
     | '/housing-gap'
     | '/journalism'
+    | '/kits'
     | '/latest-intake'
     | '/library'
     | '/methodology'
     | '/moderation-policy'
     | '/news'
     | '/news.xml'
+    | '/newsletters'
+    | '/newsroom'
     | '/oak-311'
     | '/oakland-housing-video-library'
     | '/organizations'
@@ -866,18 +910,22 @@ export interface FileRouteTypes {
     | '/developments'
     | '/documents'
     | '/evidence-brief'
+    | '/flyers'
     | '/follow-the-money'
     | '/funding-readiness'
     | '/get-help'
     | '/graph'
     | '/housing-gap'
     | '/journalism'
+    | '/kits'
     | '/latest-intake'
     | '/library'
     | '/methodology'
     | '/moderation-policy'
     | '/news'
     | '/news.xml'
+    | '/newsletters'
+    | '/newsroom'
     | '/oak-311'
     | '/oakland-housing-video-library'
     | '/organizations'
@@ -943,18 +991,22 @@ export interface RootRouteChildren {
   DevelopmentsRoute: typeof DevelopmentsRoute
   DocumentsRoute: typeof DocumentsRoute
   EvidenceBriefRoute: typeof EvidenceBriefRoute
+  FlyersRoute: typeof FlyersRoute
   FollowTheMoneyRoute: typeof FollowTheMoneyRoute
   FundingReadinessRoute: typeof FundingReadinessRoute
   GetHelpRoute: typeof GetHelpRoute
   GraphRoute: typeof GraphRoute
   HousingGapRoute: typeof HousingGapRoute
   JournalismRoute: typeof JournalismRoute
+  KitsRoute: typeof KitsRoute
   LatestIntakeRoute: typeof LatestIntakeRoute
   LibraryRoute: typeof LibraryRoute
   MethodologyRoute: typeof MethodologyRoute
   ModerationPolicyRoute: typeof ModerationPolicyRoute
   NewsRoute: typeof NewsRoute
   NewsDotxmlRoute: typeof NewsDotxmlRoute
+  NewslettersRoute: typeof NewslettersRoute
+  NewsroomRoute: typeof NewsroomRoute
   Oak311Route: typeof Oak311Route
   OaklandHousingVideoLibraryRoute: typeof OaklandHousingVideoLibraryRoute
   OrganizationsRoute: typeof OrganizationsRoute
@@ -1127,6 +1179,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EvidenceBriefRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/flyers': {
+      id: '/flyers'
+      path: '/flyers'
+      fullPath: '/flyers'
+      preLoaderRoute: typeof FlyersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/follow-the-money': {
       id: '/follow-the-money'
       path: '/follow-the-money'
@@ -1169,6 +1228,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof JournalismRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/kits': {
+      id: '/kits'
+      path: '/kits'
+      fullPath: '/kits'
+      preLoaderRoute: typeof KitsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/latest-intake': {
       id: '/latest-intake'
       path: '/latest-intake'
@@ -1209,6 +1275,20 @@ declare module '@tanstack/react-router' {
       path: '/news.xml'
       fullPath: '/news.xml'
       preLoaderRoute: typeof NewsDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/newsletters': {
+      id: '/newsletters'
+      path: '/newsletters'
+      fullPath: '/newsletters'
+      preLoaderRoute: typeof NewslettersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/newsroom': {
+      id: '/newsroom'
+      path: '/newsroom'
+      fullPath: '/newsroom'
+      preLoaderRoute: typeof NewsroomRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/oak-311': {
@@ -1616,18 +1696,22 @@ const rootRouteChildren: RootRouteChildren = {
   DevelopmentsRoute: DevelopmentsRoute,
   DocumentsRoute: DocumentsRoute,
   EvidenceBriefRoute: EvidenceBriefRoute,
+  FlyersRoute: FlyersRoute,
   FollowTheMoneyRoute: FollowTheMoneyRoute,
   FundingReadinessRoute: FundingReadinessRoute,
   GetHelpRoute: GetHelpRoute,
   GraphRoute: GraphRoute,
   HousingGapRoute: HousingGapRoute,
   JournalismRoute: JournalismRoute,
+  KitsRoute: KitsRoute,
   LatestIntakeRoute: LatestIntakeRoute,
   LibraryRoute: LibraryRoute,
   MethodologyRoute: MethodologyRoute,
   ModerationPolicyRoute: ModerationPolicyRoute,
   NewsRoute: NewsRoute,
   NewsDotxmlRoute: NewsDotxmlRoute,
+  NewslettersRoute: NewslettersRoute,
+  NewsroomRoute: NewsroomRoute,
   Oak311Route: Oak311Route,
   OaklandHousingVideoLibraryRoute: OaklandHousingVideoLibraryRoute,
   OrganizationsRoute: OrganizationsRoute,

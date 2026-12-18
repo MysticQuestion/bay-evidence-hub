@@ -1,16 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">Bay Evidence</title>
-  <desc id="desc">Independent research on housing, homelessness, displacement, and public systems in Alameda, San Francisco, and Contra Costa.</desc>
-  <rect width="1200" height="630" fill="#fff"/>
-  <g opacity=".035" stroke="#000">
-    <path d="M0 88H1200M0 176H1200M0 264H1200M0 352H1200M0 440H1200M0 528H1200"/>
-    <path d="M88 0V630M176 0V630M264 0V630M352 0V630M440 0V630M528 0V630M616 0V630M704 0V630M792 0V630M880 0V630M968 0V630M1056 0V630M1144 0V630"/>
+  <title id="title">Bay Evidence — Investigative Research &amp; Public Systems Accountability</title>
+  <desc id="desc">Independent primary-record reporting, public spending ledgers, and community survival resources across Alameda, San Francisco, and Contra Costa counties.</desc>
+  <defs>
+    <linearGradient id="og-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050913"/>
+      <stop offset="55%" stop-color="#0b162c"/>
+      <stop offset="100%" stop-color="#071020"/>
+    </linearGradient>
+    <linearGradient id="og-bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0f2557"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)"/>
+  <g opacity="0.09" stroke="#38bdf8">
+    <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200"/>
+    <path d="M120 0V630M240 0V630M360 0V630M480 0V630M600 0V630M720 0V630M840 0V630M960 0V630M1080 0V630"/>
   </g>
-  <circle cx="92" cy="105" r="7" fill="#1b2bd4"/>
-  <text x="122" y="126" font-family="Georgia,serif" font-size="72" font-weight="600" letter-spacing="-2" fill="#000">Bay Evidence</text>
-  <rect x="84" y="214" width="1032" height="1" fill="#000" opacity=".16"/>
-  <text x="84" y="318" font-family="Georgia,serif" font-size="48" fill="#000">Evidence before inference.</text>
-  <text x="84" y="382" font-family="monospace" font-size="18" letter-spacing="3" fill="#1b2bd4">ALAMEDA · SAN FRANCISCO · CONTRA COSTA</text>
-  <text x="84" y="526" font-family="sans-serif" font-size="25" fill="#000" opacity=".64">Housing · Homelessness · Displacement · Public systems</text>
-  <text x="84" y="574" font-family="monospace" font-size="16" fill="#000" opacity=".42">BAYEVIDENCE.COM</text>
+  <!-- Emblem accent on right -->
+  <g transform="translate(930, 155)" opacity="0.92">
+    <circle cx="95" cy="95" r="92" fill="#060c18" stroke="#2563eb" stroke-width="2.5"/>
+    <rect x="46" y="108" width="22" height="52" fill="url(#og-bar)"/>
+    <rect x="82" y="82" width="22" height="78" fill="url(#og-bar)"/>
+    <rect x="118" y="54" width="22" height="106" fill="url(#og-bar)"/>
+  </g>
+  <text x="84" y="112" font-family="monospace" font-size="16" letter-spacing="3.5" fill="#60a5fa">INDEPENDENT INVESTIGATIVE NEWSROOM · WEST OAKLAND, CA</text>
+  <text x="84" y="205" font-family="Georgia,serif" font-size="82" font-weight="600" letter-spacing="-2" fill="#f3f7fb">Bay Evidence</text>
+  <rect x="84" y="246" width="780" height="2" fill="#2563eb" opacity="0.7"/>
+  <text x="84" y="330" font-family="Georgia,serif" font-size="44" fill="#e2ecf7">What happened after the announcement?</text>
+  <text x="84" y="392" font-family="sans-serif" font-size="24" fill="#9fb6cc">Primary records, public-spending ledgers, and accountability reporting</text>
+  <text x="84" y="428" font-family="sans-serif" font-size="24" fill="#9fb6cc">on housing and homelessness across the San Francisco Bay Area.</text>
+  <text x="84" y="532" font-family="monospace" font-size="17" letter-spacing="2.5" fill="#38bdf8">ALAMEDA · SAN FRANCISCO · CONTRA COSTA</text>
+  <text x="84" y="572" font-family="monospace" font-size="15" letter-spacing="2" fill="#7c96b0">BAYEVIDENCE.COM · FOUNDED BY ERIC-MICHAEL WILSON, II</text>
 </svg>

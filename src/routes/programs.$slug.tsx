@@ -11,14 +11,14 @@ export const Route = createFileRoute("/programs/$slug")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
-      return { meta: [{ title: "Program not found · BAHEC" }, { name: "robots", content: "noindex" }] };
+      return { meta: [{ title: "Program not found · Bay Evidence" }, { name: "robots", content: "noindex" }] };
     }
     const { program } = loaderData;
     return {
       meta: [
-        { title: `${program.name} · BAHEC` },
+        { title: `${program.name} · Bay Evidence` },
         { name: "description", content: program.summary },
-        { property: "og:title", content: `${program.name} · BAHEC` },
+        { property: "og:title", content: `${program.name} · Bay Evidence` },
         { property: "og:description", content: program.summary },
         ...(program.image ? [{ property: "og:image", content: program.image.url }] : []),
       ],

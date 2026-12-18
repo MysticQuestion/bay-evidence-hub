@@ -496,11 +496,80 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
   },
   {
     path: "/week-in-evidence",
-    title: "The Week in Evidence · Bay Evidence",
+    title: "Monthly Evidence Digest · Bay Evidence",
     description:
-      "A weekly record of significant Bay Area housing and homelessness research, data releases, policy changes, audits, and reporting.",
-    changefreq: "weekly",
+      "A monthly source-linked record of significant Bay Area housing and homelessness research, data releases, policy changes, audits, and reporting.",
+    changefreq: "monthly",
     priority: 0.8,
+  },
+  {
+    path: "/newsroom",
+    title: "Newsroom · Bay Evidence",
+    description:
+      "The Bay Evidence newsroom desk: original investigations and briefs, automated editor-reviewed news intake, monthly digests, printable community flyers, and distribution kits.",
+    image: DEFAULT_OG_IMAGE,
+    changefreq: "daily",
+    priority: 0.9,
+  },
+  {
+    path: "/news",
+    title: "News Archive · Bay Evidence",
+    description:
+      "Editor-reviewed public-source news intake on housing, homelessness, displacement, and public systems across the Bay Area.",
+    changefreq: "daily",
+    priority: 0.9,
+  },
+  {
+    path: "/flyers",
+    title: "Public-Service Flyers & Field Guides · Bay Evidence",
+    description:
+      "Print-ready Bay Evidence shelter flyers, stampable three-county emergency route cards, and the 76-page Bay Area Homelessness & Shelter Survival Guide.",
+    image: DEFAULT_OG_IMAGE,
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/newsletters",
+    title: "Newsletters & Monthly Evidence Digests · Bay Evidence",
+    description:
+      "Subscribe to and download Bay Evidence Monthly Evidence Digests and source-linked newsletters tracking Bay Area housing, homelessness, and public spending.",
+    image: DEFAULT_OG_IMAGE,
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/kits",
+    title: "Outreach, Civic & Funder Kits · Bay Evidence",
+    description:
+      "Ready-to-use Bay Evidence resource bundles: Community Shelter & Outreach Distribution Kit, Civic Public-Records & Verification Kit, and Grantmaker & Press Kit.",
+    image: DEFAULT_OG_IMAGE,
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/funding-readiness",
+    title: "For Funders & Grant Readiness · Bay Evidence",
+    description:
+      "Editorial independence policies, named masthead, fiscal-sponsorship readiness, 2026–2027 budget and modular grant tiers, reporting calendar, and original work samples.",
+    image: DEFAULT_OG_IMAGE,
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/standards",
+    title: "Editorial Standards & Independence · Bay Evidence",
+    description:
+      "Bay Evidence standards for original reporting, analysis, research, corrections, funding independence, conflicts of interest, sourcing, and AI-assisted work.",
+    changefreq: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/people",
+    title: "Journalist Directory · Bay Evidence",
+    description:
+      "Public professional directory of journalists and researchers covering Bay Area housing, homelessness, and public systems.",
+    changefreq: "monthly",
+    priority: 0.7,
   },
 ];
 

@@ -22,13 +22,13 @@ const oak311QueryOptions = queryOptions({
 export const Route = createFileRoute("/oak-311")({
   head: () => ({
     meta: [
-      { title: "Live 311 — Oakland encampment reports · BAHEC" },
+      { title: "Live 311 — Oakland encampment reports · Bay Evidence" },
       {
         name: "description",
         content:
           "Live and recent Oakland OAK 311 illegal-encampment service requests, pulled from the SeeClickFix public API. Counts, backlog, and a table of the latest reports.",
       },
-      { property: "og:title", content: "Live 311 — Oakland encampment reports · BAHEC" },
+      { property: "og:title", content: "Live 311 — Oakland encampment reports · Bay Evidence" },
       {
         property: "og:description",
         content:
@@ -62,13 +62,21 @@ function Oak311Page() {
   }, [reports, status]);
 
   const fetchedAt = new Date(data.fetchedAt);
+  const fetchedAtPt = `${new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Los_Angeles",
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+  }).format(fetchedAt)} PT`;
 
   return (
     <>
       <PageHeader
         eyebrow="Live · Oakland OAK 311"
         title="Encampment-related 311 reports in Oakland"
-        lede="Live and recent illegal-encampment service requests filed through Oakland's OAK 311 system (powered by SeeClickFix). Cached for 15 minutes at the edge; refreshed on the next request."
+        lede="The 500 most recent Homeless Encampment (HOMELESS EMT) service requests recorded in Oakland's official OAK 311 open-data feed (data.oaklandca.gov). Cached for 15 minutes at the edge; complaints reflect service requests filed, not unique encampments or verified people."
       />
 
       <div className="mx-auto max-w-7xl px-6 py-10 space-y-10">
@@ -99,7 +107,7 @@ function Oak311Page() {
           <StatCard
             label="Indexed reports"
             value={reports.length.toLocaleString()}
-            sub={`fetched ${fetchedAt.toLocaleString()}`}
+            sub={`fetched ${fetchedAtPt}`}
           />
         </section>
 
@@ -110,7 +118,7 @@ function Oak311Page() {
           <div className="h-72 w-full">
             <ResponsiveContainer>
               <BarChart data={weekly} margin={{ top: 8, right: 8, left: 0, bottom: 0 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
+                <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" />
                 <XAxis
                   dataKey="weekStart"
                   tick={{ fontSize: 11 }}
@@ -118,10 +126,10 @@ function Oak311Page() {
                 />
                 <YAxis tick={{ fontSize: 11 }} allowDecimals={false} />
                 <Tooltip
-                  contentStyle={{ background: "hsl(var(--background))", border: "1px solid hsl(var(--border))", fontSize: 12 }}
+                  contentStyle={{ background: "var(--card)", border: "1px solid var(--border)", fontSize: 12 }}
                   labelFormatter={(v) => `Week of ${v}`}
                 />
-                <Bar dataKey="count" fill="hsl(var(--brick))" />
+                <Bar dataKey="count" fill="var(--brick)" />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -191,7 +199,7 @@ function Oak311Page() {
                         rel="noopener noreferrer"
                         className="text-xs font-semibold text-brick hover:underline"
                       >
-                        SeeClickFix ↗
+                        OAK 311 data ↗
                       </a>
                     </td>
                   </tr>
@@ -213,7 +221,7 @@ function Oak311Page() {
           <p className="max-w-3xl text-sm text-foreground/85">
             Report submission, live map, and operational routing for Oakland's streets and
             encampments happens on <strong>oaklandstreets.live</strong> (STREETS ESN by Pure
-            Street), a companion project. BAHEC indexes what the underlying data shows;
+            Street), a companion project. Bay Evidence indexes what the underlying data shows;
             oaklandstreets.live is where residents and field teams act on it.
           </p>
           <div className="mt-4 flex flex-wrap gap-3 text-sm">

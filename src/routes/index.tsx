@@ -1,180 +1,391 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { NEWS_ARCHIVE_LISTED as NEWS_ARCHIVE } from "@/lib/news-archive";
+import { NEWS_ARCHIVE_LISTED } from "@/lib/news-archive";
 import { BREAKING_DEVELOPMENTS } from "@/lib/breaking-developments";
 import { PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
 import { SPEND_ROWS } from "@/lib/data/spending";
+import { DECEMBER_2026_REPORTS } from "@/lib/reports/december-2026-reports";
+import {
+  PUBLIC_FLYERS_AND_GUIDES,
+  NEWSLETTER_DIGEST_ISSUES,
+  INSTITUTIONAL_KITS,
+} from "@/lib/publications-hub";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Bay Evidence · Housing and homelessness reporting" },
-      { name: "description", content: "Independent reporting and research on housing, homelessness, and public spending in the San Francisco Bay Area." },
+      {
+        title:
+          "Bay Evidence — Investigative research on homelessness, housing, and public systems in the Bay Area",
+      },
+      {
+        name: "description",
+        content:
+          "Bay Evidence follows public claims from announcement to appropriation, contract, implementation, observable result, and durable outcome across Bay Area homelessness and housing systems.",
+      },
+      {
+        property: "og:title",
+        content: "Bay Evidence — What happened after the announcement?",
+      },
+      {
+        property: "og:description",
+        content:
+          "Independent primary-record reporting, public-spending ledgers, monthly digests, and frontline survival guides in the San Francisco Bay Area.",
+      },
     ],
   }),
   component: HomePage,
 });
 
 const ACCOUNTABILITY_STAGES = [
-  { label: "Announced", description: "An institution says it will act." },
-  { label: "Authorized", description: "Law, policy, or administrative authority exists." },
-  { label: "Funded", description: "Money is appropriated, awarded, or budgeted." },
-  { label: "Contracted", description: "A provider or agency is formally responsible." },
-  { label: "Implemented", description: "The program, project, service, or enforcement action occurs." },
-  { label: "Measured", description: "Outputs and conditions are documented." },
-  { label: "Durable", description: "A result persists long enough to be assessed as an outcome." },
+  { label: "Announced", detail: "An institution says it will act." },
+  { label: "Authorized", detail: "Law, policy, or administrative authority exists." },
+  { label: "Funded", detail: "Money is appropriated, awarded, or budgeted." },
+  { label: "Contracted", detail: "A provider or agency is formally responsible." },
+  { label: "Implemented", detail: "The program, project, or service actually occurs." },
+  { label: "Measured", detail: "Outputs and conditions are documented." },
+  { label: "Durable", detail: "The result persists long enough to count as an outcome." },
 ] as const;
 
 function HomePage() {
-  const recent = [...NEWS_ARCHIVE]
+  const recentNews = [...NEWS_ARCHIVE_LISTED]
     .sort((a, b) => (b.updatedAt ?? b.publishedAt).localeCompare(a.updatedAt ?? a.publishedAt))
-    .slice(0, 5);
-  return (
-    <div className="home-page">
+    .slice(0, 6);
 
-      <section className="home-resource-feature" aria-labelledby="oakland-211-heading">
-        <div className="home-resource-feature__media">
-          <a
-            href="/downloads/bay-evidence-oakland-211-shelter-resources.pdf"
-            download="Bay_Evidence_Oakland_211_Shelter_Resources_Flyer.pdf"
-            type="application/pdf"
-            aria-label="Download the Bay Evidence Oakland 2-1-1 shelter and services flyer as a PDF"
-          >
-            <img
-              src="/images/bay-evidence-oakland-211-shelter-resources.jpg"
-              alt="Bay Evidence 2-1-1 flyer for Oakland: shelter, housing referrals, food, rent and utility support, healthcare, transportation, legal aid, and severe-weather information."
-              width={1188}
-              height={1536}
-              loading="eager"
-              decoding="async"
-            />
-            <span className="home-resource-feature__download-label">Download this flyer · PDF</span>
-          </a>
-        </div>
-        <div className="home-resource-feature__copy">
-          <p className="home-resource-feature__eyebrow">Public service notice · Oakland / Alameda County</p>
-          <h2 id="oakland-211-heading">Need shelter or help in Oakland?</h2>
-          <p>
-            Call <a href="tel:211">2-1-1</a> for shelter referrals and local assistance.
-            The service is free, confidential, and available 24 hours a day.
-          </p>
-          <p>
-            Shelter availability and emergency arrangements can change. Call before traveling
-            to a listed site.
-          </p>
-          <a
-            className="home-resource-feature__download-button"
-            href="/downloads/bay-evidence-oakland-211-shelter-resources.pdf"
-            download="Bay_Evidence_Oakland_211_Shelter_Resources_Flyer.pdf"
-            type="application/pdf"
-          >
-            Download the flyer (PDF)
-          </a>
-          <p className="home-resource-feature__note">
-            Updated November 2026 · For immediate danger or medical emergencies, call 911.
-          </p>
+  const featuredDecemberBriefs = [...DECEMBER_2026_REPORTS].reverse().slice(0, 4);
+  const totalReports = DECEMBER_2026_REPORTS.length + 2;
+
+  return (
+    <div className="bay-home">
+      {/* 1. Authoritative Investigative Mission Hero (dark black/blue surface in both themes) */}
+      <section className="home-feature relative overflow-hidden border-b border-border bg-[#070f1d] text-[#f3f7fb]">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 opacity-[0.12]"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(96,165,250,.22) 1px, transparent 1px), linear-gradient(90deg, rgba(96,165,250,.22) 1px, transparent 1px)",
+            backgroundSize: "48px 48px",
+          }}
+        />
+        <div className="relative mx-auto max-w-7xl px-6 py-14 md:py-20">
+          <div className="grid gap-10 lg:grid-cols-[minmax(0,1.22fr)_minmax(19rem,.78fr)] lg:items-end">
+            <div>
+              <div className="inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[.2em] text-[#7dd3fc]">
+                <span className="inline-block h-2 w-2 rounded-full bg-[#38bdf8]" aria-hidden="true" />
+                Independent investigative research · Bay Area public systems
+              </div>
+              <h1 className="mt-5 max-w-5xl font-serif text-5xl leading-[.98] tracking-[-.025em] !text-[#f3f7fb] md:text-7xl">
+                What happened after the announcement?
+              </h1>
+              <p className="mt-6 max-w-3xl text-lg leading-relaxed text-[#d8e3ed] md:text-xl">
+                Bay Evidence follows public claims beyond the press conference: from policy and
+                appropriation to contracts, implementation, observable conditions, and durable
+                outcomes across Alameda, San Francisco, and Contra Costa counties. When the record
+                stops short, the missing proof stays visible.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link
+                  to="/reports"
+                  className="inline-flex min-h-12 items-center border border-[#f3f7fb] bg-[#f3f7fb] px-5 py-3 text-sm font-semibold text-[#070f1d] transition hover:bg-[#bae6fd]"
+                >
+                  Read investigations &amp; briefs →
+                </Link>
+                <Link
+                  to="/newsroom"
+                  className="inline-flex min-h-12 items-center border border-[#60a5fa]/50 bg-[#0d1d38]/70 px-5 py-3 text-sm font-semibold text-[#f3f7fb] transition hover:border-[#7dd3fc] hover:bg-[#152c54]"
+                >
+                  Open the live newsroom
+                </Link>
+                <Link
+                  to="/funding-readiness"
+                  className="inline-flex min-h-12 items-center border border-[#f3f7fb]/30 px-5 py-3 text-sm font-semibold text-[#f3f7fb] transition hover:border-[#f3f7fb]"
+                >
+                  For funders &amp; grants
+                </Link>
+              </div>
+            </div>
+
+            <aside className="border border-[#60a5fa]/30 bg-[#050a14]/85 p-6 backdrop-blur-sm">
+              <div className="flex items-center gap-3 border-b border-[#60a5fa]/20 pb-4">
+                <img
+                  src="/brand/bay-evidence-mark-transparent.svg"
+                  alt=""
+                  aria-hidden="true"
+                  width={48}
+                  height={48}
+                  className="h-12 w-12 shrink-0"
+                />
+                <div>
+                  <div className="font-mono text-[10px] uppercase tracking-[.18em] text-[#7dd3fc]">
+                    The Bay Evidence test
+                  </div>
+                  <p className="mt-0.5 font-serif text-xl leading-snug !text-[#f3f7fb]">
+                    A public action is not a public result.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mt-5 grid grid-cols-2 gap-px bg-[#60a5fa]/20">
+                {[
+                  [totalReports.toString(), "published reports & briefs", "/reports"],
+                  [NEWS_ARCHIVE_LISTED.length.toString(), "reviewed newsroom items", "/news"],
+                  [PUBLIC_CORPUS_RECORD_COUNT.toString(), "audited corpus records", "/library"],
+                  [SPEND_ROWS.length.toString(), "program-spending lines", "/follow-the-money"],
+                ].map(([value, label, to]) => (
+                  <Link
+                    key={label}
+                    to={to}
+                    className="bg-[#091326] p-4 transition hover:bg-[#102142]"
+                  >
+                    <div className="font-serif text-3xl !text-[#f3f7fb]">{value}</div>
+                    <div className="mt-1 text-xs leading-snug text-[#b1c3d2]">{label} →</div>
+                  </Link>
+                ))}
+              </div>
+              <p className="mt-4 text-[11px] leading-relaxed text-[#9fb6cc]">
+                Publication inventory counts ({BREAKING_DEVELOPMENTS.length} tracked developments).
+                These figures describe verified editorial records, not people housed or program
+                effectiveness.
+              </p>
+            </aside>
+          </div>
         </div>
       </section>
-      <header className="home-intro">
-        <h1>Bay Area housing and homelessness</h1>
-        <p>Independent reporting on public decisions, spending, implementation, and outcomes.</p>
-      </header>
-      <section aria-labelledby="recent-heading">
-        <div className="home-section-heading">
-          <h2 id="recent-heading">Latest news</h2>
-          <Link to="/news">All coverage</Link>
-        </div>
-        <p className="home-section-note">Selected reporting and official releases, with source notes.</p>
-        <ul className="home-headlines">
-          {recent.map((item) => (
-            <li key={item.id}>
-              <p className="home-meta">
-                {item.geography} · {item.updatedAt ? "Updated" : (item.dateLabel ?? "Source published")}{" "}
-                <time dateTime={item.updatedAt ?? item.publishedAt}>{item.updatedAt ?? item.publishedAt}</time>
+
+      {/* 2. Original Reporting & December 2026 Research Briefs */}
+      <section aria-labelledby="home-briefs-heading" className="border-b border-border">
+        <div className="mx-auto max-w-7xl px-6 py-14">
+          <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
+            <div>
+              <div className="small-caps text-xs text-brick">Original reporting &amp; fiscal audits</div>
+              <h2 id="home-briefs-heading" className="mt-2 font-serif text-3xl md:text-4xl">
+                Latest Evidence &amp; Follow-the-Money Briefs
+              </h2>
+            </div>
+            <Link to="/reports" className="text-sm font-semibold text-brick hover:underline">
+              Browse all {totalReports} reports &amp; briefs →
+            </Link>
+          </div>
+
+          <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {featuredDecemberBriefs.map((brief) => (
+              <article
+                key={brief.slug}
+                className="flex flex-col justify-between border border-border bg-card p-5"
+              >
+                <div>
+                  <div className="font-mono text-[10px] uppercase tracking-wider text-brick">
+                    No. {brief.number} · {brief.series}
+                  </div>
+                  <h3 className="mt-2 font-serif text-xl leading-snug">
+                    <a href={`/reports/${brief.slug}`} className="hover:underline">
+                      {brief.title}
+                    </a>
+                  </h3>
+                  <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
+                    {brief.summary}
+                  </p>
+                </div>
+                <div className="mt-5 flex items-center justify-between border-t border-border pt-3 font-mono text-[10px] uppercase text-muted-foreground">
+                  <span>{brief.displayDate}</span>
+                  <a href={`/reports/${brief.slug}`} className="font-semibold text-brick">
+                    Read →
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-6 grid gap-6 border-t border-border pt-6 md:grid-cols-2">
+            <article className="border border-border p-5">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                Flagship Evidence Report · July 2026 · PDF &amp; Online
+              </div>
+              <h3 className="mt-1.5 font-serif text-2xl">
+                <Link to="/reports/2026-pit-demographic-divergence" className="hover:underline">
+                  Beyond Visibility: San Francisco’s 2026 PIT Reductions and Longitudinal Retention
+                </Link>
+              </h3>
+              <p className="mt-2 text-sm text-muted-foreground">
+                Descriptive synthesis examining what one-night street-count reductions establish and
+                what remains unproven without longitudinal housing-retention tracking.
               </p>
-              <h3><Link to="/news" hash={item.id}>{item.title}</Link></h3>
+            </article>
+            <article className="border border-border p-5">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                Flagship Literature Synthesis · July 2026 · PDF &amp; Online
+              </div>
+              <h3 className="mt-1.5 font-serif text-2xl">
+                <Link
+                  to="/reports/california-at-edge-of-the-american-housing-crisis"
+                  className="hover:underline"
+                >
+                  California at the Edge of the American Housing Crisis
+                </Link>
+              </h3>
+              <p className="mt-2 text-sm text-muted-foreground">
+                National and California scholarly synthesis connecting housing affordability,
+                inflow, public systems, and an audited 127-record primary-source ledger.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      {/* 3. Automated Newsroom Intake + Flyers, Newsletters & Kits Showcase */}
+      <section className="border-b border-border bg-muted/20">
+        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1.15fr_.85fr]">
+          <div aria-labelledby="home-newsroom-heading">
+            <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
+              <div>
+                <div className="small-caps text-xs text-brick">Automated intake · Editor-reviewed</div>
+                <h2 id="home-newsroom-heading" className="mt-2 font-serif text-3xl">
+                  The Newsroom
+                </h2>
+              </div>
+              <div className="flex gap-4 text-sm font-semibold">
+                <Link to="/newsroom" className="text-brick hover:underline">
+                  Newsroom desk →
+                </Link>
+                <Link to="/news" className="text-brick hover:underline">
+                  All {NEWS_ARCHIVE_LISTED.length} items →
+                </Link>
+              </div>
+            </div>
+
+            <ul className="mt-4 divide-y divide-border border-b border-border">
+              {recentNews.map((item) => (
+                <li key={item.id} className="py-4">
+                  <div className="font-mono text-[11px] text-muted-foreground">
+                    {item.geography} · {item.updatedAt ? `Updated ${item.updatedAt}` : item.publishedAt} ·{" "}
+                    {item.publisher}
+                  </div>
+                  <h3 className="mt-1 font-serif text-lg leading-snug">
+                    <Link to="/news" hash={item.id} className="hover:text-brick hover:underline">
+                      {item.title}
+                    </Link>
+                  </h3>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div aria-labelledby="home-distribution-heading" className="space-y-5">
+            <div className="border-b-2 border-[var(--stone-ink)] pb-3">
+              <div className="small-caps text-xs text-brick">Public distribution &amp; briefings</div>
+              <h2 id="home-distribution-heading" className="mt-2 font-serif text-3xl">
+                Flyers, Newsletters &amp; Kits
+              </h2>
+            </div>
+
+            <article className="border border-border bg-card p-5">
+              <div className="flex items-baseline justify-between gap-2">
+                <span className="font-mono text-[10px] uppercase tracking-wider text-brick">
+                  Print-ready PDFs ({PUBLIC_FLYERS_AND_GUIDES.length} editions)
+                </span>
+                <Link to="/flyers" className="text-xs font-semibold text-brick hover:underline">
+                  Open library →
+                </Link>
+              </div>
+              <h3 className="mt-2 font-serif text-2xl">
+                <Link to="/flyers" className="hover:underline">
+                  Community Flyers &amp; 76-Page Shelter Survival Guide
+                </Link>
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                Download the Three-County Shelter Survival Guide (95 documented access records, 72
+                primary sources), the stampable One-Page Emergency Route Card, and the Oakland 2-1-1
+                Shelter Flyer (also linked in the site footer).
+              </p>
+            </article>
+
+            <article className="border border-border bg-card p-5">
+              <div className="flex items-baseline justify-between gap-2">
+                <span className="font-mono text-[10px] uppercase tracking-wider text-brick">
+                  Monthly synthesis ({NEWSLETTER_DIGEST_ISSUES.filter((i) => i.isFinal).length} final PDFs)
+                </span>
+                <Link to="/newsletters" className="text-xs font-semibold text-brick hover:underline">
+                  Subscribe &amp; archive →
+                </Link>
+              </div>
+              <h3 className="mt-2 font-serif text-2xl">
+                <Link to="/newsletters" className="hover:underline">
+                  Newsletters &amp; Monthly Evidence Digests
+                </Link>
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                Read finalized September and October 2026 Monthly Evidence Digests, inspect active
+                December intake ledgers, and subscribe via email release list or RSS.
+              </p>
+            </article>
+
+            <article className="border border-border bg-card p-5">
+              <div className="flex items-baseline justify-between gap-2">
+                <span className="font-mono text-[10px] uppercase tracking-wider text-brick">
+                  {INSTITUTIONAL_KITS.length} curated bundles
+                </span>
+                <Link to="/kits" className="text-xs font-semibold text-brick hover:underline">
+                  All kits →
+                </Link>
+              </div>
+              <h3 className="mt-2 font-serif text-2xl">
+                <Link to="/kits" className="hover:underline">
+                  Outreach, Civic CPRA/FOIA &amp; Funder Kits
+                </Link>
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                Ready-to-distribute bundles for frontline outreach teams, public-records
+                investigators, and grantmakers reviewing governance policies and budgets.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Seven-Stage Accountability Method & Core Research Desks */}
+      <section aria-labelledby="home-method-heading" className="mx-auto max-w-7xl px-6 py-14">
+        <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
+          <div>
+            <div className="small-caps text-xs text-brick">Evidentiary standard</div>
+            <h2 id="home-method-heading" className="mt-2 font-serif text-3xl md:text-4xl">
+              Seven stages from political motion to durable outcome
+            </h2>
+          </div>
+          <Link to="/methodology" className="text-sm font-semibold text-brick hover:underline">
+            Full methodology &amp; evidence tiers →
+          </Link>
+        </div>
+
+        <ol className="mt-6 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-7">
+          {ACCOUNTABILITY_STAGES.map((stage, index) => (
+            <li key={stage.label} className="bg-background p-4">
+              <div className="font-mono text-[10px] text-brick">0{index + 1}</div>
+              <strong className="mt-1 block font-serif text-lg">{stage.label}</strong>
+              <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">{stage.detail}</p>
             </li>
           ))}
-        </ul>
-      </section>
-      <section aria-labelledby="reports-heading">
-        <div className="home-section-heading">
-          <h2 id="reports-heading">Research reports</h2>
-          <Link to="/reports">All reports</Link>
+        </ol>
+
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            ["/follow-the-money", "Follow the Money", "Trace appropriations, contracts, vendor pools, and audit gaps."],
+            ["/library", "Evidence Library", "Search 116+ verified primary records, audits, studies, and reports."],
+            ["/data", "Data Observatory", "Compare PIT counts, HMIS caveats, housing indicators, and CSV exports."],
+            ["/counties", "County Evidence Rooms", "Regional coverage anchored in Alameda, San Francisco, and Contra Costa."],
+            ["/citizens-transparency", "Citizens Transparency Institute", "Browser-local CPRA/FOIA request builder, OSINT method, and data self-audit."],
+            ["/funding-readiness", "Grant Readiness & Governance", "Masthead, editorial firewall policies, 2026–2027 budget tiers, and work samples."],
+          ].map(([to, title, desc]) => (
+            <Link
+              key={to}
+              to={to}
+              className="border border-border bg-card p-5 transition hover:border-primary"
+            >
+              <strong className="block font-serif text-xl">{title} →</strong>
+              <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{desc}</p>
+            </Link>
+          ))}
         </div>
-        <div className="home-report-list">
-          <article>
-            <p className="home-meta">Literature review · July 2026</p>
-            <h3><Link to="/reports/california-at-edge-of-the-american-housing-crisis">California at the Edge of the American Housing Crisis</Link></h3>
-            <p>A review of research on poverty, housing insecurity, and homelessness.</p>
-          </article>
-          <article>
-            <p className="home-meta">Evidence brief · July 2026 · Method advisory</p>
-            <h3><Link to="/reports/2026-pit-demographic-divergence">Beyond Visibility</Link></h3>
-            <p>San Francisco’s 2026 homelessness count. This descriptive review does not establish causes or measure individual housing retention.</p>
-          </article>
-        </div>
       </section>
-      <section aria-labelledby="resources-heading">
-        <div className="home-section-heading"><h2 id="resources-heading">Research resources</h2></div>
-        <ul className="home-resource-list">
-          <li><Link to="/library">Evidence library</Link><p>Search research, records, and reporting.</p></li>
-          <li><Link to="/data">Housing and homelessness data</Link><p>Counts, definitions, and comparisons.</p></li>
-          <li><Link to="/follow-the-money">Public spending</Link><p>Funding records and a partial spending ledger.</p></li>
-          <li><Link to="/counties">County coverage</Link><p>Alameda, San Francisco, and Contra Costa.</p></li>
-          <li><Link to="/developments">Development tracking</Link><p>Documented public actions, with dates and source limitations.</p></li>
-          <li><Link to="/unknowns">Unresolved questions</Link><p>What the available evidence does not yet establish.</p></li>
-        </ul>
-      </section>
-      <details className="home-accountability home-method-details">
-        <summary>Research methods and publication records</summary>
-        <div className="home-section-heading">
-          <h2 id="accountability-heading">Public accountability desk</h2>
-          <Link to="/methodology">Research methods</Link>
-        </div>
-        <p className="home-accountability-intro">
-          Bay Evidence follows public commitments through official decisions, contracts,
-          service delivery, and documented results. The research library, newsroom,
-          developments desk, and spending ledger remain separately accessible.
-        </p>
-        <dl className="home-publish-counts" aria-label="Current publication inventory">
-          <div>
-            <dt>Public evidence records</dt>
-            <dd>{PUBLIC_CORPUS_RECORD_COUNT}</dd>
-          </div>
-          <div>
-            <dt>Newsroom records</dt>
-            <dd>{NEWS_ARCHIVE.length}</dd>
-          </div>
-          <div>
-            <dt>Tracked developments</dt>
-            <dd>{BREAKING_DEVELOPMENTS.length}</dd>
-          </div>
-          <div>
-            <dt>Spending ledger entries</dt>
-            <dd>{SPEND_ROWS.length}</dd>
-          </div>
-        </dl>
-        <p className="home-section-note">
-          These figures describe publication records. They do not measure people housed,
-          services delivered, or program effectiveness.
-        </p>
-        <details className="home-method-details">
-          <summary>How public actions are classified</summary>
-          <ol>
-            {ACCOUNTABILITY_STAGES.map((stage) => (
-              <li key={stage.label}>
-                <strong>{stage.label}</strong>
-                <span>{stage.description}</span>
-              </li>
-            ))}
-          </ol>
-          <p>
-            An appropriation is not an expenditure. An expenditure does not, by itself,
-            demonstrate service delivery or durable housing outcomes.
-            {" "}<Link to="/unknowns">Review unresolved questions.</Link>
-          </p>
-        </details>
-      </details>
     </div>
   );
 }

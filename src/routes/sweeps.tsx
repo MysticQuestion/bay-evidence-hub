@@ -6,9 +6,9 @@ import { SWEEPS } from "@/lib/data/sweeps";
 export const Route = createFileRoute("/sweeps")({
   head: () => ({
     meta: [
-      { title: "Encampment Sweeps Tracker · BAHEC" },
+      { title: "Encampment Sweeps Tracker · Bay Evidence" },
       { name: "description", content: "Chronological record of major Bay Area encampment resolutions, with dates, agencies involved, displaced counts, and news links." },
-      { property: "og:title", content: "Encampment Sweeps Tracker · BAHEC" },
+      { property: "og:title", content: "Encampment Sweeps Tracker · Bay Evidence" },
       { property: "og:description", content: "A dated, source-linked record of major SF, Oakland, and San Jose encampment resolutions." },
     ],
   }),
@@ -41,7 +41,7 @@ function SweepsPage() {
         <aside className="border-l-4 border-brick bg-brick-soft/40 p-4 text-sm">
           <div className="small-caps mb-1 text-xs text-brick">Live 311 context · Oakland</div>
           <p className="max-w-3xl leading-relaxed text-foreground/90">
-            Oakland residents file encampment reports through OAK 311 (SeeClickFix). BAHEC
+            Oakland residents file encampment reports through OAK 311 (SeeClickFix). Bay Evidence
             indexes those reports live alongside this sweeps log so the enforcement record
             and the complaint record can be read together.
           </p>
