@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T06:14:55.618Z",
+  "generatedAt": "2026-12-19T13:47:20.860Z",
   "policy": "Verified 3-county newsroom alerts publish to data/newsroom/automated-news.json with explicit automated-intake provenance; scholarly and agency page fingerprints queue here for deep corpus review.",
-  "automatedNewsroomPublishedCount": 25,
-  "automatedAddedThisRun": 25,
-  "totalCandidates": 12,
+  "automatedNewsroomPublishedCount": 26,
+  "automatedAddedThisRun": 1,
+  "totalCandidates": 18,
   "candidates": [
     {
       "id": "cand-crossref-3d2bf75f32c0",
@@ -13,7 +13,7 @@
       "url": "https://doi.org/10.15556/ijsim.01.04.001",
       "publishedRaw": "2015-01-15T09:37:04Z",
       "summary": "International Journal of Strategic Innovative Marketing",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "pending_editorial_review"
     },
     {
@@ -24,7 +24,7 @@
       "url": "https://doi.org/10.21276/ijchmr.2016.2.2.02",
       "publishedRaw": "2016-10-21T08:10:44Z",
       "summary": "International Journal Of Community Health And Medical Research",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "pending_editorial_review"
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://doi.org/10.1353/mni.2081.0012",
       "publishedRaw": "2019-03-10T13:00:28Z",
       "summary": "Monumenta Nipponica",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "pending_editorial_review"
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://doi.org/10.4337/9781800885240.affordable.social",
       "publishedRaw": "2026-02-27T10:08:37Z",
       "summary": "Elgar Encyclopedia of European Law",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "pending_editorial_review"
     },
     {
@@ -57,7 +57,62 @@
       "url": "https://doi.org/10.1504/ijcis.2028.10072561",
       "publishedRaw": "2025-07-23T16:03:56Z",
       "summary": "International Journal of Critical Infrastructures",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "cand-crossref-94601bbb4b62",
+      "channel": "crossref",
+      "sourceName": "San Francisco Oakland Contra Costa homelessness",
+      "title": "HIPERTENSÃO RENOVASCULAR LEVANDO À NEFRECTOMIA UNILATERAL: RELATO DE CASO",
+      "url": "https://doi.org/10.47870/1519-7522/2021280139-43",
+      "publishedRaw": "2021-04-05T14:00:32Z",
+      "summary": "Revista Brasileira de Hipertensão",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "cand-crossref-b69a3e59a750",
+      "channel": "crossref",
+      "sourceName": "San Francisco Oakland Contra Costa homelessness",
+      "title": "Entrepreneurship: Unveiling World Patterns",
+      "url": "https://doi.org/10.15556/ijsim.02.04.001",
+      "publishedRaw": "2015-12-31T06:44:06Z",
+      "summary": "International Journal of Strategic Innovative Marketing",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "cand-crossref-e4cf51d42f2a",
+      "channel": "crossref",
+      "sourceName": "San Francisco Oakland Contra Costa homelessness",
+      "title": "User-generated content: tourists’ profiles on TripAdvisor",
+      "url": "https://doi.org/10.15556/ijsim.01.03.002",
+      "publishedRaw": "2014-12-11T03:02:17Z",
+      "summary": "International Journal of Strategic Innovative Marketing",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "cand-crossref-eff4a50f7d88",
+      "channel": "crossref",
+      "sourceName": "San Francisco Oakland Contra Costa homelessness",
+      "title": "Primary high grade mucoepidermoid carcinoma of skin and cervical lymphatic affection a rare entity",
+      "url": "https://doi.org/10.15406/mojs.2018.06.00136",
+      "publishedRaw": "2020-06-12T10:42:09Z",
+      "summary": "MOJ Surgery",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "cand-crossref-a4a18141f9fc",
+      "channel": "crossref",
+      "sourceName": "San Francisco Oakland Contra Costa homelessness",
+      "title": "Culturas étnicas e minoritárias como atrações turísticas",
+      "url": "https://doi.org/10.26512/revistacenario.v4i6.18312",
+      "publishedRaw": "2019-08-20T15:52:28Z",
+      "summary": "Revista Cenário",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "pending_editorial_review"
     },
     {
@@ -68,7 +123,7 @@
       "url": "https://doi.org/10.4337/9781800885240.affordable.social",
       "publishedRaw": "2026-02-27T10:08:37Z",
       "summary": "Elgar Encyclopedia of European Law",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "pending_editorial_review"
     },
     {
@@ -79,7 +134,7 @@
       "url": "https://doi.org/10.1504/ijcis.2028.10072561",
       "publishedRaw": "2025-07-23T16:03:56Z",
       "summary": "International Journal of Critical Infrastructures",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "pending_editorial_review"
     },
     {
@@ -90,7 +145,7 @@
       "url": "https://doi.org/10.1504/ijcis.2028.10075894",
       "publishedRaw": "2026-01-24T14:00:14Z",
       "summary": "International Journal of Critical Infrastructures",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "pending_editorial_review"
     },
     {
@@ -101,7 +156,7 @@
       "url": "https://doi.org/10.36019/9781978840355-024",
       "publishedRaw": "2026-09-22T17:38:48Z",
       "summary": "Ecologies of Justice",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "pending_editorial_review"
     },
     {
@@ -112,29 +167,40 @@
       "url": "https://doi.org/10.1515/9781531515300-004",
       "publishedRaw": "2026-10-28T17:20:02Z",
       "summary": "War and the Pull of Life",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "pending_editorial_review"
     },
     {
-      "id": "watch-sf-hsh-reports-e9aefdf53224",
+      "id": "watch-alameda-everyone-home-2e7d667ba9db",
+      "channel": "official-page-watch",
+      "sourceName": "Alameda County Everyone Home / PIT & CoC updates",
+      "county": "Alameda",
+      "title": "Alameda County Everyone Home / PIT & CoC updates — One moment, please...",
+      "url": "https://everyonehome.org/main/continuum-of-care/point-in-time-count/",
+      "contentFingerprint": "2e7d667ba9db58b497c3db08b460c496f57ccd16f5e550db372a76b81a73a2e7",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
+      "status": "monitored"
+    },
+    {
+      "id": "watch-sf-hsh-reports-2cfec03aa826",
       "channel": "official-page-watch",
       "sourceName": "San Francisco HSH Strategic Framework and Reports",
       "county": "San Francisco",
       "title": "San Francisco HSH Strategic Framework and Reports — Research and Reports | SF.gov",
       "url": "https://hsh.sfgov.org/about/research-and-reports/",
-      "contentFingerprint": "e9aefdf53224d38e338fd59b4532f2d6cac68bd4260363e9d8505848a71b9893",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "contentFingerprint": "2cfec03aa8267284d436486d4feeac042071e68ca9d4c9f9e21292b7aa66e7d1",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "monitored"
     },
     {
-      "id": "watch-ucsf-bhhi-0e2fb71e8b34",
+      "id": "watch-ucsf-bhhi-8c013abba186",
       "channel": "official-page-watch",
       "sourceName": "UCSF Benioff Homelessness and Housing Initiative",
       "county": "Regional",
       "title": "UCSF Benioff Homelessness and Housing Initiative — Reports | Benioff Homelessness and Housing Initiative",
       "url": "https://homelessness.ucsf.edu/resources/reports",
-      "contentFingerprint": "0e2fb71e8b34ac315c0f497c4580b32f57ab6b7c28a429f2056c8c8e6aa3f71e",
-      "discoveredAt": "2026-12-19T06:14:55.618Z",
+      "contentFingerprint": "8c013abba186d559fa734d2569ca4173e7096b7c67b46ca769b0633a15ff3447",
+      "discoveredAt": "2026-12-19T13:47:20.860Z",
       "status": "monitored"
     }
   ]

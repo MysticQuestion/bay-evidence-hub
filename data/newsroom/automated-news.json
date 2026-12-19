@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T06:14:55.618Z",
-  "generatedDatePacific": "2026-12-18",
+  "generatedAt": "2026-12-19T13:47:20.860Z",
+  "generatedDatePacific": "2026-12-19",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalItems": 25,
-  "addedLastRun": 25,
+  "totalItems": 26,
+  "addedLastRun": 1,
   "feedDiagnostics": [
     {
       "source": "Oaklandside",
@@ -47,7 +47,7 @@
     {
       "source": "Contra Costa County Homelessness & Shelters Alert",
       "status": "ok",
-      "items": 63
+      "items": 62
     },
     {
       "source": "Contra Costa Interim Housing & Street Outreach Alert",
@@ -67,17 +67,17 @@
     {
       "source": "San Francisco Homelessness, Houselessness & Shelters Alert",
       "status": "ok",
-      "items": 31
+      "items": 34
     },
     {
       "source": "San Francisco Supportive Housing & Shelter Policy Alert",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 35
     },
     {
       "source": "Bay Area Regional Homelessness & Houselessness Alert",
       "status": "ok",
-      "items": 62
+      "items": 63
     }
   ],
   "items": [
@@ -98,6 +98,24 @@
       ],
       "primaryDomain": "Homelessness & housing systems",
       "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-18-BAY-BAY-AREA-HOMELESS-SERVICES-OPEN-NEW--0F4E8B",
+      "publishedAt": "2026-12-18",
+      "title": "Bay Area Homeless Services open new buildings",
+      "publisher": "Baytown Sun",
+      "geography": "Bay Area regional",
+      "county": "Regional",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW4wdVd5Y0dOaGU0R2VWSjU5VzhvWW9JMDM2YWxOeXN5bHJKVENaX0tFclU2RHlXRWtCMjN2LVlBMF8tSGJDZENDM0lwci05TDMyRlZhWHlmRERGMEFScnhYeGdJWU9pZWE0aVZFNlZNOVl0SlJNbjFVbmxuQWJRTWxHWUdMcGRWNEl0Q2J3Q3pYbFRRV0txSGtsOWZzN09oYkRsSzRockVUVXlEQV9tU09WU2kwUEVMYjQwd2tVNA?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Bay Area regional; matched keywords: homeless). Attributed reporting from Baytown Sun; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-19"
     },
     {
       "id": "NA-AUTO-2026-12-18-CCC-4-THINGS-TO-KNOW-THIS-WEEK-MEMORIAL--270C05",
