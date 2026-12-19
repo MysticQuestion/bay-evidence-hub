@@ -1,109 +1,337 @@
 {
-  "schemaVersion": "1.2.0",
-  "lastReviewed": "2026-09-19",
-  "geographies": [
-    "San Francisco Bay Area",
-    "Alameda County",
-    "Contra Costa County",
-    "Marin County",
-    "Napa County",
-    "San Francisco",
-    "San Mateo County",
-    "Santa Clara County",
-    "Solano County",
-    "Sonoma County"
-  ],
-  "geographyExclusions": [
-    "Oakland County, Michigan",
-    "Richmond, British Columbia",
-    "Richmond Hill, Ontario",
-    "York Region, Ontario",
-    "New Zealand",
-    "Guangdong-Hong Kong-Macao Greater Bay Area",
-    "Guangdong",
-    "Hong Kong",
-    "Macao",
-    "Shenzhen",
-    "China"
-  ],
-  "topics": [
-    "housing instability",
-    "displacement",
-    "homelessness policy",
-    "shelter systems",
-    "permanent supportive housing",
-    "coordinated entry",
-    "housing vouchers",
-    "encampment policy",
-    "behavioral health housing",
-    "public spending housing",
-    "homelessness contracts",
-    "housing production affordable housing"
-  ],
-  "scholarlyQueries": [
-    "San Francisco Bay Area housing instability displacement homelessness",
-    "Bay Area permanent supportive housing shelter systems",
-    "California homelessness coordinated entry housing voucher outcomes",
-    "Bay Area behavioral health housing homelessness",
-    "Bay Area affordable housing displacement eviction"
-  ],
-  "newsLeadQueries": [
-    "Bay Area housing displacement public systems",
-    "Bay Area shelter housing homelessness contract audit",
-    "Alameda County housing shelter displacement",
-    "Contra Costa County housing shelter displacement",
-    "Marin Napa Solano Sonoma housing shelter displacement",
-    "San Francisco housing shelter displacement public spending",
-    "San Mateo County housing shelter displacement",
-    "Santa Clara County housing shelter displacement",
-    "Bay Area encampment policy court budget contract",
-    "Bay Area permanent supportive housing voucher behavioral health"
-  ],
-  "editorialRules": {
-    "institutional": "Candidate may be prioritized for authoritative review but remains PENDING_REVIEW until extraction and methodology are checked.",
-    "scholarly": "Candidate metadata may be ingested automatically. Findings and causal claims require human reading and review before public synthesis.",
-    "journalism": "Store metadata, canonical URL, publication date, publisher/author, original short summary, tags, and corroboration notes. Do not mirror full article text.",
-    "publicPosts": "Lead-only by default. Never classify a public/social post as VERIFIED evidence without corroboration from stronger sources."
-  },
-  "relevanceTerms": [
+  "targetCounties": ["Alameda", "Contra Costa", "San Francisco"],
+  "rollingWindowDays": 30,
+  "maxDailyAdditions": 25,
+  "maxAutomatedArchiveItems": 250,
+  "coreHomelessnessTerms": [
     "homeless",
-    "housing instability",
-    "housing insecurity",
-    "supportive housing",
-    "affordable housing",
-    "student housing",
-    "eviction",
-    "displacement",
-    "rent burden",
-    "tenant protection",
-    "housing voucher",
-    "rental assistance",
-    "shelter system",
+    "homelessness",
+    "houseless",
+    "houselessness",
+    "unhoused",
+    "unsheltered",
+    "shelter",
+    "shelters",
+    "emergency shelter",
+    "navigation center",
+    "winter shelter",
+    "warming center",
+    "safe parking",
+    "rv parking",
+    "vehicle dwellers",
     "encampment",
-    "coordinated entry",
+    "encampments",
+    "tent camp",
+    "tent city",
+    "homeless camp",
+    "homeless sweep",
+    "encampment sweep",
+    "encampment resolution",
+    "camp clearance",
+    "abatement",
+    "cabin community",
+    "tiny home",
+    "tiny homes",
+    "tuff shed",
+    "supportive housing",
+    "permanent supportive housing",
+    "transitional housing",
+    "interim housing",
+    "rapid rehousing",
+    "point-in-time count",
+    "pit count",
     "continuum of care",
-    "source of income",
-    "super-commut",
-    "housing discrimination"
+    "coordinated entry",
+    "homekey",
+    "hhap",
+    "street medicine",
+    "street crisis",
+    "homeless outreach",
+    "core outreach",
+    "eviction prevention",
+    "homelessness prevention"
   ],
-  "titleExclusions": [
+  "secondaryHousingContextTerms": [
+    "eviction",
+    "evictions",
+    "housing insecurity",
+    "extremely low-income",
+    "deeply affordable",
+    "rental assistance",
+    "section 8",
+    "housing voucher",
+    "housing vouchers",
+    "measure w",
+    "prop c",
+    "our city our home",
+    "department of homelessness",
+    "care court"
+  ],
+  "countyMatchers": {
+    "Contra Costa": {
+      "countyLabel": "Contra Costa County",
+      "places": [
+        { "term": "contra costa", "label": "Contra Costa County" },
+        { "term": "richmond", "label": "Richmond · Contra Costa County" },
+        { "term": "concord", "label": "Concord · Contra Costa County" },
+        { "term": "antioch", "label": "Antioch · Contra Costa County" },
+        { "term": "walnut creek", "label": "Walnut Creek · Contra Costa County" },
+        { "term": "martinez", "label": "Martinez · Contra Costa County" },
+        { "term": "pittsburg", "label": "Pittsburg · Contra Costa County" },
+        { "term": "san pablo", "label": "San Pablo · Contra Costa County" },
+        { "term": "el cerrito", "label": "El Cerrito · Contra Costa County" },
+        { "term": "brentwood", "label": "Brentwood · Contra Costa County" },
+        { "term": "oakley", "label": "Oakley · Contra Costa County" },
+        { "term": "pleasant hill", "label": "Pleasant Hill · Contra Costa County" },
+        { "term": "pinole", "label": "Pinole · Contra Costa County" },
+        { "term": "hercules", "label": "Hercules · Contra Costa County" },
+        { "term": "danville", "label": "Danville · Contra Costa County" },
+        { "term": "san ramon", "label": "San Ramon · Contra Costa County" },
+        { "term": "lafayette", "label": "Lafayette · Contra Costa County" },
+        { "term": "orinda", "label": "Orinda · Contra Costa County" },
+        { "term": "moraga", "label": "Moraga · Contra Costa County" }
+      ]
+    },
+    "Alameda": {
+      "countyLabel": "Alameda County",
+      "places": [
+        { "term": "alameda county", "label": "Alameda County" },
+        { "term": "oakland", "label": "Oakland · Alameda County" },
+        { "term": "west oakland", "label": "West Oakland · Alameda County" },
+        { "term": "east oakland", "label": "East Oakland · Alameda County" },
+        { "term": "berkeley", "label": "Berkeley · Alameda County" },
+        { "term": "fremont", "label": "Fremont · Alameda County" },
+        { "term": "hayward", "label": "Hayward · Alameda County" },
+        { "term": "san leandro", "label": "San Leandro · Alameda County" },
+        { "term": "livermore", "label": "Livermore · Alameda County" },
+        { "term": "city of alameda", "label": "Alameda (city) · Alameda County" },
+        { "term": "alameda point", "label": "Alameda (city) · Alameda County" },
+        { "term": "union city", "label": "Union City · Alameda County" },
+        { "term": "pleasanton", "label": "Pleasanton · Alameda County" },
+        { "term": "dublin", "label": "Dublin · Alameda County" },
+        { "term": "emeryville", "label": "Emeryville · Alameda County" },
+        { "term": "albany", "label": "Albany · Alameda County" },
+        { "term": "castro valley", "label": "Castro Valley · Alameda County" },
+        { "term": "san lorenzo", "label": "San Lorenzo · Alameda County" }
+      ]
+    },
+    "San Francisco": {
+      "countyLabel": "San Francisco",
+      "places": [
+        { "term": "san francisco", "label": "San Francisco" },
+        { "term": "sf.gov", "label": "San Francisco" },
+        { "term": "tenderloin", "label": "Tenderloin · San Francisco" },
+        { "term": "soma", "label": "SoMa · San Francisco" },
+        { "term": "south of market", "label": "SoMa · San Francisco" },
+        { "term": "mission district", "label": "Mission District · San Francisco" },
+        { "term": "bayview", "label": "Bayview-Hunters Point · San Francisco" },
+        { "term": "hunters point", "label": "Bayview-Hunters Point · San Francisco" },
+        { "term": "treasure island", "label": "Treasure Island · San Francisco" },
+        { "term": "civic center", "label": "Civic Center · San Francisco" }
+      ]
+    },
+    "Regional": {
+      "countyLabel": "Bay Area regional",
+      "places": [
+        { "term": "bay area", "label": "Bay Area regional" },
+        { "term": "east bay", "label": "East Bay · Alameda & Contra Costa" },
+        { "term": "nine-county", "label": "Bay Area regional" },
+        { "term": "san francisco bay", "label": "Bay Area regional" },
+        { "term": "bart", "label": "Bay Area regional transit" }
+      ]
+    }
+  },
+  "excludeTerms": [
     "animal shelter",
-    "veterinary shelter",
-    "rain shelter",
-    "storm shelter",
+    "animal control",
+    "animals",
+    "animal rescue",
+    "humane society",
+    "spca",
+    "adoptable",
+    "dog adoption",
+    "cat adoption",
+    "dogs",
+    "cats",
+    "pets",
+    "puppy",
+    "puppies",
+    "kitten",
+    "kittens",
+    "pet adoption",
+    "rescue dogs",
+    "wildlife rescue",
+    "tax shelter",
+    "shelter in place",
     "shelter-in-place",
-    "phytoplankton",
-    "octopus",
-    "priority review voucher",
-    "book index",
-    "book front matter",
-    "preface",
-    "single-family house fire"
+    "hazmat",
+    "refinery flare",
+    "chemical release",
+    "berkeley county",
+    "south carolina",
+    "west virginia",
+    "oakland park",
+    "broward",
+    "florida",
+    "oakland county",
+    "michigan",
+    "pontiac, mi",
+    "detroit",
+    "richmond, va",
+    "richmond, virginia",
+    "henrico",
+    "chesterfield, va",
+    "richmond, b.c.",
+    "richmond, bc",
+    "british columbia",
+    "richmond hill",
+    "ontario, canada",
+    "concord, nh",
+    "concord, n.h.",
+    "new hampshire",
+    "concord, nc",
+    "concord, n.c.",
+    "cabarrus",
+    "north carolina",
+    "antioch, tn",
+    "tennessee",
+    "nashville",
+    "antioch, il",
+    "lake county, il",
+    "fremont, oh",
+    "fremont, ne",
+    "newark, nj",
+    "newark, n.j.",
+    "new jersey",
+    "pittsburgh, pa",
+    "pennsylvania",
+    "allegheny county",
+    "brentwood, tn",
+    "brentwood, ny",
+    "fantasy football",
+    "box score",
+    "touchdown",
+    "home run",
+    "horoscope",
+    "obituary"
   ],
-  "excludedCrossrefTypes": [
-    "book-chapter",
-    "book-section",
-    "reference-entry",
-    "component"
+  "directLocalRssFeeds": [
+    {
+      "name": "Oaklandside",
+      "publisher": "The Oaklandside",
+      "defaultCounty": "Alameda",
+      "defaultGeography": "Oakland · Alameda County",
+      "url": "https://oaklandside.org/feed/"
+    },
+    {
+      "name": "Berkeleyside",
+      "publisher": "Berkeleyside",
+      "defaultCounty": "Alameda",
+      "defaultGeography": "Berkeley · Alameda County",
+      "url": "https://www.berkeleyside.org/feed"
+    },
+    {
+      "name": "Richmondside",
+      "publisher": "Richmondside",
+      "defaultCounty": "Contra Costa",
+      "defaultGeography": "Richmond · Contra Costa County",
+      "url": "https://richmondside.org/feed/"
+    },
+    {
+      "name": "Mission Local",
+      "publisher": "Mission Local",
+      "defaultCounty": "San Francisco",
+      "defaultGeography": "San Francisco",
+      "url": "https://missionlocal.org/feed/"
+    },
+    {
+      "name": "San Francisco Public Press",
+      "publisher": "San Francisco Public Press",
+      "defaultCounty": "San Francisco",
+      "defaultGeography": "San Francisco",
+      "url": "https://www.sfpublicpress.org/feed/"
+    },
+    {
+      "name": "KQED News",
+      "publisher": "KQED",
+      "defaultCounty": null,
+      "defaultGeography": null,
+      "url": "https://ww2.kqed.org/news/feed/"
+    },
+    {
+      "name": "CalMatters",
+      "publisher": "CalMatters",
+      "defaultCounty": null,
+      "defaultGeography": null,
+      "url": "https://calmatters.org/feed/"
+    }
+  ],
+  "googleNewsAlertFeeds": [
+    {
+      "name": "Contra Costa County Homelessness & Shelters Alert",
+      "hintCounty": "Contra Costa",
+      "url": "https://news.google.com/rss/search?q=(%22Contra+Costa%22+OR+%22Richmond+CA%22+OR+%22Concord+CA%22+OR+%22Antioch+CA%22+OR+%22Walnut+Creek%22+OR+%22Martinez+CA%22+OR+%22Pittsburg+CA%22)+(homeless+OR+homelessness+OR+houseless+OR+houselessness+OR+unhoused+OR+shelter+OR+encampment+OR+%22supportive+housing%22)+when:14d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Contra Costa Interim Housing & Street Outreach Alert",
+      "hintCounty": "Contra Costa",
+      "url": "https://news.google.com/rss/search?q=(%22Contra+Costa+County%22)+(homelessness+OR+unhoused+OR+%22emergency+shelter%22+OR+%22safe+parking%22+OR+Homekey+OR+eviction)+when:30d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Alameda County & Oakland Homelessness & Shelters Alert",
+      "hintCounty": "Alameda",
+      "url": "https://news.google.com/rss/search?q=(%22Alameda+County%22+OR+Oakland+OR+Berkeley+OR+Hayward+OR+%22Fremont+CA%22+OR+%22San+Leandro%22+OR+Livermore)+(homeless+OR+homelessness+OR+houseless+OR+houselessness+OR+unhoused+OR+shelter+OR+encampment)+when:14d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Alameda County Shelter Funding & Encampments Alert",
+      "hintCounty": "Alameda",
+      "url": "https://news.google.com/rss/search?q=(%22Alameda+County%22+OR+Oakland)+(encampment+sweep+OR+%22emergency+shelter%22+OR+%22supportive+housing%22+OR+%22safe+parking%22+OR+%22Measure+W%22+OR+Homekey)+when:14d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "San Francisco Homelessness, Houselessness & Shelters Alert",
+      "hintCounty": "San Francisco",
+      "url": "https://news.google.com/rss/search?q=(%22San+Francisco%22)+(homeless+OR+homelessness+OR+houseless+OR+houselessness+OR+unhoused+OR+%22emergency+shelter%22+OR+%22navigation+center%22+OR+encampment)+when:14d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "San Francisco Supportive Housing & Shelter Policy Alert",
+      "hintCounty": "San Francisco",
+      "url": "https://news.google.com/rss/search?q=(%22San+Francisco%22)+(%22supportive+housing%22+OR+%22Our+City+Our+Home%22+OR+%22Prop+C%22+OR+%22homeless+shelter%22+OR+%22rv+ban%22+OR+%22safe+parking%22)+when:14d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "name": "Bay Area Regional Homelessness & Houselessness Alert",
+      "hintCounty": "Regional",
+      "url": "https://news.google.com/rss/search?q=%22Bay+Area%22+(homelessness+OR+houselessness+OR+unhoused+OR+homeless+OR+%22emergency+shelter%22+OR+%22point-in-time+count%22+OR+encampments)+when:14d&hl=en-US&gl=US&ceid=US:en"
+    }
+  ],
+  "crossrefQueries": [
+    "Bay Area homelessness shelter housing",
+    "San Francisco Oakland Contra Costa homelessness",
+    "California permanent supportive housing encampment"
+  ],
+  "sourceWatchUrls": [
+    {
+      "id": "alameda-everyone-home",
+      "name": "Alameda County Everyone Home / PIT & CoC updates",
+      "county": "Alameda",
+      "url": "https://everyonehome.org/main/continuum-of-care/point-in-time-count/"
+    },
+    {
+      "id": "sf-hsh-reports",
+      "name": "San Francisco HSH Strategic Framework and Reports",
+      "county": "San Francisco",
+      "url": "https://hsh.sfgov.org/about/research-and-reports/"
+    },
+    {
+      "id": "contra-costa-h3",
+      "name": "Contra Costa Health, Housing & Homeless Services (H3)",
+      "county": "Contra Costa",
+      "url": "https://www.cchealth.org/services-and-programs/homeless-services"
+    },
+    {
+      "id": "ucsf-bhhi",
+      "name": "UCSF Benioff Homelessness and Housing Initiative",
+      "county": "Regional",
+      "url": "https://homelessness.ucsf.edu/resources/reports"
+    }
   ]
 }

@@ -1,4 +1,11 @@
+import automatedNewsPayload from "../../data/newsroom/automated-news.json";
+
 export type NewsArticleType = "reporting" | "analysis" | "commentary" | "documentary";
+
+export type NewsIntakeSource =
+  | "IFTTT · Google News RSS"
+  | "Manual editorial review"
+  | "Automated Daily Newsroom Alert";
 
 export type NewsArchiveItem = {
   id: string;
@@ -12,8 +19,11 @@ export type NewsArchiveItem = {
   topic: string;
   articleType: NewsArticleType;
   sourceUrl: string;
-  intakeSource: "IFTTT · Google News RSS" | "Manual editorial review";
+  intakeSource: NewsIntakeSource;
   editorNote?: string;
+  matchedKeywords?: string[];
+  primaryDomain?: string;
+  discoveredAt?: string;
   /**
    * Set when this item was folded into another archive item (duplicate coverage).
    * Folded items are kept as records but not listed on /news, the homepage or news.xml;
@@ -32,7 +42,7 @@ export type NewsArchiveItem = {
  * CBS Antioch City Hall camp posts). Inclusion here is a relevance
  * signal, not an endorsement of the underlying reporting.
  */
-export const NEWS_ARCHIVE: NewsArchiveItem[] = [
+export const CURATED_NEWS_ARCHIVE: NewsArchiveItem[] = [
   {
     id: "NA-2026-12-14-SF-PROP-C-REFORM-PROPOSAL",
     publishedAt: "2026-12-15",
@@ -1709,6 +1719,27 @@ export const NEWS_ARCHIVE: NewsArchiveItem[] = [
   },
 ];
 
+const CURATED_IDS = new Set(CURATED_NEWS_ARCHIVE.map((item) => item.id));
+const CURATED_URLS = new Set(
+  CURATED_NEWS_ARCHIVE.map((item) => item.sourceUrl.trim().replace(/\/+$/, "")),
+);
+
+/** Automated daily 3-county newsroom intake items from data/newsroom/automated-news.json. */
+export const AUTOMATED_NEWS_ITEMS: NewsArchiveItem[] = (
+  (automatedNewsPayload.items ?? []) as NewsArchiveItem[]
+).filter(
+  (item) =>
+    !CURATED_IDS.has(item.id) &&
+    !CURATED_URLS.has(item.sourceUrl.trim().replace(/\/+$/, "")),
+);
+
+export const AUTOMATED_NEWS_LAST_UPDATED: string =
+  automatedNewsPayload.generatedDatePacific ?? "";
+
+export const NEWS_ARCHIVE: NewsArchiveItem[] = [
+  ...AUTOMATED_NEWS_ITEMS,
+  ...CURATED_NEWS_ARCHIVE,
+];
 
 /** Archive items shown to readers (folded duplicates excluded). */
 export const NEWS_ARCHIVE_LISTED: NewsArchiveItem[] = NEWS_ARCHIVE.filter(

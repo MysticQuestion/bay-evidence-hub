@@ -17,6 +17,8 @@
     "corpus:verify": "node scripts/generate-corpus-manifest.mjs --verify",
     "source:check": "node scripts/check-source-freshness.mjs",
     "research:discover": "node scripts/discover-research.mjs",
+    "newsroom:daily": "node scripts/update-daily-newsroom.mjs",
+    "synthesis:weekly": "node scripts/generate-weekly-synthesis.mjs",
     "assets:check": "node scripts/check-public-assets.mjs",
     "links:check": "node scripts/check-internal-links.mjs"
   },

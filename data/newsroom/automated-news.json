@@ -1,0 +1,542 @@
+{
+  "generatedAt": "2026-12-19T06:14:55.618Z",
+  "generatedDatePacific": "2026-12-18",
+  "targetCounties": [
+    "Alameda",
+    "Contra Costa",
+    "San Francisco"
+  ],
+  "totalItems": 25,
+  "addedLastRun": 25,
+  "feedDiagnostics": [
+    {
+      "source": "Oaklandside",
+      "status": "ok",
+      "items": 20
+    },
+    {
+      "source": "Berkeleyside",
+      "status": "ok",
+      "items": 12
+    },
+    {
+      "source": "Richmondside",
+      "status": "ok",
+      "items": 20
+    },
+    {
+      "source": "Mission Local",
+      "status": "ok",
+      "items": 31
+    },
+    {
+      "source": "San Francisco Public Press",
+      "status": "ok",
+      "items": 10
+    },
+    {
+      "source": "KQED News",
+      "status": "ok",
+      "items": 30
+    },
+    {
+      "source": "CalMatters",
+      "status": "ok",
+      "items": 10
+    },
+    {
+      "source": "Contra Costa County Homelessness & Shelters Alert",
+      "status": "ok",
+      "items": 63
+    },
+    {
+      "source": "Contra Costa Interim Housing & Street Outreach Alert",
+      "status": "ok",
+      "items": 13
+    },
+    {
+      "source": "Alameda County & Oakland Homelessness & Shelters Alert",
+      "status": "ok",
+      "items": 100
+    },
+    {
+      "source": "Alameda County Shelter Funding & Encampments Alert",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "source": "San Francisco Homelessness, Houselessness & Shelters Alert",
+      "status": "ok",
+      "items": 31
+    },
+    {
+      "source": "San Francisco Supportive Housing & Shelter Policy Alert",
+      "status": "error",
+      "error": "HTTP 429"
+    },
+    {
+      "source": "Bay Area Regional Homelessness & Houselessness Alert",
+      "status": "ok",
+      "items": 62
+    }
+  ],
+  "items": [
+    {
+      "id": "NA-AUTO-2026-12-18-ALA-OAKLAND-CITY-LANDSCAPING-MACHINE-RUN-B3FFF1",
+      "publishedAt": "2026-12-18",
+      "title": "Oakland City Landscaping Machine Runs Over Unhoused Man, Leaving Him With Serious Injuries",
+      "publisher": "KQED",
+      "geography": "Oakland · Alameda County",
+      "county": "Alameda",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://ww2.kqed.org/news/2026/12/18/oakland-city-landscaping-machine-runs-over-unhoused-man-leaving-him-with-serious-injuries/",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Oakland · Alameda County; matched keywords: unhoused). Attributed reporting from KQED; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims. Summary excerpt: Carl Moncrease said he suffered severe injuries after Public Works staff ran over him with “the Muncher.”",
+      "matchedKeywords": [
+        "unhoused"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-18-CCC-4-THINGS-TO-KNOW-THIS-WEEK-MEMORIAL--270C05",
+      "publishedAt": "2026-12-18",
+      "title": "4 things to know this week: Memorial to remember the homeless",
+      "publisher": "Richmondside",
+      "geography": "Contra Costa County",
+      "county": "Contra Costa",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://richmondside.org/2026/12/18/4-things-to-know-memorial-for-homeless-richmond-news-briefs/",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Contra Costa County; matched keywords: homeless). Attributed reporting from Richmondside; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims. Summary excerpt: 4 things to know this week: Memorial to remember the homeless Also: Care center collects clothes for patients; GoFundMe campaign for 8-year-old cancer victim's family.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-17-ALA-CLEANUP-OF-LARGE-BERKELEY-HOMELESS-E-D43DB3",
+      "publishedAt": "2026-12-17",
+      "title": "Cleanup of large Berkeley homeless encampment underway",
+      "publisher": "KRON4",
+      "geography": "Berkeley · Alameda County",
+      "county": "Alameda",
+      "topic": "Encampments & street policy",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjRNLUpmUzA0UzdLV2FSajIxbWw1YURZemxCX3ZNT3Q0ZGJ2LUp0VmVub2hBUjNfUHV1Ul9RSlM4NTF4cVhiNk1LUWhacW9PRzFoMGtjTG9POEFrcnozOUc1SWxRUTBlZHo5RVlQaEdHeE43d0UyZVBzMHlUdmcyeXdKeG5ta2VWQXo5Y3pwSmtqc2kzUnFJ?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: homeless, encampment). Attributed reporting from KRON4; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless",
+        "encampment"
+      ],
+      "primaryDomain": "Encampments & street policy",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-17-ALA-WEST-OAKLAND-HOMELESS-MAN-SAYS-CITY--A87D25",
+      "publishedAt": "2026-12-17",
+      "title": "West Oakland Homeless Man Says City Crew's Tractor Ran Over Him in His Tent",
+      "publisher": "Hoodline",
+      "geography": "Oakland · Alameda County",
+      "county": "Alameda",
+      "topic": "Encampments & street policy",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmNhT2JWX09SR09pR0kyNHpDLU80elM3bjgxcmM0c1o5WFdMaDVLZW5GM25HbFI3cTlscjlRdzh1dzY0c1lLVHJHT3FDN2pBNlAxYjNmTTA0ZTVjTUhmM2lubWtTYll0enlXY0FqY2dWTW9JNDRYcnE3aEwteHJIelFnaFhMTzBCbzBGU250TlQ1dUo1UDJubUFzN3B4RDZMWHB5RWo3OFo?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Oakland · Alameda County; matched keywords: homeless). Attributed reporting from Hoodline; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Encampments & street policy",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-16-ALA-AN-UNHOUSED-MAN-WAS-RUN-OVER-BY-A-PU-F69A53",
+      "publishedAt": "2026-12-16",
+      "title": "An unhoused man was run over by a Public Works vehicle in Oakland",
+      "publisher": "KALW",
+      "geography": "Oakland · Alameda County",
+      "county": "Alameda",
+      "topic": "Encampments & street policy",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0RPT2RySHlTaHNuTVJSa3Z5cFBUTEc3aGZlbTRwMmtvbE9aVFUtd19lbXRLV1ByLUtubTFYc2FnWS1qeTRtN0Utak5PbTV3T2FRb1llS3dIcWxVbGtzZTZxNjBISzF6OUlaUFdlbWJQOGZ3U0tpOEhCbWxJRU1pQk52NU5JUUtSai02WjZFdmllMENPMk5mSGNQT0FSQQ?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Oakland · Alameda County; matched keywords: unhoused). Attributed reporting from KALW; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "unhoused"
+      ],
+      "primaryDomain": "Encampments & street policy",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-16-CCC-ANTIOCH-EXTENDS-WARMING-CENTER-THROU-4DD4DB",
+      "publishedAt": "2026-12-16",
+      "title": "Antioch extends warming center through January",
+      "publisher": "East Bay Times",
+      "geography": "Antioch · Contra Costa County",
+      "county": "Contra Costa",
+      "topic": "Shelters & interim housing",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX3l6UklZMVFTU2s1dnpLMlcxbS1sakpRdHRVNUg1amg4UWxfU0kwSDNZYjhWMGtPbFhmbGVDazdsM1Y1TTZ3cUowYnNmMmFmVVI2QmFJLS1UUWstLWZhUk1vQ1Y4WWpuWW4ySWVYaE1pS0VDN1ljUXFWY2NQX1g2T3RrOHNBeVljYmNnYmhremM?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Antioch · Contra Costa County; matched keywords: warming center). Attributed reporting from East Bay Times; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "warming center"
+      ],
+      "primaryDomain": "Shelters & interim housing",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-16-SF-HOW-DID-SAN-FRANCISCO-REDUCE-HOMELES-A0BF01",
+      "publishedAt": "2026-12-16",
+      "title": "How did San Francisco reduce homelessness and overdoses while Seattle struggled?",
+      "publisher": "KOMO",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOSzctWnRoTVU5UDNreHhtdnFYUlRZTWtDUFJXWnJOb0syN1FEaDNPN3Nuc2pCWm9WemQ5T24wT1pfRnJIZnFpbUM3MTZ1ZFpJcl9ZdTJqNk1LRFdWLXBRdHVoSzFZWlY3SnRrNVZUYlYweExqN1hrX2tPdGNyMVJ3bVdFVmZwUFVZMFBEU1AwSlZrVTJuQk5INUV5RldEc0ZqeGJvc2JRa0dmUlFldklCTS1ZRXU5OWVfbzU3WEpfc0NWemY4X0thM212enduMXhOV1JZV0IyX3RSOGE1d3lsampaX0lpb2FSMEQ3N1l2VWNfUWxLT0tQTE1Md1hnTElXX3oybkFtM2NEMkt5V045M3FUUWNvc0gyUUZDdno0Q1VWd1k4bHMtakZuVHI0TWg5TGpwTjRVNWN3Vl9idWJtVHVfUERjeDdfenFRRGhfX0FtX0NVa0lqRXRxSTVrRlJlaDVhaG84Yw?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: homelessness). Attributed reporting from KOMO; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homelessness"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-16-SF-SAN-FRANCISCO-MAYOR-SEEKS-MONEY-TO-P-49CC5D",
+      "publishedAt": "2026-12-16",
+      "title": "San Francisco mayor seeks money to prevent homelessness",
+      "publisher": "The Center Square",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTlhVUxWajVtOTM4Q1FVZ0VkSzk0T0RQY2NzYWYyYTlwNldRVnpzZFFpWklPYWRFVDhWWU43XzcxTTVqc3EzVjU2aFVjdHV3cHdyb3pDMEluZEEwWExLWGpaNVAwT3BIVDlnS1I2WFdGb25tUWpRVUhRZzNoWlNGVXpHc2ZQYkl0Z2Yzb3FBbjd5bU1rdUFB0gGcAUFVX3lxTFBDRk1ueHg1N3VINVoxb0lpMENDWFVrN3J1bEQ0RGhWeVJ3TGZmUC1tTXdWYXhEbXI2Y2NONkhnSTEwY0xSZHgydXV1MllReFZzY1BIU0JyS0NRM3VGM09udnc3QUNuVUtqV0lFTElQaEc4Wm41TDBsb0JjancwN3VhaWVhTVVpTF84WWZmejkzUnpRUUtydjROWGdaaw?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: homelessness). Attributed reporting from The Center Square; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homelessness"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-15-ALA-HOMELESS-MAN-SAYS-CITY-WORKER-RAN-OV-CF35E3",
+      "publishedAt": "2026-12-15",
+      "title": "Homeless man says city worker ran over him with a tractor",
+      "publisher": "The Oaklandside",
+      "geography": "Oakland · Alameda County",
+      "county": "Alameda",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://oaklandside.org/2026/12/15/homeless-injury-mandela-oakland-public-works/",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Oakland · Alameda County; matched keywords: homeless). Attributed reporting from The Oaklandside; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims. Summary excerpt: Homeless man says city worker ran over him with a tractor The city confirmed that someone was injured during a cleanup operation in West Oakland on Sunday, and said a city employee has been put on leave.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-15-SF-S-F-SUPERVISOR-ASKS-TO-DIVERT-12-8M--3946F6",
+      "publishedAt": "2026-12-15",
+      "title": "S.F. supervisor asks to divert $12.8M toward homeless families",
+      "publisher": "Mission Local",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Supportive housing & placements · Public spending & funding",
+      "articleType": "reporting",
+      "sourceUrl": "https://missionlocal.org/2026/12/sf-supervisor-jackie-fielder-homeless-families/",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: homeless). Attributed reporting from Mission Local; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims. Summary excerpt: The move could reignite a debate with the mayor over the use of property tax revenue to fund affordable housing. S.F. supervisor asks to divert $12.8M toward homeless families",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Supportive housing & placements",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-14-SF-DANIEL-LURIE-WANTS-TO-CHANGE-HOW-SAN-B598A4",
+      "publishedAt": "2026-12-14",
+      "title": "Daniel Lurie wants to change how San Francisco homeless funding is spent",
+      "publisher": "The San Francisco Standard",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Public spending & funding",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHdDa083NVctY3pMT0t4cTFPWjhXWDR0YU9yTUVndFNkM3ZRMjNlVjFFcjctMVdESkhVWXFyUzd4UlB4TE5CQ3JHbW9uVGRVeGkxcmsyRTN1NnpsZTBEM202QjdOeU5GVjFzOVRsRFhTTWVlTjJYanBXRUJORTcxWDRIci16VUVwVVVoVnYtZGdWUW5x?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: homeless). Attributed reporting from The San Francisco Standard; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Public spending & funding",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-11-CCC-CONTRA-COSTA-OPENS-VOLUNTEER-REGISTR-4A65BC",
+      "publishedAt": "2026-12-11",
+      "title": "Contra Costa Opens Volunteer Registration For 2027 Homelessness Count",
+      "publisher": "Patch",
+      "geography": "Contra Costa County",
+      "county": "Contra Costa",
+      "topic": "Counts & research",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2NHaHRsWl9TVGVid2wzSG5RX0VPSzZacS1HY05wMmg5NE1yd1FuT3NRVEUwNWY3OHBWTnhLTlVoeTVyUk5TQ2tJRmZZY3cxS3B5NVNVOHFZc0Nza2VQaW1PRVptS21UVko3aFZ2ZDRlWHJua3ZtVmZaMEJGS1hGX3JvbmxTUlF0cFhXS1F1Rl8xd2pCbjFZcmN1VzdMVE5zZDRhUkl5d2LSAb8BQVVfeXFMTkxmNXVHeUJFV1h5OVhBc0hsN0dnbXVaWE1kVFd4RU1tdHduWDBuV3JQRGtzS2p5YTM4WG9ubmJlYkZnVktMV2xWbUVfRUFuQ3FzQkFrNE1WcmJudmpOdzNNTVZfR3J5T2JqYWxQRXhhOVRiLUZ3VzVyZTZ5ZFBtR1hsdUo2VW5USmtaeFpVLXh3Z282OVZ2QzZ4SlZMUHY1SHBnMGZoTHBPU0tQc3g3R0Y5SHlySlU3NFUzUHcxQzQ?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Contra Costa County; matched keywords: homelessness). Attributed reporting from Patch; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homelessness"
+      ],
+      "primaryDomain": "Counts & research",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-11-CCC-PINOLE-HERCULES-VOLUNTEERS-SOUGHT-FO-0A591B",
+      "publishedAt": "2026-12-11",
+      "title": "Pinole-Hercules Volunteers Sought For January Homelessness Count",
+      "publisher": "Patch",
+      "geography": "Pinole · Contra Costa County",
+      "county": "Contra Costa",
+      "topic": "Counts & research",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUi02NHozdlVPdWNTMGJFdjdsR25wenRnU3lqenU2Um5pUEVTWFVoTHVnZjQ4YjE4dVlIbnZKRTJzQ2hETndua3h6eHV6MHUwTDYzbzBINm16aGE3U1RqazhCWEhNUEFtT0ZsVHAwTDh0V1VfczQzMUd0U0w2TWdhT1BoVUs0ZHB3R1dnX2FncHk1MFNaWVhWbG82ZnJCeU01UWlOZENiazXSAb8BQVVfeXFMT1VpYWtVTnV5bVUwZ3hiTHU3Q0lpV0R0cklfTE80ZlJpZFNfZllyMjF2Sk5hUWhUejdtMjN5aVVVTEdaUk5nQnpTNmphNDFnd3ZiTU8zY0NiZTdaZzFUbGlLN0pBbHpGZlozdndNUUR1VHNaMENSOEFZU0NycS1CUEJsVk9OamVlWXNFcWswUlJFMkJTTmVlYWVsWjQ4UllITEJaTThTM2tNMm9UQ0tQX1NYT2twcHVPR1g0MzF6R2M?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Pinole · Contra Costa County; matched keywords: homelessness). Attributed reporting from Patch; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homelessness"
+      ],
+      "primaryDomain": "Counts & research",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-10-SF-SF-POINT-IN-TIME-COUNT-SHOWS-MOST-FA-E3924E",
+      "publishedAt": "2026-12-10",
+      "title": "SF Point-in-Time Count Shows Most Families Experiencing Homelessness Are Latino",
+      "publisher": "San Francisco Public Press",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Counts & research",
+      "articleType": "analysis",
+      "sourceUrl": "https://www.sfpublicpress.org/sf-point-in-time-count-shows-most-families-experiencing-homelessness-are-latino/",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: homelessness, unhoused, point-in-time count). Attributed reporting from San Francisco Public Press; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims. Summary excerpt: Community groups mourn what Proposition I could have done for unhoused people. The post SF Point-in-Time Count Shows Most Families Experiencing Homelessness Are Latino appeared first on San Francisco Public Press .",
+      "matchedKeywords": [
+        "homelessness",
+        "unhoused",
+        "point-in-time count"
+      ],
+      "primaryDomain": "Counts & research",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-09-ALA-OAKLAND-READIES-PROGRAM-TO-PUT-20-UN-A170B2",
+      "publishedAt": "2026-12-09",
+      "title": "Oakland readies program to put 20 unhoused residents on path to jobs and homes, but many questions remain",
+      "publisher": "Oakland North",
+      "geography": "Oakland · Alameda County",
+      "county": "Alameda",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdTRqUy1USVZtdG5FUTJydG56Y0N1YmpZNXNfVHhWVFZTT1BhYVZsMWtidFpGZlpHc1hBMjk3SE9NSUtidGpxZ2dtOVFGNGdqeVhIOXpYdnVhQ29PSER2VUI2Q1pwdEo2Yk1EQ0hPRTgydk1uOHgtYWNQX0JnV1dFR1Q2WXVZNW0xRVNOSTM1S1U0UGZUOE9wSkRVVkxiM0kzSDZfa25IYks0NFVFdW1FTXFQZXo1ZTRvSGgwV3NFLXpYdVRfUHlRdnZDc01iSDRyMVFuZUxESUk?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Oakland · Alameda County; matched keywords: unhoused). Attributed reporting from Oakland North; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "unhoused"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-08-ALA-OAKLAND-BARBER-SCHOOL-FIGHTS-EVICTIO-CAC4BF",
+      "publishedAt": "2026-12-08",
+      "title": "Oakland barber school fights eviction as dream of housing homeless students fades",
+      "publisher": "Local News Matters",
+      "geography": "Oakland · Alameda County",
+      "county": "Alameda",
+      "topic": "Eviction & homelessness prevention",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTThRalJCNXlScDlFNmotYTBIQWtsdjhHVEZZbnNPb3h1T1pIanY0SFFMeU9laW5pcGx6aGdSTkdCM1NiRGpRaDVMZWV1WTFWQk5fVUhsT3JpV3BxaGN5TUFNRnFaUzJ5UEktUnNzemVBd0N0UHFCOS1MQjJnNFhWc1Ixc3QtZ0VNSEw5ajkxVENfZ1VpTUhzbnZsZ1JDWC1ockktdnFLN3Z4ZE51V2p4SXpBQ18ydkVfM3NZRGlHMA?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Oakland · Alameda County; matched keywords: homeless, eviction). Attributed reporting from Local News Matters; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless",
+        "eviction"
+      ],
+      "primaryDomain": "Eviction & homelessness prevention",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-03-ALA-BERKELEY-HOMELESS-UNION-FILES-MOTION-8EA481",
+      "publishedAt": "2026-12-03",
+      "title": "Berkeley Homeless Union files motion to halt eviction of homeless residents from childcare buffer zone",
+      "publisher": "Daily Cal",
+      "geography": "Berkeley · Alameda County",
+      "county": "Alameda",
+      "topic": "Eviction & homelessness prevention",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQaVpTd1BvNjlCQW5IZVZ1RkZjdmlsSGJ5VXlxVXlnQ0JkaERTR203VkxneTdHWHZfajlKT0VwY1lia1kzbDVtX3RvZ1pmcm1XT2JobkpBb3ROOEVXTXE0bmRJLTVraXUtQS01ZFcxMU1scGI2dFRIS1hVei1ZSVUxTXJOckRqcFJCbkFvWlZmbTdaNndkclVMS1BBTE1YMVZrSjlwV3RVaXlYaVJTeFllNGp2NHRKR0FaN25vUFB0Y0pvSlQ4LWYyWnRaRFloRXNablhSTF92akhpZndRdGR1RFBBa3I4MG9JWWVMcGNMU0JEeDBUQ2hfc1JxR0UzRnYyNGJnN2RuQTlSNEVhQzI4bGtLRkpBLW1qYnRuemMwbGFaT2l0a2pnYlRJaw?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: homeless, eviction). Attributed reporting from Daily Cal; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless",
+        "eviction"
+      ],
+      "primaryDomain": "Eviction & homelessness prevention",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-11-30-ALA-BERKELEY-HOMELESS-UNION-SEEKS-EMERGE-228BC8",
+      "publishedAt": "2026-11-30",
+      "title": "Berkeley Homeless Union Seeks Emergency Court Order to Halt Preschool Buffer Zone Encampment Evictions",
+      "publisher": "Davis Vanguard",
+      "geography": "Berkeley · Alameda County",
+      "county": "Alameda",
+      "topic": "Encampments & street policy · Eviction & homelessness prevention · Law & municipal enforcement",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqWjV6b3U1TmRlR2U5UEFOQm5PQlRIVndGNkd6WmhyNy1UZHhwQTVCWWRPOWl5SFA2OGR4SmNHRHlTMk8tU1dyQkNNVGg3bTdxY2dWU3VYZkdVR1d4YTl3NnZTTXU1WVlxNEFpWWpocWR2WlZj?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: homeless, encampment, evictions). Attributed reporting from Davis Vanguard; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless",
+        "encampment",
+        "evictions"
+      ],
+      "primaryDomain": "Encampments & street policy",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-11-30-ALA-BERKELEY-HOMELESS-UNION-SEEKS-PAUSE--EF5510",
+      "publishedAt": "2026-11-30",
+      "title": "Berkeley Homeless Union seeks pause on preschool buffer",
+      "publisher": "The Berkeley Scanner",
+      "geography": "Berkeley · Alameda County",
+      "county": "Alameda",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb3FWY0dYMklwNjdNRkREVHBsZmlxcmtYUTlBazBmWkxaNmliS3VEN1ZaTTlrTHJiaDFOZ0haYVVOQ2hDSlRYSU5TV285QTJoWDl5c3Y5a3pDdG1YOUltSVJXY25PM1VsbThIRW9ZcHgxZHp6X0JCN2gwaG50cldfeWZIS0g5aG1DUmtETkE5R2VFS1EtTU1jTXFBMEx6bkRpMTZqSXdMVQ?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: homeless). Attributed reporting from The Berkeley Scanner; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-11-25-ALA-BERKELEY-S-INCLEMENT-WEATHER-SHELTER-DF05DA",
+      "publishedAt": "2026-11-25",
+      "title": "Berkeley's inclement weather shelter is open",
+      "publisher": "The Berkeley Scanner",
+      "geography": "Berkeley · Alameda County",
+      "county": "Alameda",
+      "topic": "Shelters & interim housing",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTgwdG45bmRVakFLQ3IzNnRwbmQyZXJkYk9RR00zR2EyeElSLTZCS3JWaXVmYUUtYXBWd2lCbXBUSkhpVnRGSXp3cTh3Q1dUUzMyMUx3NWNOV2hUaWtTakRWN180RmVxT0Y2a0hLRmhKbXdabzBpOG9PU2RKRFRwSU5QaENyOGNDeWZJVHhwaEFkQUE0N0huLQ?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: shelter). Attributed reporting from The Berkeley Scanner; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "shelter"
+      ],
+      "primaryDomain": "Shelters & interim housing",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-11-23-ALA-HOW-BERKELEY-S-ENCAMPMENT-LAWSUIT-FA-9132D1",
+      "publishedAt": "2026-11-23",
+      "title": "How Berkeley’s encampment lawsuit fails everyone: Op-ed",
+      "publisher": "The Berkeley Scanner",
+      "geography": "Berkeley · Alameda County",
+      "county": "Alameda",
+      "topic": "Encampments & street policy · Law & municipal enforcement",
+      "articleType": "commentary",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYlNJRzRhWGtjUUl2UEk3Zjd1TlRjbGVMRGsxNzctMW1HZ1I1bWZQTVNPb1EybE1PYzdTYmpaNkNyVUZSTmtnUTlBMXZRYWpxR1RzWTZWNGpEUDJJNFBIb2RvTkFfZ0dmWEJuZDJBcWtGMk5Rdnd0c2dDbFhBQUdzckNsdnAybzlqb1prMnVkdkg?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: encampment). Attributed reporting from The Berkeley Scanner; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "encampment"
+      ],
+      "primaryDomain": "Encampments & street policy",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-11-23-CCC-ANTIOCH-CITY-COUNCIL-APPROVES-EMERGE-8F7B61",
+      "publishedAt": "2026-11-23",
+      "title": "Antioch City Council Approves Emergency Warming Center Plan, Allocates $50K",
+      "publisher": "Contra Costa News",
+      "geography": "Antioch · Contra Costa County",
+      "county": "Contra Costa",
+      "topic": "Shelters & interim housing",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUpRWjJZVEliZDV6S2N2a3gxdEo0TldNRHdDcFhvWW9xZFBaVFk0NnhIRDBNbkxhd0E5ZTZ1V1g2TW80SjdWSXg5NkMzdktkTGEzSE14TE1TbkR3N2hnVV9Cb1Z6eVp4Tk53dHZXZXc3ZDJEekVEZnpIaERxQURfdWlQaXkzajg1RDlKbm12S1BIZkx6VDd5QlFkcHg5NEgxSFdSTXl2WUVhRnhxU0dB?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Antioch · Contra Costa County; matched keywords: warming center). Attributed reporting from Contra Costa News; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "warming center"
+      ],
+      "primaryDomain": "Shelters & interim housing",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-11-20-ALA-WHERE-HOMELESS-RESIDENTS-CAN-GO-IN-O-0DDABF",
+      "publishedAt": "2026-11-20",
+      "title": "Where homeless residents can go in Oakland during El Niño",
+      "publisher": "The Oaklandside",
+      "geography": "Oakland · Alameda County",
+      "county": "Alameda",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM0JDRVlSdXpDMm04dHVpRmhwbm04SFkyd3hON2RCRlBjZ3l4b3JPbll0XzMtdEN5aWc0ZnA4OXlmVXpXTHFsSnllemhlV2F2Q05pSnhZdDJ4UDVvaWZrcWVzc2MwUXhoNTlJalRjbEJpVkFlanVmczQxTDdKa0RuNEZya2Z1VTFXcXlwVzNGNA?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Oakland · Alameda County; matched keywords: homeless). Attributed reporting from The Oaklandside; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-11-19-ALA-BERKELEY-APPROVES-600-FOOT-ENCAMPMEN-262D35",
+      "publishedAt": "2026-11-19",
+      "title": "Berkeley approves 600-foot encampment exclusion zone around preschools, in-home daycare facilities",
+      "publisher": "Daily Cal",
+      "geography": "Berkeley · Alameda County",
+      "county": "Alameda",
+      "topic": "Encampments & street policy",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOamhCSnNMUEdCWmFJNzBBd2NzNTVIcHpNblVzVzVxQklSekRkQ3ktek1qNXZGUy03bkJrVnFFSWhhR0Z5TFRHT1QxQ2dVdG4yTGZ3elhIWHhiLXZiSEowZzhDS1BuSllfYm5WT2NnUi01Vmp2aDFQWDlLVi01eFJuTFZuelhWSm9SUVdZUldGQ2R3N3p5Qmcwb2RldU5vQWVLMm9ERnNYT3RENGNucGFyY1NaOHpNMlh5bmQ1MmFlekRhRzFwWjA3NldkR2Zra2hrMk05Z1hIc2FOTks0ZWt3WV9lbzgzdVdPUFZ1aTBFenFBa0JTR25ab3JFRmJER1d5NlpfaS1FUjU2aWMwMHVR?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: encampment). Attributed reporting from Daily Cal; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "encampment"
+      ],
+      "primaryDomain": "Encampments & street policy",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-11-18-ALA-BERKELEY-BANS-UNHOUSED-PEOPLE-FROM-C-855373",
+      "publishedAt": "2026-11-18",
+      "title": "Berkeley bans unhoused people from camping near preschools",
+      "publisher": "Berkeleyside",
+      "geography": "Berkeley · Alameda County",
+      "county": "Alameda",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUHZSUWxaaVV4NHVIdG50S1ZwY3RLTjBSUEcteUFoVldXdjMtWVBsR0x5MUVlaFR4U2NRU1F1UnE3RkI2bE4zaWJDUjlQQW9pMXQzTnlxRkpvTFBhYmljVW5VOVpfTHE5NHRUTXpNN2dGVGlkdV82NmJOcF9hSVRVaDdrbDdiOThvZlNQcWliQ1BuOHlBUDd6SEg5UQ?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: unhoused). Attributed reporting from Berkeleyside; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "unhoused"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-18"
+    }
+  ]
+}

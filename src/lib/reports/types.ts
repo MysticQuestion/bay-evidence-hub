@@ -51,10 +51,28 @@ export interface ReportSection {
   paragraphs: string[];
 }
 
+export interface WeeklyVisualBar {
+  label: string;
+  count: number;
+  sharePct: number;
+  detail: string;
+}
+
+export interface WeeklyVisualSpec {
+  title: string;
+  subtitle: string;
+  weekWindowLabel: string;
+  totalRecords: number;
+  countyBars: WeeklyVisualBar[];
+  domainBars: WeeklyVisualBar[];
+  caption: string;
+  credit: string;
+}
+
 export interface EvidenceReport {
   slug: string;
   number: string;
-  series: "Evidence Brief" | "Follow the Money Brief";
+  series: "Evidence Brief" | "Follow the Money Brief" | "Weekly Evidence Brief";
   publishedDate: string;
   displayDate: string;
   reviewedDate: string;
@@ -65,7 +83,8 @@ export interface EvidenceReport {
   summary: string;
   geography: string;
   keyFigures: { value: string; label: string; note: string }[];
-  chart: ReportChart;
+  chart?: ReportChart;
+  weeklyVisual?: WeeklyVisualSpec;
   sections: ReportSection[];
   table?: ReportTable;
   claims: ReportClaim[];

@@ -1,0 +1,70 @@
+name: Weekly three-county evidence synthesis
+
+on:
+  workflow_dispatch:
+    inputs:
+      week_end:
+        description: "Optional week-ending date (YYYY-MM-DD in America/Los_Angeles)"
+        required: false
+        type: string
+  schedule:
+    - cron: "15 18 * * 0"
+      timezone: "America/Los_Angeles"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bay-evidence-weekly-synthesis
+  cancel-in-progress: false
+
+jobs:
+  synthesize-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Refresh daily 3-county newsroom intake before synthesis
+        run: node scripts/update-daily-newsroom.mjs
+
+      - name: Generate unified Weekly Evidence Brief
+        env:
+          INPUT_WEEK_END: ${{ inputs.week_end }}
+        run: |
+          if [ -n "${INPUT_WEEK_END:-}" ]; then
+            node scripts/generate-weekly-synthesis.mjs "--week-end=${INPUT_WEEK_END}"
+          else
+            node scripts/generate-weekly-synthesis.mjs
+          fi
+
+      - name: Validate editorial integrity and internal links
+        run: |
+          node scripts/validate-editorial-integrity.mjs
+          node scripts/check-internal-links.mjs
+          node scripts/validate-evidence-schema.mjs
+
+      - name: Commit and publish Weekly Evidence Brief to homepage & reports
+        env:
+          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if git diff --quiet -- data/reports/weekly-syntheses.json data/newsroom/automated-news.json; then
+            echo "Weekly Evidence Synthesis is already up to date."
+            exit 0
+          fi
+          git config user.name "MysticQuestion"
+          git config user.email "ericmichael.wil@gmail.com"
+          git add data/reports/weekly-syntheses.json data/newsroom/automated-news.json data/candidates/review-queue.json
+          git commit -m "reports: publish weekly three-county evidence synthesis brief"
+          git pull --rebase origin main
+          git push origin main
+          if [ -n "${VERCEL_DEPLOY_HOOK_URL:-}" ]; then
+            curl -fsS -X POST "$VERCEL_DEPLOY_HOOK_URL" >/dev/null || true
+          fi

@@ -3,7 +3,7 @@ import { NEWS_ARCHIVE_LISTED } from "@/lib/news-archive";
 import { BREAKING_DEVELOPMENTS } from "@/lib/breaking-developments";
 import { PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
 import { SPEND_ROWS } from "@/lib/data/spending";
-import { DECEMBER_2026_REPORTS } from "@/lib/reports/december-2026-reports";
+import { ALL_ONLINE_REPORTS } from "@/lib/reports/weekly-syntheses";
 import {
   PUBLIC_FLYERS_AND_GUIDES,
   NEWSLETTER_DIGEST_ISSUES,
@@ -51,8 +51,8 @@ function HomePage() {
     .sort((a, b) => (b.updatedAt ?? b.publishedAt).localeCompare(a.updatedAt ?? a.publishedAt))
     .slice(0, 6);
 
-  const featuredDecemberBriefs = [...DECEMBER_2026_REPORTS].reverse().slice(0, 4);
-  const totalReports = DECEMBER_2026_REPORTS.length + 2;
+  const featuredDecemberBriefs = [...ALL_ONLINE_REPORTS].reverse().slice(0, 4);
+  const totalReports = ALL_ONLINE_REPORTS.length + 2;
 
   return (
     <div className="bay-home">
@@ -168,32 +168,52 @@ function HomePage() {
           </div>
 
           <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-            {featuredDecemberBriefs.map((brief) => (
-              <article
-                key={brief.slug}
-                className="flex flex-col justify-between border border-border bg-card p-5"
-              >
-                <div>
-                  <div className="font-mono text-[10px] uppercase tracking-wider text-brick">
-                    No. {brief.number} · {brief.series}
+            {featuredDecemberBriefs.map((brief) => {
+              const isWeeklySynthesis = brief.series === "Weekly Evidence Brief";
+              return (
+                <article
+                  key={brief.slug}
+                  className={`flex flex-col justify-between border bg-card p-5 ${
+                    isWeeklySynthesis
+                      ? "border-border border-t-2 border-t-[#1d4ed8]"
+                      : "border-border"
+                  }`}
+                >
+                  <div>
+                    <div
+                      className={`font-mono text-[10px] uppercase tracking-wider ${
+                        isWeeklySynthesis
+                          ? "text-[#1d4ed8] dark:text-[#60a5fa]"
+                          : "text-brick"
+                      }`}
+                    >
+                      No. {brief.number} · {brief.series}
+                    </div>
+                    <h3 className="mt-2 font-serif text-xl leading-snug">
+                      <a href={`/reports/${brief.slug}`} className="hover:underline">
+                        {brief.title}
+                      </a>
+                    </h3>
+                    <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
+                      {brief.summary}
+                    </p>
                   </div>
-                  <h3 className="mt-2 font-serif text-xl leading-snug">
-                    <a href={`/reports/${brief.slug}`} className="hover:underline">
-                      {brief.title}
+                  <div className="mt-5 flex items-center justify-between border-t border-border pt-3 font-mono text-[10px] uppercase text-muted-foreground">
+                    <span>{brief.displayDate}</span>
+                    <a
+                      href={`/reports/${brief.slug}`}
+                      className={`font-semibold ${
+                        isWeeklySynthesis
+                          ? "text-[#1d4ed8] dark:text-[#60a5fa]"
+                          : "text-brick"
+                      }`}
+                    >
+                      Read →
                     </a>
-                  </h3>
-                  <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
-                    {brief.summary}
-                  </p>
-                </div>
-                <div className="mt-5 flex items-center justify-between border-t border-border pt-3 font-mono text-[10px] uppercase text-muted-foreground">
-                  <span>{brief.displayDate}</span>
-                  <a href={`/reports/${brief.slug}`} className="font-semibold text-brick">
-                    Read →
-                  </a>
-                </div>
-              </article>
-            ))}
+                  </div>
+                </article>
+              );
+            })}
           </div>
 
           <div className="mt-6 grid gap-6 border-t border-border pt-6 md:grid-cols-2">

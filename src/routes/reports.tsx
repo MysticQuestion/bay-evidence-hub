@@ -1,6 +1,6 @@
 import { createFileRoute, Link, Outlet, useRouterState } from "@tanstack/react-router";
 import { PageHeader } from "@/components/editorial";
-import { DECEMBER_2026_REPORTS } from "@/lib/reports/december-2026-reports";
+import { ALL_ONLINE_REPORTS } from "@/lib/reports/weekly-syntheses";
 
 export const Route = createFileRoute("/reports")({
   head: () => ({
@@ -64,9 +64,9 @@ interface ArchiveEntry {
   pdf: string | null;
 }
 
-// Newest first. December 2026 reports are online editions rendered by /reports/$slug.
+// Newest first. Online editions (Weekly Evidence Briefs + December 2026 briefs) are rendered by /reports/$slug.
 const REPORTS: ArchiveEntry[] = [
-  ...[...DECEMBER_2026_REPORTS].reverse().map((report) => ({
+  ...[...ALL_ONLINE_REPORTS].reverse().map((report) => ({
     number: report.number,
     series: report.series,
     date: report.displayDate,

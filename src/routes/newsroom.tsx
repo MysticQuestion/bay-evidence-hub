@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader, MethodCallout } from "@/components/editorial";
-import { NEWS_ARCHIVE_LISTED } from "@/lib/news-archive";
-import { DECEMBER_2026_REPORTS } from "@/lib/reports/december-2026-reports";
+import { NEWS_ARCHIVE_LISTED, AUTOMATED_NEWS_ITEMS } from "@/lib/news-archive";
+import { ALL_ONLINE_REPORTS } from "@/lib/reports/weekly-syntheses";
 import { BREAKING_DEVELOPMENTS } from "@/lib/breaking-developments";
 import { PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
 import { PUBLIC_FLYERS_AND_GUIDES, NEWSLETTER_DIGEST_ISSUES } from "@/lib/publications-hub";
@@ -33,8 +33,8 @@ function NewsroomPage() {
     .sort((a, b) => (b.updatedAt ?? b.publishedAt).localeCompare(a.updatedAt ?? a.publishedAt))
     .slice(0, 10);
 
-  const latestBriefs = [...DECEMBER_2026_REPORTS].reverse().slice(0, 6);
-  const totalReportsCount = DECEMBER_2026_REPORTS.length + 2;
+  const latestBriefs = [...ALL_ONLINE_REPORTS].reverse().slice(0, 6);
+  const totalReportsCount = ALL_ONLINE_REPORTS.length + 2;
 
   return (
     <>
@@ -196,9 +196,11 @@ function NewsroomPage() {
         <section aria-labelledby="automated-intake-heading">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
             <div>
-              <div className="small-caps text-xs text-brick">Automated discovery · Human review</div>
+              <div className="small-caps text-xs text-brick">
+                Daily three-county monitor · Weekly unified synthesis
+              </div>
               <h2 id="automated-intake-heading" className="mt-2 font-serif text-3xl md:text-4xl">
-                Latest reviewed newsroom intake
+                Latest newsroom intake ({AUTOMATED_NEWS_ITEMS.length} live daily alerts)
               </h2>
             </div>
             <Link to="/news" className="text-sm font-semibold text-brick hover:underline">
@@ -207,11 +209,17 @@ function NewsroomPage() {
           </div>
 
           <div className="mt-6">
-            <MethodCallout title="Automation and editorial review firewall">
-              Automated discovery pipelines monitor legislative calendars, agency releases, court
-              dockets, scholarly preprints, and regional reporting daily. Candidate leads never
-              publish autonomously: every item below was reviewed by the editor for nine-county
-              nexus, duplicate suppression, and explicit evidentiary limits.
+            <MethodCallout title="Daily three-county intake &amp; end-of-week synthesis workflow">
+              Automated daily monitors scan local journalism RSS feeds, Google News keyword alerts,
+              and public dockets for homelessness, houselessness, shelters, interim and supportive
+              housing, encampments, and fiscal governance across Contra Costa, Alameda, and San
+              Francisco counties. Verified-nexus items publish directly to the newsroom with
+              explicit automated-intake attribution, and are synthesized at the end of each week
+              into a uniform{" "}
+              <Link to="/reports" className="underline">
+                Weekly Evidence Brief
+              </Link>{" "}
+              featured under Original Reporting &amp; Fiscal Audits.
             </MethodCallout>
           </div>
 

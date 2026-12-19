@@ -107,12 +107,18 @@ function NewsArchivePage() {
 
       <div className="mx-auto max-w-6xl px-6 py-6">
         <details className="border-b border-border pb-3">
-          <summary className="min-h-11 cursor-pointer py-3 text-sm font-semibold">How stories are selected</summary>
-        <MethodCallout title="How this archive is built">
-          Public reporting is collected through a monitored news-feed pipeline and then reviewed by an
-          editor for regional relevance, obvious false positives, and duplicates. Inclusion here is a
-          relevance signal for the research record; it is not verification of every factual assertion
-          in the linked article. Deeper corroboration lives in{" "}
+          <summary className="min-h-11 cursor-pointer py-3 text-sm font-semibold">How stories are selected &amp; updated daily</summary>
+        <MethodCallout title="Daily three-county newsroom intake &amp; weekly synthesis">
+          Bay Evidence monitors daily newsroom feeds and keyword alerts on homelessness,
+          houselessness, shelters, interim and supportive housing, encampments, and public spending
+          across Contra Costa, Alameda, and San Francisco counties (plus material Bay Area context).
+          Relevant articles post to this newsroom archive with explicit provenance tags—distinguishing{" "}
+          <strong>Automated daily newsroom alerts</strong> from{" "}
+          <strong>Editor-reviewed primary-record intake</strong>—and are synthesized at the end of
+          each week into a unified{" "}
+          <a href="/reports" className="underline">Weekly Evidence Brief</a>. Inclusion here is a
+          relevance signal for the research record, not verification of every factual assertion in a
+          linked article. Deeper corroboration lives in{" "}
           <a href="/library" className="underline">Library</a>{" "}
           and{" "}
           <a href="/timeline" className="underline">Chronology</a>.
@@ -201,7 +207,12 @@ function NewsArchivePage() {
                     >
                       {item.title} <span aria-hidden="true" className="text-muted-foreground">↗</span>
                     </a>
-                    <div className="mt-1 text-xs text-muted-foreground">Topic: {item.topic} · Editor-reviewed public-source intake</div>
+                    <div className="mt-1 text-xs text-muted-foreground">
+                      Topic: {item.topic} ·{" "}
+                      {item.intakeSource === "Automated Daily Newsroom Alert"
+                        ? "Automated daily newsroom alert (Contra Costa · Alameda · San Francisco monitor)"
+                        : "Editor-reviewed public-source intake"}
+                    </div>
                     {item.editorNote ? <p className="mt-1 text-xs italic text-muted-foreground">Editor note: {item.editorNote}</p> : null}
                   </li>
                 ))}

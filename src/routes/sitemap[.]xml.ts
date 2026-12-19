@@ -4,7 +4,7 @@ import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
 import { PROGRAMS } from "@/lib/data/program-profiles";
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
-import { DECEMBER_2026_REPORTS } from "@/lib/reports/december-2026-reports";
+import { ALL_ONLINE_REPORTS } from "@/lib/reports/weekly-syntheses";
 
 const BASE_URL = "https://bayevidence.com";
 const CORE_COUNTIES = new Set(["alameda", "san-francisco", "contra-costa"]);
@@ -169,9 +169,9 @@ export const Route = createFileRoute("/sitemap.xml")({
             changefreq: "monthly" as const,
             priority: "0.5",
           })),
-          ...DECEMBER_2026_REPORTS.map((report) => ({
+          ...ALL_ONLINE_REPORTS.map((report) => ({
             path: `/reports/${report.slug}`,
-            changefreq: "monthly" as const,
+            changefreq: "weekly" as const,
             priority: "0.8",
             lastmod: report.publishedDate,
           })),

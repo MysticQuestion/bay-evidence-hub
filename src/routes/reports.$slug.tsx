@@ -1,12 +1,12 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { getDecemberReport } from "@/lib/reports/december-2026-reports";
-import type { ClaimLabel, SourceClass } from "@/lib/reports/types";
+import { getOnlineReport } from "@/lib/reports/weekly-syntheses";
+import type { ClaimLabel, SourceClass, WeeklyVisualSpec } from "@/lib/reports/types";
 
 const SITE = "https://bayevidence.com";
 
 export const Route = createFileRoute("/reports/$slug")({
   loader: ({ params }) => {
-    const report = getDecemberReport(params.slug);
+    const report = getOnlineReport(params.slug);
     if (!report) throw notFound();
     return { report };
   },
@@ -25,7 +25,10 @@ export const Route = createFileRoute("/reports/$slug")({
         { property: "og:description", content: report.subtitle },
         { property: "og:type", content: "article" },
         { property: "og:url", content: url },
-        { property: "og:image", content: `${SITE}${report.chart.src}` },
+        {
+          property: "og:image",
+          content: report.chart ? `${SITE}${report.chart.src}` : `${SITE}/og-bay-evidence.svg`,
+        },
       ],
     };
   },
@@ -124,23 +127,29 @@ function EvidenceReportPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 pb-10">
-        <figure className="mx-auto max-w-5xl border border-border bg-white p-3 md:p-5">
-          <img
-            src={report.chart.src}
-            alt={report.chart.alt}
-            width={report.chart.width}
-            height={report.chart.height}
-            className="h-auto w-full"
-            loading="eager"
-            decoding="async"
-          />
-          <figcaption className="mt-3 flex flex-col gap-1 text-stone-700 md:flex-row md:items-baseline md:justify-between md:gap-6">
-            <span className="text-sm leading-relaxed">{report.chart.caption}</span>
-            <span className="font-mono text-[9px] uppercase tracking-[.14em] text-stone-500">{report.chart.credit}</span>
-          </figcaption>
-        </figure>
-      </section>
+      {report.chart ? (
+        <section className="mx-auto max-w-7xl px-6 pb-10">
+          <figure className="mx-auto max-w-5xl border border-border bg-white p-3 md:p-5">
+            <img
+              src={report.chart.src}
+              alt={report.chart.alt}
+              width={report.chart.width}
+              height={report.chart.height}
+              className="h-auto w-full"
+              loading="eager"
+              decoding="async"
+            />
+            <figcaption className="mt-3 flex flex-col gap-1 text-stone-700 md:flex-row md:items-baseline md:justify-between md:gap-6">
+              <span className="text-sm leading-relaxed">{report.chart.caption}</span>
+              <span className="font-mono text-[9px] uppercase tracking-[.14em] text-stone-500">{report.chart.credit}</span>
+            </figcaption>
+          </figure>
+        </section>
+      ) : report.weeklyVisual ? (
+        <section className="mx-auto max-w-7xl px-6 pb-10">
+          <WeeklySynthesisFigure spec={report.weeklyVisual} />
+        </section>
+      ) : null}
 
       <section className="mx-auto max-w-7xl px-6 pb-12">
         <div className="grid gap-10 lg:grid-cols-[16rem_1fr]">
@@ -299,5 +308,129 @@ function EvidenceReportPage() {
         </div>
       </section>
     </main>
+  );
+}
+
+function WeeklySynthesisFigure({ spec }: { spec: WeeklyVisualSpec }) {
+  const maxCounty = Math.max(1, ...spec.countyBars.map((b) => b.count));
+  const maxDomain = Math.max(1, ...spec.domainBars.map((b) => b.count));
+
+  return (
+    <figure className="mx-auto max-w-5xl border border-border bg-white p-4 text-[#1d232b] md:p-6">
+      <div className="border-b-2 border-[#1d232b] pb-3">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <span className="font-mono text-[10px] uppercase tracking-[.18em] text-[#1e40af]">
+            Uniform Weekly Synthesis Figure · Three-County Monitor
+          </span>
+          <span className="font-mono text-[10px] uppercase tracking-[.14em] text-[#64748b]">
+            {spec.weekWindowLabel}
+          </span>
+        </div>
+        <h2 className="mt-1 font-serif text-2xl leading-snug text-[#1d232b]">{spec.title}</h2>
+        <p className="mt-0.5 text-xs text-[#52606d]">{spec.subtitle}</p>
+      </div>
+
+      <svg
+        viewBox="0 0 920 320"
+        role="img"
+        aria-label={`${spec.title}: ${spec.subtitle}`}
+        className="mt-4 h-auto w-full"
+      >
+        <rect x="0" y="0" width="920" height="320" fill="#ffffff" />
+
+        {/* Left Panel: Jurisdictional Distribution */}
+        <text
+          x="12"
+          y="22"
+          fill="#1d232b"
+          fontSize="11"
+          fontWeight="700"
+          fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
+          letterSpacing="1.2"
+        >
+          A. RECORDS BY JURISDICTION
+        </text>
+        <line x1="12" y1="30" x2="436" y2="30" stroke="#cbd5e1" strokeWidth="1" />
+
+        {spec.countyBars.map((bar, idx) => {
+          const y = 52 + idx * 60;
+          const barWidth = Math.max(4, Math.round((bar.count / maxCounty) * 210));
+          const isCore = bar.label !== "Regional & State";
+          return (
+            <g key={bar.label}>
+              <text x="12" y={y + 15} fill="#1d232b" fontSize="13" fontWeight="600">
+                {bar.label}
+              </text>
+              <rect x="168" y={y} width="215" height="22" fill="#f1f5f9" />
+              <rect
+                x="168"
+                y={y}
+                width={barWidth}
+                height="22"
+                fill={isCore ? "#1e3a8a" : "#64748b"}
+              />
+              <text
+                x="392"
+                y={y + 15}
+                fill="#1d232b"
+                fontSize="12"
+                fontWeight="700"
+                fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
+              >
+                {bar.count} ({bar.sharePct}%)
+              </text>
+            </g>
+          );
+        })}
+
+        {/* Divider */}
+        <line x1="460" y1="10" x2="460" y2="304" stroke="#e2e8f0" strokeWidth="1.5" />
+
+        {/* Right Panel: Policy & System Domain Distribution */}
+        <text
+          x="484"
+          y="22"
+          fill="#1d232b"
+          fontSize="11"
+          fontWeight="700"
+          fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
+          letterSpacing="1.2"
+        >
+          B. RECORDS BY SYSTEM &amp; POLICY DOMAIN
+        </text>
+        <line x1="484" y1="30" x2="908" y2="30" stroke="#cbd5e1" strokeWidth="1" />
+
+        {spec.domainBars.map((bar, idx) => {
+          const y = 48 + idx * 43;
+          const barWidth = Math.max(4, Math.round((bar.count / maxDomain) * 150));
+          return (
+            <g key={bar.label}>
+              <text x="484" y={y + 14} fill="#1d232b" fontSize="12" fontWeight="500">
+                {bar.label.length > 30 ? `${bar.label.slice(0, 29)}…` : bar.label}
+              </text>
+              <rect x="698" y={y} width="154" height="19" fill="#f8fafc" />
+              <rect x="698" y={y} width={barWidth} height="19" fill="#8a3d2c" />
+              <text
+                x="860"
+                y={y + 14}
+                fill="#1d232b"
+                fontSize="11.5"
+                fontWeight="700"
+                fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace"
+              >
+                {bar.count} ({bar.sharePct}%)
+              </text>
+            </g>
+          );
+        })}
+      </svg>
+
+      <figcaption className="mt-3 flex flex-col gap-1 border-t border-stone-200 pt-3 text-stone-700 md:flex-row md:items-baseline md:justify-between md:gap-6">
+        <span className="text-sm leading-relaxed">{spec.caption}</span>
+        <span className="shrink-0 font-mono text-[9px] uppercase tracking-[.14em] text-stone-500">
+          {spec.credit}
+        </span>
+      </figcaption>
+    </figure>
   );
 }

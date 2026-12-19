@@ -1,4 +1,4 @@
-name: Daily research discovery
+name: Daily three-county newsroom intake
 
 on:
   workflow_dispatch:
@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  discover:
+  discover-and-publish:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -22,20 +22,33 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Discover scholarly research and journalism leads
-        env:
-          DISCOVERY_LOOKBACK_DAYS: "3"
-        run: node scripts/discover-research.mjs
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
 
-      - name: Commit candidate queue changes
+      - name: Run daily 3-county newsroom keyword & RSS intake
+        run: node scripts/update-daily-newsroom.mjs
+
+      - name: Validate editorial integrity and internal links
         run: |
-          if git diff --quiet -- data/candidates/review-queue.json; then
-            echo "No new research candidates."
+          node scripts/validate-editorial-integrity.mjs
+          node scripts/check-internal-links.mjs
+
+      - name: Commit and publish new 3-county newsroom items
+        env:
+          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if git diff --quiet -- data/newsroom/automated-news.json; then
+            echo "No new 3-county newsroom articles discovered today."
             exit 0
           fi
-          git config user.name "bay-evidence-bot"
-          git config user.email "bay-evidence-bot@users.noreply.github.com"
-          git add data/candidates/review-queue.json
-          git commit -m "data: refresh daily research candidate queue"
+          git config user.name "MysticQuestion"
+          git config user.email "ericmichael.wil@gmail.com"
+          git add data/newsroom/automated-news.json data/candidates/review-queue.json
+          git commit -m "newsroom: publish daily three-county homelessness & shelter intake"
           git pull --rebase origin main
           git push origin main
+          if [ -n "${VERCEL_DEPLOY_HOOK_URL:-}" ]; then
+            curl -fsS -X POST "$VERCEL_DEPLOY_HOOK_URL" >/dev/null || true
+          fi
