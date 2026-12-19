@@ -63,6 +63,7 @@ import { Route as SourcesRouteImport } from './routes/sources'
 import { Route as SpendingRouteImport } from './routes/spending'
 import { Route as StandardsRouteImport } from './routes/standards'
 import { Route as SweepsRouteImport } from './routes/sweeps'
+import { Route as SyndicationDotjsonRouteImport } from './routes/syndication[.]json'
 import { Route as SystemsReviewRouteImport } from './routes/systems-review'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TimelineRouteImport } from './routes/timeline'
@@ -359,6 +360,11 @@ const SweepsRoute = SweepsRouteImport.update({
   path: '/sweeps',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SyndicationDotjsonRoute = SyndicationDotjsonRouteImport.update({
+  id: '/syndication.json',
+  path: '/syndication.json',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SystemsReviewRoute = SystemsReviewRouteImport.update({
   id: '/systems-review',
   path: '/systems-review',
@@ -541,6 +547,7 @@ export interface FileRoutesByFullPath {
   '/spending': typeof SpendingRoute
   '/standards': typeof StandardsRoute
   '/sweeps': typeof SweepsRoute
+  '/syndication.json': typeof SyndicationDotjsonRoute
   '/systems-review': typeof SystemsReviewRoute
   '/terms': typeof TermsRoute
   '/timeline': typeof TimelineRoute
@@ -621,6 +628,7 @@ export interface FileRoutesByTo {
   '/spending': typeof SpendingRoute
   '/standards': typeof StandardsRoute
   '/sweeps': typeof SweepsRoute
+  '/syndication.json': typeof SyndicationDotjsonRoute
   '/systems-review': typeof SystemsReviewRoute
   '/terms': typeof TermsRoute
   '/timeline': typeof TimelineRoute
@@ -702,6 +710,7 @@ export interface FileRoutesById {
   '/spending': typeof SpendingRoute
   '/standards': typeof StandardsRoute
   '/sweeps': typeof SweepsRoute
+  '/syndication.json': typeof SyndicationDotjsonRoute
   '/systems-review': typeof SystemsReviewRoute
   '/terms': typeof TermsRoute
   '/timeline': typeof TimelineRoute
@@ -784,6 +793,7 @@ export interface FileRouteTypes {
     | '/spending'
     | '/standards'
     | '/sweeps'
+    | '/syndication.json'
     | '/systems-review'
     | '/terms'
     | '/timeline'
@@ -864,6 +874,7 @@ export interface FileRouteTypes {
     | '/spending'
     | '/standards'
     | '/sweeps'
+    | '/syndication.json'
     | '/systems-review'
     | '/terms'
     | '/timeline'
@@ -944,6 +955,7 @@ export interface FileRouteTypes {
     | '/spending'
     | '/standards'
     | '/sweeps'
+    | '/syndication.json'
     | '/systems-review'
     | '/terms'
     | '/timeline'
@@ -1025,6 +1037,7 @@ export interface RootRouteChildren {
   SpendingRoute: typeof SpendingRoute
   StandardsRoute: typeof StandardsRoute
   SweepsRoute: typeof SweepsRoute
+  SyndicationDotjsonRoute: typeof SyndicationDotjsonRoute
   SystemsReviewRoute: typeof SystemsReviewRoute
   TermsRoute: typeof TermsRoute
   TimelineRoute: typeof TimelineRoute
@@ -1417,6 +1430,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SweepsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/syndication.json': {
+      id: '/syndication.json'
+      path: '/syndication.json'
+      fullPath: '/syndication.json'
+      preLoaderRoute: typeof SyndicationDotjsonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/systems-review': {
       id: '/systems-review'
       path: '/systems-review'
@@ -1730,6 +1750,7 @@ const rootRouteChildren: RootRouteChildren = {
   SpendingRoute: SpendingRoute,
   StandardsRoute: StandardsRoute,
   SweepsRoute: SweepsRoute,
+  SyndicationDotjsonRoute: SyndicationDotjsonRoute,
   SystemsReviewRoute: SystemsReviewRoute,
   TermsRoute: TermsRoute,
   TimelineRoute: TimelineRoute,

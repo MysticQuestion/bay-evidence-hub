@@ -173,21 +173,22 @@ function HomePage() {
               return (
                 <article
                   key={brief.slug}
-                  className={`flex flex-col justify-between border bg-card p-5 ${
+                  className={`flex flex-col justify-between border border-border p-5 ${
                     isWeeklySynthesis
-                      ? "border-border border-t-2 border-t-[#1d4ed8]"
-                      : "border-border"
+                      ? "border-t-2 border-t-[var(--brick)] bg-[var(--stone-paper-light)]"
+                      : "bg-card"
                   }`}
                 >
                   <div>
-                    <div
-                      className={`font-mono text-[10px] uppercase tracking-wider ${
-                        isWeeklySynthesis
-                          ? "text-[#1d4ed8] dark:text-[#60a5fa]"
-                          : "text-brick"
-                      }`}
-                    >
-                      No. {brief.number} · {brief.series}
+                    <div className="flex flex-wrap items-center justify-between gap-1.5">
+                      <span className="font-mono text-[10px] uppercase tracking-wider text-brick">
+                        No. {brief.number} · {brief.series}
+                      </span>
+                      {isWeeklySynthesis ? (
+                        <span className="bg-[var(--brick-dim)] px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-[.12em] text-brick">
+                          3-County
+                        </span>
+                      ) : null}
                     </div>
                     <h3 className="mt-2 font-serif text-xl leading-snug">
                       <a href={`/reports/${brief.slug}`} className="hover:underline">
@@ -200,14 +201,7 @@ function HomePage() {
                   </div>
                   <div className="mt-5 flex items-center justify-between border-t border-border pt-3 font-mono text-[10px] uppercase text-muted-foreground">
                     <span>{brief.displayDate}</span>
-                    <a
-                      href={`/reports/${brief.slug}`}
-                      className={`font-semibold ${
-                        isWeeklySynthesis
-                          ? "text-[#1d4ed8] dark:text-[#60a5fa]"
-                          : "text-brick"
-                      }`}
-                    >
+                    <a href={`/reports/${brief.slug}`} className="font-semibold text-brick hover:underline">
                       Read →
                     </a>
                   </div>
