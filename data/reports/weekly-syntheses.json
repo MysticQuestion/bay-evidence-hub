@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:17:12.309Z",
+  "generatedAt": "2026-12-21T02:24:43.078Z",
   "cadence": "weekly",
   "targetCounties": [
     "Alameda",
@@ -12,79 +12,79 @@
       "slug": "weekly-evidence-brief-2026-w51",
       "number": "13",
       "series": "Weekly Evidence Brief",
-      "publishedDate": "2026-12-18",
-      "displayDate": "Week of Dec. 12–18, 2026",
-      "reviewedDate": "December 18, 2026",
+      "publishedDate": "2026-12-20",
+      "displayDate": "Week of Dec. 14–20, 2026",
+      "reviewedDate": "December 20, 2026",
       "status": "WEEKLY SYNTHESIS · Automated 3-county newsroom intake & primary records classified by verification stage",
-      "title": "Three-County Weekly Evidence Synthesis: Homelessness, Shelters & Public Systems (Dec. 12–18, 2026)",
-      "subtitle": "Unified weekly review of 21 homelessness, shelter, encampment, and housing-finance records across Alameda (9), San Francisco (5), and Contra Costa (2) counties, plus 5 regional/federal actions.",
-      "summary": "Synthesizing 21 public records and newsroom alerts from Dec. 12–18, 2026 across Alameda, Contra Costa, and San Francisco counties—led by public spending & funding and homelessness & housing systems across 20 outlets and public agencies.",
+      "title": "Three-County Weekly Evidence Synthesis: Homelessness, Shelters & Public Systems (Dec. 14–20, 2026)",
+      "subtitle": "Unified weekly review of 22 homelessness, shelter, encampment, and housing-finance records across Alameda (9), San Francisco (5), and Contra Costa (2) counties, plus 6 regional/federal actions.",
+      "summary": "Synthesizing 22 public records and newsroom alerts from Dec. 14–20, 2026 across Alameda, Contra Costa, and San Francisco counties—led by public spending & funding and homelessness & housing systems across 21 outlets and public agencies.",
       "geography": "Alameda, Contra Costa & San Francisco Counties",
       "keyFigures": [
         {
-          "value": "21",
+          "value": "22",
           "label": "Records synthesized this week",
-          "note": "Combined automated daily newsroom alerts and primary records from December 12, 2026 through December 18, 2026."
+          "note": "Combined automated daily newsroom alerts and primary records from December 14, 2026 through December 20, 2026."
         },
         {
           "value": "9 · 5 · 2",
           "label": "Alameda · SF · Contra Costa",
-          "note": "Core three-county article split, alongside 5 statewide or federal Continuum of Care records."
+          "note": "Core three-county article split, alongside 6 statewide or federal Continuum of Care records."
         },
         {
-          "value": "43%",
+          "value": "41%",
           "label": "Lead domain: Public spending & funding",
-          "note": "9 of 21 weekly records centered on public spending & funding."
+          "note": "9 of 22 weekly records centered on public spending & funding."
         },
         {
-          "value": "20",
+          "value": "21",
           "label": "Outlets & public bodies cited",
-          "note": "10 official or judicial primary records and 11 regional journalism reports."
+          "note": "10 official or judicial primary records and 12 regional journalism reports."
         }
       ],
       "weeklyVisual": {
-        "title": "Weekly Three-County Homelessness & Shelter Coverage (Dec. 12–18, 2026)",
-        "subtitle": "21 synthesized records across core Bay Area jurisdictions and system domains",
-        "weekWindowLabel": "December 12, 2026 – December 18, 2026",
-        "totalRecords": 21,
+        "title": "Weekly Three-County Homelessness & Shelter Coverage (Dec. 14–20, 2026)",
+        "subtitle": "22 synthesized records across core Bay Area jurisdictions and system domains",
+        "weekWindowLabel": "December 14, 2026 – December 20, 2026",
+        "totalRecords": 22,
         "countyBars": [
           {
             "label": "Alameda County",
             "count": 9,
-            "sharePct": 43,
-            "detail": "9 records (43%)"
+            "sharePct": 41,
+            "detail": "9 records (41%)"
           },
           {
             "label": "San Francisco",
             "count": 5,
-            "sharePct": 24,
-            "detail": "5 records (24%)"
+            "sharePct": 23,
+            "detail": "5 records (23%)"
           },
           {
             "label": "Contra Costa County",
             "count": 2,
-            "sharePct": 10,
-            "detail": "2 records (10%)"
+            "sharePct": 9,
+            "detail": "2 records (9%)"
           },
           {
             "label": "Regional & State",
-            "count": 5,
-            "sharePct": 24,
-            "detail": "5 records (24%)"
+            "count": 6,
+            "sharePct": 27,
+            "detail": "6 records (27%)"
           }
         ],
         "domainBars": [
           {
             "label": "Public spending & funding",
             "count": 9,
-            "sharePct": 43,
-            "detail": "9 records (43%)"
+            "sharePct": 41,
+            "detail": "9 records (41%)"
           },
           {
             "label": "Homelessness & housing systems",
-            "count": 5,
-            "sharePct": 24,
-            "detail": "5 records (24%)"
+            "count": 6,
+            "sharePct": 27,
+            "detail": "6 records (27%)"
           },
           {
             "label": "Encampments & street policy",
@@ -95,8 +95,8 @@
           {
             "label": "Shelters & interim housing",
             "count": 2,
-            "sharePct": 10,
-            "detail": "2 records (10%)"
+            "sharePct": 9,
+            "detail": "2 records (9%)"
           },
           {
             "label": "Supportive housing & placements",
@@ -111,14 +111,14 @@
             "detail": "1 record (5%)"
           }
         ],
-        "caption": "Distribution of 21 newsroom and primary-record items indexed by Bay Evidence between December 12, 2026 and December 18, 2026. Counts reflect publication and docket activity, not people housed or beds added.",
+        "caption": "Distribution of 22 newsroom and primary-record items indexed by Bay Evidence between December 14, 2026 and December 20, 2026. Counts reflect publication and docket activity, not people housed or beds added.",
         "credit": "Bay Evidence Weekly Synthesis Engine"
       },
       "sections": [
         {
-          "heading": "Cross-county synthesis (Dec. 12–18, 2026)",
+          "heading": "Cross-county synthesis (Dec. 14–20, 2026)",
           "paragraphs": [
-            "Between December 12, 2026 and December 18, 2026, Bay Evidence's daily keyword and public-record monitors indexed 21 relevant items across Alameda County (9), San Francisco (5), Contra Costa County (2), and higher-level state or federal bodies (5). Across all jurisdictions, coverage clustered around public spending & funding (9), homelessness & housing systems (5), encampments & street policy (3).",
+            "Between December 14, 2026 and December 20, 2026, Bay Evidence's daily keyword and public-record monitors indexed 22 relevant items across Alameda County (9), San Francisco (5), Contra Costa County (2), and higher-level state or federal bodies (6). Across all jurisdictions, coverage clustered around public spending & funding (9), homelessness & housing systems (6), encampments & street policy (3).",
             "Taken together, the week's record underscores a recurring structural divide across the Bay Area's three core urban counties: municipal and county governments are simultaneously managing immediate street-level crises—winter warming-center extensions, encampment cleanups, and public-works safety controversies—while debating upstream rules over how voter-approved homelessness taxes (Alameda County's Measure W and San Francisco's Proposition C) and federal Continuum of Care renewals will be allocated in 2027."
           ]
         },
@@ -143,19 +143,19 @@
             "Across Contra Costa County, Bay Evidence indexed 2 records during the reporting window covering Contra Costa County, Antioch (drawn from Richmondside, East Bay Times). The week's activity concentrated in homelessness & housing systems, shelters & interim housing.",
             "On street conditions, interim shelter operations, and field counts: On December 16, East Bay Times reported or documented: \"Antioch extends warming center through January\" (Antioch · Contra Costa County). Under Bay Evidence standards, operational and incident reporting establishes immediate municipal activity or service availability during the week, but does not by itself establish long-term housing exits without follow-up HMIS or contract performance records.",
             "On funding rules, supportive-housing pipelines, and homelessness prevention: On December 18, Richmondside covered \"4 things to know this week: Memorial to remember the homeless\". Where these items involve legislative proposals, vendor pools, or grant allocations, they remain upstream of executed disbursements and occupied supportive-housing units until verified in subsequent board minutes and contract ledgers.",
-            "At the state and federal level affecting all three counties, 5 records shaped local funding stability: California Department of Health Care Services documented \"California Flex Pools grant documents differ on funding total; applications listed due December 17\" (December 17); U.S. District Court, District of Rhode Island documented \"HUD tells court it is re-reviewing rejected homelessness-grant projects but reports no Tier 1 awards yet; appeals court pause on the Tier 1 deadline runs to Dec. 23\" (December 16); H.R. 1520 enrolled bill text documented \"Stopgap federal spending law funds HUD through March 19 and requires HUD to renew Continuum of Care projects expiring January–March 2027, without competition, if fiscal 2026 awards are not final by Jan. 1\" (December 15); U.S. District Court, District of Massachusetts documented \"Court postpones HUD mixed-status household rule before its scheduled December 14 start\" (December 14). Local Continuums of Care in Alameda, Contra Costa, and San Francisco rely directly on timely HUD renewal authority and state HHAP standard agreements to prevent first-quarter operating gaps."
+            "At the state and federal level affecting all three counties, 6 records shaped local funding stability: Baytown Sun documented \"Bay Area Homeless Services open new buildings\" (December 18); California Department of Health Care Services documented \"California Flex Pools grant documents differ on funding total; applications listed due December 17\" (December 17); U.S. District Court, District of Rhode Island documented \"HUD tells court it is re-reviewing rejected homelessness-grant projects but reports no Tier 1 awards yet; appeals court pause on the Tier 1 deadline runs to Dec. 23\" (December 16); H.R. 1520 enrolled bill text documented \"Stopgap federal spending law funds HUD through March 19 and requires HUD to renew Continuum of Care projects expiring January–March 2027, without competition, if fiscal 2026 awards are not final by Jan. 1\" (December 15). Local Continuums of Care in Alameda, Contra Costa, and San Francisco rely directly on timely HUD renewal authority and state HHAP standard agreements to prevent first-quarter operating gaps."
           ]
         },
         {
           "heading": "Accountability assessment: announcements versus durable outcomes",
           "paragraphs": [
-            "Evaluated against Bay Evidence's seven-stage accountability framework (Announced → Authorized → Funded → Contracted → Implemented → Measured → Durable), the majority of developments captured during Dec. 12–18, 2026 sit at the announcement, legislative-proposal, or short-term operational stage. Ballot-measure proposals, vendor-pool qualifications, and work-session directions do not disburse money or open beds until formal votes, executed contracts, and occupancy records follow.",
+            "Evaluated against Bay Evidence's seven-stage accountability framework (Announced → Authorized → Funded → Contracted → Implemented → Measured → Durable), the majority of developments captured during Dec. 14–20, 2026 sit at the announcement, legislative-proposal, or short-term operational stage. Ballot-measure proposals, vendor-pool qualifications, and work-session directions do not disburse money or open beds until formal votes, executed contracts, and occupancy records follow.",
             "Conversely, street-level incident reporting and seasonal warming-center extensions reflect immediate implementation conditions on the ground, highlighting physical safety risks during encampment operations and acute winter shelter demand. Readers and grantmakers should use the classified bibliography below to inspect each underlying news report or primary government file directly."
           ]
         }
       ],
       "table": {
-        "caption": "Three-county weekly evidence matrix (Dec. 12–18, 2026)",
+        "caption": "Three-county weekly evidence matrix (Dec. 14–20, 2026)",
         "columns": [
           "Jurisdiction",
           "Records",
@@ -187,17 +187,17 @@
           ],
           [
             "Regional / Federal",
-            "5",
-            "Public spending & funding; Law & municipal enforcement",
-            "California Department of Health Care Services, U.S. District Court, District of Rhode Island, H.R. 1520 enrolled bill text",
+            "6",
+            "Homelessness & housing systems; Public spending & funding",
+            "Baytown Sun, California Department of Health Care Services, U.S. District Court, District of Rhode Island",
             "Primary record + press intake"
           ],
           [
             "Total synthesized",
-            "21",
+            "22",
             "Public spending & funding",
-            "20 distinct sources",
-            "10 primary · 11 journalism"
+            "21 distinct sources",
+            "10 primary · 12 journalism"
           ]
         ],
         "note": "Counts reflect distinct deduplicated articles and primary documents published or substantively updated within the synthesis window."
@@ -219,9 +219,9 @@
           "basis": "Richmondside (December 18, 2026). Seasonal shelter extensions, volunteer count mobilization, and local outreach reports establish current activity rather than multi-month housing retention."
         },
         {
-          "claim": "Regional / Federal framework: California Flex Pools grant documents differ on funding total; applications listed due December 17.",
-          "label": "VERIFIED",
-          "basis": "California Department of Health Care Services (December 17, 2026). Establishes statutory or judicial rule boundaries affecting Bay Area Continuums of Care; local project-by-project dollar impact remains to be itemized."
+          "claim": "Regional / Federal framework: Bay Area Homeless Services open new buildings.",
+          "label": "DOCUMENTED CLAIM",
+          "basis": "Baytown Sun (December 18, 2026). Establishes statutory or judicial rule boundaries affecting Bay Area Continuums of Care; local project-by-project dollar impact remains to be itemized."
         },
         {
           "claim": "Actions announced, debated, or conducted during this seven-day window reduced long-term unsheltered homelessness across the three counties.",
@@ -247,6 +247,14 @@
           "url": "https://ww2.kqed.org/news/2026/12/18/oakland-city-landscaping-machine-runs-over-unhoused-man-leaving-him-with-serious-injuries/",
           "sourceClass": "JOURNALISM",
           "note": "Oakland · Alameda County · Automated daily newsroom alert"
+        },
+        {
+          "title": "Bay Area Homeless Services open new buildings",
+          "publisher": "Baytown Sun",
+          "date": "December 18, 2026",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW4wdVd5Y0dOaGU0R2VWSjU5VzhvWW9JMDM2YWxOeXN5bHJKVENaX0tFclU2RHlXRWtCMjN2LVlBMF8tSGJDZENDM0lwci05TDMyRlZhWHlmRERGMEFScnhYeGdJWU9pZWE0aVZFNlZNOVl0SlJNbjFVbmxuQWJRTWxHWUdMcGRWNEl0Q2J3Q3pYbFRRV0txSGtsOWZzN09oYkRsSzRockVUVXlEQV9tU09WU2kwUEVMYjQwd2tVNA?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "Bay Area regional · Automated daily newsroom alert"
         },
         {
           "title": "4 things to know this week: Memorial to remember the homeless",
