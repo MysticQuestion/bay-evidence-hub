@@ -433,42 +433,6 @@
         "report_route": "/reports/oakland-fremont-encampment-rules-2025-2026"
       },
       {
-        "status": "VERIFIED",
-        "evidence_tier": 1,
-        "last_verified": "2026-12-08",
-        "indexed_date": "2026-12-08",
-        "publication_state": "published",
-        "relationships": [],
-        "id": "POL-OAKLAND-2026-HOMELESSNESS-STRATEGIC-ACTION-PLAN",
-        "title": "Oakland 2026 Homelessness Strategic Action Plan: 50% unsheltered reduction goal; $406M annual cost, $284.3M gap",
-        "source_urls": [
-          "https://oaklanddata.org/record/42537",
-          "https://oaklanddata.org/record/42540",
-          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Oaklands-Homelessness-Strategy",
-          "https://www.docketcity.com/ca/oakland/legislation/26-0476",
-          "https://weblink.alamedacountyca.gov/ACHHS/DocView.aspx?id=2520&dbid=0&repo=ACH-DocumentLibrary",
-          "https://oakland.legistar1.com/oakland/attachments/9088f9a2-1a44-4bf8-bb81-9aa3b9dc8c2e.pdf"
-        ],
-        "source_locator": "Agenda report Feb. 20, 2026 (file 26-0476) pp. 1-5 and Tables 2-3; supplemental report Apr. 22, 2026.",
-        "date": "2026-05-05",
-        "geography": [
-          "Oakland"
-        ],
-        "authority": "Oakland Office of Homelessness Solutions; City Council",
-        "prior_state": "City without a homelessness strategic plan since FY2023-24, per the report.",
-        "what_changed": "Plan received and filed by Council May 5, 2026 (per docket mirror). Annual need $406.2M vs $70.2M City and $51.7M County (est.) funding.",
-        "legal_status": "INFORMATIONAL_REPORT_RECEIVED",
-        "implementation_status": "No spending authorized; implementation work plan promised.",
-        "verification_scope": "Report figures read via oaklanddata.org mirror; Council action via docketcity mirror.",
-        "why_it_matters": "Analysis: sets Oakland's stated target and its price.",
-        "unresolved": [
-          "Baseline count for the goal",
-          "Implementation work plan",
-          "Goal wording (unsheltered vs total)"
-        ],
-        "report_route": "/reports/oakland-homelessness-strategic-action-plan-funding-gap"
-      },
-      {
         "id": "POL-OAK-2026-27-0292-EMERGENCY-RENEWAL-PROPOSED",
         "title": "Oakland homelessness-emergency renewal 27-0292 on Dec. 15 Council consent calendar (item 6.4)",
         "status": "VERIFIED",
@@ -2372,35 +2336,6 @@
         "alt": "Six small bar charts of CA-502 system performance measures for 2022 to 2025. People served: 14,110, 16,329, 17,604, 17,512. First-time homeless: 6,699, 6,806, 7,404, 6,826. Exits to permanent housing: 2,382, 3,055, 2,940, 3,052. Average days homeless: 141, 139, 147, 162. Returns within six months: 13.3%, 12.8%, 15.0%, 11.4%. Outreach to housing placements: 273, 406, 394, 283.",
         "caption": "Calendar-year system performance measures for the Oakland, Berkeley/Alameda County CoC.",
         "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
-      },
-      {
-        "id": "MEDIA-CHART-2026-12-08-OAKLAND-HSAP-GAP",
-        "asset_id": "MEDIA-CHART-2026-12-08-OAKLAND-HSAP-GAP",
-        "media_type": "data_chart",
-        "asset_key": "media-chart-2026-12-08-oakland-hsap-gap",
-        "path": "/images/reports/oakland-hsap-funding-gap.svg",
-        "dimensions": "720x389",
-        "credit": "Bay Evidence chart · Data: City of Oakland 2026 Homelessness Strategic Action Plan report, Table 3",
-        "license": "Bay Evidence original chart",
-        "rights_basis": "Original Bay Evidence work from public records",
-        "photographer": "Not applicable (data chart)",
-        "subject": "Data chart",
-        "current_use": "src/routes/reports.$slug.tsx",
-        "current_route": "/reports/oakland-homelessness-strategic-action-plan-funding-gap",
-        "duplicate_use_flag": false,
-        "status": "VERIFIED",
-        "last_verified": "2026-12-08",
-        "source_urls": [
-          "https://oaklanddata.org/record/42537",
-          "https://oaklanddata.org/record/42540",
-          "https://www.oaklandca.gov/Community/The-Unhoused-Community/Oaklands-Homelessness-Strategy"
-        ],
-        "relationships": [],
-        "publication_state": "published",
-        "generator": "scripts/report-charts/generate.py",
-        "alt": "Stacked horizontal bar chart of Oakland's annual homelessness plan needs. Permanent housing needs $217.4 million, with $20.3 million City and $28.4 million County funding and a $168.7 million gap. Interim housing needs $129.3 million with a $83.3 million gap. Targeted prevention needs $24.8 million, encampment work $18.7 million and access and coordination $16.0 million.",
-        "caption": "Annual funding needed, available and missing, by strategy.",
-        "editorial_relevance": "Non-documentary data visualization of figures transcribed from the cited primary records."
       }
     ],
     "monthly_digests": [
@@ -3359,8 +3294,7 @@
             "FUND-ALAMEDA-CA502-COC-ANNUAL-RENEWAL-DEMAND-2026",
             "POL-ALAMEDA-2026-HR1-CALFRESH-IMPLEMENTATION",
             "POL-OAKLAND-2026-04-14-ENCAMPMENT-ABATEMENT-POLICY",
-            "POL-FREMONT-2025-CAMPING-ORDINANCE-AMENDED",
-            "POL-OAKLAND-2026-HOMELESSNESS-STRATEGIC-ACTION-PLAN"
+            "POL-FREMONT-2025-CAMPING-ORDINANCE-AMENDED"
           ]
         },
         {

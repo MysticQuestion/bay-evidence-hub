@@ -273,29 +273,4 @@ finish(
     "Bay Evidence chart. Data: California HCD, HHAP system performance measures by CoC (HDIS), CA-502, calendar years.",
 )
 
-# 10. Oakland Homelessness Strategic Action Plan: annual need vs available funding.
-cat = ["Permanent housing", "Interim housing", "Targeted prevention", "Encampment", "Access & coordination"]
-need = [217.4, 129.3, 24.8, 18.7, 16.0]
-city = [20.3, 30.7, 3.6, 13.7, 1.9]
-cnty = [28.4, 15.3, 0, 0, 8.0]
-gap = [168.7, 83.3, 21.2, 5.0, 6.1]
-fig, ax = plt.subplots(figsize=(10, 5.4))
-fig.subplots_adjust(left=0.24, right=0.95, top=0.84, bottom=0.2)
-yi = list(range(len(cat)))[::-1]
-ax.barh(yi, city, color=INK, label="City funding available")
-ax.barh(yi, cnty, left=city, color=MUTED, label="County funding available (estimated)")
-ax.barh(yi, gap, left=[c + k for c, k in zip(city, cnty)], color=LIGHT, label="Annual gap")
-for y, n in zip(yi, need):
-    ax.text(n + 2, y, f"${n:,.1f}M needed", va="center", fontsize=10)
-ax.set_yticks(yi)
-ax.set_yticklabels(cat)
-ax.set_xlim(0, 270)
-ax.set_xlabel("Millions of dollars per year")
-ax.legend(frameon=False, loc="lower right")
-finish(
-    fig,
-    "oakland-hsap-funding-gap.svg",
-    "Oakland plan to halve unsheltered homelessness: $406M a year, $284M short",
-    "Bay Evidence chart. Data: City of Oakland, 2026 Homelessness Strategic Action Plan agenda report (Feb. 20, 2026), Table 3.",
-)
 print("wrote charts to", os.path.abspath(OUT))

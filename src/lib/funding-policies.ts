@@ -113,12 +113,6 @@ export const REPORTING_CALENDAR_2026_27 = [
 
 export const CURATED_WORK_SAMPLES = [
   {
-    category: "Follow the Money Brief · December 2026 (No. 12)",
-    title: "Oakland Homelessness Strategic Action Plan: Planned Scale vs. Documented Funding",
-    note: "Traces city budget dockets, Measure U authority, and operating gaps against official strategic targets.",
-    href: "/reports/oakland-homelessness-strategic-action-plan-funding-gap",
-  },
-  {
     category: "Evidence Brief · December 2026 (No. 11)",
     title: "Alameda County (CA-502) HUD System Performance Measures, FY 2022–2025",
     note: "Audits longitudinal HMIS system-flow indicators—entries, length of homelessness, exits, and returns.",
