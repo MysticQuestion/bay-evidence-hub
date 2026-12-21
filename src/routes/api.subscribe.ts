@@ -145,7 +145,7 @@ export const Route = createFileRoute("/api/subscribe")({
                   "",
                   "To update preferences or unsubscribe at any time, reply directly to editor@bayevidence.com with 'Unsubscribe'.",
                   "",
-                  "— Eric-Michael Wilson, II",
+                  "— Bay Evidence · West Oakland, California",
                   "Bay Evidence · West Oakland, California",
                   "https://bayevidence.com",
                 ].join("\n"),

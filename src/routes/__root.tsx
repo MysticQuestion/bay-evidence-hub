@@ -24,13 +24,6 @@ const PUBLICATION_SCHEMA = {
   url: "https://bayevidence.com",
   logo: "https://bayevidence.com/brand/bay-evidence-mark-transparent.svg",
   parentOrganization: { "@type": "Organization", name: "Pure Street" },
-  founder: {
-    "@type": "Person",
-    name: "Eric-Michael Wilson, II",
-    jobTitle: "Founder & Editor-in-Chief",
-    alumniOf: { "@type": "CollegeOrUniversity", name: "University of California, Berkeley" },
-    homeLocation: { "@type": "Place", name: "West Oakland, California" },
-  },
   location: { "@type": "Place", name: "West Oakland, California" },
   masthead: "https://bayevidence.com/about-contact",
   ethicsPolicy: "https://bayevidence.com/standards",

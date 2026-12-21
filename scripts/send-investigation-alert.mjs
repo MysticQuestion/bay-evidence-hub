@@ -94,7 +94,7 @@ function buildAlertHtml(report) {
     </tr>
     <tr>
       <td style="padding:18px 28px;background:#ebe4d8;font-size:12px;line-height:1.55;color:#4a433c;">
-        Bay Evidence &middot; Edited by Eric-Michael Wilson, II &middot; West Oakland, CA<br/>
+        Bay Evidence &middot; West Oakland, CA<br/>
         Reply with &ldquo;Unsubscribe&rdquo; at any time to opt out of release notices.
       </td>
     </tr>
@@ -116,7 +116,7 @@ function buildAlertText(report) {
     "",
     `Read online & print/PDF edition: ${report.url}`,
     "",
-    "— Eric-Michael Wilson, II · Bay Evidence (https://bayevidence.com)",
+    "— Bay Evidence (https://bayevidence.com)",
     "Reply 'Unsubscribe' to opt out.",
   ].join("\n");
 }

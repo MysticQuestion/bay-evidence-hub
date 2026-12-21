@@ -222,7 +222,7 @@ export function SiteFooter() {
               Francisco Bay Area.
             </p>
             <p className="prime-footer-muted mt-4 font-mono text-[10px] uppercase tracking-[.14em]">
-              Founded &amp; edited by Eric-Michael Wilson, II · West Oakland, CA · Published by Pure
+              Bay Evidence · West Oakland, CA · Published by Pure
               Street™
             </p>
             <a className="mt-4 inline-block font-semibold" href={`mailto:${EDITORIAL_EMAIL}`}>

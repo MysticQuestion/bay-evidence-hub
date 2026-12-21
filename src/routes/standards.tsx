@@ -40,9 +40,8 @@ function StandardsPage() {
           <h2 className="mt-3 font-serif text-3xl">A sole-edited independent publication, disclosed as such</h2>
           <div className="mt-4 space-y-3 text-sm leading-relaxed text-foreground/85">
             <p>
-              Bay Evidence is founded and edited by <strong>Eric-Michael Wilson, II</strong>{" "}
-              (Founder & Editor-in-Chief, based in West Oakland, California; graduate of the
-              University of California, Berkeley) and published by Pure Street™. Source selection,
+              Bay Evidence is a sole-edited independent publication based in West Oakland,
+              California, and published by Pure Street™. Source selection,
               verification thresholds, framing, corrections, and final publication decisions rest
               with the Editor-in-Chief. The site does not imply an anonymous editorial board or a
               legal institution that does not exist.

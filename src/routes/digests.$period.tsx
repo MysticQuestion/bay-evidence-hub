@@ -60,7 +60,7 @@ function MonthlyDigestLetterPage() {
               <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
                 Edited by
               </div>
-              <p className="mt-1.5 font-serif text-lg">Eric-Michael Wilson, II</p>
+              <p className="mt-1.5 font-serif text-lg">Bay Evidence</p>
               <p className="text-xs text-muted-foreground">
                 West Oakland, CA · Updated {letter.updatedDate}
               </p>

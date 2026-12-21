@@ -1,7 +1,7 @@
 # Bay Evidence Work Samples and Original Reporting
 
 **Updated:** December 18, 2026  
-**Founder & Editor-in-Chief:** Eric-Michael Wilson, II (West Oakland, CA · UC Berkeley graduate)
+**Publisher:** Bay Evidence (West Oakland, CA), published by Pure Street™
 
 Bay Evidence publishes primary-record accountability reporting, quantitative evidence briefs, monthly syntheses, and print-ready frontline survival guides on housing insecurity, homelessness, displacement, and public spending in the San Francisco Bay Area.
 

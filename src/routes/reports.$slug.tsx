@@ -97,7 +97,7 @@ function EvidenceReportPage() {
             </div>
             <aside className="border-t-2 border-[var(--stone-ink)] pt-4">
               <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Publication</div>
-              <p className="mt-2 font-serif text-lg leading-relaxed">Eric-Michael Wilson, II</p>
+              <p className="mt-2 font-serif text-lg leading-relaxed">Bay Evidence</p>
               <p className="mt-0.5 text-xs text-muted-foreground">
                 Bay Evidence reporting desk · {report.displayDate}
               </p>
@@ -357,13 +357,13 @@ function ReportCitationPanel({ report }: { report: EvidenceReport }) {
 
   const year = report.publishedDate.slice(0, 4);
   const url = `${SITE}/reports/${report.slug}`;
-  const key = `wilson${year}_${report.slug.replace(/[^a-z0-9]+/gi, "_").slice(0, 28)}`;
+  const key = `bayevidence${year}_${report.slug.replace(/[^a-z0-9]+/gi, "_").slice(0, 28)}`;
 
   const citations: Record<"apa" | "chicago" | "bibtex" | "ris", string> = {
-    apa: `Wilson, E.-M., II. (${year}). ${report.title} (${report.series} No. ${Number(report.number)}). Bay Evidence. ${url}`,
-    chicago: `Wilson, Eric-Michael, II. "${report.title}." ${report.series} No. ${Number(report.number)}. West Oakland, CA: Bay Evidence, ${report.displayDate}. ${url}.`,
-    bibtex: `@techreport{${key},\n  author = {Wilson, II, Eric-Michael},\n  title = {${report.title}},\n  institution = {Bay Evidence},\n  type = {${report.series}},\n  number = {${Number(report.number)}},\n  year = {${year}},\n  address = {West Oakland, California},\n  url = {${url}}\n}`,
-    ris: `TY  - RPRT\nAU  - Wilson, Eric-Michael, II\nTI  - ${report.title}\nT2  - Bay Evidence ${report.series}\nIS  - ${Number(report.number)}\nPY  - ${year}\nDA  - ${report.publishedDate.replaceAll("-", "/")}\nCY  - West Oakland, CA\nPB  - Bay Evidence\nUR  - ${url}\nER  - `,
+    apa: `Bay Evidence. (${year}). ${report.title} (${report.series} No. ${Number(report.number)}). Bay Evidence. ${url}`,
+    chicago: `Bay Evidence. "${report.title}." ${report.series} No. ${Number(report.number)}. West Oakland, CA: Bay Evidence, ${report.displayDate}. ${url}.`,
+    bibtex: `@techreport{${key},\n  author = {{Bay Evidence}},\n  title = {${report.title}},\n  institution = {Bay Evidence},\n  type = {${report.series}},\n  number = {${Number(report.number)}},\n  year = {${year}},\n  address = {West Oakland, California},\n  url = {${url}}\n}`,
+    ris: `TY  - RPRT\nAU  - Bay Evidence\nTI  - ${report.title}\nT2  - Bay Evidence ${report.series}\nIS  - ${Number(report.number)}\nPY  - ${year}\nDA  - ${report.publishedDate.replaceAll("-", "/")}\nCY  - West Oakland, CA\nPB  - Bay Evidence\nUR  - ${url}\nER  - `,
   };
 
   const handleCopy = async () => {

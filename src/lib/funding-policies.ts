@@ -11,15 +11,15 @@ export interface GovernancePolicyDoc {
 }
 
 export const MASTHEAD_LEADER = {
-  name: "Eric-Michael Wilson, II",
+  name: "Bay Evidence",
   role: "Founder & Editor-in-Chief",
   location: "West Oakland, California",
   almaMater: "University of California, Berkeley",
   publisher: "Pure Street™ (incubating Citizens Transparency Institute)",
   email: "editor@bayevidence.com",
-  bio: "Based in West Oakland, California, and a graduate of the University of California, Berkeley, Eric-Michael Wilson, II founded Bay Evidence under Pure Street™ to build a primary-record, public-interest reporting and research archive on housing insecurity, homelessness, displacement, and public-system accountability across the San Francisco Bay Area.",
+  bio: "Based in West Oakland, California, Bay Evidence is a primary-record, public-interest reporting and research archive on housing insecurity, homelessness, displacement, and public-system accountability across the San Francisco Bay Area, published under Pure Street™.",
   conflictDisclosure:
-    "Final editorial authority—including assignment selection, verification thresholds, framing, corrections, and publication timing—rests with the Editor-in-Chief. Wilson holds no employment, contract, board seat, or financial interest in any municipal homelessness agency or contracted shelter/housing provider covered by Bay Evidence. Any future institutional grant, fellowship, or fiscal-sponsorship arrangement will be disclosed on the public funding ledger.",
+    "Final editorial authority—including assignment selection, verification thresholds, framing, corrections, and publication timing—rests with the Editor-in-Chief. The Editor-in-Chief holds no employment, contract, board seat, or financial interest in any municipal homelessness agency or contracted shelter/housing provider covered by Bay Evidence. Any future institutional grant, fellowship, or fiscal-sponsorship arrangement will be disclosed on the public funding ledger.",
 } as const;
 
 export const GRANT_BUDGET_REVENUE = [

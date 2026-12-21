@@ -85,21 +85,20 @@ function AboutContactPage() {
           <div className="small-caps text-xs text-brick">Masthead & publisher</div>
           <div className="mt-5 grid gap-7 md:grid-cols-[1fr_2fr]">
             <div>
-              <h2 className="font-serif text-3xl">Eric-Michael Wilson, II</h2>
+              <h2 className="font-serif text-3xl">Bay Evidence</h2>
               <p className="mt-2 font-mono text-xs uppercase tracking-wider text-brick">
                 Founder & Editor-in-Chief
               </p>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                West Oakland, California · UC Berkeley graduate · Published by Pure Street™
+                West Oakland, California · Published by Pure Street™
               </p>
             </div>
             <div className="space-y-3 text-sm leading-relaxed text-foreground/85">
               <p>
-                Based in West Oakland, California, and a graduate of the University of California,
-                Berkeley, Eric-Michael Wilson, II founded Bay Evidence under Pure Street™ to build a
-                primary-record, public-interest reporting and research archive on housing
-                insecurity, homelessness, displacement, and public-system accountability across the
-                San Francisco Bay Area.
+                Based in West Oakland, California, Bay Evidence is a primary-record, public-interest
+                reporting and research archive on housing insecurity, homelessness, displacement, and
+                public-system accountability across the San Francisco Bay Area, published under
+                Pure Street™.
               </p>
               <p>
                 Editorial decisions—including source selection, verification thresholds,

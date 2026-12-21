@@ -122,7 +122,7 @@ export const Route = createFileRoute("/syndication.json")({
             reportsUrl: `${BASE_URL}/reports`,
             rssUrl: `${BASE_URL}/news.xml`,
             logoUrl: `${BASE_URL}/brand/bay-evidence-mark-transparent.svg`,
-            editor: "Eric-Michael Wilson, II",
+            editor: "Bay Evidence",
             location: "West Oakland, California",
           },
           updatedAt: AUTOMATED_NEWS_LAST_UPDATED || new Date().toISOString().slice(0, 10),

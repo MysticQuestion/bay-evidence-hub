@@ -159,7 +159,7 @@ function buildEmailHtml(letter) {
           ${escapeHtml(letter.subtitle)}
         </p>
         <div style="margin-top:12px;font-family:ui-monospace,Menlo,monospace;font-size:10px;text-transform:uppercase;letter-spacing:0.12em;color:#655d55;">
-          Edited by Eric-Michael Wilson, II &middot; West Oakland, CA &middot; ${escapeHtml(letter.statusLabel)}
+          Bay Evidence &middot; West Oakland, CA &middot; ${escapeHtml(letter.statusLabel)}
         </div>
       </td>
     </tr>
@@ -223,7 +223,7 @@ function buildEmailText(letter) {
     `BAY EVIDENCE MONTHLY LETTER — ${letter.periodLabel.toUpperCase()}`,
     letter.title,
     letter.subtitle,
-    `Edited by Eric-Michael Wilson, II · West Oakland, CA · ${letter.statusLabel}`,
+    `Bay Evidence · West Oakland, CA · ${letter.statusLabel}`,
     `Web & Print/PDF Edition: https://bayevidence.com/digests/${letter.period}`,
     "",
     "------------------------------------------------------------",

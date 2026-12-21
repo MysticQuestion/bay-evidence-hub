@@ -1,7 +1,7 @@
 # Bay Evidence Operating Budget & Modular Grant Tiers (2026–2027)
 
 **Budget period:** 2026–2027  
-**Founder & Editor-in-Chief:** Eric-Michael Wilson, II (West Oakland, California)  
+**Publisher:** Bay Evidence (West Oakland, California)  
 **Publisher:** Pure Street™ (incubating Citizens Transparency Institute)  
 **Status:** Active planning proposal for journalism grants, fellowships, and 501(c)(3) fiscal-sponsorship onboarding
 
