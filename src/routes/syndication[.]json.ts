@@ -9,6 +9,7 @@ import {
   NEWS_ARCHIVE_LISTED,
 } from "@/lib/news-archive";
 import { PUBLIC_FLYERS_AND_GUIDES } from "@/lib/publications-hub";
+import { MONTHLY_EVIDENCE_LETTERS } from "@/lib/monthly-letters";
 
 const BASE_URL = "https://bayevidence.com";
 
@@ -125,6 +126,16 @@ export const Route = createFileRoute("/syndication.json")({
             location: "West Oakland, California",
           },
           updatedAt: AUTOMATED_NEWS_LAST_UPDATED || new Date().toISOString().slice(0, 10),
+          latestMonthlyDigest: MONTHLY_EVIDENCE_LETTERS[0]
+            ? {
+                period: MONTHLY_EVIDENCE_LETTERS[0].period,
+                periodLabel: MONTHLY_EVIDENCE_LETTERS[0].periodLabel,
+                title: MONTHLY_EVIDENCE_LETTERS[0].title,
+                subtitle: MONTHLY_EVIDENCE_LETTERS[0].subtitle,
+                statusLabel: MONTHLY_EVIDENCE_LETTERS[0].statusLabel,
+                url: `${BASE_URL}/digests/${MONTHLY_EVIDENCE_LETTERS[0].period}`,
+              }
+            : null,
           latestWeeklySynthesis: weeklyNewestFirst[0] ?? null,
           weeklySyntheses: weeklyNewestFirst,
           featuredBriefs,

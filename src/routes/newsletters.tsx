@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader, MethodCallout } from "@/components/editorial";
 import { NEWSLETTER_DIGEST_ISSUES } from "@/lib/publications-hub";
+import { MONTHLY_EVIDENCE_LETTERS } from "@/lib/monthly-letters";
+import { NewsletterSignupCard } from "@/components/newsletter-signup";
 
 export const Route = createFileRoute("/newsletters")({
   head: () => ({
@@ -43,55 +45,63 @@ function NewslettersPage() {
       />
 
       <div className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
-        <section
-          aria-labelledby="subscribe-heading"
-          className="grid gap-8 border border-border bg-card p-6 md:grid-cols-[1.2fr_.8fr] md:p-8"
-        >
-          <div>
-            <div className="small-caps text-xs text-brick">Direct distribution · Zero ad tracking</div>
-            <h2 id="subscribe-heading" className="mt-2 font-serif text-3xl">
-              Receive new Monthly Digests & major investigations
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Request email notification when finalized Monthly Evidence Digests, major
-              Follow-the-Money investigations, or updated community survival guides are published,
-              or subscribe immediately via open RSS feeds. Subscriber addresses are never sold or
-              shared.
-            </p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <a
-                href="mailto:editor@bayevidence.com?subject=Subscribe%20to%20Bay%20Evidence%20Monthly%20Digest&body=Please%20add%20this%20email%20address%20to%20the%20Bay%20Evidence%20Monthly%20Digest%20and%20investigation%20release%20list."
-                className="border border-primary bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:opacity-90"
-              >
-                Join email release list →
-              </a>
-              <a
-                href="/news.xml"
-                className="border border-border px-4 py-2.5 text-sm font-semibold hover:border-primary"
-              >
-                Newsroom RSS (/news.xml)
-              </a>
-              <a
-                href="/changes.xml"
-                className="border border-border px-4 py-2.5 text-sm font-semibold hover:border-primary"
-              >
-                Ledger Changes RSS (/changes.xml)
-              </a>
-            </div>
-          </div>
+        <NewsletterSignupCard sourcePath="/newsletters" />
 
-          <div className="border-t border-border pt-5 text-xs leading-relaxed text-muted-foreground md:border-l md:border-t-0 md:pl-6 md:pt-0">
-            <div className="font-mono text-[10px] uppercase tracking-[.16em] text-foreground">
-              What each finalized issue contains
+        {MONTHLY_EVIDENCE_LETTERS.length > 0 ? (
+          <section aria-labelledby="automated-letters-heading">
+            <div className="border-b-2 border-[var(--stone-ink)] pb-3">
+              <div className="small-caps text-xs text-brick">
+                Automated monthly synthesis · Web, Print &amp; Email editions
+              </div>
+              <h2
+                id="automated-letters-heading"
+                className="mt-2 font-serif text-3xl md:text-4xl"
+              >
+                Monthly Evidence Digest Letters
+              </h2>
             </div>
-            <ul className="mt-3 space-y-2">
-              <li>• Bay Area, California & federal developments separated by legal stage</li>
-              <li>• Funding & contract dockets distinguishing authority from expenditure</li>
-              <li>• Judicial orders, PIT/HMIS data releases, and peer-reviewed research</li>
-              <li>• Contradictions, unresolved questions, and logged corrections</li>
-            </ul>
-          </div>
-        </section>
+
+            <div className="divide-y divide-border border-b border-border">
+              {MONTHLY_EVIDENCE_LETTERS.map((letter) => (
+                <article
+                  key={letter.period}
+                  className="grid gap-6 py-8 md:grid-cols-[11rem_1fr_13rem] md:items-start"
+                >
+                  <div>
+                    <div className="font-serif text-2xl">{letter.periodLabel}</div>
+                    <div className="mt-1 inline-block border border-brick px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-brick">
+                      {letter.statusLabel}
+                    </div>
+                  </div>
+                  <div>
+                    <div className="font-mono text-xs text-muted-foreground">
+                      Updated {letter.updatedDate} · Alameda, Contra Costa &amp; San Francisco
+                    </div>
+                    <h3 className="mt-2 font-serif text-3xl leading-tight">
+                      <a href={`/digests/${letter.period}`} className="hover:underline">
+                        {letter.title}
+                      </a>
+                    </h3>
+                    <p className="mt-2 font-serif text-base italic text-muted-foreground">
+                      {letter.subtitle}
+                    </p>
+                    <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/85">
+                      {letter.editorSynthesis}
+                    </p>
+                  </div>
+                  <div className="flex flex-col gap-3">
+                    <a
+                      href={`/digests/${letter.period}`}
+                      className="border border-primary bg-primary px-4 py-2.5 text-center text-sm font-semibold text-primary-foreground hover:opacity-90"
+                    >
+                      Read Monthly Letter →
+                    </a>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        ) : null}
 
         <section aria-labelledby="published-digests-heading">
           <div className="border-b-2 border-[var(--stone-ink)] pb-3">

@@ -5,6 +5,7 @@ import { ALL_ONLINE_REPORTS } from "@/lib/reports/weekly-syntheses";
 import { BREAKING_DEVELOPMENTS } from "@/lib/breaking-developments";
 import { PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
 import { PUBLIC_FLYERS_AND_GUIDES, NEWSLETTER_DIGEST_ISSUES } from "@/lib/publications-hub";
+import { NewsletterSignupCard } from "@/components/newsletter-signup";
 
 export const Route = createFileRoute("/newsroom")({
   head: () => ({
@@ -252,6 +253,8 @@ function NewsroomPage() {
             ))}
           </ul>
         </section>
+
+        <NewsletterSignupCard sourcePath="/newsroom" />
       </div>
     </>
   );

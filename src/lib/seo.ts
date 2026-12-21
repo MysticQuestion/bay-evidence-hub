@@ -571,6 +571,22 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     changefreq: "monthly",
     priority: 0.7,
   },
+  {
+    path: "/help-now",
+    title: "Help Tonight (Low-Bandwidth Shelter & Rights Card) · Bay Evidence",
+    description:
+      "Fast, low-data emergency shelter numbers, warming-center access, ADA accommodation scripts, and encampment-sweep property checklists across Alameda, Contra Costa, and San Francisco counties.",
+    changefreq: "weekly",
+    priority: 0.9,
+  },
+  {
+    path: "/students",
+    title: "Student, Community & Civil-Servant Research Hub · Bay Evidence",
+    description:
+      "Public-records primers, open capstone questions, CPRA builders, and a Bay Area homelessness & housing acronym decoder for students, researchers, advocates, and public employees.",
+    changefreq: "monthly",
+    priority: 0.8,
+  },
 ];
 
 const STATIC_ROUTE_BY_PATH = new Map(PUBLIC_STATIC_ROUTES.map((route) => [route.path, route]));

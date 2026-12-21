@@ -5,6 +5,7 @@ import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
 import { PROGRAMS } from "@/lib/data/program-profiles";
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 import { ALL_ONLINE_REPORTS } from "@/lib/reports/weekly-syntheses";
+import { MONTHLY_EVIDENCE_LETTERS } from "@/lib/monthly-letters";
 
 const BASE_URL = "https://bayevidence.com";
 const CORE_COUNTIES = new Set(["alameda", "san-francisco", "contra-costa"]);
@@ -39,6 +40,8 @@ const STATIC_PATHS: SitemapEntry[] = [
   { path: "/evidence-brief", changefreq: "weekly", priority: "0.7" },
   { path: "/follow-the-money", changefreq: "monthly", priority: "0.5" },
   { path: "/get-help", changefreq: "monthly", priority: "0.9" },
+  { path: "/help-now", changefreq: "weekly", priority: "0.9" },
+  { path: "/students", changefreq: "monthly", priority: "0.8" },
   { path: "/housing-gap", changefreq: "monthly", priority: "0.7" },
   { path: "/journalism", changefreq: "weekly", priority: "0.6" },
   { path: "/latest-intake", changefreq: "daily", priority: "0.6" },
@@ -174,6 +177,12 @@ export const Route = createFileRoute("/sitemap.xml")({
             changefreq: "weekly" as const,
             priority: "0.8",
             lastmod: report.publishedDate,
+          })),
+          ...MONTHLY_EVIDENCE_LETTERS.map((letter) => ({
+            path: `/digests/${letter.period}`,
+            changefreq: "monthly" as const,
+            priority: "0.8",
+            lastmod: letter.updatedDate,
           })),
         ];
 

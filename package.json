@@ -19,6 +19,8 @@
     "research:discover": "node scripts/discover-research.mjs",
     "newsroom:daily": "node scripts/update-daily-newsroom.mjs",
     "synthesis:weekly": "node scripts/generate-weekly-synthesis.mjs",
+    "digest:monthly": "node scripts/generate-monthly-digest.mjs",
+    "alert:investigation": "node scripts/send-investigation-alert.mjs",
     "assets:check": "node scripts/check-public-assets.mjs",
     "links:check": "node scripts/check-internal-links.mjs"
   },

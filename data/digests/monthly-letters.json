@@ -1,0 +1,308 @@
+{
+  "generatedAt": "2026-12-21T02:35:39.924Z",
+  "totalLetters": 1,
+  "letters": [
+    {
+      "period": "2026-12",
+      "periodLabel": "December 2026",
+      "statusLabel": "AUTOMATED MONTHLY EDITION",
+      "isFinal": false,
+      "generatedAt": "2026-12-21T02:35:39.875Z",
+      "updatedDate": "2026-12-21",
+      "title": "Monthly Evidence Digest Letter — December 2026",
+      "subtitle": "Reconciling 11 original briefs & weekly syntheses, 5 tracked developments, and 13 public-spending dockets across Alameda, Contra Costa, and San Francisco counties.",
+      "editorSynthesis": "During December 2026, Bay Evidence published 10 primary-record investigative and follow-the-money briefs alongside 1 three-county weekly syntheses and 17 automated newsroom alerts. Across Alameda, San Francisco, and Contra Costa counties, public-system activity centered on emergency shelter contract pools, voter-approved tax allocation rules (Alameda County Measure W and San Francisco Proposition C), state HHAP Round 7 allocations, federal HUD Continuum of Care stopgap renewals, and street-level winter warming-center operations. Each section below separates verified statutory or board actions from unverified expenditure and housing-retention claims.",
+      "counts": [
+        {
+          "label": "Reports & weekly syntheses",
+          "value": "11"
+        },
+        {
+          "label": "Tracked developments",
+          "value": "5"
+        },
+        {
+          "label": "Funding & contract dockets",
+          "value": "13"
+        },
+        {
+          "label": "Policies & court orders",
+          "value": "17"
+        },
+        {
+          "label": "Research & data releases",
+          "value": "6"
+        },
+        {
+          "label": "Daily newsroom alerts",
+          "value": "17"
+        }
+      ],
+      "majorInvestigations": [
+        {
+          "slug": "weekly-evidence-brief-2026-w51",
+          "number": "13",
+          "series": "Weekly Evidence Brief",
+          "publishedDate": "2026-12-18",
+          "title": "Three-County Weekly Evidence Synthesis: Homelessness, Shelters & Public Systems (Dec. 12–18, 2026)",
+          "summary": "Synthesizing 21 public records and newsroom alerts from Dec. 12–18, 2026 across Alameda, Contra Costa, and San Francisco counties—led by public spending & funding and homelessness & housing systems across 20 outlets and public agencies.",
+          "geography": "Alameda, Contra Costa & San Francisco Counties",
+          "url": "https://bayevidence.com/reports/weekly-evidence-brief-2026-w51"
+        },
+        {
+          "slug": "oakland-homelessness-strategic-action-plan-funding-gap",
+          "number": "12",
+          "series": "Follow the Money Brief",
+          "publishedDate": "2026-12-08",
+          "title": "Oakland's plan to halve unsheltered homelessness costs $406 million a year. It has $122 million.",
+          "summary": "Oakland's 2026 Homelessness Strategic Action Plan aims to cut unsheltered homelessness by 50% by 2031. The City estimates the cost at $406 million a year against $122 million in City and County funding, leaving a $284.3 million annual gap. The Council received the plan as an informational report; it authorizes no spending.",
+          "geography": "Oakland",
+          "url": "https://bayevidence.com/reports/oakland-homelessness-strategic-action-plan-funding-gap"
+        },
+        {
+          "slug": "ca502-system-performance-2022-2025",
+          "number": "11",
+          "series": "Evidence Brief",
+          "publishedDate": "2026-12-08",
+          "title": "Beyond the count: Alameda County's homelessness system performance, 2022 to 2025",
+          "summary": "State system performance data for Alameda County's Continuum of Care show permanent-housing exits up 28% since 2022 and six-month returns down to 11.4%, while average time homeless rose to 162 days.",
+          "geography": "Alameda County (CA-502)",
+          "url": "https://bayevidence.com/reports/ca502-system-performance-2022-2025"
+        },
+        {
+          "slug": "alameda-oakland-evictions-return-pre-pandemic",
+          "number": "10",
+          "series": "Evidence Brief",
+          "publishedDate": "2026-12-08",
+          "title": "Evictions are back: Alameda County filings reach the highest level in a decade of court data",
+          "summary": "Judicial Council data show Alameda County eviction filings fell to 373 during the pandemic and then rose to 6,340 in fiscal 2023-24 and 6,019 in 2024-25. Oakland received 5,599 eviction notices in 2025-26, most for nonpayment.",
+          "geography": "Alameda County · Oakland",
+          "url": "https://bayevidence.com/reports/alameda-oakland-evictions-return-pre-pandemic"
+        },
+        {
+          "slug": "oakland-fremont-encampment-rules-2025-2026",
+          "number": "09",
+          "series": "Evidence Brief",
+          "publishedDate": "2026-12-08",
+          "title": "New encampment rules in Oakland and Fremont: what the laws actually say",
+          "summary": "A side-by-side reading of Oakland's 2026 Encampment Abatement Policy and Fremont's camping ordinance. Nearly half of the county's unsheltered people lived in vehicles in January, which makes Oakland's vehicle rules significant.",
+          "geography": "Oakland · Fremont · Alameda County",
+          "url": "https://bayevidence.com/reports/oakland-fremont-encampment-rules-2025-2026"
+        },
+        {
+          "slug": "ca502-hud-coc-renewals-at-stake",
+          "number": "08",
+          "series": "Evidence Brief",
+          "publishedDate": "2026-12-08",
+          "title": "What the HUD Continuum of Care fight means for Alameda County: $64.6 million a year",
+          "summary": "Alameda County's 47 HUD Continuum of Care grants renew at $64.6 million a year, 64% of it for permanent supportive housing. County staff said only $38 million fit in Tier 1. Court orders now control the timing.",
+          "geography": "Alameda County (CA-502: Oakland, Berkeley/Alameda County CoC)",
+          "url": "https://bayevidence.com/reports/ca502-hud-coc-renewals-at-stake"
+        },
+        {
+          "slug": "alameda-calfresh-hr1-work-rules-noncitizens",
+          "number": "07",
+          "series": "Evidence Brief",
+          "publishedDate": "2026-12-08",
+          "title": "H.R. 1 and CalFresh in Alameda County: who the new rules can reach",
+          "summary": "County Social Services presentations estimate that 23,000 Alameda County CalFresh recipients are non-exempt adults now subject to work rules, and about 5,400 noncitizens will lose benefits under H.R. 1. The homeless exemption is gone, and most noncitizens who lose CalFresh cannot get state food aid.",
+          "geography": "Alameda County",
+          "url": "https://bayevidence.com/reports/alameda-calfresh-hr1-work-rules-noncitizens"
+        },
+        {
+          "slug": "hhap-state-homelessness-grants-alameda-oakland",
+          "number": "06",
+          "series": "Follow the Money Brief",
+          "publishedDate": "2026-12-08",
+          "title": "Seven rounds of state homelessness money: what Alameda County and Oakland received",
+          "summary": "County and City records show HHAP Rounds 1-6 brought $130.6 million to Oakland and about $113.7 million to the County and its Continuum of Care. Oakland's proposed uses for its $24.3 million Round 7 allocation total $15.9 million.",
+          "geography": "Alameda County · Oakland",
+          "url": "https://bayevidence.com/reports/hhap-state-homelessness-grants-alameda-oakland"
+        },
+        {
+          "slug": "measure-w-home-together-fund-plan-vs-approvals",
+          "number": "05",
+          "series": "Follow the Money Brief",
+          "publishedDate": "2026-12-08",
+          "title": "Measure W's $1.4 billion homelessness plan: what's planned, approved, and budgeted",
+          "summary": "County documents show Measure W's Home Together Fund at $1.4 billion through March 2031. Between July 2025 and May 2026 the plan moved money from shelter and prevention to housing. The Board had approved $116 million in allocations for 2025-26, and budgeted $288 million for 2026-27.",
+          "geography": "Alameda County",
+          "url": "https://bayevidence.com/reports/measure-w-home-together-fund-plan-vs-approvals"
+        },
+        {
+          "slug": "alameda-county-shelter-contract-pools",
+          "number": "04",
+          "series": "Follow the Money Brief",
+          "publishedDate": "2026-12-08",
+          "title": "How Alameda County buys shelter: contract pools that grow by amendment",
+          "summary": "Board letters for December 8 trace how the County's homelessness contract pools grew through repeated amendments: one from $30 million to $93.5 million, another from $1.2 million to $54.5 million. The proposed $49.95 million bed-night pool would again waive competitive procurement.",
+          "geography": "Alameda County",
+          "url": "https://bayevidence.com/reports/alameda-county-shelter-contract-pools"
+        },
+        {
+          "slug": "alameda-2026-pit-per-capita-by-city",
+          "number": "03",
+          "series": "Evidence Brief",
+          "publishedDate": "2026-12-08",
+          "title": "Where Alameda County's homelessness is most concentrated, per resident",
+          "summary": "Using the County's 2026 Point-in-Time city figures and state population estimates, Bay Evidence calculates people counted per 1,000 residents in every jurisdiction. Oakland (10.3) and Berkeley (6.9) lead; the county rate is 4.9.",
+          "geography": "Alameda County and its 14 cities",
+          "url": "https://bayevidence.com/reports/alameda-2026-pit-per-capita-by-city"
+        }
+      ],
+      "developments": [
+        {
+          "id": "DEV-OAK-2026-12-01-GO-BOND-INTRODUCTION",
+          "status": "VERIFIED",
+          "geography": "Oakland · Alameda County",
+          "date": "2026-12-01",
+          "title": "Oakland bond ordinance listed as introduced in Council",
+          "whatChanged": "Docket now lists Introduced In Council and a December 15 agenda date; final-action field remains blank.",
+          "boundary": "No bond sale, award or expenditure established.",
+          "sourceUrl": "https://oakland.legistar.com/LegislationDetail.aspx?GUID=ABFEBED8-B775-418C-A50C-88B4B9FC0869&ID=8280979"
+        },
+        {
+          "id": "DEV-ALAMEDA-2026-12-01-WARMING-SHELTER-SCHEDULED-OPENING",
+          "status": "DOCUMENTED CLAIM",
+          "geography": "Alameda · Alameda County",
+          "date": "2026-12-01",
+          "title": "City of Alameda Warming Shelter scheduled to open Dec. 1 for the 2026-27 season, up to 25 adults a night",
+          "whatChanged": "Alameda County SSA's 2026-27 winter shelter list schedules the shelter nightly 6 p.m.-7 a.m. from Dec. 1, 2026 to Apr. 30, 2027 for up to 25 adults unhoused in the City of Alameda, first come, first served, rotating sites (Christ Episcopal Dec. 1-21, Jan. 5-Feb. 9, Mar. 3-Apr. 30; Trinity Lutheran Dec. 22-Jan. 4; Twin Towers United Methodist Feb. 10-24). The Alameda Pulse reports council approval 5-0 on consent Oct. 6.",
+          "boundary": "Approved Oct. 6 minutes or executed agreement; confirmation of opening and nightly utilization; site for Feb. 25-Mar. 2.",
+          "sourceUrl": "https://socialservices.alamedacountyca.gov/acssa-assets/PDF/Alameda_County_Winter_Shelters_Resource_List_FY_2026-27.pdf"
+        },
+        {
+          "id": "DEV-BERKELEY-2026-12-15-PEOPLES-PARK-HOMEKEY-PLUS-RESOLUTION",
+          "status": "VERIFIED",
+          "geography": "Berkeley · Alameda County",
+          "date": "2026-12-15",
+          "title": "Berkeley proposes amending its People's Park Homekey+ resolution at HCD's request (Dec. 15 consent item 8)",
+          "whatChanged": "Staff report read: HCD requested a resolution change after submission and, per staff, says it intends to recommend funding if the change is made. Up to $35M (capital + operating) for 110 units at 2556 Haste St., 10-50% AMI; no new City funds; existing HTF reservation $14,359,593; Measure W $8M; NPLH $20M; PBVs under negotiation; 55-year affordability; possible City liability share.",
+          "boundary": "No Homekey+ award, Standard Agreement, construction start or occupancy established.",
+          "sourceUrl": "https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-12-15%20Agenda%20Packet%20-%20Council%20-%20WEB.pdf"
+        },
+        {
+          "id": "DEV-ALAMEDA-2026-12-15-HOUSING-HOMELESSNESS-VENDOR-POOL-INITIAL-80",
+          "status": "VERIFIED",
+          "geography": "Alameda County · Oakland",
+          "date": "2026-12-15",
+          "title": "Alameda County Health proposes initial 80 vendors for the Housing and Homelessness Services Vendor Pool (Dec. 15 item 16)",
+          "whatChanged": "Initial 80 vendors proposed: 50 of 74 bidders from RFQ round 1 (due Apr. 14, 2026) plus 30 from round 2 (due Aug. 11, 2026). Director would add qualified vendors and select vendors for projects through 6/30/29, subject to Board approval of each contract. Inclusion does not guarantee any work or payment.",
+          "boundary": "No vendor contract or award established.",
+          "sourceUrl": "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&event_id=8210"
+        },
+        {
+          "id": "DEV-ALAMEDA-2026-12-10-MEASURE-W-FRAMEWORK-WORK-SESSION",
+          "status": "PARTIALLY VERIFIED",
+          "geography": "Alameda County · Oakland · Berkeley",
+          "date": "2026-12-10",
+          "title": "BOS special work session on the Measure W framework (Dec. 10): direction toward an 80/20 split, no formal vote; follow-up session Dec. 30",
+          "whatChanged": "Staff estimated ~$810M accrued Measure W revenue, ~$170M/yr for six years, ~$1.83B total. President said 'we're not really taking votes.' Staff restated direction as 80/20 with annual receipts above $170M going to Home Together, reviewed each year in the budget process; agreement to establish a prudent reserve from one-time funds (amount/use to return); oversight options to return. Follow-up special work session 10 a.m. Wed. Dec. 30. Miley/Tam favored 80/20; Márquez ~85%; Fortunato Bas 90%, later open to 85%. 14-city mayors asked for 100%.",
+          "boundary": "No appropriation or allocation established.",
+          "sourceUrl": "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&clip_id=10602"
+        }
+      ],
+      "fundingItems": [
+        {
+          "id": "FUND-US-HUD-2026-12-01-FYI-ANNOUNCEMENT",
+          "title": "HUD announces Foster Youth to Independence awards",
+          "amount": "See docket",
+          "stage": "DOCUMENTED CLAIM",
+          "geography": "United States",
+          "boundary": "No disbursement, lease-up or people housed verified.",
+          "sourceUrl": "https://www.hud.gov/news/hud-no-26-100"
+        },
+        {
+          "id": "FUND-ALAMEDA-2026-12-08-SHELTER-BED-NIGHT-MASTER-CONTRACT-PROPOSED",
+          "title": "Proposed Alameda County emergency-shelter master contract No. 902826, $49,952,956 pooled, Jan. 1, 2027-June 30, 2028 (Board Dec. 8, item 19)",
+          "amount": "See docket",
+          "stage": "VERIFIED",
+          "geography": "Alameda County",
+          "boundary": "Not approved; Board vote Dec. 8.",
+          "sourceUrl": "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_SSA_415261.pdf"
+        },
+        {
+          "id": "FUND-ALAMEDA-2026-11-BOS-HOMELESS-CONTRACT-APPROVALS",
+          "title": "Alameda County Board approvals, Nov. 17 and 24, 2026: shelter master contract +$8,780,273; CoC services, youth, HMIS and NOFO-consulting contracts",
+          "amount": "See docket",
+          "stage": "VERIFIED",
+          "geography": "Alameda County · Oakland · City of Alameda",
+          "boundary": "No executed contract, disbursement, bed count or placement verified.",
+          "sourceUrl": "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/GENERAL%20ADMINISTRATION/Consent%20Calendar/CBS_415278.pdf"
+        },
+        {
+          "id": "FUND-OAK-2023-12-19-ICAC-SAFE-PARKING-GRANT-NOT-EXECUTED",
+          "title": "Oakland's 2023 grant authorization of up to $450,000 to the Interfaith Council of Alameda County for safe parking (File 23-0975) was never executed, City says",
+          "amount": "See docket",
+          "stage": "PARTIALLY VERIFIED",
+          "geography": "Oakland · Alameda County",
+          "boundary": "No executed grant agreement or payment, per City.",
+          "sourceUrl": "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/"
+        },
+        {
+          "id": "FUND-OAK-2026-27-0214-CHS-AMENDMENTS",
+          "title": "Oakland CHS contract amendments: committee-stage proposal",
+          "amount": "See docket",
+          "stage": "VERIFIED",
+          "geography": "Oakland · Alameda County",
+          "boundary": "Committee recommendation only; no Council adoption, executed amendment or payment established.",
+          "sourceUrl": "https://oakland.legistar.com/LegislationDetail.aspx?G=15529D0E-EFE8-4C09-817E-C&GUID=69FF6CF9-1F56-4CB3-9E16-0498B4873E0A&ID=8308094&Options=&Search="
+        },
+        {
+          "id": "FUND-ALAMEDA-2026-12-08-SHELTER-VENDOR-POOL-CEILING-HISTORY",
+          "title": "Alameda County homelessness vendor-pool ceilings: MC 901811 $30M to $93.5M; MC 902012 $1.2M to $54.5M (proposed)",
+          "amount": "See docket",
+          "stage": "VERIFIED",
+          "geography": "Alameda County",
+          "boundary": "Item 9 pending Board action Dec. 8.",
+          "sourceUrl": "https://alamedacountyca.gov/board/bos_calendar/documents/GranicusAgendaplusAddenda_12_08_26.pdf"
+        },
+        {
+          "id": "FUND-ALAMEDA-MEASURE-W-HTF-PLAN-2025-2026",
+          "title": "Measure W Home Together Fund: $1.40B lifetime plan, FY2025-26 allocations $116M, FY2026-27 budget $288M",
+          "amount": "See docket",
+          "stage": "VERIFIED",
+          "geography": "Alameda County",
+          "boundary": "Allocations approved; expenditure not publicly reported.",
+          "sourceUrl": "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/PUBLIC%20ASSISTANCE/Regular%20Calendar/SSA_414313.pdf"
+        },
+        {
+          "id": "FUND-ALAMEDA-OAKLAND-HHAP-ROUNDS-1-7",
+          "title": "HHAP Rounds 1-7 amounts: City of Oakland $130.6M (R1-6); County and CoC ~$113.7M accepted (R1-6); R7 preliminary",
+          "amount": "See docket",
+          "stage": "VERIFIED",
+          "geography": "Alameda County · Oakland",
+          "boundary": "Item 13 pending Board action Dec. 8.",
+          "sourceUrl": "https://www.hcd.ca.gov/funding/hhap"
+        },
+        {
+          "id": "FUND-ALAMEDA-CA502-COC-ANNUAL-RENEWAL-DEMAND-2026",
+          "title": "CA-502 HUD CoC annual renewal demand $64,567,974 (47 grants); ~$38M Tier 1 capacity per County",
+          "amount": "See docket",
+          "stage": "VERIFIED",
+          "geography": "Alameda County",
+          "boundary": "FY2026 awards pending; Tier 1 deadline administratively stayed to Dec. 23.",
+          "sourceUrl": "https://files.hudexchange.info/reports/published/CoC_AwardComp_CoC_CA-502-2024_CA_2024.pdf"
+        },
+        {
+          "id": "FUND-SF-2026-12-10-CATALYST-OPENAI-COMMITMENT",
+          "title": "San Francisco Housing Catalyst Fund: $240M in pledged financing (HAF; Anthropic, OpenAI anchors); includes OpenAI's up-to-$100M loan commitment",
+          "amount": "See docket",
+          "stage": "DOCUMENTED CLAIM",
+          "geography": "San Francisco",
+          "boundary": "No closed financing, construction start or completed home established.",
+          "sourceUrl": "https://www.sfhaf.org/openai-anthropic-join-forces-to-jumpstart-housing-construction-and-make-san-francisco-more-affordable-for-families/"
+        }
+      ],
+      "correctionsCount": 8,
+      "unresolvedQuestions": [
+        "Vote and final ordinance",
+        "Council vote Dec. 15",
+        "Dec. 15 vote",
+        "Minutes or recording confirmation",
+        "Which municipal shelter, warming-center, or funding announcements from this week will produce posted board action minutes, signed vendor contracts, and verified bed-night counts within 30 days?",
+        "In encampment cleanup and street-operation incidents reported this week, what written shelter offers, safety protocols, and post-clearance outcomes were recorded by city agencies?"
+      ]
+    }
+  ]
+}

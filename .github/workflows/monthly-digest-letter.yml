@@ -1,0 +1,85 @@
+name: Monthly evidence digest letter
+
+on:
+  workflow_dispatch:
+    inputs:
+      period:
+        description: "Target month (YYYY-MM; defaults to just-completed month)"
+        required: false
+        type: string
+      finalize:
+        description: "Mark issue as FINAL MONTHLY LETTER"
+        required: false
+        default: false
+        type: boolean
+      send_to_all_subscribers:
+        description: "Broadcast email to full Resend subscriber list (otherwise sends preview to editor@bayevidence.com)"
+        required: false
+        default: false
+        type: boolean
+  schedule:
+    - cron: "0 7 1 * *"
+      timezone: "America/Los_Angeles"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bay-evidence-monthly-digest-letter
+  cancel-in-progress: false
+
+jobs:
+  compile-and-dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Compile Monthly Evidence Digest Letter & send preview/broadcast
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
+          RESEND_FROM_EMAIL: ${{ secrets.RESEND_FROM_EMAIL }}
+          BAY_EVIDENCE_EDITOR_EMAIL: editor@bayevidence.com
+          INPUT_PERIOD: ${{ inputs.period }}
+          INPUT_FINALIZE: ${{ inputs.finalize }}
+          INPUT_BROADCAST: ${{ inputs.send_to_all_subscribers }}
+        run: |
+          ARGS=("--send-preview")
+          if [ -n "${INPUT_PERIOD:-}" ]; then
+            ARGS+=("--period=${INPUT_PERIOD}")
+          fi
+          if [ "${INPUT_FINALIZE:-false}" = "true" ]; then
+            ARGS+=("--finalize")
+          fi
+          if [ "${INPUT_BROADCAST:-false}" = "true" ]; then
+            ARGS=("--send-subscribers")
+            [ -n "${INPUT_PERIOD:-}" ] && ARGS+=("--period=${INPUT_PERIOD}")
+            [ "${INPUT_FINALIZE:-false}" = "true" ] && ARGS+=("--finalize")
+          fi
+          node scripts/generate-monthly-digest.mjs "${ARGS[@]}"
+
+      - name: Validate editorial integrity and internal links
+        run: |
+          node scripts/validate-editorial-integrity.mjs
+          node scripts/check-internal-links.mjs
+
+      - name: Commit and publish Monthly Digest Letter to bayevidence.com
+        run: |
+          if git diff --quiet -- data/digests/; then
+            echo "Monthly digest JSON unchanged."
+            exit 0
+          fi
+          git config user.name "MysticQuestion"
+          git config user.email "ericmichael.wil@gmail.com"
+          git add data/digests/
+          git commit -m "digests: publish automated monthly evidence digest letter"
+          git pull --rebase origin main
+          git push origin main

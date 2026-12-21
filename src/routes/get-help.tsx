@@ -171,6 +171,24 @@ function GetHelpPage() {
             <strong>Important:</strong> Bay Evidence is an independent research publication, not an emergency, shelter-placement, or case-management provider. Capacity, eligibility, hours, and intake rules change. <strong>Call before traveling and verify directly with the program.</strong>
           </div>
 
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border border-border border-l-4 border-l-[var(--brick)] bg-[var(--stone-paper-light)] p-4">
+            <div className="text-xs leading-relaxed">
+              <strong className="font-semibold text-foreground">
+                Low battery, weak cellular signal, or out on street outreach tonight?
+              </strong>{" "}
+              <span className="text-muted-foreground">
+                Switch to our fast text-only pocket card with 2-1-1 / CORE / 3-1-1 tap-to-call numbers,
+                ADA shelter-denial scripts, and sweep property-protection steps.
+              </span>
+            </div>
+            <Link
+              to="/help-now"
+              className="shrink-0 border border-primary bg-primary px-4 py-2 text-xs font-semibold text-primary-foreground hover:opacity-90"
+            >
+              Open Help Tonight (/help-now) →
+            </Link>
+          </div>
+
           <section aria-labelledby="printable-field-guides" className="mt-6 border border-border bg-card p-5">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <div className="small-caps text-xs text-brick">Printable flyers & survival manual</div>

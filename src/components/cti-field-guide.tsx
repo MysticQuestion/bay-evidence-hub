@@ -47,20 +47,49 @@ export function CtiFieldGuide() {
     setStatus("submitting");
 
     const params = new URLSearchParams(window.location.search);
-    const { error: insertError } = await supabase.from("cti_download_leads").insert({
-      email: normalized,
-      consent: true,
-      consent_version: "cti-lead-magnet-v1",
-      source: "cti-response-boundaries-pdf",
-      landing_path: "/citizens-transparency",
-      utm_source: params.get("utm_source"),
-      utm_medium: params.get("utm_medium"),
-      utm_campaign: params.get("utm_campaign"),
-      referrer: document.referrer || null,
-    });
+    let signupOk = false;
 
-    // 23505 = already on the list. Treat as a returning subscriber.
-    if (insertError && insertError.code !== "23505") {
+    if (import.meta.env["VITE_SUPABASE_URL"] && import.meta.env["VITE_SUPABASE_PUBLISHABLE_KEY"]) {
+      try {
+        const { error: insertError } = await supabase.from("cti_download_leads").insert({
+          email: normalized,
+          consent: true,
+          consent_version: "cti-lead-magnet-v1",
+          source: "cti-response-boundaries-pdf",
+          landing_path: "/citizens-transparency",
+          utm_source: params.get("utm_source"),
+          utm_medium: params.get("utm_medium"),
+          utm_campaign: params.get("utm_campaign"),
+          referrer: document.referrer || null,
+        });
+        if (!insertError || insertError.code === "23505") {
+          signupOk = true;
+        }
+      } catch {
+        signupOk = false;
+      }
+    }
+
+    if (!signupOk) {
+      try {
+        const res = await fetch("/api/subscribe", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            email: normalized,
+            topics: ["monthly_digest", "major_investigations"],
+            role: "CTI Field Guide Reader",
+            consent: true,
+            sourcePath: "/citizens-transparency",
+          }),
+        });
+        if (res.ok) signupOk = true;
+      } catch {
+        signupOk = false;
+      }
+    }
+
+    if (!signupOk) {
       setStatus("idle");
       setError("We could not complete the signup just now. Please try again.");
       return;

@@ -1,10 +1,19 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { Home, Newspaper, Library, BookOpen, LifeBuoy, MessageSquare, FileDown } from "lucide-react";
+import {
+  Home,
+  Newspaper,
+  Library,
+  BookOpen,
+  LifeBuoy,
+  MessageSquare,
+  FileDown,
+} from "lucide-react";
 
 import { GlobalSearch } from "@/components/global-search";
 
-const SUPPORT_URL = "mailto:editor@bayevidence.com?subject=Bay%20Evidence%20Grant%20or%20Project%20Support";
+const SUPPORT_URL =
+  "mailto:editor@bayevidence.com?subject=Bay%20Evidence%20Grant%20or%20Project%20Support";
 const EDITORIAL_EMAIL = "editor@bayevidence.com";
 
 const THEME_COLORS = {
@@ -171,9 +180,9 @@ export function SiteFooter() {
                 (24/7, free &amp; confidential)
               </h2>
               <p className="prime-footer-muted mt-1 max-w-2xl text-xs leading-relaxed">
-                Confirm hours and availability before traveling; call 911 for immediate danger. Print
-                our 1-page Oakland 2-1-1 flyer, 1-page Three-County Route Card, or 76-page Survival
-                Guide for outreach boards and clinics.
+                Confirm hours and availability before traveling; call 911 for immediate danger.
+                Print our 1-page Oakland 2-1-1 flyer, 1-page Three-County Route Card, or 76-page
+                Survival Guide for outreach boards and clinics.
               </p>
             </div>
           </div>
@@ -247,8 +256,10 @@ export function SiteFooter() {
               <Link to="/funding-readiness">Grant readiness &amp; policies</Link>
               <Link to="/newsroom">Newsroom desk</Link>
               <Link to="/flyers">Flyers &amp; survival guide</Link>
+              <Link to="/help-now">Help Tonight (low-data)</Link>
               <Link to="/newsletters">Newsletters &amp; digests</Link>
               <Link to="/kits">Outreach, civic &amp; funder kits</Link>
+              <Link to="/students">Student &amp; civic research hub</Link>
               <a href="/documents/bay-evidence-governance-and-funding-packet-2026.pdf" download>
                 Download policy packet (PDF) ↓
               </a>
@@ -290,7 +301,9 @@ export function SiteFooter() {
 
         <div className="prime-footer-muted mt-10 flex flex-wrap justify-between gap-3 border-t border-current pt-5 font-mono text-[10px] uppercase tracking-[.12em]">
           <span>© {new Date().getFullYear()} Bay Evidence · West Oakland, California</span>
-          <span>No display advertising · Direct support is not represented as 501(c)(3) tax-deductible</span>
+          <span>
+            No display advertising · Direct support is not represented as 501(c)(3) tax-deductible
+          </span>
         </div>
       </div>
     </footer>

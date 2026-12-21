@@ -177,6 +177,11 @@ export const INSTITUTIONAL_KITS: readonly InstitutionalKit[] = [
         detail: "Filter verified regional resources by county and urgent situation online.",
         href: "/get-help",
       },
+      {
+        label: "Help Tonight (Low-Bandwidth Shelter & Rights Card)",
+        detail: "Zero-bloat text mode with tap-to-call triage, ADA shelter accommodation scripts, and sweep property checklists.",
+        href: "/help-now",
+      },
     ],
   },
   {
@@ -206,6 +211,11 @@ export const INSTITUTIONAL_KITS: readonly InstitutionalKit[] = [
         label: "Public Source Ledger Exports (CSV & JSON)",
         detail: "Download the audited 127-record source ledger with evidence tiers and link-audit states.",
         href: "/data/downloads",
+      },
+      {
+        label: "Student, Community & Civil-Servant Research Hub",
+        detail: "Agenda-packet & budget primers, open capstone questions, and Bay Area housing acronym decoder.",
+        href: "/students",
       },
     ],
   },

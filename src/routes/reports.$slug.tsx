@@ -1,6 +1,8 @@
+import { useState } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { getOnlineReport } from "@/lib/reports/weekly-syntheses";
-import type { ClaimLabel, SourceClass, WeeklyVisualSpec } from "@/lib/reports/types";
+import type { ClaimLabel, EvidenceReport, ReportTable, SourceClass, WeeklyVisualSpec } from "@/lib/reports/types";
+import { NewsletterSignupCard } from "@/components/newsletter-signup";
 
 const SITE = "https://bayevidence.com";
 
@@ -174,7 +176,16 @@ function EvidenceReportPage() {
       {report.table ? (
         <section className="border-y border-border bg-[var(--stone-paper-light)]">
           <div className="mx-auto max-w-7xl px-6 py-10 md:py-12">
-            <div className="stone-section-kicker">Data table</div>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="stone-section-kicker">Data table</div>
+              <button
+                type="button"
+                onClick={() => downloadReportTableCsv(report.slug, report.table!)}
+                className="border border-primary px-3 py-1.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-primary hover:bg-primary hover:text-primary-foreground"
+              >
+                Download table (CSV) ↓
+              </button>
+            </div>
             <div className="mt-4 overflow-x-auto">
               <table className="w-full min-w-[32rem] border-collapse text-sm">
                 <caption className="mb-3 text-left font-serif text-2xl">{report.table.caption}</caption>
@@ -306,8 +317,135 @@ function EvidenceReportPage() {
             </ul>
           </div>
         </div>
+
+        <div className="mt-12">
+          <ReportCitationPanel report={report} />
+        </div>
+
+        <div className="mt-12 print:hidden">
+          <NewsletterSignupCard sourcePath={`/reports/${report.slug}`} />
+        </div>
       </section>
     </main>
+  );
+}
+
+function downloadBlobFile(filename: string, mime: string, content: string) {
+  const blob = new Blob([content], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+
+function downloadReportTableCsv(slug: string, table: ReportTable) {
+  const escCsv = (val: string) => `"${String(val).replaceAll('"', '""')}"`;
+  const lines = [
+    table.columns.map(escCsv).join(","),
+    ...table.rows.map((r) => r.map(escCsv).join(",")),
+  ];
+  downloadBlobFile(`${slug}-table.csv`, "text/csv;charset=utf-8", `\uFEFF${lines.join("\n")}\n`);
+}
+
+function ReportCitationPanel({ report }: { report: EvidenceReport }) {
+  const [format, setFormat] = useState<"apa" | "chicago" | "bibtex" | "ris">("apa");
+  const [copied, setCopied] = useState(false);
+
+  const year = report.publishedDate.slice(0, 4);
+  const url = `${SITE}/reports/${report.slug}`;
+  const key = `wilson${year}_${report.slug.replace(/[^a-z0-9]+/gi, "_").slice(0, 28)}`;
+
+  const citations: Record<"apa" | "chicago" | "bibtex" | "ris", string> = {
+    apa: `Wilson, E.-M., II. (${year}). ${report.title} (${report.series} No. ${Number(report.number)}). Bay Evidence. ${url}`,
+    chicago: `Wilson, Eric-Michael, II. "${report.title}." ${report.series} No. ${Number(report.number)}. West Oakland, CA: Bay Evidence, ${report.displayDate}. ${url}.`,
+    bibtex: `@techreport{${key},\n  author = {Wilson, II, Eric-Michael},\n  title = {${report.title}},\n  institution = {Bay Evidence},\n  type = {${report.series}},\n  number = {${Number(report.number)}},\n  year = {${year}},\n  address = {West Oakland, California},\n  url = {${url}}\n}`,
+    ris: `TY  - RPRT\nAU  - Wilson, Eric-Michael, II\nTI  - ${report.title}\nT2  - Bay Evidence ${report.series}\nIS  - ${Number(report.number)}\nPY  - ${year}\nDA  - ${report.publishedDate.replaceAll("-", "/")}\nCY  - West Oakland, CA\nPB  - Bay Evidence\nUR  - ${url}\nER  - `,
+  };
+
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(citations[format]);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2000);
+    } catch {
+      setCopied(false);
+    }
+  };
+
+  return (
+    <section
+      aria-labelledby="cite-report-heading"
+      className="border border-border bg-[var(--stone-paper-light)] p-5 md:p-6"
+    >
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <div className="stone-section-kicker">Academic &amp; policy citation</div>
+          <h3 id="cite-report-heading" className="mt-1 font-serif text-2xl">
+            Cite this report
+          </h3>
+        </div>
+        <div className="flex flex-wrap gap-1.5 font-mono text-[10px] uppercase tracking-wider">
+          {(["apa", "chicago", "bibtex", "ris"] as const).map((fmt) => (
+            <button
+              key={fmt}
+              type="button"
+              onClick={() => setFormat(fmt)}
+              className={`border px-2.5 py-1 ${
+                format === fmt
+                  ? "border-primary bg-primary text-primary-foreground"
+                  : "border-border bg-background hover:border-primary"
+              }`}
+            >
+              {fmt === "apa" ? "APA 7th" : fmt === "chicago" ? "Chicago" : fmt.toUpperCase()}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <pre className="mt-4 overflow-x-auto border border-border bg-background p-3.5 font-mono text-xs leading-relaxed whitespace-pre-wrap">
+        {citations[format]}
+      </pre>
+
+      <div className="mt-3 flex flex-wrap gap-2 font-mono text-[10px] uppercase tracking-wider">
+        <button
+          type="button"
+          onClick={handleCopy}
+          className="border border-primary bg-primary px-3 py-1.5 font-semibold text-primary-foreground hover:opacity-90"
+        >
+          {copied ? "Copied ✓" : "Copy citation"}
+        </button>
+        <button
+          type="button"
+          onClick={() =>
+            downloadBlobFile(
+              `bay-evidence-${report.slug}.bib`,
+              "application/x-bibtex;charset=utf-8",
+              `${citations.bibtex}\n`,
+            )
+          }
+          className="border border-border bg-background px-3 py-1.5 hover:border-primary"
+        >
+          Download .bib ↓
+        </button>
+        <button
+          type="button"
+          onClick={() =>
+            downloadBlobFile(
+              `bay-evidence-${report.slug}.ris`,
+              "application/x-research-info-systems;charset=utf-8",
+              `${citations.ris}\n`,
+            )
+          }
+          className="border border-border bg-background px-3 py-1.5 hover:border-primary"
+        >
+          Download .ris ↓
+        </button>
+      </div>
+    </section>
   );
 }
 

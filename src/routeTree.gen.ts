@@ -27,6 +27,7 @@ import { Route as DashboardsRouteImport } from './routes/dashboards'
 import { Route as DataRouteImport } from './routes/data'
 import { Route as DataQualityRouteImport } from './routes/data-quality'
 import { Route as DevelopmentsRouteImport } from './routes/developments'
+import { Route as DigestsRouteImport } from './routes/digests'
 import { Route as DocumentsRouteImport } from './routes/documents'
 import { Route as EvidenceBriefRouteImport } from './routes/evidence-brief'
 import { Route as FlyersRouteImport } from './routes/flyers'
@@ -34,6 +35,7 @@ import { Route as FollowTheMoneyRouteImport } from './routes/follow-the-money'
 import { Route as FundingReadinessRouteImport } from './routes/funding-readiness'
 import { Route as GetHelpRouteImport } from './routes/get-help'
 import { Route as GraphRouteImport } from './routes/graph'
+import { Route as HelpNowRouteImport } from './routes/help-now'
 import { Route as HousingGapRouteImport } from './routes/housing-gap'
 import { Route as JournalismRouteImport } from './routes/journalism'
 import { Route as KitsRouteImport } from './routes/kits'
@@ -62,6 +64,7 @@ import { Route as SourceLandscapeRouteImport } from './routes/source-landscape'
 import { Route as SourcesRouteImport } from './routes/sources'
 import { Route as SpendingRouteImport } from './routes/spending'
 import { Route as StandardsRouteImport } from './routes/standards'
+import { Route as StudentsRouteImport } from './routes/students'
 import { Route as SweepsRouteImport } from './routes/sweeps'
 import { Route as SyndicationDotjsonRouteImport } from './routes/syndication[.]json'
 import { Route as SystemsReviewRouteImport } from './routes/systems-review'
@@ -71,6 +74,7 @@ import { Route as TipsRouteImport } from './routes/tips'
 import { Route as UnknownsRouteImport } from './routes/unknowns'
 import { Route as WatchListenRouteImport } from './routes/watch-listen'
 import { Route as WeekInEvidenceRouteImport } from './routes/week-in-evidence'
+import { Route as ApiSubscribeRouteImport } from './routes/api.subscribe'
 import { Route as CitizensTransparencyGuideRouteImport } from './routes/citizens-transparency.$guide'
 import { Route as CitizensTransparencyOsintRouteImport } from './routes/citizens-transparency.osint'
 import { Route as CitizensTransparencyResourcesRouteImport } from './routes/citizens-transparency.resources'
@@ -81,6 +85,7 @@ import { Route as DataExplorerRouteImport } from './routes/data.explorer'
 import { Route as DataIndicatorsRouteImport } from './routes/data.indicators'
 import { Route as DataMapsRouteImport } from './routes/data.maps'
 import { Route as DataComparisonsRouteImport } from './routes/data_.comparisons'
+import { Route as DigestsPeriodRouteImport } from './routes/digests.$period'
 import { Route as ProgramsIndexRouteImport } from './routes/programs.index'
 import { Route as ProgramsSlugRouteImport } from './routes/programs.$slug'
 import { Route as QuestionsSlugRouteImport } from './routes/questions.$slug'
@@ -179,6 +184,11 @@ const DevelopmentsRoute = DevelopmentsRouteImport.update({
   path: '/developments',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DigestsRoute = DigestsRouteImport.update({
+  id: '/digests',
+  path: '/digests',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DocumentsRoute = DocumentsRouteImport.update({
   id: '/documents',
   path: '/documents',
@@ -212,6 +222,11 @@ const GetHelpRoute = GetHelpRouteImport.update({
 const GraphRoute = GraphRouteImport.update({
   id: '/graph',
   path: '/graph',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HelpNowRoute = HelpNowRouteImport.update({
+  id: '/help-now',
+  path: '/help-now',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HousingGapRoute = HousingGapRouteImport.update({
@@ -355,6 +370,11 @@ const StandardsRoute = StandardsRouteImport.update({
   path: '/standards',
   getParentRoute: () => rootRouteImport,
 } as any)
+const StudentsRoute = StudentsRouteImport.update({
+  id: '/students',
+  path: '/students',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SweepsRoute = SweepsRouteImport.update({
   id: '/sweeps',
   path: '/sweeps',
@@ -398,6 +418,11 @@ const WatchListenRoute = WatchListenRouteImport.update({
 const WeekInEvidenceRoute = WeekInEvidenceRouteImport.update({
   id: '/week-in-evidence',
   path: '/week-in-evidence',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiSubscribeRoute = ApiSubscribeRouteImport.update({
+  id: '/api/subscribe',
+  path: '/api/subscribe',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CitizensTransparencyGuideRoute =
@@ -452,6 +477,11 @@ const DataComparisonsRoute = DataComparisonsRouteImport.update({
   id: '/data_/comparisons',
   path: '/data/comparisons',
   getParentRoute: () => rootRouteImport,
+} as any)
+const DigestsPeriodRoute = DigestsPeriodRouteImport.update({
+  id: '/$period',
+  path: '/$period',
+  getParentRoute: () => DigestsRoute,
 } as any)
 const ProgramsIndexRoute = ProgramsIndexRouteImport.update({
   id: '/programs/',
@@ -511,6 +541,7 @@ export interface FileRoutesByFullPath {
   '/data': typeof DataRouteWithChildren
   '/data-quality': typeof DataQualityRoute
   '/developments': typeof DevelopmentsRoute
+  '/digests': typeof DigestsRouteWithChildren
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/flyers': typeof FlyersRoute
@@ -518,6 +549,7 @@ export interface FileRoutesByFullPath {
   '/funding-readiness': typeof FundingReadinessRoute
   '/get-help': typeof GetHelpRoute
   '/graph': typeof GraphRoute
+  '/help-now': typeof HelpNowRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
   '/kits': typeof KitsRoute
@@ -546,6 +578,7 @@ export interface FileRoutesByFullPath {
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/standards': typeof StandardsRoute
+  '/students': typeof StudentsRoute
   '/sweeps': typeof SweepsRoute
   '/syndication.json': typeof SyndicationDotjsonRoute
   '/systems-review': typeof SystemsReviewRoute
@@ -555,6 +588,7 @@ export interface FileRoutesByFullPath {
   '/unknowns': typeof UnknownsRoute
   '/watch-listen': typeof WatchListenRoute
   '/week-in-evidence': typeof WeekInEvidenceRoute
+  '/api/subscribe': typeof ApiSubscribeRoute
   '/citizens-transparency/$guide': typeof CitizensTransparencyGuideRoute
   '/citizens-transparency/osint': typeof CitizensTransparencyOsintRoute
   '/citizens-transparency/resources': typeof CitizensTransparencyResourcesRoute
@@ -565,6 +599,7 @@ export interface FileRoutesByFullPath {
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
   '/data/comparisons': typeof DataComparisonsRoute
+  '/digests/$period': typeof DigestsPeriodRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/questions/$slug': typeof QuestionsSlugRoute
   '/reports/$slug': typeof ReportsSlugRoute
@@ -592,6 +627,7 @@ export interface FileRoutesByTo {
   '/data': typeof DataRouteWithChildren
   '/data-quality': typeof DataQualityRoute
   '/developments': typeof DevelopmentsRoute
+  '/digests': typeof DigestsRouteWithChildren
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/flyers': typeof FlyersRoute
@@ -599,6 +635,7 @@ export interface FileRoutesByTo {
   '/funding-readiness': typeof FundingReadinessRoute
   '/get-help': typeof GetHelpRoute
   '/graph': typeof GraphRoute
+  '/help-now': typeof HelpNowRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
   '/kits': typeof KitsRoute
@@ -627,6 +664,7 @@ export interface FileRoutesByTo {
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/standards': typeof StandardsRoute
+  '/students': typeof StudentsRoute
   '/sweeps': typeof SweepsRoute
   '/syndication.json': typeof SyndicationDotjsonRoute
   '/systems-review': typeof SystemsReviewRoute
@@ -636,6 +674,7 @@ export interface FileRoutesByTo {
   '/unknowns': typeof UnknownsRoute
   '/watch-listen': typeof WatchListenRoute
   '/week-in-evidence': typeof WeekInEvidenceRoute
+  '/api/subscribe': typeof ApiSubscribeRoute
   '/citizens-transparency/$guide': typeof CitizensTransparencyGuideRoute
   '/citizens-transparency/osint': typeof CitizensTransparencyOsintRoute
   '/citizens-transparency/resources': typeof CitizensTransparencyResourcesRoute
@@ -646,6 +685,7 @@ export interface FileRoutesByTo {
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
   '/data/comparisons': typeof DataComparisonsRoute
+  '/digests/$period': typeof DigestsPeriodRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/questions/$slug': typeof QuestionsSlugRoute
   '/reports/$slug': typeof ReportsSlugRoute
@@ -674,6 +714,7 @@ export interface FileRoutesById {
   '/data': typeof DataRouteWithChildren
   '/data-quality': typeof DataQualityRoute
   '/developments': typeof DevelopmentsRoute
+  '/digests': typeof DigestsRouteWithChildren
   '/documents': typeof DocumentsRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/flyers': typeof FlyersRoute
@@ -681,6 +722,7 @@ export interface FileRoutesById {
   '/funding-readiness': typeof FundingReadinessRoute
   '/get-help': typeof GetHelpRoute
   '/graph': typeof GraphRoute
+  '/help-now': typeof HelpNowRoute
   '/housing-gap': typeof HousingGapRoute
   '/journalism': typeof JournalismRoute
   '/kits': typeof KitsRoute
@@ -709,6 +751,7 @@ export interface FileRoutesById {
   '/sources': typeof SourcesRoute
   '/spending': typeof SpendingRoute
   '/standards': typeof StandardsRoute
+  '/students': typeof StudentsRoute
   '/sweeps': typeof SweepsRoute
   '/syndication.json': typeof SyndicationDotjsonRoute
   '/systems-review': typeof SystemsReviewRoute
@@ -718,6 +761,7 @@ export interface FileRoutesById {
   '/unknowns': typeof UnknownsRoute
   '/watch-listen': typeof WatchListenRoute
   '/week-in-evidence': typeof WeekInEvidenceRoute
+  '/api/subscribe': typeof ApiSubscribeRoute
   '/citizens-transparency/$guide': typeof CitizensTransparencyGuideRoute
   '/citizens-transparency/osint': typeof CitizensTransparencyOsintRoute
   '/citizens-transparency/resources': typeof CitizensTransparencyResourcesRoute
@@ -728,6 +772,7 @@ export interface FileRoutesById {
   '/data/indicators': typeof DataIndicatorsRoute
   '/data/maps': typeof DataMapsRoute
   '/data_/comparisons': typeof DataComparisonsRoute
+  '/digests/$period': typeof DigestsPeriodRoute
   '/programs/$slug': typeof ProgramsSlugRoute
   '/questions/$slug': typeof QuestionsSlugRoute
   '/reports/$slug': typeof ReportsSlugRoute
@@ -757,6 +802,7 @@ export interface FileRouteTypes {
     | '/data'
     | '/data-quality'
     | '/developments'
+    | '/digests'
     | '/documents'
     | '/evidence-brief'
     | '/flyers'
@@ -764,6 +810,7 @@ export interface FileRouteTypes {
     | '/funding-readiness'
     | '/get-help'
     | '/graph'
+    | '/help-now'
     | '/housing-gap'
     | '/journalism'
     | '/kits'
@@ -792,6 +839,7 @@ export interface FileRouteTypes {
     | '/sources'
     | '/spending'
     | '/standards'
+    | '/students'
     | '/sweeps'
     | '/syndication.json'
     | '/systems-review'
@@ -801,6 +849,7 @@ export interface FileRouteTypes {
     | '/unknowns'
     | '/watch-listen'
     | '/week-in-evidence'
+    | '/api/subscribe'
     | '/citizens-transparency/$guide'
     | '/citizens-transparency/osint'
     | '/citizens-transparency/resources'
@@ -811,6 +860,7 @@ export interface FileRouteTypes {
     | '/data/indicators'
     | '/data/maps'
     | '/data/comparisons'
+    | '/digests/$period'
     | '/programs/$slug'
     | '/questions/$slug'
     | '/reports/$slug'
@@ -838,6 +888,7 @@ export interface FileRouteTypes {
     | '/data'
     | '/data-quality'
     | '/developments'
+    | '/digests'
     | '/documents'
     | '/evidence-brief'
     | '/flyers'
@@ -845,6 +896,7 @@ export interface FileRouteTypes {
     | '/funding-readiness'
     | '/get-help'
     | '/graph'
+    | '/help-now'
     | '/housing-gap'
     | '/journalism'
     | '/kits'
@@ -873,6 +925,7 @@ export interface FileRouteTypes {
     | '/sources'
     | '/spending'
     | '/standards'
+    | '/students'
     | '/sweeps'
     | '/syndication.json'
     | '/systems-review'
@@ -882,6 +935,7 @@ export interface FileRouteTypes {
     | '/unknowns'
     | '/watch-listen'
     | '/week-in-evidence'
+    | '/api/subscribe'
     | '/citizens-transparency/$guide'
     | '/citizens-transparency/osint'
     | '/citizens-transparency/resources'
@@ -892,6 +946,7 @@ export interface FileRouteTypes {
     | '/data/indicators'
     | '/data/maps'
     | '/data/comparisons'
+    | '/digests/$period'
     | '/programs/$slug'
     | '/questions/$slug'
     | '/reports/$slug'
@@ -919,6 +974,7 @@ export interface FileRouteTypes {
     | '/data'
     | '/data-quality'
     | '/developments'
+    | '/digests'
     | '/documents'
     | '/evidence-brief'
     | '/flyers'
@@ -926,6 +982,7 @@ export interface FileRouteTypes {
     | '/funding-readiness'
     | '/get-help'
     | '/graph'
+    | '/help-now'
     | '/housing-gap'
     | '/journalism'
     | '/kits'
@@ -954,6 +1011,7 @@ export interface FileRouteTypes {
     | '/sources'
     | '/spending'
     | '/standards'
+    | '/students'
     | '/sweeps'
     | '/syndication.json'
     | '/systems-review'
@@ -963,6 +1021,7 @@ export interface FileRouteTypes {
     | '/unknowns'
     | '/watch-listen'
     | '/week-in-evidence'
+    | '/api/subscribe'
     | '/citizens-transparency/$guide'
     | '/citizens-transparency/osint'
     | '/citizens-transparency/resources'
@@ -973,6 +1032,7 @@ export interface FileRouteTypes {
     | '/data/indicators'
     | '/data/maps'
     | '/data_/comparisons'
+    | '/digests/$period'
     | '/programs/$slug'
     | '/questions/$slug'
     | '/reports/$slug'
@@ -1001,6 +1061,7 @@ export interface RootRouteChildren {
   DataRoute: typeof DataRouteWithChildren
   DataQualityRoute: typeof DataQualityRoute
   DevelopmentsRoute: typeof DevelopmentsRoute
+  DigestsRoute: typeof DigestsRouteWithChildren
   DocumentsRoute: typeof DocumentsRoute
   EvidenceBriefRoute: typeof EvidenceBriefRoute
   FlyersRoute: typeof FlyersRoute
@@ -1008,6 +1069,7 @@ export interface RootRouteChildren {
   FundingReadinessRoute: typeof FundingReadinessRoute
   GetHelpRoute: typeof GetHelpRoute
   GraphRoute: typeof GraphRoute
+  HelpNowRoute: typeof HelpNowRoute
   HousingGapRoute: typeof HousingGapRoute
   JournalismRoute: typeof JournalismRoute
   KitsRoute: typeof KitsRoute
@@ -1036,6 +1098,7 @@ export interface RootRouteChildren {
   SourcesRoute: typeof SourcesRoute
   SpendingRoute: typeof SpendingRoute
   StandardsRoute: typeof StandardsRoute
+  StudentsRoute: typeof StudentsRoute
   SweepsRoute: typeof SweepsRoute
   SyndicationDotjsonRoute: typeof SyndicationDotjsonRoute
   SystemsReviewRoute: typeof SystemsReviewRoute
@@ -1045,6 +1108,7 @@ export interface RootRouteChildren {
   UnknownsRoute: typeof UnknownsRoute
   WatchListenRoute: typeof WatchListenRoute
   WeekInEvidenceRoute: typeof WeekInEvidenceRoute
+  ApiSubscribeRoute: typeof ApiSubscribeRoute
   DataComparisonsRoute: typeof DataComparisonsRoute
   ProgramsSlugRoute: typeof ProgramsSlugRoute
   ProgramsIndexRoute: typeof ProgramsIndexRoute
@@ -1178,6 +1242,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DevelopmentsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/digests': {
+      id: '/digests'
+      path: '/digests'
+      fullPath: '/digests'
+      preLoaderRoute: typeof DigestsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/documents': {
       id: '/documents'
       path: '/documents'
@@ -1225,6 +1296,13 @@ declare module '@tanstack/react-router' {
       path: '/graph'
       fullPath: '/graph'
       preLoaderRoute: typeof GraphRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/help-now': {
+      id: '/help-now'
+      path: '/help-now'
+      fullPath: '/help-now'
+      preLoaderRoute: typeof HelpNowRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/housing-gap': {
@@ -1423,6 +1501,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StandardsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/students': {
+      id: '/students'
+      path: '/students'
+      fullPath: '/students'
+      preLoaderRoute: typeof StudentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sweeps': {
       id: '/sweeps'
       path: '/sweeps'
@@ -1484,6 +1569,13 @@ declare module '@tanstack/react-router' {
       path: '/week-in-evidence'
       fullPath: '/week-in-evidence'
       preLoaderRoute: typeof WeekInEvidenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/subscribe': {
+      id: '/api/subscribe'
+      path: '/api/subscribe'
+      fullPath: '/api/subscribe'
+      preLoaderRoute: typeof ApiSubscribeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/citizens-transparency/$guide': {
@@ -1555,6 +1647,13 @@ declare module '@tanstack/react-router' {
       fullPath: '/data/comparisons'
       preLoaderRoute: typeof DataComparisonsRouteImport
       parentRoute: typeof rootRouteImport
+    }
+    '/digests/$period': {
+      id: '/digests/$period'
+      path: '/$period'
+      fullPath: '/digests/$period'
+      preLoaderRoute: typeof DigestsPeriodRouteImport
+      parentRoute: typeof DigestsRoute
     }
     '/programs/': {
       id: '/programs/'
@@ -1666,6 +1765,17 @@ const DataRouteChildren: DataRouteChildren = {
 
 const DataRouteWithChildren = DataRoute._addFileChildren(DataRouteChildren)
 
+interface DigestsRouteChildren {
+  DigestsPeriodRoute: typeof DigestsPeriodRoute
+}
+
+const DigestsRouteChildren: DigestsRouteChildren = {
+  DigestsPeriodRoute: DigestsPeriodRoute,
+}
+
+const DigestsRouteWithChildren =
+  DigestsRoute._addFileChildren(DigestsRouteChildren)
+
 interface QuestionsRouteChildren {
   QuestionsSlugRoute: typeof QuestionsSlugRoute
 }
@@ -1714,6 +1824,7 @@ const rootRouteChildren: RootRouteChildren = {
   DataRoute: DataRouteWithChildren,
   DataQualityRoute: DataQualityRoute,
   DevelopmentsRoute: DevelopmentsRoute,
+  DigestsRoute: DigestsRouteWithChildren,
   DocumentsRoute: DocumentsRoute,
   EvidenceBriefRoute: EvidenceBriefRoute,
   FlyersRoute: FlyersRoute,
@@ -1721,6 +1832,7 @@ const rootRouteChildren: RootRouteChildren = {
   FundingReadinessRoute: FundingReadinessRoute,
   GetHelpRoute: GetHelpRoute,
   GraphRoute: GraphRoute,
+  HelpNowRoute: HelpNowRoute,
   HousingGapRoute: HousingGapRoute,
   JournalismRoute: JournalismRoute,
   KitsRoute: KitsRoute,
@@ -1749,6 +1861,7 @@ const rootRouteChildren: RootRouteChildren = {
   SourcesRoute: SourcesRoute,
   SpendingRoute: SpendingRoute,
   StandardsRoute: StandardsRoute,
+  StudentsRoute: StudentsRoute,
   SweepsRoute: SweepsRoute,
   SyndicationDotjsonRoute: SyndicationDotjsonRoute,
   SystemsReviewRoute: SystemsReviewRoute,
@@ -1758,6 +1871,7 @@ const rootRouteChildren: RootRouteChildren = {
   UnknownsRoute: UnknownsRoute,
   WatchListenRoute: WatchListenRoute,
   WeekInEvidenceRoute: WeekInEvidenceRoute,
+  ApiSubscribeRoute: ApiSubscribeRoute,
   DataComparisonsRoute: DataComparisonsRoute,
   ProgramsSlugRoute: ProgramsSlugRoute,
   ProgramsIndexRoute: ProgramsIndexRoute,
