@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T13:47:20.860Z",
-  "generatedDatePacific": "2026-12-19",
+  "generatedAt": "2026-12-22T13:47:28.283Z",
+  "generatedDatePacific": "2026-12-22",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalItems": 26,
-  "addedLastRun": 0,
+  "totalItems": 30,
+  "addedLastRun": 4,
   "feedDiagnostics": [
     {
       "source": "Oaklandside",
@@ -47,12 +47,12 @@
     {
       "source": "Contra Costa County Homelessness & Shelters Alert",
       "status": "ok",
-      "items": 62
+      "items": 65
     },
     {
       "source": "Contra Costa Interim Housing & Street Outreach Alert",
       "status": "ok",
-      "items": 13
+      "items": 16
     },
     {
       "source": "Alameda County & Oakland Homelessness & Shelters Alert",
@@ -67,7 +67,7 @@
     {
       "source": "San Francisco Homelessness, Houselessness & Shelters Alert",
       "status": "ok",
-      "items": 34
+      "items": 37
     },
     {
       "source": "San Francisco Supportive Housing & Shelter Policy Alert",
@@ -77,10 +77,82 @@
     {
       "source": "Bay Area Regional Homelessness & Houselessness Alert",
       "status": "ok",
-      "items": 63
+      "items": 66
     }
   ],
   "items": [
+    {
+      "id": "NA-AUTO-2026-12-22-ALA-FREMONT-HOUSING-NAVIGATION-CENTER-PR-92E112",
+      "publishedAt": "2026-12-22",
+      "title": "Fremont Housing Navigation Center presents six year update",
+      "publisher": "Tri City Voice",
+      "geography": "Fremont · Alameda County",
+      "county": "Alameda",
+      "topic": "Shelters & interim housing",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPazNXM2JHclhiY2hmZmVqaEZSMTg2cWh2R21rd05fOFFseFZpM0hMRWE5cGJSTlFNVC1hNm16ajhHS3pkaHJVSDVwMzJNM21MNkc5UmN4RWsxNHRNWE1nRjBLUGwzb3N5amhwbTdUWDNDaURTSlBMMG1tcFNfWFRZTEU4dW5RWFdROFpQNg?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Fremont · Alameda County; matched keywords: navigation center). Attributed reporting from Tri City Voice; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "navigation center"
+      ],
+      "primaryDomain": "Shelters & interim housing",
+      "discoveredAt": "2026-12-22"
+    },
+    {
+      "id": "NA-AUTO-2026-12-22-SF-JUDGE-REDUCES-FELONY-ACCESSORY-CHARG-8B56C8",
+      "publishedAt": "2026-12-22",
+      "title": "Judge Reduces Felony Accessory Charge Against San Francisco Navigation Center Worker",
+      "publisher": "Davis Vanguard",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Shelters & interim housing · Law & municipal enforcement",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FaHQyemNUeUVuQVd3SVNkbkZpQ1c2N2RPVW5aazNJY1QxcVdmTDVESUhERkhhX2RPSzlONy04Wk9QeW1YTEQtVGsweHdEV1BJNERxcERxZWtxTUJMQVdSRzZZdHF4TGtvWlM0cWpEM1FGYmNzRldV?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: navigation center). Attributed reporting from Davis Vanguard; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "navigation center"
+      ],
+      "primaryDomain": "Shelters & interim housing",
+      "discoveredAt": "2026-12-22"
+    },
+    {
+      "id": "NA-AUTO-2026-12-21-BAY-BAY-AREA-HOMELESS-SERVICES-CELEBRATE-28A77F",
+      "publishedAt": "2026-12-21",
+      "title": "Bay Area Homeless Services celebrate campus completion",
+      "publisher": "Baytown Sun",
+      "geography": "Bay Area regional",
+      "county": "Regional",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObmtEcHl2Ri1Rc3BXa0xZZ0o2ZS1QUmdwUGMzc3ZHeGRYX0x1SC1lMlBtMTJmbGNscGNwUWdQSVU4WjV3RVpid0s4M2FzdWZCY3NRcU1FclFOamZhUy1JN0QxalJXdjh6Z0dOcll6OUVHcUt2U2tfSWlTRkpMOW1JZEVNY0d2emNNc29ON0gyQzhpQWFpM3pyVVRNVWZoWUxxNWxCYVJjTlgtMGl5bFIzRDZMY0YzRUJKdXluYl9UcnZqRTNMMVNZeDRPcVU2Zw?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Bay Area regional; matched keywords: homeless). Attributed reporting from Baytown Sun; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-22"
+    },
+    {
+      "id": "NA-AUTO-2026-12-21-SF-ANNUAL-VIGIL-HONORS-LIVES-LOST-WHILE-ABA248",
+      "publishedAt": "2026-12-21",
+      "title": "'Annual Vigil' honors lives lost while unhoused in San Francisco",
+      "publisher": "KALW",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXZiZ3NRSzdrMTBUOEEySmxWVlJ0NThTVldqM2pXUW1JVmZvQ2txSHZ5UW1MMXYydWhoekNIZ19RWDdMY1JDMjJtdmxiSnlsb1FXYTgwRTdHREE0S1UteXNLaHFyc0dYdUlscjl0NjlPM1BEeTNMLXlwNkFlUC1hR0xEdTZNaG9ROG9tOXRGVHdWYmE3NFN2eE9UVmlLX2kyQUpzT1JhREY1Y0RC?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: unhoused). Attributed reporting from KALW; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "unhoused"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-22"
+    },
     {
       "id": "NA-AUTO-2026-12-18-ALA-OAKLAND-CITY-LANDSCAPING-MACHINE-RUN-B3FFF1",
       "publishedAt": "2026-12-18",

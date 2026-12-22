@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T02:24:28.278Z",
+  "generatedAt": "2026-12-22T13:47:28.283Z",
   "policy": "Verified 3-county newsroom alerts publish to data/newsroom/automated-news.json with explicit automated-intake provenance; scholarly and agency page fingerprints queue here for deep corpus review.",
-  "automatedNewsroomPublishedCount": 26,
-  "automatedAddedThisRun": 0,
+  "automatedNewsroomPublishedCount": 30,
+  "automatedAddedThisRun": 4,
   "totalCandidates": 18,
   "candidates": [
     {
@@ -13,7 +13,7 @@
       "url": "https://doi.org/10.15556/ijsim.01.04.001",
       "publishedRaw": "2015-01-15T09:37:04Z",
       "summary": "International Journal of Strategic Innovative Marketing",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -24,7 +24,7 @@
       "url": "https://doi.org/10.21276/ijchmr.2016.2.2.02",
       "publishedRaw": "2016-10-21T08:10:44Z",
       "summary": "International Journal Of Community Health And Medical Research",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://doi.org/10.1353/mni.2081.0012",
       "publishedRaw": "2019-03-10T13:00:28Z",
       "summary": "Monumenta Nipponica",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://doi.org/10.4337/9781800885240.affordable.social",
       "publishedRaw": "2026-02-27T10:08:37Z",
       "summary": "Elgar Encyclopedia of European Law",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -57,7 +57,7 @@
       "url": "https://doi.org/10.1504/ijcis.2028.10072561",
       "publishedRaw": "2025-07-23T16:03:56Z",
       "summary": "International Journal of Critical Infrastructures",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -68,7 +68,7 @@
       "url": "https://doi.org/10.47870/1519-7522/2021280139-43",
       "publishedRaw": "2021-04-05T14:00:32Z",
       "summary": "Revista Brasileira de Hipertensão",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -79,7 +79,7 @@
       "url": "https://doi.org/10.15556/ijsim.02.04.001",
       "publishedRaw": "2015-12-31T06:44:06Z",
       "summary": "International Journal of Strategic Innovative Marketing",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://doi.org/10.15556/ijsim.01.03.002",
       "publishedRaw": "2014-12-11T03:02:17Z",
       "summary": "International Journal of Strategic Innovative Marketing",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -101,7 +101,7 @@
       "url": "https://doi.org/10.15406/mojs.2018.06.00136",
       "publishedRaw": "2020-06-12T10:42:09Z",
       "summary": "MOJ Surgery",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -112,7 +112,7 @@
       "url": "https://doi.org/10.26512/revistacenario.v4i6.18312",
       "publishedRaw": "2019-08-20T15:52:28Z",
       "summary": "Revista Cenário",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -123,7 +123,7 @@
       "url": "https://doi.org/10.4337/9781800885240.affordable.social",
       "publishedRaw": "2026-02-27T10:08:37Z",
       "summary": "Elgar Encyclopedia of European Law",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -134,7 +134,7 @@
       "url": "https://doi.org/10.1504/ijcis.2028.10072561",
       "publishedRaw": "2025-07-23T16:03:56Z",
       "summary": "International Journal of Critical Infrastructures",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -145,7 +145,18 @@
       "url": "https://doi.org/10.1504/ijcis.2028.10075894",
       "publishedRaw": "2026-01-24T14:00:14Z",
       "summary": "International Journal of Critical Infrastructures",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
+      "status": "pending_editorial_review"
+    },
+    {
+      "id": "cand-crossref-92bee13a8aff",
+      "channel": "crossref",
+      "sourceName": "California permanent supportive housing encampment",
+      "title": "5 “These White People Are Going to Clean Us Out”: California",
+      "url": "https://doi.org/10.12987/9780300313628-008",
+      "publishedRaw": "2026-12-21T07:33:55Z",
+      "summary": "Surviving Genocide in the American West",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
@@ -156,29 +167,18 @@
       "url": "https://doi.org/10.36019/9781978840355-024",
       "publishedRaw": "2026-09-22T17:38:48Z",
       "summary": "Ecologies of Justice",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "pending_editorial_review"
     },
     {
-      "id": "cand-crossref-974c907d31c4",
-      "channel": "crossref",
-      "sourceName": "California permanent supportive housing encampment",
-      "title": "2 Building a Life after War: Ethics and the Need for Housing—Vitia, Zhenia, Vova, and Boria",
-      "url": "https://doi.org/10.1515/9781531515300-004",
-      "publishedRaw": "2026-10-28T17:20:02Z",
-      "summary": "War and the Pull of Life",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
-      "status": "pending_editorial_review"
-    },
-    {
-      "id": "watch-alameda-everyone-home-452fbc68dc89",
+      "id": "watch-alameda-everyone-home-3738bd7e0c93",
       "channel": "official-page-watch",
       "sourceName": "Alameda County Everyone Home / PIT & CoC updates",
       "county": "Alameda",
       "title": "Alameda County Everyone Home / PIT & CoC updates — One moment, please...",
       "url": "https://everyonehome.org/main/continuum-of-care/point-in-time-count/",
-      "contentFingerprint": "452fbc68dc89b259981e5ff96a77cebc2964604d2805f020dabba4c540f728ad",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "contentFingerprint": "3738bd7e0c932359b3a09b1bfa53cd9a93db8b7ac8ce68c2b6099093fa62d29f",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "monitored"
     },
     {
@@ -189,18 +189,18 @@
       "title": "San Francisco HSH Strategic Framework and Reports — Research and Reports | SF.gov",
       "url": "https://hsh.sfgov.org/about/research-and-reports/",
       "contentFingerprint": "2cfec03aa8267284d436486d4feeac042071e68ca9d4c9f9e21292b7aa66e7d1",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "monitored"
     },
     {
-      "id": "watch-ucsf-bhhi-8303725fe36b",
+      "id": "watch-ucsf-bhhi-32cf6cef95a7",
       "channel": "official-page-watch",
       "sourceName": "UCSF Benioff Homelessness and Housing Initiative",
       "county": "Regional",
       "title": "UCSF Benioff Homelessness and Housing Initiative — Reports | Benioff Homelessness and Housing Initiative",
       "url": "https://homelessness.ucsf.edu/resources/reports",
-      "contentFingerprint": "8303725fe36bf7bc828f4303ecba113a1c4a72b8f1a18a3563312c6403aa9043",
-      "discoveredAt": "2026-12-21T02:24:28.278Z",
+      "contentFingerprint": "32cf6cef95a7c71e9545b93bf07b0d5b7dd47f79bf2942c5981301fa52668773",
+      "discoveredAt": "2026-12-22T13:47:28.283Z",
       "status": "monitored"
     }
   ]
