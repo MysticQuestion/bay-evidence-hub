@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T13:47:28.283Z",
-  "generatedDatePacific": "2026-12-22",
+  "generatedAt": "2026-12-23T13:47:01.829Z",
+  "generatedDatePacific": "2026-12-23",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalItems": 30,
-  "addedLastRun": 4,
+  "totalItems": 32,
+  "addedLastRun": 2,
   "feedDiagnostics": [
     {
       "source": "Oaklandside",
@@ -47,7 +47,7 @@
     {
       "source": "Contra Costa County Homelessness & Shelters Alert",
       "status": "ok",
-      "items": 65
+      "items": 69
     },
     {
       "source": "Contra Costa Interim Housing & Street Outreach Alert",
@@ -61,8 +61,8 @@
     },
     {
       "source": "Alameda County Shelter Funding & Encampments Alert",
-      "status": "ok",
-      "items": 4
+      "status": "error",
+      "error": "HTTP 429"
     },
     {
       "source": "San Francisco Homelessness, Houselessness & Shelters Alert",
@@ -72,12 +72,12 @@
     {
       "source": "San Francisco Supportive Housing & Shelter Policy Alert",
       "status": "ok",
-      "items": 35
+      "items": 31
     },
     {
       "source": "Bay Area Regional Homelessness & Houselessness Alert",
-      "status": "ok",
-      "items": 66
+      "status": "error",
+      "error": "HTTP 429"
     }
   ],
   "items": [
@@ -100,6 +100,24 @@
       "discoveredAt": "2026-12-22"
     },
     {
+      "id": "NA-AUTO-2026-12-22-ALA-LIVERMORE-FALLS-HONORS-LIVES-LOST-HI-16DC5F",
+      "publishedAt": "2026-12-22",
+      "title": "Livermore Falls honors lives lost, highlights rural homelessness",
+      "publisher": "Sun Journal",
+      "geography": "Livermore · Alameda County",
+      "county": "Alameda",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEE5TURCTE4wUVRLbGJFajdKNDFuejlaUW8zTmVqTzFtdGhzQW5kSVVtd2QwUWhVX0JuNXY0eTF1d1huNllGZVpxYXRXbFN3RGU2b0c4amk3SlNEWDlQYUtXVzVtcVpSdkdJQjNWZnZZcERwQi0tOWRCZ2g5cHRHNWJaVF82YlYxcWRiZEVRYnBwNnZsT1BGenJjSXVVN0M1M19XZg?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Livermore · Alameda County; matched keywords: homelessness). Attributed reporting from Sun Journal; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homelessness"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-23"
+    },
+    {
       "id": "NA-AUTO-2026-12-22-SF-JUDGE-REDUCES-FELONY-ACCESSORY-CHARG-8B56C8",
       "publishedAt": "2026-12-22",
       "title": "Judge Reduces Felony Accessory Charge Against San Francisco Navigation Center Worker",
@@ -116,6 +134,24 @@
       ],
       "primaryDomain": "Shelters & interim housing",
       "discoveredAt": "2026-12-22"
+    },
+    {
+      "id": "NA-AUTO-2026-12-22-SF-SAN-FRANCISCO-CAF-SERVES-SPECIALTY-C-4A33F6",
+      "publishedAt": "2026-12-22",
+      "title": "San Francisco café serves specialty coffee to unhoused in 'radical' act of hospitality",
+      "publisher": "KTVU",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa2Q4UllHQU5IZ2M1RFNTbUpRNXNfSWF0djViRUJhbG40YUJpSWY0WmRFODZnVGN5MVZtXzdqZTh0bFpQUDBQS0pNZFJWTmJqeVpCNE9rN2NLdGs4TjcwTUZXOURuRTQ0X1BBSnVEZmJSRnI0a21kWHJxVWprMlRuZkg1WdIBiAFBVV95cUxNQUVVbHkwNVpraURwb1p0MURzNWFkdDUwMTBkcHp3VWdoZHVsb2FTSlp5M2lWOEdHQXZ1ZU1pRUtDVkx6QnFiYXB1WjNaTFVrMXYtVTltbVZKSlpEYlBQZkpBZVJOdWJxTy1LaDVadkZWVjB5UVd0ZWNKYkpWNW51N1RRa1RQY21J?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: unhoused). Attributed reporting from KTVU; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "unhoused"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-23"
     },
     {
       "id": "NA-AUTO-2026-12-21-BAY-BAY-AREA-HOMELESS-SERVICES-CELEBRATE-28A77F",
