@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T13:47:01.829Z",
-  "generatedDatePacific": "2026-12-23",
+  "generatedAt": "2026-12-24T13:47:22.712Z",
+  "generatedDatePacific": "2026-12-24",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalItems": 32,
-  "addedLastRun": 2,
+  "totalItems": 36,
+  "addedLastRun": 4,
   "feedDiagnostics": [
     {
       "source": "Oaklandside",
@@ -47,7 +47,7 @@
     {
       "source": "Contra Costa County Homelessness & Shelters Alert",
       "status": "ok",
-      "items": 69
+      "items": 70
     },
     {
       "source": "Contra Costa Interim Housing & Street Outreach Alert",
@@ -61,26 +61,80 @@
     },
     {
       "source": "Alameda County Shelter Funding & Encampments Alert",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 3
     },
     {
       "source": "San Francisco Homelessness, Houselessness & Shelters Alert",
       "status": "ok",
-      "items": 37
+      "items": 49
     },
     {
       "source": "San Francisco Supportive Housing & Shelter Policy Alert",
       "status": "ok",
-      "items": 31
+      "items": 24
     },
     {
       "source": "Bay Area Regional Homelessness & Houselessness Alert",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 67
     }
   ],
   "items": [
+    {
+      "id": "NA-AUTO-2026-12-23-ALA-MISSION-BELL-APARTMENTS-IS-A-SUPPORT-1EE7DC",
+      "publishedAt": "2026-12-23",
+      "title": "Mission Bell Apartments Is a Supportive Housing Community in San Leandro",
+      "publisher": "Hoodline",
+      "geography": "San Leandro · Alameda County",
+      "county": "Alameda",
+      "topic": "Supportive housing & placements",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFBTVmh0MlEyaWNtOTFIODd4elAySUhDSlFHbXNyTk81bllMdkcxNVdtWnh4SzFJal9CYjJHUk9WdVdFc1JxZzJhSVZpbVhidlhzRkw3NGgyVWdBdVVyM2xDZEtXZlNKUkJpSUx5QXdZTDJ5b3JoajMzOFh2TTZfSS1ueXE5V2E1d1Rud2lUYUhwTzJmSEFGLS1lYkExNDNKdEFEbA?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Leandro · Alameda County; matched keywords: supportive housing). Attributed reporting from Hoodline; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "supportive housing"
+      ],
+      "primaryDomain": "Supportive housing & placements",
+      "discoveredAt": "2026-12-24"
+    },
+    {
+      "id": "NA-AUTO-2026-12-23-ALA-STEPHEN-CURRY-GAVE-AWAY-HIS-BRAND-NE-C83B9E",
+      "publishedAt": "2026-12-23",
+      "title": "Stephen Curry gave away his brand new SUV to help homeless youth in Oakland escape the stigma of travelli",
+      "publisher": "The Times of India",
+      "geography": "Oakland · Alameda County",
+      "county": "Alameda",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPYXlQamUwUnlhdTktOTdZT2VTaXV0V3VBWTJocGZVZDNybGpqX01wNlJRT3lIVzlxR2x2LWNtUG9MakZhcnFsdGZqODdsMmtlYkVka2pwNWx5bWVMcGtycmprckhSNVRjamQxamo3clZDQjVCZjNMU0FjdFU4MnNuYTdqUVBVU0x2dEtWeXlhMkRROUpmNU05S2U2Umw2SFppMDN0SGk1YkUxTFhXZWpucU5kckJnVHlIQzZ2Qm02V2lSYXhyeGRxMVVKMHFWbWJfUXo1ZnoyWlloeUwxa3JTTi00bV85YW14MjhNZkRwMGttRlJxVHlRRGRUcmtIdThKWVVuLUQ1cmd6cnRVT2hJRzV6WEpSenJyem12cVpvYlRKRmRMVzhiaUFXYWNYVXEx0gG2AkFVX3lxTE94Mk9VeFlud3hjUUxBWjN1VzRsYzFJWjNISl9OSkd0cmtvcGRERnF0cmxqT2g0MWpHcnpPTE02V0dKNGlpMWhsRkNyWVh5UWxqYmgxV3VqdEtMNUZhaURKV004NXdoSktUcWdmWmlzb1VNS0lKeXpCWHl0dk9RQVc4X2JkVW81NFRFb2YtT0JuTm9aNkFOYnV0WUQ2aDNkandQZnVwNkpkYWVRVDJfRExnUS1DZGZZemZjTUoxNzJxVi0tUzNkeklYa3hrYXBWTW9zUXBpZm9xeVJQdlp5OVpEVVNIcEhzRkYzTmxqaUtzdGtTTGRwOW9zZ1JUNDVfSGVLcHlQRDB6WWc3cHUtcnp5TF84dTRuMnpXbVBfMEVLOGhaWS1fdUE0TVdKMlNPM2d2U1NFSmc?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Oakland · Alameda County; matched keywords: homeless). Attributed reporting from The Times of India; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-24"
+    },
+    {
+      "id": "NA-AUTO-2026-12-23-BAY-BAY-AREA-COUNTIES-ACTIVATE-WARMING-C-9708B4",
+      "publishedAt": "2026-12-23",
+      "title": "Bay Area counties activate warming centers and shelters for cold snap, wet weather",
+      "publisher": "CBS News",
+      "geography": "Bay Area regional",
+      "county": "Regional",
+      "topic": "Shelters & interim housing",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeF9YVmFRb2RkeTAteGFNY2Z3T1FmOXh0TlBPRnRmQ0NMXzJ6dTY0VDRhZV9NWVlvYVBaNUpFZVNaeXB3VGtXSW5meXlTeHotampfSVVNMDgzVU1URmpjLUtmNEFCM3VwRmprZ1k3ZXBqMl9FY1RtaUlwSTROOW5CVTZBNEVvSFU?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Bay Area regional; matched keywords: shelters). Attributed reporting from CBS News; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "shelters"
+      ],
+      "primaryDomain": "Shelters & interim housing",
+      "discoveredAt": "2026-12-24"
+    },
     {
       "id": "NA-AUTO-2026-12-22-ALA-FREMONT-HOUSING-NAVIGATION-CENTER-PR-92E112",
       "publishedAt": "2026-12-22",
@@ -441,6 +495,24 @@
       ],
       "primaryDomain": "Counts & research",
       "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-10-CCC-ANTIOCH-WARMING-CENTER-SERVICES-77-O-F4FF7F",
+      "publishedAt": "2026-12-10",
+      "title": "Antioch Warming Center Services 77 Over 5 Activations",
+      "publisher": "Contra Costa News",
+      "geography": "Antioch · Contra Costa County",
+      "county": "Contra Costa",
+      "topic": "Shelters & interim housing",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUGZhT3hzZm9vOXFYdmVFNkFNeHBLTHlHa05TRXd4NmxVM1JJalJ2cEk2RlJpU2gyVDMzRlhtUHU4T1dDaHpES0xkRlMtRUtXLU9MLS1QWmY5VUdMdERTZ1JnTGowaU1GRXQ0ek9PZjBCYjk1RUdONDI1a3BnSmVGSUM2cTJRSW1WVGdPUXNzV2VVRHl0?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Antioch · Contra Costa County; matched keywords: warming center). Attributed reporting from Contra Costa News; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "warming center"
+      ],
+      "primaryDomain": "Shelters & interim housing",
+      "discoveredAt": "2026-12-24"
     },
     {
       "id": "NA-AUTO-2026-12-10-SF-SF-POINT-IN-TIME-COUNT-SHOWS-MOST-FA-E3924E",
