@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 
 import { GlobalSearch } from "@/components/global-search";
+import { LATEST_NEWSLETTER, newsletterDownloadName } from "@/lib/monthly-newsletters";
 
 const SUPPORT_URL =
   "mailto:editor@bayevidence.com?subject=Bay%20Evidence%20Grant%20or%20Project%20Support";
@@ -150,7 +151,7 @@ export function SiteFooter() {
         {/* Public-service 2-1-1 Shelter Flyer bar placed at footer */}
         <section
           aria-labelledby="footer-oakland-211-heading"
-          className="mb-12 flex flex-col justify-between gap-6 border border-border bg-card p-6 lg:flex-row lg:items-center"
+          className="mb-6 flex flex-col justify-between gap-6 border border-border bg-card p-6 lg:flex-row lg:items-center"
         >
           <div className="flex min-w-0 flex-1 items-start gap-4">
             <a
@@ -204,6 +205,52 @@ export function SiteFooter() {
             </Link>
           </div>
         </section>
+
+        {LATEST_NEWSLETTER ? (
+          <section
+            aria-labelledby="footer-newsletter-heading"
+            className="mb-12 flex flex-col justify-between gap-6 border border-border bg-card p-6 lg:flex-row lg:items-center"
+          >
+            <div className="flex min-w-0 flex-1 items-start gap-4">
+              <img
+                src={LATEST_NEWSLETTER.coverUrl}
+                alt=""
+                width={64}
+                height={83}
+                loading="lazy"
+                className="hidden h-20 w-16 shrink-0 border border-border object-cover object-top sm:block"
+              />
+              <div>
+                <div className="font-mono text-[10px] uppercase tracking-[.16em] text-brick">
+                  Monthly newsletter · {LATEST_NEWSLETTER.periodLabel}
+                </div>
+                <h2 id="footer-newsletter-heading" className="mt-1 font-serif text-2xl">
+                  {LATEST_NEWSLETTER.headline}
+                </h2>
+                <p className="prime-footer-muted mt-1 max-w-2xl text-xs leading-relaxed">
+                  {LATEST_NEWSLETTER.summary}
+                </p>
+              </div>
+            </div>
+            <div className="flex shrink-0 flex-wrap gap-3">
+              <a
+                href={LATEST_NEWSLETTER.pdfUrl}
+                download={newsletterDownloadName(LATEST_NEWSLETTER)}
+                type="application/pdf"
+                className="inline-flex items-center gap-2 border border-primary bg-primary px-4 py-2.5 text-xs font-semibold text-primary-foreground hover:opacity-90"
+              >
+                <FileDown size={15} aria-hidden="true" />
+                Download newsletter (PDF, {LATEST_NEWSLETTER.pages} pages)
+              </a>
+              <Link
+                to="/newsletters"
+                className="inline-flex items-center border border-border px-4 py-2.5 text-xs font-semibold hover:border-primary"
+              >
+                All issues →
+              </Link>
+            </div>
+          </section>
+        ) : null}
 
         <div className="grid gap-10 md:grid-cols-[1.15fr_.85fr_.9fr_.9fr]">
           <div>

@@ -1,0 +1,269 @@
+{
+  "period": "2027-01",
+  "periodLabel": "January 2027",
+  "issueNumber": 1,
+  "version": "1.0",
+  "publishedDate": "2026-12-25",
+  "reviewedThrough": "December 25, 2026",
+  "geography": "Alameda · Contra Costa · San Francisco",
+  "headline": "Shelter money moves, and the federal rules are still in court",
+  "summary": "December news in brief, three memos on what it means, January dates and deadlines, and a three-county help directory at the back.",
+  "lead": [
+    "December ended with money approved, plans announced and key questions still open. Alameda County supervisors voted for a $50 million shelter contract pool. San Francisco’s mayor proposed new spending rules for the city’s homelessness tax. A federal appeals court refused to pause a ruling against new federal homelessness-grant rules.",
+    "None of those steps, by itself, puts a person indoors. This issue separates what has been decided from what has only been proposed, then lists the dates to watch and the places to call for help."
+  ],
+  "figures": [
+    { "value": "813", "label": "emergency shelter beds covered by Alameda County’s new contract pool", "refs": ["bos-shelter"] },
+    { "value": "786", "label": "children counted as homeless in San Francisco in January 2026, up 27% in two years", "refs": ["ml-children"] },
+    { "value": "2,260", "label": "people counted as homeless in Contra Costa County in January 2026, up 7% in a year", "refs": ["patch-cc-pit"] },
+    { "value": "Jan. 28", "label": "Contra Costa’s 2027 count. Volunteers must attend a training first", "refs": ["patch-pit"] }
+  ],
+  "briefs": [
+    {
+      "region": "Alameda County",
+      "items": [
+        { "status": "Approved", "title": "Supervisors back a $50 million shelter pool", "text": "The Board voted December 8 for a master contract of up to $49,952,956 to pay for 813 emergency shelter beds from January 1, 2027 to June 30, 2028. The vote is confirmed from the meeting recording. When we last checked, on December 16, the official minutes were not posted. Approval does not mean every agreement has been signed or paid.", "refs": ["bos-shelter", "be-news"] },
+        { "status": "Direction only", "title": "Measure W leans toward an 80/20 split", "text": "At a December 10 work session, supervisors steered staff toward giving 80 percent of the county sales tax to homelessness and housing and 20 percent to other safety-net services. There was no formal vote. The next session is December 30.", "refs": ["bos-w", "be-news"] },
+        { "status": "Reported", "title": "Oakland city machine runs over a man near his tent", "text": "An unhoused man was seriously hurt near 24th Street and Mandela Parkway when a Public Works loader ran over him. The city said staff were not carrying out an official encampment closure at the time and that the operator was placed on leave.", "refs": ["kqed-machine"] },
+        { "status": "In court", "title": "Berkeley’s 600-foot preschool buffer is challenged", "text": "The Berkeley Homeless Union asked a federal judge to pause enforcement of the rule, which bars camping near 117 licensed childcare sites, against its members. We found no ruling on that request as of December 25.", "refs": ["scanner-buffer"] },
+        { "status": "Never paid", "title": "Oakland’s church safe-parking grant was not signed", "text": "Oakland authorized up to $450,000 in 2023 for church-run safe parking. The city told Oakland North that no contract was ever signed and no money was paid.", "refs": ["on-parking"] }
+      ]
+    },
+    {
+      "region": "Contra Costa County",
+      "items": [
+        { "status": "Approved", "title": "Antioch keeps its warming center open through January", "text": "The City Council voted 4-1 on December 15 to add $110,000 and keep weather-activated nights going at the Antioch Water Park through January 31. A longer-term center at Opportunity Village is planned.", "refs": ["antioch-vote", "antioch-staff", "antioch-herald"] },
+        { "status": "On the agenda", "title": "County weighs supportive-housing and food contracts", "text": "The Board’s December 8 consent agenda listed a federal contract of up to $2.36 million for permanent supportive housing and a food bank amendment raising that contract’s limit to $7.59 million. We have not confirmed the votes.", "refs": ["cc-agenda"] },
+        { "status": "Sign-ups open", "title": "Volunteers needed for the January 28 count", "text": "The yearly one-morning count helps shape local plans and funding. In-person training is required and runs January 11 to 14 in Martinez, Brentwood and San Pablo.", "refs": ["patch-pit"] },
+        { "status": "Remembrance", "title": "Memorial planned for neighbors who died unhoused", "text": "The Council on Homelessness, SOS Richmond and Trinity Center scheduled a reading of names for December 21 in Richmond. Earlier reports cited 113 deaths in 2023 and 76 in 2024. Official figures for 2025 and 2026 were not yet out.", "refs": ["richmondside"] }
+      ]
+    },
+    {
+      "region": "San Francisco",
+      "items": [
+        { "status": "Proposed", "title": "Mayor seeks looser rules for the homelessness tax", "text": "Mayor Daniel Lurie and Supervisor-elect Gary McCoy want voters to change Proposition C of 2018 so more can go to rental help, legal aid and treatment. The measure would need a Board majority to reach the ballot and a two-thirds vote to pass.", "refs": ["sf-propc", "ml-propc"] },
+        { "status": "Proposed", "title": "$12.8 million sought for homeless families", "text": "Supervisor Jackie Fielder announced legislation to put one-time real estate transfer tax money into long-term subsidies and supportive housing for families.", "refs": ["ml-fielder"] },
+        { "status": "Data", "title": "Most homeless families counted were Latino", "text": "Latino households made up 59 percent of homeless families in the 2026 count. The count found 732 households with children.", "refs": ["sfpp"] },
+        { "status": "Scheduled", "title": "Four HomeRise buildings change service providers", "text": "The city’s homelessness department said service agreements at four supportive-housing properties would move to new providers on January 1, with residents staying housed. Longer agreements were expected to go to the oversight commission in January.", "refs": ["be-news"] }
+      ]
+    },
+    {
+      "region": "State and federal",
+      "items": [
+        { "status": "Court order", "title": "Appeals court refuses to pause homelessness-grant ruling", "text": "On December 21 the First Circuit denied HUD’s request for a stay. A lower-court order against parts of HUD’s 2026 Continuum of Care grant rules stays in force. HUD had not announced awards as of December 22.", "refs": ["wre-ca1", "civic-ca1"] },
+        { "status": "Law", "title": "Stopgap funds HUD through March 19", "text": "The law signed December 12 also tells HUD to renew, without competition, homelessness projects expiring January through March if final 2026 awards are not made by January 1.", "refs": ["hr1520"] },
+        { "status": "Final figures", "title": "State homelessness grants are set", "text": "Final Round 7 allocations: Oakland $24.01 million, Alameda County $11.63 million, and the Oakland-Berkeley/Alameda County Continuum of Care $12.56 million.", "refs": ["hcd-hhap7"] },
+        { "status": "New law", "title": "Eviction papers must be served more carefully", "text": "From January 1, AB 747 defines reasonable diligence as in-person attempts on three different days at three different times. Eviction lawsuits must say when, where and how the notice was served.", "refs": ["ab747"] }
+      ]
+    }
+  ],
+  "reports": [
+    { "title": "Evictions are back in Alameda County", "text": "Court filings fell to 373 during the pandemic, then reached 6,340 in 2023-24 and 6,019 in 2024-25. Oakland received 5,599 eviction notices in 2025-26, most for unpaid rent.", "url": "https://bayevidence.com/reports/alameda-oakland-evictions-return-pre-pandemic" },
+    { "title": "Who the new CalFresh rules can reach", "text": "County estimates say about 23,000 Alameda County adults now face work rules, and about 5,400 noncitizens will lose benefits.", "url": "https://bayevidence.com/reports/alameda-calfresh-hr1-work-rules-noncitizens" },
+    { "title": "Beyond the count in Alameda County", "text": "Moves into permanent housing rose 28 percent from 2022 to 2025. The average time people spent homeless also rose, to 162 days.", "url": "https://bayevidence.com/reports/ca502-system-performance-2022-2025" },
+    { "title": "New encampment rules in Oakland and Fremont", "text": "A plain reading of what each city’s law says, side by side.", "url": "https://bayevidence.com/reports/oakland-fremont-encampment-rules-2025-2026" }
+  ],
+  "memos": [
+    {
+      "title": "The federal grant fight, in local terms",
+      "to": "Providers, tenants in supportive housing, and city staff",
+      "body": [
+        "Continuum of Care grants pay for much of the region’s supportive housing. Alameda County’s 47 grants renew at about $64.6 million a year. HUD tried to change the rules for this year’s money. A Rhode Island judge found parts of that plan unlawful, and the appeals court has now declined to pause that decision.",
+        "The December 21 order is not a final win for either side. The appeal continues, with argument set for February 11."
+      ],
+      "known": "The lower-court order is in effect. A new law is meant to carry projects expiring January through March if awards are late.",
+      "unknown": "When awards will be made, and how many Bay Area projects expire in those three months.",
+      "watch": "New Tier 2 application terms, which a December 4 order set for January 5.",
+      "refs": ["wre-ca1", "civic-ca1", "hr1520", "be-coc", "dri-dec4"]
+    },
+    {
+      "title": "Measure W: what an 80/20 split would mean",
+      "to": "Alameda County residents and service groups",
+      "body": [
+        "County staff estimate Measure W has built up about $810 million and will bring in about $170 million a year for six more years, or roughly $1.83 billion in all. Under the direction staff described, any yearly revenue above $170 million would also go to homelessness and housing.",
+        "The mayors of the county’s 14 cities asked for 100 percent. Many nonprofits asked for 90 to 100 percent."
+      ],
+      "known": "Supervisors gave direction toward 80/20 and toward a reserve. They plan to review the split each year.",
+      "unknown": "The size of the reserve, who will oversee the money, and which programs get it.",
+      "watch": "The 10 a.m. work session on December 30.",
+      "refs": ["bos-w", "be-news"]
+    },
+    {
+      "title": "San Francisco’s Proposition C: who gains, who gives",
+      "to": "San Francisco voters",
+      "body": [
+        "At least half of the fund must now go to permanent housing, and no more than 12 percent of that half can pay for short-term rental help. Mission Local reports the draft would raise that cap to 35 percent and widen the prevention category to include job programs.",
+        "The mayor’s office says the current limits block prevention work. Christin Evans, who helped lead the 2018 campaign, said there was no time for meaningful feedback."
+      ],
+      "known": "It is a proposal. The mayor’s office says it would go to voters in 2027 with no tax increase.",
+      "unknown": "The final text. We could not find an introduced version or file number as of December 16.",
+      "watch": "Board of Supervisors introductions and committee hearings in January.",
+      "refs": ["sf-propc", "ml-propc", "be-news"]
+    }
+  ],
+  "calendar": [
+    { "date": "2026-12-28", "kind": "Deadline", "place": "San Francisco", "title": "Last scheduled night of the Cold and Wet Weather Protocol", "text": "Extra mats at Next Door, Sanctuary, St. Mary’s Cathedral and Canon Kip. The city has extended these dates before, so check sf.gov or call 311.", "refs": ["sf-cold"] },
+    { "date": "2026-12-30", "kind": "Meeting", "place": "Alameda County", "title": "Measure W work session, 10 a.m.", "text": "Board of Supervisors special session. Check the posted agenda for the room and how to comment.", "refs": ["be-news"] },
+    { "date": "2026-12-31", "kind": "Deadline", "place": "Statewide", "title": "Covered California: enroll for coverage all year", "text": "Pick a plan by December 31 for coverage that starts January 1. Call 800-300-1506, open until 8 p.m. December 30 and 31.", "refs": ["coveredca"] },
+    { "date": "2027-01-01", "kind": "New rule", "place": "Statewide", "title": "New rules for serving eviction papers", "text": "AB 747 takes effect. Alameda County’s new shelter contract period also starts.", "refs": ["ab747", "bos-shelter"] },
+    { "date": "2027-01-04", "kind": "Reopens", "place": "Alameda · Contra Costa", "title": "Bay Area Legal Aid phone lines reopen", "text": "The advice line and both Tenants’ Rights Lines are closed December 21 through January 1.", "refs": ["baylegal"] },
+    { "date": "2027-01-05", "kind": "Deadline", "place": "Federal", "title": "HUD due to publish new Tier 2 grant terms", "text": "Set by a December 4 court order. Applicants would then have 60 days to apply.", "refs": ["dri-dec4"] },
+    { "date": "2027-01-05", "kind": "Moves", "place": "City of Alameda", "title": "Warming shelter returns to Christ Episcopal Church", "text": "1700 Santa Clara Ave. from January 5 to February 9. Through January 4 it is at Trinity Lutheran, 1323 Central Ave.", "refs": ["ac-winter"] },
+    { "date": "2027-01-07", "kind": "Meeting", "place": "Contra Costa", "title": "Council on Homelessness, 1 to 3 p.m., online", "text": "Regular first-Thursday meeting. Confirm at 925-608-6700.", "refs": ["cc-coh"] },
+    { "date": "2027-01-11", "endDate": "2027-01-14", "kind": "Event", "place": "Contra Costa", "title": "Training for homeless count volunteers", "text": "Martinez: January 11, 1 to 3 p.m., or January 12, 10 a.m. to noon. Brentwood: January 13, 10 a.m. to noon. San Pablo: January 14, 1 to 3 p.m. One session is required.", "refs": ["patch-pit"] },
+    { "date": "2027-01-14", "kind": "Clinic", "place": "Oakland", "title": "Reentry legal office hours, 1 to 4 p.m.", "text": "Bay Area Legal Aid at BOSS, Eastmont Town Center, 7200 Bancroft Ave. Also January 21, 10 a.m. to 2:30 p.m., at 100 Hegenberger Rd.", "refs": ["baylegal-events"] },
+    { "date": "2027-01-14", "kind": "Clinic", "place": "San Francisco", "title": "Consumer Rights Clinic", "text": "Help with debt and consumer problems. Call 415-982-1300 for the place and time. Bay Point clinic: January 15, 925-655-3700.", "refs": ["baylegal-events"] },
+    { "date": "2027-01-22", "kind": "Moves", "place": "San Francisco", "title": "Interfaith Winter Shelter moves to St. Mark’s Lutheran", "text": "1111 O’Farrell St., 50 beds, through February 15. Before that it is at St. Mary’s Cathedral, 1111 Gough St. Doors open at 6 p.m.", "refs": ["sf-interfaith"] },
+    { "date": "2027-01-27", "kind": "Meeting", "place": "Oakland", "title": "Commission on Homelessness, 5 p.m.", "text": "Regular fourth-Wednesday meeting, Hearing Room 1, City Hall. In person only. Dates can change, so check the city’s page first.", "refs": ["oak-coh"] },
+    { "date": "2027-01-28", "kind": "Event", "place": "Contra Costa", "title": "2027 Point-in-Time Count, 5:30 to 9:30 a.m.", "text": "Questions: PITcount@cchealth.org.", "refs": ["patch-pit"] },
+    { "date": "2027-01-31", "kind": "Deadline", "place": "Statewide", "title": "Covered California open enrollment ends", "text": "Last day to choose a 2027 plan without a qualifying life event.", "refs": ["coveredca"] },
+    { "date": "2027-01-31", "kind": "Ends", "place": "Antioch", "title": "Warming center funding at the Water Park runs out", "text": "The city plans a longer-term center at Opportunity Village.", "refs": ["antioch-staff", "antioch-herald"] }
+  ],
+  "lookingAhead": [
+    { "when": "February 11", "text": "Oral argument in the federal homelessness-grant appeal.", "refs": ["wre-ca1"] },
+    { "when": "March 1", "text": "Oakland landlords’ yearly rent registry renewal is due.", "refs": ["oak-rap-ws"] },
+    { "when": "March 19", "text": "Current federal stopgap funding ends.", "refs": ["hr1520"] }
+  ],
+  "directory": {
+    "reviewNote": "● Checked in December 2026 against the linked official or provider page. ○ Carried from the Bay Evidence Survival Guide (November 2026). We did not phone these numbers. Beds, hours and rules change daily, so call before you travel.",
+    "urgent": [
+      { "name": "Danger or medical emergency", "contact": "911" },
+      { "name": "Emotional crisis or thoughts of suicide", "contact": "988", "note": "call or text" },
+      { "name": "Shelter, food and local help", "contact": "211", "note": "24 hours" },
+      { "name": "National Domestic Violence Hotline", "contact": "800-799-7233", "note": "or text START to 88788" }
+    ],
+    "sections": [
+      {
+        "name": "Alameda County",
+        "groups": [
+          { "name": "Start here", "items": [
+            { "name": "211 Alameda County", "contact": "211 or 888-886-9660", "detail": "Shelter referrals, Housing Resource Centers, food and benefits. 24 hours.", "checked": "carried" },
+            { "name": "Berkeley Housing Resource Center", "contact": "510-495-0131", "detail": "2809 Telegraph Ave., Suite 202, Run by BACS. Walk in for an assessment.", "checked": "carried" },
+            { "name": "Oakland Housing Resource Center", "contact": "510-658-9480", "detail": "629 Oakland Ave. (Towne House). Run by BACS. Call for hours.", "checked": "carried" },
+            { "name": "Livermore Housing Resource Center", "contact": "510-250-2022", "detail": "3311 Pacific Ave., Run by BACS. Call for hours.", "checked": "carried" },
+            { "name": "Fremont Homeless Wellness Center", "contact": "510-657-7425", "detail": "40963 Grimmer Blvd., Fremont. Call first.", "checked": "carried" }
+          ] },
+          { "name": "Shelter tonight", "items": [
+            { "name": "St. Vincent de Paul, Oakland", "contact": "510-638-7600", "detail": "675 23rd St. Line up 5 p.m., doors 6 p.m. 65 beds, adults. No pets, including service animals; ask 211 for another site.", "checked": "current", "refs": ["ac-winter"] },
+            { "name": "EOCP Crossroads, Oakland", "contact": "510-532-3211", "detail": "7515 International Blvd. Ten walk-up mats, sign-up from 4 p.m. Adults. ID required.", "checked": "current", "refs": ["ac-winter"] },
+            { "name": "Alameda Warming Shelter", "contact": "628-626-1281", "detail": "Nightly 6 p.m. to 7 a.m., 25 adults. See the calendar for the current church.", "checked": "current", "refs": ["ac-winter"] },
+            { "name": "Berkeley Inclement Weather Shelter", "contact": "510-705-1325", "detail": "1931 Center St. Opens only in rain or cold. 40 adults.", "checked": "current", "refs": ["ac-winter"] },
+            { "name": "First Presbyterian, Castro Valley", "contact": "510-634-4750", "detail": "2490 Grove Way. One-night raffle 6:30 to 8 p.m. Adults. Pets allowed with a crate.", "checked": "current", "refs": ["ac-winter"] },
+            { "name": "South Hayward Parish, Hayward", "contact": "510-634-2229", "detail": "27287 Patrick Ave. One-night raffle 6:30 to 8 p.m. Adults. No pets.", "checked": "current", "refs": ["ac-winter"] },
+            { "name": "Building Futures, San Leandro", "contact": "510-686-2332", "detail": "555 Lewelling Blvd. Drop in weekdays 9 a.m. to 4 p.m.", "checked": "current", "refs": ["ac-winter"] }
+          ] },
+          { "name": "Youth, seniors and veterans", "items": [
+            { "name": "Covenant House California (under 25)", "contact": "510-379-1010", "detail": "200 Harrison St., Oakland. Drop in Monday to Thursday, 12:30 to 4 p.m.", "checked": "current", "refs": ["ac-tay"] },
+            { "name": "St. Mary’s Center (age 55 and up)", "contact": "510-923-9600 ext. 297", "detail": "Weekdays 9:30 a.m. to 4:30 p.m. Hotel vouchers and case management for seniors.", "checked": "current", "refs": ["ac-winter"] },
+            { "name": "Operation Dignity (veterans)", "contact": "510-287-8465", "detail": "Shelter, housing and outreach.", "checked": "carried" }
+          ] },
+          { "name": "Rent, eviction and food", "items": [
+            { "name": "Tenants’ Rights Line, Alameda County", "contact": "888-382-3405", "detail": "Mon. and Thu. 9:30 a.m. to 3 p.m.; Tue. and Wed. to 1 p.m. Reopens January 4.", "checked": "current", "refs": ["baylegal"] },
+            { "name": "Oakland Rent Adjustment Program", "contact": "510-238-3721", "detail": "Housing counselors, Monday to Thursday, 9:30 a.m. to 4:30 p.m.", "checked": "current", "refs": ["oak-rap"] },
+            { "name": "Centro Legal de la Raza", "contact": "510-437-1554", "detail": "Legal help for tenants.", "checked": "current", "refs": ["baylegal-cc"] },
+            { "name": "Alameda County Community Food Bank", "contact": "510-635-3663", "detail": "Finds food near you.", "checked": "current", "refs": ["cdss-food"] }
+          ] }
+        ]
+      },
+      {
+        "name": "Contra Costa County",
+        "groups": [
+          { "name": "Start here", "items": [
+            { "name": "Contra Costa 211", "contact": "211, or text HOPE to 20121", "detail": "Shelter, food and other help. From an out-of-area phone: 800-830-5380.", "checked": "current", "refs": ["cc-faq"] },
+            { "name": "CORE street outreach", "contact": "211, then option 3", "detail": "Connects people outside to shelter. May not come the same day.", "checked": "current", "refs": ["cc-faq"] },
+            { "name": "GRIP CARE Center, Richmond", "contact": "211", "detail": "165 22nd St. Weekdays 9 a.m. to 3 p.m., weekends 8 a.m. to 2 p.m. The CARE Center that serves families.", "checked": "carried" },
+            { "name": "Trinity Center, Walnut Creek", "contact": "925-949-8712", "detail": "1888 Trinity Ave. Weekdays 8 a.m. to 4 p.m. Adults. Seasonal night program December to April.", "checked": "carried" }
+          ] },
+          { "name": "Shelter", "items": [
+            { "name": "Antioch Warming Center", "contact": "211", "detail": "Antioch Water Park, 4701 Lone Tree Way. 6 p.m. to 8 a.m., only on nights the city activates it, through January 31.", "checked": "current", "refs": ["antioch-staff"] },
+            { "name": "Bay Area Rescue Mission, men", "contact": "510-215-4868", "detail": "Richmond. Call for intake.", "checked": "current", "refs": ["cc-help"] },
+            { "name": "Rescue Mission, women and children", "contact": "510-215-4860", "detail": "Bay Area Rescue Mission, Richmond. Call for intake.", "checked": "current", "refs": ["cc-help"] },
+            { "name": "Winter Nights (families, safe parking)", "contact": "925-435-2074", "detail": "Family shelter September to June.", "checked": "current", "refs": ["cc-help"] },
+            { "name": "Calli House (ages 18 to 24)", "contact": "510-374-3134", "detail": "Richmond. Young people can refer themselves.", "checked": "current", "refs": ["cc-help"] },
+            { "name": "Northern California Family Center", "contact": "800-718-4357", "detail": "For minors on their own.", "checked": "current", "refs": ["cc-help"] },
+            { "name": "STAND! For Families Free of Violence", "contact": "888-215-5555", "detail": "Domestic violence help and shelter.", "checked": "current", "refs": ["cc-help"] }
+          ] },
+          { "name": "Rent, eviction and food", "items": [
+            { "name": "Tenants’ Rights Line, Contra Costa", "contact": "888-551-0068", "detail": "Mon. and Thu. 9:30 a.m. to 3 p.m.; Tue. and Wed. to 1 p.m. Reopens January 4.", "checked": "current", "refs": ["baylegal"] },
+            { "name": "Senior Legal Services (age 60 and up)", "contact": "925-609-7900", "detail": "By appointment.", "checked": "current", "refs": ["baylegal-cc"] },
+            { "name": "Food Bank of Contra Costa and Solano", "contact": "925-676-7543", "detail": "Finds food near you.", "checked": "current", "refs": ["cdss-food"] }
+          ] }
+        ]
+      },
+      {
+        "name": "San Francisco",
+        "groups": [
+          { "name": "Start here", "items": [
+            { "name": "San Francisco 311", "contact": "311 or 415-701-2311", "detail": "City services and shelter information. 24 hours.", "checked": "carried" },
+            { "name": "Adult shelter reservations", "contact": "628-652-8000", "detail": "Weekdays 9 a.m. to 5 p.m., or join the waitlist at sf.gov.", "checked": "current", "refs": ["sf-adult"] },
+            { "name": "Mission Action adult access point", "contact": "415-857-7762", "detail": "2645 Mission St. Housing assessment for adults. Call for hours.", "checked": "carried" },
+            { "name": "Compass Family Services", "contact": "415-644-0504", "detail": "37 Grove St. Families with minor children. Mon. to Fri. 9 a.m. to noon; also 1 to 4 p.m. except Tue.", "checked": "current", "refs": ["sf-evict"] },
+            { "name": "Larkin Street Youth (ages 18 to 24)", "contact": "415-673-0911", "detail": "134 Golden Gate Ave. Walk in weekdays 10 a.m. to noon.", "checked": "carried" },
+            { "name": "Swords to Plowshares (veterans)", "contact": "415-727-8387", "detail": "1060 Howard St. Call for hours.", "checked": "carried" }
+          ] },
+          { "name": "Shelter tonight", "items": [
+            { "name": "Interfaith Winter Shelter", "contact": "311", "detail": "First come, first served, adults. Doors 6 p.m. St. Mary’s Cathedral, 1111 Gough St., through January 21; St. Mark’s, 1111 O’Farrell St., from January 22.", "checked": "current", "refs": ["sf-interfaith"] },
+            { "name": "Dolores Shelter Program", "contact": "311", "detail": "1050 South Van Ness Ave. Line up 5:30 p.m., open 6 p.m. to 8 a.m. Adults.", "checked": "current", "refs": ["sf-access"] },
+            { "name": "Family stay-over program", "contact": "415-879-4316", "detail": "For families with a child in San Francisco public schools.", "checked": "current", "refs": ["sf-family"] },
+            { "name": "Family hotel vouchers (Compass)", "contact": "415-340-0572", "detail": "Families and pregnant people. Ask about openings.", "checked": "current", "refs": ["sf-family"] },
+            { "name": "St. Vincent de Paul vouchers", "contact": "415-940-2864", "detail": "Families fleeing partner violence, assault or trafficking.", "checked": "current", "refs": ["sf-family"] }
+          ] },
+          { "name": "Rent, eviction, showers and food", "items": [
+            { "name": "Eviction Defense Collaborative", "contact": "415-659-9184", "detail": "976 Mission St. Mon., Tue., Wed. and Fri., 10 to 11:30 a.m. and 1 to 2:30 p.m. Got court papers? Contact them right away.", "checked": "current", "refs": ["sf-evict"] },
+            { "name": "SF rent relief helpline (SF ERAP)", "contact": "415-653-5744", "detail": "Help with back rent and move-in costs.", "checked": "current", "refs": ["sf-evict"] },
+            { "name": "St. Anthony’s", "contact": "415-241-2600", "detail": "150 Golden Gate Ave. Showers, laundry and clothing. Call for hours.", "checked": "carried" },
+            { "name": "San Francisco-Marin Food Bank", "contact": "415-282-1907", "detail": "Finds food near you.", "checked": "current", "refs": ["cdss-food"] }
+          ] }
+        ]
+      }
+    ],
+    "moreHelp": "Need more? The free 76-page Survival Guide has 95 listings, scripts and worksheets: bayevidence.com/flyers. For a low-data version, see bayevidence.com/help-now."
+  },
+  "sourceNote": "We read these pages in December 2026. Some were saved copies up to a few weeks old, because not every site could be opened live.",
+  "sources": {
+    "bos-shelter": { "class": "Official evidence", "text": "Alameda County Health and Social Services Agency, board letter on master contract 902826, Dec. 2, 2026", "url": "https://www.alamedacountyca.gov/board/bos_calendar/documents/DocsAgendaReg_12_08_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/HCSA_SSA_415261.pdf" },
+    "bos-w": { "class": "Official evidence", "text": "Alameda County Board of Supervisors, Measure W work session agenda and recording, Dec. 10, 2026", "url": "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&clip_id=10602" },
+    "be-news": { "class": "Bay Evidence", "text": "Bay Evidence news archive, reviewed entries with primary records, December 2026", "url": "https://bayevidence.com/news" },
+    "kqed-machine": { "class": "Journalism", "text": "KQED, “Oakland City Landscaping Machine Runs Over Unhoused Man, Leaving Him With Serious Injuries,” Dec. 18, 2026", "url": "https://www.kqed.org/news/12114903/oakland-city-landscaping-machine-runs-over-unhoused-man-leaving-him-with-serious-injuries" },
+    "scanner-buffer": { "class": "Journalism", "text": "The Berkeley Scanner, “Berkeley Homeless Union seeks pause on preschool buffer,” Dec. 1, 2026", "url": "https://www.berkeleyscanner.com/2026/12/01/community/berkeley-homeless-union-preschool-buffer-challenge/" },
+    "on-parking": { "class": "Journalism", "text": "Oakland North, report on the unpaid church safe-parking grant, Dec. 8, 2026", "url": "https://oaklandnorth.net/2026/12/08/oakland-city-council-promised-but-never-delivered-grant-for-safe-parking-program-in-church-lot/" },
+    "antioch-vote": { "class": "Meeting summary", "text": "Citizen Portal, summary of the Antioch City Council vote of Dec. 15, 2026", "url": "https://citizenportal.ai/articles/13058837/california/contra-costa-county/antioch-city/antioch-approves-110000-for-warming-center-through-january" },
+    "antioch-staff": { "class": "Official evidence", "text": "City of Antioch, staff report on the warming center, Dec. 15, 2026", "url": "https://www.antiochca.gov/AgendaCenter/ViewFile/Item/726?fileID=6795" },
+    "antioch-herald": { "class": "Journalism", "text": "Antioch Herald, report on warming center funding, December 2026", "url": "https://antiochherald.com/2026/12/antioch-council-approves-187k-for-warming-center-to-discuss-spending-110k-more-tuesday-night/" },
+    "cc-agenda": { "class": "Official evidence", "text": "Contra Costa County Board of Supervisors, agenda for Dec. 8, 2026, items C.74 and C.100", "url": "https://www.contracosta.ca.gov/DocumentCenter/View/93461/12-8-26-BOS-agenda" },
+    "patch-pit": { "class": "Journalism", "text": "Patch, “Contra Costa Opens Volunteer Registration For 2027 Homelessness Count,” Dec. 11, 2026 (county announcement)", "url": "https://patch.com/california/concord-ca/contra-costa-opens-volunteer-registration-2027-homelessness-count" },
+    "patch-cc-pit": { "class": "Journalism", "text": "Patch, “Homelessness Rises Across Contra Costa Despite Housing, 2026 Count Reports,” June 2026", "url": "https://patch.com/california/concord-ca/homelessness-rises-across-contra-costa-despite-housing-2026-count-reports" },
+    "richmondside": { "class": "Journalism", "text": "Richmondside, “4 things to know this week,” Dec. 18, 2026", "url": "https://richmondside.org/2026/12/18/4-things-to-know-memorial-for-homeless-richmond-news-briefs/" },
+    "sf-propc": { "class": "Official evidence", "text": "San Francisco Office of the Mayor, Proposition C announcement, Dec. 14, 2026", "url": "https://www.sf.gov/news-mayor-lurie-supervisor-elect-mccoy-launch-bold-effort-to-get-people-struggling-with-addiction-into-long-term-treatment-keep-san-franciscans-in-their-homes" },
+    "ml-propc": { "class": "Journalism", "text": "Mission Local, report on the Proposition C proposal, Dec. 15, 2026", "url": "https://missionlocal.org/2026/12/san-francisco-homeless-fund-proposal-proposition-c/" },
+    "ml-fielder": { "class": "Journalism", "text": "Mission Local, “S.F. supervisor asks to divert $12.8M toward homeless families,” Dec. 15, 2026", "url": "https://missionlocal.org/2026/12/sf-supervisor-jackie-fielder-homeless-families/" },
+    "ml-children": { "class": "Journalism", "text": "Mission Local, report on San Francisco’s full 2026 count, Nov. 2026", "url": "https://missionlocal.org/2026/11/san-francisco-homeless-point-in-time-count-children/" },
+    "sfpp": { "class": "Journalism", "text": "San Francisco Public Press, “SF Point-in-Time Count Shows Most Families Experiencing Homelessness Are Latino,” Dec. 10, 2026", "url": "https://www.sfpublicpress.org/sf-point-in-time-count-shows-most-families-experiencing-homelessness-are-latino/" },
+    "wre-ca1": { "class": "Journalism", "text": "WRE News, “First Circuit Denies HUD’s Request to Pause Rhode Island Ruling,” December 2026", "url": "https://wrenews.com/first-circuit-denies-hud-stay-homelessness-grant-conditions/" },
+    "civic-ca1": { "class": "Journalism", "text": "Civic Media, report on the First Circuit order, Dec. 23, 2026", "url": "https://civicmedia.us/news/2026/12/23/racine-homelessness-funding-remains-uncertain-after-federal-court-ruling" },
+    "dri-dec4": { "class": "Legal", "text": "U.S. District Court, District of Rhode Island, No. 26-cv-436, order of Dec. 4, 2026", "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.62569/gov.uscourts.rid.62569.65.0.pdf" },
+    "hr1520": { "class": "Legal", "text": "H.R. 1520, Further Continuing Appropriations Act, 2027, section 175", "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm" },
+    "be-coc": { "class": "Bay Evidence", "text": "Bay Evidence, “What the HUD Continuum of Care fight means for Alameda County,” Dec. 8, 2026", "url": "https://bayevidence.com/reports/ca502-hud-coc-renewals-at-stake" },
+    "hcd-hhap7": { "class": "Official evidence", "text": "California HCD, HHAP Round 7 final allocations", "url": "https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/calich/hhap-7-final-allocations.pdf" },
+    "ab747": { "class": "Legal", "text": "AB 747, Chapter 563, Statutes of 2025", "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab747" },
+    "sf-cold": { "class": "Official evidence", "text": "City of San Francisco, Cold and Wet Weather Protocol, December 2026", "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026/" },
+    "coveredca": { "class": "Official evidence", "text": "Covered California, 2027 open enrollment announcement", "url": "https://www.coveredca.com/press-releases/covered-california-s-open-enrollment-2027-amid-federal-changes-covered-california-continues-to" },
+    "baylegal": { "class": "Provider", "text": "Bay Area Legal Aid, Get Help (phone lines, hours and holiday closure)", "url": "https://baylegal.org/get-help/" },
+    "baylegal-events": { "class": "Provider", "text": "Bay Area Legal Aid, events calendar", "url": "https://baylegal.org/events/" },
+    "baylegal-cc": { "class": "Provider", "text": "Bay Area Legal Aid, Contra Costa tenant resources", "url": "https://baylegal.org/resources/contra-costa-county-tenant-resources-partner-organizations/" },
+    "ac-winter": { "class": "Official evidence", "text": "Alameda County Social Services Agency, Winter Shelters Resource List 2026-27, revised October 2026", "url": "https://socialservices.alamedacountyca.gov/acssa-assets/PDF/Alameda_County_Winter_Shelters_Resource_List_FY_2026-27.pdf" },
+    "ac-tay": { "class": "Official evidence", "text": "Alameda County Health, Housing Resource Center access points", "url": "https://health.alamedacountyca.gov/program/housing-resource-center-hrc-access-points/" },
+    "cc-coh": { "class": "Official evidence", "text": "Contra Costa Health, Council on Homelessness", "url": "https://www.cchealth.org/about-contra-costa-health/leadership/commissions-advisory-groups/council-on-homelessness" },
+    "cc-help": { "class": "Official evidence", "text": "Contra Costa Health, Homeless Services: Get Help", "url": "https://www.cchealth.org/services-and-programs/homeless-services/get-help" },
+    "cc-faq": { "class": "Official evidence", "text": "Contra Costa Health, Frequently Asked Questions About Homelessness", "url": "https://www.cchealth.org/services-and-programs/homeless-services/homelessness-faqs" },
+    "sf-interfaith": { "class": "Official evidence", "text": "City of San Francisco, Interfaith Winter Shelter 2026-27", "url": "https://www.sf.gov/interfaith-winter-shelter" },
+    "sf-adult": { "class": "Official evidence", "text": "City of San Francisco, sign up for adult shelter", "url": "https://www.sf.gov/sign-adult-shelter-san-francisco" },
+    "sf-access": { "class": "Official evidence", "text": "City of San Francisco, in-person homelessness help", "url": "https://www.sf.gov/resource/2024/get-person-homelessness-help-san-francisco" },
+    "sf-family": { "class": "Official evidence", "text": "City of San Francisco, temporary shelter for families and pregnant people", "url": "https://www.sf.gov/information/temporary-shelter-families-and-pregnant-people" },
+    "sf-evict": { "class": "Official evidence", "text": "City of San Francisco, get help if you might be evicted", "url": "https://www.sf.gov/get-help-if-you-might-be-evicted" },
+    "oak-coh": { "class": "Official evidence", "text": "City of Oakland, Commission on Homelessness", "url": "https://www.oaklandca.gov/Government/Boards-Commissions/Commission-on-Homelessness" },
+    "oak-rap": { "class": "Official evidence", "text": "City of Oakland, Contact a Housing Counselor", "url": "https://www.oaklandca.gov/Community/Housing-Programs-Support/Contact-a-Housing-Counselor" },
+    "oak-rap-ws": { "class": "Official evidence", "text": "City of Oakland, Rent Adjustment Program workshops", "url": "https://www.oaklandca.gov/Community/Housing-Programs-Support/Rent-Adjustment-Program-RAP/Rent-Adjustment-Program-Workshops" },
+    "cdss-food": { "class": "Official evidence", "text": "California Department of Social Services, food banks by county", "url": "https://cdss.ca.gov/food-banks" }
+  }
+}
