@@ -1,4 +1,6 @@
-name: Weekly three-county evidence synthesis
+# Manual fallback. The featured weekly report is written under docs/WEEKLY_REPORT_RUNBOOK.md.
+# This job only builds a headline index for a week that has no written report.
+name: Weekly three-county headline index (manual)
 
 on:
   workflow_dispatch:
@@ -7,9 +9,6 @@ on:
         description: "Optional week-ending date (YYYY-MM-DD in America/Los_Angeles)"
         required: false
         type: string
-  schedule:
-    - cron: "15 18 * * 0"
-      timezone: "America/Los_Angeles"
 
 permissions:
   contents: write
@@ -48,6 +47,7 @@ jobs:
       - name: Validate editorial integrity and internal links
         run: |
           node scripts/validate-editorial-integrity.mjs
+          node scripts/validate-weekly-report.mjs
           node scripts/check-internal-links.mjs
           node scripts/validate-evidence-schema.mjs
 

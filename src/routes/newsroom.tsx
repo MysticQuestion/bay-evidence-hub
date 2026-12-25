@@ -215,12 +215,11 @@ function NewsroomPage() {
               and public dockets for homelessness, houselessness, shelters, interim and supportive
               housing, encampments, and fiscal governance across Contra Costa, Alameda, and San
               Francisco counties. Verified-nexus items publish directly to the newsroom with
-              explicit automated-intake attribution, and are synthesized at the end of each week
-              into a uniform{" "}
+              explicit automated-intake attribution. Separately, a{" "}
               <Link to="/reports" className="underline">
                 Weekly Evidence Brief
               </Link>{" "}
-              featured under Original Reporting &amp; Fiscal Audits.
+              is written from cited news reports and public records and featured on the homepage.
             </MethodCallout>
           </div>
 
