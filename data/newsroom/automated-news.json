@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T13:47:22.712Z",
-  "generatedDatePacific": "2026-12-24",
+  "generatedAt": "2026-12-25T13:47:06.773Z",
+  "generatedDatePacific": "2026-12-25",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalItems": 36,
-  "addedLastRun": 4,
+  "totalItems": 37,
+  "addedLastRun": 1,
   "feedDiagnostics": [
     {
       "source": "Oaklandside",
@@ -47,12 +47,12 @@
     {
       "source": "Contra Costa County Homelessness & Shelters Alert",
       "status": "ok",
-      "items": 70
+      "items": 75
     },
     {
       "source": "Contra Costa Interim Housing & Street Outreach Alert",
       "status": "ok",
-      "items": 16
+      "items": 17
     },
     {
       "source": "Alameda County & Oakland Homelessness & Shelters Alert",
@@ -67,20 +67,38 @@
     {
       "source": "San Francisco Homelessness, Houselessness & Shelters Alert",
       "status": "ok",
-      "items": 49
+      "items": 58
     },
     {
       "source": "San Francisco Supportive Housing & Shelter Policy Alert",
       "status": "ok",
-      "items": 24
+      "items": 23
     },
     {
       "source": "Bay Area Regional Homelessness & Houselessness Alert",
       "status": "ok",
-      "items": 67
+      "items": 64
     }
   ],
   "items": [
+    {
+      "id": "NA-AUTO-2026-12-24-BAY-THE-HIGH-COST-OF-NAVIGATING-TRANSITI-F780BA",
+      "publishedAt": "2026-12-24",
+      "title": "The High Cost of Navigating Transitional Housing in the Bay Area",
+      "publisher": "American Community Media",
+      "geography": "Bay Area regional",
+      "county": "Regional",
+      "topic": "Supportive housing & placements",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZm5PcE0xMHlSVklacklpTTV6UW1VOU96enpSSjJ4WmIzVHFMeTNOMjBLUlNGVEp6Q0hTX2huMVZuQWRQSEdZZkE0ZkxrN3NvNTU0cl9BRk1NZ2tWblk0TGo1SlFwejBkMkVpejBHa0pSRURnTkFhX2JVZzJNRmRvdXpMVGhjZ1c5ZWVhRnAwUjk5N0pDVkZKX0g2NkRMcnRLejhWa1VWQ2VuZVp4?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Bay Area regional; matched keywords: transitional housing). Attributed reporting from American Community Media; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "transitional housing"
+      ],
+      "primaryDomain": "Supportive housing & placements",
+      "discoveredAt": "2026-12-25"
+    },
     {
       "id": "NA-AUTO-2026-12-23-ALA-MISSION-BELL-APARTMENTS-IS-A-SUPPORT-1EE7DC",
       "publishedAt": "2026-12-23",
