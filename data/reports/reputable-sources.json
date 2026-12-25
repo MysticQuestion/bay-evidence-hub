@@ -1,0 +1,20 @@
+{
+  "policy": "Domains a written weekly report may cite. Add an outlet only if it does original reporting, names its reporters or publisher, and corrects errors. Government, court and university domains are allowed by suffix. Aggregators, AI-written local news sites, press-release wires and Google News links are not allowed.",
+  "allowedSuffixes": [".gov", ".edu"],
+  "journalism": [
+    "abc7news.com", "americancommunitymedia.org", "antiochherald.com", "apnews.com", "berkeleyscanner.com",
+    "berkeleyside.org", "calmatters.org", "cbsnews.com", "civicmedia.us", "contracosta.news", "dailycal.org",
+    "eastbaytimes.com", "kalw.org", "kqed.org", "kron4.com", "ktvu.com", "localnewsmatters.org", "mercurynews.com",
+    "missionlocal.org", "nbcbayarea.com", "npr.org", "nytimes.com", "oaklandnorth.net", "oaklandside.org",
+    "politico.com", "reuters.com", "richmondside.org", "sfchronicle.com", "sfexaminer.com", "sfpublicpress.org",
+    "sfstandard.com", "therealdeal.com", "thestreetspirit.org", "streetsheet.org", "tricityvoice.com",
+    "washingtonpost.com", "wrenews.com"
+  ],
+  "institutional": [
+    "acgov.org", "cchealth.org", "courtlistener.com", "endhomelessness.org", "granicus.com", "hudexchange.info",
+    "justia.com", "legistar.com", "legistar1.com", "nahro.org", "nlihc.org", "ppic.org", "sf.gov"
+  ],
+  "syndicatedUrls": {
+    "https://www.yahoo.com/news/politics/articles/sf-landlords-paint-city-eviction-181500933.html": "The Real Deal (original publisher), republished by Yahoo News"
+  }
+}

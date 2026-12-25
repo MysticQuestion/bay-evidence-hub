@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T02:24:43.078Z",
+  "generatedAt": "2026-12-25T21:28:56.911Z",
   "cadence": "weekly",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalSyntheses": 1,
+  "totalSyntheses": 2,
   "reports": [
     {
       "slug": "weekly-evidence-brief-2026-w51",
@@ -17,74 +17,74 @@
       "reviewedDate": "December 20, 2026",
       "status": "WEEKLY SYNTHESIS · Automated 3-county newsroom intake & primary records classified by verification stage",
       "title": "Three-County Weekly Evidence Synthesis: Homelessness, Shelters & Public Systems (Dec. 14–20, 2026)",
-      "subtitle": "Unified weekly review of 22 homelessness, shelter, encampment, and housing-finance records across Alameda (9), San Francisco (5), and Contra Costa (2) counties, plus 6 regional/federal actions.",
-      "summary": "Synthesizing 22 public records and newsroom alerts from Dec. 14–20, 2026 across Alameda, Contra Costa, and San Francisco counties—led by public spending & funding and homelessness & housing systems across 21 outlets and public agencies.",
+      "subtitle": "Unified weekly review of 21 homelessness, shelter, encampment, and housing-finance records across Alameda (9), San Francisco (5), and Contra Costa (2) counties, plus 5 regional/federal actions.",
+      "summary": "Synthesizing 21 public records and newsroom alerts from Dec. 14–20, 2026 across Alameda, Contra Costa, and San Francisco counties—led by public spending & funding and homelessness & housing systems across 20 outlets and public agencies.",
       "geography": "Alameda, Contra Costa & San Francisco Counties",
       "keyFigures": [
         {
-          "value": "22",
+          "value": "21",
           "label": "Records synthesized this week",
           "note": "Combined automated daily newsroom alerts and primary records from December 14, 2026 through December 20, 2026."
         },
         {
           "value": "9 · 5 · 2",
           "label": "Alameda · SF · Contra Costa",
-          "note": "Core three-county article split, alongside 6 statewide or federal Continuum of Care records."
+          "note": "Core three-county article split, alongside 5 statewide or federal Continuum of Care records."
         },
         {
-          "value": "41%",
+          "value": "43%",
           "label": "Lead domain: Public spending & funding",
-          "note": "9 of 22 weekly records centered on public spending & funding."
+          "note": "9 of 21 weekly records centered on public spending & funding."
         },
         {
-          "value": "21",
+          "value": "20",
           "label": "Outlets & public bodies cited",
-          "note": "10 official or judicial primary records and 12 regional journalism reports."
+          "note": "10 official or judicial primary records and 11 regional journalism reports."
         }
       ],
       "weeklyVisual": {
         "title": "Weekly Three-County Homelessness & Shelter Coverage (Dec. 14–20, 2026)",
-        "subtitle": "22 synthesized records across core Bay Area jurisdictions and system domains",
+        "subtitle": "21 synthesized records across core Bay Area jurisdictions and system domains",
         "weekWindowLabel": "December 14, 2026 – December 20, 2026",
-        "totalRecords": 22,
+        "totalRecords": 21,
         "countyBars": [
           {
             "label": "Alameda County",
             "count": 9,
-            "sharePct": 41,
-            "detail": "9 records (41%)"
+            "sharePct": 43,
+            "detail": "9 records (43%)"
           },
           {
             "label": "San Francisco",
             "count": 5,
-            "sharePct": 23,
-            "detail": "5 records (23%)"
+            "sharePct": 24,
+            "detail": "5 records (24%)"
           },
           {
             "label": "Contra Costa County",
             "count": 2,
-            "sharePct": 9,
-            "detail": "2 records (9%)"
+            "sharePct": 10,
+            "detail": "2 records (10%)"
           },
           {
             "label": "Regional & State",
-            "count": 6,
-            "sharePct": 27,
-            "detail": "6 records (27%)"
+            "count": 5,
+            "sharePct": 24,
+            "detail": "5 records (24%)"
           }
         ],
         "domainBars": [
           {
             "label": "Public spending & funding",
             "count": 9,
-            "sharePct": 41,
-            "detail": "9 records (41%)"
+            "sharePct": 43,
+            "detail": "9 records (43%)"
           },
           {
             "label": "Homelessness & housing systems",
-            "count": 6,
-            "sharePct": 27,
-            "detail": "6 records (27%)"
+            "count": 5,
+            "sharePct": 24,
+            "detail": "5 records (24%)"
           },
           {
             "label": "Encampments & street policy",
@@ -95,8 +95,8 @@
           {
             "label": "Shelters & interim housing",
             "count": 2,
-            "sharePct": 9,
-            "detail": "2 records (9%)"
+            "sharePct": 10,
+            "detail": "2 records (10%)"
           },
           {
             "label": "Supportive housing & placements",
@@ -111,22 +111,22 @@
             "detail": "1 record (5%)"
           }
         ],
-        "caption": "Distribution of 22 newsroom and primary-record items indexed by Bay Evidence between December 14, 2026 and December 20, 2026. Counts reflect publication and docket activity, not people housed or beds added.",
+        "caption": "Distribution of 21 newsroom and primary-record items indexed by Bay Evidence between December 14, 2026 and December 20, 2026. Counts reflect publication and docket activity, not people housed or beds added.",
         "credit": "Bay Evidence Weekly Synthesis Engine"
       },
       "sections": [
         {
           "heading": "Cross-county synthesis (Dec. 14–20, 2026)",
           "paragraphs": [
-            "Between December 14, 2026 and December 20, 2026, Bay Evidence's daily keyword and public-record monitors indexed 22 relevant items across Alameda County (9), San Francisco (5), Contra Costa County (2), and higher-level state or federal bodies (6). Across all jurisdictions, coverage clustered around public spending & funding (9), homelessness & housing systems (6), encampments & street policy (3).",
+            "Between December 14, 2026 and December 20, 2026, Bay Evidence's daily keyword and public-record monitors indexed 21 relevant items across Alameda County (9), San Francisco (5), Contra Costa County (2), and higher-level state or federal bodies (5). Across all jurisdictions, coverage clustered around public spending & funding (9), homelessness & housing systems (5), encampments & street policy (3).",
             "Taken together, the week's record underscores a recurring structural divide across the Bay Area's three core urban counties: municipal and county governments are simultaneously managing immediate street-level crises—winter warming-center extensions, encampment cleanups, and public-works safety controversies—while debating upstream rules over how voter-approved homelessness taxes (Alameda County's Measure W and San Francisco's Proposition C) and federal Continuum of Care renewals will be allocated in 2027."
           ]
         },
         {
           "heading": "Alameda County: shelter contracts, street operations, and governance",
           "paragraphs": [
-            "Across Alameda County, Bay Evidence indexed 9 records during the reporting window covering Oakland, Berkeley, Alameda County, Oakland \\u00b7 Alameda County (drawn from KQED, KRON4, Hoodline, Alameda County Board of Supervisors, City of Berkeley). The week's activity concentrated in homelessness & housing systems, encampments & street policy, public spending & funding.",
-            "On street conditions, interim shelter operations, and field counts: On December 17, KRON4 reported or documented: \"Cleanup of large Berkeley homeless encampment underway\" (Berkeley · Alameda County); On December 17, Hoodline reported or documented: \"West Oakland Homeless Man Says City Crew's Tractor Ran Over Him in His Tent\" (Oakland · Alameda County); On December 16, City of Oakland Human Services Department \\u00b7 Legistar file 27-0214 \\u00b7 Life Enrichment Committee, December 8, 2026 reported or documented: \"Oakland committee advances $577,039 in added homeless-service contract funding to the Dec. 15 Council consent calendar; the $15.9M HHAP plan is still information only\" (Oakland \\u00b7 Alameda County). Under Bay Evidence standards, operational and incident reporting establishes immediate municipal activity or service availability during the week, but does not by itself establish long-term housing exits without follow-up HMIS or contract performance records.",
+            "Across Alameda County, Bay Evidence indexed 9 records during the reporting window covering Oakland, Berkeley, Alameda County (drawn from KQED, KRON4, Hoodline, Alameda County Board of Supervisors, City of Berkeley). The week's activity concentrated in homelessness & housing systems, encampments & street policy, public spending & funding.",
+            "On street conditions, interim shelter operations, and field counts: On December 17, KRON4 reported or documented: \"Cleanup of large Berkeley homeless encampment underway\" (Berkeley · Alameda County); On December 17, Hoodline reported or documented: \"West Oakland Homeless Man Says City Crew's Tractor Ran Over Him in His Tent\" (Oakland · Alameda County); On December 16, City of Oakland Human Services Department reported or documented: \"Oakland committee advances $577,039 in added homeless-service contract funding to the Dec. 15 Council consent calendar; the $15.9M HHAP plan is still information only\" (Oakland · Alameda County). Under Bay Evidence standards, operational and incident reporting establishes immediate municipal activity or service availability during the week, but does not by itself establish long-term housing exits without follow-up HMIS or contract performance records.",
             "On funding rules, supportive-housing pipelines, and homelessness prevention: On December 18, KQED covered \"Oakland City Landscaping Machine Runs Over Unhoused Man, Leaving Him With Serious Injuries\"; On December 16, Alameda County Board of Supervisors covered \"Alameda County supervisors are scheduled Dec. 15 to consider adopting the Home Together 2030 homelessness plan, with goals to cut homelessness by a third, and to approve 80 vendors for a new services pool\"; On December 16, City of Berkeley covered \"Berkeley Council to vote Dec. 15 on a Homekey+ resolution change that, staff say, state officials want before recommending up to $35M for 110 supportive apartments at People's Park\". Where these items involve legislative proposals, vendor pools, or grant allocations, they remain upstream of executed disbursements and occupied supportive-housing units until verified in subsequent board minutes and contract ledgers."
           ]
         },
@@ -143,7 +143,7 @@
             "Across Contra Costa County, Bay Evidence indexed 2 records during the reporting window covering Contra Costa County, Antioch (drawn from Richmondside, East Bay Times). The week's activity concentrated in homelessness & housing systems, shelters & interim housing.",
             "On street conditions, interim shelter operations, and field counts: On December 16, East Bay Times reported or documented: \"Antioch extends warming center through January\" (Antioch · Contra Costa County). Under Bay Evidence standards, operational and incident reporting establishes immediate municipal activity or service availability during the week, but does not by itself establish long-term housing exits without follow-up HMIS or contract performance records.",
             "On funding rules, supportive-housing pipelines, and homelessness prevention: On December 18, Richmondside covered \"4 things to know this week: Memorial to remember the homeless\". Where these items involve legislative proposals, vendor pools, or grant allocations, they remain upstream of executed disbursements and occupied supportive-housing units until verified in subsequent board minutes and contract ledgers.",
-            "At the state and federal level affecting all three counties, 6 records shaped local funding stability: Baytown Sun documented \"Bay Area Homeless Services open new buildings\" (December 18); California Department of Health Care Services documented \"California Flex Pools grant documents differ on funding total; applications listed due December 17\" (December 17); U.S. District Court, District of Rhode Island documented \"HUD tells court it is re-reviewing rejected homelessness-grant projects but reports no Tier 1 awards yet; appeals court pause on the Tier 1 deadline runs to Dec. 23\" (December 16); H.R. 1520 enrolled bill text documented \"Stopgap federal spending law funds HUD through March 19 and requires HUD to renew Continuum of Care projects expiring January–March 2027, without competition, if fiscal 2026 awards are not final by Jan. 1\" (December 15). Local Continuums of Care in Alameda, Contra Costa, and San Francisco rely directly on timely HUD renewal authority and state HHAP standard agreements to prevent first-quarter operating gaps."
+            "At the state and federal level affecting all three counties, 5 records shaped local funding stability: California Department of Health Care Services documented \"California Flex Pools grant documents differ on funding total; applications listed due December 17\" (December 17); U.S. District Court, District of Rhode Island documented \"HUD tells court it is re-reviewing rejected homelessness-grant projects but reports no Tier 1 awards yet; appeals court pause on the Tier 1 deadline runs to Dec. 23\" (December 16); H.R. 1520 enrolled bill text documented \"Stopgap federal spending law funds HUD through March 19 and requires HUD to renew Continuum of Care projects expiring January–March 2027, without competition, if fiscal 2026 awards are not final by Jan. 1\" (December 15); U.S. District Court, District of Massachusetts documented \"Court postpones HUD mixed-status household rule before its scheduled December 14 start\" (December 14). Local Continuums of Care in Alameda, Contra Costa, and San Francisco rely directly on timely HUD renewal authority and state HHAP standard agreements to prevent first-quarter operating gaps."
           ]
         },
         {
@@ -187,17 +187,17 @@
           ],
           [
             "Regional / Federal",
-            "6",
-            "Homelessness & housing systems; Public spending & funding",
-            "Baytown Sun, California Department of Health Care Services, U.S. District Court, District of Rhode Island",
+            "5",
+            "Public spending & funding; Law & municipal enforcement",
+            "California Department of Health Care Services, U.S. District Court, District of Rhode Island, H.R. 1520 enrolled bill text",
             "Primary record + press intake"
           ],
           [
             "Total synthesized",
-            "22",
+            "21",
             "Public spending & funding",
-            "21 distinct sources",
-            "10 primary · 12 journalism"
+            "20 distinct sources",
+            "10 primary · 11 journalism"
           ]
         ],
         "note": "Counts reflect distinct deduplicated articles and primary documents published or substantively updated within the synthesis window."
@@ -219,9 +219,9 @@
           "basis": "Richmondside (December 18, 2026). Seasonal shelter extensions, volunteer count mobilization, and local outreach reports establish current activity rather than multi-month housing retention."
         },
         {
-          "claim": "Regional / Federal framework: Bay Area Homeless Services open new buildings.",
-          "label": "DOCUMENTED CLAIM",
-          "basis": "Baytown Sun (December 18, 2026). Establishes statutory or judicial rule boundaries affecting Bay Area Continuums of Care; local project-by-project dollar impact remains to be itemized."
+          "claim": "Regional / Federal framework: California Flex Pools grant documents differ on funding total; applications listed due December 17.",
+          "label": "PARTIALLY VERIFIED",
+          "basis": "California Department of Health Care Services (December 17, 2026). Establishes statutory or judicial rule boundaries affecting Bay Area Continuums of Care; local project-by-project dollar impact remains to be itemized."
         },
         {
           "claim": "Actions announced, debated, or conducted during this seven-day window reduced long-term unsheltered homelessness across the three counties.",
@@ -247,14 +247,6 @@
           "url": "https://ww2.kqed.org/news/2026/12/18/oakland-city-landscaping-machine-runs-over-unhoused-man-leaving-him-with-serious-injuries/",
           "sourceClass": "JOURNALISM",
           "note": "Oakland · Alameda County · Automated daily newsroom alert"
-        },
-        {
-          "title": "Bay Area Homeless Services open new buildings",
-          "publisher": "Baytown Sun",
-          "date": "December 18, 2026",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW4wdVd5Y0dOaGU0R2VWSjU5VzhvWW9JMDM2YWxOeXN5bHJKVENaX0tFclU2RHlXRWtCMjN2LVlBMF8tSGJDZENDM0lwci05TDMyRlZhWHlmRERGMEFScnhYeGdJWU9pZWE0aVZFNlZNOVl0SlJNbjFVbmxuQWJRTWxHWUdMcGRWNEl0Q2J3Q3pYbFRRV0txSGtsOWZzN09oYkRsSzRockVUVXlEQV9tU09WU2kwUEVMYjQwd2tVNA?oc=5",
-          "sourceClass": "JOURNALISM",
-          "note": "Bay Area regional · Automated daily newsroom alert"
         },
         {
           "title": "4 things to know this week: Memorial to remember the homeless",
@@ -314,11 +306,11 @@
         },
         {
           "title": "Oakland committee advances $577,039 in added homeless-service contract funding to the Dec. 15 Council consent calendar; the $15.9M HHAP plan is still information only",
-          "publisher": "City of Oakland Human Services Department \\u00b7 Legistar file 27-0214 \\u00b7 Life Enrichment Committee, December 8, 2026",
+          "publisher": "City of Oakland Human Services Department",
           "date": "December 16, 2026",
           "url": "https://oakland.legistar1.com/oakland/attachments/9088f9a2-1a44-4bf8-bb81-9aa3b9dc8c2e.pdf",
           "sourceClass": "OFFICIAL EVIDENCE",
-          "note": "Oakland \\u00b7 Alameda County · Primary-record & desk review"
+          "note": "Oakland · Alameda County · Primary-record & desk review"
         },
         {
           "title": "HUD tells court it is re-reviewing rejected homelessness-grant projects but reports no Tier 1 awards yet; appeals court pause on the Tier 1 deadline runs to Dec. 23",
@@ -326,7 +318,7 @@
           "date": "December 16, 2026",
           "url": "https://www.govinfo.gov/content/pkg/USCOURTS-rid-1_26-cv-00436/pdf/USCOURTS-rid-1_26-cv-00436-1.pdf",
           "sourceClass": "LEGAL",
-          "note": "California \\u00b7 Bay Area (federal rule with local consequences) · Primary-record & desk review"
+          "note": "California · Bay Area (federal rule with local consequences) · Primary-record & desk review"
         },
         {
           "title": "An unhoused man was run over by a Public Works vehicle in Oakland",
@@ -437,6 +429,358 @@
       ],
       "registryIds": [
         "WEEKLY-SYNTHESIS-2026-W51"
+      ]
+    },
+    {
+      "slug": "weekly-evidence-brief-2026-w52",
+      "number": "14",
+      "series": "Weekly Evidence Brief",
+      "method": "authored",
+      "publishedDate": "2026-12-25",
+      "windowStart": "2026-12-19",
+      "displayDate": "Week of Dec. 19–25, 2026",
+      "reviewedDate": "December 25, 2026",
+      "status": "WEEKLY NEWS SYNTHESIS · Written from 19 cited news reports and public records. News reports are attributed to the outlet; Bay Evidence has not independently verified them.",
+      "title": "Court keeps HUD's homelessness grant rules blocked as a cold week tests local shelters",
+      "subtitle": "A federal appeals court refused to pause the ruling against HUD's new grant rules, days before a January 1 renewal deadline. Locally, San Francisco extended its winter shelter protocol to December 28.",
+      "summary": "The First Circuit left in place a ruling that blocks HUD's new homelessness grant conditions, but HUD had not announced awards by December 22. San Francisco extended cold-weather shelter and will widen its RESET sobering center citywide on January 1. Fremont reported six-year results for its navigation center, and Antioch's warming center depends on short-term money.",
+      "geography": "Alameda, Contra Costa & San Francisco Counties",
+      "keyFigures": [
+        {
+          "value": "Jan. 1",
+          "label": "Federal renewal trigger",
+          "note": "If HUD's 2026 awards are not final by then, the stopgap law requires it to renew grants expiring January through March without competition. [4]"
+        },
+        {
+          "value": "$64.6M",
+          "label": "Alameda County's yearly stake",
+          "note": "Annual renewal amount for the county's 47 federal Continuum of Care grants. [5]"
+        },
+        {
+          "value": "214 of 320",
+          "label": "Fremont exits counted as stable housing",
+          "note": "Six-year total reported for the 45-bed navigation center; three of the 214 went to other transitional housing. [11]"
+        },
+        {
+          "value": "70.3%",
+          "label": "RESET stays ending without a referral",
+          "note": "Share of completed stays where the person left without accepting one, per the Sheriff's Office dashboard. [9]"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The week in brief",
+          "paragraphs": [
+            "The largest development came from a federal appeals court in Boston, and its effect reaches all three counties. On December 21 the First Circuit refused to pause a ruling against the grant conditions HUD attached to its 2026 homelessness funding. [1] The ruling protects existing housing programs for now. It does not put money in any local account.",
+            "Closer to home, the week was about winter. A cold weather advisory covered the interior Bay Area from Tuesday night into Wednesday morning, with temperatures forecast in the upper 20s to low 30s, and counties opened warming centers and shelters. [8] San Francisco and Antioch are both running seasonal sites that end on fixed dates."
+          ]
+        },
+        {
+          "heading": "Federal grants: the ruling stands, the awards are still missing",
+          "paragraphs": [
+            "A Rhode Island district judge found on November 20 that HUD exceeded its authority, including by setting aside $1.3 billion for new transitional housing and services-only projects. HUD asked the First Circuit to suspend that ruling during its appeal. A three-judge panel denied the request in full and lifted the temporary pause it had granted on December 7. The panel did not decide the appeal itself; argument is set for February 11. [1]",
+            "The National Alliance to End Homelessness, a plaintiff, says HUD must now announce awards for about 60 percent of the money without the blocked criteria, and let applicants resubmit for the rest. [2] That is the plaintiffs' reading of what follows. HUD had not announced awards as of December 22, and it could still ask the Supreme Court to step in. [3]",
+            "A second protection starts on January 1. The stopgap spending law signed December 12 tells HUD to renew Continuum of Care projects expiring from January through March, without competition, if the 2026 awards are not final by that date. [4]",
+            "Alameda County shows what is at stake. Its 47 grants renew at $64.6 million a year, and $41.5 million of that pays for permanent supportive housing. [5] We did not find a comparable current figure for San Francisco or Contra Costa in this week's sources."
+          ]
+        },
+        {
+          "heading": "San Francisco: winter beds, a wider RESET, and an eviction fight",
+          "paragraphs": [
+            "San Francisco extended the expanded phase of its cold and wet weather protocol through December 28. People can walk up without a referral, first come, first served, at Next Door (1001 Polk), Sanctuary (201 8th St.), St. Mary's Cathedral (1111 Gough) and Canon Kip (705 Natoma). [6] Check the city page before going, because hours differ by site. The city's plan relies partly on vacancies in existing shelters, so capacity changes from night to night. [7]",
+            "Mayor Daniel Lurie is expanding RESET, the 25-chair sobering center at 444 Sixth Street. From January 1, police can bring people arrested for public intoxication or drug use anywhere in the city. RESET is not a shelter. Mission Local, citing the Sheriff's Office dashboard, reports 3,421 admissions since May, use at about 18 percent of capacity, and no referral accepted in 70.3 percent of completed stays. SoMa residents object to the concentration of services there, and Supervisor Matt Dorsey called the expansion \"a manifestly bad idea.\" [9]",
+            "On prevention, a judge in mid-December declined to block the city's new nonpayment eviction ordinance while a landlord group's lawsuit proceeds. The law bars eviction until a tenant owes at least one month of federal fair market rent, which is $3,003 for a one-bedroom. A hearing on the merits is set for January 28. [10]",
+            "About 100 people gathered outside City Hall for the annual vigil for people who died while homeless. Banners carried about 200 names. [16]"
+          ]
+        },
+        {
+          "heading": "Alameda County: Fremont's results, and an open question in Oakland",
+          "paragraphs": [
+            "Fremont's 45-bed Housing Navigation Center has served 357 people since September 2020, including 64 in the past year. Of 320 people who left, 214 are counted as moving to stable housing: 151 to rentals, 60 to family, and 3 to other transitional housing. [11] By our calculation that is 67 percent, or 66 percent without the three transitional moves. The report describes where people went when they left, not whether they were still housed later.",
+            "The center has cost $10.9 million over six years, and it needs new money for operations and services after June 2027. [11]",
+            "In Oakland, the city has put an equipment operator on leave after a Public Works machine ran over Carl Moncrease near 24th Street and Mandela Parkway. Moncrease told KQED he has fractured ribs and an injured eye. The city says crews were not carrying out an official encampment cleaning or closure at the time. [19] We found no published investigation findings this week.",
+            "County supervisors are due to return to Measure W, the sales tax that funds homelessness programs, at a work session on December 30. On December 10 they gave staff direction, without a formal vote, toward spending 80 percent on homelessness and 20 percent on other safety-net services. [18]"
+          ]
+        },
+        {
+          "heading": "Contra Costa County: a warming center on short-term money",
+          "paragraphs": [
+            "Antioch's weather-activated warming center at the Water Park had opened six nights and recorded 87 cumulative participants when staff reported to the council on December 15. Staff asked for $110,000 more to keep it running through January 31. [13] We have not seen minutes confirming the vote.",
+            "A second site is planned. In November the council approved up to $187,216 for a warming center at Opportunity Village, for up to 20 adults a night from January through March. The operator expected to open in early to mid-January. [14]",
+            "A memorial for unhoused people who died in the county in 2025 and 2026 was scheduled for December 21 in Richmond. The coroner has not released totals for those years; earlier reports cited 113 deaths in 2023 and 76 in 2024. [15]",
+            "American Community Media profiled James McKenzie, 60, who is on parole and moved four times in 18 months between transitional houses in Antioch. He described overcrowding and apparent mold, and pays about $850 a month. [17] One person's account cannot show how common those conditions are, but it does raise a question about who inspects these houses."
+          ]
+        },
+        {
+          "heading": "State: the encampment task force went quiet",
+          "paragraphs": [
+            "CalMatters reported that Governor Newsom's SAFE Task Force has not cleared an encampment since the end of 2025. It worked in seven of the ten cities it was meant to reach, including San Francisco, and skipped Oakland. Of 218 people removed, 108 accepted a shelter bed. The beds came from cities, not from the task force. [12]"
+          ]
+        },
+        {
+          "heading": "What connects these stories",
+          "paragraphs": [
+            "This is our analysis. Much of the week's news concerns whether services will last, more than whether they exist. Federal renewals depend on a court case and a stopgap law. Fremont's center is funded to mid-2027. Antioch's sites are budgeted month by month. San Francisco's extra beds end when the weather protocol does.",
+            "The results reported this week also stop early. Fremont counts where people went when they left, RESET counts referrals, and the state counted beds accepted. None of those figures shows whether a person was still housed six months later."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Dates to watch",
+        "columns": [
+          "Date",
+          "What happens",
+          "Where"
+        ],
+        "rows": [
+          [
+            "Dec. 28",
+            "San Francisco's extended cold-weather protocol ends unless renewed",
+            "San Francisco"
+          ],
+          [
+            "Dec. 30",
+            "Supervisors' follow-up work session on Measure W",
+            "Alameda County"
+          ],
+          [
+            "Jan. 1",
+            "Automatic renewal rule applies if HUD's 2026 awards are not final",
+            "All three counties"
+          ],
+          [
+            "Jan. 1",
+            "RESET begins taking people arrested citywide",
+            "San Francisco"
+          ],
+          [
+            "Early to mid-Jan.",
+            "Opportunity Village warming center expected to open",
+            "Antioch"
+          ],
+          [
+            "Jan. 28",
+            "Court hearing on the nonpayment eviction ordinance",
+            "San Francisco"
+          ],
+          [
+            "Jan. 31",
+            "Proposed end of the Water Park warming center",
+            "Antioch"
+          ],
+          [
+            "Feb. 11",
+            "First Circuit hears HUD's appeal",
+            "All three counties"
+          ]
+        ],
+        "note": "Dates come from the sources cited above and can change."
+      },
+      "claims": [
+        {
+          "claim": "The First Circuit denied HUD's request to pause the ruling against its 2026 grant conditions.",
+          "label": "DOCUMENTED CLAIM",
+          "basis": "Reported by trade press and by a plaintiff. We could not open the order itself. [1, 2]"
+        },
+        {
+          "claim": "HUD must renew grants expiring January through March if 2026 awards are not final by January 1.",
+          "label": "VERIFIED",
+          "basis": "Enrolled text of H.R. 1520, section 175. [4]"
+        },
+        {
+          "claim": "San Francisco extended its expanded winter shelter protocol through December 28.",
+          "label": "VERIFIED",
+          "basis": "City department page. Nightly occupancy is not published there. [6]"
+        },
+        {
+          "claim": "Two-thirds of people leaving Fremont's navigation center moved to stable housing.",
+          "label": "DOCUMENTED CLAIM",
+          "basis": "Program totals reported by Tri-City Voice; percentage calculated by Bay Evidence. No follow-up data on whether people stayed housed. [11]"
+        },
+        {
+          "claim": "Antioch extended its Water Park warming center through January 31.",
+          "label": "PARTIALLY VERIFIED",
+          "basis": "The staff report recommends it, and an East Bay Times headline on December 16 says the center was extended through January. We have not seen the minutes. [13]"
+        },
+        {
+          "claim": "This week's actions reduced homelessness in the three counties.",
+          "label": "UNVERIFIED",
+          "basis": "No source published this week measures that."
+        }
+      ],
+      "limits": [
+        "This report covers what was published or updated from December 19 to 25, plus earlier items needed for context. Holiday-week coverage is thinner than usual.",
+        "Some outlets, including the San Francisco Chronicle and parts of The Oaklandside, could not be read in full, so stories only they carried may be missing.",
+        "We found less Contra Costa coverage than for the other two counties. That reflects reporting, not need."
+      ],
+      "openQuestions": [
+        "Will HUD announce awards before January 1, or will the automatic renewals take over?",
+        "Which San Francisco and Contra Costa grants expire between January and March?",
+        "What did the December 15 votes in Antioch and at the Alameda County Board of Supervisors decide, once minutes are posted?",
+        "What did Oakland's review of the Mandela Parkway injury find?"
+      ],
+      "sources": [
+        {
+          "title": "First Circuit Denies HUD's Request to Pause Rhode Island Ruling Blocking 2026 Homelessness Grant Conditions",
+          "publisher": "Weekly Real Estate News",
+          "date": "December 21, 2026",
+          "url": "https://wrenews.com/first-circuit-denies-hud-stay-homelessness-grant-conditions/",
+          "sourceClass": "JOURNALISM",
+          "note": "Trade press report of the order"
+        },
+        {
+          "title": "Federal Court Rejects Government's Request to Delay Implementation of Key Ruling on Homelessness Funding",
+          "publisher": "National Alliance to End Homelessness",
+          "date": "December 21, 2026",
+          "url": "https://endhomelessness.org/media/news-releases/federal-court-rejects-governments-request-to-delay-implementation-of-key-ruling-on-unlawful-restrictions-on-homelessness-funding/",
+          "sourceClass": "LEGAL",
+          "note": "Statement by a plaintiff in the case, not a court document"
+        },
+        {
+          "title": "Racine homelessness funding remains uncertain after federal court ruling",
+          "publisher": "Civic Media (Wisconsin)",
+          "date": "December 23, 2026",
+          "url": "https://civicmedia.us/news/2026/12/23/racine-homelessness-funding-remains-uncertain-after-federal-court-ruling",
+          "sourceClass": "JOURNALISM",
+          "note": "Used only for the national status of HUD's awards as of December 22"
+        },
+        {
+          "title": "H.R. 1520, Further Continuing Appropriations Act, enrolled text, section 175",
+          "publisher": "U.S. Congress, via GovInfo",
+          "date": "December 2026",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm",
+          "sourceClass": "LEGAL",
+          "note": "Reviewed by Bay Evidence December 15"
+        },
+        {
+          "title": "Continuum of Care NOFO update, Board Health Committee",
+          "publisher": "Alameda County Health, Housing and Homelessness Services",
+          "date": "July 13, 2026",
+          "url": "https://www.acgov.org/board/bos_calendar/documents/DocsAgendaRegHealth_7_13_26/HEALTH%20CARE%20SERVICES/Regular%20Calendar/Continuum%20of%20Care%20NOFOupdate.pdf",
+          "sourceClass": "OFFICIAL EVIDENCE",
+          "note": "Background; reviewed for Bay Evidence's December 8 brief"
+        },
+        {
+          "title": "Inclement weather protocol, December 20 to 28, 2026",
+          "publisher": "San Francisco Department of Homelessness and Supportive Housing",
+          "date": "updated December 2026",
+          "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026",
+          "sourceClass": "OFFICIAL EVIDENCE"
+        },
+        {
+          "title": "HSH's Winter Storm Preparedness and Response Plan",
+          "publisher": "San Francisco Department of Homelessness and Supportive Housing",
+          "date": "2026-27 season",
+          "url": "https://www.sf.gov/hshs-winter-storm-preparedness-and-response-plan",
+          "sourceClass": "OFFICIAL EVIDENCE"
+        },
+        {
+          "title": "Bay Area counties activate warming centers and shelters for cold snap, wet weather",
+          "publisher": "CBS News Bay Area",
+          "date": "December 23, 2026",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/bay-area-warming-centers-cold-weather/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "Lurie's RESET expansion reignites fears of 'containment zone' in SoMa",
+          "publisher": "Mission Local",
+          "date": "December 23, 2026",
+          "url": "https://missionlocal.org/2026/12/luries-reset-expansion-reignites-fears-of-containment-zone-in-soma/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "SF landlords paint city eviction law as overreach, cite \"irreparable harm\"",
+          "publisher": "The Real Deal, via Yahoo News",
+          "date": "December 22, 2026",
+          "url": "https://www.yahoo.com/news/politics/articles/sf-landlords-paint-city-eviction-181500933.html",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "Fremont Housing Navigation Center presents six year update",
+          "publisher": "Tri-City Voice",
+          "date": "December 22, 2026",
+          "url": "https://tricityvoice.com/fremont-housing-navigation-center-presents-six-year-update/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "Newsom's homelessness task force hasn't cleared an encampment since 2025",
+          "publisher": "CalMatters",
+          "date": "December 18, 2026; updated December 19",
+          "url": "https://calmatters.org/housing/homelessness/2026/12/newsom-safe-taskforce-stall/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "Staff report, agenda item 10.1: Antioch Water Park warming center",
+          "publisher": "City of Antioch",
+          "date": "December 15, 2026",
+          "url": "https://www.antiochca.gov/AgendaCenter/ViewFile/Item/726?fileID=6795",
+          "sourceClass": "OFFICIAL EVIDENCE",
+          "note": "Staff recommendation, not a record of the vote"
+        },
+        {
+          "title": "Antioch Council approves $187K for warming center, to discuss spending $110K more Tuesday night",
+          "publisher": "Antioch Herald",
+          "date": "December 14, 2026",
+          "url": "https://antiochherald.com/2026/12/antioch-council-approves-187k-for-warming-center-to-discuss-spending-110k-more-tuesday-night/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "4 things to know this week: Memorial to remember the homeless",
+          "publisher": "Richmondside",
+          "date": "December 18, 2026",
+          "url": "https://richmondside.org/2026/12/18/4-things-to-know-memorial-for-homeless-richmond-news-briefs/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "'Annual Vigil' honors lives lost while unhoused in San Francisco",
+          "publisher": "KALW",
+          "date": "December 21, 2026",
+          "url": "https://www.kalw.org/bay-area-news/2026-12-21/annual-vigil-honors-lives-lost-while-unhoused-in-san-francisco",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "The High Cost of Navigating Transitional Housing in the Bay Area",
+          "publisher": "American Community Media",
+          "date": "December 24, 2026",
+          "url": "https://americancommunitymedia.org/housing/the-high-cost-of-navigating-transitional-housing-in-the-bay-area/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "Special work session on the Measure W framework",
+          "publisher": "Alameda County Board of Supervisors",
+          "date": "December 10, 2026",
+          "url": "https://alamedacounty.granicus.com/AgendaViewer.php?view_id=2&clip_id=10602",
+          "sourceClass": "OFFICIAL EVIDENCE",
+          "note": "Reviewed by Bay Evidence December 14"
+        },
+        {
+          "title": "Oakland City Landscaping Machine Runs Over Unhoused Man, Leaving Him With Serious Injuries",
+          "publisher": "KQED",
+          "date": "December 18, 2026",
+          "url": "https://www.kqed.org/news/12114903/oakland-city-landscaping-machine-runs-over-unhoused-man-leaving-him-with-serious-injuries",
+          "sourceClass": "JOURNALISM"
+        }
+      ],
+      "related": [
+        {
+          "label": "Alameda County's $64.6 million federal grant stake",
+          "href": "/reports/ca502-hud-coc-renewals-at-stake"
+        },
+        {
+          "label": "Get help now",
+          "href": "/help-now"
+        },
+        {
+          "label": "Newsroom",
+          "href": "/newsroom"
+        },
+        {
+          "label": "Corrections",
+          "href": "/corrections"
+        }
+      ],
+      "registryIds": [
+        "WEEKLY-SYNTHESIS-2026-W52"
       ]
     }
   ]

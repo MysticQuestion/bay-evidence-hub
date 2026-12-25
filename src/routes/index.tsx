@@ -51,7 +51,11 @@ function HomePage() {
     .sort((a, b) => (b.updatedAt ?? b.publishedAt).localeCompare(a.updatedAt ?? a.publishedAt))
     .slice(0, 6);
 
-  const featuredDecemberBriefs = [...ALL_ONLINE_REPORTS].reverse().slice(0, 4);
+  const newestReports = [...ALL_ONLINE_REPORTS].reverse();
+  const weeklyFeature = newestReports.find((report) => report.method === "authored");
+  const latestBriefs = newestReports
+    .filter((report) => report !== weeklyFeature)
+    .slice(0, weeklyFeature ? 3 : 4);
   const totalReports = ALL_ONLINE_REPORTS.length + 2;
 
   return (
@@ -167,8 +171,47 @@ function HomePage() {
             </Link>
           </div>
 
-          <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-            {featuredDecemberBriefs.map((brief) => {
+          {weeklyFeature ? (
+            <article className="mt-6 grid gap-8 border border-border border-t-4 border-t-[var(--brick)] bg-[var(--stone-paper-light)] p-6 md:p-8 lg:grid-cols-[1.5fr_1fr]">
+              <div>
+                <div className="font-mono text-[11px] uppercase tracking-wider text-brick">
+                  Featured weekly report · {weeklyFeature.displayDate}
+                </div>
+                <h3 className="mt-3 font-serif text-3xl leading-tight md:text-4xl">
+                  <a href={`/reports/${weeklyFeature.slug}`} className="hover:underline">
+                    {weeklyFeature.title}
+                  </a>
+                </h3>
+                <p className="mt-4 max-w-2xl leading-relaxed text-foreground/85">
+                  {weeklyFeature.summary}
+                </p>
+                <a
+                  href={`/reports/${weeklyFeature.slug}`}
+                  className="mt-6 inline-flex min-h-11 items-center border border-primary bg-primary px-5 text-sm font-semibold text-primary-foreground hover:opacity-90"
+                >
+                  Read this week&apos;s report →
+                </a>
+              </div>
+              {weeklyFeature.table ? (
+                <div className="border-t border-border pt-5 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+                  <h4 className="font-serif text-xl">{weeklyFeature.table.caption}</h4>
+                  <dl className="mt-3 divide-y divide-border text-sm">
+                    {weeklyFeature.table.rows.slice(0, 4).map(([date, event]) => (
+                      <div key={event} className="grid grid-cols-[4.5rem_1fr] gap-3 py-2.5">
+                        <dt className="font-semibold">{date}</dt>
+                        <dd className="text-muted-foreground">{event}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+              ) : null}
+            </article>
+          ) : null}
+
+          <div
+            className={`mt-6 grid gap-6 md:grid-cols-2 ${weeklyFeature ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}
+          >
+            {latestBriefs.map((brief) => {
               const isWeeklySynthesis = brief.series === "Weekly Evidence Brief";
               return (
                 <article
