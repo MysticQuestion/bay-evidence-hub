@@ -96,8 +96,8 @@ function AboutContactPage() {
             <div className="space-y-3 text-sm leading-relaxed text-foreground/85">
               <p>
                 Based in West Oakland, California, Bay Evidence is a primary-record, public-interest
-                reporting and research archive on housing insecurity, homelessness, displacement, and
-                public-system accountability across the San Francisco Bay Area, published under
+                reporting and research archive on housing insecurity, homelessness, displacement,
+                and public-system accountability across the San Francisco Bay Area, published under
                 Pure Street™.
               </p>
               <p>

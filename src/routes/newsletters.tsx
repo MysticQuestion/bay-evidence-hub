@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader, MethodCallout } from "@/components/editorial";
 import { NEWSLETTER_DIGEST_ISSUES } from "@/lib/publications-hub";
 import { MONTHLY_EVIDENCE_LETTERS } from "@/lib/monthly-letters";
+import { MONTHLY_NEWSLETTERS, newsletterDownloadName } from "@/lib/monthly-newsletters";
 import { NewsletterSignupCard } from "@/components/newsletter-signup";
 
 export const Route = createFileRoute("/newsletters")({
@@ -46,6 +47,64 @@ function NewslettersPage() {
 
       <div className="mx-auto max-w-6xl space-y-14 px-6 py-10 md:py-14">
         <NewsletterSignupCard sourcePath="/newsletters" />
+
+        {MONTHLY_NEWSLETTERS.length > 0 ? (
+          <section aria-labelledby="monthly-newsletter-heading">
+            <div className="border-b-2 border-[var(--stone-ink)] pb-3">
+              <div className="small-caps text-xs text-brick">
+                Free PDF · Made to print and share
+              </div>
+              <h2 id="monthly-newsletter-heading" className="mt-2 font-serif text-3xl md:text-4xl">
+                Monthly Newsletter
+              </h2>
+              <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+                News briefs, short memos, upcoming dates and deadlines, and a three-county help
+                directory at the back.
+              </p>
+            </div>
+
+            <div className="divide-y divide-border border-b border-border">
+              {MONTHLY_NEWSLETTERS.map((issue) => (
+                <article
+                  key={issue.period}
+                  className="grid gap-6 py-8 md:grid-cols-[10rem_1fr_13rem] md:items-start"
+                >
+                  <img
+                    src={issue.coverUrl}
+                    alt={`Cover of the ${issue.periodLabel} newsletter`}
+                    width={160}
+                    height={207}
+                    loading="lazy"
+                    className="w-32 border border-border md:w-40"
+                  />
+                  <div>
+                    <div className="font-mono text-xs text-muted-foreground">
+                      {issue.periodLabel} · Issue {issue.issueNumber} · News through{" "}
+                      {issue.reviewedThrough}
+                    </div>
+                    <h3 className="mt-2 font-serif text-3xl leading-tight">{issue.headline}</h3>
+                    <p className="mt-3 max-w-3xl text-sm leading-relaxed text-foreground/85">
+                      {issue.summary}
+                    </p>
+                  </div>
+                  <div className="flex flex-col gap-2">
+                    <a
+                      href={issue.pdfUrl}
+                      download={newsletterDownloadName(issue)}
+                      type="application/pdf"
+                      className="border border-primary bg-primary px-4 py-2.5 text-center text-sm font-semibold text-primary-foreground hover:opacity-90"
+                    >
+                      Download PDF
+                    </a>
+                    <span className="text-center font-mono text-xs text-muted-foreground">
+                      {issue.pages} pages · {issue.sizeKb} KB
+                    </span>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        ) : null}
 
         {MONTHLY_EVIDENCE_LETTERS.length > 0 ? (
           <section aria-labelledby="automated-letters-heading">

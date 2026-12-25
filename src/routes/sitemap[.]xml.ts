@@ -6,6 +6,7 @@ import { PROGRAMS } from "@/lib/data/program-profiles";
 import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
 import { ALL_ONLINE_REPORTS } from "@/lib/reports/weekly-syntheses";
 import { MONTHLY_EVIDENCE_LETTERS } from "@/lib/monthly-letters";
+import { MONTHLY_NEWSLETTERS } from "@/lib/monthly-newsletters";
 
 const BASE_URL = "https://bayevidence.com";
 const CORE_COUNTIES = new Set(["alameda", "san-francisco", "contra-costa"]);
@@ -183,6 +184,12 @@ export const Route = createFileRoute("/sitemap.xml")({
             changefreq: "monthly" as const,
             priority: "0.8",
             lastmod: letter.updatedDate,
+          })),
+          ...MONTHLY_NEWSLETTERS.map((issue) => ({
+            path: issue.pdfUrl,
+            changefreq: "yearly" as const,
+            priority: "0.6",
+            lastmod: issue.publishedDate,
           })),
         ];
 
