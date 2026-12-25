@@ -40,3 +40,7 @@ dependency, so a normal site build is not affected. If Playwright is installed e
 - Leave out a listing whose address or number conflicts between official pages.
 - Legal aid lines often close over holidays. Check the hours for the month ahead.
 - Keep the editor's personal name out of the text and the PDF metadata.
+
+## Header and footer photographs
+
+The cover, header and footer are photographs, cropped in `scripts/newsletter/photos/` (8.5in wide; 2.3in, .7in and .6in tall). Rights and credit are in `docs/IMAGE_ASSET_LEDGER.md`. Keep the photo credit on the cover page. To change a photograph, use one with recorded permission and replace the crop at the same size.

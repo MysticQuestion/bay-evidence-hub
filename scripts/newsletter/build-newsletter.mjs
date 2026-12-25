@@ -153,51 +153,20 @@ const formatDate = (iso, options) =>
     new Date(`${iso}T12:00:00Z`),
   );
 
-/** Bridge, skyline and rooftops, drawn as line art for the repeating header band. */
-function bandSvg() {
-  const line = `class="l"`;
-  const cable = (x1, x2, top, deck) =>
-    `<path ${line} d="M${x1} ${top}Q${(x1 + x2) / 2} ${deck + 6} ${x2} ${top}"/>`;
-  const hangers = (x1, x2) =>
-    Array.from({ length: 11 }, (_, i) => {
-      const t = (i + 1) / 12;
-      const x = x1 + (x2 - x1) * t;
-      const y = 14 + 4 * t * (1 - t) * 19;
-      return `<path class="l thin" d="M${x.toFixed(1)} ${y.toFixed(1)}V46"/>`;
-    }).join("");
-  const tower = (x) =>
-    `<path class="l thick" d="M${x - 3} 54V12M${x + 3} 54V12M${x - 3} 20h6M${x - 3} 30h6"/>`;
-  const buildings = [
-    [560, 30, 16],
-    [580, 22, 12],
-    [596, 34, 14],
-    [614, 16, 14],
-    [632, 26, 18],
-    [654, 32, 12],
-    [690, 20, 16],
-    [710, 30, 18],
-  ]
-    .map(([x, y, w]) => `<path ${line} d="M${x} 54V${y}h${w}V54"/>`)
-    .join("");
-  const homes = [740, 766, 792]
-    .map((x) => `<path ${line} d="M${x} 54V42l9-8 9 8V54M${x + 6} 54v-7h6v7"/>`)
-    .join("");
-  return (
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="134 0 682 62" width="682" height="62">` +
-    `<style>.l{fill:none;stroke:#a9cbbd;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}.thin{stroke-opacity:.55}.thick{stroke-width:2}</style>` +
-    `<rect width="816" height="62" fill="${GREEN}"/>` +
-    `<path ${line} d="M0 54H816M250 46H550"/>` +
-    cable(330, 470, 14, 46) +
-    hangers(330, 470) +
-    `<path ${line} d="M250 46L330 14M550 46L470 14"/>` +
-    tower(330) +
-    tower(470) +
-    `<path ${line} d="M672 54L678 8L684 54"/>` +
-    buildings +
-    homes +
-    `</svg>`
-  );
-}
+const photo = (name) => {
+  const data = fs.readFileSync(path.join(HERE, "photos", `${name}.jpg`)).toString("base64");
+  return `url(data:image/jpeg;base64,${data})`;
+};
+
+/**
+ * One photograph runs the full page width behind several margin boxes. Each box shows its own slice:
+ * `x` is the distance from the page's left edge to the box. Corner boxes overlap the middle one by
+ * .02in so no seam shows.
+ */
+const slice = (name, x, shade = "") =>
+  `background:${shade}${photo(name)} -${x}in 0/8.5in auto no-repeat`;
+
+const FOOTER_SHADE = "linear-gradient(transparent 20%,rgba(12,8,12,.72) 60%) 0 0/100% 100%,";
 
 const css = `
 ${font("merriweather-latin-400-normal.woff2", "Merriweather", 400)}
@@ -208,13 +177,21 @@ ${font("montserrat-latin-600-normal.woff2", "Montserrat", 600)}
 ${font("montserrat-latin-700-normal.woff2", "Montserrat", 700)}
 ${font("playfair-display-latin-700-normal.woff2", "Playfair Display", 700)}
 @page{
-  size:8.5in 11in;margin:.92in .7in .8in;
-  @top-left-corner{content:"";background:${GREEN};margin-bottom:.27in}
-  @top-right-corner{content:"";background:${GREEN};margin-bottom:.27in}
-  @top-center{content:"";width:100%;margin-bottom:.27in;background:${GREEN} url("data:image/svg+xml,${encodeURIComponent(bandSvg())}") center/100% .65in no-repeat}
-  @bottom-left{content:"Bay Evidence · A Citizens Transparency Institute publication\\A Research and production by Saga Solutions Research";white-space:pre;width:75%;text-align:left;vertical-align:top;border-top:.75pt solid #9aa39f;padding-top:6pt;margin-top:.2in;font:400 6.6pt/1.45 Montserrat;color:#4a524e}
-  @bottom-right{content:"${esc(issue.periodLabel)}\\A Page " counter(page) " of " counter(pages);white-space:pre;width:25%;text-align:right;vertical-align:top;border-top:.75pt solid #9aa39f;padding-top:6pt;margin-top:.2in;font:600 6.6pt/1.45 Montserrat;color:#4a524e}
+  size:8.5in 11in;margin:.87in .7in .77in;
+  @top-left-corner{content:"";margin-right:-.02in;margin-bottom:.17in;${slice("header", 0)}}
+  @top-center{content:"";width:100%;margin-bottom:.17in;${slice("header", 0.7)}}
+  @top-right-corner{content:"";margin-left:-.02in;margin-bottom:.17in;${slice("header", 7.78)}}
+  @bottom-left-corner{content:"";margin-right:-.02in;margin-top:.17in;${slice("footer", 0, FOOTER_SHADE)}}
+  @bottom-center{content:"Bay Evidence · A Citizens Transparency Institute publication · Research and production by Saga Solutions Research\\A ${esc(issue.periodLabel)} · Page " counter(page) " of " counter(pages);white-space:pre;width:100%;text-align:center;vertical-align:bottom;margin-top:.17in;padding-bottom:7pt;font:600 6.6pt/1.5 Montserrat;color:#fff;${slice("footer", 0.7, FOOTER_SHADE)}}
+  @bottom-right-corner{content:"";margin-left:-.02in;margin-top:.17in;${slice("footer", 7.78, FOOTER_SHADE)}}
 }
+@page cover{
+  margin:0 0 .77in;
+  @top-left-corner{content:none}@top-center{content:none}@top-right-corner{content:none}
+  @bottom-left-corner{content:none}@bottom-right-corner{content:none}
+  @bottom-center{${slice("footer", 0, FOOTER_SHADE)}}
+}
+.cover{page:cover;padding:0 .7in}
 *{box-sizing:border-box}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{margin:0;font:400 8.9pt/1.55 Merriweather,Georgia,serif;color:#161a18}
@@ -226,15 +203,16 @@ p{orphans:3;widows:3}
 .sans,.label,.status,.kind{font-family:Montserrat,Arial,sans-serif}
 .label{font-weight:700;font-size:6.9pt;letter-spacing:.13em;text-transform:uppercase;color:${GREEN}}
 .cite{white-space:nowrap;font:600 5.8pt/1 Montserrat;color:${GREEN};margin-left:1.5pt;vertical-align:super}
-.title{display:grid;grid-template-columns:1fr auto;column-gap:18pt;align-items:end}
-.title h1{font:700 32pt/1.04 Montserrat;letter-spacing:.055em;text-transform:uppercase;color:${GREEN};margin-top:7pt}
-.title .when{text-align:right;font:700 13pt/1.25 Montserrat;color:#161a18}
-.title .when small{display:block;font:400 7.2pt/1.6 Montserrat;color:#4a524e}
-.deck{margin-top:11pt;padding:10pt 0 11pt;border-top:1.6pt solid #161a18;border-bottom:.75pt solid #9aa39f}
+.title{height:2.3in;margin:0 -.7in;padding:0 .7in 14pt;display:flex;justify-content:space-between;align-items:flex-end;color:#fff;background:linear-gradient(transparent 55%,rgba(20,8,16,.62) 82%),${photo("cover")} 0 0/8.5in auto no-repeat}
+.title .label{color:#fff}
+.title h1{font:700 27pt/1.1 Montserrat;letter-spacing:.035em;text-transform:uppercase;margin-top:3pt;white-space:nowrap}
+.title .when{text-align:right;font:700 12pt/1.25 Montserrat}
+.title .when small{display:block;font:400 7.2pt/1.6 Montserrat}
+.deck{margin-top:11pt;padding:10pt 0 11pt;border-bottom:.75pt solid #9aa39f}
 .deck h2{text-wrap:balance;font:700 19pt/1.2 "Playfair Display",Georgia,serif}
 .deck p{font-style:italic;font-size:9.4pt;margin-top:5pt;color:#333b37}
 .credit{display:flex;justify-content:space-between;font:600 6.7pt/1.4 Montserrat;letter-spacing:.05em;text-transform:uppercase;color:#4a524e;padding-top:6pt}
-.front{display:grid;grid-template-columns:1.18fr .82fr;gap:22pt;margin-top:15pt}
+.front{display:grid;grid-template-columns:1.18fr .82fr;gap:22pt;margin-top:10pt}
 .front .lead p{font-size:10.1pt;line-height:1.62;margin-bottom:8pt}
 .front .contents{margin-top:12pt}
 .contents ol{list-style:none;border-top:.75pt solid #9aa39f;margin-top:5pt}
@@ -245,7 +223,7 @@ p{orphans:3;widows:3}
 .numbers>.label+div{border-top:0!important;padding-top:5pt!important}
 .numbers strong{display:block;font:700 20pt/1.1 "Playfair Display",Georgia,serif;font-variant-numeric:lining-nums;color:${GREEN}}
 .numbers span{font:400 7.9pt/1.45 Montserrat}
-.urgent{margin-top:14pt;background:${GREEN};color:#fff;padding:9pt 13pt;display:grid;grid-template-columns:repeat(4,1fr);gap:12pt;break-inside:avoid}
+.urgent{margin-top:11pt;background:${GREEN};color:#fff;padding:9pt 13pt;display:grid;grid-template-columns:repeat(4,1fr);gap:12pt;break-inside:avoid}
 .urgent strong{display:block;font:700 13.5pt/1.25 Montserrat;white-space:nowrap}
 .urgent span{font:400 7pt/1.4 Montserrat}
 section.part{break-before:page}
@@ -299,7 +277,7 @@ tr{break-inside:avoid}
 .sources li>b{position:absolute;left:0;font:700 7pt/1.5 Montserrat;color:${GREEN}}
 .sources .class{font:600 5.8pt/1.4 Montserrat;letter-spacing:.08em;text-transform:uppercase;color:#4a524e}
 .sources a{color:${GREEN};overflow-wrap:anywhere;text-decoration:underline;text-decoration-thickness:.4pt}
-.about{margin-top:8pt;font:400 7.2pt/1.5 Montserrat;color:#4a524e}
+.about{margin-top:7pt;font:400 6.9pt/1.45 Montserrat;color:#4a524e}
 `;
 
 const telLink = (contact) => {
@@ -319,8 +297,9 @@ const partHeader = (label, title, text = "") =>
 
 const front = `
 <main>
+<div class="cover">
 <div class="title">
-  <div><div class="label">Bay Evidence · Newsletter</div><h1>Monthly<br>Newsletter</h1></div>
+  <div><div class="label">Bay Evidence · Newsletter</div><h1>Monthly Newsletter</h1></div>
   <div class="when">${esc(issue.periodLabel)}<small>Issue ${issue.issueNumber} · Version ${esc(issue.version)}</small><small>News through ${esc(issue.reviewedThrough)}</small></div>
 </div>
 <div class="deck"><h2>${esc(issue.headline)}</h2><p>${esc(issue.summary)}</p></div>
@@ -342,7 +321,8 @@ const front = `
     .join("")}</aside>
 </div>
 ${urgent}
-<p class="about">Prepared with AI assistance from the sources listed inside. Print and share it freely, unaltered. Corrections and event listings: editor@bayevidence.com. Past issues: bayevidence.com/newsletters.</p>`;
+<p class="about">Prepared with AI assistance from the sources listed inside. Print and share it freely, unaltered. Corrections and event listings: editor@bayevidence.com. Past issues: bayevidence.com/newsletters. Photographs: Stu Berman / @stuinsf, used with permission.</p>
+</div>`;
 
 const briefs = `<section class="part">${partHeader("News briefs", "What happened", "The label above each item shows how far it has gone. A proposal is not a decision, and an approval is not money spent.")}
 ${issue.briefs
