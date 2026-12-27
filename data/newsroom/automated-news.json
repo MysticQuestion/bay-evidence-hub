@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T13:47:06.773Z",
-  "generatedDatePacific": "2026-12-25",
+  "generatedAt": "2026-12-26T13:47:04.931Z",
+  "generatedDatePacific": "2026-12-26",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalItems": 34,
-  "addedLastRun": 1,
+  "totalItems": 36,
+  "addedLastRun": 0,
   "feedDiagnostics": [
     {
       "source": "Oaklandside",
@@ -46,13 +46,13 @@
     },
     {
       "source": "Contra Costa County Homelessness & Shelters Alert",
-      "status": "ok",
-      "items": 75
+      "status": "error",
+      "error": "HTTP 429"
     },
     {
       "source": "Contra Costa Interim Housing & Street Outreach Alert",
       "status": "ok",
-      "items": 17
+      "items": 15
     },
     {
       "source": "Alameda County & Oakland Homelessness & Shelters Alert",
@@ -67,12 +67,12 @@
     {
       "source": "San Francisco Homelessness, Houselessness & Shelters Alert",
       "status": "ok",
-      "items": 58
+      "items": 56
     },
     {
       "source": "San Francisco Supportive Housing & Shelter Policy Alert",
-      "status": "ok",
-      "items": 23
+      "status": "error",
+      "error": "HTTP 429"
     },
     {
       "source": "Bay Area Regional Homelessness & Houselessness Alert",
@@ -81,6 +81,42 @@
     }
   ],
   "items": [
+    {
+      "id": "NA-AUTO-2026-12-25-BAY-THIS-BAY-AREA-FAMILY-WAS-ALMOST-HOME-78A18B",
+      "publishedAt": "2026-12-25",
+      "title": "This Bay Area family was almost homeless. Here’s how Season of Sharing Fund helped keep it housed",
+      "publisher": "San Francisco Chronicle",
+      "geography": "Bay Area regional",
+      "county": "Regional",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVzB6aW1QQUFMdEdEajRDWExEMDJTZjZNNkNKMHZaeFlONTA2ZFFlNEhkbTgtUG92V19nTkNFczBCMzI2aUtzX3pYRGhSbzJteWJaVFdQT2s2bENJdUt0VDJTTmlBWlkxNW9PSS1NVmpKdEN6MkZSRE50Wmdtcllfd3JmMVhndzZsdTkwX0lmaDR2c2ZwbXBVTkFOOTI?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Bay Area regional; matched keywords: homeless). Attributed reporting from San Francisco Chronicle; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-26"
+    },
+    {
+      "id": "NA-AUTO-2026-12-25-SF-SF-MEMORIAL-HONORS-100-UNHOUSED-DEAT-635970",
+      "publishedAt": "2026-12-25",
+      "title": "SF Memorial Honors 100+ Unhoused Deaths in Mission District",
+      "publisher": "Hoodline",
+      "geography": "Mission District · San Francisco",
+      "county": "San Francisco",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX1ZUUmpvdlYzdHJoVERCN3NENWtnU01YTElheTVHbU9UZTZMRURrY2k4bkFSRWhWeXllZWNydjNNbjF6R0J6UU5SU0xQbE9VMjIxSDhmRUhWMERLcXNNcDFETWl5c2VmN25SeDVjb3dYRWd4Ym5oTGh2T2lkdnptQmxlZGZkQVluenVBXzhlc2VhT3dwOHR6YkxkNHpSak1FbmxfZ1BLd25yQ0E4U1pJUU9OcFB4QQ?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Mission District · San Francisco; matched keywords: unhoused). Attributed reporting from Hoodline; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "unhoused"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-26"
+    },
     {
       "id": "NA-AUTO-2026-12-24-BAY-THE-HIGH-COST-OF-NAVIGATING-TRANSITI-F780BA",
       "publishedAt": "2026-12-24",

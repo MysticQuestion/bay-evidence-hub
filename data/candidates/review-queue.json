@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T13:47:06.773Z",
+  "generatedAt": "2026-12-27T13:47:03.764Z",
   "policy": "Verified 3-county newsroom alerts publish to data/newsroom/automated-news.json with explicit automated-intake provenance; scholarly and agency page fingerprints queue here for deep corpus review.",
-  "automatedNewsroomPublishedCount": 37,
-  "automatedAddedThisRun": 1,
+  "automatedNewsroomPublishedCount": 39,
+  "automatedAddedThisRun": 0,
   "totalCandidates": 17,
   "candidates": [
     {
@@ -13,7 +13,7 @@
       "url": "https://doi.org/10.15556/ijsim.01.04.001",
       "publishedRaw": "2015-01-15T09:37:04Z",
       "summary": "International Journal of Strategic Innovative Marketing",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -24,7 +24,7 @@
       "url": "https://doi.org/10.21276/ijchmr.2016.2.2.02",
       "publishedRaw": "2016-10-21T08:10:44Z",
       "summary": "International Journal Of Community Health And Medical Research",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://doi.org/10.1353/mni.2081.0012",
       "publishedRaw": "2019-03-10T13:00:28Z",
       "summary": "Monumenta Nipponica",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://doi.org/10.4337/9781800885240.affordable.social",
       "publishedRaw": "2026-02-27T10:08:37Z",
       "summary": "Elgar Encyclopedia of European Law",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -57,7 +57,7 @@
       "url": "https://doi.org/10.1504/ijcis.2028.10072561",
       "publishedRaw": "2025-07-23T16:03:56Z",
       "summary": "International Journal of Critical Infrastructures",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -68,7 +68,7 @@
       "url": "https://doi.org/10.47870/1519-7522/2021280139-43",
       "publishedRaw": "2021-04-05T14:00:32Z",
       "summary": "Revista Brasileira de Hipertensão",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -79,7 +79,7 @@
       "url": "https://doi.org/10.15556/ijsim.02.04.001",
       "publishedRaw": "2015-12-31T06:44:06Z",
       "summary": "International Journal of Strategic Innovative Marketing",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://doi.org/10.15556/ijsim.01.03.002",
       "publishedRaw": "2014-12-11T03:02:17Z",
       "summary": "International Journal of Strategic Innovative Marketing",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -101,7 +101,7 @@
       "url": "https://doi.org/10.15406/mojs.2018.06.00136",
       "publishedRaw": "2020-06-12T10:42:09Z",
       "summary": "MOJ Surgery",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -112,7 +112,7 @@
       "url": "https://doi.org/10.26512/revistacenario.v4i6.18312",
       "publishedRaw": "2019-08-20T15:52:28Z",
       "summary": "Revista Cenário",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -123,7 +123,7 @@
       "url": "https://doi.org/10.4337/9781800885240.affordable.social",
       "publishedRaw": "2026-02-27T10:08:37Z",
       "summary": "Elgar Encyclopedia of European Law",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -134,7 +134,7 @@
       "url": "https://doi.org/10.1504/ijcis.2028.10072561",
       "publishedRaw": "2025-07-23T16:03:56Z",
       "summary": "International Journal of Critical Infrastructures",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -145,7 +145,7 @@
       "url": "https://doi.org/10.1504/ijcis.2028.10075894",
       "publishedRaw": "2026-01-24T14:00:14Z",
       "summary": "International Journal of Critical Infrastructures",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -156,7 +156,7 @@
       "url": "https://doi.org/10.12987/9780300313628-008",
       "publishedRaw": "2026-12-21T07:33:55Z",
       "summary": "Surviving Genocide in the American West",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
@@ -167,29 +167,29 @@
       "url": "https://doi.org/10.36019/9781978840355-024",
       "publishedRaw": "2026-09-22T17:38:48Z",
       "summary": "Ecologies of Justice",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "pending_editorial_review"
     },
     {
-      "id": "watch-sf-hsh-reports-8c98e15a34be",
+      "id": "watch-sf-hsh-reports-729bf6e3bf6c",
       "channel": "official-page-watch",
       "sourceName": "San Francisco HSH Strategic Framework and Reports",
       "county": "San Francisco",
       "title": "San Francisco HSH Strategic Framework and Reports — San Francisco HSH Strategic Framework and Reports",
       "url": "https://hsh.sfgov.org/about/research-and-reports/",
-      "contentFingerprint": "8c98e15a34be504bf8cffe7138832a6d50b3732740cd53349f197a8c0513ca3d",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "contentFingerprint": "729bf6e3bf6c6d8c00a2cc1f2f95bd13ba6b439d43c5b8eb067480c51605517f",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "monitored"
     },
     {
-      "id": "watch-ucsf-bhhi-cf57259da13f",
+      "id": "watch-ucsf-bhhi-ce1349e46a8d",
       "channel": "official-page-watch",
       "sourceName": "UCSF Benioff Homelessness and Housing Initiative",
       "county": "Regional",
       "title": "UCSF Benioff Homelessness and Housing Initiative — Reports | Benioff Homelessness and Housing Initiative",
       "url": "https://homelessness.ucsf.edu/resources/reports",
-      "contentFingerprint": "cf57259da13f25055b175dc443a4f562e8f6d6803f83bb3d86e0349b1eb18f26",
-      "discoveredAt": "2026-12-25T13:47:06.773Z",
+      "contentFingerprint": "ce1349e46a8d57463c0f289b96c9510a046aae249d76394b4cea86814776a693",
+      "discoveredAt": "2026-12-27T13:47:03.764Z",
       "status": "monitored"
     }
   ]
