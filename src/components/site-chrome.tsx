@@ -39,6 +39,7 @@ const NAV = [
   { to: "/reports", label: "Reports" },
   { to: "/library", label: "Library" },
   { to: "/data", label: "Data" },
+  { to: "/resources", label: "Resources (EN/ES)" },
   { to: "/flyers", label: "Flyers" },
   { to: "/newsletters", label: "Newsletters" },
   { to: "/kits", label: "Kits" },
@@ -147,61 +148,67 @@ export function SiteFooter() {
   return (
     <footer className="prime-footer border-t border-border">
       <div className="mx-auto max-w-7xl px-6 py-12 text-sm">
-        {/* Public-service 2-1-1 Shelter Flyer bar placed at footer */}
+        {/* Global Bilingual Public Resource Center, Flyers (EN/ES) & 3-County Map bar at footer of every page */}
         <section
-          aria-labelledby="footer-oakland-211-heading"
+          aria-labelledby="footer-public-resources-heading"
           className="mb-12 flex flex-col justify-between gap-6 border border-border bg-card p-6 lg:flex-row lg:items-center"
         >
           <div className="flex min-w-0 flex-1 items-start gap-4">
-            <a
-              href="/downloads/bay-evidence-oakland-211-shelter-resources.pdf"
-              download="Bay_Evidence_Oakland_211_Shelter_Resources_Flyer.pdf"
+            <Link
+              to="/resources"
               className="hidden shrink-0 border border-border sm:block"
-              aria-label="Download Oakland 2-1-1 Shelter Resources Flyer PDF"
+              aria-label="Open Bilingual Public Resource Center and Three-County Map"
             >
               <img
                 src="/images/bay-evidence-oakland-211-shelter-resources.jpg"
-                alt="Oakland 2-1-1 Shelter Resources Flyer preview"
+                alt="Bay Evidence bilingual public-service flyers preview"
                 width={64}
                 height={82}
                 loading="lazy"
                 className="h-20 w-16 object-cover"
               />
-            </a>
+            </Link>
             <div>
               <div className="font-mono text-[10px] uppercase tracking-[.16em] text-brick">
-                Public-service flyer · Oakland &amp; Alameda County
+                Bilingual Public Resource Center (EN / ES) · Alameda · Contra Costa · San Francisco
               </div>
-              <h2 id="footer-oakland-211-heading" className="mt-1 font-serif text-2xl">
-                Need shelter or local assistance in Oakland? Call{" "}
+              <h2 id="footer-public-resources-heading" className="mt-1 font-serif text-2xl">
+                Public resources, bilingual flyers (English &amp; Español) &amp; interactive county map —{" "}
                 <a href="tel:211" className="underline">
                   2-1-1
                 </a>{" "}
-                (24/7, free &amp; confidential)
+                /{" "}
+                <a href="tel:311" className="underline">
+                  3-1-1
+                </a>
               </h2>
-              <p className="prime-footer-muted mt-1 max-w-2xl text-xs leading-relaxed">
-                Confirm hours and availability before traveling; call 911 for immediate danger.
-                Print our 1-page Oakland 2-1-1 flyer, 1-page Three-County Route Card, or 76-page
-                Survival Guide for outreach boards and clinics.
+              <p className="prime-footer-muted mt-1 max-w-3xl text-xs leading-relaxed">
+                Access all categorized Bay Evidence flyers and field manuals in English and Spanish,
+                official county social-service webpages (SSA, EHSD, SF HSA), and our interactive
+                three-county resource map with addresses, phone numbers, and main points of contact.
               </p>
             </div>
           </div>
-          <div className="flex shrink-0 flex-wrap gap-3">
-            <a
-              href="/downloads/bay-evidence-oakland-211-shelter-resources.pdf"
-              download="Bay_Evidence_Oakland_211_Shelter_Resources_Flyer.pdf"
-              type="application/pdf"
+          <div className="flex shrink-0 flex-wrap gap-2.5">
+            <Link
+              to="/resources"
               className="inline-flex items-center gap-2 border border-primary bg-primary px-4 py-2.5 text-xs font-semibold text-primary-foreground hover:opacity-90"
             >
               <FileDown size={15} aria-hidden="true" />
-              Download 2-1-1 Shelter Flyer (PDF)
-            </a>
-            <Link
-              to="/flyers"
-              className="inline-flex items-center border border-border px-4 py-2.5 text-xs font-semibold hover:border-primary"
-            >
-              All flyers &amp; 76-p. guide →
+              Resource Center &amp; Flyers (EN / ES) →
             </Link>
+            <a
+              href="/resources#county-map"
+              className="inline-flex items-center border border-border bg-background px-3.5 py-2.5 text-xs font-semibold hover:border-primary"
+            >
+              Interactive 3-County Map →
+            </a>
+            <a
+              href="/resources#county-social-services"
+              className="inline-flex items-center border border-border bg-background px-3.5 py-2.5 text-xs font-semibold hover:border-primary"
+            >
+              County Social Services →
+            </a>
           </div>
         </section>
 
@@ -247,16 +254,21 @@ export function SiteFooter() {
 
           <div>
             <div className="font-mono text-[10px] uppercase tracking-[.16em]">
-              Grants, governance &amp; kits
+              Public resources, grants &amp; kits
             </div>
             <nav
               className="prime-footer-muted mt-4 grid gap-2"
               aria-label="Governance and distribution links"
             >
-              <Link to="/funding-readiness">Grant readiness &amp; policies</Link>
-              <Link to="/newsroom">Newsroom desk</Link>
+              <Link to="/resources" className="font-semibold text-brick">
+                Public resources, flyers (EN/ES) &amp; map
+              </Link>
+              <a href="/resources#county-social-services">County social-service portals</a>
+              <a href="/resources#county-map">Interactive 3-county resource map</a>
               <Link to="/flyers">Flyers &amp; survival guide</Link>
               <Link to="/help-now">Help Tonight (low-data)</Link>
+              <Link to="/funding-readiness">Grant readiness &amp; policies</Link>
+              <Link to="/newsroom">Newsroom desk</Link>
               <Link to="/newsletters">Newsletters &amp; digests</Link>
               <Link to="/kits">Outreach, civic &amp; funder kits</Link>
               <Link to="/students">Student &amp; civic research hub</Link>

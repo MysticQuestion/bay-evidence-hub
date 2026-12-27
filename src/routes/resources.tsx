@@ -1,208 +1,935 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { useEffect, useMemo, useState } from "react";
+import {
+  FileDown,
+  ExternalLink,
+  Phone,
+  Search,
+  Languages,
+  MapPin,
+  Building2,
+  BookOpen,
+} from "lucide-react";
 import { PageHeader } from "@/components/editorial";
+import { CountyResourcesMap } from "@/components/county-resources-map";
+import {
+  BILINGUAL_CATEGORY_META,
+  BILINGUAL_FLYER_CATALOG,
+  COUNTY_SOCIAL_SERVICE_PORTALS,
+  getUiCopy,
+  type BilingualFlyerRecord,
+  type BilingualResourceCategory,
+} from "@/lib/bilingual-resource-hub";
+import type { MapCounty, MapLanguage } from "@/lib/three-county-map-data";
 
 export const Route = createFileRoute("/resources")({
-  head: () => ({ meta: [{ title: "Resources · Bay Evidence" }] }),
+  head: () => ({
+    meta: [
+      {
+        title:
+          "Public Resources, Bilingual Flyers (EN / ES) & Three-County Map · Bay Evidence",
+      },
+      {
+        name: "description",
+        content:
+          "Categorized English and Spanish Bay Evidence resource flyers and manuals, official Alameda, Contra Costa, and San Francisco county social-service webpages, and an interactive three-county resource map with addresses, phone numbers, and main points of contact.",
+      },
+    ],
+  }),
   component: ResourcesPage,
 });
 
-type InternalLink = { label: string; to: string };
-type ExternalLink = { label: string; href: string; note?: string };
+type InternalLink = {
+  label: { en: string; es: string };
+  to: string;
+};
 
-const RESOURCE_GROUPS: {
-  title: string;
-  description: string;
-  links: InternalLink[];
+const EVIDENCE_GATEWAY_GROUPS: readonly {
+  id: string;
+  title: { en: string; es: string };
+  description: { en: string; es: string };
+  links: readonly InternalLink[];
 }[] = [
   {
-    title: "Services and access systems",
-    description:
-      "Service directories should remain distinct from analytical evidence. Bay Evidence can document eligibility, access points, hours, restrictions, language access, disability access, and system navigation without confusing a service listing with program evaluation.",
+    id: "direct-navigation",
+    title: {
+      en: "Direct crisis triage & county access rooms",
+      es: "Rutas directas de emergencia y salas por condado",
+    },
+    description: {
+      en: "Interactive regional triage tools, low-bandwidth tonight-shelter checklists, county data rooms, and public-program trackers.",
+      es: "Directorios interactivos de ayuda inmediata, versión ligera de bajo consumo de datos, salas de datos por condado y programas públicos.",
+    },
     links: [
-      { label: "Programs", to: "/programs" },
-      { label: "County data rooms", to: "/counties" },
-      { label: "Get help directory", to: "/get-help" },
+      { label: { en: "Interactive Get Help directory", es: "Directorio interactivo Get Help" }, to: "/get-help" },
+      { label: { en: "Help Tonight (low-data mode)", es: "Ayuda Esta Noche (modo ligero)" }, to: "/help-now" },
+      { label: { en: "Print Flyers & Guides index", es: "Índice de folletos imprimibles" }, to: "/flyers" },
+      { label: { en: "County data rooms", es: "Salas de datos por condado" }, to: "/counties" },
+      { label: { en: "Programs tracker", es: "Registro de programas" }, to: "/programs" },
+      { label: { en: "Outreach & civic kits", es: "Paquetes comunitarios y cívicos" }, to: "/kits" },
     ],
   },
   {
-    title: "Government and institutional contacts",
-    description:
-      "Public agencies, research institutions, oversight bodies, newsrooms, and other publishers represented in the evidence record.",
+    id: "public-records",
+    title: {
+      en: "Public records, spending & personal-data workbenches",
+      es: "Registros públicos, presupuesto y auditoría de datos personales",
+    },
+    description: {
+      en: "Primary-document rooms, fiscal accountability ledgers, browser-local CPRA/FOIA builders, and consumer-file audit guides.",
+      es: "Archivos primarios, rastreo presupuestal, generador local de solicitudes CPRA/FOIA y guía para auditar sus archivos de crédito e inquilino.",
+    },
     links: [
-      { label: "Organizations", to: "/organizations" },
-      { label: "Publishers and institutions", to: "/publishers" },
-      { label: "Institutional responsibility", to: "/people" },
+      { label: { en: "Document Room", es: "Sala de Documentos" }, to: "/documents" },
+      { label: { en: "Follow the Money ledger", es: "Rastreo del Presupuesto" }, to: "/follow-the-money" },
+      { label: { en: "CPRA & FOIA Request Workbench", es: "Generador CPRA y FOIA" }, to: "/citizens-transparency" },
+      { label: { en: "Personal Data Audit Guide", es: "Auditoría de Archivos Personales" }, to: "/citizens-transparency/your-data" },
+      { label: { en: "Unknowns Registry", es: "Registro de Incógnitas Públicas" }, to: "/unknowns" },
     ],
   },
   {
-    title: "Public-records and document research",
-    description:
-      "Primary-document infrastructure, public-record targets, fiscal accountability chains, corrections, and unknowns that can be converted into records requests and investigative plans.",
+    id: "research-canon",
+    title: {
+      en: "Investigative reporting, corpus & methodology",
+      es: "Investigación periodística, corpus y metodología",
+    },
+    description: {
+      en: "Chronological reporting canon, claims-versus-evidence verification tables, institutional directories, and downloadable source datasets.",
+      es: "Archivo cronológico de investigaciones, verificación de afirmaciones frente a evidencia, directorio institucional y descargas de datos.",
+    },
     links: [
-      { label: "Document Room", to: "/documents" },
-      { label: "Follow the Money", to: "/follow-the-money" },
-      { label: "Unknowns Registry", to: "/unknowns" },
-    ],
-  },
-  {
-    title: "Journalist resources",
-    description:
-      "Chronological reporting canon, primary source records, claims-versus-evidence requirements, and source-level provenance for reporting and fact checking.",
-    links: [
-      { label: "Journalism canon", to: "/journalism" },
-      { label: "Claims vs Evidence", to: "/claims-evidence" },
-      { label: "Timeline", to: "/timeline" },
-    ],
-  },
-  {
-    title: "Research guides",
-    description:
-      "Critical literature review, specialized collections, methodology center, indicator definitions, data quality, and downloadable corpus records.",
-    links: [
-      { label: "Research Corpus", to: "/corpus" },
-      { label: "Critical source landscape", to: "/source-landscape" },
-      { label: "Collections", to: "/collections" },
-      { label: "Methodology", to: "/methodology" },
-      { label: "Data Downloads", to: "/data/downloads" },
+      { label: { en: "Newsroom desk", es: "Mesa de Redacción" }, to: "/newsroom" },
+      { label: { en: "Claims vs. Evidence", es: "Afirmaciones vs. Evidencia" }, to: "/claims-evidence" },
+      { label: { en: "Research Corpus", es: "Corpus de Investigación" }, to: "/corpus" },
+      { label: { en: "Organizations", es: "Organizaciones" }, to: "/organizations" },
+      { label: { en: "Journalist Directory", es: "Directorio de Periodistas" }, to: "/people" },
+      { label: { en: "Methodology", es: "Metodología" }, to: "/methodology" },
+      { label: { en: "Data Downloads", es: "Descargas de Datos" }, to: "/data/downloads" },
     ],
   },
 ];
 
-const EXTERNAL_GROUPS: {
-  title: string;
-  description: string;
-  links: ExternalLink[];
-}[] = [
-  {
-    title: "Regional information and referral",
-    description:
-      "Two-one-one lines and coordinated entry systems that route residents to housing, food, health, and utility assistance across the Bay Area. Dial 211 from any Bay Area phone.",
-    links: [
-      { label: "211 Bay Area", href: "https://www.211bayarea.org", note: "Regional 211 covering most Bay Area counties" },
-      { label: "Eden I&R · 211 Alameda County", href: "https://www.edenir.org", note: "Alameda County's 211 provider" },
-      { label: "211 Santa Clara County", href: "https://www.211scc.org", note: "United Way of the Bay Area / 211 SCC" },
-      { label: "SF Human Services 311/211", href: "https://www.sf.gov/departments/human-services-agency" },
-    ],
-  },
-  {
-    title: "Bay Area providers and coordinated entry",
-    description:
-      "Nonprofit and public providers of shelter, interim housing, outreach, and rapid rehousing across the region. Availability changes — call or check the site before traveling.",
-    links: [
-      { label: "Bay Area Community Services (BACS)", href: "https://www.bayareacs.org", note: "Alameda / Contra Costa / Solano" },
-      { label: "EveryOne Home", href: "https://www.everyonehome.org", note: "Alameda County continuum of care" },
-      { label: "Abode Services", href: "https://www.abodeservices.org", note: "Alameda and Santa Clara counties" },
-      { label: "HomeFirst Services", href: "https://homefirstscc.org", note: "Santa Clara County" },
-      { label: "Destination: Home", href: "https://destinationhomesv.org", note: "Santa Clara County systems" },
-      { label: "LifeMoves", href: "https://lifemoves.org", note: "San Mateo and Santa Clara counties" },
-      { label: "All Home", href: "https://allhomeca.org", note: "Regional policy and systems change" },
-      { label: "Larkin Street Youth Services", href: "https://larkinstreetyouth.org", note: "SF youth" },
-      { label: "Compass Family Services", href: "https://www.compass-sf.org", note: "SF families" },
-    ],
-  },
-  {
-    title: "State and national research and policy",
-    description:
-      "State agencies and national organizations that publish authoritative research, data, and policy analysis on housing insecurity and homelessness.",
-    links: [
-      { label: "California HCD", href: "https://www.hcd.ca.gov", note: "State housing agency" },
-      { label: "California Interagency Council on Homelessness", href: "https://calich.ca.gov/", note: "State coordinating body" },
-      { label: "HUD Exchange · HDX", href: "https://www.hudexchange.info", note: "Federal CoC data and guidance" },
-      { label: "US Interagency Council on Homelessness (USICH)", href: "https://www.usich.gov", note: "Federal strategy" },
-      { label: "National Alliance to End Homelessness", href: "https://endhomelessness.org", note: "Evidence-based policy" },
-      { label: "National Coalition for the Homeless", href: "https://nationalhomeless.org", note: "Advocacy and civil rights" },
-      { label: "National Low Income Housing Coalition", href: "https://nlihc.org", note: "Out of Reach / The Gap" },
-      { label: "National Health Care for the Homeless Council", href: "https://nhchc.org", note: "Health and homelessness" },
-    ],
-  },
-  {
-    title: "Crisis and safety lines",
-    description:
-      "Twenty-four hour lines for immediate danger, mental health crisis, and domestic violence safety planning.",
-    links: [
-      { label: "911 · Emergency", href: "tel:911", note: "Life-threatening emergencies" },
-      { label: "988 Suicide & Crisis Lifeline", href: "https://988lifeline.org", note: "Call or text 988" },
-      { label: "National Domestic Violence Hotline", href: "https://www.thehotline.org", note: "1-800-799-7233 · Text START to 88788" },
-      { label: "The Trevor Project (LGBTQ youth)", href: "https://www.thetrevorproject.org", note: "Call, text, or chat 24/7" },
-      { label: "Veterans Crisis Line", href: "https://www.veteranscrisisline.net", note: "Dial 988 then press 1" },
-    ],
-  },
+const CATEGORY_KEYS: readonly BilingualResourceCategory[] = [
+  "triage-211",
+  "legal-rights",
+  "housing-tenants",
+  "benefits-identity",
+  "institutional",
 ];
+
+function toTelHref(phone: string): string {
+  const digits = phone.replace(/\D/g, "");
+  if (digits.length <= 4) return `tel:${digits}`;
+  if (digits.length === 10) return `tel:+1${digits}`;
+  if (digits.length === 11 && digits.startsWith("1")) return `tel:+${digits}`;
+  return `tel:${digits}`;
+}
+
+function matchesCounty(
+  record: BilingualFlyerRecord,
+  countyFilter: "all" | MapCounty,
+): boolean {
+  if (countyFilter === "all") return true;
+  if (
+    record.counties.includes("All 3 Counties") ||
+    record.counties.includes("Nine-County Bay Area")
+  ) {
+    return true;
+  }
+  return record.counties.includes(countyFilter);
+}
 
 function ResourcesPage() {
+  const [lang, setLang] = useState<MapLanguage>("en");
+  const [countyFilter, setCountyFilter] = useState<"all" | MapCounty>("all");
+  const [categoryFilter, setCategoryFilter] = useState<"all" | BilingualResourceCategory>("all");
+  const [portalCountyFilter, setPortalCountyFilter] = useState<
+    "all" | MapCounty | "Statewide Portals"
+  >("all");
+  const [searchQuery, setSearchQuery] = useState("");
+  const [highlightedFlyerId, setHighlightedFlyerId] = useState<string | null>(null);
+
+  useEffect(() => {
+    const saved = window.localStorage.getItem("bay-evidence-resource-lang");
+    const params = new URLSearchParams(window.location.search);
+    const queryLang = params.get("lang");
+    if (queryLang === "es" || queryLang === "en") {
+      setLang(queryLang);
+    } else if (saved === "es" || saved === "en") {
+      setLang(saved);
+    }
+  }, []);
+
+  const switchLanguage = (next: MapLanguage) => {
+    setLang(next);
+    window.localStorage.setItem("bay-evidence-resource-lang", next);
+  };
+
+  const ui = getUiCopy(lang);
+
+  const filteredFlyers = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    return BILINGUAL_FLYER_CATALOG.filter((item) => {
+      if (categoryFilter !== "all" && item.category !== categoryFilter) return false;
+      if (!matchesCounty(item, countyFilter)) return false;
+      if (!q) return true;
+      const haystack = [
+        item.id,
+        item.counties.join(" "),
+        item.editions.en.title,
+        item.editions.en.subtitle,
+        item.editions.en.summary,
+        item.editions.es.title,
+        item.editions.es.subtitle,
+        item.editions.es.summary,
+      ]
+        .join(" ")
+        .toLowerCase();
+      return haystack.includes(q);
+    });
+  }, [categoryFilter, countyFilter, searchQuery]);
+
+  const groupedFlyers = useMemo(() => {
+    return CATEGORY_KEYS.map((catKey) => ({
+      key: catKey,
+      meta: BILINGUAL_CATEGORY_META[catKey],
+      items: filteredFlyers
+        .filter((f) => f.category === catKey)
+        .sort((a, b) => a.seriesOrder - b.seriesOrder),
+    })).filter((group) => group.items.length > 0);
+  }, [filteredFlyers]);
+
+  const visiblePortalGroups = useMemo(() => {
+    if (portalCountyFilter === "all") return COUNTY_SOCIAL_SERVICE_PORTALS;
+    return COUNTY_SOCIAL_SERVICE_PORTALS.filter((g) => g.county === portalCountyFilter);
+  }, [portalCountyFilter]);
+
+  const masterPacket = BILINGUAL_FLYER_CATALOG.find((f) => f.id === "BE-RES-00");
+
+  const handleJumpToGuide = (guideId: string) => {
+    setCategoryFilter("all");
+    setCountyFilter("all");
+    setSearchQuery("");
+    setHighlightedFlyerId(guideId);
+    window.requestAnimationFrame(() => {
+      const target = document.getElementById(guideId);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    });
+  };
+
   return (
     <>
-      <PageHeader
-        eyebrow="Public resources"
-        title="Resources are one layer of the evidence system"
-        lede="Bay Evidence does not reduce the entire institution to a page of links. This gateway routes residents, journalists, researchers, advocates, and public employees into the appropriate evidence, document, service, and research infrastructure."
-      />
-      <main className="mx-auto max-w-6xl px-6 py-10">
-        <section aria-labelledby="internal-resources">
-          <h2 id="internal-resources" className="sr-only">Bay Evidence resources</h2>
-          <div className="divide-y divide-border border-y border-border">
-            {RESOURCE_GROUPS.map((group) => (
-              <section key={group.title} className="grid gap-5 py-7 md:grid-cols-[18rem_1fr]">
-                <h3 className="font-serif text-2xl leading-snug">{group.title}</h3>
-                <div>
-                  <p className="text-sm leading-relaxed text-foreground/80">{group.description}</p>
-                  <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-                    {group.links.map((link) => (
-                      <Link
-                        key={link.to}
-                        to={link.to}
-                        className="font-semibold text-brick hover:underline"
-                      >
-                        {link.label} →
-                      </Link>
-                    ))}
+      <PageHeader eyebrow={ui.eyebrow} title={ui.title} lede={ui.lede} />
+
+      {/* Sticky Bilingual Switcher & Section Jump Bar */}
+      <div className="sticky top-0 z-30 border-b border-border bg-background/95 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3">
+          <nav
+            aria-label={
+              lang === "es" ? "Secciones de recursos comunitarios" : "Public resource sections"
+            }
+            className="flex flex-wrap items-center gap-2 text-xs font-semibold"
+          >
+            <a
+              href="#flyers"
+              className="inline-flex items-center gap-1.5 border border-border bg-card px-3 py-1.5 hover:border-primary"
+            >
+              <FileDown size={14} aria-hidden="true" />
+              {ui.navFlyers}
+            </a>
+            <a
+              href="#county-map"
+              className="inline-flex items-center gap-1.5 border border-border bg-card px-3 py-1.5 hover:border-primary"
+            >
+              <MapPin size={14} aria-hidden="true" />
+              {ui.navMap}
+            </a>
+            <a
+              href="#county-social-services"
+              className="inline-flex items-center gap-1.5 border border-border bg-card px-3 py-1.5 hover:border-primary"
+            >
+              <Building2 size={14} aria-hidden="true" />
+              {ui.navCountyPortals}
+            </a>
+            <a
+              href="#evidence-gateway"
+              className="inline-flex items-center gap-1.5 border border-border bg-card px-3 py-1.5 hover:border-primary"
+            >
+              <BookOpen size={14} aria-hidden="true" />
+              {ui.navResearch}
+            </a>
+          </nav>
+
+          <div
+            role="group"
+            aria-label={ui.langLabel}
+            className="inline-flex items-center gap-1.5 border border-border bg-card p-1"
+          >
+            <Languages size={14} className="ml-1.5 text-brick" aria-hidden="true" />
+            <span className="hidden font-mono text-[11px] uppercase tracking-wider text-muted-foreground sm:inline">
+              {lang === "es" ? "Idioma" : "Language"}
+            </span>
+            <button
+              type="button"
+              onClick={() => switchLanguage("en")}
+              aria-pressed={lang === "en"}
+              className={`px-2.5 py-1 font-mono text-xs font-semibold transition-colors ${
+                lang === "en"
+                  ? "bg-primary text-primary-foreground"
+                  : "text-foreground hover:bg-muted"
+              }`}
+            >
+              English (EN)
+            </button>
+            <button
+              type="button"
+              onClick={() => switchLanguage("es")}
+              aria-pressed={lang === "es"}
+              className={`px-2.5 py-1 font-mono text-xs font-semibold transition-colors ${
+                lang === "es"
+                  ? "bg-primary text-primary-foreground"
+                  : "text-foreground hover:bg-muted"
+              }`}
+            >
+              Español (ES)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <main className="mx-auto max-w-7xl space-y-16 px-6 py-10 md:py-14">
+        {/* Immediate Triage & Omnibus Master Packet Strip */}
+        <section
+          aria-label={lang === "es" ? "Líneas urgentes y paquete maestro" : "Urgent lines and master packet"}
+          className="grid gap-6 lg:grid-cols-[1.2fr_1fr]"
+        >
+          <div className="border-l-4 border-brick border-y border-r border-border bg-card p-5">
+            <div className="font-mono text-xs uppercase tracking-[.14em] text-brick">
+              {lang === "es"
+                ? "Líneas Gratuitas 24/7 · Confirmar Horarios Antes de Viajar"
+                : "24/7 Free Dispatch Lines · Verify Hours Before Traveling"}
+            </div>
+            <p className="mt-2 text-sm leading-relaxed text-foreground">
+              <strong>{ui.emergencyBannerStrong}</strong> {ui.emergencyBannerRest}
+            </p>
+            <div className="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
+              <a
+                href="tel:+18888869660"
+                className="inline-flex items-center gap-1.5 border border-border bg-background px-3 py-1.5 hover:border-primary"
+              >
+                <Phone size={13} className="text-brick" aria-hidden="true" />
+                ■ Alameda 2-1-1: 1-888-886-9660
+              </a>
+              <a
+                href="tel:+18008305380"
+                className="inline-flex items-center gap-1.5 border border-border bg-background px-3 py-1.5 hover:border-primary"
+              >
+                <Phone size={13} className="text-brick" aria-hidden="true" />
+                ▲ Contra Costa 2-1-1: 1-800-830-5380
+              </a>
+              <a
+                href="tel:+14157012311"
+                className="inline-flex items-center gap-1.5 border border-border bg-background px-3 py-1.5 hover:border-primary"
+              >
+                <Phone size={13} className="text-brick" aria-hidden="true" />
+                ● SF 3-1-1: 415-701-2311
+              </a>
+              <a
+                href="tel:+18002736222"
+                className="inline-flex items-center gap-1.5 border border-border bg-background px-3 py-1.5 hover:border-primary"
+              >
+                <Phone size={13} className="text-brick" aria-hidden="true" />
+                ● SF 2-1-1: 1-800-273-6222
+              </a>
+            </div>
+          </div>
+
+          {masterPacket ? (
+            <div className="flex flex-col justify-between border border-border bg-card p-5">
+              <div>
+                <div className="font-mono text-xs uppercase tracking-[.14em] text-brick">
+                  {lang === "es"
+                    ? "BE-RES-00 · Compendio Maestro de 10 Páginas (Guías 01–06)"
+                    : "BE-RES-00 · 10-Page Omnibus Master Packet (Guides 01–06)"}
+                </div>
+                <h2 className="mt-1.5 font-serif text-xl leading-snug">
+                  {masterPacket.editions[lang].title}
+                </h2>
+                <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
+                  {masterPacket.editions[lang].operationalNote}
+                </p>
+              </div>
+              <div className="mt-4 grid gap-2 sm:grid-cols-2">
+                <a
+                  href={masterPacket.editions.en.downloadUrl}
+                  download={masterPacket.editions.en.downloadFilename}
+                  type="application/pdf"
+                  className="inline-flex items-center justify-center gap-1.5 border border-primary bg-primary px-3 py-2 text-xs font-semibold text-primary-foreground hover:opacity-90"
+                >
+                  <FileDown size={14} aria-hidden="true" />
+                  Master Packet (EN · 10p)
+                </a>
+                <a
+                  href={masterPacket.editions.es.downloadUrl}
+                  download={masterPacket.editions.es.downloadFilename}
+                  type="application/pdf"
+                  className="inline-flex items-center justify-center gap-1.5 border border-brick bg-background px-3 py-2 text-xs font-semibold text-brick hover:bg-muted"
+                >
+                  <FileDown size={14} aria-hidden="true" />
+                  Paquete Maestro (ES · 10p)
+                </a>
+              </div>
+            </div>
+          ) : null}
+        </section>
+
+        {/* ========================================================================
+            SECTION 1: COHESIVE CATEGORIZED BILINGUAL FLYER & GUIDE LIBRARY (EN + ES)
+           ======================================================================== */}
+        <section id="flyers" aria-labelledby="bilingual-flyers-heading" className="scroll-mt-20 space-y-8">
+          <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-4">
+            <div>
+              <div className="small-caps text-xs text-brick">
+                {lang === "es"
+                  ? "Biblioteca Bilingüe Completa · 13 Publicaciones · 26 PDFs en Español e Inglés"
+                  : "Complete Bilingual Print Library · 13 Publications · 26 English & Spanish PDFs"}
+              </div>
+              <h2 id="bilingual-flyers-heading" className="mt-2 font-serif text-3xl md:text-4xl">
+                {lang === "es"
+                  ? "Folletos, Directorios y Manuales Categorizados (Español e Inglés)"
+                  : "Categorized Flyers, Directories & Field Manuals (English & Spanish)"}
+              </h2>
+            </div>
+            <div className="font-mono text-xs uppercase tracking-wider text-muted-foreground">
+              {lang === "es"
+                ? `${filteredFlyers.length} de ${BILINGUAL_FLYER_CATALOG.length} publicaciones visibles`
+                : `Showing ${filteredFlyers.length} of ${BILINGUAL_FLYER_CATALOG.length} bilingual editions`}
+            </div>
+          </div>
+
+          {/* Filter & Search Bar */}
+          <div className="grid gap-4 border border-border bg-card p-4 lg:grid-cols-[1fr_auto]">
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="mr-1 font-mono text-xs uppercase tracking-wider text-muted-foreground">
+                  {lang === "es" ? "Condado:" : "County:"}
+                </span>
+                {(
+                  [
+                    { id: "all", label: ui.filterAllCounties },
+                    { id: "Alameda", label: "■ Alameda" },
+                    { id: "Contra Costa", label: "▲ Contra Costa" },
+                    { id: "San Francisco", label: "● San Francisco" },
+                  ] as const
+                ).map((c) => (
+                  <button
+                    key={c.id}
+                    type="button"
+                    onClick={() => setCountyFilter(c.id)}
+                    aria-pressed={countyFilter === c.id}
+                    className={`border px-2.5 py-1 text-xs font-semibold transition-colors ${
+                      countyFilter === c.id
+                        ? "border-primary bg-primary text-primary-foreground"
+                        : "border-border bg-background text-foreground hover:border-primary"
+                    }`}
+                  >
+                    {c.label}
+                  </button>
+                ))}
+              </div>
+
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="mr-1 font-mono text-xs uppercase tracking-wider text-muted-foreground">
+                  {lang === "es" ? "Categoría:" : "Category:"}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setCategoryFilter("all")}
+                  aria-pressed={categoryFilter === "all"}
+                  className={`border px-2.5 py-1 text-xs font-semibold transition-colors ${
+                    categoryFilter === "all"
+                      ? "border-primary bg-primary text-primary-foreground"
+                      : "border-border bg-background text-foreground hover:border-primary"
+                  }`}
+                >
+                  {lang === "es" ? "Todas las categorías (13)" : "All Categories (13)"}
+                </button>
+                {CATEGORY_KEYS.map((catKey) => {
+                  const meta = BILINGUAL_CATEGORY_META[catKey];
+                  const shortLabel =
+                    lang === "es"
+                      ? meta.title.es.split("·")[1]?.trim() ?? meta.title.es
+                      : meta.title.en.split("·")[1]?.trim() ?? meta.title.en;
+                  return (
+                    <button
+                      key={catKey}
+                      type="button"
+                      onClick={() => setCategoryFilter(catKey)}
+                      aria-pressed={categoryFilter === catKey}
+                      className={`border px-2.5 py-1 text-xs font-semibold transition-colors ${
+                        categoryFilter === catKey
+                          ? "border-primary bg-primary text-primary-foreground"
+                          : "border-border bg-background text-foreground hover:border-primary"
+                      }`}
+                    >
+                      {meta.code} · {shortLabel}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="flex items-center">
+              <div className="relative w-full lg:w-72">
+                <Search
+                  size={15}
+                  className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-muted-foreground"
+                  aria-hidden="true"
+                />
+                <input
+                  type="search"
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  placeholder={
+                    lang === "es"
+                      ? "Buscar 211, legal, renta, Medi-Cal, ID $0..."
+                      : "Search 211, legal aid, rent boards, Medi-Cal..."
+                  }
+                  aria-label={
+                    lang === "es" ? "Buscar folletos bilingües" : "Search bilingual flyers"
+                  }
+                  className="w-full border border-border bg-background py-2 pr-3 pl-9 text-xs text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Categorized Cohesive List */}
+          {groupedFlyers.length === 0 ? (
+            <div className="border border-border bg-card p-8 text-center">
+              <p className="font-serif text-xl">
+                {lang === "es"
+                  ? "No se encontraron publicaciones con esos filtros."
+                  : "No bilingual flyers match the active filters."}
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  setCountyFilter("all");
+                  setCategoryFilter("all");
+                  setSearchQuery("");
+                }}
+                className="mt-3 border border-primary bg-primary px-4 py-2 text-xs font-semibold text-primary-foreground"
+              >
+                {lang === "es" ? "Restablecer filtros" : "Reset filters"}
+              </button>
+            </div>
+          ) : (
+            <div className="space-y-12">
+              {groupedFlyers.map(({ key, meta, items }) => (
+                <div key={key} className="space-y-4">
+                  <div className="border-l-4 border-brick bg-card px-4 py-3">
+                    <div className="flex flex-wrap items-baseline justify-between gap-2">
+                      <h3 className="font-serif text-2xl leading-snug">{meta.title[lang]}</h3>
+                      <span className="font-mono text-xs uppercase tracking-wider text-muted-foreground">
+                        {meta.code} · {items.length}{" "}
+                        {lang === "es"
+                          ? items.length === 1
+                            ? "publicación (EN + ES)"
+                            : "publicaciones (EN + ES)"
+                          : items.length === 1
+                            ? "bilingual pair (EN + ES)"
+                            : "bilingual pairs (EN + ES)"}
+                      </span>
+                    </div>
+                    <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                      {meta.description[lang]}
+                    </p>
+                  </div>
+
+                  <div className="divide-y divide-border border-y border-border">
+                    {items.map((item) => {
+                      const primary = item.editions[lang];
+                      const secondaryLang: MapLanguage = lang === "en" ? "es" : "en";
+                      const secondary = item.editions[secondaryLang];
+                      const isHighlighted = highlightedFlyerId === item.id;
+
+                      return (
+                        <article
+                          key={item.id}
+                          id={item.id}
+                          className={`grid gap-6 py-7 transition-colors lg:grid-cols-[1fr_19rem] lg:items-start ${
+                            isHighlighted ? "bg-muted/40 px-4" : ""
+                          }`}
+                        >
+                          <div className="grid gap-5 sm:grid-cols-[auto_1fr]">
+                            {item.previewImage ? (
+                              <a
+                                href={primary.downloadUrl}
+                                download={primary.downloadFilename}
+                                className="hidden w-28 shrink-0 border border-border bg-muted/20 p-1 sm:block"
+                              >
+                                <img
+                                  src={item.previewImage}
+                                  alt={primary.title}
+                                  width={1188}
+                                  height={1536}
+                                  loading="lazy"
+                                  className="h-auto w-full object-cover"
+                                />
+                              </a>
+                            ) : null}
+
+                            <div className="min-w-0">
+                              <div className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-wider">
+                                <span className="font-semibold text-brick">{item.id}</span>
+                                <span className="text-muted-foreground">·</span>
+                                <span className="text-muted-foreground">{item.era}</span>
+                                <span className="text-muted-foreground">·</span>
+                                <span className="border border-border bg-card px-2 py-0.5 text-foreground">
+                                  {item.counties.join(" · ")}
+                                </span>
+                              </div>
+
+                              <h4 className="mt-2 font-serif text-2xl leading-snug">
+                                {primary.title}
+                              </h4>
+                              <p className="mt-1 font-serif text-base italic text-muted-foreground">
+                                {primary.subtitle}
+                              </p>
+
+                              <div className="mt-2 inline-flex flex-wrap items-center gap-2 border border-border bg-card px-2.5 py-1 text-xs">
+                                <span className="font-mono font-semibold text-brick">
+                                  {secondaryLang === "es" ? "Edición ES:" : "English Edition:"}
+                                </span>
+                                <span className="text-foreground/90">{secondary.title}</span>
+                              </div>
+
+                              <p className="mt-3 text-sm leading-relaxed text-foreground/85">
+                                {primary.summary}
+                              </p>
+                              <p className="mt-2.5 border-l-2 border-brick pl-3 text-xs leading-relaxed text-muted-foreground">
+                                {primary.operationalNote}
+                              </p>
+                            </div>
+                          </div>
+
+                          {/* Dual Bilingual Download Column (EN + ES always side-by-side / stacked cleanly) */}
+                          <div className="grid gap-3 border border-border bg-card p-3.5">
+                            <div className="space-y-1.5">
+                              <div className="flex items-center justify-between font-mono text-xs">
+                                <span className="font-semibold uppercase text-foreground">
+                                  English PDF
+                                </span>
+                                <span className="text-muted-foreground">
+                                  {item.editions.en.pages}{" "}
+                                  {item.editions.en.pages === 1 ? "page" : "pages"}
+                                </span>
+                              </div>
+                              <div className="grid grid-cols-[1fr_auto] gap-1.5">
+                                <a
+                                  href={item.editions.en.downloadUrl}
+                                  download={item.editions.en.downloadFilename}
+                                  type="application/pdf"
+                                  className="inline-flex items-center justify-center gap-1.5 border border-primary bg-primary px-3 py-2 text-xs font-semibold text-primary-foreground hover:opacity-90"
+                                >
+                                  <FileDown size={14} aria-hidden="true" />
+                                  {ui.downloadEn}
+                                </a>
+                                <a
+                                  href={item.editions.en.downloadUrl}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="inline-flex items-center justify-center border border-border bg-background px-2.5 py-2 text-xs font-semibold hover:border-primary"
+                                >
+                                  {ui.openEn}
+                                </a>
+                              </div>
+                            </div>
+
+                            <div className="space-y-1.5 border-t border-border pt-2.5">
+                              <div className="flex items-center justify-between font-mono text-xs">
+                                <span className="font-semibold uppercase text-brick">
+                                  Español PDF
+                                </span>
+                                <span className="text-muted-foreground">
+                                  {item.editions.es.pages}{" "}
+                                  {item.editions.es.pages === 1 ? "página" : "páginas"}
+                                </span>
+                              </div>
+                              <div className="grid grid-cols-[1fr_auto] gap-1.5">
+                                <a
+                                  href={item.editions.es.downloadUrl}
+                                  download={item.editions.es.downloadFilename}
+                                  type="application/pdf"
+                                  className="inline-flex items-center justify-center gap-1.5 border border-brick bg-background px-3 py-2 text-xs font-semibold text-brick hover:bg-muted"
+                                >
+                                  <FileDown size={14} aria-hidden="true" />
+                                  {ui.downloadEs}
+                                </a>
+                                <a
+                                  href={item.editions.es.downloadUrl}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="inline-flex items-center justify-center border border-border bg-background px-2.5 py-2 text-xs font-semibold hover:border-primary"
+                                >
+                                  {ui.openEs}
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                        </article>
+                      );
+                    })}
                   </div>
                 </div>
-              </section>
+              ))}
+            </div>
+          )}
+        </section>
+
+        {/* ========================================================================
+            SECTION 2: ACCURATE INTERACTIVE THREE-COUNTY RESOURCES MAP
+           ======================================================================== */}
+        <section
+          id="county-map"
+          aria-labelledby="interactive-county-map-heading"
+          className="scroll-mt-20 space-y-6"
+        >
+          <div className="border-b-2 border-[var(--stone-ink)] pb-4">
+            <div className="small-caps text-xs text-brick">{ui.mapKicker}</div>
+            <h2
+              id="interactive-county-map-heading"
+              className="mt-2 font-serif text-3xl md:text-4xl"
+            >
+              {ui.mapHeading}
+            </h2>
+            <p className="mt-2 max-w-4xl text-sm leading-relaxed text-muted-foreground">
+              {ui.mapSub}
+            </p>
+          </div>
+
+          <CountyResourcesMap lang={lang} onJumpToGuide={handleJumpToGuide} />
+        </section>
+
+        {/* ========================================================================
+            SECTION 3: OFFICIAL COUNTY SOCIAL-SERVICE WEBPAGES & STATEWIDE PORTALS
+           ======================================================================== */}
+        <section
+          id="county-social-services"
+          aria-labelledby="county-social-services-heading"
+          className="scroll-mt-20 space-y-8"
+        >
+          <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-4">
+            <div>
+              <div className="small-caps text-xs text-brick">{ui.portalsKicker}</div>
+              <h2
+                id="county-social-services-heading"
+                className="mt-2 font-serif text-3xl md:text-4xl"
+              >
+                {ui.portalsHeading}
+              </h2>
+              <p className="mt-2 max-w-4xl text-sm leading-relaxed text-muted-foreground">
+                {ui.portalsSub}
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-1.5">
+              {(
+                [
+                  {
+                    id: "all",
+                    label: lang === "es" ? "Todos (24 portales)" : "All Counties & State (24)",
+                  },
+                  { id: "Alameda", label: "■ Alameda" },
+                  { id: "Contra Costa", label: "▲ Contra Costa" },
+                  { id: "San Francisco", label: "● San Francisco" },
+                  {
+                    id: "Statewide Portals",
+                    label: lang === "es" ? "◆ Portales Estatales" : "◆ Statewide Portals",
+                  },
+                ] as const
+              ).map((tab) => (
+                <button
+                  key={tab.id}
+                  type="button"
+                  onClick={() => setPortalCountyFilter(tab.id)}
+                  aria-pressed={portalCountyFilter === tab.id}
+                  className={`border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                    portalCountyFilter === tab.id
+                      ? "border-primary bg-primary text-primary-foreground"
+                      : "border-border bg-card text-foreground hover:border-primary"
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="space-y-10">
+            {visiblePortalGroups.map((group) => (
+              <div key={group.county} className="border border-border bg-card">
+                <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border bg-muted/30 px-5 py-4">
+                  <div>
+                    <div className="font-mono text-xs uppercase tracking-[.14em] text-brick">
+                      {group.glyph} {group.county}
+                    </div>
+                    <h3 className="mt-1 font-serif text-2xl leading-snug">
+                      {group.heading[lang]}
+                    </h3>
+                    <p className="mt-1 max-w-3xl text-xs leading-relaxed text-muted-foreground">
+                      {group.description[lang]}
+                    </p>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    {group.primaryPhone ? (
+                      <a
+                        href={toTelHref(group.primaryPhone)}
+                        className="inline-flex items-center gap-1.5 border border-border bg-background px-3 py-1.5 font-mono text-xs font-semibold hover:border-primary"
+                      >
+                        <Phone size={13} className="text-brick" aria-hidden="true" />
+                        {group.primaryPhone}
+                      </a>
+                    ) : null}
+                    <a
+                      href={group.primaryAgencyUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 border border-primary bg-primary px-3 py-1.5 text-xs font-semibold text-primary-foreground hover:opacity-90"
+                    >
+                      {lang === "es" ? "Portal Principal" : "Main Agency Site"}
+                      <ExternalLink size={13} aria-hidden="true" />
+                    </a>
+                  </div>
+                </div>
+
+                <div className="grid divide-y divide-border md:grid-cols-2 md:divide-x md:divide-y-0">
+                  {group.links.map((portal, idx) => (
+                    <div
+                      key={portal.id}
+                      className={`flex flex-col justify-between p-5 ${
+                        idx >= 2 ? "md:border-t md:border-border" : ""
+                      }`}
+                    >
+                      <div>
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <span className="font-mono text-xs uppercase tracking-wider text-brick">
+                            {portal.department[lang]}
+                          </span>
+                          {portal.phone ? (
+                            <a
+                              href={toTelHref(portal.phone)}
+                              className="inline-flex items-center gap-1 font-mono text-xs font-semibold text-foreground hover:text-brick"
+                            >
+                              <Phone size={12} className="text-brick" aria-hidden="true" />
+                              {portal.phone}
+                            </a>
+                          ) : null}
+                        </div>
+                        <h4 className="mt-1.5 font-serif text-lg leading-snug">
+                          <a
+                            href={portal.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hover:text-brick hover:underline"
+                          >
+                            {portal.label[lang]} ↗
+                          </a>
+                        </h4>
+                        <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                          {portal.detail[lang]}
+                        </p>
+                      </div>
+                      <div className="mt-3 pt-2">
+                        <a
+                          href={portal.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 font-mono text-xs font-semibold text-brick hover:underline"
+                        >
+                          {portal.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
+                          <ExternalLink size={12} aria-hidden="true" />
+                        </a>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
             ))}
           </div>
         </section>
 
-        <section aria-labelledby="external-resources" className="mt-14">
-          <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
-            <div>
-              <div className="small-caps text-xs text-[var(--stone-olive-dark)]">Related sites</div>
-              <h2 id="external-resources" className="mt-2 font-serif text-4xl">External help, providers, and research</h2>
-            </div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-              Outbound links · source landscape reviewed 2026-09-01
+        {/* ========================================================================
+            SECTION 4: PERMANENT BILINGUAL STANDARD & EVIDENCE INFRASTRUCTURE GATEWAY
+           ======================================================================== */}
+        <section
+          id="evidence-gateway"
+          aria-labelledby="evidence-gateway-heading"
+          className="scroll-mt-20 space-y-10"
+        >
+          <div className="border-l-4 border-brick border-y border-r border-border bg-card p-6">
+            <div className="small-caps text-xs text-brick">{ui.futureNoteKicker}</div>
+            <h2 className="mt-2 font-serif text-2xl">{ui.futureNoteHeading}</h2>
+            <p className="mt-2 max-w-4xl text-sm leading-relaxed text-foreground/85">
+              {ui.futureNoteBody}
+            </p>
+            <div className="mt-4 flex flex-wrap gap-4 text-xs font-semibold">
+              <a
+                href="mailto:editor@bayevidence.com"
+                className="text-brick underline hover:opacity-80"
+              >
+                {lang === "es"
+                  ? "Reportar un teléfono o dirección desactualizada (editor@bayevidence.com) →"
+                  : "Report an updated phone number or intake address (editor@bayevidence.com) →"}
+              </a>
+              <Link to="/corrections" className="text-brick hover:underline">
+                {lang === "es"
+                  ? "Registro público de correcciones →"
+                  : "Public corrections ledger →"}
+              </Link>
             </div>
           </div>
-          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-            Bay Evidence is not an emergency response provider. Availability, phone numbers, and hours change frequently — verify with the organization before referring anyone in crisis. Inclusion here is a service pointer, not an endorsement or evaluation.
-          </p>
 
-          <div className="mt-8 divide-y divide-border border-y border-border">
-            {EXTERNAL_GROUPS.map((group) => (
-              <section key={group.title} className="grid gap-5 py-7 md:grid-cols-[18rem_1fr]">
-                <h3 className="font-serif text-2xl leading-snug">{group.title}</h3>
-                <div>
-                  <p className="text-sm leading-relaxed text-foreground/80">{group.description}</p>
-                  <ul className="mt-4 grid gap-y-3 sm:grid-cols-2">
-                    {group.links.map((link) => (
-                      <li key={link.href} className="text-sm">
-                        <a
-                          href={link.href}
-                          target={link.href.startsWith("http") ? "_blank" : undefined}
-                          rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
+          <div>
+            <div className="border-b-2 border-[var(--stone-ink)] pb-3">
+              <div className="small-caps text-xs text-[var(--stone-olive-dark)]">
+                {lang === "es"
+                  ? "Capas del Sistema Bay Evidence"
+                  : "Bay Evidence Institutional Architecture"}
+              </div>
+              <h2 id="evidence-gateway-heading" className="mt-2 font-serif text-3xl">
+                {lang === "es"
+                  ? "Investigación, Documentos Primarios y Herramientas Cívicas"
+                  : "Research, Primary Documents & Civic Accountability Infrastructure"}
+              </h2>
+            </div>
+
+            <div className="divide-y divide-border border-b border-border">
+              {EVIDENCE_GATEWAY_GROUPS.map((group) => (
+                <div key={group.id} className="grid gap-5 py-7 md:grid-cols-[19rem_1fr]">
+                  <h3 className="font-serif text-2xl leading-snug">{group.title[lang]}</h3>
+                  <div>
+                    <p className="text-sm leading-relaxed text-foreground/80">
+                      {group.description[lang]}
+                    </p>
+                    <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+                      {group.links.map((link) => (
+                        <Link
+                          key={link.to}
+                          to={link.to}
                           className="font-semibold text-brick hover:underline"
                         >
-                          {link.label} {link.href.startsWith("http") ? "↗" : "→"}
-                        </a>
-                        {link.note && (
-                          <div className="mt-0.5 text-xs text-muted-foreground">{link.note}</div>
-                        )}
-                      </li>
-                    ))}
-                  </ul>
+                          {link.label[lang]} →
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
                 </div>
-              </section>
-            ))}
+              ))}
+            </div>
           </div>
         </section>
       </main>

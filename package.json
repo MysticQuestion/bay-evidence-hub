@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "node scripts/validate-editorial-integrity.mjs && node scripts/check-internal-links.mjs && vite build",
-    "site:validate": "node scripts/validate-editorial-integrity.mjs",
+    "build": "node scripts/validate-editorial-integrity.mjs && node scripts/check-bilingual-flyers.mjs && node scripts/check-internal-links.mjs && vite build",
+    "site:validate": "node scripts/validate-editorial-integrity.mjs && node scripts/check-bilingual-flyers.mjs",
+    "bilingual:check": "node scripts/check-bilingual-flyers.mjs",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
