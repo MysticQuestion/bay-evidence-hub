@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T02:24:43.078Z",
+  "generatedAt": "2026-12-28T02:24:33.495Z",
   "cadence": "weekly",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalSyntheses": 1,
+  "totalSyntheses": 2,
   "reports": [
     {
       "slug": "weekly-evidence-brief-2026-w51",
@@ -437,6 +437,333 @@
       ],
       "registryIds": [
         "WEEKLY-SYNTHESIS-2026-W51"
+      ]
+    },
+    {
+      "slug": "weekly-evidence-brief-2026-w52",
+      "number": "14",
+      "series": "Weekly Evidence Brief",
+      "publishedDate": "2026-12-27",
+      "displayDate": "Week of Dec. 21–27, 2026",
+      "reviewedDate": "December 27, 2026",
+      "status": "WEEKLY SYNTHESIS · Automated 3-county newsroom intake & primary records classified by verification stage",
+      "title": "Three-County Weekly Evidence Synthesis: Homelessness, Shelters & Public Systems (Dec. 21–27, 2026)",
+      "subtitle": "Unified weekly review of 12 homelessness, shelter, encampment, and housing-finance records across Alameda (4), San Francisco (4), and Contra Costa (0) counties, plus 4 regional/federal actions.",
+      "summary": "Synthesizing 12 public records and newsroom alerts from Dec. 21–27, 2026 across Alameda, Contra Costa, and San Francisco counties—led by homelessness & housing systems and shelters & interim housing across 11 outlets and public agencies.",
+      "geography": "Alameda, Contra Costa & San Francisco Counties",
+      "keyFigures": [
+        {
+          "value": "12",
+          "label": "Records synthesized this week",
+          "note": "Combined automated daily newsroom alerts and primary records from December 21, 2026 through December 27, 2026."
+        },
+        {
+          "value": "4 · 4 · 0",
+          "label": "Alameda · SF · Contra Costa",
+          "note": "Core three-county article split, alongside 4 statewide or federal Continuum of Care records."
+        },
+        {
+          "value": "58%",
+          "label": "Lead domain: Homelessness & housing systems",
+          "note": "7 of 12 weekly records centered on homelessness & housing systems."
+        },
+        {
+          "value": "11",
+          "label": "Outlets & public bodies cited",
+          "note": "0 official or judicial primary records and 11 regional journalism reports."
+        }
+      ],
+      "weeklyVisual": {
+        "title": "Weekly Three-County Homelessness & Shelter Coverage (Dec. 21–27, 2026)",
+        "subtitle": "12 synthesized records across core Bay Area jurisdictions and system domains",
+        "weekWindowLabel": "December 21, 2026 – December 27, 2026",
+        "totalRecords": 12,
+        "countyBars": [
+          {
+            "label": "Alameda County",
+            "count": 4,
+            "sharePct": 33,
+            "detail": "4 records (33%)"
+          },
+          {
+            "label": "San Francisco",
+            "count": 4,
+            "sharePct": 33,
+            "detail": "4 records (33%)"
+          },
+          {
+            "label": "Contra Costa County",
+            "count": 0,
+            "sharePct": 0,
+            "detail": "0 records (0%)"
+          },
+          {
+            "label": "Regional & State",
+            "count": 4,
+            "sharePct": 33,
+            "detail": "4 records (33%)"
+          }
+        ],
+        "domainBars": [
+          {
+            "label": "Homelessness & housing systems",
+            "count": 7,
+            "sharePct": 58,
+            "detail": "7 records (58%)"
+          },
+          {
+            "label": "Shelters & interim housing",
+            "count": 3,
+            "sharePct": 25,
+            "detail": "3 records (25%)"
+          },
+          {
+            "label": "Supportive housing & placements",
+            "count": 2,
+            "sharePct": 17,
+            "detail": "2 records (17%)"
+          }
+        ],
+        "caption": "Distribution of 12 newsroom and primary-record items indexed by Bay Evidence between December 21, 2026 and December 27, 2026. Counts reflect publication and docket activity, not people housed or beds added.",
+        "credit": "Bay Evidence Weekly Synthesis Engine"
+      },
+      "sections": [
+        {
+          "heading": "Cross-county synthesis (Dec. 21–27, 2026)",
+          "paragraphs": [
+            "Between December 21, 2026 and December 27, 2026, Bay Evidence's daily keyword and public-record monitors indexed 12 relevant items across Alameda County (4), San Francisco (4), Contra Costa County (0), and higher-level state or federal bodies (4). Across all jurisdictions, coverage clustered around homelessness & housing systems (7), shelters & interim housing (3), supportive housing & placements (2).",
+            "Taken together, the week's record underscores a recurring structural divide across the Bay Area's three core urban counties: municipal and county governments are simultaneously managing immediate street-level crises—winter warming-center extensions, encampment cleanups, and public-works safety controversies—while debating upstream rules over how voter-approved homelessness taxes (Alameda County's Measure W and San Francisco's Proposition C) and federal Continuum of Care renewals will be allocated in 2027."
+          ]
+        },
+        {
+          "heading": "Alameda County: shelter contracts, street operations, and governance",
+          "paragraphs": [
+            "Across Alameda County, Bay Evidence indexed 4 records during the reporting window covering San Leandro, Oakland, Fremont, Livermore (drawn from Hoodline, The Times of India, Tri City Voice, Sun Journal). The week's activity concentrated in supportive housing & placements, homelessness & housing systems, shelters & interim housing.",
+            "On street conditions, interim shelter operations, and field counts: On December 22, Tri City Voice reported or documented: \"Fremont Housing Navigation Center presents six year update\" (Fremont · Alameda County). Under Bay Evidence standards, operational and incident reporting establishes immediate municipal activity or service availability during the week, but does not by itself establish long-term housing exits without follow-up HMIS or contract performance records.",
+            "On funding rules, supportive-housing pipelines, and homelessness prevention: On December 23, Hoodline covered \"Mission Bell Apartments Is a Supportive Housing Community in San Leandro\"; On December 23, The Times of India covered \"Stephen Curry gave away his brand new SUV to help homeless youth in Oakland escape the stigma of travelli\"; On December 22, Sun Journal covered \"Livermore Falls honors lives lost, highlights rural homelessness\". Where these items involve legislative proposals, vendor pools, or grant allocations, they remain upstream of executed disbursements and occupied supportive-housing units until verified in subsequent board minutes and contract ledgers."
+          ]
+        },
+        {
+          "heading": "San Francisco: funding rules, family homelessness, and shelter policy",
+          "paragraphs": [
+            "Across San Francisco, Bay Evidence indexed 4 records during the reporting window covering Mission District, San Francisco (drawn from Hoodline, Davis Vanguard, KTVU, KALW). The week's activity concentrated in homelessness & housing systems, shelters & interim housing.",
+            "On street conditions, interim shelter operations, and field counts: On December 22, Davis Vanguard reported or documented: \"Judge Reduces Felony Accessory Charge Against San Francisco Navigation Center Worker\" (San Francisco). Under Bay Evidence standards, operational and incident reporting establishes immediate municipal activity or service availability during the week, but does not by itself establish long-term housing exits without follow-up HMIS or contract performance records.",
+            "On funding rules, supportive-housing pipelines, and homelessness prevention: On December 25, Hoodline covered \"SF Memorial Honors 100+ Unhoused Deaths in Mission District\"; On December 22, KTVU covered \"San Francisco café serves specialty coffee to unhoused in 'radical' act of hospitality\"; On December 21, KALW covered \"'Annual Vigil' honors lives lost while unhoused in San Francisco\". Where these items involve legislative proposals, vendor pools, or grant allocations, they remain upstream of executed disbursements and occupied supportive-housing units until verified in subsequent board minutes and contract ledgers."
+          ]
+        },
+        {
+          "heading": "Contra Costa County & regional framework: seasonal shelter and count mobilization",
+          "paragraphs": [
+            "No separate Contra Costa County municipal articles cleared the automated filter during this seven-day window; Contra Costa H3 shelter and CORE outreach feeds remain actively monitored.",
+            "At the state and federal level affecting all three counties, 4 records shaped local funding stability: San Francisco Chronicle documented \"This Bay Area family was almost homeless. Here’s how Season of Sharing Fund helped keep it housed\" (December 25); American Community Media documented \"The High Cost of Navigating Transitional Housing in the Bay Area\" (December 24); CBS News documented \"Bay Area counties activate warming centers and shelters for cold snap, wet weather\" (December 23); Baytown Sun documented \"Bay Area Homeless Services celebrate campus completion\" (December 21). Local Continuums of Care in Alameda, Contra Costa, and San Francisco rely directly on timely HUD renewal authority and state HHAP standard agreements to prevent first-quarter operating gaps."
+          ]
+        },
+        {
+          "heading": "Accountability assessment: announcements versus durable outcomes",
+          "paragraphs": [
+            "Evaluated against Bay Evidence's seven-stage accountability framework (Announced → Authorized → Funded → Contracted → Implemented → Measured → Durable), the majority of developments captured during Dec. 21–27, 2026 sit at the announcement, legislative-proposal, or short-term operational stage. Ballot-measure proposals, vendor-pool qualifications, and work-session directions do not disburse money or open beds until formal votes, executed contracts, and occupancy records follow.",
+            "Conversely, street-level incident reporting and seasonal warming-center extensions reflect immediate implementation conditions on the ground, highlighting physical safety risks during encampment operations and acute winter shelter demand. Readers and grantmakers should use the classified bibliography below to inspect each underlying news report or primary government file directly."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Three-county weekly evidence matrix (Dec. 21–27, 2026)",
+        "columns": [
+          "Jurisdiction",
+          "Records",
+          "Primary domains observed",
+          "Lead outlets & agencies",
+          "Evidentiary basis"
+        ],
+        "rows": [
+          [
+            "Alameda County",
+            "4",
+            "Supportive housing & placements; Homelessness & housing systems",
+            "Hoodline, The Times of India, Tri City Voice",
+            "Attributed local reporting"
+          ],
+          [
+            "San Francisco",
+            "4",
+            "Homelessness & housing systems; Shelters & interim housing",
+            "Hoodline, Davis Vanguard, KTVU",
+            "Attributed local reporting"
+          ],
+          [
+            "Contra Costa County",
+            "0",
+            "No qualifying records in window",
+            "—",
+            "Monitoring active"
+          ],
+          [
+            "Regional / Federal",
+            "4",
+            "Homelessness & housing systems; Supportive housing & placements",
+            "San Francisco Chronicle, American Community Media, CBS News",
+            "Policy & agency records"
+          ],
+          [
+            "Total synthesized",
+            "12",
+            "Homelessness & housing systems",
+            "11 distinct sources",
+            "0 primary · 11 journalism"
+          ]
+        ],
+        "note": "Counts reflect distinct deduplicated articles and primary documents published or substantively updated within the synthesis window."
+      },
+      "claims": [
+        {
+          "claim": "Alameda County (San Leandro · Alameda County): Mission Bell Apartments Is a Supportive Housing Community in San Leandro.",
+          "label": "DOCUMENTED CLAIM",
+          "basis": "Hoodline (December 23, 2026). Indexed in weekly synthesis; operational or agenda status does not establish completed housing placements."
+        },
+        {
+          "claim": "San Francisco: SF Memorial Honors 100+ Unhoused Deaths in Mission District.",
+          "label": "DOCUMENTED CLAIM",
+          "basis": "Hoodline (December 25, 2026). Proposals, funding reallocations, and attributed municipal claims require enacted legislation and downstream expenditure verification."
+        },
+        {
+          "claim": "Regional / Federal framework: This Bay Area family was almost homeless. Here’s how Season of Sharing Fund helped keep it housed.",
+          "label": "DOCUMENTED CLAIM",
+          "basis": "San Francisco Chronicle (December 25, 2026). Establishes statutory or judicial rule boundaries affecting Bay Area Continuums of Care; local project-by-project dollar impact remains to be itemized."
+        },
+        {
+          "claim": "Actions announced, debated, or conducted during this seven-day window reduced long-term unsheltered homelessness across the three counties.",
+          "label": "UNVERIFIED",
+          "basis": "Single-week newsroom and docket activity measures policy proposals, interim shelter operations, and enforcement events—not longitudinal housing retention."
+        }
+      ],
+      "limits": [
+        "This weekly synthesis aggregates daily keyword-matched journalism and monitored primary dockets across Contra Costa, Alameda, and San Francisco counties; inclusion of a news article indexes what the cited outlet reported and does not constitute independent Bay Evidence verification of every underlying factual claim.",
+        "Article volume reflects newsroom and agenda attention during the seven-day window, not the underlying prevalence of unsheltered homelessness or shelter bed availability in each county.",
+        "Proposals, budget frameworks, and contract ceilings documented in weekly reporting do not establish executed payments, opened units, or longitudinal housing retention."
+      ],
+      "openQuestions": [
+        "Which municipal shelter, warming-center, or funding announcements from this week will produce posted board action minutes, signed vendor contracts, and verified bed-night counts within 30 days?",
+        "In encampment cleanup and street-operation incidents reported this week, what written shelter offers, safety protocols, and post-clearance outcomes were recorded by city agencies?",
+        "How will federal Continuum of Care stopgap renewal rules and state HHAP Round 7 allocations translate into executed Q1 operating agreements across Alameda, Contra Costa, and San Francisco providers?"
+      ],
+      "sources": [
+        {
+          "title": "This Bay Area family was almost homeless. Here’s how Season of Sharing Fund helped keep it housed",
+          "publisher": "San Francisco Chronicle",
+          "date": "December 25, 2026",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVzB6aW1QQUFMdEdEajRDWExEMDJTZjZNNkNKMHZaeFlONTA2ZFFlNEhkbTgtUG92V19nTkNFczBCMzI2aUtzX3pYRGhSbzJteWJaVFdQT2s2bENJdUt0VDJTTmlBWlkxNW9PSS1NVmpKdEN6MkZSRE50Wmdtcllfd3JmMVhndzZsdTkwX0lmaDR2c2ZwbXBVTkFOOTI?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "Bay Area regional · Automated daily newsroom alert"
+        },
+        {
+          "title": "SF Memorial Honors 100+ Unhoused Deaths in Mission District",
+          "publisher": "Hoodline",
+          "date": "December 25, 2026",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX1ZUUmpvdlYzdHJoVERCN3NENWtnU01YTElheTVHbU9UZTZMRURrY2k4bkFSRWhWeXllZWNydjNNbjF6R0J6UU5SU0xQbE9VMjIxSDhmRUhWMERLcXNNcDFETWl5c2VmN25SeDVjb3dYRWd4Ym5oTGh2T2lkdnptQmxlZGZkQVluenVBXzhlc2VhT3dwOHR6YkxkNHpSak1FbmxfZ1BLd25yQ0E4U1pJUU9OcFB4QQ?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "Mission District · San Francisco · Automated daily newsroom alert"
+        },
+        {
+          "title": "The High Cost of Navigating Transitional Housing in the Bay Area",
+          "publisher": "American Community Media",
+          "date": "December 24, 2026",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZm5PcE0xMHlSVklacklpTTV6UW1VOU96enpSSjJ4WmIzVHFMeTNOMjBLUlNGVEp6Q0hTX2huMVZuQWRQSEdZZkE0ZkxrN3NvNTU0cl9BRk1NZ2tWblk0TGo1SlFwejBkMkVpejBHa0pSRURnTkFhX2JVZzJNRmRvdXpMVGhjZ1c5ZWVhRnAwUjk5N0pDVkZKX0g2NkRMcnRLejhWa1VWQ2VuZVp4?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "Bay Area regional · Automated daily newsroom alert"
+        },
+        {
+          "title": "Mission Bell Apartments Is a Supportive Housing Community in San Leandro",
+          "publisher": "Hoodline",
+          "date": "December 23, 2026",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFBTVmh0MlEyaWNtOTFIODd4elAySUhDSlFHbXNyTk81bllMdkcxNVdtWnh4SzFJal9CYjJHUk9WdVdFc1JxZzJhSVZpbVhidlhzRkw3NGgyVWdBdVVyM2xDZEtXZlNKUkJpSUx5QXdZTDJ5b3JoajMzOFh2TTZfSS1ueXE5V2E1d1Rud2lUYUhwTzJmSEFGLS1lYkExNDNKdEFEbA?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "San Leandro · Alameda County · Automated daily newsroom alert"
+        },
+        {
+          "title": "Stephen Curry gave away his brand new SUV to help homeless youth in Oakland escape the stigma of travelli",
+          "publisher": "The Times of India",
+          "date": "December 23, 2026",
+          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPYXlQamUwUnlhdTktOTdZT2VTaXV0V3VBWTJocGZVZDNybGpqX01wNlJRT3lIVzlxR2x2LWNtUG9MakZhcnFsdGZqODdsMmtlYkVka2pwNWx5bWVMcGtycmprckhSNVRjamQxamo3clZDQjVCZjNMU0FjdFU4MnNuYTdqUVBVU0x2dEtWeXlhMkRROUpmNU05S2U2Umw2SFppMDN0SGk1YkUxTFhXZWpucU5kckJnVHlIQzZ2Qm02V2lSYXhyeGRxMVVKMHFWbWJfUXo1ZnoyWlloeUwxa3JTTi00bV85YW14MjhNZkRwMGttRlJxVHlRRGRUcmtIdThKWVVuLUQ1cmd6cnRVT2hJRzV6WEpSenJyem12cVpvYlRKRmRMVzhiaUFXYWNYVXEx0gG2AkFVX3lxTE94Mk9VeFlud3hjUUxBWjN1VzRsYzFJWjNISl9OSkd0cmtvcGRERnF0cmxqT2g0MWpHcnpPTE02V0dKNGlpMWhsRkNyWVh5UWxqYmgxV3VqdEtMNUZhaURKV004NXdoSktUcWdmWmlzb1VNS0lKeXpCWHl0dk9RQVc4X2JkVW81NFRFb2YtT0JuTm9aNkFOYnV0WUQ2aDNkandQZnVwNkpkYWVRVDJfRExnUS1DZGZZemZjTUoxNzJxVi0tUzNkeklYa3hrYXBWTW9zUXBpZm9xeVJQdlp5OVpEVVNIcEhzRkYzTmxqaUtzdGtTTGRwOW9zZ1JUNDVfSGVLcHlQRDB6WWc3cHUtcnp5TF84dTRuMnpXbVBfMEVLOGhaWS1fdUE0TVdKMlNPM2d2U1NFSmc?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "Oakland · Alameda County · Automated daily newsroom alert"
+        },
+        {
+          "title": "Bay Area counties activate warming centers and shelters for cold snap, wet weather",
+          "publisher": "CBS News",
+          "date": "December 23, 2026",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeF9YVmFRb2RkeTAteGFNY2Z3T1FmOXh0TlBPRnRmQ0NMXzJ6dTY0VDRhZV9NWVlvYVBaNUpFZVNaeXB3VGtXSW5meXlTeHotampfSVVNMDgzVU1URmpjLUtmNEFCM3VwRmprZ1k3ZXBqMl9FY1RtaUlwSTROOW5CVTZBNEVvSFU?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "Bay Area regional · Automated daily newsroom alert"
+        },
+        {
+          "title": "Fremont Housing Navigation Center presents six year update",
+          "publisher": "Tri City Voice",
+          "date": "December 22, 2026",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPazNXM2JHclhiY2hmZmVqaEZSMTg2cWh2R21rd05fOFFseFZpM0hMRWE5cGJSTlFNVC1hNm16ajhHS3pkaHJVSDVwMzJNM21MNkc5UmN4RWsxNHRNWE1nRjBLUGwzb3N5amhwbTdUWDNDaURTSlBMMG1tcFNfWFRZTEU4dW5RWFdROFpQNg?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "Fremont · Alameda County · Automated daily newsroom alert"
+        },
+        {
+          "title": "Livermore Falls honors lives lost, highlights rural homelessness",
+          "publisher": "Sun Journal",
+          "date": "December 22, 2026",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEE5TURCTE4wUVRLbGJFajdKNDFuejlaUW8zTmVqTzFtdGhzQW5kSVVtd2QwUWhVX0JuNXY0eTF1d1huNllGZVpxYXRXbFN3RGU2b0c4amk3SlNEWDlQYUtXVzVtcVpSdkdJQjNWZnZZcERwQi0tOWRCZ2g5cHRHNWJaVF82YlYxcWRiZEVRYnBwNnZsT1BGenJjSXVVN0M1M19XZg?oc=5",
+          "sourceClass": "ACADEMIC RESEARCH",
+          "note": "Livermore · Alameda County · Automated daily newsroom alert"
+        },
+        {
+          "title": "Judge Reduces Felony Accessory Charge Against San Francisco Navigation Center Worker",
+          "publisher": "Davis Vanguard",
+          "date": "December 22, 2026",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FaHQyemNUeUVuQVd3SVNkbkZpQ1c2N2RPVW5aazNJY1QxcVdmTDVESUhERkhhX2RPSzlONy04Wk9QeW1YTEQtVGsweHdEV1BJNERxcERxZWtxTUJMQVdSRzZZdHF4TGtvWlM0cWpEM1FGYmNzRldV?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "San Francisco · Automated daily newsroom alert"
+        },
+        {
+          "title": "San Francisco café serves specialty coffee to unhoused in 'radical' act of hospitality",
+          "publisher": "KTVU",
+          "date": "December 22, 2026",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa2Q4UllHQU5IZ2M1RFNTbUpRNXNfSWF0djViRUJhbG40YUJpSWY0WmRFODZnVGN5MVZtXzdqZTh0bFpQUDBQS0pNZFJWTmJqeVpCNE9rN2NLdGs4TjcwTUZXOURuRTQ0X1BBSnVEZmJSRnI0a21kWHJxVWprMlRuZkg1WdIBiAFBVV95cUxNQUVVbHkwNVpraURwb1p0MURzNWFkdDUwMTBkcHp3VWdoZHVsb2FTSlp5M2lWOEdHQXZ1ZU1pRUtDVkx6QnFiYXB1WjNaTFVrMXYtVTltbVZKSlpEYlBQZkpBZVJOdWJxTy1LaDVadkZWVjB5UVd0ZWNKYkpWNW51N1RRa1RQY21J?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "San Francisco · Automated daily newsroom alert"
+        },
+        {
+          "title": "Bay Area Homeless Services celebrate campus completion",
+          "publisher": "Baytown Sun",
+          "date": "December 21, 2026",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObmtEcHl2Ri1Rc3BXa0xZZ0o2ZS1QUmdwUGMzc3ZHeGRYX0x1SC1lMlBtMTJmbGNscGNwUWdQSVU4WjV3RVpid0s4M2FzdWZCY3NRcU1FclFOamZhUy1JN0QxalJXdjh6Z0dOcll6OUVHcUt2U2tfSWlTRkpMOW1JZEVNY0d2emNNc29ON0gyQzhpQWFpM3pyVVRNVWZoWUxxNWxCYVJjTlgtMGl5bFIzRDZMY0YzRUJKdXluYl9UcnZqRTNMMVNZeDRPcVU2Zw?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "Bay Area regional · Automated daily newsroom alert"
+        },
+        {
+          "title": "'Annual Vigil' honors lives lost while unhoused in San Francisco",
+          "publisher": "KALW",
+          "date": "December 21, 2026",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXZiZ3NRSzdrMTBUOEEySmxWVlJ0NThTVldqM2pXUW1JVmZvQ2txSHZ5UW1MMXYydWhoekNIZ19RWDdMY1JDMjJtdmxiSnlsb1FXYTgwRTdHREE0S1UteXNLaHFyc0dYdUlscjl0NjlPM1BEeTNMLXlwNkFlUC1hR0xEdTZNaG9ROG9tOXRGVHdWYmE3NFN2eE9UVmlLX2kyQUpzT1JhREY1Y0RC?oc=5",
+          "sourceClass": "JOURNALISM",
+          "note": "San Francisco · Automated daily newsroom alert"
+        }
+      ],
+      "related": [
+        {
+          "label": "Live Newsroom & Daily 3-County Feed",
+          "href": "/newsroom"
+        },
+        {
+          "label": "Full Three-County News Archive",
+          "href": "/news"
+        },
+        {
+          "label": "Follow the Money: Public Spending Ledger",
+          "href": "/follow-the-money"
+        },
+        {
+          "label": "Editorial Standards & Verification Labels",
+          "href": "/standards"
+        }
+      ],
+      "registryIds": [
+        "WEEKLY-SYNTHESIS-2026-W52"
       ]
     }
   ]
