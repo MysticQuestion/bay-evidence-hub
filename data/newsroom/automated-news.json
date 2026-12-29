@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T13:47:04.931Z",
-  "generatedDatePacific": "2026-12-26",
+  "generatedAt": "2026-12-29T13:47:12.574Z",
+  "generatedDatePacific": "2026-12-29",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalItems": 39,
-  "addedLastRun": 0,
+  "totalItems": 40,
+  "addedLastRun": 1,
   "feedDiagnostics": [
     {
       "source": "Oaklandside",
@@ -46,13 +46,13 @@
     },
     {
       "source": "Contra Costa County Homelessness & Shelters Alert",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 68
     },
     {
       "source": "Contra Costa Interim Housing & Street Outreach Alert",
       "status": "ok",
-      "items": 15
+      "items": 11
     },
     {
       "source": "Alameda County & Oakland Homelessness & Shelters Alert",
@@ -62,22 +62,22 @@
     {
       "source": "Alameda County Shelter Funding & Encampments Alert",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "San Francisco Homelessness, Houselessness & Shelters Alert",
       "status": "ok",
-      "items": 56
+      "items": 54
     },
     {
       "source": "San Francisco Supportive Housing & Shelter Policy Alert",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 13
     },
     {
       "source": "Bay Area Regional Homelessness & Houselessness Alert",
       "status": "ok",
-      "items": 64
+      "items": 60
     }
   ],
   "items": [
@@ -350,6 +350,24 @@
       ],
       "primaryDomain": "Homelessness & housing systems",
       "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-18-SF-WATCH-ANNUAL-VIGIL-HONORING-THE-HOME-CD7CEE",
+      "publishedAt": "2026-12-18",
+      "title": "Watch Annual vigil honoring the homeless who died in SF - FOX LOCAL San Francisco",
+      "publisher": "FOX One",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObG9LYkhULXMzcTBPejI0ZUxvbDhEYjBQSmd6QlNkblYxZFloQ0pORUc2M3Z5MDhKc0ZQY1JIdmFKbnJPZDAxckE3OVdvWVowZnlIYUNsX3JMMExoNDVPVTdveDdEOVhlMjY0V2VPY3FhbXpjNFNhekdzMHlRV1Q4aGU3cGY0aTZ4SkVDbE03cW1oSFpDR1pzZEtiTVpTQ19Da2VV?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: homeless). Attributed reporting from FOX One; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-29"
     },
     {
       "id": "NA-AUTO-2026-12-17-ALA-CLEANUP-OF-LARGE-BERKELEY-HOMELESS-E-D43DB3",
