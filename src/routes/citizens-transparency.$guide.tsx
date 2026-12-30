@@ -163,7 +163,7 @@ function download(filename: string, content: string, type = "text/plain;charset=
 }
 
 const toolkits: Record<string, { name: string; content: string; mime?: string }> = {
-  "records-request": { name: "cti-records-request-tracker.csv", mime: "text/csv;charset=utf-8", content: "request_id,agency,custodian,submitted,received,determination_due,extension,production_promised,production_received,status,exemptions,appeal_due,notes\nCTI-001,,,,,,,,open,,," },
+  "records-request": { name: "cti-records-request-tracker.csv", mime: "text/csv;charset=utf-8", content: "request_id,agency,custodian,submitted,received,determination_due,extension,production_promised,production_received,status,exemptions,appeal_due,notes\nCTI-001,,,,,,,,,open,,," },
   osint: { name: "cti-evidence-log.csv", mime: "text/csv;charset=utf-8", content: "item_id,collected_at,source_title,publisher,url_or_record_id,record_date,claim_supported,original_saved,hash,status,contrary_evidence,notes\nCTI-001,,,,,,,yes/no,,lead/partial/verified/contested,," },
   "your-data": { name: "cti-personal-data-audit.csv", mime: "text/csv;charset=utf-8", content: "category,company,requested,received,report_number,error_found,disputed,deadline,result,follow_up,securely_deleted\nCredit,,,,,,,,,," },
   safety: { name: "cti-threat-model-checklist.txt", content: "CTI RESEARCH THREAT MODEL\n\nPurpose and public interest:\nPeople or institutions affected:\nSensitive data involved:\nLawful authority/access basis:\nLess intrusive alternative:\nLikely adversaries and capabilities:\nAccount/device/source risks:\nCollection minimization:\nPublication redactions:\nRight of reply:\nRetention/deletion date:\nEmergency and correction contacts:\n" },

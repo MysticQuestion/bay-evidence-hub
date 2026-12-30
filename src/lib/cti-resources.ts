@@ -149,7 +149,7 @@ export const CTI_RESOURCES: CtiResource[] = [
   },
   {
     name: "Alameda County Superior Court records",
-    url: "https://www.alameda.courts.ca.gov/online-services/domain-web",
+    url: "https://www.alameda.courts.ca.gov/public-portals",
     description: "Search available civil, criminal, family, probate, and traffic case information for Alameda County.",
     category: "Courts & law",
     level: "Regional",
@@ -173,7 +173,7 @@ export const CTI_RESOURCES: CtiResource[] = [
   },
   {
     name: "BART public records",
-    url: "https://www.bart.gov/about/bod/publicrecords",
+    url: "https://www.bart.gov/about/bod/public-records",
     description: "Request records from the Bay Area Rapid Transit District and review access instructions.",
     category: "Bay Area",
     level: "Regional",

@@ -115,7 +115,7 @@ const CTI_PROJECTS = [
 ] as const;
 
 const PROCEDURAL_CLOCKS = [
-  ["California CPRA", "10 calendar days", "Initial determination, not a production deadline. A written extension of up to 14 additional days is permitted only for defined unusual circumstances."],
+  ["California CPRA", "10 business days", "Initial determination, not a production deadline. A written extension of up to 14 business days is permitted only for defined unusual circumstances. These limits apply from January 1, 2027; before that, both were counted in calendar days."],
   ["Federal FOIA", "20 working days", "Determination period, not a promise that all records will arrive by then. Unusual circumstances, clarification, fee questions, and backlogs can affect processing."],
   ["Credit-report dispute", "Usually 30 days", "A consumer reporting company generally investigates within 30 days; some circumstances allow up to 45. Results generally follow within five business days after completion."],
   ["California privacy request", "45 calendar days", "A covered business generally responds to a request to know, delete, or correct within 45 days and may extend once for another 45 days with notice."],
