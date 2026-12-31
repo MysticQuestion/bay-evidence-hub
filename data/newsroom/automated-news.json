@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T13:47:19.429Z",
-  "generatedDatePacific": "2026-12-30",
+  "generatedAt": "2026-12-31T13:47:14.851Z",
+  "generatedDatePacific": "2026-12-31",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalItems": 48,
-  "addedLastRun": 8,
+  "totalItems": 49,
+  "addedLastRun": 1,
   "feedDiagnostics": [
     {
       "source": "Oaklandside",
@@ -47,12 +47,12 @@
     {
       "source": "Contra Costa County Homelessness & Shelters Alert",
       "status": "ok",
-      "items": 70
+      "items": 69
     },
     {
       "source": "Contra Costa Interim Housing & Street Outreach Alert",
       "status": "ok",
-      "items": 11
+      "items": 8
     },
     {
       "source": "Alameda County & Oakland Homelessness & Shelters Alert",
@@ -62,25 +62,43 @@
     {
       "source": "Alameda County Shelter Funding & Encampments Alert",
       "status": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "source": "San Francisco Homelessness, Houselessness & Shelters Alert",
       "status": "ok",
-      "items": 53
+      "items": 48
     },
     {
       "source": "San Francisco Supportive Housing & Shelter Policy Alert",
       "status": "ok",
-      "items": 14
+      "items": 10
     },
     {
       "source": "Bay Area Regional Homelessness & Houselessness Alert",
       "status": "ok",
-      "items": 59
+      "items": 55
     }
   ],
   "items": [
+    {
+      "id": "NA-AUTO-2026-12-30-ALA-TENT-FIRE-IN-BERKELEY-ENCAMPMENT-LEA-3F34DC",
+      "publishedAt": "2026-12-30",
+      "title": "Tent fire in Berkeley encampment leaves two with minor injuries",
+      "publisher": "Asbury Park Press",
+      "geography": "Berkeley · Alameda County",
+      "county": "Alameda",
+      "topic": "Encampments & street policy",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEF1RVpuUDYzZEVQbkhpeWc3ZEpOcnVkenUzRHZyTF9SN3ZVUUwyUExtNEJyVzhrQ0doTGxFc1dVd040Yms0WUlmckRXbFBVRE03d3E1ZmxkSGhGZUViYkJOdWs1QmJlbmJxMXBWaDVDQ196VmVMalhoRnNDSzBLeVUzRWhISHZSa3pLOVVOUk1NeHliSms3QmhUZmNzb3BVdzZIWElWLTNQd3RMZTFXeThjNW5DMmpZUnlrUGs1V0h0SDFXdHR1UDF1ZnUtTWhIcHc?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: encampment). Attributed reporting from Asbury Park Press; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "encampment"
+      ],
+      "primaryDomain": "Encampments & street policy",
+      "discoveredAt": "2026-12-31"
+    },
     {
       "id": "NA-AUTO-2026-12-30-SF-FAMILY-HOMELESSNESS-ROSE-IN-LAST-COU-4BDAF2",
       "publishedAt": "2026-12-30",
