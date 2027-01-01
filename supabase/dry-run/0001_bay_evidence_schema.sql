@@ -105,7 +105,7 @@ create table public.sources (
   annotation         text not null,
   why_it_matters     text,
   best_used_for      text,
-  -- Evidence / freshness governance (optional until the 2027-01-01 cutover)
+  -- Evidence / freshness governance (optional until the 2027-01-31 cutover)
   registry_id        text,
   published_at       date,
   retrieved_at       date,
