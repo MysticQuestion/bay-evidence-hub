@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T21:28:56.911Z",
+  "generatedAt": "2027-01-01T21:27:51.358Z",
   "cadence": "weekly",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalSyntheses": 2,
+  "totalSyntheses": 3,
   "reports": [
     {
       "slug": "weekly-evidence-brief-2026-w51",
@@ -781,6 +781,368 @@
       ],
       "registryIds": [
         "WEEKLY-SYNTHESIS-2026-W52"
+      ]
+    },
+    {
+      "slug": "weekly-evidence-brief-2026-w53",
+      "number": "15",
+      "series": "Weekly Evidence Brief",
+      "method": "authored",
+      "publishedDate": "2027-01-01",
+      "windowStart": "2026-12-26",
+      "displayDate": "Week of Dec. 26, 2026–Jan. 1, 2027",
+      "reviewedDate": "January 1, 2027",
+      "status": "WEEKLY NEWS SYNTHESIS · Written from 18 cited news reports and public records. News reports are attributed to the outlet; Bay Evidence has not independently verified them.",
+      "title": "HUD takes its homelessness grant fight to the Supreme Court as the January 1 renewal date arrives",
+      "subtitle": "HUD asked the justices on December 28 to suspend the ruling against its new grant rules. In San Francisco, storm shelter was extended through January 3 and new reporting looked at a rise in homeless families.",
+      "summary": "HUD asked the Supreme Court to let it use its new homelessness grant conditions while it appeals. The challengers must answer by January 4. HUD told the court it could not finish its first awards before early February, which points to automatic renewals for some expiring grants. San Francisco kept storm shelter open through January 3, and its count found 27 percent more homeless children than in 2024.",
+      "geography": "Alameda, Contra Costa & San Francisco Counties",
+      "keyFigures": [
+        {
+          "value": "Jan. 4",
+          "label": "Supreme Court response due",
+          "note": "Justice Ketanji Brown Jackson asked the challengers to respond by 2 p.m. Eastern. [2]"
+        },
+        {
+          "value": "$415M",
+          "label": "Grants HUD says would renew automatically",
+          "note": "HUD's national estimate, just over 10 percent of 2026 Continuum of Care money. [1]"
+        },
+        {
+          "value": "786",
+          "label": "Homeless children counted in San Francisco",
+          "note": "Up from 618 in 2024. Advocates say a change in method makes the two counts hard to compare. [8]"
+        },
+        {
+          "value": "2,260",
+          "label": "People counted as homeless in Contra Costa in 2026",
+          "note": "Up from 2,118 in 2025 and below 2,843 in 2024. [11]"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The week in brief",
+          "paragraphs": [
+            "The federal dispute over homelessness grants reached the Supreme Court on December 28. HUD wants to apply its new grant conditions while its appeal continues. [1] Nothing had been decided when we checked the docket on January 1. [2]",
+            "Locally, a strong storm flooded parts of the Bay Area on December 29 and 30, including stretches of Mission Boulevard in Hayward. [7] San Francisco kept its storm shelters open longer. We found no published figures on how many unhoused people used shelter or were displaced by flooding in the three counties."
+          ]
+        },
+        {
+          "heading": "Federal grants: the case moves to the Supreme Court",
+          "paragraphs": [
+            "Last week's report asked whether HUD would announce awards before January 1. HUD's own filing says it could not. The department told the court it expects to make its first group of awards, known as Tier 1, by early February, and gave February 5 as its best estimate. [1]",
+            "HUD is asking for two things: a stay of the November 20 ruling during the appeal, and an immediate short pause on the order to make Tier 1 awards. It argues that awards made under the court's terms probably could not be undone. [1] The National Homelessness Law Center, which opposes HUD's changes, says they would have pushed at least 97,000 formerly homeless people back into shelters or onto the streets. [3] Both are arguments by parties with a stake in the outcome.",
+            "The First Circuit panel had denied a similar request on December 21, saying the government had \"not met their burden\" for a stay. We have now read that part of the order, which we could not open last week. [4]",
+            "If HUD had made no final awards before January 1, the stopgap spending law requires it to renew grants expiring from January through March for 12 months without competition. [5] HUD puts those renewals at about $415 million nationally. [1] Grants that expire after March 31 are not covered, which the National Alliance to End Homelessness, a plaintiff, calls unresolved. [6]",
+            "We found no HUD notice confirming that renewals have begun, and no public list of which grants in Alameda, Contra Costa or San Francisco expire in those three months. Programs should rely on notices from HUD or their county, not on this report."
+          ]
+        },
+        {
+          "heading": "San Francisco: storm shelter through January 3",
+          "paragraphs": [
+            "The city extended its cold and wet weather shelter, which had been due to end December 28. It now runs through January 3, and guests must leave on January 4. People can walk up without a referral, first come, first served, at 711 Post Street, Next Door (1001 Polk), Sanctuary (201 8th St.), St. Mary's Cathedral (1111 Gough) and Canon Kip (705 Natoma). Hours differ by site and by night, so check the city page first. It does not say how many spaces are open. [9]",
+            "One site lasts longer. The 30 added overnight beds at Canon Kip are scheduled through March 28. [10]"
+          ]
+        },
+        {
+          "heading": "San Francisco: more homeless families, and a dispute over what to fund",
+          "paragraphs": [
+            "The San Francisco Examiner reviewed the city's family numbers on December 30. The 2026 count found 465 homeless family households, up from 405 in 2024, and 786 children, up from 618. Nearly a quarter of the children were unsheltered. Advocates told the paper that changes in how the count was done make the years hard to compare. [8]",
+            "As of October, 96 families were waiting for shelter, with an average wait of 39 days. Shelter stays for families are capped at 90 days, with extensions available. The city's homelessness department says the average stay has not changed since the cap returned. [8]",
+            "Two proposals are pending, and neither is a decision. Supervisor Jackie Fielder wants $12.8 million for subsidies lasting at least five years for up to 60 families. Mayor Daniel Lurie wants to move more Proposition C money, from the city's 2018 business tax for homelessness, toward prevention such as rental assistance and eviction defense. [8] Behind Fielder's plan is a city controller finding that 48 percent of families who received two-year subsidies became homeless again after the help ended. [12]",
+            "By our calculation, Fielder's plan comes to about $213,000 per family over five years, or roughly $3,600 a month, if all 60 places are filled and the money goes only to subsidies. We have not seen the legislation's own budget."
+          ]
+        },
+        {
+          "heading": "San Francisco: RESET's wider intake",
+          "paragraphs": [
+            "The RESET sobering center was due to begin taking people from more neighborhoods on January 1. CBS News Bay Area lists the Mission, Tenderloin, Lower Nob Hill and Hayes Valley. It reports more than 3,500 admissions since May, average use under 30 percent of capacity, and referrals declined in seven of ten completed stays. Supervisor Bilal Mahmood supports the expansion. Alex Ludlum of the SoMa West Community Benefit District calls the center ineffective. [13]",
+            "Last week we cited Mission Local's figure of about 18 percent of capacity. [14] The two outlets may be measuring different periods or using different methods. We could not reconcile them. We also found no report confirming that the wider intake began on schedule."
+          ]
+        },
+        {
+          "heading": "Alameda County: a quiet week, with Measure W unanswered",
+          "paragraphs": [
+            "We could not find an agenda, minutes or news report for the supervisors' December 30 work session on Measure W, so we cannot say whether it took place or what it decided. We also found no published findings on the December injury of Carl Moncrease, who was run over by an Oakland Public Works machine. [15]",
+            "Burglars took a safe from St. John's Episcopal Church in the Oakland hills. It held at least $3,000 in Christmas and funeral offerings, some of it meant to feed unhoused people, church members told KTVU. [16]"
+          ]
+        },
+        {
+          "heading": "Contra Costa County: a year-end look",
+          "paragraphs": [
+            "A year-end review by ContraCosta.news put homelessness among the county's ten biggest stories of 2026. It lists 2,260 people in the 2026 count, compared with 2,118 in 2025 and 2,843 in 2024. [11] By our calculation that is up about 7 percent in a year and down about 21 percent in two. A one-night count is an estimate, not a total of everyone who was homeless that year.",
+            "The same review describes Antioch's difficulty keeping a consistent warming center program. [11] Staff had asked the council for up to $110,000 to run the Water Park site through January 31. [17] We still have not seen minutes recording the December 15 vote."
+          ]
+        },
+        {
+          "heading": "State: new eviction court rules take effect",
+          "paragraphs": [
+            "Two state changes to eviction cases were due by January 1. Landlords filing in court must now state the date, time and place a notice was served, as well as how. The state's Judicial Council must also provide a summons form in English, Spanish, Chinese, Tagalog, Vietnamese and Korean. [18]",
+            "A separate law adds a defense for tenants who fell behind because their household's Social Security benefits were stopped, delayed or cut through no fault of their own. If the tenant gives enough evidence, the court must pause the case until 14 days after benefits resume or for six months, whichever comes first. [18] This is a summary, not legal advice. Tenants with court papers should contact legal aid quickly, because response deadlines are short."
+          ]
+        },
+        {
+          "heading": "What connects these stories",
+          "paragraphs": [
+            "This is our analysis. The week's disputes are mostly about time: how long help lasts. Automatic federal renewals run 12 months and reach only grants expiring by March. San Francisco is weighing five-year subsidies against a record of two-year ones that often ended in a return to homelessness. Storm shelter closes on a set date, whatever the next forecast says.",
+            "The federal case could change local plans quickly. A Supreme Court order could come any time after January 4, and counties would have to respond with many of the same grants still undecided."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Dates to watch",
+        "columns": [
+          "Date",
+          "What happens",
+          "Where"
+        ],
+        "rows": [
+          [
+            "Jan. 3",
+            "San Francisco's storm shelter activation ends; guests leave Jan. 4",
+            "San Francisco"
+          ],
+          [
+            "Jan. 4",
+            "Challengers' response due at the Supreme Court",
+            "All three counties"
+          ],
+          [
+            "Early to mid-Jan.",
+            "Opportunity Village warming center expected to open",
+            "Antioch"
+          ],
+          [
+            "Jan. 28",
+            "Court hearing on the nonpayment eviction ordinance",
+            "San Francisco"
+          ],
+          [
+            "Jan. 31",
+            "Proposed end of the Water Park warming center",
+            "Antioch"
+          ],
+          [
+            "Feb. 5",
+            "HUD's best estimate for its first 2026 awards",
+            "All three counties"
+          ],
+          [
+            "Feb. 11",
+            "First Circuit hears HUD's appeal",
+            "All three counties"
+          ],
+          [
+            "March 19",
+            "Federal stopgap funding expires",
+            "All three counties"
+          ]
+        ],
+        "note": "Dates come from the sources cited here and in last week's report, and can change."
+      },
+      "claims": [
+        {
+          "claim": "HUD asked the Supreme Court on December 28 to suspend the ruling against its 2026 grant conditions.",
+          "label": "VERIFIED",
+          "basis": "Application and docket, No. 26A921. [1, 2]"
+        },
+        {
+          "claim": "HUD did not expect to make its first 2026 awards before early February.",
+          "label": "VERIFIED",
+          "basis": "HUD's own statement to the court. It is an estimate, not a commitment. [1]"
+        },
+        {
+          "claim": "Automatic renewals have started for local grants expiring January through March.",
+          "label": "UNVERIFIED",
+          "basis": "The law calls for them if no final awards were made, but we found no HUD notice or local list. [5]"
+        },
+        {
+          "claim": "San Francisco's storm shelter activation runs through January 3.",
+          "label": "VERIFIED",
+          "basis": "City department page. It does not give capacity or occupancy. [9]"
+        },
+        {
+          "claim": "The number of homeless children in San Francisco rose 27 percent from 2024 to 2026.",
+          "label": "DOCUMENTED CLAIM",
+          "basis": "City count figures reported by the Examiner. Advocates question the comparison because the method changed. [8]"
+        },
+        {
+          "claim": "This week's actions reduced homelessness in the three counties.",
+          "label": "UNVERIFIED",
+          "basis": "No source published this week measures that."
+        }
+      ],
+      "limits": [
+        "This report covers what was published or updated from December 26 to January 1, plus earlier items needed for context. New Year's week coverage is thin.",
+        "Some pages could not be opened, including San Francisco Chronicle stories, Berkeleyside's storm and year-end coverage, and Alameda County's meeting list. Stories only they carried may be missing.",
+        "We found little new reporting on homelessness in Alameda or Contra Costa this week. That reflects reporting, not need."
+      ],
+      "openQuestions": [
+        "Will the Supreme Court pause the ruling, and will it act before HUD's February 5 estimate?",
+        "Which Alameda, Contra Costa and San Francisco grants expire between January and March, and has HUD told those programs they will be renewed?",
+        "Did Alameda County supervisors meet on Measure W on December 30, and what did they decide?",
+        "How many unhoused people were displaced by this week's flooding, and how full were the storm shelters?",
+        "What did Oakland's review of the Mandela Parkway injury find?"
+      ],
+      "sources": [
+        {
+          "title": "Application for a stay, HUD v. National Alliance to End Homelessness, No. 26A921",
+          "publisher": "U.S. Solicitor General, filed with the Supreme Court",
+          "date": "December 28, 2026",
+          "url": "https://www.supremecourt.gov/DocketPDF/26/26A921/438679/20261228093250603_HUD_v_NAEH_SCT_stay_file.pdf",
+          "sourceClass": "LEGAL",
+          "note": "The government's filing; its arguments are those of a party"
+        },
+        {
+          "title": "Docket, No. 26A921",
+          "publisher": "Supreme Court of the United States",
+          "date": "checked January 1, 2027",
+          "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a921.html",
+          "sourceClass": "LEGAL"
+        },
+        {
+          "title": "HUD Asks Supreme Court to Pause Ruling Blocking Its $4 Billion Homelessness Grant Overhaul",
+          "publisher": "Weekly Real Estate News",
+          "date": "December 29, 2026",
+          "url": "https://wrenews.com/hud-supreme-court-stay-homelessness-grant-overhaul/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "Order denying stay pending appeal, First Circuit, Nos. 26-2354 and 26-2355, in the application's appendix",
+          "publisher": "U.S. Court of Appeals for the First Circuit",
+          "date": "December 21, 2026",
+          "url": "https://www.supremecourt.gov/DocketPDF/26/26A921/438679/20261228093321163_HUD_v_NAEH_stay_Appendix_file.pdf",
+          "sourceClass": "LEGAL",
+          "note": "Read in part; the copy we could open cut off before the end of the order"
+        },
+        {
+          "title": "H.R. 1520, Further Continuing Appropriations Act, enrolled text, section 175",
+          "publisher": "U.S. Congress, via GovInfo",
+          "date": "December 2026",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm",
+          "sourceClass": "LEGAL",
+          "note": "Reviewed by Bay Evidence December 15"
+        },
+        {
+          "title": "What the Continuing Resolution Means for Homelessness Funding",
+          "publisher": "National Alliance to End Homelessness",
+          "date": "December 17, 2026",
+          "url": "https://endhomelessness.org/blog/what-the-continuing-resolution-means-for-homelessness-funding/",
+          "sourceClass": "LEGAL",
+          "note": "Explanation by a plaintiff in the case"
+        },
+        {
+          "title": "Blizzard conditions and flooding hit Northern California",
+          "publisher": "NBC Bay Area",
+          "date": "December 30, 2026",
+          "url": "https://www.nbcbayarea.com/news/california/california-storm-wednesday/4197891/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "Looking back on the recent rise in family homelessness",
+          "publisher": "San Francisco Examiner",
+          "date": "December 30, 2026",
+          "url": "https://www.sfexaminer.com/news/the-city/looking-back-on-the-recent-rise-in-family-homelessness/article_42d55295-7afb-49bd-ac6e-d464af98e506.html",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "Inclement weather protocol, December 20, 2026 to January 3, 2027",
+          "publisher": "San Francisco Department of Homelessness and Supportive Housing",
+          "date": "checked January 1, 2027",
+          "url": "https://www.sf.gov/inclement-weather-protocol-for-dec-20-and-dec-23-2026",
+          "sourceClass": "OFFICIAL EVIDENCE"
+        },
+        {
+          "title": "HSH Winter Shelter Expansion",
+          "publisher": "San Francisco Department of Homelessness and Supportive Housing",
+          "date": "2026-27 season",
+          "url": "https://www.sf.gov/hsh-winter-shelter-expansion",
+          "sourceClass": "OFFICIAL EVIDENCE"
+        },
+        {
+          "title": "2026 in Review: 10 Stories That Shaped Contra Costa County",
+          "publisher": "ContraCosta.news",
+          "date": "December 31, 2026",
+          "url": "https://contracosta.news/2026/12/31/2026-in-review-10-stories-that-shaped-contra-costa-county/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "S.F. supervisor asks to divert $12.8M toward homeless families",
+          "publisher": "Mission Local",
+          "date": "December 15, 2026; updated December 17",
+          "url": "https://missionlocal.org/2026/12/sf-supervisor-jackie-fielder-homeless-families/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "San Francisco expanding its \"RESET\" sobering centers beginning in 2027",
+          "publisher": "CBS News Bay Area",
+          "date": "December 27, 2026",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-expanding-reset-sobering-centers-2027/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "Lurie's RESET expansion reignites fears of 'containment zone' in SoMa",
+          "publisher": "Mission Local",
+          "date": "December 23, 2026",
+          "url": "https://missionlocal.org/2026/12/luries-reset-expansion-reignites-fears-of-containment-zone-in-soma/",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "Oakland City Landscaping Machine Runs Over Unhoused Man, Leaving Him With Serious Injuries",
+          "publisher": "KQED",
+          "date": "December 18, 2026",
+          "url": "https://www.kqed.org/news/12114903/oakland-city-landscaping-machine-runs-over-unhoused-man-leaving-him-with-serious-injuries",
+          "sourceClass": "JOURNALISM",
+          "note": "Background on the injury"
+        },
+        {
+          "title": "Burglars steal money meant to feed unhoused people from Oakland Hills church",
+          "publisher": "KTVU",
+          "date": "December 29, 2026",
+          "url": "https://www.ktvu.com/news/oakland-hills-church-burglary-donations-stolen",
+          "sourceClass": "JOURNALISM"
+        },
+        {
+          "title": "Antioch Looks to Increase Spending on Warming Center, More Funds Needed for Nick Rodriguez Building",
+          "publisher": "ContraCosta.news",
+          "date": "December 12, 2026",
+          "url": "https://contracosta.news/2026/12/12/antioch-looks-to-increase-spending-on-warming-center-more-funds-needed-for-nick-rodriguez-building/",
+          "sourceClass": "JOURNALISM",
+          "note": "Describes the staff request before the vote"
+        },
+        {
+          "title": "Unlawful Detainer: Form Revisions to Implement Assembly Bills 246, 747, and 863",
+          "publisher": "Judicial Council of California",
+          "date": "2026",
+          "url": "https://courts.ca.gov/system/files/itc/spr26-07.pdf",
+          "sourceClass": "OFFICIAL EVIDENCE",
+          "note": "Explains the laws and proposed court forms"
+        }
+      ],
+      "related": [
+        {
+          "label": "Alameda County's $64.6 million federal grant stake",
+          "href": "/reports/ca502-hud-coc-renewals-at-stake"
+        },
+        {
+          "label": "Last week's report",
+          "href": "/reports/weekly-evidence-brief-2026-w52"
+        },
+        {
+          "label": "Get help now",
+          "href": "/help-now"
+        },
+        {
+          "label": "Newsroom",
+          "href": "/newsroom"
+        },
+        {
+          "label": "Corrections",
+          "href": "/corrections"
+        }
+      ],
+      "registryIds": [
+        "WEEKLY-SYNTHESIS-2026-W53"
       ]
     }
   ]
