@@ -359,8 +359,9 @@ ${issue.memos
 const dayCell = (e) => {
   const short = { month: "short", day: "numeric" };
   const weekday = { weekday: "long" };
+  const sameMonth = e.endDate?.slice(0, 7) === e.date.slice(0, 7);
   const range = e.endDate
-    ? `${formatDate(e.date, short)}–${formatDate(e.endDate, { day: "numeric" })}`
+    ? `${formatDate(e.date, short)}–${formatDate(e.endDate, sameMonth ? { day: "numeric" } : short)}`
     : formatDate(e.date, short);
   const days = e.endDate
     ? `${formatDate(e.date, { weekday: "short" })}–${formatDate(e.endDate, { weekday: "short" })}`

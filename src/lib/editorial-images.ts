@@ -79,7 +79,7 @@ export const EDITORIAL_IMAGES = {
   },
   records: {
     src: supplied("golden-gate-fog-study.jpg"),
-    alt: "Golden Gate Bridge tower emerging through illuminated fog",
+    alt: "Sun low in a streaked sky above dark city rooftops and hills",
     caption: "Records clarify what public systems reveal, obscure, measure, and leave unresolved.",
     credit: photographerCredit,
     license: photographerLicense,
@@ -89,7 +89,7 @@ export const EDITORIAL_IMAGES = {
   },
   interlude: {
     src: supplied("golden-gate-moon-clouds.jpg"),
-    alt: "Full moon rising above clouds and the Golden Gate Bridge",
+    alt: "San Francisco skyline in silhouette beneath an orange and purple sunset",
     caption: "Geography is not decoration: land, water, weather, infrastructure, and jurisdiction shape every public system the newsroom follows.",
     credit: photographerCredit,
     license: photographerLicense,

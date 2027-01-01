@@ -2,8 +2,8 @@
   "period": "2027-01",
   "periodLabel": "January 2027",
   "issueNumber": 1,
-  "version": "1.0",
-  "publishedDate": "2026-12-25",
+  "version": "1.1",
+  "publishedDate": "2026-12-31",
   "reviewedThrough": "December 25, 2026",
   "geography": "Alameda · Contra Costa · San Francisco",
   "headline": "Shelter money moves, and the federal rules are still in court",
@@ -23,7 +23,7 @@
       "region": "Alameda County",
       "items": [
         { "status": "Approved", "title": "Supervisors back a $50 million shelter pool", "text": "The Board voted December 8 for a master contract of up to $49,952,956 to pay for 813 emergency shelter beds from January 1, 2027 to June 30, 2028. The vote is confirmed from the meeting recording. When we last checked, on December 16, the official minutes were not posted. Approval does not mean every agreement has been signed or paid.", "refs": ["bos-shelter", "be-news"] },
-        { "status": "Direction only", "title": "Measure W leans toward an 80/20 split", "text": "At a December 10 work session, supervisors steered staff toward giving 80 percent of the county sales tax to homelessness and housing and 20 percent to other safety-net services. There was no formal vote. The next session is December 30.", "refs": ["bos-w", "be-news"] },
+        { "status": "Direction only", "title": "Measure W leans toward an 80/20 split", "text": "At a December 10 work session, supervisors steered staff toward giving 80 percent of the county sales tax to homelessness and housing and 20 percent to other safety-net services. There was no formal vote. A follow-up session was set for December 30. We have not confirmed what happened there.", "refs": ["bos-w", "be-news"] },
         { "status": "Reported", "title": "Oakland city machine runs over a man near his tent", "text": "An unhoused man was seriously hurt near 24th Street and Mandela Parkway when a Public Works loader ran over him. The city said staff were not carrying out an official encampment closure at the time and that the operator was placed on leave.", "refs": ["kqed-machine"] },
         { "status": "In court", "title": "Berkeley’s 600-foot preschool buffer is challenged", "text": "The Berkeley Homeless Union asked a federal judge to pause enforcement of the rule, which bars camping near 117 licensed childcare sites, against its members. We found no ruling on that request as of December 25.", "refs": ["scanner-buffer"] },
         { "status": "Never paid", "title": "Oakland’s church safe-parking grant was not signed", "text": "Oakland authorized up to $450,000 in 2023 for church-run safe parking. The city told Oakland North that no contract was ever signed and no money was paid.", "refs": ["on-parking"] }
@@ -85,7 +85,7 @@
       ],
       "known": "Supervisors gave direction toward 80/20 and toward a reserve. They plan to review the split each year.",
       "unknown": "The size of the reserve, who will oversee the money, and which programs get it.",
-      "watch": "The 10 a.m. work session on December 30.",
+      "watch": "Results of the work session set for December 30, which we have not confirmed.",
       "refs": ["bos-w", "be-news"]
     },
     {
@@ -102,10 +102,8 @@
     }
   ],
   "calendar": [
-    { "date": "2026-12-28", "kind": "Deadline", "place": "San Francisco", "title": "Last scheduled night of the Cold and Wet Weather Protocol", "text": "Extra mats at Next Door, Sanctuary, St. Mary’s Cathedral and Canon Kip. The city has extended these dates before, so check sf.gov or call 311.", "refs": ["sf-cold"] },
-    { "date": "2026-12-30", "kind": "Meeting", "place": "Alameda County", "title": "Measure W work session, 10 a.m.", "text": "Board of Supervisors special session. Check the posted agenda for the room and how to comment.", "refs": ["be-news"] },
-    { "date": "2026-12-31", "kind": "Deadline", "place": "Statewide", "title": "Covered California: enroll for coverage all year", "text": "Pick a plan by December 31 for coverage that starts January 1. Call 800-300-1506, open until 8 p.m. December 30 and 31.", "refs": ["coveredca"] },
     { "date": "2027-01-01", "kind": "New rule", "place": "Statewide", "title": "New rules for serving eviction papers", "text": "AB 747 takes effect. Alameda County’s new shelter contract period also starts.", "refs": ["ab747", "bos-shelter"] },
+    { "date": "2027-01-03", "kind": "Deadline", "place": "San Francisco", "title": "Last scheduled night of the Cold and Wet Weather Protocol", "text": "Extra mats at 711 Post St., Next Door, Sanctuary, St. Mary’s Cathedral and Canon Kip, first come, first served. The city extended this from December 28 and may again, so check sf.gov or call 311.", "refs": ["sf-cold"] },
     { "date": "2027-01-04", "kind": "Reopens", "place": "Alameda · Contra Costa", "title": "Bay Area Legal Aid phone lines reopen", "text": "The advice line and both Tenants’ Rights Lines are closed December 21 through January 1.", "refs": ["baylegal"] },
     { "date": "2027-01-05", "kind": "Deadline", "place": "Federal", "title": "HUD due to publish new Tier 2 grant terms", "text": "Set by a December 4 court order. Applicants would then have 60 days to apply.", "refs": ["dri-dec4"] },
     { "date": "2027-01-05", "kind": "Moves", "place": "City of Alameda", "title": "Warming shelter returns to Christ Episcopal Church", "text": "1700 Santa Clara Ave. from January 5 to February 9. Through January 4 it is at Trinity Lutheran, 1323 Central Ave.", "refs": ["ac-winter"] },
@@ -116,7 +114,7 @@
     { "date": "2027-01-22", "kind": "Moves", "place": "San Francisco", "title": "Interfaith Winter Shelter moves to St. Mark’s Lutheran", "text": "1111 O’Farrell St., 50 beds, through February 15. Before that it is at St. Mary’s Cathedral, 1111 Gough St. Doors open at 6 p.m.", "refs": ["sf-interfaith"] },
     { "date": "2027-01-27", "kind": "Meeting", "place": "Oakland", "title": "Commission on Homelessness, 5 p.m.", "text": "Regular fourth-Wednesday meeting, Hearing Room 1, City Hall. In person only. Dates can change, so check the city’s page first.", "refs": ["oak-coh"] },
     { "date": "2027-01-28", "kind": "Event", "place": "Contra Costa", "title": "2027 Point-in-Time Count, 5:30 to 9:30 a.m.", "text": "Questions: PITcount@cchealth.org.", "refs": ["patch-pit"] },
-    { "date": "2027-01-31", "kind": "Deadline", "place": "Statewide", "title": "Covered California open enrollment ends", "text": "Last day to choose a 2027 plan without a qualifying life event.", "refs": ["coveredca"] },
+    { "date": "2027-01-31", "kind": "Deadline", "place": "Statewide", "title": "Covered California open enrollment ends", "text": "Last day to choose a 2027 plan without a qualifying life event. Call 800-300-1506.", "refs": ["coveredca"] },
     { "date": "2027-01-31", "kind": "Ends", "place": "Antioch", "title": "Warming center funding at the Water Park runs out", "text": "The city plans a longer-term center at Opportunity Village.", "refs": ["antioch-staff", "antioch-herald"] }
   ],
   "lookingAhead": [

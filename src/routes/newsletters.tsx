@@ -59,7 +59,8 @@ function NewslettersPage() {
               </h2>
               <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
                 News briefs, short memos, upcoming dates and deadlines, and a three-county help
-                directory at the back.
+                directory at the back. Cover photograph by Stu Berman / @stuinsf. Used with
+                permission.
               </p>
             </div>
 
@@ -112,10 +113,7 @@ function NewslettersPage() {
               <div className="small-caps text-xs text-brick">
                 Automated monthly synthesis · Web, Print &amp; Email editions
               </div>
-              <h2
-                id="automated-letters-heading"
-                className="mt-2 font-serif text-3xl md:text-4xl"
-              >
+              <h2 id="automated-letters-heading" className="mt-2 font-serif text-3xl md:text-4xl">
                 Monthly Evidence Digest Letters
               </h2>
             </div>
