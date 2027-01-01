@@ -79,7 +79,7 @@ export interface Source {
 
   // ------------------------------------------------------------------
   // Evidence / freshness governance (DATA_GOVERNANCE.md §1–3).
-  // All optional through the 2027-01-01 cutover; see
+  // All optional through the 2027-01-31 cutover; see
   // scripts/validate-evidence-schema.mjs and DESIGN_CONSTITUTION.md.
   // ------------------------------------------------------------------
   /** ID linking to data/source-registry.json (fills in gaps). */

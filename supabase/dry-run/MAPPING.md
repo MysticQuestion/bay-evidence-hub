@@ -37,7 +37,7 @@ No duplicate primary keys, no orphaned foreign keys, no NOT NULL violations.
   this corpus size.
 - **`referencePeriod: { start, end }` becomes a `daterange`**, so overlap
   queries for indicator comparability are native.
-- **Governance columns stay nullable** through the documented 2027-01-01
+- **Governance columns stay nullable** through the documented 2027-01-31
   cutover, matching `scripts/validate-evidence-schema.mjs`. After cutover the
   promotion migration adds `NOT NULL` on `published_at`, `retrieved_at`,
   `last_reviewed_at`, `expected_cadence`, and `quality`.

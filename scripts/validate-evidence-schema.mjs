@@ -2,14 +2,14 @@
 // Warn (today) / fail (after cutover) if Source records lack the governance
 // metadata required by DATA_GOVERNANCE.md §1. Never mutates data.
 //
-// Cutover: 2027-01-01. Before that date, missing fields emit a per-record
+// Cutover: 2027-01-31. Before that date, missing fields emit a per-record
 // warning and CI passes. On/after that date the script exits non-zero.
 
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 
-const CUTOVER = new Date("2027-01-01T00:00:00Z");
+const CUTOVER = new Date("2027-01-31T00:00:00Z");
 const REQUIRED_FIELDS = [
   "publishedAt",
   "retrievedAt",

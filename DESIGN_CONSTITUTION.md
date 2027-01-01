@@ -81,7 +81,7 @@ richer provenance footer is reserved for detail contexts.
 
 New evidence / freshness governance fields on the `Source` type are
 **optional** at first. The validator (`scripts/validate-evidence-schema.mjs`)
-emits per-record warnings today and **hard-fails CI after 2027-01-01**.
+emits per-record warnings today and **hard-fails CI after 2027-01-31**.
 Records lacking required governance metadata display a neutral
 `Pending review` / `Unknown cadence` badge — never a fabricated value.
 
