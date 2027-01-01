@@ -5136,10 +5136,11 @@
         "current_route": null,
         "first_publication": null,
         "publication_state": "held",
-        "subject": "Golden Gate Bridge tower in fog",
+        "other_uses": ["PDF newsletter page footers (from January 2027)"],
+        "subject": "Sunset sky over city rooftops and hills",
         "location": "San Francisco, California",
         "editorial_relevance": "Held. The document archive is not decorated with scenery.",
-        "alt": "Golden Gate Bridge tower emerging through illuminated fog",
+        "alt": "Sun low in a streaked sky above dark city rooftops and hills",
         "caption": "Records clarify what public systems reveal, obscure, measure, and leave unresolved."
       },
       {
@@ -5198,10 +5199,11 @@
         "current_route": null,
         "first_publication": null,
         "publication_state": "held",
-        "subject": "Moon and clouds over the Golden Gate Bridge",
+        "other_uses": ["PDF newsletter cover and page headers; cover thumbnail in the site footer and on /newsletters (from January 2027)"],
+        "subject": "San Francisco skyline at sunset, seen over city rooftops",
         "location": "San Francisco, California",
         "editorial_relevance": "Held. Removed from the homepage so the lead is editorial, not atmospheric.",
-        "alt": "Full moon rising above clouds and the Golden Gate Bridge",
+        "alt": "San Francisco skyline in silhouette beneath an orange and purple sunset",
         "caption": "Geography is not decoration: land, water, weather, infrastructure, and jurisdiction shape every public system the newsroom follows."
       }
     ],
