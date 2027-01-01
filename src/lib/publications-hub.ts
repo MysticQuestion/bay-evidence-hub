@@ -41,7 +41,41 @@ export interface InstitutionalKit {
   }[];
 }
 
+export const SPANISH_SERVICE_GUIDES = [
+  {
+    id: "FLYER-OAK-BER-ES-2026-12",
+    title: "Vivienda y orientación legal",
+    subtitle: "Oakland y Berkeley",
+    category: "Public-service flyer",
+    geography: "Oakland · Berkeley",
+    edition: "26 de diciembre de 2026",
+    formatNote: "Español · 1 página · PDF",
+    summary:
+      "Teléfonos para solicitar albergue, orientación migratoria y ayuda con beneficios públicos en el condado de Alameda.",
+    caution:
+      "Cada programa tiene sus propios requisitos. Llame antes de acudir para confirmar horarios y disponibilidad.",
+    downloadUrl: "/downloads/oakland-berkeley-vivienda-orientacion-legal-es.pdf",
+    downloadFilename: "Guia_de_apoyo_Oakland_Berkeley.pdf",
+  },
+  {
+    id: "FLYER-OAK-BACS-ES-2026-12",
+    title: "Servicios de BACS en Oakland",
+    subtitle: "Bay Area Community Services",
+    category: "Public-service flyer",
+    geography: "Oakland",
+    edition: "26 de diciembre de 2026",
+    formatNote: "Español · 1 página · PDF",
+    summary:
+      "Direcciones, horarios y teléfonos para pedir ayuda con la vivienda, la renta atrasada, el empleo y la salud mental.",
+    caution:
+      "La evaluación no garantiza alojamiento. Para consultar opciones de albergue esta noche, llame al 211.",
+    downloadUrl: "/downloads/oakland-servicios-bacs-es.pdf",
+    downloadFilename: "Guia_BACS_Oakland.pdf",
+  },
+] as const satisfies readonly PublicFlyerItem[];
+
 export const PUBLIC_FLYERS_AND_GUIDES: readonly PublicFlyerItem[] = [
+  ...SPANISH_SERVICE_GUIDES,
   {
     id: "FLYER-OAK-211-2026-11",
     title: "Oakland 2-1-1 Shelter & Local Assistance Flyer",

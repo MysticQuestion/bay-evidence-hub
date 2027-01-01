@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { Download } from "lucide-react";
 import { NEWS_ARCHIVE_LISTED } from "@/lib/news-archive";
 import { BREAKING_DEVELOPMENTS } from "@/lib/breaking-developments";
 import { PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
@@ -6,6 +7,7 @@ import { SPEND_ROWS } from "@/lib/data/spending";
 import { ALL_ONLINE_REPORTS } from "@/lib/reports/weekly-syntheses";
 import {
   PUBLIC_FLYERS_AND_GUIDES,
+  SPANISH_SERVICE_GUIDES,
   NEWSLETTER_DIGEST_ISSUES,
   INSTITUTIONAL_KITS,
 } from "@/lib/publications-hub";
@@ -56,6 +58,35 @@ function HomePage() {
 
   return (
     <div className="bay-home">
+      <section
+        id="guias-en-espanol"
+        lang="es"
+        aria-labelledby="guias-label"
+        className="border-b border-border bg-muted/40"
+      >
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-3 sm:px-6 lg:flex-row lg:items-center lg:gap-6">
+          <p id="guias-label" className="shrink-0 text-sm font-semibold">
+            Guías en español
+          </p>
+          <div className="grid flex-1 gap-2 md:grid-cols-2">
+            {SPANISH_SERVICE_GUIDES.map((guide) => (
+              <a
+                key={guide.id}
+                href={guide.downloadUrl}
+                download={guide.downloadFilename}
+                type="application/pdf"
+                hrefLang="es"
+                className="flex min-h-11 items-center gap-3 rounded-md border border-border bg-background px-3 py-2 text-sm font-semibold leading-snug hover:border-current hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+              >
+                <Download className="size-4 shrink-0" aria-hidden="true" />
+                <span>{guide.title}</span>
+                <span className="ml-auto shrink-0 text-xs font-medium">Descargar PDF</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* 1. Authoritative Investigative Mission Hero (dark black/blue surface in both themes) */}
       <section className="home-feature relative overflow-hidden border-b border-border bg-[#070f1d] text-[#f3f7fb]">
         <div
