@@ -66,9 +66,9 @@ const QUICK_JUMP_ITEMS: readonly {
   },
   {
     code: "ES",
-    title: "Folletos, Directorios y Manuales en Español",
-    subtitle: "Las 13 publicaciones imprimibles en español organizadas al final de /resources",
-    href: "/resources#folletos-en-espanol",
+    title: "Centro de Recursos, Guías Comunitarias y Directorios en Español",
+    subtitle: "Las guías de Oakland/Berkeley y BACS, los 13 PDFs en español y el mapa interactivo",
+    href: "/espanol",
   },
   {
     code: "HELP",

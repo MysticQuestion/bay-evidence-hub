@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import {
   FileDown,
   ExternalLink,
@@ -229,6 +229,25 @@ function ResourcesPage() {
 
   const masterPacket = BILINGUAL_FLYER_CATALOG.find((f) => f.id === "BE-RES-00");
 
+  const jumpBarRef = useRef<HTMLDivElement>(null);
+  const [stickyOffset, setStickyOffset] = useState({ top: 0, scroll: 80 });
+
+  // The jump bar sticks below the global header, whose height changes on scroll and by viewport.
+  useEffect(() => {
+    const header = document.querySelector<HTMLElement>(".prime-header");
+    const jumpBar = jumpBarRef.current;
+    if (!header || !jumpBar) return;
+    const observer = new ResizeObserver(() => {
+      setStickyOffset({
+        top: header.offsetHeight,
+        scroll: header.offsetHeight + jumpBar.offsetHeight + 16,
+      });
+    });
+    observer.observe(header);
+    observer.observe(jumpBar);
+    return () => observer.disconnect();
+  }, []);
+
   const handleJumpToGuide = (guideId: string) => {
     setCategoryFilter("all");
     setCountyFilter("all");
@@ -243,11 +262,18 @@ function ResourcesPage() {
   };
 
   return (
-    <>
+    <div
+      lang={lang}
+      style={{ "--resources-scroll-offset": `${stickyOffset.scroll}px` } as CSSProperties}
+    >
       <PageHeader eyebrow={ui.eyebrow} title={ui.title} lede={ui.lede} />
 
       {/* Sticky Bilingual Switcher & Section Jump Bar */}
-      <div className="sticky top-0 z-30 border-b border-border bg-background/95 backdrop-blur">
+      <div
+        ref={jumpBarRef}
+        style={{ top: stickyOffset.top }}
+        className="sticky z-30 border-b border-border bg-background/95 backdrop-blur"
+      >
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3">
           <nav
             aria-label={
@@ -304,6 +330,7 @@ function ResourcesPage() {
             </span>
             <button
               type="button"
+              lang="en"
               onClick={() => switchLanguage("en")}
               aria-pressed={lang === "en"}
               className={`px-2.5 py-1 font-mono text-xs font-semibold transition-colors ${
@@ -316,6 +343,7 @@ function ResourcesPage() {
             </button>
             <button
               type="button"
+              lang="es"
               onClick={() => switchLanguage("es")}
               aria-pressed={lang === "es"}
               className={`px-2.5 py-1 font-mono text-xs font-semibold transition-colors ${
@@ -394,6 +422,7 @@ function ResourcesPage() {
               </div>
               <div className="mt-4 grid gap-2 sm:grid-cols-2">
                 <a
+                  lang="en"
                   href={masterPacket.editions.en.downloadUrl}
                   download={masterPacket.editions.en.downloadFilename}
                   type="application/pdf"
@@ -402,13 +431,13 @@ function ResourcesPage() {
                   <FileDown size={14} aria-hidden="true" />
                   Master Packet (EN · 10p)
                 </a>
-                <a
-                  href="#folletos-en-espanol"
+                <Link
+                  to="/espanol"
                   lang="es"
                   className="inline-flex items-center justify-center gap-1.5 border border-brick bg-background px-3 py-2 text-xs font-semibold text-brick hover:bg-muted"
                 >
-                  Folletos en Español al final ↓
-                </a>
+                  Página en Español (13 PDFs) →
+                </Link>
               </div>
             </div>
           ) : null}
@@ -420,7 +449,7 @@ function ResourcesPage() {
         <section
           id="flyers"
           aria-labelledby="bilingual-flyers-heading"
-          className="scroll-mt-20 space-y-8"
+          className="scroll-mt-[var(--resources-scroll-offset)] space-y-8"
         >
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-4">
             <div>
@@ -630,7 +659,10 @@ function ResourcesPage() {
                           </div>
 
                           {/* English PDF Action Column + Jump to Bottom Spanish Edition */}
-                          <div className="grid gap-2.5 border border-border bg-card p-3.5">
+                          <div
+                            lang="en"
+                            className="grid gap-2.5 border border-border bg-card p-3.5"
+                          >
                             <div className="flex items-center justify-between font-mono text-xs">
                               <span className="font-semibold uppercase text-foreground">
                                 English PDF
@@ -682,7 +714,7 @@ function ResourcesPage() {
         <section
           id="county-map"
           aria-labelledby="interactive-county-map-heading"
-          className="scroll-mt-20 space-y-6"
+          className="scroll-mt-[var(--resources-scroll-offset)] space-y-6"
         >
           <div className="border-b-2 border-[var(--stone-ink)] pb-4">
             <div className="small-caps text-xs text-brick">{ui.mapKicker}</div>
@@ -706,7 +738,7 @@ function ResourcesPage() {
         <section
           id="county-social-services"
           aria-labelledby="county-social-services-heading"
-          className="scroll-mt-20 space-y-8"
+          className="scroll-mt-[var(--resources-scroll-offset)] space-y-8"
         >
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-4">
             <div>
@@ -852,7 +884,7 @@ function ResourcesPage() {
         <section
           id="evidence-gateway"
           aria-labelledby="evidence-gateway-heading"
-          className="scroll-mt-20 space-y-10"
+          className="scroll-mt-[var(--resources-scroll-offset)] space-y-10"
         >
           <div className="border-l-4 border-brick border-y border-r border-border bg-card p-6">
             <div className="small-caps text-xs text-brick">{ui.futureNoteKicker}</div>
@@ -1079,6 +1111,6 @@ function ResourcesPage() {
           </div>
         </section>
       </main>
-    </>
+    </div>
   );
 }

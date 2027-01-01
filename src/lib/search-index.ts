@@ -91,6 +91,18 @@ const CORE_SITE_DESKS: readonly SearchResult[] = [
     searchText: "data observatory pit counts hud csv json downloads maps methodology",
     jurisdiction: "Nine-County Bay Area",
   },
+  {
+    id: "desk-espanol",
+    type: "HELP",
+    label: "Centro en Español",
+    title: "Recursos, Guías Comunitarias y Directorios Legales en Español (/espanol)",
+    subtitle:
+      "Vivienda y orientación legal (Oakland y Berkeley), Servicios de BACS, 13 PDFs en español y mapa de 3 condados",
+    href: "/espanol",
+    searchText:
+      "espanol español guias folletos bacs oakland berkeley vivienda orientacion legal 211 311 medi-cal calfresh alameda contra costa san francisco pdf",
+    jurisdiction: "Alameda · Contra Costa · San Francisco",
+  },
 ];
 
 function buildIndex(): SearchResult[] {

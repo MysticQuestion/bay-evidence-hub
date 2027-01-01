@@ -15,7 +15,7 @@ Assign every new bilingual flyer pair to one of the five canonical categories in
 | `triage-211` | `CAT-01` | 2-1-1 & 3-1-1 switchboards, 10-digit VoIP lines, Coordinated Entry, emergency shelter, street outreach cards, survival manuals |
 | `legal-rights` | `CAT-02` | Free civil legal-aid clinics, Superior Court Self-Help, immigration rapid response, civil rights, medical appeals, privacy & labor enforcement |
 | `housing-tenants` | `CAT-03` | Municipal rent boards, rent stabilization & Just Cause ordinances, AB 1482, building code inspection, back-rent relief, eviction timelines |
-| `benefits-identity` | `CAT-04` | Medi-Cal, CalFresh, CalWORKs, GA/CAAP, IHSS, utility/transit cross-discounts, vital records, `$0` DMV ID waivers (`DL 937`), consumer-file audits |
+| `benefits-identity` | `CAT-04` | Medi-Cal, CalFresh, CalWORKs, GA/CAAP, IHSS, utility/transit cross-discounts, vital records, `$0` DMV ID waivers (`DL 933`), consumer-file audits |
 | `institutional` | `CAT-05` | Bay Evidence mission, accountability standards, and nine-county civic architecture |
 
 ---
@@ -23,7 +23,7 @@ Assign every new bilingual flyer pair to one of the five canonical categories in
 ## 2. Editorial & Translation Standards (English & California Civic Spanish)
 
 1. **Direct, Factual Civic Register (Zero Disclaimers):**
-   - State verified street addresses, 10-digit phone numbers, walk-in hours, main points of contact, and statutory code sections directly (`CCP § 1167`, `HSC § 1368`, `DMV Form DL 937`, `HSC § 103577`).
+   - State verified street addresses, 10-digit phone numbers, walk-in hours, main points of contact, and statutory code sections directly (`CCP § 1167`, `HSC § 1368`, `DMV Form DL 933`, `HSC § 103577`).
    - Do **not** include boilerplate legal disclaimers (*"not legal advice"*, *"for informational purposes only"*, *"no constituye asesoramiento legal"*, etc.) in English or Spanish.
 2. **Official California Spanish Program Terminology:**
    - Keep official California program proper nouns recognizable alongside idiomatic Spanish explanations so callers are understood immediately by county intake workers:
@@ -34,7 +34,7 @@ Assign every new bilingual flyer pair to one of the five canonical categories in
      - **Notice of Action (NOA) & Aid Paid Pending:** *Aviso de Acción (Notice of Action) y Pago Continuo Durante la Apelación (Aid Paid Pending)*
      - **State Fair Hearing:** *Audiencia Estatal Imparcial (State Fair Hearing — 1-800-743-8525)*
      - **Urgent Independent Medical Review:** *Revisión Médica Independiente Urgente (IMR — fallo en 72 horas ante el DMHC)*
-     - **No-Fee Homeless ID Waiver:** *Exención de Tarifa a $0 para Identificación del DMV (Formulario DL 937)*
+     - **No-Fee Homeless ID Waiver:** *Exención de Tarifa a $0 para Identificación del DMV (Formulario DL 933)*
 3. **Canonical Civic Editorial Modernism Print Aesthetic:**
    - Warm newsprint paper (`#FAF8F4`), deep archival ink (`#11161D`), Bay Evidence civic brick accent (`#9E2A2B`), display serif (`Source Serif 4`), body sans (`Inter` / `Plus Jakarta Sans`), and tabular monospace (`JetBrains Mono`) for phone numbers, statutory clocks, and form codes.
    - Non-color county glyphs (`■ Alameda`, `▲ Contra Costa`, `● San Francisco`, `◆ All 3 Counties`) so black-and-white photocopies remain 100% legible.

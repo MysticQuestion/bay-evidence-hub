@@ -1,5 +1,4 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Download } from "lucide-react";
 import { NEWS_ARCHIVE_LISTED } from "@/lib/news-archive";
 import { BREAKING_DEVELOPMENTS } from "@/lib/breaking-developments";
 import { PUBLIC_CORPUS_RECORD_COUNT } from "@/lib/corpus-ledger";
@@ -7,7 +6,6 @@ import { SPEND_ROWS } from "@/lib/data/spending";
 import { ALL_ONLINE_REPORTS } from "@/lib/reports/weekly-syntheses";
 import {
   PUBLIC_FLYERS_AND_GUIDES,
-  SPANISH_SERVICE_GUIDES,
   NEWSLETTER_DIGEST_ISSUES,
   INSTITUTIONAL_KITS,
 } from "@/lib/publications-hub";
@@ -445,58 +443,6 @@ function HomePage() {
               <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{desc}</p>
             </Link>
           ))}
-        </div>
-      </section>
-
-      {/* 5. Guías y Folletos en Español (Positioned at Bottom of Homepage) */}
-      <section
-        id="guias-en-espanol"
-        lang="es"
-        aria-labelledby="guias-label"
-        className="border-t border-border bg-muted/30"
-      >
-        <div className="mx-auto max-w-7xl px-6 py-10">
-          <div className="flex flex-wrap items-end justify-between gap-3 border-b border-border pb-3">
-            <div>
-              <div className="font-mono text-[10px] uppercase tracking-[.16em] text-brick">
-                Ediciones Imprimibles en Español · Alameda · Contra Costa · San Francisco
-              </div>
-              <h2 id="guias-label" className="mt-1 font-serif text-2xl">
-                Guías y Folletos de Recursos en Español
-              </h2>
-            </div>
-            <a
-              href="/resources#folletos-en-espanol"
-              className="text-xs font-semibold text-brick hover:underline"
-            >
-              Ver las 13 guías y folletos en español →
-            </a>
-          </div>
-          <div className="mt-4 grid gap-3 md:grid-cols-3">
-            {SPANISH_SERVICE_GUIDES.map((guide) => (
-              <a
-                key={guide.id}
-                href={guide.downloadUrl}
-                download={guide.downloadFilename}
-                type="application/pdf"
-                hrefLang="es"
-                className="flex min-h-12 flex-col justify-between border border-border bg-card p-4 transition hover:border-primary"
-              >
-                <div>
-                  <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                    {guide.geography} · {guide.formatNote}
-                  </div>
-                  <div className="mt-1 font-serif text-lg leading-snug font-semibold">
-                    {guide.title}
-                  </div>
-                </div>
-                <div className="mt-3 inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-brick">
-                  <Download className="size-3.5 shrink-0" aria-hidden="true" />
-                  <span>Descargar PDF</span>
-                </div>
-              </a>
-            ))}
-          </div>
         </div>
       </section>
     </div>

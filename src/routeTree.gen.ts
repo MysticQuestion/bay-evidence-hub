@@ -29,6 +29,7 @@ import { Route as DataQualityRouteImport } from './routes/data-quality'
 import { Route as DevelopmentsRouteImport } from './routes/developments'
 import { Route as DigestsRouteImport } from './routes/digests'
 import { Route as DocumentsRouteImport } from './routes/documents'
+import { Route as EspanolRouteImport } from './routes/espanol'
 import { Route as EvidenceBriefRouteImport } from './routes/evidence-brief'
 import { Route as FlyersRouteImport } from './routes/flyers'
 import { Route as FollowTheMoneyRouteImport } from './routes/follow-the-money'
@@ -192,6 +193,11 @@ const DigestsRoute = DigestsRouteImport.update({
 const DocumentsRoute = DocumentsRouteImport.update({
   id: '/documents',
   path: '/documents',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EspanolRoute = EspanolRouteImport.update({
+  id: '/espanol',
+  path: '/espanol',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EvidenceBriefRoute = EvidenceBriefRouteImport.update({
@@ -543,6 +549,7 @@ export interface FileRoutesByFullPath {
   '/developments': typeof DevelopmentsRoute
   '/digests': typeof DigestsRouteWithChildren
   '/documents': typeof DocumentsRoute
+  '/espanol': typeof EspanolRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/flyers': typeof FlyersRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
@@ -629,6 +636,7 @@ export interface FileRoutesByTo {
   '/developments': typeof DevelopmentsRoute
   '/digests': typeof DigestsRouteWithChildren
   '/documents': typeof DocumentsRoute
+  '/espanol': typeof EspanolRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/flyers': typeof FlyersRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
@@ -716,6 +724,7 @@ export interface FileRoutesById {
   '/developments': typeof DevelopmentsRoute
   '/digests': typeof DigestsRouteWithChildren
   '/documents': typeof DocumentsRoute
+  '/espanol': typeof EspanolRoute
   '/evidence-brief': typeof EvidenceBriefRoute
   '/flyers': typeof FlyersRoute
   '/follow-the-money': typeof FollowTheMoneyRoute
@@ -804,6 +813,7 @@ export interface FileRouteTypes {
     | '/developments'
     | '/digests'
     | '/documents'
+    | '/espanol'
     | '/evidence-brief'
     | '/flyers'
     | '/follow-the-money'
@@ -890,6 +900,7 @@ export interface FileRouteTypes {
     | '/developments'
     | '/digests'
     | '/documents'
+    | '/espanol'
     | '/evidence-brief'
     | '/flyers'
     | '/follow-the-money'
@@ -976,6 +987,7 @@ export interface FileRouteTypes {
     | '/developments'
     | '/digests'
     | '/documents'
+    | '/espanol'
     | '/evidence-brief'
     | '/flyers'
     | '/follow-the-money'
@@ -1063,6 +1075,7 @@ export interface RootRouteChildren {
   DevelopmentsRoute: typeof DevelopmentsRoute
   DigestsRoute: typeof DigestsRouteWithChildren
   DocumentsRoute: typeof DocumentsRoute
+  EspanolRoute: typeof EspanolRoute
   EvidenceBriefRoute: typeof EvidenceBriefRoute
   FlyersRoute: typeof FlyersRoute
   FollowTheMoneyRoute: typeof FollowTheMoneyRoute
@@ -1254,6 +1267,13 @@ declare module '@tanstack/react-router' {
       path: '/documents'
       fullPath: '/documents'
       preLoaderRoute: typeof DocumentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/espanol': {
+      id: '/espanol'
+      path: '/espanol'
+      fullPath: '/espanol'
+      preLoaderRoute: typeof EspanolRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/evidence-brief': {
@@ -1826,6 +1846,7 @@ const rootRouteChildren: RootRouteChildren = {
   DevelopmentsRoute: DevelopmentsRoute,
   DigestsRoute: DigestsRouteWithChildren,
   DocumentsRoute: DocumentsRoute,
+  EspanolRoute: EspanolRoute,
   EvidenceBriefRoute: EvidenceBriefRoute,
   FlyersRoute: FlyersRoute,
   FollowTheMoneyRoute: FollowTheMoneyRoute,

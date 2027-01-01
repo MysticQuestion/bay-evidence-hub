@@ -44,6 +44,7 @@ const NAV = [
   { to: "/counties", label: "Counties" },
   { to: "/resources", label: "Resources & Flyers" },
   { to: "/get-help", label: "Get Help" },
+  { to: "/espanol", label: "Español" },
 ] as const;
 
 export function SiteHeader() {
@@ -96,6 +97,15 @@ export function SiteHeader() {
           </Link>
           <div className="prime-actions">
             <GlobalSearch />
+            <Link
+              className="prime-utility"
+              to="/espanol"
+              lang="es"
+              aria-label="Recursos y guías en español"
+            >
+              <span className="font-mono text-[11px] font-semibold text-brick">ES</span>
+              <span className="prime-utility-label">Español</span>
+            </Link>
             <Link
               className="prime-utility"
               to="/tips"
@@ -181,10 +191,10 @@ export function SiteFooter() {
                 </a>
               </h2>
               <p className="prime-footer-muted mt-1 max-w-3xl text-xs leading-relaxed">
-                Access all categorized Bay Evidence flyers and field manuals (English &amp; Spanish
-                editions), official county social-service webpages (SSA, EHSD, SF HSA), and our
-                interactive three-county resource map with addresses, phone numbers, and points of
-                contact.
+                Access all categorized Bay Evidence flyers and field manuals, our dedicated
+                Spanish-language resource center, official county social-service webpages (SSA,
+                EHSD, SF HSA), and our interactive three-county resource map with addresses, phone
+                numbers, and points of contact.
               </p>
             </div>
           </div>
@@ -208,13 +218,13 @@ export function SiteFooter() {
             >
               County Social Services →
             </a>
-            <a
-              href="/resources#folletos-en-espanol"
+            <Link
+              to="/espanol"
               lang="es"
               className="inline-flex items-center border border-brick bg-background px-3.5 py-2.5 text-xs font-semibold text-brick hover:bg-muted"
             >
-              Folletos en Español →
-            </a>
+              Recursos en Español →
+            </Link>
           </div>
         </section>
 
@@ -276,11 +286,11 @@ export function SiteFooter() {
               <Link to="/resources" className="font-semibold text-brick">
                 Public Resource Center &amp; 3-County Map
               </Link>
+              <Link to="/espanol" lang="es" className="font-semibold">
+                Centro de Recursos en Español (13 PDFs)
+              </Link>
               <a href="/resources#county-social-services">County social-service portals</a>
               <Link to="/flyers">Print flyers &amp; 76-page survival guide</Link>
-              <a href="/resources#folletos-en-espanol" lang="es">
-                Folletos y guías en español
-              </a>
               <Link to="/get-help">Interactive Get Help directory</Link>
               <Link to="/help-now">Help Tonight (low-bandwidth card)</Link>
               <Link to="/newsletters">Newsletter release lists &amp; RSS</Link>

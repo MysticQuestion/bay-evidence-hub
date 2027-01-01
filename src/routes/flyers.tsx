@@ -84,13 +84,13 @@ function FlyersPage() {
               <Building2 size={14} className="text-brick" aria-hidden="true" />
               County Portals →
             </a>
-            <a
-              href="#folletos-en-espanol"
+            <Link
+              to="/espanol"
               lang="es"
               className="inline-flex items-center gap-1.5 border border-brick bg-background px-3.5 py-2.5 text-xs font-semibold text-brick hover:bg-muted"
             >
-              Folletos en Español ↓
-            </a>
+              Página en Español (13 PDFs) →
+            </Link>
           </div>
         </section>
 

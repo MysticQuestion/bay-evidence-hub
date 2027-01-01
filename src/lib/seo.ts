@@ -179,6 +179,16 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     priority: 0.7,
   },
   {
+    path: "/espanol",
+    title:
+      "Recursos, Guías Comunitarias y Directorios Legales en Español (Alameda, Contra Costa y San Francisco) · Bay Evidence",
+    description:
+      "Centro dedicado en español de Bay Evidence: guías de vivienda, orientación legal y servicios de BACS en Oakland y Berkeley, 13 folletos y manuales descargables en PDF, portales de servicios sociales y mapa interactivo de tres condados.",
+    image: DEFAULT_OG_IMAGE,
+    changefreq: "weekly",
+    priority: 0.9,
+  },
+  {
     path: "/follow-the-money",
     title: "Follow the Money · Bay Evidence",
     description:

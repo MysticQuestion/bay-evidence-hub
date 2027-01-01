@@ -221,15 +221,15 @@ export const PUBLIC_FLYERS_AND_GUIDES: readonly PublicFlyerItem[] = [
     id: "BE-RES-06",
     title: "Guide 06 · Vital Records, $0 ID Fee Waivers & Consumer File Protections",
     subtitle:
-      "DL 937 $0 California IDs, HSC § 103577 $0 birth certificates, County Recorders & FCRA file audits",
+      "DL 933 $0 California IDs, HSC § 103577 $0 birth certificates, County Recorders & FCRA file audits",
     category: "Three-county directory",
     geography: "Alameda · Contra Costa · San Francisco",
     edition: "December 2026 Bilingual Edition",
     formatNote: "1 page · EN & ES Print-ready PDFs",
     summary:
-      "Covers DMV Form DL 937 ($0 IDs) and DL 933 (reduced-fee IDs), $0 homeless birth-certificate affidavits, County Clerk-Recorder offices, Social Security branches, SF City ID, and tenant/banking consumer-report disputes.",
+      "Covers DMV Form DL 933 ($0 IDs) and DL 937 (reduced-fee IDs), $0 homeless birth-certificate affidavits, County Clerk-Recorder offices, Social Security branches, SF City ID, and tenant/banking consumer-report disputes.",
     caution:
-      "Shelter, HRC, CORE/CARE, HSA, or legal-aid staff can sign DL 937 and HSC § 103577 fee-waiver verifications.",
+      "Shelter, HRC, CORE/CARE, HSA, or legal-aid staff can sign DL 933 and HSC § 103577 fee-waiver verifications.",
     downloadUrl: "/downloads/bay-evidence-06-vital-records-id-waivers-and-personal-files-en.pdf",
     downloadFilename: "BayEvidence_06_Vital_Records_ID_Waivers_and_Personal_Files_EN.pdf",
     counterpartUrl: "/downloads/bay-evidence-06-actas-identificaciones-sin-costo-y-archivos-es.pdf",
@@ -380,10 +380,17 @@ export const INSTITUTIONAL_KITS: readonly InstitutionalKit[] = [
         href: "/resources",
       },
       {
-        label: "Three-County Emergency Shelter Route Card — EN & ES",
+        label: "Three-County Emergency Shelter Route Card — English",
         detail:
           "1-page Field Appendix A for Alameda, Contra Costa & SF with local agency stamp block.",
         href: "/downloads/bay-evidence-shelter-emergency-quick-start-card-2026.pdf",
+        isDownload: true,
+      },
+      {
+        label: "Tarjeta de emergencia y rutas de albergue — Español",
+        detail:
+          "Edición en español de la tarjeta de rutas para Alameda, Contra Costa y San Francisco.",
+        href: "/downloads/bay-evidence-tarjeta-emergencia-rutas-albergue-2026-es.pdf",
         isDownload: true,
       },
       {
