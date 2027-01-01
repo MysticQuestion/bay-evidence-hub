@@ -981,7 +981,7 @@ export const MAP_RESOURCE_PINS: readonly MapResourcePin[] = [
       "en": "Immigration Institute of the Bay Area (IIBA — East Contra Costa)",
       "es": "Instituto de Inmigración del Área de la Bahía (IIBA — Este de Contra Costa)"
     },
-    "address": "East/Central Contra Costa Clinics (Brentwood / Antioch / Concord)",
+    "address": "201 Sand Creek Road, Suite L, Brentwood, CA 94513",
     "lat": 37.9331,
     "lng": -121.69517,
     "geocodeBasis": "census",

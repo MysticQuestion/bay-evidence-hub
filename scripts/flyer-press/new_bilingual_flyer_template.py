@@ -8,7 +8,14 @@ Usage:
   python3 scripts/flyer-press/new_bilingual_flyer_template.py
 """
 from pathlib import Path
-from build_helpers import wrap_document, render_and_verify
+from build_helpers import (
+    render_and_verify,
+    render_brand_crown,
+    render_footer,
+    render_masthead,
+    render_masthead_es,
+    wrap_document,
+)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DOWNLOADS_DIR = REPO_ROOT / "public" / "downloads"
@@ -84,25 +91,37 @@ def build_spanish_body() -> str:
     """
 
 
+def build_document(lang: str, kicker: str, title: str, subtitle: str, edition_badge: str, body: str) -> str:
+    doc_code = "BE-RES-XX-ES" if lang == "es" else "BE-RES-XX"
+    masthead = render_masthead_es if lang == "es" else render_masthead
+    page = (
+        '<section class="sheet-page">'
+        + render_brand_crown(f"{doc_code} · {edition_badge}", lang)
+        + masthead(kicker, title, subtitle)
+        + body
+        + render_footer(doc_code, 1, 1, lang=lang)
+        + "</section>"
+    )
+    return wrap_document(title, [page], lang=lang)
+
+
 def main() -> None:
     slug = "bay-evidence-future-flyer-example"
-    en_doc = wrap_document(
-        doc_id="BE-RES-XX",
+    en_doc = build_document(
+        lang="en",
         kicker="THREE-COUNTY PUBLIC RESOURCE DIRECTORY · ALAMEDA · CONTRA COSTA · SAN FRANCISCO",
         title="Replace With Future Flyer English Title",
         subtitle="Concise operational subtitle listing covered programs, counties, and statutory references",
         edition_badge="VERIFIED BILINGUAL EDITION · ENGLISH",
-        pages=[build_english_body()],
-        lang="en",
+        body=build_english_body(),
     )
-    es_doc = wrap_document(
-        doc_id="BE-RES-XX-ES",
+    es_doc = build_document(
+        lang="es",
         kicker="DIRECTORIO PÚBLICO DE TRES CONDADOS · ALAMEDA · CONTRA COSTA · SAN FRANCISCO",
         title="Reemplazar con el Título en Español del Folleto",
         subtitle="Subtítulo operativo claro con los programas, condados y referencias legales cubiertas",
         edition_badge="EDICIÓN BILINGÜE VERIFICADA · ESPAÑOL",
-        pages=[build_spanish_body()],
-        lang="es",
+        body=build_spanish_body(),
     )
 
     out_dir = REPO_ROOT / ".tmp-flyer-preview"

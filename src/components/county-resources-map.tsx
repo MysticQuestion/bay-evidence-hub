@@ -293,6 +293,7 @@ export function CountyResourcesMap({ lang, onJumpToGuide }: CountyResourcesMapPr
   const [hoveredPinId, setHoveredPinId] = useState<string | null>(null);
   const [selectedPinId, setSelectedPinId] = useState<string>("MAP-ALA-06");
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [copyFailedId, setCopyFailedId] = useState<string | null>(null);
 
   const dragRef = useRef<{
     active: boolean;
@@ -372,10 +373,10 @@ export function CountyResourcesMap({ lang, onJumpToGuide }: CountyResourcesMapPr
     [hoveredPinId],
   );
 
-  const activePin: MapResourcePin = useMemo(() => {
+  const activePin: MapResourcePin | null = useMemo(() => {
     const matchInFiltered = filteredPins.find((p) => p.id === selectedPinId);
     if (matchInFiltered) return matchInFiltered;
-    return filteredPins[0] ?? MAP_RESOURCE_PINS[0];
+    return filteredPins[0] ?? null;
   }, [filteredPins, selectedPinId]);
 
   const applyPreset = (preset: MapViewportBox) => {
@@ -439,8 +440,10 @@ export function CountyResourcesMap({ lang, onJumpToGuide }: CountyResourcesMapPr
     if (!dragRef.current.active || !svgRef.current) return;
     const rect = svgRef.current.getBoundingClientRect();
     if (!rect.width || !rect.height) return;
-    const dx = ((e.clientX - dragRef.current.startX) / rect.width) * viewBox.w;
-    const dy = ((e.clientY - dragRef.current.startY) / rect.height) * viewBox.h;
+    // The SVG letterboxes to preserve its aspect ratio, so both axes share one scale.
+    const scale = Math.max(viewBox.w / rect.width, viewBox.h / rect.height);
+    const dx = (e.clientX - dragRef.current.startX) * scale;
+    const dy = (e.clientY - dragRef.current.startY) * scale;
     setViewBox((prev) => ({
       ...prev,
       x: dragRef.current.origX - dx,
@@ -452,11 +455,21 @@ export function CountyResourcesMap({ lang, onJumpToGuide }: CountyResourcesMapPr
     dragRef.current.active = false;
   };
 
-  const copyDetails = (pin: MapResourcePin) => {
+  const copyDetails = async (pin: MapResourcePin) => {
     const summary = `${pin.name[lang]} | ${pin.address} | ${pin.phone} | ${pin.pointOfContact[lang]} | ${pin.website}`;
-    navigator.clipboard?.writeText(summary);
-    setCopiedId(pin.id);
-    window.setTimeout(() => setCopiedId(null), 2000);
+    setCopiedId(null);
+    setCopyFailedId(null);
+    try {
+      // Throws when the Clipboard API is unavailable and rejects when access is denied.
+      await navigator.clipboard.writeText(summary);
+      setCopiedId(pin.id);
+    } catch {
+      setCopyFailedId(pin.id);
+    }
+    window.setTimeout(() => {
+      setCopiedId(null);
+      setCopyFailedId(null);
+    }, 2000);
   };
 
   // Pin visual radius scales gently with current viewBox width so pins remain sharp at every zoom
@@ -980,8 +993,14 @@ export function CountyResourcesMap({ lang, onJumpToGuide }: CountyResourcesMapPr
                   ) : (
                     <>
                       <Copy size={13} aria-hidden="true" />
-                      <span>
-                        {lang === "es" ? "Copiar Datos" : "Copy Contact"}
+                      <span role="status">
+                        {copyFailedId === activePin.id
+                          ? lang === "es"
+                            ? "No se pudo copiar"
+                            : "Copy failed"
+                          : lang === "es"
+                            ? "Copiar Datos"
+                            : "Copy Contact"}
                       </span>
                     </>
                   )}

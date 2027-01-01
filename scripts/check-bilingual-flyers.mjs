@@ -4,6 +4,7 @@
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import ts from "typescript";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const failures = [];
@@ -15,6 +16,18 @@ const downloadsDir = path.join(root, "public/downloads");
 
 const hubSource = await readFile(hubPath, "utf8");
 const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
+
+const { outputText } = ts.transpileModule(hubSource, {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 },
+});
+const { BILINGUAL_FLYER_CATALOG } = await import(
+  `data:text/javascript;base64,${Buffer.from(outputText).toString("base64")}`
+);
+const catalogById = new Map(BILINGUAL_FLYER_CATALOG.map((record) => [record.id, record]));
+if (catalogById.size !== BILINGUAL_FLYER_CATALOG.length) {
+  fail("BILINGUAL_FLYER_CATALOG contains duplicate ids");
+}
+const manifestIds = new Set();
 
 if (manifest.bilingual_policy !== "REQUIRED_EN_AND_ES") {
   fail("data/publications-manifest.json must declare bilingual_policy: REQUIRED_EN_AND_ES");
@@ -77,14 +90,30 @@ for (const item of manifestItems) {
   await verifyPdfAsset(item.pdf_url_en, `${item.id} English PDF`);
   await verifyPdfAsset(item.pdf_url_es, `${item.id} Spanish PDF`);
 
-  if (!hubSource.includes(`id: "${item.id}"`)) {
+  if (manifestIds.has(item.id)) {
+    fail(`${item.id} is listed more than once in data/publications-manifest.json`);
+  }
+  manifestIds.add(item.id);
+
+  const record = catalogById.get(item.id);
+  if (!record) {
     fail(`${item.id} is in data/publications-manifest.json but missing from BILINGUAL_FLYER_CATALOG in src/lib/bilingual-resource-hub.ts`);
+    continue;
   }
-  if (!hubSource.includes(`"${item.pdf_url_en}"`)) {
-    fail(`${item.id} pdf_url_en (${item.pdf_url_en}) is not wired into src/lib/bilingual-resource-hub.ts`);
+  for (const [field, expected, actual] of [
+    ["category", item.category, record.category],
+    ["pdf_url_en", item.pdf_url_en, record.editions.en.downloadUrl],
+    ["pdf_url_es", item.pdf_url_es, record.editions.es.downloadUrl],
+  ]) {
+    if (expected !== actual) {
+      fail(`${item.id} ${field} mismatch: manifest has "${expected}", catalog has "${actual}"`);
+    }
   }
-  if (!hubSource.includes(`"${item.pdf_url_es}"`)) {
-    fail(`${item.id} pdf_url_es (${item.pdf_url_es}) is not wired into src/lib/bilingual-resource-hub.ts`);
+}
+
+for (const id of catalogById.keys()) {
+  if (!manifestIds.has(id)) {
+    fail(`${id} is in BILINGUAL_FLYER_CATALOG but missing from data/publications-manifest.json`);
   }
 }
 
