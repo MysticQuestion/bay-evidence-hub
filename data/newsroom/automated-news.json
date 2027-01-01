@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T13:47:04.931Z",
-  "generatedDatePacific": "2026-12-26",
+  "generatedAt": "2026-12-31T13:47:14.851Z",
+  "generatedDatePacific": "2026-12-31",
   "targetCounties": [
     "Alameda",
     "Contra Costa",
     "San Francisco"
   ],
-  "totalItems": 36,
-  "addedLastRun": 0,
+  "totalItems": 43,
+  "addedLastRun": 1,
   "feedDiagnostics": [
     {
       "source": "Oaklandside",
@@ -46,13 +46,13 @@
     },
     {
       "source": "Contra Costa County Homelessness & Shelters Alert",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 69
     },
     {
       "source": "Contra Costa Interim Housing & Street Outreach Alert",
       "status": "ok",
-      "items": 15
+      "items": 8
     },
     {
       "source": "Alameda County & Oakland Homelessness & Shelters Alert",
@@ -62,25 +62,133 @@
     {
       "source": "Alameda County Shelter Funding & Encampments Alert",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "source": "San Francisco Homelessness, Houselessness & Shelters Alert",
       "status": "ok",
-      "items": 56
+      "items": 48
     },
     {
       "source": "San Francisco Supportive Housing & Shelter Policy Alert",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "items": 10
     },
     {
       "source": "Bay Area Regional Homelessness & Houselessness Alert",
       "status": "ok",
-      "items": 64
+      "items": 55
     }
   ],
   "items": [
+    {
+      "id": "NA-AUTO-2026-12-30-SF-FAMILY-HOMELESSNESS-ROSE-IN-LAST-COU-4BDAF2",
+      "publishedAt": "2026-12-30",
+      "title": "Family homelessness rose in last couple of years in San Francisco",
+      "publisher": "San Francisco Examiner",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeVltd3RCc1NXc3ljdElSSVJtV0RrZjE0Z3g2a1pSVUh5YTdHbllETU1BcUVlT2VhbDNCQkE0cTlXRlNmZk1rWlZaUGJHZjdPcVc1VFg0NVFtTUxoS0FRVVlRYXpvTlZjU3MxVHFpQmM2a1R1YnNpdDB4aF9BTkFoVUZmT1VvTkp1bWpDcHhVUDFvbjRMWVlCV3AtdkY0RHVRZVc5eTRha3RJQ2JVcG9fZHEzOTNlbXVnTkVUelpvLXNKLXpadlFLMXJzTjRmZkthOC0tUm5FU3BiQWh5VUE?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: homelessness). Attributed reporting from San Francisco Examiner; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homelessness"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-30"
+    },
+    {
+      "id": "NA-AUTO-2026-12-29-ALA-20-STORIES-THAT-DEFINED-BERKELEY-IN--274553",
+      "publishedAt": "2026-12-29",
+      "title": "20 stories that defined Berkeley in 2026",
+      "publisher": "Berkeleyside",
+      "geography": "Berkeley · Alameda County",
+      "county": "Alameda",
+      "topic": "Encampments & street policy",
+      "articleType": "reporting",
+      "sourceUrl": "https://www.berkeleyside.org/2026/12/29/the-top-10-berkeley-stories-of-2026",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: encampment). Attributed reporting from Berkeleyside; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims. Summary excerpt: Major news stories this year have revolved around ICE arrests, Flock cameras, encampment sweeps, the proposed transformation of Golden Gate Fields into a public park and more.",
+      "matchedKeywords": [
+        "encampment"
+      ],
+      "primaryDomain": "Encampments & street policy",
+      "discoveredAt": "2026-12-30"
+    },
+    {
+      "id": "NA-AUTO-2026-12-29-ALA-BURGLARS-STEAL-MONEY-MEANT-TO-FEED-U-96205C",
+      "publishedAt": "2026-12-29",
+      "title": "Burglars steal money meant to feed unhoused people from Oakland Hills church",
+      "publisher": "KTVU",
+      "geography": "Oakland · Alameda County",
+      "county": "Alameda",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrZlFQRmhDbUNLSkNNUEFuSjNwSGloTjBmYmd2SnZERTdzdi1LX1hhNFprQnBId0o3WURDQWIyVGwxNlc0dl9ubGEwQkY3Qm1zanhwQ09NR0JzZldydnR3MnMzaUpUbkxkdlJ2UEFVbl9nMThFNFItSkJHb1PSAYIBQVVfeXFMUDN5WEtYbkJ6ZHAwNmwwNjJoWjVEUWRvMmNPX2dIMkp0NDJpd2xvS2ZZMkUtMHZSaVluVTNMNldQMUktWmhOM2RrZU5qY1NIZUpHaUN0MHFsX21GLUstdG5VOVBpS1FhSVVEOGpZZUhFYUw1bnRxSlBkeGszLVozcVBpdw?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Oakland · Alameda County; matched keywords: unhoused). Attributed reporting from KTVU; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "unhoused"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-30"
+    },
+    {
+      "id": "NA-AUTO-2026-12-29-ALA-THIEVES-HAUL-AWAY-SAFE-FROM-OAKLAND--4966B4",
+      "publishedAt": "2026-12-29",
+      "title": "Thieves haul away safe from Oakland hills church, steal $3K meant for homeless meals",
+      "publisher": "San Francisco Chronicle",
+      "geography": "Oakland · Alameda County",
+      "county": "Alameda",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQTRYcmplSnRfbVdFQlVMYWFodVNmSlU4VTl5bmZUdWwxcUFOYVZLeFZfaV8ySGxHSjBvRzdKY1duT1ZDWlZ5N2wzNEI3YUFjSWpmOTBsMlp1ZEQ4aGgwb3ZwcnY1RURYQjlDVTlXYldaMHh2bS1LaUVkeXBudF9VM1NJanBNcWtCUWVfRDQ1ZU1neldHam1RNmhyMDBKU05CQ0hhSkVyUTV3bWs?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (Oakland · Alameda County; matched keywords: homeless). Attributed reporting from San Francisco Chronicle; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-30"
+    },
+    {
+      "id": "NA-AUTO-2026-12-29-BAY-THIEVES-STEAL-EAST-BAY-CHURCH-S-CHRI-47CEBB",
+      "publishedAt": "2026-12-29",
+      "title": "Thieves Steal East Bay Church's Christmas Offerings For Homeless Residents: Report",
+      "publisher": "Patch",
+      "geography": "East Bay · Alameda & Contra Costa",
+      "county": "Regional",
+      "topic": "Counts & research",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYXdtck5YMmVjdlM1RDFvZWh3Rll3YWUxNzFvRVJmYzJtcFJaVVVDbUpyRHh5SWlMaDlVdU5NNnhodkd4UXpXNFR2YlZGdzQtRmdubU53UndXekdsWmloa1BwQmZkd1FtaURjdlR0NjluMWpTeWFVMVVoNUdRcjJjRXRvbDJrSmxsdjZGOVRHV1FqMGpwbDdkTnJ0TTRrQkZlQkNibU14U3BKeDFTR2hRMEZqZ9IBygFBVV95cUxOSWpmd2ptbDlLbXM2eGhXb3JwMDdoeF9yQ1Z3c0g4WG85LWF4WExPTFptYTBQSkZ6NmM5ZU5oN3QwQU5yR3NLZnJoMDNwUThNWGRJMXA1cDNVWklqMEFEX3Z3Nmw0RFk2bXBnNkpDNlBMdmF6cWdjcUVBYkZvOU5lYTg5WlNZU1ZDMXVyVkJ6NGlZalB5YnUyRzFJMndIRHY3ay00ekt2Y2I4YjIwYm1ycUNNSk5acVR4Qk1MMFBLcnFzeS1VdDRUSV9n?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (East Bay · Alameda & Contra Costa; matched keywords: homeless). Attributed reporting from Patch; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Counts & research",
+      "discoveredAt": "2026-12-30"
+    },
+    {
+      "id": "NA-AUTO-2026-12-29-SF-SAN-FRANCISCO-IS-ABANDONING-ITS-HOME-F35C86",
+      "publishedAt": "2026-12-29",
+      "title": "San Francisco Is Abandoning Its Homeless Women",
+      "publisher": "Jezebel",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HWDc0ajVtQVdmejQ5RmhUVGdRTlRjb2Vmck9KZXAzWkFtMEl2UGpfOE5CXzFNRjVGVWRtZm5VTEJKTzBEZ0g5QXV0UVJwOHRxX0ZFQng4NzZnQm5OU2pfNjVFMHhNR0x5YnFwMm5EOGxxSkYtR0dldlBn?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: homeless). Attributed reporting from Jezebel; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-30"
+    },
     {
       "id": "NA-AUTO-2026-12-25-BAY-THIS-BAY-AREA-FAMILY-WAS-ALMOST-HOME-78A18B",
       "publishedAt": "2026-12-25",
@@ -296,6 +404,24 @@
       ],
       "primaryDomain": "Homelessness & housing systems",
       "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "NA-AUTO-2026-12-18-SF-WATCH-ANNUAL-VIGIL-HONORING-THE-HOME-CD7CEE",
+      "publishedAt": "2026-12-18",
+      "title": "Watch Annual vigil honoring the homeless who died in SF - FOX LOCAL San Francisco",
+      "publisher": "FOX One",
+      "geography": "San Francisco",
+      "county": "San Francisco",
+      "topic": "Homelessness & housing systems",
+      "articleType": "reporting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObG9LYkhULXMzcTBPejI0ZUxvbDhEYjBQSmd6QlNkblYxZFloQ0pORUc2M3Z5MDhKc0ZQY1JIdmFKbnJPZDAxckE3OVdvWVowZnlIYUNsX3JMMExoNDVPVTdveDdEOVhlMjY0V2VPY3FhbXpjNFNhekdzMHlRV1Q4aGU3cGY0aTZ4SkVDbE03cW1oSFpDR1pzZEtiTVpTQ19Da2VV?oc=5",
+      "intakeSource": "Automated Daily Newsroom Alert",
+      "editorNote": "Automated daily newsroom alert (San Francisco; matched keywords: homeless). Attributed reporting from FOX One; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
+      "matchedKeywords": [
+        "homeless"
+      ],
+      "primaryDomain": "Homelessness & housing systems",
+      "discoveredAt": "2026-12-29"
     },
     {
       "id": "NA-AUTO-2026-12-17-ALA-CLEANUP-OF-LARGE-BERKELEY-HOMELESS-E-D43DB3",

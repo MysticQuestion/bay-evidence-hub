@@ -18,13 +18,13 @@ export const Route = createFileRoute("/corrections")({
 const CORRECTIONS = [
   {
     id: "COR-012",
-    date: "2026-12-25",
-    subject: "Out-of-area stories in Weekly Evidence Brief No. 13 and the newsroom",
+    date: "2027-01-01",
+    subject: "Out-of-area stories in Weekly Evidence Briefs No. 13 and No. 14 and the newsroom",
     sourceUrl: "https://bayevidence.com/reports/weekly-evidence-brief-2026-w51",
     correction:
-      "Weekly Evidence Brief No. 13 counted a Baytown Sun story about Baytown, Texas, as Bay Area news. It has been removed, and the brief now covers 21 records instead of 22. A second Baytown Sun story and a Sun Journal story about Livermore Falls, Maine, were removed from the newsroom.",
+      "Weekly Evidence Brief No. 13 counted a Baytown Sun story about Baytown, Texas, as Bay Area news. It has been removed, and the brief now covers 21 records instead of 22. The automated version of Brief No. 14, published December 27, counted stories about Baytown and Livermore Falls, Maine. It has been replaced at the same address by a written report for December 19–25. Those stories, and two about a fire in Berkeley Township, New Jersey, were removed from the newsroom.",
     note:
-      "The automated intake matched the words Bay Area and Livermore without checking the state. It now excludes those places. Percentages and tables in the brief were recalculated.",
+      "The automated intake matched the words Bay Area, Livermore and Berkeley without checking the state. It now excludes those places. Percentages and tables in Brief No. 13 were recalculated.",
   },
   {
     id: "COR-011",
