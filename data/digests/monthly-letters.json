@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:35:39.924Z",
+  "generatedAt": "2027-01-01T15:07:59.096Z",
   "totalLetters": 1,
   "letters": [
     {
@@ -7,11 +7,11 @@
       "periodLabel": "December 2026",
       "statusLabel": "AUTOMATED MONTHLY EDITION",
       "isFinal": false,
-      "generatedAt": "2026-12-21T02:35:39.875Z",
-      "updatedDate": "2026-12-21",
+      "generatedAt": "2027-01-01T15:07:59.096Z",
+      "updatedDate": "2027-01-01",
       "title": "Monthly Evidence Digest Letter — December 2026",
       "subtitle": "Reconciling 11 original briefs & weekly syntheses, 5 tracked developments, and 13 public-spending dockets across Alameda, Contra Costa, and San Francisco counties.",
-      "editorSynthesis": "During December 2026, Bay Evidence published 10 primary-record investigative and follow-the-money briefs alongside 1 three-county weekly syntheses and 17 automated newsroom alerts. Across Alameda, San Francisco, and Contra Costa counties, public-system activity centered on emergency shelter contract pools, voter-approved tax allocation rules (Alameda County Measure W and San Francisco Proposition C), state HHAP Round 7 allocations, federal HUD Continuum of Care stopgap renewals, and street-level winter warming-center operations. Each section below separates verified statutory or board actions from unverified expenditure and housing-retention claims.",
+      "editorSynthesis": "During December 2026, Bay Evidence published 9 primary-record investigative and follow-the-money briefs alongside 2 three-county weekly syntheses and 41 automated newsroom alerts. Across Alameda, San Francisco, and Contra Costa counties, public-system activity centered on emergency shelter contract pools, voter-approved tax allocation rules (Alameda County Measure W and San Francisco Proposition C), state HHAP Round 7 allocations, federal HUD Continuum of Care stopgap renewals, and street-level winter warming-center operations. Each section below separates verified statutory or board actions from unverified expenditure and housing-retention claims.",
       "counts": [
         {
           "label": "Reports & weekly syntheses",
@@ -27,7 +27,7 @@
         },
         {
           "label": "Policies & court orders",
-          "value": "17"
+          "value": "16"
         },
         {
           "label": "Research & data releases",
@@ -35,7 +35,7 @@
         },
         {
           "label": "Daily newsroom alerts",
-          "value": "17"
+          "value": "41"
         }
       ],
       "majorInvestigations": [
@@ -43,11 +43,21 @@
           "slug": "weekly-evidence-brief-2026-w51",
           "number": "13",
           "series": "Weekly Evidence Brief",
-          "publishedDate": "2026-12-18",
-          "title": "Three-County Weekly Evidence Synthesis: Homelessness, Shelters & Public Systems (Dec. 12–18, 2026)",
-          "summary": "Synthesizing 21 public records and newsroom alerts from Dec. 12–18, 2026 across Alameda, Contra Costa, and San Francisco counties—led by public spending & funding and homelessness & housing systems across 20 outlets and public agencies.",
+          "publishedDate": "2026-12-20",
+          "title": "Three-County Weekly Evidence Synthesis: Homelessness, Shelters & Public Systems (Dec. 14–20, 2026)",
+          "summary": "Synthesizing 22 public records and newsroom alerts from Dec. 14–20, 2026 across Alameda, Contra Costa, and San Francisco counties—led by public spending & funding and homelessness & housing systems across 21 outlets and public agencies.",
           "geography": "Alameda, Contra Costa & San Francisco Counties",
           "url": "https://bayevidence.com/reports/weekly-evidence-brief-2026-w51"
+        },
+        {
+          "slug": "weekly-evidence-brief-2026-w52",
+          "number": "14",
+          "series": "Weekly Evidence Brief",
+          "publishedDate": "2026-12-27",
+          "title": "Three-County Weekly Evidence Synthesis: Homelessness, Shelters & Public Systems (Dec. 21–27, 2026)",
+          "summary": "Synthesizing 12 public records and newsroom alerts from Dec. 21–27, 2026 across Alameda, Contra Costa, and San Francisco counties—led by homelessness & housing systems and shelters & interim housing across 11 outlets and public agencies.",
+          "geography": "Alameda, Contra Costa & San Francisco Counties",
+          "url": "https://bayevidence.com/reports/weekly-evidence-brief-2026-w52"
         },
         {
           "slug": "ca502-system-performance-2022-2025",
