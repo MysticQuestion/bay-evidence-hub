@@ -26,8 +26,7 @@ export const Route = createFileRoute("/resources")({
   head: () => ({
     meta: [
       {
-        title:
-          "Public Resources, Bilingual Flyers (EN / ES) & Three-County Map · Bay Evidence",
+        title: "Public Resources, Bilingual Flyers (EN / ES) & Three-County Map · Bay Evidence",
       },
       {
         name: "description",
@@ -61,12 +60,24 @@ const EVIDENCE_GATEWAY_GROUPS: readonly {
       es: "Directorios interactivos de ayuda inmediata, versión ligera de bajo consumo de datos, salas de datos por condado y programas públicos.",
     },
     links: [
-      { label: { en: "Interactive Get Help directory", es: "Directorio interactivo Get Help" }, to: "/get-help" },
-      { label: { en: "Help Tonight (low-data mode)", es: "Ayuda Esta Noche (modo ligero)" }, to: "/help-now" },
-      { label: { en: "Print Flyers & Guides index", es: "Índice de folletos imprimibles" }, to: "/flyers" },
+      {
+        label: { en: "Interactive Get Help directory", es: "Directorio interactivo Get Help" },
+        to: "/get-help",
+      },
+      {
+        label: { en: "Help Tonight (low-data mode)", es: "Ayuda Esta Noche (modo ligero)" },
+        to: "/help-now",
+      },
+      {
+        label: { en: "Print Flyers & Guides index", es: "Índice de folletos imprimibles" },
+        to: "/flyers",
+      },
       { label: { en: "County data rooms", es: "Salas de datos por condado" }, to: "/counties" },
       { label: { en: "Programs tracker", es: "Registro de programas" }, to: "/programs" },
-      { label: { en: "Outreach & civic kits", es: "Paquetes comunitarios y cívicos" }, to: "/kits" },
+      {
+        label: { en: "Outreach & civic kits", es: "Paquetes comunitarios y cívicos" },
+        to: "/kits",
+      },
     ],
   },
   {
@@ -81,10 +92,22 @@ const EVIDENCE_GATEWAY_GROUPS: readonly {
     },
     links: [
       { label: { en: "Document Room", es: "Sala de Documentos" }, to: "/documents" },
-      { label: { en: "Follow the Money ledger", es: "Rastreo del Presupuesto" }, to: "/follow-the-money" },
-      { label: { en: "CPRA & FOIA Request Workbench", es: "Generador CPRA y FOIA" }, to: "/citizens-transparency" },
-      { label: { en: "Personal Data Audit Guide", es: "Auditoría de Archivos Personales" }, to: "/citizens-transparency/your-data" },
-      { label: { en: "Unknowns Registry", es: "Registro de Incógnitas Públicas" }, to: "/unknowns" },
+      {
+        label: { en: "Follow the Money ledger", es: "Rastreo del Presupuesto" },
+        to: "/follow-the-money",
+      },
+      {
+        label: { en: "CPRA & FOIA Request Workbench", es: "Generador CPRA y FOIA" },
+        to: "/citizens-transparency",
+      },
+      {
+        label: { en: "Personal Data Audit Guide", es: "Auditoría de Archivos Personales" },
+        to: "/citizens-transparency/your-data",
+      },
+      {
+        label: { en: "Unknowns Registry", es: "Registro de Incógnitas Públicas" },
+        to: "/unknowns",
+      },
     ],
   },
   {
@@ -99,7 +122,10 @@ const EVIDENCE_GATEWAY_GROUPS: readonly {
     },
     links: [
       { label: { en: "Newsroom desk", es: "Mesa de Redacción" }, to: "/newsroom" },
-      { label: { en: "Claims vs. Evidence", es: "Afirmaciones vs. Evidencia" }, to: "/claims-evidence" },
+      {
+        label: { en: "Claims vs. Evidence", es: "Afirmaciones vs. Evidencia" },
+        to: "/claims-evidence",
+      },
       { label: { en: "Research Corpus", es: "Corpus de Investigación" }, to: "/corpus" },
       { label: { en: "Organizations", es: "Organizaciones" }, to: "/organizations" },
       { label: { en: "Journalist Directory", es: "Directorio de Periodistas" }, to: "/people" },
@@ -125,10 +151,7 @@ function toTelHref(phone: string): string {
   return `tel:${digits}`;
 }
 
-function matchesCounty(
-  record: BilingualFlyerRecord,
-  countyFilter: "all" | MapCounty,
-): boolean {
+function matchesCounty(record: BilingualFlyerRecord, countyFilter: "all" | MapCounty): boolean {
   if (countyFilter === "all") return true;
   if (
     record.counties.includes("All 3 Counties") ||
@@ -237,7 +260,7 @@ function ResourcesPage() {
               className="inline-flex items-center gap-1.5 border border-border bg-card px-3 py-1.5 hover:border-primary"
             >
               <FileDown size={14} aria-hidden="true" />
-              {ui.navFlyers}
+              English Flyers (13)
             </a>
             <a
               href="#county-map"
@@ -260,6 +283,14 @@ function ResourcesPage() {
               <BookOpen size={14} aria-hidden="true" />
               {ui.navResearch}
             </a>
+            <a
+              href="#folletos-en-espanol"
+              lang="es"
+              className="inline-flex items-center gap-1.5 border border-brick bg-card px-3 py-1.5 text-brick hover:border-primary"
+            >
+              <FileDown size={14} aria-hidden="true" />
+              Folletos en Español (13) ↓
+            </a>
           </nav>
 
           <div
@@ -269,7 +300,7 @@ function ResourcesPage() {
           >
             <Languages size={14} className="ml-1.5 text-brick" aria-hidden="true" />
             <span className="hidden font-mono text-[11px] uppercase tracking-wider text-muted-foreground sm:inline">
-              {lang === "es" ? "Idioma" : "Language"}
+              {lang === "es" ? "Mapa / Portales" : "Map / Portals"}
             </span>
             <button
               type="button"
@@ -302,7 +333,9 @@ function ResourcesPage() {
       <main className="mx-auto max-w-7xl space-y-16 px-6 py-10 md:py-14">
         {/* Immediate Triage & Omnibus Master Packet Strip */}
         <section
-          aria-label={lang === "es" ? "Líneas urgentes y paquete maestro" : "Urgent lines and master packet"}
+          aria-label={
+            lang === "es" ? "Líneas urgentes y paquete maestro" : "Urgent lines and master packet"
+          }
           className="grid gap-6 lg:grid-cols-[1.2fr_1fr]"
         >
           <div className="border-l-4 border-brick border-y border-r border-border bg-card p-5">
@@ -319,29 +352,29 @@ function ResourcesPage() {
                 href="tel:+18888869660"
                 className="inline-flex items-center gap-1.5 border border-border bg-background px-3 py-1.5 hover:border-primary"
               >
-                <Phone size={13} className="text-brick" aria-hidden="true" />
-                ■ Alameda 2-1-1: 1-888-886-9660
+                <Phone size={13} className="text-brick" aria-hidden="true" />■ Alameda 2-1-1:
+                1-888-886-9660
               </a>
               <a
                 href="tel:+18008305380"
                 className="inline-flex items-center gap-1.5 border border-border bg-background px-3 py-1.5 hover:border-primary"
               >
-                <Phone size={13} className="text-brick" aria-hidden="true" />
-                ▲ Contra Costa 2-1-1: 1-800-830-5380
+                <Phone size={13} className="text-brick" aria-hidden="true" />▲ Contra Costa 2-1-1:
+                1-800-830-5380
               </a>
               <a
                 href="tel:+14157012311"
                 className="inline-flex items-center gap-1.5 border border-border bg-background px-3 py-1.5 hover:border-primary"
               >
-                <Phone size={13} className="text-brick" aria-hidden="true" />
-                ● SF 3-1-1: 415-701-2311
+                <Phone size={13} className="text-brick" aria-hidden="true" />● SF 3-1-1:
+                415-701-2311
               </a>
               <a
                 href="tel:+18002736222"
                 className="inline-flex items-center gap-1.5 border border-border bg-background px-3 py-1.5 hover:border-primary"
               >
-                <Phone size={13} className="text-brick" aria-hidden="true" />
-                ● SF 2-1-1: 1-800-273-6222
+                <Phone size={13} className="text-brick" aria-hidden="true" />● SF 2-1-1:
+                1-800-273-6222
               </a>
             </div>
           </div>
@@ -350,15 +383,13 @@ function ResourcesPage() {
             <div className="flex flex-col justify-between border border-border bg-card p-5">
               <div>
                 <div className="font-mono text-xs uppercase tracking-[.14em] text-brick">
-                  {lang === "es"
-                    ? "BE-RES-00 · Compendio Maestro de 10 Páginas (Guías 01–06)"
-                    : "BE-RES-00 · 10-Page Omnibus Master Packet (Guides 01–06)"}
+                  BE-RES-00 · 10-Page Omnibus Master Packet (Guides 01–06)
                 </div>
                 <h2 className="mt-1.5 font-serif text-xl leading-snug">
-                  {masterPacket.editions[lang].title}
+                  {masterPacket.editions.en.title}
                 </h2>
                 <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
-                  {masterPacket.editions[lang].operationalNote}
+                  {masterPacket.editions.en.operationalNote}
                 </p>
               </div>
               <div className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -372,13 +403,11 @@ function ResourcesPage() {
                   Master Packet (EN · 10p)
                 </a>
                 <a
-                  href={masterPacket.editions.es.downloadUrl}
-                  download={masterPacket.editions.es.downloadFilename}
-                  type="application/pdf"
+                  href="#folletos-en-espanol"
+                  lang="es"
                   className="inline-flex items-center justify-center gap-1.5 border border-brick bg-background px-3 py-2 text-xs font-semibold text-brick hover:bg-muted"
                 >
-                  <FileDown size={14} aria-hidden="true" />
-                  Paquete Maestro (ES · 10p)
+                  Folletos en Español al final ↓
                 </a>
               </div>
             </div>
@@ -386,26 +415,35 @@ function ResourcesPage() {
         </section>
 
         {/* ========================================================================
-            SECTION 1: COHESIVE CATEGORIZED BILINGUAL FLYER & GUIDE LIBRARY (EN + ES)
+            SECTION 1: COHESIVE CATEGORIZED ENGLISH FLYER & GUIDE LIBRARY (13 EDITIONS)
            ======================================================================== */}
-        <section id="flyers" aria-labelledby="bilingual-flyers-heading" className="scroll-mt-20 space-y-8">
+        <section
+          id="flyers"
+          aria-labelledby="bilingual-flyers-heading"
+          className="scroll-mt-20 space-y-8"
+        >
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-4">
             <div>
               <div className="small-caps text-xs text-brick">
-                {lang === "es"
-                  ? "Biblioteca Bilingüe Completa · 13 Publicaciones · 26 PDFs en Español e Inglés"
-                  : "Complete Bilingual Print Library · 13 Publications · 26 English & Spanish PDFs"}
+                Print-Ready Public Resource Library · 13 English Editions (Spanish Editions at Page
+                Bottom)
               </div>
               <h2 id="bilingual-flyers-heading" className="mt-2 font-serif text-3xl md:text-4xl">
-                {lang === "es"
-                  ? "Folletos, Directorios y Manuales Categorizados (Español e Inglés)"
-                  : "Categorized Flyers, Directories & Field Manuals (English & Spanish)"}
+                Categorized Flyers, Directories &amp; Field Manuals
               </h2>
             </div>
-            <div className="font-mono text-xs uppercase tracking-wider text-muted-foreground">
-              {lang === "es"
-                ? `${filteredFlyers.length} de ${BILINGUAL_FLYER_CATALOG.length} publicaciones visibles`
-                : `Showing ${filteredFlyers.length} of ${BILINGUAL_FLYER_CATALOG.length} bilingual editions`}
+            <div className="flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-wider text-muted-foreground">
+              <span>
+                Showing {filteredFlyers.length} of {BILINGUAL_FLYER_CATALOG.length} editions
+              </span>
+              <span>·</span>
+              <a
+                href="#folletos-en-espanol"
+                lang="es"
+                className="font-semibold text-brick hover:underline"
+              >
+                Ir a sección en español ↓
+              </a>
             </div>
           </div>
 
@@ -454,14 +492,11 @@ function ResourcesPage() {
                       : "border-border bg-background text-foreground hover:border-primary"
                   }`}
                 >
-                  {lang === "es" ? "Todas las categorías (13)" : "All Categories (13)"}
+                  All Categories (13)
                 </button>
                 {CATEGORY_KEYS.map((catKey) => {
                   const meta = BILINGUAL_CATEGORY_META[catKey];
-                  const shortLabel =
-                    lang === "es"
-                      ? meta.title.es.split("·")[1]?.trim() ?? meta.title.es
-                      : meta.title.en.split("·")[1]?.trim() ?? meta.title.en;
+                  const shortLabel = meta.title.en.split("·")[1]?.trim() ?? meta.title.en;
                   return (
                     <button
                       key={catKey}
@@ -492,28 +527,18 @@ function ResourcesPage() {
                   type="search"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder={
-                    lang === "es"
-                      ? "Buscar 211, legal, renta, Medi-Cal, ID $0..."
-                      : "Search 211, legal aid, rent boards, Medi-Cal..."
-                  }
-                  aria-label={
-                    lang === "es" ? "Buscar folletos bilingües" : "Search bilingual flyers"
-                  }
+                  placeholder="Search 211, legal aid, rent boards, Medi-Cal..."
+                  aria-label="Search resource flyers"
                   className="w-full border border-border bg-background py-2 pr-3 pl-9 text-xs text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none"
                 />
               </div>
             </div>
           </div>
 
-          {/* Categorized Cohesive List */}
+          {/* Categorized Cohesive English List */}
           {groupedFlyers.length === 0 ? (
             <div className="border border-border bg-card p-8 text-center">
-              <p className="font-serif text-xl">
-                {lang === "es"
-                  ? "No se encontraron publicaciones con esos filtros."
-                  : "No bilingual flyers match the active filters."}
-              </p>
+              <p className="font-serif text-xl">No flyers match the active filters.</p>
               <button
                 type="button"
                 onClick={() => {
@@ -523,7 +548,7 @@ function ResourcesPage() {
                 }}
                 className="mt-3 border border-primary bg-primary px-4 py-2 text-xs font-semibold text-primary-foreground"
               >
-                {lang === "es" ? "Restablecer filtros" : "Reset filters"}
+                Reset filters
               </button>
             </div>
           ) : (
@@ -532,35 +557,26 @@ function ResourcesPage() {
                 <div key={key} className="space-y-4">
                   <div className="border-l-4 border-brick bg-card px-4 py-3">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
-                      <h3 className="font-serif text-2xl leading-snug">{meta.title[lang]}</h3>
+                      <h3 className="font-serif text-2xl leading-snug">{meta.title.en}</h3>
                       <span className="font-mono text-xs uppercase tracking-wider text-muted-foreground">
-                        {meta.code} · {items.length}{" "}
-                        {lang === "es"
-                          ? items.length === 1
-                            ? "publicación (EN + ES)"
-                            : "publicaciones (EN + ES)"
-                          : items.length === 1
-                            ? "bilingual pair (EN + ES)"
-                            : "bilingual pairs (EN + ES)"}
+                        {meta.code} · {items.length} {items.length === 1 ? "edition" : "editions"}
                       </span>
                     </div>
                     <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
-                      {meta.description[lang]}
+                      {meta.description.en}
                     </p>
                   </div>
 
                   <div className="divide-y divide-border border-y border-border">
                     {items.map((item) => {
-                      const primary = item.editions[lang];
-                      const secondaryLang: MapLanguage = lang === "en" ? "es" : "en";
-                      const secondary = item.editions[secondaryLang];
+                      const primary = item.editions.en;
                       const isHighlighted = highlightedFlyerId === item.id;
 
                       return (
                         <article
                           key={item.id}
                           id={item.id}
-                          className={`grid gap-6 py-7 transition-colors lg:grid-cols-[1fr_19rem] lg:items-start ${
+                          className={`grid gap-6 py-7 transition-colors lg:grid-cols-[1fr_18rem] lg:items-start ${
                             isHighlighted ? "bg-muted/40 px-4" : ""
                           }`}
                         >
@@ -572,7 +588,11 @@ function ResourcesPage() {
                                 className="hidden w-28 shrink-0 border border-border bg-muted/20 p-1 sm:block"
                               >
                                 <img
-                                  src={item.previewImage}
+                                  src={
+                                    primary.downloadUrl === item.editions.en.downloadUrl
+                                      ? item.previewImage
+                                      : item.previewImage
+                                  }
                                   alt={primary.title}
                                   width={1188}
                                   height={1536}
@@ -600,13 +620,6 @@ function ResourcesPage() {
                                 {primary.subtitle}
                               </p>
 
-                              <div className="mt-2 inline-flex flex-wrap items-center gap-2 border border-border bg-card px-2.5 py-1 text-xs">
-                                <span className="font-mono font-semibold text-brick">
-                                  {secondaryLang === "es" ? "Edición ES:" : "English Edition:"}
-                                </span>
-                                <span className="text-foreground/90">{secondary.title}</span>
-                              </div>
-
                               <p className="mt-3 text-sm leading-relaxed text-foreground/85">
                                 {primary.summary}
                               </p>
@@ -616,68 +629,41 @@ function ResourcesPage() {
                             </div>
                           </div>
 
-                          {/* Dual Bilingual Download Column (EN + ES always side-by-side / stacked cleanly) */}
-                          <div className="grid gap-3 border border-border bg-card p-3.5">
-                            <div className="space-y-1.5">
-                              <div className="flex items-center justify-between font-mono text-xs">
-                                <span className="font-semibold uppercase text-foreground">
-                                  English PDF
-                                </span>
-                                <span className="text-muted-foreground">
-                                  {item.editions.en.pages}{" "}
-                                  {item.editions.en.pages === 1 ? "page" : "pages"}
-                                </span>
-                              </div>
-                              <div className="grid grid-cols-[1fr_auto] gap-1.5">
-                                <a
-                                  href={item.editions.en.downloadUrl}
-                                  download={item.editions.en.downloadFilename}
-                                  type="application/pdf"
-                                  className="inline-flex items-center justify-center gap-1.5 border border-primary bg-primary px-3 py-2 text-xs font-semibold text-primary-foreground hover:opacity-90"
-                                >
-                                  <FileDown size={14} aria-hidden="true" />
-                                  {ui.downloadEn}
-                                </a>
-                                <a
-                                  href={item.editions.en.downloadUrl}
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  className="inline-flex items-center justify-center border border-border bg-background px-2.5 py-2 text-xs font-semibold hover:border-primary"
-                                >
-                                  {ui.openEn}
-                                </a>
-                              </div>
+                          {/* English PDF Action Column + Jump to Bottom Spanish Edition */}
+                          <div className="grid gap-2.5 border border-border bg-card p-3.5">
+                            <div className="flex items-center justify-between font-mono text-xs">
+                              <span className="font-semibold uppercase text-foreground">
+                                English PDF
+                              </span>
+                              <span className="text-muted-foreground">
+                                {primary.pages} {primary.pages === 1 ? "page" : "pages"}
+                              </span>
                             </div>
-
-                            <div className="space-y-1.5 border-t border-border pt-2.5">
-                              <div className="flex items-center justify-between font-mono text-xs">
-                                <span className="font-semibold uppercase text-brick">
-                                  Español PDF
-                                </span>
-                                <span className="text-muted-foreground">
-                                  {item.editions.es.pages}{" "}
-                                  {item.editions.es.pages === 1 ? "página" : "páginas"}
-                                </span>
-                              </div>
-                              <div className="grid grid-cols-[1fr_auto] gap-1.5">
-                                <a
-                                  href={item.editions.es.downloadUrl}
-                                  download={item.editions.es.downloadFilename}
-                                  type="application/pdf"
-                                  className="inline-flex items-center justify-center gap-1.5 border border-brick bg-background px-3 py-2 text-xs font-semibold text-brick hover:bg-muted"
-                                >
-                                  <FileDown size={14} aria-hidden="true" />
-                                  {ui.downloadEs}
-                                </a>
-                                <a
-                                  href={item.editions.es.downloadUrl}
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  className="inline-flex items-center justify-center border border-border bg-background px-2.5 py-2 text-xs font-semibold hover:border-primary"
-                                >
-                                  {ui.openEs}
-                                </a>
-                              </div>
+                            <a
+                              href={primary.downloadUrl}
+                              download={primary.downloadFilename}
+                              type="application/pdf"
+                              className="inline-flex items-center justify-center gap-1.5 border border-primary bg-primary px-3 py-2.5 text-xs font-semibold text-primary-foreground hover:opacity-90"
+                            >
+                              <FileDown size={14} aria-hidden="true" />
+                              Download PDF ({primary.pages}p)
+                            </a>
+                            <div className="grid grid-cols-2 gap-1.5">
+                              <a
+                                href={primary.downloadUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center justify-center border border-border bg-background px-2.5 py-1.5 text-xs font-semibold hover:border-primary"
+                              >
+                                Open PDF ↗
+                              </a>
+                              <a
+                                href={`#es-${item.id}`}
+                                lang="es"
+                                className="inline-flex items-center justify-center border border-border bg-background px-2.5 py-1.5 text-xs font-semibold text-brick hover:border-primary"
+                              >
+                                Español ↓
+                              </a>
                             </div>
                           </div>
                         </article>
@@ -777,9 +763,7 @@ function ResourcesPage() {
                     <div className="font-mono text-xs uppercase tracking-[.14em] text-brick">
                       {group.glyph} {group.county}
                     </div>
-                    <h3 className="mt-1 font-serif text-2xl leading-snug">
-                      {group.heading[lang]}
-                    </h3>
+                    <h3 className="mt-1 font-serif text-2xl leading-snug">{group.heading[lang]}</h3>
                     <p className="mt-1 max-w-3xl text-xs leading-relaxed text-muted-foreground">
                       {group.description[lang]}
                     </p>
@@ -930,6 +914,168 @@ function ResourcesPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* ========================================================================
+            SECTION 5 (BOTTOM): ALL SPANISH FLYERS, DIRECTORIES & FIELD MANUALS (13 EDICIONES)
+           ======================================================================== */}
+        <section
+          id="folletos-en-espanol"
+          lang="es"
+          aria-labelledby="spanish-flyers-resources-heading"
+          className="scroll-mt-20 space-y-10 border-t-2 border-[var(--stone-ink)] pt-12"
+        >
+          <div className="grid gap-6 border-l-4 border-brick bg-card p-6 lg:grid-cols-[1.2fr_1fr] lg:items-center">
+            <div>
+              <div className="font-mono text-xs uppercase tracking-[.14em] text-brick">
+                Biblioteca Completa en Español · 13 Publicaciones Imprimibles · Sin Registro ni
+                Rastreo
+              </div>
+              <h2
+                id="spanish-flyers-resources-heading"
+                className="mt-2 font-serif text-3xl md:text-4xl"
+              >
+                Folletos, Directorios y Manuales en Español
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                Todas las publicaciones de recursos públicos, apoyo legal, beneficios e identidad de
+                Bay Evidence en español para los condados de Alameda, Contra Costa y San Francisco.
+                Confirme horarios al <strong>2-1-1</strong> o <strong>3-1-1</strong> antes de
+                desplazarse.
+              </p>
+            </div>
+
+            {masterPacket ? (
+              <div className="border border-border bg-background p-4">
+                <div className="font-mono text-[11px] uppercase tracking-wider text-brick">
+                  BE-RES-00 · Compendio Maestro de 10 Páginas (Guías 01–06)
+                </div>
+                <h3 className="mt-1 font-serif text-xl leading-snug">
+                  {masterPacket.editions.es.title}
+                </h3>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  <a
+                    href={masterPacket.editions.es.downloadUrl}
+                    download={masterPacket.editions.es.downloadFilename}
+                    type="application/pdf"
+                    hrefLang="es"
+                    className="inline-flex items-center gap-1.5 border border-primary bg-primary px-3.5 py-2 text-xs font-semibold text-primary-foreground hover:opacity-90"
+                  >
+                    <FileDown size={14} aria-hidden="true" />
+                    Descargar Paquete Maestro (ES · 10p)
+                  </a>
+                  <a
+                    href={masterPacket.editions.es.downloadUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    hrefLang="es"
+                    className="inline-flex items-center border border-border bg-card px-3 py-2 text-xs font-semibold hover:border-primary"
+                  >
+                    Abrir PDF ↗
+                  </a>
+                </div>
+              </div>
+            ) : null}
+          </div>
+
+          <div className="space-y-10">
+            {CATEGORY_KEYS.map((catKey) => {
+              const meta = BILINGUAL_CATEGORY_META[catKey];
+              const esItems = BILINGUAL_FLYER_CATALOG.filter((f) => f.category === catKey).sort(
+                (a, b) => a.seriesOrder - b.seriesOrder,
+              );
+              return (
+                <div key={`resources-es-${catKey}`} className="space-y-4">
+                  <div className="border-l-4 border-brick bg-card px-4 py-3">
+                    <div className="flex flex-wrap items-baseline justify-between gap-2">
+                      <h3 className="font-serif text-2xl leading-snug">{meta.title.es}</h3>
+                      <span className="font-mono text-xs uppercase tracking-wider text-muted-foreground">
+                        {meta.code} · {esItems.length}{" "}
+                        {esItems.length === 1
+                          ? "publicación en español"
+                          : "publicaciones en español"}
+                      </span>
+                    </div>
+                    <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                      {meta.description.es}
+                    </p>
+                  </div>
+
+                  <div className="divide-y divide-border border-y border-border">
+                    {esItems.map((item) => {
+                      const es = item.editions.es;
+                      return (
+                        <article
+                          key={`es-${item.id}`}
+                          id={`es-${item.id}`}
+                          className="grid gap-6 py-6 lg:grid-cols-[1fr_18rem] lg:items-start"
+                        >
+                          <div>
+                            <div className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-wider">
+                              <span className="font-semibold text-brick">{item.id}</span>
+                              <span className="text-muted-foreground">·</span>
+                              <span className="border border-border bg-card px-2 py-0.5 text-foreground">
+                                {item.counties.join(" · ")}
+                              </span>
+                            </div>
+                            <h4 className="mt-2 font-serif text-2xl leading-snug">{es.title}</h4>
+                            <p className="mt-1 font-serif text-base italic text-muted-foreground">
+                              {es.subtitle}
+                            </p>
+                            <p className="mt-2.5 text-sm leading-relaxed text-foreground/85">
+                              {es.summary}
+                            </p>
+                            <p className="mt-2 border-l-2 border-brick pl-3 text-xs leading-relaxed text-muted-foreground">
+                              {es.operationalNote}
+                            </p>
+                          </div>
+
+                          <div className="grid gap-2.5 border border-border bg-card p-3.5">
+                            <div className="flex items-center justify-between font-mono text-xs">
+                              <span className="font-semibold uppercase text-brick">
+                                Español PDF
+                              </span>
+                              <span className="text-muted-foreground">
+                                {es.pages} {es.pages === 1 ? "página" : "páginas"}
+                              </span>
+                            </div>
+                            <a
+                              href={es.downloadUrl}
+                              download={es.downloadFilename}
+                              type="application/pdf"
+                              hrefLang="es"
+                              className="inline-flex items-center justify-center gap-1.5 border border-primary bg-primary px-3 py-2.5 text-xs font-semibold text-primary-foreground hover:opacity-90"
+                            >
+                              <FileDown size={14} aria-hidden="true" />
+                              Descargar PDF en Español ({es.pages}p)
+                            </a>
+                            <div className="grid grid-cols-2 gap-1.5">
+                              <a
+                                href={es.downloadUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                hrefLang="es"
+                                className="inline-flex items-center justify-center border border-border bg-background px-2.5 py-1.5 text-xs font-semibold hover:border-primary"
+                              >
+                                Abrir PDF ↗
+                              </a>
+                              <a
+                                href={`#${item.id}`}
+                                lang="en"
+                                className="inline-flex items-center justify-center border border-border bg-background px-2.5 py-1.5 text-xs font-semibold hover:border-primary"
+                              >
+                                English ↑
+                              </a>
+                            </div>
+                          </div>
+                        </article>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </section>
       </main>

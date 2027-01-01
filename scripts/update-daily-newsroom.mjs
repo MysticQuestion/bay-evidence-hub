@@ -79,9 +79,7 @@ function stripHtml(input = "") {
     .replace(/<img\b[\s\S]*?\/?>/gi, " ")
     .replace(/<[^>]+>/g, " ")
     .replace(/"\s*data-[a-z0-9-]+="[^"]*"\s*\/?>/gi, " ");
-  return decodeHtmlEntities(once)
-    .replace(/\s+/g, " ")
-    .trim();
+  return decodeHtmlEntities(once).replace(/\s+/g, " ").trim();
 }
 
 function escapeRegex(str) {
@@ -203,15 +201,15 @@ function parseRssItems(xml, options = {}) {
   for (const block of itemBlocks) {
     const rawTitle = stripHtml(extractXmlTag(block, "title"));
     const rawLink =
-      stripHtml(extractXmlTag(block, "link")) ||
-      stripHtml(extractXmlTag(block, "guid"));
+      stripHtml(extractXmlTag(block, "link")) || stripHtml(extractXmlTag(block, "guid"));
     const pubDateRaw =
-      stripHtml(extractXmlTag(block, "pubDate")) ||
-      stripHtml(extractXmlTag(block, "dc:date"));
+      stripHtml(extractXmlTag(block, "pubDate")) || stripHtml(extractXmlTag(block, "dc:date"));
     const rawDescription = extractXmlTag(block, "description");
     const contentEncoded = extractXmlTag(block, "content:encoded");
 
-    const sourceTagMatch = block.match(/<source(?:\s+url=["']([^"']+)["'])?[^>]*>([\s\S]*?)<\/source>/i);
+    const sourceTagMatch = block.match(
+      /<source(?:\s+url=["']([^"']+)["'])?[^>]*>([\s\S]*?)<\/source>/i,
+    );
     const sourcePublisher = sourceTagMatch ? stripHtml(sourceTagMatch[2]) : "";
     const sourceDomainUrl = sourceTagMatch?.[1] ? stripHtml(sourceTagMatch[1]) : "";
 
@@ -313,7 +311,8 @@ function loadExistingAutomatedPayload() {
 }
 
 function classifyGeography(candidate, config) {
-  const titleAndSnippet = `${candidate.title} ${candidate.snippet} ${candidate.categories.join(" ")}`.toLowerCase();
+  const titleAndSnippet =
+    `${candidate.title} ${candidate.snippet} ${candidate.categories.join(" ")}`.toLowerCase();
   const titleOnly = candidate.title.toLowerCase();
 
   // Priority order: explicit place match in title first, then in full text, across the 3 core counties then Regional
@@ -369,7 +368,8 @@ function classifyGeography(candidate, config) {
 }
 
 function classifyTopicAndType(candidate, matchedKeywords) {
-  const text = `${candidate.title} ${candidate.snippet} ${candidate.categories.join(" ")}`.toLowerCase();
+  const text =
+    `${candidate.title} ${candidate.snippet} ${candidate.categories.join(" ")}`.toLowerCase();
   const topics = [];
 
   if (
@@ -411,9 +411,15 @@ function classifyTopicAndType(candidate, matchedKeywords) {
   }
 
   let articleType = "reporting";
-  if (/\b(opinion|editorial|op-ed|commentary|column|letter to the editor|guestamas|perspective)\b/i.test(candidate.title)) {
+  if (
+    /\b(opinion|editorial|op-ed|commentary|column|letter to the editor|guestamas|perspective)\b/i.test(
+      candidate.title,
+    )
+  ) {
     articleType = "commentary";
-  } else if (/\b(audit|study|report finds|analysis|point-in-time|dataset)\b/i.test(candidate.title)) {
+  } else if (
+    /\b(audit|study|report finds|analysis|point-in-time|dataset)\b/i.test(candidate.title)
+  ) {
     articleType = "analysis";
   }
 
@@ -435,7 +441,8 @@ function evaluateCandidate(candidate, config, cutoffIsoDate) {
     return { accepted: false, reason: "low_signal_aggregator" };
   }
 
-  const combinedText = `${candidate.title} ${candidate.snippet} ${candidate.publisher}`.toLowerCase();
+  const combinedText =
+    `${candidate.title} ${candidate.snippet} ${candidate.publisher}`.toLowerCase();
 
   if (/made\s+with\s+lovable|lovable\.(?:app|dev)/i.test(combinedText)) {
     return { accepted: false, reason: "forbidden_vendor_token" };
@@ -465,7 +472,7 @@ function evaluateCandidate(candidate, config, cutoffIsoDate) {
   const subjectRelevant =
     titleHasCore ||
     (matchedCore.length >= 1 && (titleHasSecondary || !candidate.isGoogleNews)) ||
-    (matchedCore.length >= 2) ||
+    matchedCore.length >= 2 ||
     (titleHasSecondary && matchedSecondary.length >= 2);
 
   if (!subjectRelevant) {
@@ -504,7 +511,18 @@ export async function runDailyNewsroomUpdate() {
 
   const { existingIds, existingUrls, existingTitles } = loadExistingStaticArchive();
   const existingAutomatedPayload = loadExistingAutomatedPayload();
-  const existingAutomated = existingAutomatedPayload.items;
+  const existingAutomatedRaw = existingAutomatedPayload.items;
+  const existingAutomated = existingAutomatedRaw.filter((item) => {
+    const pubLower = (item.publisher || "").toLowerCase().trim();
+    if (LOW_SIGNAL_PUBLISHERS.has(pubLower)) return false;
+    const combined =
+      `${item.title || ""} ${item.editorNote || ""} ${item.publisher || ""}`.toLowerCase();
+    for (const excluded of config.excludeTerms ?? []) {
+      if (containsTerm(combined, excluded)) return false;
+    }
+    return true;
+  });
+  const prunedExistingCount = existingAutomatedRaw.length - existingAutomated.length;
 
   const knownIds = new Set([...existingIds, ...existingAutomated.map((i) => i.id)]);
   const knownUrls = new Set([
@@ -530,7 +548,11 @@ export async function runDailyNewsroomUpdate() {
       rawFetched.push(...parsed);
       feedDiagnostics.push({ source: feed.name, status: "ok", items: parsed.length });
     } catch (error) {
-      feedDiagnostics.push({ source: feed.name, status: "error", error: String(error.message ?? error) });
+      feedDiagnostics.push({
+        source: feed.name,
+        status: "error",
+        error: String(error.message ?? error),
+      });
     }
   }
 
@@ -637,7 +659,8 @@ export async function runDailyNewsroomUpdate() {
     .slice(0, config.maxAutomatedArchiveItems ?? 250);
 
   fs.mkdirSync(path.dirname(AUTOMATED_NEWS_PATH), { recursive: true });
-  const hasNewNewsroomItems = acceptedNewItems.length > 0 || !existingAutomatedPayload.generatedAt;
+  const hasNewNewsroomItems =
+    acceptedNewItems.length > 0 || prunedExistingCount > 0 || !existingAutomatedPayload.generatedAt;
   const automatedPayload = {
     generatedAt: hasNewNewsroomItems ? now.toISOString() : existingAutomatedPayload.generatedAt,
     generatedDatePacific: hasNewNewsroomItems
@@ -684,7 +707,9 @@ export async function runDailyNewsroomUpdate() {
   for (const watch of config.sourceWatchUrls ?? []) {
     try {
       const html = await fetchText(watch.url, "text/html,*/*");
-      const pageTitle = stripHtml(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || watch.name);
+      const pageTitle = stripHtml(
+        html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || watch.name,
+      );
       scholarlyAndWatchCandidates.push({
         id: `watch-${watch.id}-${sha256(html).slice(0, 12)}`,
         channel: "official-page-watch",

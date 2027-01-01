@@ -1,6 +1,9 @@
 import { COUNTY_ROOMS } from "@/lib/county-rooms";
 import { PROGRAMS } from "@/lib/data/program-profiles";
 import { RESEARCH_COLLECTIONS } from "@/lib/research-collections";
+import { QUESTION_PATHWAYS } from "@/lib/research-architecture";
+import { ALL_ONLINE_REPORTS } from "@/lib/reports/weekly-syntheses";
+import { MONTHLY_EVIDENCE_LETTERS } from "@/lib/monthly-letters";
 
 export const SITE_URL = "https://bayevidence.com";
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-bay-evidence.svg`;
@@ -322,11 +325,12 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
   },
   {
     path: "/resources",
-    title: "Research Resources · Bay Evidence",
+    title: "Public Resources, Print Flyers & Three-County Map · Bay Evidence",
     description:
-      "Public research tools, official data portals, reading guides, service directories, and reference materials used throughout Bay Evidence.",
-    changefreq: "monthly",
-    priority: 0.7,
+      "Categorized Bay Evidence resource flyers and field manuals (English and Spanish editions), official Alameda, Contra Costa, and San Francisco county social-service portals, and a 48-pin interactive three-county resource map.",
+    image: DEFAULT_OG_IMAGE,
+    changefreq: "weekly",
+    priority: 0.9,
   },
   {
     path: "/citizens-transparency",
@@ -523,8 +527,33 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     path: "/flyers",
     title: "Public-Service Flyers & Field Guides · Bay Evidence",
     description:
-      "Print-ready Bay Evidence shelter flyers, stampable three-county emergency route cards, and the 76-page Bay Area Homelessness & Shelter Survival Guide.",
+      "Print-ready Bay Evidence resource flyers, three-county legal and benefits directories, stampable emergency route cards, the 76-page Survival Guide, and full Spanish editions.",
     image: DEFAULT_OG_IMAGE,
+    changefreq: "weekly",
+    priority: 0.9,
+  },
+  {
+    path: "/digests",
+    title: "Monthly Evidence Digest Letters · Bay Evidence",
+    description:
+      "Source-linked Monthly Evidence Digest Letters reconciling Bay Area homelessness, shelter, housing, and public-spending records across Alameda, Contra Costa, and San Francisco counties.",
+    image: DEFAULT_OG_IMAGE,
+    changefreq: "weekly",
+    priority: 0.9,
+  },
+  {
+    path: "/developments",
+    title: "Tracked Developments · Bay Evidence",
+    description:
+      "Chronological ledger of verified Bay Area homelessness, shelter, municipal ordinance, funding, and judicial developments with explicit evidentiary boundaries.",
+    changefreq: "daily",
+    priority: 0.8,
+  },
+  {
+    path: "/source-landscape",
+    title: "Source Landscape · Bay Evidence",
+    description:
+      "Overview of government, academic, audit, judicial, nonprofit, and newsroom sources monitored across the nine-county Bay Area.",
     changefreq: "monthly",
     priority: 0.8,
   },
@@ -587,6 +616,38 @@ export const PUBLIC_STATIC_ROUTES: PublicRouteSeo[] = [
     changefreq: "monthly",
     priority: 0.8,
   },
+  {
+    path: "/tips",
+    title: "Send a Tip · Bay Evidence",
+    description:
+      "How to send documents, public records, data discrepancies, and corrections to Bay Evidence, including current source-protection boundaries.",
+    changefreq: "monthly",
+    priority: 0.6,
+  },
+  {
+    path: "/terms",
+    title: "Terms of Use · Bay Evidence",
+    description:
+      "Terms governing reuse, attribution, non-commercial print distribution of public-service flyers, and archival citations on Bay Evidence.",
+    changefreq: "yearly",
+    priority: 0.5,
+  },
+  {
+    path: "/moderation-policy",
+    title: "Submission & Moderation Policy · Bay Evidence",
+    description:
+      "Editorial review, privacy redaction, and verification rules governing community submissions and public-record leads sent to Bay Evidence.",
+    changefreq: "yearly",
+    priority: 0.5,
+  },
+  {
+    path: "/oakland-housing-video-library",
+    title: "Oakland Housing & Public Hearing Video Library · Bay Evidence",
+    description:
+      "Indexed municipal hearings, documentary records, and public video testimony on Oakland and Alameda County homelessness and housing policy.",
+    changefreq: "monthly",
+    priority: 0.6,
+  },
 ];
 
 const STATIC_ROUTE_BY_PATH = new Map(PUBLIC_STATIC_ROUTES.map((route) => [route.path, route]));
@@ -615,6 +676,55 @@ export function getSeoForPath(pathname: string): PublicRouteSeo {
   const path = normalizePublicPath(pathname);
   const staticRoute = STATIC_ROUTE_BY_PATH.get(path);
   if (staticRoute) return staticRoute;
+
+  const reportMatch = path.match(/^\/reports\/([^/]+)$/);
+  if (reportMatch) {
+    const report = ALL_ONLINE_REPORTS.find((item) => item.slug === reportMatch[1]);
+    if (report) {
+      return {
+        path,
+        title: `${report.title} · Bay Evidence`,
+        description: report.summary,
+        image: report.chart ? absoluteUrl(report.chart.src) : DEFAULT_OG_IMAGE,
+        type: "article",
+        changefreq: "weekly",
+        priority: 0.9,
+        lastmod: report.publishedDate,
+      };
+    }
+  }
+
+  const digestMatch = path.match(/^\/digests\/([^/]+)$/);
+  if (digestMatch) {
+    const letter = MONTHLY_EVIDENCE_LETTERS.find((item) => item.period === digestMatch[1]);
+    if (letter) {
+      return {
+        path,
+        title: `${letter.title} · Bay Evidence`,
+        description: letter.subtitle,
+        image: DEFAULT_OG_IMAGE,
+        type: "article",
+        changefreq: "monthly",
+        priority: 0.8,
+        lastmod: letter.updatedDate,
+      };
+    }
+  }
+
+  const questionMatch = path.match(/^\/questions\/([^/]+)$/);
+  if (questionMatch) {
+    const pathway = QUESTION_PATHWAYS.find((item) => item.slug === questionMatch[1]);
+    if (pathway) {
+      return {
+        path,
+        title: `${pathway.question} · Bay Evidence`,
+        description: `Evidence pathway across ${pathway.path.join(", ")} on Bay Evidence.`,
+        image: DEFAULT_OG_IMAGE,
+        changefreq: "monthly",
+        priority: 0.8,
+      };
+    }
+  }
 
   const countyMatch = path.match(/^\/counties\/([^/]+)$/);
   if (countyMatch) {
@@ -777,13 +887,4 @@ export function syncSeoHead(pathname: string): void {
   upsertMeta("name", "twitter:title", seo.title);
   upsertMeta("name", "twitter:description", seo.description);
   upsertMeta("name", "twitter:image", image);
-
-  const canonicalLinks = Array.from(
-    document.head.querySelectorAll<HTMLLinkElement>('link[rel="canonical"]'),
-  );
-  const canonicalLink = canonicalLinks.shift() ?? document.createElement("link");
-  canonicalLink.rel = "canonical";
-  canonicalLink.href = canonical;
-  if (!canonicalLink.isConnected) document.head.appendChild(canonicalLink);
-  for (const duplicate of canonicalLinks) duplicate.remove();
 }

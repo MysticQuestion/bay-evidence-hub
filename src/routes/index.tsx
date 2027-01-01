@@ -58,35 +58,6 @@ function HomePage() {
 
   return (
     <div className="bay-home">
-      <section
-        id="guias-en-espanol"
-        lang="es"
-        aria-labelledby="guias-label"
-        className="border-b border-border bg-muted/40"
-      >
-        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-3 sm:px-6 lg:flex-row lg:items-center lg:gap-6">
-          <p id="guias-label" className="shrink-0 text-sm font-semibold">
-            Guías en español
-          </p>
-          <div className="grid flex-1 gap-2 md:grid-cols-2">
-            {SPANISH_SERVICE_GUIDES.map((guide) => (
-              <a
-                key={guide.id}
-                href={guide.downloadUrl}
-                download={guide.downloadFilename}
-                type="application/pdf"
-                hrefLang="es"
-                className="flex min-h-11 items-center gap-3 rounded-md border border-border bg-background px-3 py-2 text-sm font-semibold leading-snug hover:border-current hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
-              >
-                <Download className="size-4 shrink-0" aria-hidden="true" />
-                <span>{guide.title}</span>
-                <span className="ml-auto shrink-0 text-xs font-medium">Descargar PDF</span>
-              </a>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* 1. Authoritative Investigative Mission Hero (dark black/blue surface in both themes) */}
       <section className="home-feature relative overflow-hidden border-b border-border bg-[#070f1d] text-[#f3f7fb]">
         <div
@@ -102,7 +73,10 @@ function HomePage() {
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1.22fr)_minmax(19rem,.78fr)] lg:items-end">
             <div>
               <div className="inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[.2em] text-[#7dd3fc]">
-                <span className="inline-block h-2 w-2 rounded-full bg-[#38bdf8]" aria-hidden="true" />
+                <span
+                  className="inline-block h-2 w-2 rounded-full bg-[#38bdf8]"
+                  aria-hidden="true"
+                />
                 Independent investigative research · Bay Area public systems
               </div>
               <h1 className="mt-5 max-w-5xl font-serif text-5xl leading-[.98] tracking-[-.025em] !text-[#f3f7fb] md:text-7xl">
@@ -119,7 +93,7 @@ function HomePage() {
                   to="/reports"
                   className="inline-flex min-h-12 items-center border border-[#f3f7fb] bg-[#f3f7fb] px-5 py-3 text-sm font-semibold text-[#070f1d] transition hover:bg-[#bae6fd]"
                 >
-                  Read investigations &amp; briefs →
+                  Read investigations &amp; weekly syntheses →
                 </Link>
                 <Link
                   to="/newsroom"
@@ -128,10 +102,10 @@ function HomePage() {
                   Open the live newsroom
                 </Link>
                 <Link
-                  to="/funding-readiness"
+                  to="/resources"
                   className="inline-flex min-h-12 items-center border border-[#f3f7fb]/30 px-5 py-3 text-sm font-semibold text-[#f3f7fb] transition hover:border-[#f3f7fb]"
                 >
-                  For funders &amp; grants
+                  Resources &amp; 3-county map
                 </Link>
               </div>
             </div>
@@ -158,7 +132,7 @@ function HomePage() {
 
               <div className="mt-5 grid grid-cols-2 gap-px bg-[#60a5fa]/20">
                 {[
-                  [totalReports.toString(), "published reports & briefs", "/reports"],
+                  [totalReports.toString(), "published reports & syntheses", "/reports"],
                   [NEWS_ARCHIVE_LISTED.length.toString(), "reviewed newsroom items", "/news"],
                   [PUBLIC_CORPUS_RECORD_COUNT.toString(), "audited corpus records", "/library"],
                   [SPEND_ROWS.length.toString(), "program-spending lines", "/follow-the-money"],
@@ -183,18 +157,20 @@ function HomePage() {
         </div>
       </section>
 
-      {/* 2. Original Reporting & December 2026 Research Briefs */}
+      {/* 2. Original Reporting, Weekly Syntheses & Research Briefs */}
       <section aria-labelledby="home-briefs-heading" className="border-b border-border">
         <div className="mx-auto max-w-7xl px-6 py-14">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
             <div>
-              <div className="small-caps text-xs text-brick">Original reporting &amp; fiscal audits</div>
+              <div className="small-caps text-xs text-brick">
+                Weekly three-county syntheses &amp; fiscal audits
+              </div>
               <h2 id="home-briefs-heading" className="mt-2 font-serif text-3xl md:text-4xl">
-                Latest Evidence &amp; Follow-the-Money Briefs
+                Latest Syntheses, Evidence &amp; Follow-the-Money Briefs
               </h2>
             </div>
             <Link to="/reports" className="text-sm font-semibold text-brick hover:underline">
-              Browse all {totalReports} reports &amp; briefs →
+              Browse all {totalReports} reports &amp; weekly syntheses →
             </Link>
           </div>
 
@@ -222,9 +198,13 @@ function HomePage() {
                       ) : null}
                     </div>
                     <h3 className="mt-2 font-serif text-xl leading-snug">
-                      <a href={`/reports/${brief.slug}`} className="hover:underline">
+                      <Link
+                        to="/reports/$slug"
+                        params={{ slug: brief.slug }}
+                        className="hover:underline"
+                      >
                         {brief.title}
-                      </a>
+                      </Link>
                     </h3>
                     <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
                       {brief.summary}
@@ -232,9 +212,13 @@ function HomePage() {
                   </div>
                   <div className="mt-5 flex items-center justify-between border-t border-border pt-3 font-mono text-[10px] uppercase text-muted-foreground">
                     <span>{brief.displayDate}</span>
-                    <a href={`/reports/${brief.slug}`} className="font-semibold text-brick hover:underline">
+                    <Link
+                      to="/reports/$slug"
+                      params={{ slug: brief.slug }}
+                      className="font-semibold text-brick hover:underline"
+                    >
                       Read →
-                    </a>
+                    </Link>
                   </div>
                 </article>
               );
@@ -277,13 +261,15 @@ function HomePage() {
         </div>
       </section>
 
-      {/* 3. Automated Newsroom Intake + Flyers, Newsletters & Kits Showcase */}
+      {/* 3. Automated Newsroom Intake + Public Resource Center, Monthly Digests & Kits Showcase */}
       <section className="border-b border-border bg-muted/20">
         <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[1.15fr_.85fr]">
           <div aria-labelledby="home-newsroom-heading">
             <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-[var(--stone-ink)] pb-3">
               <div>
-                <div className="small-caps text-xs text-brick">Automated intake · Editor-reviewed</div>
+                <div className="small-caps text-xs text-brick">
+                  Automated daily intake · Editor-reviewed
+                </div>
                 <h2 id="home-newsroom-heading" className="mt-2 font-serif text-3xl">
                   The Newsroom
                 </h2>
@@ -302,7 +288,8 @@ function HomePage() {
               {recentNews.map((item) => (
                 <li key={item.id} className="py-4">
                   <div className="font-mono text-[11px] text-muted-foreground">
-                    {item.geography} · {item.updatedAt ? `Updated ${item.updatedAt}` : item.publishedAt} ·{" "}
+                    {item.geography} ·{" "}
+                    {item.updatedAt ? `Updated ${item.updatedAt}` : item.publishedAt} ·{" "}
                     {item.publisher}
                   </div>
                   <h3 className="mt-1 font-serif text-lg leading-snug">
@@ -317,50 +304,55 @@ function HomePage() {
 
           <div aria-labelledby="home-distribution-heading" className="space-y-5">
             <div className="border-b-2 border-[var(--stone-ink)] pb-3">
-              <div className="small-caps text-xs text-brick">Public distribution &amp; briefings</div>
+              <div className="small-caps text-xs text-brick">Public resources &amp; syntheses</div>
               <h2 id="home-distribution-heading" className="mt-2 font-serif text-3xl">
-                Flyers, Newsletters &amp; Kits
+                Resource Hub, Digests &amp; Kits
               </h2>
             </div>
 
             <article className="border border-border bg-card p-5">
               <div className="flex items-baseline justify-between gap-2">
                 <span className="font-mono text-[10px] uppercase tracking-wider text-brick">
-                  Print-ready PDFs ({PUBLIC_FLYERS_AND_GUIDES.length} editions)
+                  {PUBLIC_FLYERS_AND_GUIDES.length} flyers &amp; guides · 48-pin 3-county map
                 </span>
-                <Link to="/flyers" className="text-xs font-semibold text-brick hover:underline">
-                  Open library →
+                <Link to="/resources" className="text-xs font-semibold text-brick hover:underline">
+                  Open resource hub →
                 </Link>
               </div>
               <h3 className="mt-2 font-serif text-2xl">
-                <Link to="/flyers" className="hover:underline">
-                  Community Flyers &amp; 76-Page Shelter Survival Guide
+                <Link to="/resources" className="hover:underline">
+                  Public Resource Center, Flyers &amp; Interactive County Map
                 </Link>
               </h3>
               <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-                Download the Three-County Shelter Survival Guide (95 documented access records, 72
-                primary sources), the stampable One-Page Emergency Route Card, and the Oakland 2-1-1
-                Shelter Flyer (also linked in the site footer).
+                Categorized print-ready directories (2-1-1/3-1-1, civil legal aid, benefits, rent
+                boards, $0 IDs, and the 76-page Survival Guide), official county social-service
+                portals, and an interactive Alameda, Contra Costa, and San Francisco map.
               </p>
             </article>
 
             <article className="border border-border bg-card p-5">
               <div className="flex items-baseline justify-between gap-2">
                 <span className="font-mono text-[10px] uppercase tracking-wider text-brick">
-                  Monthly synthesis ({NEWSLETTER_DIGEST_ISSUES.filter((i) => i.isFinal).length} final PDFs)
+                  Monthly synthesis · {NEWSLETTER_DIGEST_ISSUES.length} archive &amp; live editions
                 </span>
-                <Link to="/newsletters" className="text-xs font-semibold text-brick hover:underline">
-                  Subscribe &amp; archive →
+                <Link
+                  to="/digests/$period"
+                  params={{ period: "2026-12" }}
+                  className="text-xs font-semibold text-brick hover:underline"
+                >
+                  December 2026 letter →
                 </Link>
               </div>
               <h3 className="mt-2 font-serif text-2xl">
-                <Link to="/newsletters" className="hover:underline">
-                  Newsletters &amp; Monthly Evidence Digests
+                <Link to="/digests" className="hover:underline">
+                  Monthly Evidence Digest Letters &amp; Release Lists
                 </Link>
               </h3>
               <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-                Read finalized September and October 2026 Monthly Evidence Digests, inspect active
-                December intake ledgers, and subscribe via email release list or RSS.
+                Read the automated December 2026 Monthly Evidence Digest Letter (reconciling 12
+                briefs &amp; weekly syntheses), finalized October and September PDFs, and subscribe
+                via email or RSS.
               </p>
             </article>
 
@@ -413,12 +405,36 @@ function HomePage() {
 
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {[
-            ["/follow-the-money", "Follow the Money", "Trace appropriations, contracts, vendor pools, and audit gaps."],
-            ["/library", "Evidence Library", "Search 116+ verified primary records, audits, studies, and reports."],
-            ["/data", "Data Observatory", "Compare PIT counts, HMIS caveats, housing indicators, and CSV exports."],
-            ["/counties", "County Evidence Rooms", "Regional coverage anchored in Alameda, San Francisco, and Contra Costa."],
-            ["/citizens-transparency", "Citizens Transparency Institute", "Browser-local CPRA/FOIA request builder, OSINT method, and data self-audit."],
-            ["/funding-readiness", "Grant Readiness & Governance", "Masthead, editorial firewall policies, 2026–2027 budget tiers, and work samples."],
+            [
+              "/follow-the-money",
+              "Follow the Money",
+              "Trace appropriations, contracts, vendor pools, and audit gaps.",
+            ],
+            [
+              "/library",
+              "Evidence Library",
+              "Search verified primary records, audits, studies, and peer-reviewed reports.",
+            ],
+            [
+              "/data",
+              "Data Observatory",
+              "Compare PIT counts, HMIS caveats, housing indicators, and CSV exports.",
+            ],
+            [
+              "/counties",
+              "County Evidence Rooms",
+              "Regional coverage anchored in Alameda, San Francisco, and Contra Costa.",
+            ],
+            [
+              "/citizens-transparency",
+              "Citizens Transparency Institute",
+              "Browser-local CPRA/FOIA request builder, OSINT method, and data self-audit.",
+            ],
+            [
+              "/funding-readiness",
+              "Grant Readiness & Governance",
+              "Masthead, editorial firewall policies, 2026–2027 budget tiers, and work samples.",
+            ],
           ].map(([to, title, desc]) => (
             <Link
               key={to}
@@ -429,6 +445,58 @@ function HomePage() {
               <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{desc}</p>
             </Link>
           ))}
+        </div>
+      </section>
+
+      {/* 5. Guías y Folletos en Español (Positioned at Bottom of Homepage) */}
+      <section
+        id="guias-en-espanol"
+        lang="es"
+        aria-labelledby="guias-label"
+        className="border-t border-border bg-muted/30"
+      >
+        <div className="mx-auto max-w-7xl px-6 py-10">
+          <div className="flex flex-wrap items-end justify-between gap-3 border-b border-border pb-3">
+            <div>
+              <div className="font-mono text-[10px] uppercase tracking-[.16em] text-brick">
+                Ediciones Imprimibles en Español · Alameda · Contra Costa · San Francisco
+              </div>
+              <h2 id="guias-label" className="mt-1 font-serif text-2xl">
+                Guías y Folletos de Recursos en Español
+              </h2>
+            </div>
+            <a
+              href="/resources#folletos-en-espanol"
+              className="text-xs font-semibold text-brick hover:underline"
+            >
+              Ver las 13 guías y folletos en español →
+            </a>
+          </div>
+          <div className="mt-4 grid gap-3 md:grid-cols-3">
+            {SPANISH_SERVICE_GUIDES.map((guide) => (
+              <a
+                key={guide.id}
+                href={guide.downloadUrl}
+                download={guide.downloadFilename}
+                type="application/pdf"
+                hrefLang="es"
+                className="flex min-h-12 flex-col justify-between border border-border bg-card p-4 transition hover:border-primary"
+              >
+                <div>
+                  <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                    {guide.geography} · {guide.formatNote}
+                  </div>
+                  <div className="mt-1 font-serif text-lg leading-snug font-semibold">
+                    {guide.title}
+                  </div>
+                </div>
+                <div className="mt-3 inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-brick">
+                  <Download className="size-3.5 shrink-0" aria-hidden="true" />
+                  <span>Descargar PDF</span>
+                </div>
+              </a>
+            ))}
+          </div>
         </div>
       </section>
     </div>

@@ -1,7 +1,13 @@
 import { useState } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { getOnlineReport } from "@/lib/reports/weekly-syntheses";
-import type { ClaimLabel, EvidenceReport, ReportTable, SourceClass, WeeklyVisualSpec } from "@/lib/reports/types";
+import type {
+  ClaimLabel,
+  EvidenceReport,
+  ReportTable,
+  SourceClass,
+  WeeklyVisualSpec,
+} from "@/lib/reports/types";
 import { NewsletterSignupCard } from "@/components/newsletter-signup";
 
 const SITE = "https://bayevidence.com";
@@ -38,16 +44,28 @@ export const Route = createFileRoute("/reports/$slug")({
 });
 
 const LABEL_STYLES: Record<ClaimLabel, string> = {
-  VERIFIED: "border-emerald-700 text-emerald-800 dark:border-emerald-400 dark:text-emerald-300",
-  "DOCUMENTED CLAIM": "border-sky-700 text-sky-800 dark:border-sky-400 dark:text-sky-300",
-  "PARTIALLY VERIFIED": "border-amber-700 text-amber-800 dark:border-amber-400 dark:text-amber-300",
-  DISPUTED: "border-orange-700 text-orange-800 dark:border-orange-400 dark:text-orange-300",
-  UNVERIFIED: "border-stone-500 text-stone-700 dark:border-stone-400 dark:text-stone-300",
-  OUTDATED: "border-stone-500 text-stone-700 dark:border-stone-400 dark:text-stone-300",
-  SUPERSEDED: "border-stone-500 text-stone-700 dark:border-stone-400 dark:text-stone-300",
+  VERIFIED:
+    "border-emerald-700 text-emerald-800 dark:border-emerald-400 dark:text-emerald-300 print:!border-[#1c1916] print:!text-[#1c1916]",
+  "DOCUMENTED CLAIM":
+    "border-sky-700 text-sky-800 dark:border-sky-400 dark:text-sky-300 print:!border-[#1c1916] print:!text-[#1c1916]",
+  "PARTIALLY VERIFIED":
+    "border-amber-700 text-amber-800 dark:border-amber-400 dark:text-amber-300 print:!border-[#1c1916] print:!text-[#1c1916]",
+  DISPUTED:
+    "border-orange-700 text-orange-800 dark:border-orange-400 dark:text-orange-300 print:!border-[#1c1916] print:!text-[#1c1916]",
+  UNVERIFIED:
+    "border-stone-500 text-stone-700 dark:border-stone-400 dark:text-stone-300 print:!border-[#1c1916] print:!text-[#1c1916]",
+  OUTDATED:
+    "border-stone-500 text-stone-700 dark:border-stone-400 dark:text-stone-300 print:!border-[#1c1916] print:!text-[#1c1916]",
+  SUPERSEDED:
+    "border-stone-500 text-stone-700 dark:border-stone-400 dark:text-stone-300 print:!border-[#1c1916] print:!text-[#1c1916]",
 };
 
-const SOURCE_CLASS_ORDER: SourceClass[] = ["OFFICIAL EVIDENCE", "LEGAL", "ACADEMIC RESEARCH", "JOURNALISM"];
+const SOURCE_CLASS_ORDER: SourceClass[] = [
+  "OFFICIAL EVIDENCE",
+  "LEGAL",
+  "ACADEMIC RESEARCH",
+  "JOURNALISM",
+];
 
 function EvidenceReportPage() {
   const { report } = Route.useLoaderData();
@@ -96,7 +114,9 @@ function EvidenceReportPage() {
               </p>
             </div>
             <aside className="border-t-2 border-[var(--stone-ink)] pt-4">
-              <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Publication</div>
+              <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                Publication
+              </div>
               <p className="mt-2 font-serif text-lg leading-relaxed">Bay Evidence</p>
               <p className="mt-0.5 text-xs text-muted-foreground">
                 Bay Evidence reporting desk · {report.displayDate}
@@ -120,8 +140,13 @@ function EvidenceReportPage() {
       <section className="mx-auto max-w-7xl px-6 py-10 md:py-12">
         <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {report.keyFigures.map((figure) => (
-            <article key={figure.label} className="border-t-2 border-[var(--stone-ink)] bg-background p-5">
-              <div className="font-serif text-4xl text-[var(--stone-olive-dark)]">{figure.value}</div>
+            <article
+              key={figure.label}
+              className="border-t-2 border-[var(--stone-ink)] bg-background p-5"
+            >
+              <div className="font-serif text-4xl text-[var(--stone-olive-dark)]">
+                {figure.value}
+              </div>
               <h2 className="mt-3 font-serif text-lg leading-tight">{figure.label}</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{figure.note}</p>
             </article>
@@ -143,7 +168,9 @@ function EvidenceReportPage() {
             />
             <figcaption className="mt-3 flex flex-col gap-1 text-stone-700 md:flex-row md:items-baseline md:justify-between md:gap-6">
               <span className="text-sm leading-relaxed">{report.chart.caption}</span>
-              <span className="font-mono text-[9px] uppercase tracking-[.14em] text-stone-500">{report.chart.credit}</span>
+              <span className="font-mono text-[9px] uppercase tracking-[.14em] text-stone-500">
+                {report.chart.credit}
+              </span>
             </figcaption>
           </figure>
         </section>
@@ -163,7 +190,10 @@ function EvidenceReportPage() {
               <article key={section.heading}>
                 <h2 className="font-serif text-3xl leading-tight">{section.heading}</h2>
                 {section.paragraphs.map((paragraph) => (
-                  <p key={paragraph.slice(0, 48)} className="mt-4 text-base leading-relaxed text-foreground/85">
+                  <p
+                    key={paragraph.slice(0, 48)}
+                    className="mt-4 text-base leading-relaxed text-foreground/85"
+                  >
                     {paragraph}
                   </p>
                 ))}
@@ -188,7 +218,9 @@ function EvidenceReportPage() {
             </div>
             <div className="mt-4 overflow-x-auto">
               <table className="w-full min-w-[32rem] border-collapse text-sm">
-                <caption className="mb-3 text-left font-serif text-2xl">{report.table.caption}</caption>
+                <caption className="mb-3 text-left font-serif text-2xl">
+                  {report.table.caption}
+                </caption>
                 <thead>
                   <tr>
                     {report.table.columns.map((column) => (
@@ -206,7 +238,10 @@ function EvidenceReportPage() {
                   {report.table.rows.map((row) => (
                     <tr key={row.join("|")} className="border-b border-border">
                       {row.map((cell, index) => (
-                        <td key={`${index}-${cell}`} className={`px-3 py-2 ${index === 0 ? "font-semibold" : "tabular-nums"}`}>
+                        <td
+                          key={`${index}-${cell}`}
+                          className={`px-3 py-2 ${index === 0 ? "font-semibold" : "tabular-nums"}`}
+                        >
                           {cell}
                         </td>
                       ))}
@@ -216,7 +251,9 @@ function EvidenceReportPage() {
               </table>
             </div>
             {report.table.note ? (
-              <p className="mt-3 max-w-4xl text-xs leading-relaxed text-muted-foreground">{report.table.note}</p>
+              <p className="mt-3 max-w-4xl text-xs leading-relaxed text-muted-foreground">
+                {report.table.note}
+              </p>
             ) : null}
           </div>
         </section>
@@ -224,7 +261,9 @@ function EvidenceReportPage() {
 
       <section className="mx-auto max-w-7xl px-6 py-12">
         <div className="stone-section-kicker">Claim ledger</div>
-        <h2 className="mt-3 font-serif text-3xl md:text-4xl">What is established, and what is not</h2>
+        <h2 className="mt-3 font-serif text-3xl md:text-4xl">
+          What is established, and what is not
+        </h2>
         <div className="mt-6 divide-y divide-border border-y border-border">
           {report.claims.map((claim) => (
             <article key={claim.claim} className="grid gap-3 py-5 md:grid-cols-[12rem_1fr]">
@@ -289,7 +328,9 @@ function EvidenceReportPage() {
                       {source.note ? ` · ${source.note}` : ""}
                     </span>
                   </span>
-                  <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Open source ↗</span>
+                  <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                    Open source ↗
+                  </span>
                 </a>
               ))}
             </div>
@@ -297,11 +338,16 @@ function EvidenceReportPage() {
         ))}
         <div className="mt-10 grid gap-6 border-t-2 border-[var(--stone-ink)] pt-6 md:grid-cols-2">
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Related on Bay Evidence</div>
+            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+              Related on Bay Evidence
+            </div>
             <ul className="mt-2 space-y-1 text-sm">
               {report.related.map((item) => (
                 <li key={item.label}>
-                  <a href={item.href} className="underline decoration-[var(--stone-olive-dark)] underline-offset-2 hover:text-[var(--stone-olive-dark)]">
+                  <a
+                    href={item.href}
+                    className="underline decoration-[var(--stone-olive-dark)] underline-offset-2 hover:text-[var(--stone-olive-dark)]"
+                  >
                     {item.label}
                   </a>
                 </li>
@@ -309,7 +355,9 @@ function EvidenceReportPage() {
             </ul>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">Registry records</div>
+            <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+              Registry records
+            </div>
             <ul className="mt-2 space-y-1 font-mono text-[11px] text-muted-foreground">
               {report.registryIds.map((id) => (
                 <li key={id}>{id}</li>
@@ -379,7 +427,7 @@ function ReportCitationPanel({ report }: { report: EvidenceReport }) {
   return (
     <section
       aria-labelledby="cite-report-heading"
-      className="border border-border bg-[var(--stone-paper-light)] p-5 md:p-6"
+      className="break-inside-avoid border border-border bg-[var(--stone-paper-light)] p-5 md:p-6"
     >
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
@@ -452,7 +500,9 @@ function ReportCitationPanel({ report }: { report: EvidenceReport }) {
 function WeeklySynthesisFigure({ spec }: { spec: WeeklyVisualSpec }) {
   const maxCounty = Math.max(1, ...spec.countyBars.map((b) => b.count));
   const maxDomain = Math.max(1, ...spec.domainBars.map((b) => b.count));
-  const leadCountyCount = Math.max(...spec.countyBars.filter((b) => b.label !== "Regional & State").map((b) => b.count));
+  const leadCountyCount = Math.max(
+    ...spec.countyBars.filter((b) => b.label !== "Regional & State").map((b) => b.count),
+  );
 
   return (
     <figure className="mx-auto max-w-5xl border border-border bg-white p-3 text-[#1d232b] md:p-5">

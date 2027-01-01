@@ -78,9 +78,7 @@ function MonthlyDigestLetterPage() {
             {letter.counts.map((c) => (
               <div key={c.label} className="bg-background p-4">
                 <div className="font-serif text-3xl text-brick">{c.value}</div>
-                <div className="mt-1 text-xs leading-snug text-muted-foreground">
-                  {c.label}
-                </div>
+                <div className="mt-1 text-xs leading-snug text-muted-foreground">{c.label}</div>
               </div>
             ))}
           </div>
@@ -106,10 +104,7 @@ function MonthlyDigestLetterPage() {
               <div className="stone-section-kicker">
                 II. Major Investigations &amp; Weekly Syntheses
               </div>
-              <h2
-                id="digest-investigations-heading"
-                className="mt-2 font-serif text-3xl"
-              >
+              <h2 id="digest-investigations-heading" className="mt-2 font-serif text-3xl">
                 Original briefs published in {letter.periodLabel} (
                 {letter.majorInvestigations.length})
               </h2>
@@ -126,9 +121,13 @@ function MonthlyDigestLetterPage() {
                       No. {inv.number} · {inv.series} · {inv.geography}
                     </div>
                     <h3 className="mt-2 font-serif text-xl leading-snug">
-                      <a href={`/reports/${inv.slug}`} className="hover:underline">
+                      <Link
+                        to="/reports/$slug"
+                        params={{ slug: inv.slug }}
+                        className="hover:underline"
+                      >
                         {inv.title}
-                      </a>
+                      </Link>
                     </h3>
                     <p className="mt-2.5 text-xs leading-relaxed text-muted-foreground">
                       {inv.summary}
@@ -136,12 +135,13 @@ function MonthlyDigestLetterPage() {
                   </div>
                   <div className="mt-4 flex items-center justify-between border-t border-border pt-3 font-mono text-[10px] uppercase text-muted-foreground">
                     <span>{inv.publishedDate}</span>
-                    <a
-                      href={`/reports/${inv.slug}`}
+                    <Link
+                      to="/reports/$slug"
+                      params={{ slug: inv.slug }}
                       className="font-semibold text-brick hover:underline"
                     >
                       Read brief →
-                    </a>
+                    </Link>
                   </div>
                 </article>
               ))}
@@ -153,10 +153,7 @@ function MonthlyDigestLetterPage() {
         <section aria-labelledby="digest-developments-heading">
           <div className="border-b-2 border-[var(--stone-ink)] pb-3">
             <div className="stone-section-kicker">III. Three-County Ledger</div>
-            <h2
-              id="digest-developments-heading"
-              className="mt-2 font-serif text-3xl"
-            >
+            <h2 id="digest-developments-heading" className="mt-2 font-serif text-3xl">
               Verified developments &amp; evidentiary boundaries
             </h2>
           </div>
@@ -165,9 +162,7 @@ function MonthlyDigestLetterPage() {
             {letter.developments.map((dev) => (
               <article key={dev.id} className="py-6">
                 <div className="flex flex-wrap items-center gap-2 font-mono text-[10px] uppercase tracking-wider">
-                  <span className="border border-brick px-2 py-0.5 text-brick">
-                    {dev.status}
-                  </span>
+                  <span className="border border-brick px-2 py-0.5 text-brick">{dev.status}</span>
                   <span className="text-muted-foreground">{dev.geography}</span>
                   <span className="text-muted-foreground">· {dev.date}</span>
                 </div>
@@ -239,9 +234,7 @@ function MonthlyDigestLetterPage() {
                       <td className="px-3 py-2.5 font-mono text-[10px] uppercase text-brick">
                         {item.stage}
                       </td>
-                      <td className="px-3 py-2.5 text-xs text-muted-foreground">
-                        {item.boundary}
-                      </td>
+                      <td className="px-3 py-2.5 text-xs text-muted-foreground">{item.boundary}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -255,9 +248,7 @@ function MonthlyDigestLetterPage() {
           aria-labelledby="digest-questions-heading"
           className="border border-border bg-[var(--stone-paper-light)] p-6"
         >
-          <div className="stone-section-kicker">
-            V. Open Questions &amp; Missing Proof
-          </div>
+          <div className="stone-section-kicker">V. Open Questions &amp; Missing Proof</div>
           <h2 id="digest-questions-heading" className="mt-2 font-serif text-2xl">
             Records still awaiting agency publication or verification
           </h2>

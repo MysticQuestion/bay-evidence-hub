@@ -66,10 +66,11 @@ jobs:
           fi
           node scripts/generate-monthly-digest.mjs "${ARGS[@]}"
 
-      - name: Validate editorial integrity and internal links
+      - name: Validate editorial integrity, internal links, and evidence schema
         run: |
           node scripts/validate-editorial-integrity.mjs
           node scripts/check-internal-links.mjs
+          node scripts/validate-evidence-schema.mjs
 
       - name: Commit and publish Monthly Digest Letter to bayevidence.com
         run: |
