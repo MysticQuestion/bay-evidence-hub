@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "node scripts/validate-editorial-integrity.mjs && node scripts/check-internal-links.mjs && vite build",
+    "build": "node scripts/validate-editorial-integrity.mjs && node scripts/validate-weekly-report.mjs && node scripts/check-internal-links.mjs && vite build",
     "site:validate": "node scripts/validate-editorial-integrity.mjs",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
@@ -19,6 +19,7 @@
     "research:discover": "node scripts/discover-research.mjs",
     "newsroom:daily": "node scripts/update-daily-newsroom.mjs",
     "synthesis:weekly": "node scripts/generate-weekly-synthesis.mjs",
+    "synthesis:validate": "node scripts/validate-weekly-report.mjs",
     "digest:monthly": "node scripts/generate-monthly-digest.mjs",
     "alert:investigation": "node scripts/send-investigation-alert.mjs",
     "assets:check": "node scripts/check-public-assets.mjs",

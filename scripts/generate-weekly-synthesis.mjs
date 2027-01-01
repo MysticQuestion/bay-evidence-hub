@@ -2,6 +2,9 @@
 /**
  * Bay Evidence — Automated Weekly Three-County Evidence Synthesis Generator
  *
+ * Manual fallback only. The featured weekly report is written and fact-checked under
+ * docs/WEEKLY_REPORT_RUNBOOK.md; this script builds a headline index for a week that has none.
+ *
  * Synthesizes the past week's Bay Area homelessness, houselessness, shelter,
  * interim/supportive housing, encampment, and fiscal reporting across
  * Contra Costa, Alameda, and San Francisco counties (plus material regional
@@ -166,7 +169,11 @@ function parseCuratedArchiveItems() {
       const m = block.match(
         new RegExp(`\\b(?:${name}|"${name}"):\\s*\\n?\\s*"((?:[^"\\\\]|\\\\.)*)"`),
       );
-      return m ? m[1].replace(/\\"/g, '"').replace(/\\u201c|\\u201d/g, '"') : "";
+      return m
+        ? m[1]
+            .replace(/\\u([0-9a-fA-F]{4})/g, (_, hex) => String.fromCharCode(Number.parseInt(hex, 16)))
+            .replace(/\\"/g, '"')
+        : "";
     };
 
     const id = idMatches[i][1];
@@ -434,6 +441,10 @@ export async function generateWeeklySynthesis(options = {}) {
   }
 
   const existingIndex = existingReports.findIndex((r) => r.slug === slug);
+  if (existingIndex >= 0 && existingReports[existingIndex].method === "authored") {
+    console.log(`${slug} is a written report; the headline index will not overwrite it.`);
+    return existingReports[existingIndex];
+  }
   const reportNumberInt =
     existingIndex >= 0
       ? Number(existingReports[existingIndex].number)
@@ -472,7 +483,7 @@ export async function generateWeeklySynthesis(options = {}) {
     const srcClass = classifySourceClass(item);
     claims.push({
       claim: `Regional / Federal framework: ${item.title}.`,
-      label: srcClass === "OFFICIAL EVIDENCE" || srcClass === "LEGAL" ? "VERIFIED" : "DOCUMENTED CLAIM",
+      label: srcClass === "OFFICIAL EVIDENCE" || srcClass === "LEGAL" ? "PARTIALLY VERIFIED" : "DOCUMENTED CLAIM",
       basis: `${cleanPublisherShort(item.publisher)} (${formatLongDate(item.updatedAt ?? item.publishedAt)}). Establishes statutory or judicial rule boundaries affecting Bay Area Continuums of Care; local project-by-project dollar impact remains to be itemized.`,
     });
   }

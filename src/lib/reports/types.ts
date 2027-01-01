@@ -73,6 +73,10 @@ export interface EvidenceReport {
   slug: string;
   number: string;
   series: "Evidence Brief" | "Follow the Money Brief" | "Weekly Evidence Brief";
+  /** "authored" marks a weekly report written from cited sources, with [n] markers in its text. */
+  method?: "authored";
+  /** First day covered by an authored weekly report; publishedDate is the last. */
+  windowStart?: string;
   publishedDate: string;
   displayDate: string;
   reviewedDate: string;

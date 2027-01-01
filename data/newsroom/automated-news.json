@@ -6,7 +6,7 @@
     "Contra Costa",
     "San Francisco"
   ],
-  "totalItems": 49,
+  "totalItems": 43,
   "addedLastRun": 0,
   "feedDiagnostics": [
     {
@@ -82,24 +82,6 @@
   ],
   "items": [
     {
-      "id": "NA-AUTO-2026-12-30-ALA-TENT-FIRE-IN-BERKELEY-ENCAMPMENT-LEA-3F34DC",
-      "publishedAt": "2026-12-30",
-      "title": "Tent fire in Berkeley encampment leaves two with minor injuries",
-      "publisher": "Asbury Park Press",
-      "geography": "Berkeley · Alameda County",
-      "county": "Alameda",
-      "topic": "Encampments & street policy",
-      "articleType": "reporting",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEF1RVpuUDYzZEVQbkhpeWc3ZEpOcnVkenUzRHZyTF9SN3ZVUUwyUExtNEJyVzhrQ0doTGxFc1dVd040Yms0WUlmckRXbFBVRE03d3E1ZmxkSGhGZUViYkJOdWs1QmJlbmJxMXBWaDVDQ196VmVMalhoRnNDSzBLeVUzRWhISHZSa3pLOVVOUk1NeHliSms3QmhUZmNzb3BVdzZIWElWLTNQd3RMZTFXeThjNW5DMmpZUnlrUGs1V0h0SDFXdHR1UDF1ZnUtTWhIcHc?oc=5",
-      "intakeSource": "Automated Daily Newsroom Alert",
-      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: encampment). Attributed reporting from Asbury Park Press; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
-      "matchedKeywords": [
-        "encampment"
-      ],
-      "primaryDomain": "Encampments & street policy",
-      "discoveredAt": "2026-12-31"
-    },
-    {
       "id": "NA-AUTO-2026-12-30-SF-FAMILY-HOMELESSNESS-ROSE-IN-LAST-COU-4BDAF2",
       "publishedAt": "2026-12-30",
       "title": "Family homelessness rose in last couple of years in San Francisco",
@@ -129,24 +111,6 @@
       "sourceUrl": "https://www.berkeleyside.org/2026/12/29/the-top-10-berkeley-stories-of-2026",
       "intakeSource": "Automated Daily Newsroom Alert",
       "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: encampment). Attributed reporting from Berkeleyside; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims. Summary excerpt: Major news stories this year have revolved around ICE arrests, Flock cameras, encampment sweeps, the proposed transformation of Golden Gate Fields into a public park and more.",
-      "matchedKeywords": [
-        "encampment"
-      ],
-      "primaryDomain": "Encampments & street policy",
-      "discoveredAt": "2026-12-30"
-    },
-    {
-      "id": "NA-AUTO-2026-12-29-ALA-BERKELEY-TOWNSHIP-TENT-ENCAMPMENT-FI-E3C707",
-      "publishedAt": "2026-12-29",
-      "title": "Berkeley Township tent encampment fire injures 2, police say",
-      "publisher": "DailyDispatch.com",
-      "geography": "Berkeley · Alameda County",
-      "county": "Alameda",
-      "topic": "Encampments & street policy",
-      "articleType": "reporting",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORVNUWnFvakh4UG4zb1BYMkZ5ZXdfMGJRRDNXMk90SS00US1wNEE3TzEzZDVsV1ZreGJiYUthUDlqMDNGbDFvMmRJVm5hR25OZTRHSzlKOGMzaWhhWVB1N19rczdWUWE4N25CTnRiRjFFTDJMWjh5Q3RrV1hiOGZOR0pROU5jSGFHU3RfMGVBbmlnS3I0eXFabTRtRUw1OXkwTFpuVnJLY294R1k?oc=5",
-      "intakeSource": "Automated Daily Newsroom Alert",
-      "editorNote": "Automated daily newsroom alert (Berkeley · Alameda County; matched keywords: encampment). Attributed reporting from DailyDispatch.com; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
       "matchedKeywords": [
         "encampment"
       ],
@@ -187,24 +151,6 @@
         "homeless"
       ],
       "primaryDomain": "Homelessness & housing systems",
-      "discoveredAt": "2026-12-30"
-    },
-    {
-      "id": "NA-AUTO-2026-12-29-BAY-EAST-BAY-SHELTER-SEEKS-INFORMATION-A-5E96A7",
-      "publishedAt": "2026-12-29",
-      "title": "East Bay shelter seeks information after 15 chow chow pups abandoned since May",
-      "publisher": "NBC Bay Area",
-      "geography": "East Bay · Alameda & Contra Costa",
-      "county": "Regional",
-      "topic": "Shelters & interim housing",
-      "articleType": "reporting",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORXhtT3JPYWRSZFllcDdPbHp0dlRUaDJoWldOdGN4eXg1d2prUVJNVmxpODJUOFpSLVdnUGRUdlNJRnc0N1FaZnFHQnRwc0tEVUZPWVhPVWlyaDVEQ3FxbHdGZEg5OVgzTVpQR1U4LTdKbU9wYy1PWURQTkhKcXpIZUFhaVg5dnRBVjdYb1dLUdIBlwFBVV95cUxNbnlVOWJQdDJrMTVaRVE2N2IxQ0ZLZjlpUzdpQ05YM1lVR1JGal9ycGRyU3dpN1MzY0dLdHNycG1LVEFfS2JzNXVOWFFoUUM0RVNaOXJuX3VaX19uLV9uZEpvY2czVU9WOWRHeFBsQjIyc2VLZDV5eWJ0ZjRVbjlaM1pXdl85TFo5LTR2YjdwSDBpTVA3eW13?oc=5",
-      "intakeSource": "Automated Daily Newsroom Alert",
-      "editorNote": "Automated daily newsroom alert (East Bay · Alameda & Contra Costa; matched keywords: shelter). Attributed reporting from NBC Bay Area; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
-      "matchedKeywords": [
-        "shelter"
-      ],
-      "primaryDomain": "Shelters & interim housing",
       "discoveredAt": "2026-12-30"
     },
     {
@@ -370,24 +316,6 @@
       "discoveredAt": "2026-12-22"
     },
     {
-      "id": "NA-AUTO-2026-12-22-ALA-LIVERMORE-FALLS-HONORS-LIVES-LOST-HI-16DC5F",
-      "publishedAt": "2026-12-22",
-      "title": "Livermore Falls honors lives lost, highlights rural homelessness",
-      "publisher": "Sun Journal",
-      "geography": "Livermore · Alameda County",
-      "county": "Alameda",
-      "topic": "Homelessness & housing systems",
-      "articleType": "reporting",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEE5TURCTE4wUVRLbGJFajdKNDFuejlaUW8zTmVqTzFtdGhzQW5kSVVtd2QwUWhVX0JuNXY0eTF1d1huNllGZVpxYXRXbFN3RGU2b0c4amk3SlNEWDlQYUtXVzVtcVpSdkdJQjNWZnZZcERwQi0tOWRCZ2g5cHRHNWJaVF82YlYxcWRiZEVRYnBwNnZsT1BGenJjSXVVN0M1M19XZg?oc=5",
-      "intakeSource": "Automated Daily Newsroom Alert",
-      "editorNote": "Automated daily newsroom alert (Livermore · Alameda County; matched keywords: homelessness). Attributed reporting from Sun Journal; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
-      "matchedKeywords": [
-        "homelessness"
-      ],
-      "primaryDomain": "Homelessness & housing systems",
-      "discoveredAt": "2026-12-23"
-    },
-    {
       "id": "NA-AUTO-2026-12-22-SF-JUDGE-REDUCES-FELONY-ACCESSORY-CHARG-8B56C8",
       "publishedAt": "2026-12-22",
       "title": "Judge Reduces Felony Accessory Charge Against San Francisco Navigation Center Worker",
@@ -424,24 +352,6 @@
       "discoveredAt": "2026-12-23"
     },
     {
-      "id": "NA-AUTO-2026-12-21-BAY-BAY-AREA-HOMELESS-SERVICES-CELEBRATE-28A77F",
-      "publishedAt": "2026-12-21",
-      "title": "Bay Area Homeless Services celebrate campus completion",
-      "publisher": "Baytown Sun",
-      "geography": "Bay Area regional",
-      "county": "Regional",
-      "topic": "Homelessness & housing systems",
-      "articleType": "reporting",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObmtEcHl2Ri1Rc3BXa0xZZ0o2ZS1QUmdwUGMzc3ZHeGRYX0x1SC1lMlBtMTJmbGNscGNwUWdQSVU4WjV3RVpid0s4M2FzdWZCY3NRcU1FclFOamZhUy1JN0QxalJXdjh6Z0dOcll6OUVHcUt2U2tfSWlTRkpMOW1JZEVNY0d2emNNc29ON0gyQzhpQWFpM3pyVVRNVWZoWUxxNWxCYVJjTlgtMGl5bFIzRDZMY0YzRUJKdXluYl9UcnZqRTNMMVNZeDRPcVU2Zw?oc=5",
-      "intakeSource": "Automated Daily Newsroom Alert",
-      "editorNote": "Automated daily newsroom alert (Bay Area regional; matched keywords: homeless). Attributed reporting from Baytown Sun; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
-      "matchedKeywords": [
-        "homeless"
-      ],
-      "primaryDomain": "Homelessness & housing systems",
-      "discoveredAt": "2026-12-22"
-    },
-    {
       "id": "NA-AUTO-2026-12-21-SF-ANNUAL-VIGIL-HONORS-LIVES-LOST-WHILE-ABA248",
       "publishedAt": "2026-12-21",
       "title": "'Annual Vigil' honors lives lost while unhoused in San Francisco",
@@ -476,24 +386,6 @@
       ],
       "primaryDomain": "Homelessness & housing systems",
       "discoveredAt": "2026-12-18"
-    },
-    {
-      "id": "NA-AUTO-2026-12-18-BAY-BAY-AREA-HOMELESS-SERVICES-OPEN-NEW--0F4E8B",
-      "publishedAt": "2026-12-18",
-      "title": "Bay Area Homeless Services open new buildings",
-      "publisher": "Baytown Sun",
-      "geography": "Bay Area regional",
-      "county": "Regional",
-      "topic": "Homelessness & housing systems",
-      "articleType": "reporting",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW4wdVd5Y0dOaGU0R2VWSjU5VzhvWW9JMDM2YWxOeXN5bHJKVENaX0tFclU2RHlXRWtCMjN2LVlBMF8tSGJDZENDM0lwci05TDMyRlZhWHlmRERGMEFScnhYeGdJWU9pZWE0aVZFNlZNOVl0SlJNbjFVbmxuQWJRTWxHWUdMcGRWNEl0Q2J3Q3pYbFRRV0txSGtsOWZzN09oYkRsSzRockVUVXlEQV9tU09WU2kwUEVMYjQwd2tVNA?oc=5",
-      "intakeSource": "Automated Daily Newsroom Alert",
-      "editorNote": "Automated daily newsroom alert (Bay Area regional; matched keywords: homeless). Attributed reporting from Baytown Sun; inclusion indexes the public report for the Bay Evidence newsroom and Weekly Evidence Synthesis without independently verifying underlying agency or causal claims.",
-      "matchedKeywords": [
-        "homeless"
-      ],
-      "primaryDomain": "Homelessness & housing systems",
-      "discoveredAt": "2026-12-19"
     },
     {
       "id": "NA-AUTO-2026-12-18-CCC-4-THINGS-TO-KNOW-THIS-WEEK-MEMORIAL--270C05",
