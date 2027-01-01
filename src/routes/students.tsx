@@ -53,7 +53,7 @@ const PRIMERS = [
     steps: [
       "Under Cal. Gov. Code § 7920.000 et seq., any person—including students and non-residents—can request executed contracts, vendor invoices, shelter occupancy reports, and Clerk action minutes.",
       "Ask for discrete, identifiable records rather broad questions: e.g., 'All executed agreements, amendments, and monthly invoice summaries under Master Contract 902826 from January 1, 2027 to present.'",
-      "Agencies must respond within 10 calendar days with a determination (with a limited 14-day extension). Use Bay Evidence's local-browser CPRA builder to draft and track your request.",
+      "Agencies must respond within 10 business days with a determination (with a limited extension of up to 14 business days). Before January 1, 2027, both limits were counted in calendar days. Use Bay Evidence's local-browser CPRA builder to draft and track your request.",
     ],
     toolHref: "/citizens-transparency/records-request",
     toolLabel: "Open CPRA / FOIA Request Builder →",
