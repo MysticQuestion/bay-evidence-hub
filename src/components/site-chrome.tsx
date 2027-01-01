@@ -173,7 +173,8 @@ export function SiteFooter() {
                 Bilingual Public Resource Center (EN / ES) · Alameda · Contra Costa · San Francisco
               </div>
               <h2 id="footer-public-resources-heading" className="mt-1 font-serif text-2xl">
-                Public resources, bilingual flyers (English &amp; Español) &amp; interactive county map —{" "}
+                Public resources, bilingual flyers (English &amp; Español) &amp; interactive county
+                map —{" "}
                 <a href="tel:211" className="underline">
                   2-1-1
                 </a>{" "}
