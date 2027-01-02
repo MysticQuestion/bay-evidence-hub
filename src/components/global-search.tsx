@@ -36,8 +36,8 @@ const QUICK_JUMP_ITEMS: readonly {
 }[] = [
   {
     code: "SYN",
-    title: "Latest Three-County Weekly Evidence Synthesis (Dec. 25–31, 2026)",
-    subtitle: "No. 15 · Alameda, Contra Costa & San Francisco weekly brief & print/PDF",
+    title: "Latest Weekly Evidence Brief (No. 15 · Dec. 26 – Jan. 1)",
+    subtitle: "HUD takes its homelessness grant fight to the Supreme Court · source-cited report",
     href: "/reports/weekly-evidence-brief-2026-w53",
   },
   {

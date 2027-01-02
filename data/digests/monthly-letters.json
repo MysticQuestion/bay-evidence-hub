@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:28:29.409Z",
+  "generatedAt": "2027-01-02T07:54:28.611Z",
   "totalLetters": 1,
   "letters": [
     {
@@ -7,15 +7,15 @@
       "periodLabel": "December 2026",
       "statusLabel": "AUTOMATED MONTHLY EDITION",
       "isFinal": false,
-      "generatedAt": "2027-01-01T02:28:29.407Z",
-      "updatedDate": "2027-01-01",
+      "generatedAt": "2027-01-02T07:54:28.609Z",
+      "updatedDate": "2027-01-02",
       "title": "Monthly Evidence Digest Letter — December 2026",
-      "subtitle": "Reconciling 12 original briefs & weekly syntheses, 5 tracked developments, and 13 public-spending dockets across Alameda, Contra Costa, and San Francisco counties.",
-      "editorSynthesis": "During December 2026, Bay Evidence published 9 primary-record investigative and follow-the-money briefs alongside 3 three-county weekly syntheses and 35 automated newsroom alerts. Across Alameda, San Francisco, and Contra Costa counties, public-system activity centered on emergency shelter contract pools, voter-approved tax allocation rules (Alameda County Measure W and San Francisco Proposition C), state HHAP Round 7 allocations, federal HUD Continuum of Care stopgap renewals, and street-level winter warming-center operations. Each section below separates verified statutory or board actions from unverified expenditure and housing-retention claims.",
+      "subtitle": "Reconciling 11 original briefs & weekly syntheses, 5 tracked developments, and 13 public-spending dockets across Alameda, Contra Costa, and San Francisco counties.",
+      "editorSynthesis": "During December 2026, Bay Evidence published 9 primary-record investigative and follow-the-money briefs alongside 2 three-county weekly syntheses and 35 automated newsroom alerts. Across Alameda, San Francisco, and Contra Costa counties, public-system activity centered on emergency shelter contract pools, voter-approved tax allocation rules (Alameda County Measure W and San Francisco Proposition C), state HHAP Round 7 allocations, federal HUD Continuum of Care stopgap renewals, and street-level winter warming-center operations. Each section below separates verified statutory or board actions from unverified expenditure and housing-retention claims.",
       "counts": [
         {
           "label": "Reports & weekly syntheses",
-          "value": "12"
+          "value": "11"
         },
         {
           "label": "Tracked developments",
@@ -40,22 +40,12 @@
       ],
       "majorInvestigations": [
         {
-          "slug": "weekly-evidence-brief-2026-w53",
-          "number": "15",
-          "series": "Weekly Evidence Brief",
-          "publishedDate": "2026-12-31",
-          "title": "Three-County Weekly Evidence Synthesis: Homelessness, Shelters & Public Systems (Dec. 25–31, 2026)",
-          "summary": "Synthesizing 8 public records and newsroom alerts from Dec. 25–31, 2026 across Alameda, Contra Costa, and San Francisco counties—led by homelessness & housing systems and encampments & street policy across 7 outlets and public agencies.",
-          "geography": "Alameda, Contra Costa & San Francisco Counties",
-          "url": "https://bayevidence.com/reports/weekly-evidence-brief-2026-w53"
-        },
-        {
           "slug": "weekly-evidence-brief-2026-w52",
           "number": "14",
           "series": "Weekly Evidence Brief",
-          "publishedDate": "2026-12-27",
-          "title": "Three-County Weekly Evidence Synthesis: Homelessness, Shelters & Public Systems (Dec. 21–27, 2026)",
-          "summary": "Synthesizing 10 public records and newsroom alerts from Dec. 21–27, 2026 across Alameda, Contra Costa, and San Francisco counties—led by homelessness & housing systems and shelters & interim housing across 9 outlets and public agencies.",
+          "publishedDate": "2026-12-25",
+          "title": "Court keeps HUD's homelessness grant rules blocked as a cold week tests local shelters",
+          "summary": "The First Circuit left in place a ruling that blocks HUD's new homelessness grant conditions, but HUD had not announced awards by December 22. San Francisco extended cold-weather shelter and will widen its RESET sobering center citywide on January 1. Fremont reported six-year results for its navigation center, and Antioch's warming center depends on short-term money.",
           "geography": "Alameda, Contra Costa & San Francisco Counties",
           "url": "https://bayevidence.com/reports/weekly-evidence-brief-2026-w52"
         },
@@ -65,7 +55,7 @@
           "series": "Weekly Evidence Brief",
           "publishedDate": "2026-12-20",
           "title": "Three-County Weekly Evidence Synthesis: Homelessness, Shelters & Public Systems (Dec. 14–20, 2026)",
-          "summary": "Synthesizing 22 public records and newsroom alerts from Dec. 14–20, 2026 across Alameda, Contra Costa, and San Francisco counties—led by public spending & funding and homelessness & housing systems across 21 outlets and public agencies.",
+          "summary": "Synthesizing 21 public records and newsroom alerts from Dec. 14–20, 2026 across Alameda, Contra Costa, and San Francisco counties—led by public spending & funding and homelessness & housing systems across 20 outlets and public agencies.",
           "geography": "Alameda, Contra Costa & San Francisco Counties",
           "url": "https://bayevidence.com/reports/weekly-evidence-brief-2026-w51"
         },

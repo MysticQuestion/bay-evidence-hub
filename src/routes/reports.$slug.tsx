@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { CitedText } from "@/components/cited-text";
 import { getOnlineReport } from "@/lib/reports/weekly-syntheses";
 import type {
   ClaimLabel,
@@ -122,8 +123,11 @@ function EvidenceReportPage() {
                 Bay Evidence reporting desk · {report.displayDate}
               </p>
               <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
-                Every figure links to a primary record in the source list. Bay Evidence calculations
-                are marked as analysis. Formatted for web and letter-size print/PDF export.
+                {report.method === "authored"
+                  ? "Numbered links open the news report or public record behind each statement."
+                  : "Every figure links to a primary record in the source list."}{" "}
+                Bay Evidence calculations are marked as analysis. Formatted for web and letter-size
+                print/PDF export.
               </p>
               <button
                 type="button"
@@ -148,7 +152,9 @@ function EvidenceReportPage() {
                 {figure.value}
               </div>
               <h2 className="mt-3 font-serif text-lg leading-tight">{figure.label}</h2>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{figure.note}</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                <CitedText text={figure.note} report={report} />
+              </p>
             </article>
           ))}
         </div>
@@ -194,7 +200,7 @@ function EvidenceReportPage() {
                     key={paragraph.slice(0, 48)}
                     className="mt-4 text-base leading-relaxed text-foreground/85"
                   >
-                    {paragraph}
+                    <CitedText text={paragraph} report={report} />
                   </p>
                 ))}
               </article>
@@ -276,7 +282,9 @@ function EvidenceReportPage() {
               </div>
               <div>
                 <p className="font-serif text-lg leading-snug">{claim.claim}</p>
-                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{claim.basis}</p>
+                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                  <CitedText text={claim.basis} report={report} />
+                </p>
               </div>
             </article>
           ))}
@@ -322,7 +330,12 @@ function EvidenceReportPage() {
                   className="grid gap-1 py-4 hover:text-[var(--stone-olive-dark)] md:grid-cols-[1fr_auto] md:gap-4"
                 >
                   <span>
-                    <span className="font-semibold">{source.title}</span>
+                    <span className="font-semibold">
+                      {report.method === "authored"
+                        ? `[${report.sources.indexOf(source) + 1}] `
+                        : ""}
+                      {source.title}
+                    </span>
                     <span className="block text-sm text-muted-foreground">
                       {source.publisher} · {source.date}
                       {source.note ? ` · ${source.note}` : ""}
