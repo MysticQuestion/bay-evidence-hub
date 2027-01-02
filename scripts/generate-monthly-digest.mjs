@@ -234,18 +234,22 @@ function buildEmailText(letter) {
     "------------------------------------------------------------",
     `MAJOR INVESTIGATIONS & SYNTHESES (${letter.majorInvestigations.length})`,
     "------------------------------------------------------------",
-    ...letter.majorInvestigations.slice(0, 8).map(
-      (inv) =>
-        `• [No. ${inv.number} · ${inv.series}] ${inv.title}\n  ${inv.summary}\n  Read: ${inv.url}`,
-    ),
+    ...letter.majorInvestigations
+      .slice(0, 8)
+      .map(
+        (inv) =>
+          `• [No. ${inv.number} · ${inv.series}] ${inv.title}\n  ${inv.summary}\n  Read: ${inv.url}`,
+      ),
     "",
     "------------------------------------------------------------",
     "KEY THREE-COUNTY LEDGER DEVELOPMENTS",
     "------------------------------------------------------------",
-    ...letter.developments.slice(0, 8).map(
-      (dev) =>
-        `• [${dev.status} · ${dev.geography}] ${dev.title}\n  Changed: ${dev.whatChanged}\n  Boundary: ${dev.boundary}`,
-    ),
+    ...letter.developments
+      .slice(0, 8)
+      .map(
+        (dev) =>
+          `• [${dev.status} · ${dev.geography}] ${dev.title}\n  Changed: ${dev.whatChanged}\n  Boundary: ${dev.boundary}`,
+      ),
     "",
     "------------------------------------------------------------",
     "FRONTLINE 2-1-1 FLYERS & SURVIVAL GUIDE: https://bayevidence.com/flyers",
@@ -257,13 +261,14 @@ function buildEmailText(letter) {
 async function sendViaResend({ subject, html, text, toAddresses }) {
   const apiKey = process.env.RESEND_API_KEY?.trim();
   if (!apiKey) {
-    console.log("[digest-dispatch] RESEND_API_KEY is not set; skipping email dispatch (web digest generated).");
+    console.log(
+      "[digest-dispatch] RESEND_API_KEY is not set; skipping email dispatch (web digest generated).",
+    );
     return { sent: 0, skipped: true };
   }
   const from =
     process.env.RESEND_FROM_EMAIL?.trim() || "Bay Evidence Desk <digest@bayevidence.com>";
-  const replyTo =
-    process.env.BAY_EVIDENCE_EDITOR_EMAIL?.trim() || "editor@bayevidence.com";
+  const replyTo = process.env.BAY_EVIDENCE_EDITOR_EMAIL?.trim() || "editor@bayevidence.com";
 
   let sent = 0;
   // Send individually or in small batches so subscriber addresses are never exposed in To:
@@ -285,7 +290,9 @@ async function sendViaResend({ subject, html, text, toAddresses }) {
     });
     if (!res.ok) {
       const errBody = await res.text();
-      console.warn(`[digest-dispatch] Failed sending to ${recipient}: HTTP ${res.status} ${errBody}`);
+      console.warn(
+        `[digest-dispatch] Failed sending to ${recipient}: HTTP ${res.status} ${errBody}`,
+      );
     } else {
       sent += 1;
     }
@@ -321,9 +328,7 @@ export async function generateMonthlyDigest(options = {}) {
   const periodLabel = formatMonthLabel(period);
   const ledgerFile = path.join(LEDGER_DIR, `${period}.json`);
 
-  const ledger = fs.existsSync(ledgerFile)
-    ? JSON.parse(fs.readFileSync(ledgerFile, "utf8"))
-    : null;
+  const ledger = fs.existsSync(ledgerFile) ? JSON.parse(fs.readFileSync(ledgerFile, "utf8")) : null;
 
   const weeklyData = fs.existsSync(WEEKLY_SYNTHESES_PATH)
     ? JSON.parse(fs.readFileSync(WEEKLY_SYNTHESES_PATH, "utf8"))
@@ -385,7 +390,7 @@ export async function generateMonthlyDigest(options = {}) {
   }
 
   const majorInvestigations = [
-    ...monthWeeklySyntheses.map((w) => ({
+    ...[...monthWeeklySyntheses].reverse().map((w) => ({
       slug: w.slug,
       number: w.number,
       series: w.series,
@@ -442,7 +447,10 @@ export async function generateMonthlyDigest(options = {}) {
     editorSynthesis: `During ${periodLabel}, Bay Evidence published ${staticMonthReports.length} primary-record investigative and follow-the-money briefs alongside ${monthWeeklySyntheses.length} three-county weekly syntheses and ${monthAutoNews.length} automated newsroom alerts. Across Alameda, San Francisco, and Contra Costa counties, public-system activity centered on emergency shelter contract pools, voter-approved tax allocation rules (Alameda County Measure W and San Francisco Proposition C), state HHAP Round 7 allocations, federal HUD Continuum of Care stopgap renewals, and street-level winter warming-center operations. Each section below separates verified statutory or board actions from unverified expenditure and housing-retention claims.`,
     counts: [
       { label: "Reports & weekly syntheses", value: String(majorInvestigations.length) },
-      { label: "Tracked developments", value: String(developmentsRaw.length || developments.length) },
+      {
+        label: "Tracked developments",
+        value: String(developmentsRaw.length || developments.length),
+      },
       { label: "Funding & contract dockets", value: String(fundingRaw.length) },
       { label: "Policies & court orders", value: String(policiesRaw.length + judicialRaw.length) },
       { label: "Research & data releases", value: String(researchRaw.length + dataRaw.length) },
@@ -483,10 +491,9 @@ export async function generateMonthlyDigest(options = {}) {
     }
   }
 
-  const mergedLetters = [
-    letter,
-    ...existingLetters.filter((l) => l.period !== period),
-  ].sort((a, b) => b.period.localeCompare(a.period));
+  const mergedLetters = [letter, ...existingLetters.filter((l) => l.period !== period)].sort(
+    (a, b) => b.period.localeCompare(a.period),
+  );
 
   const changed = JSON.stringify(mergedLetters) !== JSON.stringify(existingLetters);
   fs.mkdirSync(path.dirname(DIGESTS_JSON_PATH), { recursive: true });
@@ -512,8 +519,7 @@ export async function generateMonthlyDigest(options = {}) {
   if (options.sendPreview || options.sendSubscribers) {
     const html = buildEmailHtml(letter);
     const text = buildEmailText(letter);
-    const editorEmail =
-      process.env.BAY_EVIDENCE_EDITOR_EMAIL?.trim() || "editor@bayevidence.com";
+    const editorEmail = process.env.BAY_EVIDENCE_EDITOR_EMAIL?.trim() || "editor@bayevidence.com";
 
     if (options.sendPreview) {
       const res = await sendViaResend({

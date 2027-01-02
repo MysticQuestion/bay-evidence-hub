@@ -15,7 +15,9 @@ import stonePaperCss from "../stone-paper.css?url";
 import ctiNoirCss from "../cti-noir.css?url";
 import trustHardeningCss from "../trust-hardening.css?url";
 import { SiteHeader, SiteFooter } from "../components/site-chrome";
-import { SITE_URL } from "@/lib/seo";
+import { SITE_URL, syncSeoHead } from "@/lib/seo";
+import { getOnlineReport } from "@/lib/reports/weekly-syntheses";
+import { getMonthlyEvidenceLetter } from "@/lib/monthly-letters";
 
 const PUBLICATION_SCHEMA = {
   "@context": "https://schema.org",
@@ -25,10 +27,17 @@ const PUBLICATION_SCHEMA = {
   logo: "https://bayevidence.com/brand/bay-evidence-mark-transparent.svg",
   parentOrganization: { "@type": "Organization", name: "Pure Street" },
   location: { "@type": "Place", name: "West Oakland, California" },
+  areaServed: [
+    { "@type": "AdministrativeArea", name: "Alameda County, California" },
+    { "@type": "AdministrativeArea", name: "Contra Costa County, California" },
+    { "@type": "AdministrativeArea", name: "San Francisco County, California" },
+    { "@type": "AdministrativeArea", name: "San Francisco Bay Area" },
+  ],
   masthead: "https://bayevidence.com/about-contact",
   ethicsPolicy: "https://bayevidence.com/standards",
   correctionsPolicy: "https://bayevidence.com/corrections",
   ownershipFundingInfo: "https://bayevidence.com/funding-readiness",
+  publishingPrinciples: "https://bayevidence.com/methodology",
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "editorial",
@@ -36,6 +45,27 @@ const PUBLICATION_SCHEMA = {
   },
   description:
     "Independent investigative research, public records, data, and accountability reporting on homelessness, housing instability, displacement, and public systems in the San Francisco Bay Area.",
+};
+
+const WEBSITE_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Bay Evidence",
+  url: "https://bayevidence.com",
+  inLanguage: ["en-US", "es-US"],
+  publisher: {
+    "@type": "NewsMediaOrganization",
+    name: "Bay Evidence",
+    url: "https://bayevidence.com",
+  },
+  potentialAction: {
+    "@type": "SearchAction",
+    target: {
+      "@type": "EntryPoint",
+      urlTemplate: "https://bayevidence.com/library?q={search_term_string}",
+    },
+    "query-input": "required name=search_term_string",
+  },
 };
 
 type ReportMetadata = {
@@ -216,6 +246,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         type: "application/ld+json",
         children: JSON.stringify(PUBLICATION_SCHEMA),
       },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify(WEBSITE_SCHEMA),
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -253,7 +287,7 @@ function RootShell({ children }: { children: ReactNode }) {
       <body>
         <a
           href="#main-content"
-          className="fixed left-3 top-3 z-[100] -translate-y-24 border border-primary bg-background px-4 py-2 text-sm font-semibold text-foreground shadow-sm transition-transform focus:translate-y-0"
+          className="fixed left-3 top-3 z-[100] -translate-y-24 border border-primary bg-background px-4 py-2 text-sm font-semibold text-foreground shadow-sm transition-transform focus:translate-y-0 print:hidden"
         >
           Skip to content
         </a>
@@ -261,6 +295,162 @@ function RootShell({ children }: { children: ReactNode }) {
         <Scripts />
       </body>
     </html>
+  );
+}
+
+const SECTION_BREADCRUMB_LABELS: Record<string, string> = {
+  newsroom: "Newsroom",
+  reports: "Reports & Weekly Syntheses",
+  digests: "Monthly Evidence Digest Letters",
+  "follow-the-money": "Follow the Money",
+  resources: "Public Resources & Three-County Map",
+  flyers: "Flyers & Field Guides",
+  library: "Evidence Library",
+  data: "Data Observatory",
+  counties: "Bay Area Counties",
+  "get-help": "Get Help Directory",
+  "help-now": "Help Tonight",
+  newsletters: "Newsletters & Release Lists",
+  kits: "Outreach, Civic & Funder Kits",
+  "citizens-transparency": "Citizens Transparency Institute",
+  "funding-readiness": "Grant Readiness & Governance",
+  standards: "Editorial Standards",
+  methodology: "Methodology",
+  corrections: "Corrections & Advisories",
+};
+
+function humanizeSegment(segment: string): string {
+  return (
+    SECTION_BREADCRUMB_LABELS[segment] ??
+    segment.replace(/-/g, " ").replace(/\b\w/g, (ch) => ch.toUpperCase())
+  );
+}
+
+function RouteStructuredData() {
+  const pathname = useRouterState({
+    select: (state) => state.location.pathname,
+  });
+  const cleanPath = pathname.split(/[?#]/)[0].replace(/\/+$/, "") || "/";
+
+  const reportSlugMatch = cleanPath.match(/^\/reports\/([^/]+)$/);
+  const onlineReport =
+    reportSlugMatch && !REPORT_METADATA[cleanPath]
+      ? getOnlineReport(reportSlugMatch[1])
+      : undefined;
+
+  const digestMatch = cleanPath.match(/^\/digests\/([^/]+)$/);
+  const monthlyLetter = digestMatch ? getMonthlyEvidenceLetter(digestMatch[1]) : undefined;
+
+  const schemas: Record<string, unknown>[] = [];
+
+  if (cleanPath !== "/") {
+    const segments = cleanPath.split("/").filter(Boolean);
+    const itemListElement = [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Bay Evidence",
+        item: SITE_URL,
+      },
+      ...segments.map((seg, idx) => {
+        const subPath = `/${segments.slice(0, idx + 1).join("/")}`;
+        const isLast = idx === segments.length - 1;
+        const name =
+          isLast && onlineReport
+            ? onlineReport.title
+            : isLast && monthlyLetter
+              ? monthlyLetter.title
+              : isLast && REPORT_METADATA[cleanPath]
+                ? REPORT_METADATA[cleanPath].title
+                : humanizeSegment(seg);
+        return {
+          "@type": "ListItem",
+          position: idx + 2,
+          name,
+          item: `${SITE_URL}${subPath}`,
+        };
+      }),
+    ];
+
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement,
+    });
+  }
+
+  if (onlineReport) {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": onlineReport.series === "Weekly Evidence Brief" ? "NewsArticle" : "Report",
+      headline: onlineReport.title,
+      alternativeHeadline: onlineReport.subtitle,
+      description: onlineReport.summary,
+      reportNumber: onlineReport.number,
+      datePublished: onlineReport.publishedDate,
+      dateModified: onlineReport.publishedDate,
+      inLanguage: "en-US",
+      spatialCoverage: {
+        "@type": "Place",
+        name: onlineReport.geography,
+      },
+      author: {
+        "@type": "NewsMediaOrganization",
+        name: "Bay Evidence",
+        url: SITE_URL,
+      },
+      publisher: {
+        "@type": "NewsMediaOrganization",
+        name: "Bay Evidence",
+        url: SITE_URL,
+        logo: {
+          "@type": "ImageObject",
+          url: `${SITE_URL}/brand/bay-evidence-mark-transparent.svg`,
+        },
+      },
+      image: onlineReport.chart
+        ? `${SITE_URL}${onlineReport.chart.src}`
+        : `${SITE_URL}/og-bay-evidence.svg`,
+      mainEntityOfPage: `${SITE_URL}${cleanPath}`,
+      url: `${SITE_URL}${cleanPath}`,
+    });
+  } else if (monthlyLetter) {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      headline: monthlyLetter.title,
+      alternativeHeadline: monthlyLetter.subtitle,
+      description: monthlyLetter.editorSynthesis,
+      datePublished: monthlyLetter.updatedDate,
+      dateModified: monthlyLetter.updatedDate,
+      inLanguage: "en-US",
+      author: {
+        "@type": "NewsMediaOrganization",
+        name: "Bay Evidence",
+        url: SITE_URL,
+      },
+      publisher: {
+        "@type": "NewsMediaOrganization",
+        name: "Bay Evidence",
+        url: SITE_URL,
+      },
+      mainEntityOfPage: `${SITE_URL}${cleanPath}`,
+      url: `${SITE_URL}${cleanPath}`,
+    });
+  }
+
+  if (schemas.length === 0) return null;
+
+  return (
+    <>
+      {schemas.map((schema, index) => (
+        <script
+          key={`${cleanPath}-schema-${index}`}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
+    </>
   );
 }
 
@@ -303,7 +493,7 @@ function ReportTrustBand() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <div className="border-b border-border bg-muted/20">
+      <div className="border-b border-border bg-muted/20 print:hidden">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3 text-xs">
           <div>
             <strong>{report.kind}</strong> · Pure Street™
@@ -334,6 +524,13 @@ function ReportTrustBand() {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const pathname = useRouterState({
+    select: (state) => state.location.pathname,
+  });
+
+  useEffect(() => {
+    syncSeoHead(pathname);
+  }, [pathname]);
 
   useEffect(() => {
     const approvedIconPaths = new Set([
@@ -370,6 +567,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <div className="flex min-h-screen flex-col">
+        <RouteStructuredData />
         <SiteHeader />
         <ReportTrustBand />
         <main id="main-content" className="flex-1" tabIndex={-1}>

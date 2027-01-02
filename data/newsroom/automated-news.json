@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:47:14.851Z",
+  "generatedAt": "2027-01-01T02:28:19.707Z",
   "generatedDatePacific": "2026-12-31",
   "targetCounties": [
     "Alameda",
@@ -47,12 +47,12 @@
     {
       "source": "Contra Costa County Homelessness & Shelters Alert",
       "status": "ok",
-      "items": 69
+      "items": 68
     },
     {
       "source": "Contra Costa Interim Housing & Street Outreach Alert",
       "status": "ok",
-      "items": 8
+      "items": 7
     },
     {
       "source": "Alameda County & Oakland Homelessness & Shelters Alert",
@@ -62,22 +62,22 @@
     {
       "source": "Alameda County Shelter Funding & Encampments Alert",
       "status": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "source": "San Francisco Homelessness, Houselessness & Shelters Alert",
       "status": "ok",
-      "items": 48
+      "items": 50
     },
     {
       "source": "San Francisco Supportive Housing & Shelter Policy Alert",
       "status": "ok",
-      "items": 10
+      "items": 11
     },
     {
       "source": "Bay Area Regional Homelessness & Houselessness Alert",
       "status": "ok",
-      "items": 55
+      "items": 56
     }
   ],
   "items": [

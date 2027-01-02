@@ -103,13 +103,7 @@ export interface Source {
     | "event-driven"
     | "irregular";
   /** Explicit freshness override (else derived from publishedAt + cadence). */
-  freshness?:
-    | "CURRENT"
-    | "DUE_SOON"
-    | "OVERDUE"
-    | "SUPERSEDED"
-    | "HISTORICAL"
-    | "UNKNOWN_CADENCE";
+  freshness?: "CURRENT" | "DUE_SOON" | "OVERDUE" | "SUPERSEDED" | "HISTORICAL" | "UNKNOWN_CADENCE";
   /** Evidence quality state. */
   quality?:
     | "VERIFIED"
@@ -136,7 +130,7 @@ export const TOPIC_LABEL: Record<Topic, string> = {
   "encampments-sweeps": "Encampments & Sweeps",
   "money-contracts-accountability": "Money, Contracts & Accountability",
   "permanent-supportive-housing": "Permanent Supportive Housing",
-  "aging": "Aging",
+  aging: "Aging",
   "youth-family-gender-lgbtq": "Youth, Family, Gender & LGBTQ",
   "health-mortality": "Health & Mortality",
   "behavioral-health-substance-use": "Behavioral Health & Substance Use",
@@ -162,8 +156,8 @@ export const POSITION_LABEL: Record<InstitutionalPosition, string> = {
   "university-research": "University research",
   "nonprofit-policy": "Nonprofit policy group",
   "business-policy": "Business policy group",
-  "newsroom": "Newsroom",
-  "advocacy": "Advocacy outlet",
+  newsroom: "Newsroom",
+  advocacy: "Advocacy outlet",
   "court-legal": "Court / legal primary",
 };
 
@@ -200,6 +194,14 @@ export const SOURCES: Source[] = [
     whyItMatters:
       "Baseline federal series used to compare Bay Area CoCs against national and California trends.",
     bestUsedFor: "PIT / HIC comparisons across CoCs; cross-year trend framing.",
+    registryId: "SRC-HUD-AHAR",
+    publishedAt: "2024-12-27",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    referencePeriod: { start: "2024-01-01", end: "2024-01-31" },
+    expectedCadence: "annual",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "ucsf-caspeh",
@@ -217,8 +219,17 @@ export const SOURCES: Source[] = [
     linkStatus: "verified",
     annotation:
       "Largest representative study of adults experiencing homelessness in California in decades, combining survey and in-depth interviews.",
-    whyItMatters: "Population-level evidence on causes, income, health, and pathways into homelessness.",
+    whyItMatters:
+      "Population-level evidence on causes, income, health, and pathways into homelessness.",
     bestUsedFor: "Grounding claims about statewide drivers and demographics.",
+    publishedAt: "2023-06-20",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    referencePeriod: { start: "2021-10-01", end: "2022-11-30" },
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "spur-2017",
@@ -236,6 +247,13 @@ export const SOURCES: Source[] = [
     annotation:
       "Regional framing of homelessness across the nine counties, arguing for coordinated response.",
     bestUsedFor: "Historical baseline for regional-response arguments.",
+    publishedAt: "2017-10-23",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "PARTIALLY_SUBSTANTIATED",
+    isHistorical: true,
   },
   {
     id: "bacei-2019",
@@ -250,7 +268,15 @@ export const SOURCES: Source[] = [
     url: "https://www.bayareaeconomy.org/report/bay-area-homelessness/",
     access: "open",
     linkStatus: "verified",
-    annotation: "Business-policy assessment of scale, spending, and system fragmentation across the region.",
+    annotation:
+      "Business-policy assessment of scale, spending, and system fragmentation across the region.",
+    publishedAt: "2019-04-08",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "SUPERSEDED",
+    quality: "PARTIALLY_SUBSTANTIATED",
+    supersededBy: "bacei-2021",
   },
   {
     id: "bacei-2021",
@@ -265,7 +291,16 @@ export const SOURCES: Source[] = [
     url: "https://www.bayareaeconomy.org/report/bay-area-homelessness-2/",
     access: "open",
     linkStatus: "verified",
-    annotation: "Update to the 2019 regional assessment with pandemic-era data and policy recommendations.",
+    annotation:
+      "Update to the 2019 regional assessment with pandemic-era data and policy recommendations.",
+    publishedAt: "2021-08-19",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "PARTIALLY_SUBSTANTIATED",
+    supersedes: ["bacei-2019"],
+    isHistorical: true,
   },
   {
     id: "terner-foundations",
@@ -282,6 +317,13 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Structural analysis linking housing cost and supply to homelessness inflow.",
+    publishedAt: "2023-03-15",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "terner-edge",
@@ -297,7 +339,15 @@ export const SOURCES: Source[] = [
     url: "https://ternercenter.berkeley.edu/research-and-policy/edge-of-homelessness-extremely-low-income-bay-area/",
     access: "open",
     linkStatus: "verified",
-    annotation: "Quantifies ELI renter cost burden and eviction risk feeding inflow to homelessness.",
+    annotation:
+      "Quantifies ELI renter cost burden and eviction risk feeding inflow to homelessness.",
+    publishedAt: "2023-09-12",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "mckinsey-bayarea",
@@ -313,6 +363,13 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Consultancy-authored diagnostic on regional response capacity.",
+    publishedAt: "2023-05-24",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "PARTIALLY_SUBSTANTIATED",
+    isHistorical: true,
   },
   {
     id: "csa-2023-102-1",
@@ -328,7 +385,15 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "State audit of homelessness spending and outcome tracking across California.",
-    whyItMatters: "Primary source for the widely-cited finding that California cannot track outcomes of billions in spending.",
+    whyItMatters:
+      "Primary source for the widely-cited finding that California cannot track outcomes of billions in spending.",
+    publishedAt: "2024-04-09",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    referencePeriod: { start: "2018-07-01", end: "2023-06-30" },
+    expectedCadence: "event-driven",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "csa-2023-102-2",
@@ -344,6 +409,13 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Follow-on state audit examining local implementation and cost-effectiveness.",
+    publishedAt: "2024-04-18",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    referencePeriod: { start: "2018-07-01", end: "2023-06-30" },
+    expectedCadence: "event-driven",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "terner-public-funding",
@@ -360,6 +432,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Maps public funding sources for housing across the Bay Area.",
+    publishedAt: "2024-05-14",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "allhome-rap-2024",
@@ -375,6 +453,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Nine-county regional targets for prevention, interim, and permanent housing.",
+    publishedAt: "2024-06-01",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "annual",
+    freshness: "DUE_SOON",
+    quality: "PARTIALLY_SUBSTANTIATED",
   },
   {
     id: "bayarea-equity-atlas",
@@ -390,6 +474,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Regional indicator with racial disparity breakdowns.",
+    publishedAt: "2024-09-01",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "biennial",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "oak-audit-2022",
@@ -405,6 +495,13 @@ export const SOURCES: Source[] = [
     access: "pdf",
     linkStatus: "verified",
     annotation: "City audit of Oakland's homelessness services delivery and encampment response.",
+    publishedAt: "2022-09-19",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "event-driven",
+    freshness: "SUPERSEDED",
+    quality: "VERIFIED",
+    supersededBy: "oak-audit-followup-2024",
   },
   {
     id: "oak-audit-followup-2024",
@@ -420,6 +517,14 @@ export const SOURCES: Source[] = [
     access: "pdf",
     linkStatus: "verified",
     annotation: "Follow-up on Oakland audit recommendations, tracking implementation status.",
+    publishedAt: "2024-10-16",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    referencePeriod: { start: "2022-09-19", end: "2024-06-30" },
+    expectedCadence: "event-driven",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
+    supersedes: ["oak-audit-2022"],
   },
   {
     id: "sf-controller-shelter-2024",
@@ -435,7 +540,14 @@ export const SOURCES: Source[] = [
     url: "https://www.sf.gov/reports--december-2024--assessment-san-francisco-shelter-system",
     access: "open",
     linkStatus: "verified",
-    annotation: "City Controller's structural assessment of SF's shelter portfolio and utilization.",
+    annotation:
+      "City Controller's structural assessment of SF's shelter portfolio and utilization.",
+    publishedAt: "2024-12-01",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "event-driven",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "terner-psh",
@@ -452,6 +564,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Synthesizes PSH evidence and cost drivers for scale-up decisions.",
+    publishedAt: "2024-07-18",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "siepr-brief",
@@ -468,6 +586,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Policy brief on California-specific drivers and intervention leverage points.",
+    publishedAt: "2024-03-01",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "sf-cgj-2026",
@@ -482,7 +606,14 @@ export const SOURCES: Source[] = [
     url: "https://media.api.sf.gov/documents/2026_CGJ_Rpt_At_Scale_At_Risk_-_Upgrading_Data_and_Oversight_to_Improve_Homele_woZ0ksh.pdf",
     access: "pdf",
     linkStatus: "verified",
-    annotation: "Civil Grand Jury findings on SF homelessness data infrastructure and oversight gaps.",
+    annotation:
+      "Civil Grand Jury findings on SF homelessness data infrastructure and oversight gaps.",
+    publishedAt: "2026-06-15",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "annual",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "sf-hsh-trends-2026",
@@ -498,6 +629,13 @@ export const SOURCES: Source[] = [
     access: "pdf",
     linkStatus: "verified",
     annotation: "HSH Data Officer report comparing 2024 and 2026 system indicators.",
+    publishedAt: "2026-05-20",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    referencePeriod: { start: "2024-01-01", end: "2026-01-31" },
+    expectedCadence: "biennial",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
 
   // === COUNTY DATA ROOMS ===
@@ -515,6 +653,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Official landing page for San Francisco PIT counts and methodology.",
+    publishedAt: "2026-05-15",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "biennial",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "alameda-pit",
@@ -530,6 +674,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Alameda County PIT data and reports.",
+    publishedAt: "2026-10-01",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "biennial",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "scc-pit",
@@ -545,6 +695,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Santa Clara County PIT data hub.",
+    publishedAt: "2025-06-15",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "biennial",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "marin-reports",
@@ -560,6 +716,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Marin County survey and report library.",
+    publishedAt: "2024-07-15",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "biennial",
+    freshness: "DUE_SOON",
+    quality: "VERIFIED",
   },
   {
     id: "cc-count",
@@ -575,6 +737,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Contra Costa county count reporting.",
+    publishedAt: "2024-06-10",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "annual",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "sm-count",
@@ -590,6 +758,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "San Mateo County official 2024 PIT release.",
+    publishedAt: "2024-06-27",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "biennial",
+    freshness: "DUE_SOON",
+    quality: "VERIFIED",
   },
   {
     id: "napa-count",
@@ -605,6 +779,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Napa County official PIT release.",
+    publishedAt: "2024-06-18",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "annual",
+    freshness: "DUE_SOON",
+    quality: "VERIFIED",
   },
   {
     id: "solano-pit-2024",
@@ -620,6 +800,13 @@ export const SOURCES: Source[] = [
     access: "pdf",
     linkStatus: "verified",
     annotation: "Solano County full 2024 PIT report PDF.",
+    publishedAt: "2024-08-19",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    referencePeriod: { start: "2024-01-24", end: "2024-01-24" },
+    expectedCadence: "biennial",
+    freshness: "DUE_SOON",
+    quality: "VERIFIED",
   },
 
   // === PEER-REVIEWED / ACADEMIC ===
@@ -636,7 +823,15 @@ export const SOURCES: Source[] = [
     url: "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0155065",
     access: "open",
     linkStatus: "verified",
-    annotation: "Peer-reviewed study identifying two dominant late-life pathways into homelessness.",
+    annotation:
+      "Peer-reviewed study identifying two dominant late-life pathways into homelessness.",
+    publishedAt: "2016-05-10",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "pmc-family-stays",
@@ -652,6 +847,13 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Qualitative peer-reviewed study of family shelter access barriers.",
+    publishedAt: "2023-12-15",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "pmc-symptom-burden",
@@ -667,6 +869,13 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Documents high symptom burden among older adults experiencing homelessness.",
+    publishedAt: "2018-07-01",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "escholarship-caregiving",
@@ -682,6 +891,13 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Peer-reviewed evidence on unmet caregiving needs.",
+    publishedAt: "2020-04-15",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "ucsf-aging",
@@ -698,6 +914,13 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Institutional summary of aging findings from CASPEH and related work.",
+    publishedAt: "2023-09-26",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "jama-hf-access",
@@ -713,6 +936,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Peer-reviewed analysis of health-care access gaps.",
+    publishedAt: "2025-05-16",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "jamano-mortality-sf-covid",
@@ -728,6 +957,13 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Excess mortality analysis in SF during the pandemic.",
+    publishedAt: "2022-03-10",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "jamaim-mortality-older",
@@ -743,6 +979,13 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Mortality risk factors among older adults experiencing homelessness.",
+    publishedAt: "2022-08-29",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "jamaim-sudden-death",
@@ -758,6 +1001,13 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Sudden death incidence among the SF homeless population.",
+    publishedAt: "2023-10-30",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "pmc-violent-victimization",
@@ -773,6 +1023,13 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Evidence on violent victimization exposure among persistently homeless adults.",
+    publishedAt: "2022-01-01",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
   {
     id: "jamano-depression-older",
@@ -788,6 +1045,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Longitudinal association between continued homelessness and depression.",
+    publishedAt: "2024-08-01",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "jama-illicit-treatment",
@@ -803,6 +1066,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Prevalence and treatment access findings from CASPEH.",
+    publishedAt: "2024-10-15",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "ucsf-bhhi-drugs",
@@ -819,6 +1088,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Institutional summary of behavioral-health / substance-use findings.",
+    publishedAt: "2024-10-15",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "pmc-harm-reduction-psh",
@@ -834,6 +1109,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Peer-reviewed evaluation of harm-reduction practice in veteran PSH.",
+    publishedAt: "2025-03-01",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "pmc-geospatial-sf",
@@ -849,6 +1130,12 @@ export const SOURCES: Source[] = [
     access: "open",
     linkStatus: "verified",
     annotation: "Spatial analysis of homelessness patterns in San Francisco.",
+    publishedAt: "2025-02-15",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "CURRENT",
+    quality: "VERIFIED",
   },
   {
     id: "pmc-nimby",
@@ -863,7 +1150,15 @@ export const SOURCES: Source[] = [
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8149917/",
     access: "open",
     linkStatus: "verified",
-    annotation: "Peer-reviewed research on NIMBY resistance and its effect on supportive housing siting.",
+    annotation:
+      "Peer-reviewed research on NIMBY resistance and its effect on supportive housing siting.",
+    publishedAt: "2021-05-01",
+    retrievedAt: "2026-12-31",
+    lastReviewedAt: "2026-12-31",
+    expectedCadence: "irregular",
+    freshness: "HISTORICAL",
+    quality: "VERIFIED",
+    isHistorical: true,
   },
 ];
 
@@ -872,18 +1167,70 @@ export const COLLECTIONS: {
   title: string;
   description: string;
 }[] = [
-  { slug: "causes-pathways", title: "Causes & Pathways", description: "Structural and individual drivers of entry into homelessness across the region." },
-  { slug: "regional-burden-shifting", title: "Regional Burden-Shifting", description: "Evidence on how the nine counties push, absorb, and share responsibility for homelessness response." },
-  { slug: "encampments-sweeps", title: "Encampments & Sweeps", description: "Research and reporting on unsheltered communities, enforcement, and displacement cycles." },
-  { slug: "money-contracts-accountability", title: "Money, Contracts & Accountability", description: "Audits, grand jury reports, and investigations into spending, contracts, and outcomes." },
-  { slug: "permanent-supportive-housing", title: "Permanent Supportive Housing", description: "PSH design, cost, and effectiveness evidence." },
-  { slug: "aging", title: "Aging", description: "The rapidly aging population of adults experiencing homelessness in the Bay Area and California." },
-  { slug: "youth-family-gender-lgbtq", title: "Youth, Family, Gender & LGBTQ", description: "Family shelter access, youth homelessness, and gender / LGBTQ-specific evidence." },
-  { slug: "health-mortality", title: "Health & Mortality", description: "Excess mortality, sudden death, and health-care access research." },
-  { slug: "behavioral-health-substance-use", title: "Behavioral Health & Substance Use", description: "Peer-reviewed and institutional evidence on behavioral health and substance use." },
-  { slug: "race-equity", title: "Race & Equity", description: "Racial disparities in inflow, services, and outcomes." },
-  { slug: "vehicle-homelessness", title: "Vehicle Homelessness", description: "People living in cars, vans, and RVs across Bay Area jurisdictions." },
-  { slug: "prevention-inflow", title: "Prevention & Inflow", description: "Evidence on preventing entries into homelessness at the population level." },
+  {
+    slug: "causes-pathways",
+    title: "Causes & Pathways",
+    description: "Structural and individual drivers of entry into homelessness across the region.",
+  },
+  {
+    slug: "regional-burden-shifting",
+    title: "Regional Burden-Shifting",
+    description:
+      "Evidence on how the nine counties push, absorb, and share responsibility for homelessness response.",
+  },
+  {
+    slug: "encampments-sweeps",
+    title: "Encampments & Sweeps",
+    description:
+      "Research and reporting on unsheltered communities, enforcement, and displacement cycles.",
+  },
+  {
+    slug: "money-contracts-accountability",
+    title: "Money, Contracts & Accountability",
+    description:
+      "Audits, grand jury reports, and investigations into spending, contracts, and outcomes.",
+  },
+  {
+    slug: "permanent-supportive-housing",
+    title: "Permanent Supportive Housing",
+    description: "PSH design, cost, and effectiveness evidence.",
+  },
+  {
+    slug: "aging",
+    title: "Aging",
+    description:
+      "The rapidly aging population of adults experiencing homelessness in the Bay Area and California.",
+  },
+  {
+    slug: "youth-family-gender-lgbtq",
+    title: "Youth, Family, Gender & LGBTQ",
+    description: "Family shelter access, youth homelessness, and gender / LGBTQ-specific evidence.",
+  },
+  {
+    slug: "health-mortality",
+    title: "Health & Mortality",
+    description: "Excess mortality, sudden death, and health-care access research.",
+  },
+  {
+    slug: "behavioral-health-substance-use",
+    title: "Behavioral Health & Substance Use",
+    description: "Peer-reviewed and institutional evidence on behavioral health and substance use.",
+  },
+  {
+    slug: "race-equity",
+    title: "Race & Equity",
+    description: "Racial disparities in inflow, services, and outcomes.",
+  },
+  {
+    slug: "vehicle-homelessness",
+    title: "Vehicle Homelessness",
+    description: "People living in cars, vans, and RVs across Bay Area jurisdictions.",
+  },
+  {
+    slug: "prevention-inflow",
+    title: "Prevention & Inflow",
+    description: "Evidence on preventing entries into homelessness at the population level.",
+  },
 ];
 
 export function searchSources(query: string, list: Source[] = SOURCES): Source[] {
@@ -906,4 +1253,4 @@ export function searchSources(query: string, list: Source[] = SOURCES): Source[]
   });
 }
 
-export const LAST_AUDIT_DATE = "July 7, 2026";
+export const LAST_AUDIT_DATE = "December 31, 2026";

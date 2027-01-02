@@ -9,6 +9,7 @@ import {
 } from "@/lib/search-index";
 
 const TYPE_COLORS: Record<SearchResultType, string> = {
+  REPORT: "text-brick",
   EVIDENCE: "text-tier-a",
   JOURNALISM: "text-tier-d",
   MEDIA: "text-tier-e",
@@ -18,13 +19,64 @@ const TYPE_COLORS: Record<SearchResultType, string> = {
 };
 
 const TYPE_CODES: Record<SearchResultType, string> = {
+  REPORT: "RPT",
   EVIDENCE: "SRC",
   JOURNALISM: "NEWS",
   MEDIA: "AV",
   PLACE: "LOC",
   QUESTION: "Q",
-  HELP: "HELP",
+  HELP: "RES",
 };
+
+const QUICK_JUMP_ITEMS: readonly {
+  code: string;
+  title: string;
+  subtitle: string;
+  href: string;
+}[] = [
+  {
+    code: "SYN",
+    title: "Latest Weekly Evidence Brief (No. 15 · Dec. 26 – Jan. 1)",
+    subtitle: "HUD takes its homelessness grant fight to the Supreme Court · source-cited report",
+    href: "/reports/weekly-evidence-brief-2026-w53",
+  },
+  {
+    code: "DIG",
+    title: "Monthly Evidence Digest Letter — December 2026",
+    subtitle: "Reconciling 12 December briefs & syntheses, developments & public-spending dockets",
+    href: "/digests/2026-12",
+  },
+  {
+    code: "NEWS",
+    title: "The Newsroom — Daily Three-County Intake & RSS",
+    subtitle: "49+ automated & curated records across Alameda, Contra Costa & San Francisco",
+    href: "/newsroom",
+  },
+  {
+    code: "FTM",
+    title: "Follow the Money — Public Spending & Contracts Ledger",
+    subtitle: "Measure W, Prop. C, HHAP Round 7, HUD CoC renewals & shelter contract pools",
+    href: "/follow-the-money",
+  },
+  {
+    code: "RES",
+    title: "Public Resource Center, Flyers & Interactive 3-County Map",
+    subtitle: "13 categorized guides, 24 official county social-service portals & 48 geocoded pins",
+    href: "/resources",
+  },
+  {
+    code: "ES",
+    title: "Centro de Recursos, Guías Comunitarias y Directorios en Español",
+    subtitle: "Las guías de Oakland/Berkeley y BACS, los 13 PDFs en español y el mapa interactivo",
+    href: "/espanol",
+  },
+  {
+    code: "HELP",
+    title: "Get Help Tonight — 2-1-1 / 3-1-1 & Emergency Shelter Directory",
+    subtitle: "Immediate triage numbers, low-bandwidth mode & filtered print directory",
+    href: "/get-help",
+  },
+];
 
 export function GlobalSearch() {
   const [open, setOpen] = useState(false);
@@ -82,7 +134,8 @@ export function GlobalSearch() {
     setOpen(false);
     setQuery("");
     if (href.startsWith("/")) {
-      void navigate({ to: href });
+      const [pathname, hash] = href.split("#");
+      void navigate({ to: pathname, hash: hash || undefined });
     } else {
       window.open(href, "_blank", "noopener,noreferrer");
     }
@@ -97,7 +150,9 @@ export function GlobalSearch() {
       >
         <SearchIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
         <span className="prime-search-label">Search</span>
-        <kbd className="prime-search-shortcut hidden rounded border border-border bg-background px-1 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-block">/</kbd>
+        <kbd className="prime-search-shortcut hidden rounded border border-border bg-background px-1 py-0.5 font-mono text-[10px] text-muted-foreground sm:inline-block">
+          /
+        </kbd>
       </button>
     );
   }
@@ -109,10 +164,14 @@ export function GlobalSearch() {
       aria-modal="true"
       className="fixed inset-0 z-50 flex items-start justify-center pt-[10vh]"
     >
-      <div className="absolute inset-0 bg-ink/40" onClick={() => setOpen(false)} aria-hidden="true" />
+      <div
+        className="absolute inset-0 bg-ink/40"
+        onClick={() => setOpen(false)}
+        aria-hidden="true"
+      />
 
       <Command
-        className="relative z-10 w-full max-w-2xl bg-background shadow-2xl"
+        className="relative z-10 w-full max-w-2xl border border-border bg-background shadow-2xl"
         shouldFilter={false}
         aria-label="Search"
       >
@@ -122,7 +181,7 @@ export function GlobalSearch() {
             ref={inputRef}
             value={query}
             onValueChange={setQuery}
-            placeholder="Search research, records, reporting, places, questions, or help…"
+            placeholder="Search syntheses, reports, Measure W, 211 flyers, counties, or corpus…"
             className="flex-1 bg-transparent py-4 pl-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none"
             aria-label="Search query"
           />
@@ -142,9 +201,29 @@ export function GlobalSearch() {
           aria-relevant="additions text"
         >
           {query.length < 2 && (
-            <Command.Empty className="py-8 text-center text-sm text-muted-foreground">
-              Type at least 2 characters to search…
-            </Command.Empty>
+            <Command.Group
+              heading="Quick Jump — Syntheses, Desks & Public Resources"
+              className="[&>[cmdk-group-heading]]:px-2 [&>[cmdk-group-heading]]:py-1.5 [&>[cmdk-group-heading]]:small-caps [&>[cmdk-group-heading]]:text-[10px] [&>[cmdk-group-heading]]:text-muted-foreground"
+            >
+              {QUICK_JUMP_ITEMS.map((item) => (
+                <Command.Item
+                  key={item.href}
+                  value={item.href}
+                  onSelect={() => handleSelect(item.href)}
+                  className="flex cursor-pointer items-start gap-3 rounded-none px-2 py-2.5 text-sm aria-selected:bg-muted"
+                >
+                  <span className="mt-0.5 shrink-0 font-mono text-[10px] font-semibold text-brick">
+                    {item.code}
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <div className="truncate font-medium">{item.title}</div>
+                    <div className="truncate text-[11px] text-muted-foreground">
+                      {item.subtitle}
+                    </div>
+                  </div>
+                </Command.Item>
+              ))}
+            </Command.Group>
           )}
 
           {query.length >= 2 && results.length === 0 && (
@@ -179,12 +258,18 @@ export function GlobalSearch() {
                       </span>
                       <div className="min-w-0 flex-1">
                         <div className="truncate font-medium">{result.title}</div>
-                        {result.subtitle && <div className="truncate text-[11px] text-muted-foreground">{result.subtitle}</div>}
+                        {result.subtitle && (
+                          <div className="truncate text-[11px] text-muted-foreground">
+                            {result.subtitle}
+                          </div>
+                        )}
                       </div>
                       {(result.year || result.jurisdiction) && (
                         <div className="shrink-0 text-right font-mono text-[10px] text-muted-foreground">
                           {result.year && <div>{result.year}</div>}
-                          {result.jurisdiction && <div className="max-w-[8rem] truncate">{result.jurisdiction}</div>}
+                          {result.jurisdiction && (
+                            <div className="max-w-[8rem] truncate">{result.jurisdiction}</div>
+                          )}
                         </div>
                       )}
                     </Command.Item>

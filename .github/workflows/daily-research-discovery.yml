@@ -30,22 +30,29 @@ jobs:
       - name: Run daily 3-county newsroom keyword & RSS intake
         run: node scripts/update-daily-newsroom.mjs
 
-      - name: Validate editorial integrity and internal links
+      - name: Refresh current-month digest letter
+        run: |
+          ACTIVE_PERIOD="$(TZ=America/Los_Angeles date +%Y-%m)"
+          node scripts/generate-monthly-digest.mjs "--period=${ACTIVE_PERIOD}"
+
+      - name: Validate editorial integrity, weekly reports, internal links, and evidence schema
         run: |
           node scripts/validate-editorial-integrity.mjs
+          node scripts/validate-weekly-report.mjs
           node scripts/check-internal-links.mjs
+          node scripts/validate-evidence-schema.mjs
 
-      - name: Commit and publish new 3-county newsroom items
+      - name: Commit and publish new 3-county newsroom items and monthly digest
         env:
           VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
         run: |
-          if git diff --quiet -- data/newsroom/automated-news.json; then
-            echo "No new 3-county newsroom articles discovered today."
+          if git diff --quiet -- data/newsroom/automated-news.json data/digests/monthly-letters.json; then
+            echo "No new 3-county newsroom articles or monthly digest updates today."
             exit 0
           fi
           git config user.name "MysticQuestion"
           git config user.email "ericmichael.wil@gmail.com"
-          git add data/newsroom/automated-news.json data/candidates/review-queue.json
+          git add data/newsroom/automated-news.json data/candidates/review-queue.json data/digests/monthly-letters.json
           git commit -m "newsroom: publish daily three-county homelessness & shelter intake"
           git pull --rebase origin main
           git push origin main
